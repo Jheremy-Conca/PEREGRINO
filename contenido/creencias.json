@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 4 escritas con base en los capítulos 1 a 4 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 5 escritas con base en los capítulos 1 a 5 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -1199,6 +1199,307 @@
         "Dejó de ser Dios por completo mientras vivió en la tierra",
         "Solo pareció morir en la cruz; en realidad nunca murió",
         "Fue un hombre común que llegó a ser Dios al resucitar"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "Dios el Espíritu Santo",
+   "aliadoQueDesbloquea": "Bezalel",
+   "piezaDeSion": "Candelabro de Oro",
+   "fuente": "Escrita a partir del capítulo 5 del libro de las 28 creencias (Dios el Espíritu Santo). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Prometido y derramado",
+     "jefe": "EL ESPÍRITU AUSENTE",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 2:1-4).\n¿Qué señales acompañaron la venida del Espíritu?",
+       "referencia": "Hechos 2:1-4",
+       "explicacion": "Así se cumplió en Pentecostés la promesa del Padre que Jesús había anunciado.",
+       "pergamino": "Llegado el día de Pentecostés, estaban todos juntos. De repente vino del cielo un estruendo como de viento recio que llenó la casa, y aparecieron lenguas como de fuego sobre cada uno. Todos fueron llenos del Espíritu Santo y hablaron en otras lenguas.",
+       "respuestaCorrecta": "Un estruendo como de viento y lenguas como de fuego",
+       "distractores": [
+        "Una paloma blanca y una voz que habló desde el cielo",
+        "Un terremoto y una columna de nube sobre la casa",
+        "Un viento suave y una luz que llenó toda la ciudad"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 2:13-17).\nAlgunos decían «están borrachos». ¿Qué respondió Pedro?",
+       "referencia": "Hechos 2:13-17",
+       "explicacion": "La hora tercera eran las 9 de la mañana: no era vino, era la promesa de Joel 2:28.",
+       "pergamino": "Otros se burlaban: Están llenos de vino. Pedro se puso en pie y dijo: Estos no están ebrios, pues es apenas la hora tercera del día. Esto es lo dicho por el profeta Joel: Derramaré de mi Espíritu sobre toda carne.",
+       "respuestaCorrecta": "Que era temprano y se cumplía lo dicho por Joel",
+       "distractores": [
+        "Que era temprano y se cumplía lo dicho por Isaías",
+        "Que el vino nuevo no embriaga a los que creen",
+        "Que callaran hasta que bajara fuego del cielo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:16-18).\n¿Por cuánto tiempo estaría el Consolador con los discípulos?",
+       "referencia": "Juan 14:16-18",
+       "explicacion": "La promesa no terminó con los apóstoles: el Espíritu sigue con la iglesia hoy.",
+       "pergamino": "Yo rogaré al Padre, y les dará otro Consolador, para que esté con ustedes para siempre: el Espíritu de verdad. Ustedes lo conocen, porque mora con ustedes y estará en ustedes. No los dejaré huérfanos; vendré a ustedes.",
+       "respuestaCorrecta": "Para siempre: no los dejaría huérfanos",
+       "distractores": [
+        "Hasta que se escribiera el Nuevo Testamento",
+        "Solo mientras vivieran los doce apóstoles",
+        "Hasta que Jesús subiera de nuevo al cielo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se cumplió la promesa del Espíritu:",
+       "referencia": "Jl 2:28; Mt 3:11; Lc 24:49; Hch 2:4",
+       "explicacion": "Pentecostés llegó 50 días después de la cruz; la promesa venía de siglos atrás.",
+       "pergamino": "Joel anunció que Dios derramaría su Espíritu sobre toda carne. Juan el Bautista dijo que Jesús bautizaría con el Espíritu. Jesús mandó a los suyos esperar en Jerusalén el poder de lo alto. En Pentecostés, todos fueron llenos del Espíritu.",
+       "secuenciaCorrecta": [
+        "Joel: lo derramaré (Jl 2:28)",
+        "Juan: bautizará con Espíritu (Mt 3:11)",
+        "Jesús: esperen en Jerusalén (Lc 24:49)",
+        "Desciende en Pentecostés (Hch 2:4)"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 1:8).\n¿Para qué recibirían poder los discípulos?",
+       "referencia": "Hechos 1:8",
+       "explicacion": "El Espíritu da poder para testificar: es parte de la misión de toda la iglesia.",
+       "pergamino": "Le preguntaron: Señor, ¿restaurarás el reino a Israel en este tiempo? Él respondió: Recibirán poder cuando venga sobre ustedes el Espíritu Santo, y me serán testigos en Jerusalén, en Judea, en Samaria y hasta lo último de la tierra.",
+       "respuestaCorrecta": "Para ser testigos de Jesús hasta lo último de la tierra",
+       "distractores": [
+        "Para restaurar el reino a Israel en esos mismos días",
+        "Para hacer milagros solo dentro de la ciudad de Jerusalén",
+        "Para ser testigos de Jesús, pero solo entre los judíos"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Una Persona, no una fuerza",
+     "jefe": "LA FUERZA SIN ROSTRO",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 13:2).\n¿Qué dijo el Espíritu a la iglesia de Antioquía?",
+       "referencia": "Hechos 13:2",
+       "explicacion": "Habla, elige y envía: el Espíritu actúa como Persona, no como una energía.",
+       "pergamino": "En la iglesia de Antioquía había profetas y maestros. Mientras ministraban al Señor y ayunaban, dijo el Espíritu Santo: Apártenme a Bernabé y a Saulo para la obra a la que los he llamado.",
+       "respuestaCorrecta": "Apártenme a Bernabé y a Saulo para la obra",
+       "distractores": [
+        "Apártenme a Pablo y a Silas para la obra",
+        "Envíen a Pedro y a Juan a predicar a Samaria",
+        "Esperen en oración hasta que yo los llame"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Efesios 4:30-31).\n¿Qué podemos hacerle al Espíritu, según Pablo?",
+       "referencia": "Efesios 4:30",
+       "explicacion": "Una fuerza no se entristece; una Persona que nos ama, sí.",
+       "pergamino": "Y no entristezcan al Espíritu Santo de Dios, con el cual fueron sellados para el día de la redención. Quiten de ustedes toda amargura, enojo, ira, gritería y maledicencia.",
+       "respuestaCorrecta": "Entristecerlo, aunque nos selló para la redención",
+       "distractores": [
+        "Agotarlo, si le pedimos ayuda demasiadas veces",
+        "Encenderlo y apagarlo con nuestra propia fuerza",
+        "Perderlo para siempre por un solo error que cometamos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 8:26-27).\n¿Qué hace el Espíritu cuando no sabemos qué pedir?",
+       "referencia": "Romanos 8:26-27",
+       "explicacion": "Interceder requiere mente y voluntad (v. 27): es obra de una Persona.",
+       "pergamino": "El Espíritu nos ayuda en nuestra debilidad; pues no sabemos qué pedir como conviene, pero el Espíritu mismo intercede por nosotros con gemidos indecibles. Y el que examina los corazones sabe cuál es la intención del Espíritu.",
+       "respuestaCorrecta": "Intercede por nosotros con gemidos indecibles",
+       "distractores": [
+        "Nos dicta las palabras exactas que hay que repetir",
+        "Espera en silencio hasta que aprendamos a orar",
+        "Lleva nuestras palabras al Padre sin añadir nada"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo guió el Espíritu el viaje de Pablo:",
+       "referencia": "Hechos 16:6-10",
+       "explicacion": "El Espíritu dirige la misión: cierra unas puertas y abre otras.",
+       "pergamino": "El Espíritu Santo les prohibió hablar la palabra en Asia. Intentaron ir a Bitinia, pero el Espíritu no se lo permitió. De noche Pablo vio a un macedonio que le rogaba: Pasa y ayúdanos. Enseguida procuraron partir a Macedonia.",
+       "secuenciaCorrecta": [
+        "Les impide hablar en Asia",
+        "No los deja entrar en Bitinia",
+        "Pablo ve en visión a un macedonio",
+        "Parten enseguida a Macedonia"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:7, 11).\n¿Según qué reparte el Espíritu los dones?",
+       "referencia": "1 Corintios 12:7, 11",
+       "explicacion": "Tiene voluntad propia: decide como Persona, para el bien de todos.",
+       "pergamino": "A cada uno se le da una manifestación del Espíritu para el bien común. Pero todas estas cosas las hace uno y el mismo Espíritu, repartiendo a cada uno en particular como Él quiere.",
+       "respuestaCorrecta": "Según Él quiere, a cada uno en particular",
+       "distractores": [
+        "Según los méritos y el estudio de cada uno",
+        "Según lo que cada creyente le pida en oración",
+        "Por igual: todos reciben exactamente el mismo don"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Verdaderamente Dios",
+     "jefe": "EL DIOS MENOR",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 5:3-4).\nAnanías mintió al Espíritu Santo. ¿A quién mintió, según Pedro?",
+       "referencia": "Hechos 5:3-4",
+       "explicacion": "Pedro usa «Espíritu Santo» y «Dios» como la misma Persona divina.",
+       "pergamino": "Pedro dijo: Ananías, ¿por qué llenó Satanás tu corazón para que mintieras al Espíritu Santo y te quedaras con parte del precio del terreno? No has mentido a los hombres, sino a Dios.",
+       "respuestaCorrecta": "No a los hombres, sino a Dios",
+       "distractores": [
+        "A los apóstoles y a toda la iglesia",
+        "Solo a Pedro, que era el líder",
+        "A un ángel enviado por Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:2; Salmo 104:30).\n¿Qué obra de Dios atribuyen al Espíritu?",
+       "referencia": "Génesis 1:2; Salmo 104:30",
+       "explicacion": "Crear y dar vida es obra exclusiva de Dios, y el Espíritu la realiza (Job 33:4).",
+       "pergamino": "La tierra estaba desordenada y vacía, y el Espíritu de Dios se movía sobre la faz de las aguas (Gn 1:2). Envías tu Espíritu, son creados, y renuevas la faz de la tierra (Sal 104:30).",
+       "respuestaCorrecta": "Dar vida y renovar la creación",
+       "distractores": [
+        "Guardar el registro de lo creado",
+        "Anunciar la creación a los ángeles",
+        "Ordenar el cielo, pero no la tierra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 8:11).\n¿Qué hará en nosotros el Espíritu que levantó a Jesús?",
+       "referencia": "Romanos 8:11",
+       "explicacion": "Resucitar es obra de Dios: el Espíritu la hizo en Jesús y la hará en nosotros.",
+       "pergamino": "Y si el Espíritu de aquel que levantó de los muertos a Jesús mora en ustedes, el que levantó de los muertos a Cristo Jesús también dará vida a sus cuerpos mortales por su Espíritu que mora en ustedes.",
+       "respuestaCorrecta": "Dará vida también a nuestros cuerpos mortales",
+       "distractores": [
+        "Hará que nuestra alma siga viva sin el cuerpo, en el cielo",
+        "Nos dará fuerzas solo para esta vida",
+        "Nos librará hoy de toda enfermedad"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Jesús guiada por el Espíritu:",
+       "referencia": "Lc 1:35; 4:1, 18; Heb 9:14",
+       "explicacion": "Toda la vida de Jesús dependió del Espíritu (Hch 10:38).",
+       "pergamino": "El Espíritu vino sobre María y el niño fue llamado Hijo de Dios. En el bautismo, Jesús fue ungido para anunciar buenas nuevas. Lleno del Espíritu, fue llevado al desierto. Por el Espíritu eterno se ofreció a sí mismo sin mancha a Dios.",
+       "secuenciaCorrecta": [
+        "Concebido por el Espíritu (Lc 1:35)",
+        "Ungido para anunciar (Lc 4:18)",
+        "Llevado al desierto (Lc 4:1)",
+        "Se ofreció en la cruz (Heb 9:14)"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:4-6).\n¿Cómo presenta Pablo al Espíritu junto al Señor y a Dios?",
+       "referencia": "1 Corintios 12:4-6",
+       "explicacion": "Espíritu, Señor y Dios aparecen juntos y en el mismo rango: el Espíritu es Dios.",
+       "pergamino": "Hay diversidad de dones, pero el Espíritu es el mismo. Hay diversidad de ministerios, pero el Señor es el mismo. Y hay diversidad de actividades, pero es el mismo Dios, que hace todas las cosas en todos.",
+       "respuestaCorrecta": "Al mismo nivel, obrando juntos en la iglesia",
+       "distractores": [
+        "Como un don que el Señor y Dios reparten",
+        "Como un ángel al servicio del Señor Jesús",
+        "Como otro nombre del Padre en el Antiguo Testamento"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Su obra en nosotros",
+     "jefe": "EL FUEGO EXTRAÑO",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 16:8-11).\n¿De qué tres cosas convence el Espíritu al mundo?",
+       "referencia": "Juan 16:8-11",
+       "explicacion": "Nos muestra el pecado, la justicia de Cristo y la derrota del enemigo.",
+       "pergamino": "Cuando Él venga, convencerá al mundo de pecado, de justicia y de juicio: de pecado, porque no creen en mí; de justicia, porque voy al Padre; y de juicio, porque el príncipe de este mundo ya ha sido juzgado.",
+       "respuestaCorrecta": "De pecado, de justicia y de juicio",
+       "distractores": [
+        "De pecado, de culpa y de condenación",
+        "De justicia, de verdad y de vida eterna",
+        "De amor, de gozo y de paz verdadera"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Objeción: «El Espíritu me reveló algo que contradice la Biblia.»\n¿Qué responde mejor el pergamino?",
+       "referencia": "Juan 16:13-14",
+       "explicacion": "El Espíritu inspiró la Escritura; lo que hoy enseña nunca la contradice.",
+       "pergamino": "Cuando venga el Espíritu de verdad, Él los guiará a toda la verdad; porque no hablará por su propia cuenta, sino que hablará lo que oiga. Él me glorificará, porque tomará de lo mío y se lo hará saber.",
+       "respuestaCorrecta": "No habla por su cuenta; glorifica a Cristo",
+       "distractores": [
+        "Lo nuevo del Espíritu siempre reemplaza lo antiguo",
+        "Si lo sentiste con mucha fuerza en el corazón, es de Dios",
+        "El Espíritu enseña algo distinto a cada persona"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con los creyentes de Éfeso:",
+       "referencia": "Hechos 19:1-6",
+       "explicacion": "Creer no basta: Dios quiere que seamos llenos del Espíritu (Ef 5:18).",
+       "pergamino": "Pablo halló en Éfeso a unos discípulos y les preguntó: ¿Recibieron el Espíritu Santo cuando creyeron? Respondieron: Ni siquiera hemos oído que haya Espíritu. Fueron bautizados en el nombre de Jesús; Pablo les impuso las manos y vino sobre ellos el Espíritu.",
+       "secuenciaCorrecta": [
+        "Pablo: ¿recibieron el Espíritu?",
+        "No habían oído del Espíritu",
+        "Son bautizados en nombre de Jesús",
+        "Pablo impone las manos y lo reciben"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 3:18).\n¿Qué nos pasa al contemplar la gloria del Señor?",
+       "referencia": "2 Corintios 3:18",
+       "explicacion": "Transformarnos a la imagen de Dios es una obra continua del Espíritu (Tit 3:5).",
+       "pergamino": "Todos nosotros, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor.",
+       "respuestaCorrecta": "Somos transformados a su imagen, poco a poco",
+       "distractores": [
+        "Somos cambiados de golpe, en un solo instante de fe",
+        "Llegamos a ser dioses por nuestro esfuerzo",
+        "Solo cambia nuestra forma de pensar en Él"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Objeción final: «Habría sido mejor que Jesús se quedara en la tierra.»\n¿Qué dijo Jesús?",
+       "referencia": "Juan 16:7",
+       "explicacion": "Como hombre estaba en un lugar; por el Espíritu, Cristo está con todos (Mt 28:20).",
+       "pergamino": "Pero yo les digo la verdad: les conviene que yo me vaya; porque si no me voy, el Consolador no vendrá a ustedes; pero si me voy, se lo enviaré.",
+       "respuestaCorrecta": "Les conviene que me vaya: así vendrá el Consolador",
+       "distractores": [
+        "Me voy porque mi obra en la tierra ya fracasó",
+        "Me voy, y ustedes se quedarán solos un tiempo",
+        "Me voy, pero el Consolador vendrá recién al final de los tiempos"
        ]
       }
      ]

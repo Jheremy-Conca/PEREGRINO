@@ -44,13 +44,13 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista (propuesto; confirmar con la lista de `GAME_DESIGN.md`).
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista y 5 Bezalel (propuestos; confirmar con la lista de `GAME_DESIGN.md`).
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7.
 
 ### Ciudad de Sion (planeada, no implementada)
-Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4).
+Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5).
 
 ## 4. Estado actual del prototipo
 
@@ -58,11 +58,12 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
 - Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript, sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
-- **Contenido**: creencias **1 a 4 completas** (20 retos cada una, 4 jefes cada una). La creencia 5 aparece como "Próximamente". Todo en `contenido/creencias.json`.
+- **Contenido**: creencias **1 a 5 completas** (20 retos cada una, 4 jefes cada una). La creencia 6 aparece como "Próximamente". Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/json_a_prototipo.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
 - **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/json_a_prototipo.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Creencia 3 rehecha con el libro** (7 dic 2026): basada en el capítulo 3 («Dios el Padre»). Notas en `docs/creencia-03-notas.md`. Con esto, las **creencias 1 a 3 ya están rehechas** con el libro y se generan desde el JSON.
 - **Creencia 4 escrita con el libro** (7 dic 2026): primera creencia nueva, basada en el capítulo 4 («Dios el Hijo»). Jefes con base de serpiente (Gn 3:15; Nm 21). Notas en `docs/creencia-04-notas.md`. El prototipo la muestra en el menú; el mapa se ajustó para que la etiqueta del nivel 1 no se encime con el texto.
+- **Creencia 5 escrita con el libro** (7 dic 2026): basada en el capítulo 5 («Dios el Espíritu Santo»). Jefes con base de nube oscura (la idea de una fuerza sin rostro). Notas en `docs/creencia-05-notas.md`. El menú se compactó para que entren seis botones.
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -75,6 +76,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 2 | La Trinidad | El Dios No Conocido, El Dios Limitado, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
 | 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
 | 4 | Dios el Hijo | El Falso Mesías, El Simple Maestro, El Fantasma, La Serpiente Antigua | Juan el Bautista (propuesto) | Trono del Cordero |
+| 5 | Dios el Espíritu Santo | El Espíritu Ausente, La Fuerza Sin Rostro, El Dios Menor, El Fuego Extraño | Bezalel (propuesto) | Candelabro de Oro |
 
 Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.
 
@@ -147,7 +149,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 
 | Orden | Qué | Resultado |
 |---|---|---|
-| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 4 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 5 (Dios el Espíritu Santo, p. 67) con el libro | Creencia 1 de referencia |
+| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 5 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 6 (La creación) con el libro | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
@@ -163,8 +165,8 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `CONTEXTO.md` | Este resumen (fuente de verdad) |
 | `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
 | `prototipo/peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
-| `contenido/creencias.json` | Contenido de las creencias 1 a 4: 80 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
-| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 4) |
+| `contenido/creencias.json` | Contenido de las creencias 1 a 5: 100 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
+| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 5) |
 | `herramientas/json_a_prototipo.py` | Copia una creencia del JSON al prototipo |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |
 

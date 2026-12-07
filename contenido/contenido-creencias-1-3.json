@@ -1,0 +1,902 @@
+{
+ "_nota": "Borrador generado por Claude. Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "creencias": [
+  {
+   "numero": 1,
+   "nombre": "Las Sagradas Escrituras",
+   "aliadoQueDesbloquea": "Esdras",
+   "piezaDeSion": "Muralla de la Palabra",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "¿Qué es y de dónde viene?",
+     "jefe": "EL LIBRO SELLADO",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«La Biblia nació de la imaginación humana.»\nSegún 2 Pedro 1:20-21, ¿de dónde NO vino la profecía?",
+       "referencia": "2 Pedro 1:20-21",
+       "explicacion": "Vino de hombres movidos por el Espíritu Santo.",
+       "pergamino": "Ninguna profecía de la Escritura proviene de interpretación privada ni de voluntad humana. Los hombres santos de Dios hablaron movidos por el Espíritu Santo.",
+       "respuestaCorrecta": "De la voluntad humana",
+       "distractores": [
+        "Del Espíritu Santo",
+        "De hombres movidos por Dios",
+        "De la inspiración divina"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Timoteo 3:16-17).\n¿Cuántos usos distintos tiene la Escritura y cuál es su meta final?",
+       "referencia": "2 Timoteo 3:16-17",
+       "explicacion": "Enseñar, reprender, corregir e instruir: meta, toda buena obra.",
+       "pergamino": "Toda la Escritura es inspirada por Dios y sirve para enseñar, para reprender, para corregir y para instruir en justicia, a fin de que la persona de Dios esté completamente preparada para toda buena obra.",
+       "respuestaCorrecta": "Cuatro usos; que la persona esté completamente preparada para toda buena obra",
+       "distractores": [
+        "Tres usos; que la persona alcance sabiduría humana",
+        "Cuatro usos; que la persona quede libre de toda prueba",
+        "Cinco usos; que la persona esté preparada para toda buena obra"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Arma el camino de la Palabra hasta nosotros:",
+       "referencia": "2 Pedro 1:21",
+       "explicacion": "Dios inspira, los profetas escriben, nosotros estudiamos.",
+       "pergamino": "Los hombres santos de Dios hablaron movidos por el Espíritu Santo. Así, la profecía no nació de la voluntad humana.",
+       "secuenciaCorrecta": [
+        "Dios inspira por el Espíritu",
+        "Hombres santos hablan y escriben",
+        "Se forma el registro escrito",
+        "Lo estudiamos y obedecemos hoy"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Salmo 119:105 llama a la Palabra lámpara a mis pies. ¿Qué enseña esa imagen?",
+       "referencia": "Salmo 119:105",
+       "explicacion": "Una lámpara ilumina el próximo paso del camino.",
+       "pergamino": "Tu palabra es lámpara para mis pasos y luz para mi sendero.",
+       "respuestaCorrecta": "Guía los pasos con la luz necesaria para avanzar",
+       "distractores": [
+        "Alumbra solo en tiempos de crisis",
+        "Reemplaza la oración personal",
+        "Ilumina solo a los líderes de la iglesia"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué afirma la creencia 1 sobre las Escrituras?",
+       "referencia": "Creencia 1",
+       "explicacion": "Son norma de carácter y prueba de toda doctrina.",
+       "respuestaCorrecta": "Son la revelación escrita de Dios, autoridad suprema",
+       "distractores": [
+        "Contienen verdad mezclada con errores humanos",
+        "Son una guía válida entre muchas iguales",
+        "Fueron útiles solo para el pueblo antiguo"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Autoridad y verdad",
+     "jefe": "LA TRADICIÓN HUMANA",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«La verdad es relativa; cada uno tiene la suya.»\nJuan 17:17 dice «Tu palabra es verdad». ¿Qué establece?",
+       "referencia": "Juan 17:17",
+       "explicacion": "Jesús ancla la verdad en la Palabra, no en opiniones.",
+       "pergamino": "Santifícalos en tu verdad: tu palabra es verdad. (Oración de Jesús por sus discípulos.)",
+       "respuestaCorrecta": "La Palabra de Dios es el estándar de la verdad",
+       "distractores": [
+        "La verdad cambia según la época y la cultura",
+        "La verdad es lo que la mayoría acepta",
+        "La verdad solo puede sentirse, no comprobarse"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Proverbios 30:5-6).\n¿Qué le ocurre a quien añade a las palabras de Dios?",
+       "referencia": "Proverbios 30:5-6",
+       "explicacion": "Añadir al texto lo hace pasar por palabra de Dios.",
+       "pergamino": "Toda palabra de Dios es limpia y probada; es escudo para los que se refugian en Él. No añadas a sus palabras, no sea que te reprenda y seas hallado mentiroso.",
+       "respuestaCorrecta": "Es reprendido y hallado mentiroso",
+       "distractores": [
+        "Es corregido en privado y perdonado",
+        "Es llevado a juicio por los sacerdotes",
+        "Es exaltado por su sabiduría añadida"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Una enseñanza contradice el texto. Ordena la respuesta de Isaías 8:20:",
+       "referencia": "Isaías 8:20",
+       "explicacion": "La Escritura es la prueba de toda enseñanza.",
+       "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+       "secuenciaCorrecta": [
+        "Acudir a la ley y al testimonio",
+        "Comparar la enseñanza con ellos",
+        "Notar si no concuerda con ellos",
+        "Concluir que no hay luz en esa enseñanza"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 7:6-9).\n¿Qué se enseña en vano como si fuera doctrina?",
+       "referencia": "Marcos 7:6-9",
+       "explicacion": "Se deja el mandamiento de Dios por la tradición humana.",
+       "pergamino": "Jesús dijo: Este pueblo me honra con los labios, pero su corazón está lejos de mí. En vano me adoran, enseñando como doctrinas mandamientos de hombres. Dejan el mandamiento de Dios para guardar la tradición de los hombres.",
+       "respuestaCorrecta": "Mandamientos de hombres",
+       "distractores": [
+        "Mandamientos de ángeles",
+        "Tradiciones de los profetas",
+        "Leyes del templo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lucas 24:27: Jesús explicó lo que decían de Él todas las Escrituras. ¿Qué revela?",
+       "referencia": "Lucas 24:27",
+       "explicacion": "Moisés, profetas y salmos hablan de Él.",
+       "pergamino": "Comenzando por Moisés y por todos los profetas, Jesús les explicó en todas las Escrituras lo que decían de Él.",
+       "respuestaCorrecta": "El Antiguo Testamento apunta a Cristo y forma unidad con el Nuevo",
+       "distractores": [
+        "El Antiguo Testamento quedó anulado al venir Cristo",
+        "Solo el Nuevo Testamento fue inspirado por Dios",
+        "Jesús corrigió los errores del Antiguo Testamento"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cómo estudiar e interpretar",
+     "jefe": "EL TEXTO SUELTO",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Un amigo defiende una idea con un solo versículo aislado. ¿Qué principio ignora?",
+       "referencia": "Isaías 28:10",
+       "explicacion": "Precepto sobre precepto: cada texto se entiende con los demás.",
+       "pergamino": "Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
+       "respuestaCorrecta": "Comparar Escritura con Escritura y respetar el contexto",
+       "distractores": [
+        "Buscar primero el comentario de un erudito famoso",
+        "Leer solo el Nuevo Testamento para el tema",
+        "Memorizar el versículo en varios idiomas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 17:11).\n¿Cada cuánto examinaban las Escrituras los de Berea y para qué?",
+       "referencia": "Hechos 17:11",
+       "explicacion": "Comprobaban a diario cada enseñanza en el texto.",
+       "pergamino": "Los de Berea recibieron la palabra con toda disposición y examinaban cada día las Escrituras para ver si estas cosas eran así. Por eso muchos de ellos creyeron.",
+       "respuestaCorrecta": "Cada día, para ver si lo enseñado era así",
+       "distractores": [
+        "Cada sábado, para memorizar lo enseñado",
+        "Cada mes, para elegir a un líder",
+        "Cada día, para refutar a Pablo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "2 Pedro 3:15-16: hay cosas difíciles en las cartas de Pablo que algunos tuercen. ¿Qué conclusión es correcta?",
+       "referencia": "2 Pedro 3:15-16",
+       "explicacion": "Torcer la Escritura tiene consecuencias serias.",
+       "pergamino": "En las cartas de Pablo hay cosas difíciles de entender, que los ignorantes e inestables tuercen, como también las demás Escrituras, para su propia perdición.",
+       "respuestaCorrecta": "Hay pasajes difíciles; se estudian con humildad, no se tuercen",
+       "distractores": [
+        "Pablo se contradice y por eso es confuso",
+        "Los pasajes difíciles no deben leerse nunca",
+        "Solo los eruditos pueden entender la Biblia"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena un método de estudio profundo:",
+       "referencia": "Salmo 119:18",
+       "explicacion": "Oración, contexto, comparación y aplicación.",
+       "pergamino": "Abre mis ojos, para que contemple las maravillas de tu ley.",
+       "secuenciaCorrecta": [
+        "Orar pidiendo entendimiento",
+        "Leer el contexto completo",
+        "Comparar con otros pasajes del tema",
+        "Aplicar lo aprendido a la vida"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Dos pasajes parecen chocar. ¿Qué hace un estudiante cuidadoso?",
+       "referencia": "Isaías 28:10",
+       "explicacion": "La Escritura se explica a sí misma.",
+       "pergamino": "Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
+       "respuestaCorrecta": "Revisa contexto y otros pasajes hasta armonizarlos",
+       "distractores": [
+        "Se queda con el que le conviene más",
+        "Descarta ambos por ser dudosos",
+        "Concluye que la Biblia se contradice"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Defender y aplicar",
+     "jefe": "LA GRAN DUDA",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Tesalonicenses 2:13).\nLa palabra de Dios «actúa». ¿En quiénes?",
+       "referencia": "1 Tesalonicenses 2:13",
+       "explicacion": "Es palabra de Dios, no de hombres, y actúa en los que creen.",
+       "pergamino": "Cuando recibieron la palabra de Dios que oyeron de nosotros, la aceptaron no como palabra de hombres, sino como lo que realmente es: palabra de Dios, la cual actúa en ustedes los que creen.",
+       "respuestaCorrecta": "En los que creen",
+       "distractores": [
+        "En los apóstoles que la predican",
+        "En todos, crean o no",
+        "En los que la estudian a escondidas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Me basta mi conciencia; no necesito la Biblia.» ¿Qué falla tiene ese razonamiento?",
+       "referencia": "Isaías 8:20",
+       "explicacion": "La conciencia se prueba con la Escritura, no al revés.",
+       "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+       "respuestaCorrecta": "Pone el sentimiento sobre la prueba de la Escritura",
+       "distractores": [
+        "Olvida que la Biblia debe leerse en latín",
+        "Supone que Dios nunca habla a las personas",
+        "Ignora que la iglesia decide por cada creyente"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Arma el argumento de la autoridad de la Biblia:",
+       "referencia": "2 Timoteo 3:16; Juan 17:17",
+       "explicacion": "Inspirada, verdadera y, por tanto, norma.",
+       "pergamino": "Toda la Escritura es inspirada por Dios. Tu palabra es verdad.",
+       "secuenciaCorrecta": [
+        "La Biblia es inspirada por Dios",
+        "Dios es verdad y no miente",
+        "Por tanto su Palabra es verdad",
+        "Por tanto prueba toda doctrina"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 4:1-11).\n¿Cuántas veces fue tentado Jesús y con qué respondió?",
+       "referencia": "Mateo 4:1-11",
+       "explicacion": "Cada vez respondió «Escrito está».",
+       "pergamino": "Tras ayunar cuarenta días, Jesús fue tentado tres veces. En cada ocasión respondió con la Escritura: «Escrito está». Después el diablo lo dejó.",
+       "respuestaCorrecta": "Tres veces; con la Escritura",
+       "distractores": [
+        "Dos veces; con oración y ayuno",
+        "Tres veces; con un milagro",
+        "Cuatro veces; con silencio"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Objeción final: «Eso es solo tu interpretación.» ¿Cuál es la mejor respuesta?",
+       "referencia": "Isaías 8:20",
+       "explicacion": "La prueba final es la Escritura, no la persona.",
+       "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+       "respuestaCorrecta": "Comparar textos y someter toda interpretación, incluida la mía, a la Escritura",
+       "distractores": [
+        "Decir que nadie puede interpretar la Biblia",
+        "Apelar a la opinión de la mayoría",
+        "Citar a un líder famoso como última palabra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "La Trinidad",
+   "aliadoQueDesbloquea": "Juan",
+   "piezaDeSion": "Puerta de los Tres",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Un solo Dios, tres Personas",
+     "jefe": "EL SOLITARIO",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 6:4).\n¿Qué se declara sobre el Señor?",
+       "referencia": "Deuteronomio 6:4",
+       "explicacion": "Hay un solo Dios.",
+       "pergamino": "Oye, Israel: el Señor nuestro Dios, el Señor uno es.",
+       "respuestaCorrecta": "Que el Señor es uno",
+       "distractores": [
+        "Que hay varios dioses con distintas funciones",
+        "Que Dios cambia de nombre según la época",
+        "Que solo un pueblo puede conocerlo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 28:19).\nEl bautismo es «en el nombre» de... ¿cuántas Personas aparecen?",
+       "referencia": "Mateo 28:19",
+       "explicacion": "Un solo nombre, tres Personas.",
+       "pergamino": "Vayan y hagan discípulos a todas las naciones, bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo.",
+       "respuestaCorrecta": "Tres: Padre, Hijo y Espíritu Santo",
+       "distractores": [
+        "Una: solo el Padre",
+        "Dos: el Padre y el Hijo",
+        "Cuatro: las tres y los ángeles"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Mateo 3:16-17: ordena lo que ocurre en el bautismo de Jesús:",
+       "referencia": "Mateo 3:16-17",
+       "explicacion": "Las tres Personas aparecen en la misma escena.",
+       "pergamino": "Al ser bautizado, Jesús salió del agua; los cielos se abrieron, el Espíritu de Dios descendió como paloma sobre Él, y una voz del cielo dijo: Este es mi Hijo amado, en quien tengo complacencia.",
+       "secuenciaCorrecta": [
+        "Jesús sale del agua",
+        "Se abren los cielos",
+        "El Espíritu desciende como paloma",
+        "El Padre habla desde el cielo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 13:14).\n¿Qué se asocia a cada Persona?",
+       "referencia": "2 Corintios 13:14",
+       "explicacion": "Cada Persona se nombra con su don.",
+       "pergamino": "La gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo sean con todos ustedes.",
+       "respuestaCorrecta": "Gracia al Señor Jesucristo, amor a Dios (el Padre) y comunión al Espíritu Santo",
+       "distractores": [
+        "Amor al Espíritu, gracia a Dios y comunión al Hijo",
+        "Gracia al Padre, amor al Hijo y comunión a los ángeles",
+        "Las tres cosas solo al Padre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué afirma la creencia 2 sobre Dios?",
+       "referencia": "Creencia 2",
+       "explicacion": "Es unidad de tres Personas, no tres dioses ni una sola.",
+       "respuestaCorrecta": "Un solo Dios: Padre, Hijo y Espíritu Santo, unidad de tres Personas coeternas",
+       "distractores": [
+        "Un Dios que se manifiesta en tres formas sucesivas",
+        "Tres dioses distintos que cooperan",
+        "Un Dios con dos Personas y una fuerza impersonal"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cada Persona es Dios",
+     "jefe": "LOS TRES DIOSES",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 1:1-2,14).\n¿Qué se dice del Verbo en relación con Dios?",
+       "referencia": "Juan 1:1-14",
+       "explicacion": "Distinto en persona, igual en divinidad.",
+       "pergamino": "En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios. Él estaba en el principio con Dios. Y el Verbo se hizo carne y habitó entre nosotros.",
+       "respuestaCorrecta": "Estaba con Dios y era Dios",
+       "distractores": [
+        "Fue creado antes de todo lo demás",
+        "Era solo un mensajero de Dios",
+        "Se convirtió en Dios al hacerse carne"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 5:3-4).\n¿A quién mintió Ananías, según Pedro?",
+       "referencia": "Hechos 5:3-4",
+       "explicacion": "Mentir al Espíritu es mentir a Dios.",
+       "pergamino": "Pedro dijo: Ananías, ¿por qué llenó Satanás tu corazón para que mintieras al Espíritu Santo? No has mentido a los hombres, sino a Dios.",
+       "respuestaCorrecta": "Al Espíritu Santo, a quien Pedro identifica con Dios",
+       "distractores": [
+        "A una fuerza impersonal de la iglesia",
+        "Solo a los apóstoles",
+        "A Satanás"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la promesa de Juan 14:16-17:",
+       "referencia": "Juan 14:16-17",
+       "explicacion": "Las tres Personas actúan juntas.",
+       "pergamino": "Yo rogaré al Padre, y les dará otro Consolador, para que esté con ustedes para siempre: el Espíritu de verdad.",
+       "secuenciaCorrecta": [
+        "Jesús ruega al Padre",
+        "El Padre da otro Consolador",
+        "Es el Espíritu de verdad",
+        "Permanece con ustedes para siempre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Efesios 4:4-6).\n¿Cuántos «Señor» y cuántos «Dios y Padre» hay?",
+       "referencia": "Efesios 4:4-6",
+       "explicacion": "Todo es «uno»: la fe, el bautismo, el Señor y Dios.",
+       "pergamino": "Hay un solo cuerpo y un solo Espíritu, así como fueron llamados a una misma esperanza; un solo Señor, una sola fe, un solo bautismo; un solo Dios y Padre de todos, que es sobre todos, por todos y en todos.",
+       "respuestaCorrecta": "Un solo Señor y un solo Dios y Padre",
+       "distractores": [
+        "Un Señor y tres Dios y Padre",
+        "Dos Señores y un solo Dios",
+        "Un Espíritu y tres bautismos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Pedro 1:2).\n¿Qué papel tiene cada Persona en la salvación?",
+       "referencia": "1 Pedro 1:2",
+       "explicacion": "Obran juntas en la salvación.",
+       "pergamino": "Elegidos según la previsión de Dios Padre, por la obra santificadora del Espíritu, para obedecer y ser rociados con la sangre de Jesucristo.",
+       "respuestaCorrecta": "El Padre elige, el Espíritu santifica y la sangre de Jesucristo purifica",
+       "distractores": [
+        "Solo el Padre actúa; las otras dos observan",
+        "El Hijo elige, el Padre santifica y el Espíritu paga",
+        "Cada Persona salva por separado y en contradicción"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Unidad sin confusión",
+     "jefe": "EL ROSTRO CAMBIANTE",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:26).\nDios dice «Hagamos» y «nuestra». ¿Qué sugiere?",
+       "referencia": "Génesis 1:26",
+       "explicacion": "Un Dios, con pluralidad (ver también Gén. 1:1-2).",
+       "pergamino": "Dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza.",
+       "respuestaCorrecta": "Pluralidad dentro de la unidad de Dios desde la creación",
+       "distractores": [
+        "Que varios dioses crearon al ser humano",
+        "Que Dios habla con ángeles que crean con Él",
+        "Que es solo un modo poético sin significado"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 10:30).\nJesús dice «uno somos». ¿Qué dos verdades combina?",
+       "referencia": "Juan 10:30",
+       "explicacion": "Distintos en persona, uno en esencia.",
+       "pergamino": "Yo y el Padre uno somos.",
+       "respuestaCorrecta": "Distinción (somos: dos Personas) y unidad (uno: un mismo ser)",
+       "distractores": [
+        "Igualdad de rango, pero con distinto poder",
+        "Una sola Persona que habla de sí misma",
+        "Una cooperación temporal entre dos seres"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:4-6).\n¿Cómo se nombra a las tres Personas junto a «diversidad»?",
+       "referencia": "1 Corintios 12:4-6",
+       "explicacion": "Diversidad de obras, unidad de Dios.",
+       "pergamino": "Hay diversidad de dones, pero el Espíritu es el mismo; diversidad de ministerios, pero el Señor es el mismo; diversidad de operaciones, pero Dios, que hace todas las cosas en todos, es el mismo.",
+       "respuestaCorrecta": "Espíritu (dones), Señor (ministerios) y Dios (operaciones), cada uno «el mismo»",
+       "distractores": [
+        "Tres seres distintos que compiten por servir",
+        "El Espíritu (operaciones), el Señor (dones) y el Hijo (ministerios)",
+        "Solo el Padre repartiendo tres tareas"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Isaías 55:8-9: ordena el argumento sobre por qué Dios supera nuestra mente:",
+       "referencia": "Isaías 55:8-9",
+       "explicacion": "Dios es más grande que nuestra comprensión.",
+       "pergamino": "Mis pensamientos no son sus pensamientos, ni sus caminos son mis caminos, dice el Señor. Como los cielos son más altos que la tierra, así mis caminos son más altos que sus caminos.",
+       "secuenciaCorrecta": [
+        "Los pensamientos de Dios no son los nuestros",
+        "Sus caminos no son nuestros caminos",
+        "Los cielos están más altos que la tierra",
+        "Así sus caminos superan los nuestros"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 11:33).\nAnte lo que supera nuestra mente, ¿qué actitud enseña?",
+       "referencia": "Romanos 11:33",
+       "explicacion": "Insondable no es lo mismo que irreal.",
+       "pergamino": "¡Oh profundidad de las riquezas, de la sabiduría y de la ciencia de Dios! ¡Cuán insondables son sus juicios e inescrutables sus caminos!",
+       "respuestaCorrecta": "Adorar con humildad, sin reducir a Dios a lo que entendemos",
+       "distractores": [
+        "Aceptar solo lo que podamos explicar por completo",
+        "Dejar de estudiar lo que Dios reveló",
+        "Simplificarlo con una fórmula humana"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Defender y adorar",
+     "jefe": "LA GRAN CONFUSIÓN",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pergamino prueba que el Espíritu Santo es Dios?",
+       "referencia": "Hechos 5:3-4",
+       "explicacion": "Mentir al Espíritu es mentir a Dios.",
+       "pergamino": "A (Dt 6:4): el Señor uno es. B (Hch 5:3-4): mentir al Espíritu Santo es mentir a Dios. C (Is 55:8-9): sus pensamientos son más altos. D (Ef 4:4-6): un solo Señor, un Dios y Padre.",
+       "respuestaCorrecta": "Pergamino B (Hechos 5:3-4)",
+       "distractores": [
+        "Pergamino A (Deuteronomio 6:4)",
+        "Pergamino C (Isaías 55:8-9)",
+        "Pergamino D (Efesios 4:4-6)"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios es una sola Persona con tres máscaras, según el momento.» Lee Mateo 3:16-17. ¿Qué detalle lo refuta?",
+       "referencia": "Mateo 3:16-17",
+       "explicacion": "Aparecen juntas y distintas.",
+       "pergamino": "Al ser bautizado, Jesús salió del agua; los cielos se abrieron, el Espíritu de Dios descendió como paloma sobre Él, y una voz del cielo dijo: Este es mi Hijo amado.",
+       "respuestaCorrecta": "Las tres Personas aparecen al mismo tiempo en la misma escena",
+       "distractores": [
+        "Jesús estaba solo en el agua cuando habló la voz",
+        "El Espíritu apareció después de que el Padre dejó de hablar",
+        "El Padre habló en una escena y el Hijo en otra"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Arma el argumento: un solo Dios, tres Personas:",
+       "referencia": "Dt 6:4; Jn 1:1; Mt 3:16",
+       "explicacion": "Un Dios, tres Personas.",
+       "pergamino": "Un solo Dios (Dt 6:4). Al Padre, al Verbo y al Espíritu se les llama Dios (Jn 1:1; Hch 5:3-4). Aparecen juntos y distintos en el bautismo (Mt 3:16-17).",
+       "secuenciaCorrecta": [
+        "Hay un solo Dios (Dt 6:4)",
+        "Padre, Hijo y Espíritu son llamados Dios",
+        "Actúan juntos y distintos (Mt 3:16-17)",
+        "Por tanto: un Dios en tres Personas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 4:11).\n¿Por qué es digno de recibir gloria, honra y poder?",
+       "referencia": "Apocalipsis 4:11",
+       "explicacion": "La adoración responde a quién es Dios.",
+       "pergamino": "Digno eres, Señor, de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas.",
+       "respuestaCorrecta": "Porque creó todas las cosas, y por su voluntad existen",
+       "distractores": [
+        "Porque nos explica todo lo que necesitamos comprender",
+        "Porque nos dio una doctrina clara",
+        "Porque nos libra de todo sufrimiento"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Si no puedo explicarlo del todo, no puede ser verdad.» ¿Cuál es la mejor respuesta? (Isaías 55:8-9)",
+       "referencia": "Isaías 55:8-9",
+       "explicacion": "Lo revelado se acepta; lo infinito se adora.",
+       "pergamino": "Mis pensamientos no son sus pensamientos, ni sus caminos son mis caminos, dice el Señor. Como los cielos son más altos que la tierra, así mis caminos son más altos que sus caminos.",
+       "respuestaCorrecta": "Dios se revela, pero es infinito: acepto lo revelado y adoro lo que no abarco",
+       "distractores": [
+        "Admito que no hay evidencia y lo creo por tradición",
+        "Mejor evitar el tema, porque divide",
+        "Lo simplifico: Dios es una persona con tres nombres"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "El Padre",
+   "aliadoQueDesbloquea": "Abraham",
+   "piezaDeSion": "Fuente del Padre",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Creador, Sustentador y Soberano",
+     "jefe": "EL DIOS LEJANO",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:1).\n¿Qué se afirma sobre el origen de todo?",
+       "referencia": "Génesis 1:1",
+       "explicacion": "Todo comienza en Dios como Creador.",
+       "pergamino": "En el principio creó Dios los cielos y la tierra.",
+       "respuestaCorrecta": "Dios es el Creador de los cielos y la tierra",
+       "distractores": [
+        "El universo existió siempre sin causa",
+        "Dios solo organizó materia que ya existía por azar",
+        "Varios dioses se repartieron la creación"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 104:27-28).\n¿Qué papel de Dios muestra?",
+       "referencia": "Salmo 104:27-28",
+       "explicacion": "El Padre sostiene lo que creó.",
+       "pergamino": "Todos esperan en ti, para que les des su comida a su tiempo. Les das, y ellos recogen; abres tu mano, y se sacian de bien.",
+       "respuestaCorrecta": "Sustentador: provee a cada criatura a su tiempo",
+       "distractores": [
+        "Creador que se retira y deja todo funcionando solo",
+        "Juez que reparte según el mérito",
+        "Maestro que solo enseña a los humanos"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Éxodo 34:6-7: ordena cómo Dios se describe a sí mismo:",
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "Misericordia y justicia van juntas.",
+       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
+       "secuenciaCorrecta": [
+        "Misericordioso y clemente",
+        "Lento para la ira",
+        "Grande en misericordia y verdad",
+        "Perdona, pero no declara inocente al culpable"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 4:8).\n¿Qué se dice de quien no ama?",
+       "referencia": "1 Juan 4:8",
+       "explicacion": "Dios es amor.",
+       "pergamino": "El que no ama, no ha conocido a Dios, porque Dios es amor.",
+       "respuestaCorrecta": "No ha conocido a Dios",
+       "distractores": [
+        "Es juzgado de inmediato",
+        "Ya fue perdonado de antemano",
+        "Aún no conoce las leyes de Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué afirma la creencia 3 sobre Dios el Padre?",
+       "referencia": "Creencia 3",
+       "explicacion": "Su carácter une justicia y amor.",
+       "respuestaCorrecta": "Es Creador, Sustentador y Soberano; justo y santo, misericordioso, lento para airarse y abundante en amor",
+       "distractores": [
+        "Es un juez distante que interviene solo al final",
+        "Es solo amor y no tiene justicia",
+        "Es un poder impersonal que ordena el universo"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Justo y misericordioso",
+     "jefe": "EL JUEZ SIN PIEDAD",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 103:8-10).\n¿Cómo trata el Señor nuestros pecados?",
+       "referencia": "Salmo 103:8-10",
+       "explicacion": "Su misericordia supera lo que merecemos.",
+       "pergamino": "Misericordioso y clemente es el Señor, lento para la ira y grande en misericordia. No contenderá para siempre, ni para siempre guardará el enojo. No nos ha tratado según nuestros pecados, ni nos ha pagado conforme a nuestras iniquidades.",
+       "respuestaCorrecta": "No nos trata según nuestros pecados ni nos paga conforme a nuestras iniquidades",
+       "distractores": [
+        "Nos paga exactamente conforme a lo que hicimos",
+        "Los ignora porque no le importan",
+        "Los esconde sin que haya justicia"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 32:4).\n¿Qué se dice de los caminos de Dios?",
+       "referencia": "Deuteronomio 32:4",
+       "explicacion": "Su justicia es perfecta.",
+       "pergamino": "Él es la Roca, cuya obra es perfecta, porque todos sus caminos son justos; Dios de verdad, sin ninguna iniquidad en Él; es justo y recto.",
+       "respuestaCorrecta": "Todos son justos; en Él no hay iniquidad",
+       "distractores": [
+        "Son justos solo cuando los entendemos",
+        "Son misteriosos y a veces injustos",
+        "Son justos para unos y duros para otros"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Isaías 55:7: ordena el camino del perdón:",
+       "referencia": "Isaías 55:7",
+       "explicacion": "Dios perdona a quien se vuelve a Él.",
+       "pergamino": "Deje el impío su camino, y el hombre inicuo sus pensamientos, y vuélvase al Señor, el cual tendrá de él misericordia, y al Dios nuestro, el cual será amplio en perdonar.",
+       "secuenciaCorrecta": [
+        "El impío deja su camino",
+        "Se vuelve al Señor",
+        "El Señor tiene misericordia de él",
+        "Dios es amplio en perdonar"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lamentaciones 3:22-23).\n¿Cuándo se renuevan las misericordias del Señor?",
+       "referencia": "Lamentaciones 3:22-23",
+       "explicacion": "Su fidelidad es grande y nueva cada día.",
+       "pergamino": "Por la misericordia del Señor no hemos sido consumidos, porque nunca decaen sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.",
+       "respuestaCorrecta": "Cada mañana",
+       "distractores": [
+        "Cada año, en la fiesta del perdón",
+        "Solo después de un sacrificio",
+        "Cuando alcanzamos cierta santidad"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 1:17).\n¿Qué dice sobre el carácter del Padre?",
+       "referencia": "Santiago 1:17",
+       "explicacion": "El Padre es constante.",
+       "pergamino": "Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en quien no hay mudanza ni sombra de variación.",
+       "respuestaCorrecta": "Es fuente de todo don bueno y no cambia",
+       "distractores": [
+        "Da dones solo a quienes los merecen más",
+        "Cambia según cómo nos portemos",
+        "Da lo bueno y lo malo con el mismo propósito"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El Padre revelado en Cristo",
+     "jefe": "LA IMAGEN DEFORMADA",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 3:16).\n¿Qué hizo el Padre por amor y con qué fin?",
+       "referencia": "Juan 3:16",
+       "explicacion": "El don del Padre es su Hijo.",
+       "pergamino": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda, mas tenga vida eterna.",
+       "respuestaCorrecta": "Dio a su Hijo, para que el que cree no se pierda sino tenga vida eterna",
+       "distractores": [
+        "Envió a un ángel para que nos juzgara",
+        "Dio una ley nueva para salvarnos con obras",
+        "Dio a su Hijo para que todos se salven sin importar su respuesta"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:9).\n¿Qué enseña Jesús sobre conocer al Padre?",
+       "referencia": "Juan 14:9",
+       "explicacion": "Jesús muestra cómo es el Padre.",
+       "pergamino": "Jesús le dijo: ¿Tanto tiempo hace que estoy con ustedes, y no me has conocido, Felipe? El que me ha visto, ha visto al Padre.",
+       "respuestaCorrecta": "Quien ve a Jesús ve al Padre: Cristo revela su carácter",
+       "distractores": [
+        "El Padre es distinto de lo que Jesús muestra",
+        "Solo se conoce al Padre después de morir",
+        "El Padre se conoce únicamente por la ley"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 5:8).\n¿Cuándo mostró Dios su amor?",
+       "referencia": "Romanos 5:8",
+       "explicacion": "Su amor no espera a que lo merezcamos.",
+       "pergamino": "Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.",
+       "respuestaCorrecta": "Cuando aún éramos pecadores",
+       "distractores": [
+        "Cuando llegamos a ser justos",
+        "Cuando cumplimos la ley",
+        "Cuando nos arrepentimos de todo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Salmo 103:11-12: ordena la medida de su misericordia:",
+       "referencia": "Salmo 103:11-12",
+       "explicacion": "Su perdón no tiene medida humana.",
+       "pergamino": "Como la altura de los cielos sobre la tierra, así de grande es su misericordia para los que le temen. Cuanto está lejos el oriente del occidente, así alejó de nosotros nuestras rebeliones.",
+       "secuenciaCorrecta": [
+        "Los cielos son más altos que la tierra",
+        "Así es de grande su misericordia",
+        "El oriente está lejos del occidente",
+        "Así alejó de nosotros nuestras rebeliones"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:26).\n¿Qué argumento usa Jesús sobre el cuidado del Padre?",
+       "referencia": "Mateo 6:26",
+       "explicacion": "Del cuidado pequeño se deduce el grande.",
+       "pergamino": "Miren las aves del cielo: no siembran, ni siegan, ni recogen en graneros, y su Padre celestial las alimenta. ¿No valen ustedes mucho más que ellas?",
+       "respuestaCorrecta": "Si el Padre alimenta a las aves, cuánto más cuidará a sus hijos",
+       "distractores": [
+        "Las aves trabajan más y por eso reciben alimento",
+        "El Padre cuida solo a quienes no se preocupan",
+        "Debemos dejar de trabajar y esperar que Dios provea"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Defender su carácter",
+     "jefe": "EL ACUSADOR",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios es solo un juez que espera castigar.» Lee Éxodo 34:6-7. ¿Qué parte lo refuta?",
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "Se define primero por misericordia, sin negar la justicia.",
+       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
+       "respuestaCorrecta": "Que se presenta como misericordioso, clemente y lento para la ira",
+       "distractores": [
+        "Que no tendrá por inocente al culpable",
+        "Que su nombre se repite dos veces",
+        "Que habla desde la nube con Moisés"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Si Dios es bueno, no debería haber dolor.» Lee Romanos 8:31-32. ¿Qué prueba da Pablo del amor del Padre?",
+       "referencia": "Romanos 8:31-32",
+       "explicacion": "La cruz es la prueba de su amor.",
+       "pergamino": "Si Dios es por nosotros, ¿quién contra nosotros? El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con Él todas las cosas?",
+       "respuestaCorrecta": "Entregó a su propio Hijo por nosotros",
+       "distractores": [
+        "Evita que los creyentes sufran",
+        "Nos da todo lo que pedimos",
+        "Explica cada sufrimiento con detalle"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Arma el argumento sobre el carácter del Padre:",
+       "referencia": "Gn 1:1; Éx 34:6; Jn 14:9",
+       "explicacion": "Creador, justo, misericordioso y revelado en Cristo.",
+       "pergamino": "El Padre crea y sustenta (Gn 1:1; Sal 104). Es justo y misericordioso (Éx 34:6-7). Jesús lo revela (Jn 14:9). Su amor se prueba en la cruz (Ro 5:8).",
+       "secuenciaCorrecta": [
+        "Dios es Creador y Sustentador",
+        "Es justo y misericordioso a la vez",
+        "Se reveló plenamente en Jesús",
+        "Por tanto podemos confiar en Él"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 3:1).\n¿Qué nos ha dado el Padre y cómo somos llamados?",
+       "referencia": "1 Juan 3:1",
+       "explicacion": "Su amor nos da identidad.",
+       "pergamino": "Miren cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios.",
+       "respuestaCorrecta": "Amor; somos llamados hijos de Dios",
+       "distractores": [
+        "Poder; somos llamados siervos de Dios",
+        "Ley; somos llamados discípulos de Dios",
+        "Gloria; somos llamados amigos de los ángeles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios es amor, así que no tiene justicia ni juicio.» ¿Cuál es la mejor respuesta? (Éxodo 34:6-7)",
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "Amor y justicia no se oponen en Dios.",
+       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
+       "respuestaCorrecta": "Su carácter une misericordia y justicia: perdona, pero no declara inocente al culpable",
+       "distractores": [
+        "Es cierto: el amor elimina toda justicia",
+        "La justicia es solo una idea humana",
+        "Su justicia es solo para los que no creen"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

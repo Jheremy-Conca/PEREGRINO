@@ -1,0 +1,167 @@
+# CONTEXTO DEL PROYECTO: El Peregrino (28 creencias)
+
+Actualizado: 7 de diciembre de 2026. Este archivo resume todo lo decidido y construido para poder continuar en cualquier conversación o con Claude Code. Donde difiera de `GAME_DESIGN.md`, **manda este archivo** (ver sección 9).
+
+## 1. Qué es
+
+Juego de aventura retro (pixel art, estilo Zelda/RPG) para aprender a fondo las 28 creencias fundamentales adventistas, con esfuerzo real y no con trivia. Web y móvil (PWA). Cada creencia es como un "libro" del que se exprime todo el contenido. A futuro se agregarán otros libros como "Mundos" (El conflicto de los siglos, El deseado de todas las gentes).
+
+Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express, Supabase (Postgres). **No usa TypeScript ni Angular.** Trabaja en español; prefiere comunicación directa y eficiente. Cuando delega una decisión de diseño ("tú eres el jefe"), Claude decide y lo justifica.
+
+## 2. Principios de diseño (lo que el autor pidió)
+
+1. **Esfuerzo, no adivinar.** Si una pregunta se resuelve razonando y descartando, está mal. Debe depender de un detalle del pasaje.
+2. **Profundidad progresiva** dentro de cada creencia: básico, intermedio, profundo y maestro.
+3. **Dificultad creciente** también entre creencias y regiones.
+4. **Didáctico, interactivo y que alimente espiritualmente.**
+5. **Innovador**: efectos, jefes que evolucionan, personajes bíblicos, mapa.
+6. **Sin monedas por responder** (premiaban adivinar). Se premia investigar.
+7. Letra: **pixel (Press Start 2P)**. Se probó una letra serif y el autor prefirió la pixel.
+
+## 3. Estructura del juego (vigente)
+
+**Mundo → Creencia (libro) → 4 niveles (nodos del mapa) → 5 retos por nivel + jefe del nivel.**
+
+| Nivel | Enfoque |
+|---|---|
+| 1 Básico | Qué dice y quién es |
+| 2 Intermedio | Carácter, autoridad, verdad |
+| 3 Profundo | Interpretación, relación entre textos y personas |
+| 4 Maestro | Defender, razonar y aplicar frente a objeciones |
+
+- **Mapa por creencia**: 4 nodos en un camino. El personaje camina hasta el nodo que se toca. Se desbloquean en orden (completar el nivel N abre el N+1). Cada nodo muestra el icono de su jefe.
+- **Estrellas 1 a 5 por nivel**: 5 − errores − 1 si usó pista (mínimo 1). Se guardan y se suman en el mapa (máx. 20 por creencia).
+- **Jefe**: cada creencia tiene su propio jefe temático, con **4 formas** (una por nivel), cada una más compleja. Al superar el nivel, la forma se rompe en pedazos.
+- **Retos**: opción entre 4 respuestas plausibles, u ordenar 4 pasos de un argumento. **Sin verdadero/falso.** Cada reto trae referencia y explicación, que se muestran al responder.
+- **Pergamino**: botón "Leer pergamino" con el pasaje del nodo. Las preguntas dependen de detalles del texto. Leer antes de responder da +2 de **Luz**.
+- **Error**: repite el nodo (opciones reordenadas) y cuesta 1 vida. 5 vidas por nivel.
+- **Luz** (reemplaza las monedas): +2 por leer el pergamino antes de responder, +10 al completar un nivel. Se gasta en pistas (10, 15, 20 y 30 según el nivel). Empieza con 20.
+- **Pista gratis** tras 2 errores seguidos en el mismo nodo (dificultad adaptativa).
+- **Modo estudio**: sin pérdida de vidas, para repasar con calma.
+- **Racha**: 3 aciertos seguidos dan golpe crítico (efecto visual; ya no da recompensa).
+- **Habilidades de personaje** (una vez por nivel): Moisés = pista gratis; David = el próximo acierto es crítico; Pedro = escudo contra el próximo error.
+- Habilidades y pista no se usan mientras se muestra la respuesta (bloqueo del turno).
+
+### Personajes
+- **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham.
+- Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
+- **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
+- Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7.
+
+### Ciudad de Sion (planeada, no implementada)
+Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3).
+
+## 4. Estado actual del prototipo
+
+- **Prototipo jugable**: https://claude.ai/artifact/Vfp1GakuPDx14U1UCt1o8m (archivo `peregrino-prototipo.html`, una sola página).
+- **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
+- Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript, sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código.
+- **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
+- **Contenido**: creencias **1, 2 y 3 completas** (20 retos cada una, 4 jefes cada una). La creencia 4 aparece como "Próximamente". Todo en `contenido-creencias-1-3.json`.
+- **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
+- **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
+- **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
+
+### Jefes y contenido hechos
+
+| # | Creencia | Jefes (nivel 1 a 4) | Aliado | Pieza de Sion |
+|---|---|---|---|---|
+| 1 | Las Sagradas Escrituras | El Libro Sellado, La Tradición Humana, El Texto Suelto, La Gran Duda | Esdras | Muralla de la Palabra |
+| 2 | La Trinidad | El Solitario, Los Tres Dioses, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
+| 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
+
+Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.
+
+## 5. Formato de cada reto (para escribir contenido nuevo)
+
+```json
+{
+  "tipo": "opcion",
+  "enunciado": "Lee el pergamino (Pasaje).\n¿Pregunta que dependa de un detalle del texto?",
+  "referencia": "Libro 0:0-0",
+  "explicacion": "Una línea que enseña el porqué.",
+  "pergamino": "Paráfrasis (o texto bíblico real con licencia) del pasaje.",
+  "respuestaCorrecta": "...",
+  "distractores": ["...", "...", "..."]
+}
+```
+Tipo `ordenar` usa `secuenciaCorrecta` (4 pasos) en lugar de respuesta y distractores.
+
+**Reglas para redactar:**
+- Todas las opciones deben sonar correctas en general; solo una es lo que dice *ese* pasaje.
+- La respuesta correcta **no debe ser sistemáticamente la más larga ni la más matizada.**
+- Que dependa de un detalle (cuántos, quién, en qué orden, qué ocurre después, a quién).
+- Los retos abstractos ("¿qué principio...?") se reservan para el nivel 4.
+- Explicación de una línea y referencia siempre presentes.
+- Nunca citar largos fragmentos de libros con derechos de autor: redactar en palabras propias.
+
+## 6. Mejoras acordadas, aún sin construir
+
+1. **Diario del peregrino**: entradas por creencia, personaje y jefe; guarda textos para profundizar.
+2. **Repaso espaciado** (cajas de 1, 3, 7, 14 y 30 días) y piezas de Sion débiles.
+3. **Nodos de pausa espiritual**: pasaje, pregunta de reflexión personal (se guarda, no se califica) y oración breve opcional.
+4. **Devocional diario corto** fuera de la travesía.
+5. **Tipos de reto nuevos**: completar el texto, ubicar el pasaje, unir pasajes, detectar el error del enemigo, responder una objeción con dos textos.
+6. **Ficha de personajes y galería de aliados.**
+7. **Unificar los 9 pasos de `GAME_DESIGN.md` con los 4 niveles** (decisión recomendada, no confirmada): cada nivel incorpora una de esas mecánicas.
+8. **Animación real** con hojas de sprites (reposo, caminar, atacar, golpe, celebrar) y sprites definitivos; hoy son bocetos hechos en código.
+9. **Música y efectos** con licencia clara, registrados en `CREDITS.md`.
+10. **Texto bíblico real** con una versión de licencia clara (por ejemplo una de dominio público) y buscador dentro del juego.
+11. **Cuenta y nube** (Supabase) y **modo dúo** (2 jugadores, sala con código): después de que el juego base funcione.
+12. **Escalado de dificultad por región**: R1 y R2 con 5 retos por nivel; R3 y R4 con 6; R5 y R6 con 7; pistas más caras y menos vidas en regiones avanzadas; límite de tiempo en las últimas.
+
+## 7. Cómo seguir: contenido a partir de los libros
+
+El autor tiene libros (PDF o físicos) de las creencias adventistas. El método acordado:
+1. Subir **una creencia por vez** (PDF o fotos de las páginas).
+2. Claude analiza el libro y extrae conceptos, pasajes, argumentos y objeciones comunes.
+3. Rehace los 20 retos de esa creencia con más profundidad: más básicos al inicio y más complejos al final, con pergaminos más fieles.
+4. Propone jefes y aliados relacionados con lo que enseña el libro.
+5. **Límite**: los libros tienen derechos de autor. Se usan para analizar y redactar preguntas originales; no se reproducen párrafos.
+
+## 8. Pendientes y riesgos
+
+- **Revisión doctrinal obligatoria** (pastor o maestro) antes de publicar. Más sensibles: creencias 7, 13, 18, 24, 26 y 27; el reto de Génesis 1:26 en la creencia 2; cómo se presentan Satanás, Lucifer y los dioses paganos.
+- **El contenido es el cuello de botella**: 28 creencias × 20 retos = 560 retos y 112 jefes. Se necesita plantilla fija y revisores desde el inicio.
+- **Probar con personas reales** tras terminar las primeras creencias y ajustar la dificultad.
+- Los pergaminos del prototipo son **paráfrasis de prueba**, no texto bíblico.
+- Falta decidir fuente de arte (packs, ilustrador) y de audio.
+- El prototipo no está probado en celular real.
+
+## 9. Relación con `GAME_DESIGN.md`
+
+`GAME_DESIGN.md` (documento largo, 12 secciones) sigue siendo la base técnica: modelo de datos, las 28 creencias con textos y aliados, jefes por región, modo dúo, roadmap. **Está desactualizado en:**
+- Economía: habla de monedas; ahora es **Luz** y no se gana por responder.
+- Estructura: no incluye el **mapa de 4 niveles con estrellas**.
+- Pasos 4 a 9 por región: pendiente de unificar con los niveles.
+- No incluye el **modo estudio**, la pista adaptativa ni el estado de las creencias 1 a 3.
+- Roadmap: ya existe un prototipo de las etapas E0 a E2; el stack real es **Nuxt 3 + Phaser 3**.
+
+## 10. Roadmap sugerido para continuar
+
+| Orden | Qué | Resultado |
+|---|---|---|
+| 1 | Subir el libro de la creencia 1 y rehacerla con esa base | Creencia 1 de referencia, con calidad definitiva |
+| 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
+| 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
+| 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
+| 5 | Diario, repaso espaciado, ciudad de Sion, ficha de personajes | Bucle completo de una creencia |
+| 6 | Creencias 4 a 28 por regiones, con libro de cada una | Mundo 1 completo |
+| 7 | Cuenta, nube y dúo | Multijugador |
+| 8 | Arte y audio definitivos, revisión doctrinal, publicación (web y Capacitor) | Lanzamiento |
+
+## 11. Archivos
+
+| Archivo | Para qué |
+|---|---|
+| `CONTEXTO.md` | Este resumen (fuente de verdad) |
+| `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
+| `peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
+| `contenido-creencias-1-3.json` | Contenido de las creencias 1 a 3: 60 retos, jefes, aliados y piezas |
+
+## 12. Cómo retomar en una conversación nueva
+
+Pegar este texto al empezar y subir los archivos:
+
+> Lee `CONTEXTO.md` y `GAME_DESIGN.md`. Seguimos con el proyecto "El Peregrino". Hoy quiero: [tarea]. Si pido contenido nuevo, sigue las reglas de la sección 5 de CONTEXTO.md y no copies párrafos de libros.

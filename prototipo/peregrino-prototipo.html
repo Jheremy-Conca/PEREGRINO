@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peregrino: prototipo de batalla</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efe6d0;--fg:#1b1630;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0c1f;--fg:#f4e4bc}}
+:root[data-theme="dark"]{--bg:#0f0c1f;--fg:#f4e4bc}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{margin:0;height:100%;background:var(--bg);color:var(--fg);display:flex;align-items:center;justify-content:center;font-family:'Press Start 2P',monospace}
+#game{width:100%;max-width:420px;height:100%}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.80.1/phaser.min.js"></script>
+<script>
+const W=360,H=640,F="'Press Start 2P', monospace";
+const R=(a,b)=>Phaser.Math.Between(a,b);const FT="Georgia,'Times New Roman',serif";
+let ac=null,muted=false,mt=null;
+function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}return ac}
+function beep(f,d,t,v,dl){if(muted)return;const a=ctx();if(!a)return;t=t||'square';v=v||.08;dl=dl||0;
+ const o=a.createOscillator(),g=a.createGain(),s=a.currentTime+dl;o.type=t;o.frequency.value=f;
+ g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g);g.connect(a.destination);o.start(s);o.stop(s+d)}
+const sfx={
+ click:()=>beep(440,.05),
+ ok:()=>{beep(520,.1);beep(780,.18,'square',.08,.1)},
+ bad:()=>beep(110,.3,'sawtooth',.1),
+ hit:()=>beep(200,.12,'square',.1),
+ crit:()=>[660,880,1100,1320].forEach((f,i)=>beep(f,.1,'square',.08,i*.05)),
+ boom:()=>{beep(80,.6,'sawtooth',.14);beep(55,.8,'square',.12,.05)},
+ heal:()=>{beep(660,.1,'sine');beep(880,.2,'sine',.08,.1)},
+ up:()=>[330,440,554,660].forEach((f,i)=>beep(f,.12,'square',.07,i*.08)),
+ win:()=>[523,659,784,1046,1318].forEach((f,i)=>beep(f,.22,'square',.08,i*.12)),
+ lose:()=>[392,330,262,196].forEach((f,i)=>beep(f,.25,'triangle',.1,i*.18))
+};
+const mel=[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0];
+function music(on){clearInterval(mt);if(!on||muted)return;let i=0;mt=setInterval(()=>{const n=mel[i++%mel.length];if(n)beep(n,.18,'triangle',.035)},230)}
+
+// Contenido de ejemplo (borrador). Textos bíblicos solo por referencia o paráfrasis; requiere revisión doctrinal.
+const TIERS=[
+ {n:"NIVEL 1 · BÁSICO",s:"¿Qué es y de dónde viene?",e:"EL LIBRO SELLADO",tint:0xffffff,hc:10,items:[
+  {t:"op",a:"«La Biblia nació de la imaginación humana.»\nSegún 2 Pedro 1:20-21, ¿de dónde NO vino la profecía?",ok:"De la voluntad humana",bad:["Del Espíritu Santo","De hombres movidos por Dios","De la inspiración divina"],ref:"2 Pedro 1:20-21",ex:"Vino de hombres movidos por el Espíritu Santo."},
+  {t:"op",a:"2 Timoteo 3:16-17: toda la Escritura es inspirada. ¿Para qué sirve, según el pasaje?",ok:"Enseñar, reprender, corregir e instruir en justicia",bad:["Solo para enseñar doctrina","Solo para predecir el futuro","Solo para consolar en el dolor"],ref:"2 Timoteo 3:16-17",ex:"Equipa a la persona para toda buena obra."},
+  {t:"orden",a:"Arma el camino de la Palabra hasta nosotros:",seq:["Dios inspira por el Espíritu","Hombres santos hablan y escriben","Se forma el registro escrito","Lo estudiamos y obedecemos hoy"],ref:"2 Pedro 1:21",ex:"Dios inspira, los profetas escriben, nosotros estudiamos."},
+  {t:"op",a:"Salmo 119:105 llama a la Palabra lámpara a mis pies. ¿Qué enseña esa imagen?",ok:"Guía los pasos con la luz necesaria para avanzar",bad:["Alumbra solo en tiempos de crisis","Reemplaza la oración personal","Ilumina solo a los líderes de la iglesia"],ref:"Salmo 119:105",ex:"Una lámpara ilumina el próximo paso del camino."},
+  {t:"op",a:"¿Qué afirma la creencia 1 sobre las Escrituras?",ok:"Son la revelación escrita de Dios, autoridad suprema",bad:["Contienen verdad mezclada con errores humanos","Son una guía válida entre muchas iguales","Fueron útiles solo para el pueblo antiguo"],ref:"Creencia 1",ex:"Son norma de carácter y prueba de toda doctrina."}]},
+ {n:"NIVEL 2 · INTERMEDIO",s:"Autoridad y verdad",e:"LA TRADICIÓN HUMANA",tint:0xbbddff,hc:15,items:[
+  {t:"op",a:"«La verdad es relativa; cada uno tiene la suya.»\nJuan 17:17 dice «Tu palabra es verdad». ¿Qué establece?",ok:"La Palabra de Dios es el estándar de la verdad",bad:["La verdad cambia según la época y la cultura","La verdad es lo que la mayoría acepta","La verdad solo puede sentirse, no comprobarse"],ref:"Juan 17:17",ex:"Jesús ancla la verdad en la Palabra, no en opiniones."},
+  {t:"op",a:"Proverbios 30:5-6 advierte no añadir a las palabras de Dios. ¿Qué principio se aplica?",ok:"Ninguna enseñanza humana iguala la autoridad del texto",bad:["Nadie debería explicar ni enseñar la Biblia","Solo los sacerdotes pueden interpretar el texto","La Biblia no puede traducirse a otros idiomas"],ref:"Proverbios 30:5-6",ex:"Añadir al texto lo pone al nivel de palabra humana."},
+  {t:"orden",a:"Una enseñanza contradice el texto. Ordena la respuesta de Isaías 8:20:",seq:["Acudir a la ley y al testimonio","Comparar la enseñanza con ellos","Notar si no concuerda con ellos","Concluir que no hay luz en esa enseñanza"],ref:"Isaías 8:20",ex:"La Escritura es la prueba de toda enseñanza."},
+  {t:"op",a:"Marcos 7:6-9: Jesús critica poner la tradición humana sobre el mandato de Dios. ¿Qué enseña sobre las tradiciones?",ok:"Cuando chocan con la Escritura, esta debe prevalecer",bad:["Toda tradición debe eliminarse sin excepción","Tradición y Escritura tienen igual autoridad","La tradición aclara lo que la Biblia deja confuso"],ref:"Marcos 7:6-9",ex:"No toda costumbre es mala; ninguna está sobre la Palabra."},
+  {t:"op",a:"Lucas 24:27: Jesús explicó lo que decían de Él todas las Escrituras. ¿Qué revela?",ok:"El Antiguo Testamento apunta a Cristo y forma unidad con el Nuevo",bad:["El Antiguo Testamento quedó anulado al venir Cristo","Solo el Nuevo Testamento fue inspirado por Dios","Jesús corrigió los errores del Antiguo Testamento"],ref:"Lucas 24:27",ex:"Moisés, profetas y salmos hablan de Él."}]},
+ {n:"NIVEL 3 · PROFUNDO",s:"Cómo estudiar e interpretar",e:"EL TEXTO SUELTO",tint:0xffd9a0,hc:20,items:[
+  {t:"op",a:"Un amigo defiende una idea con un solo versículo aislado. ¿Qué principio ignora?",ok:"Comparar Escritura con Escritura y respetar el contexto",bad:["Buscar primero el comentario de un erudito famoso","Leer solo el Nuevo Testamento para el tema","Memorizar el versículo en varios idiomas"],ref:"Isaías 28:10",ex:"Precepto sobre precepto: cada texto se entiende con los demás."},
+  {t:"op",a:"Hechos 17:11: los de Berea examinaban a diario las Escrituras para comprobar lo que Pablo decía. ¿Qué principio muestra?",ok:"Aun a un apóstol se le examina a la luz de la Escritura",bad:["Desconfiaban de Pablo por ser extranjero","Aceptaban lo que la mayoría del pueblo dijera","Los líderes decidían y el pueblo solo obedecía"],ref:"Hechos 17:11",ex:"Fueron elogiados por comprobarlo en el texto."},
+  {t:"op",a:"2 Pedro 3:15-16: hay cosas difíciles en las cartas de Pablo que algunos tuercen. ¿Qué conclusión es correcta?",ok:"Hay pasajes difíciles; se estudian con humildad, no se tuercen",bad:["Pablo se contradice y por eso es confuso","Los pasajes difíciles no deben leerse nunca","Solo los eruditos pueden entender la Biblia"],ref:"2 Pedro 3:15-16",ex:"Torcer la Escritura tiene consecuencias serias."},
+  {t:"orden",a:"Ordena un método de estudio profundo:",seq:["Orar pidiendo entendimiento","Leer el contexto completo","Comparar con otros pasajes del tema","Aplicar lo aprendido a la vida"],ref:"Salmo 119:18",ex:"Oración, contexto, comparación y aplicación."},
+  {t:"op",a:"Dos pasajes parecen chocar. ¿Qué hace un estudiante cuidadoso?",ok:"Revisa contexto y otros pasajes hasta armonizarlos",bad:["Se queda con el que le conviene más","Descarta ambos por ser dudosos","Concluye que la Biblia se contradice"],ref:"Isaías 28:10",ex:"La Escritura se explica a sí misma."}]},
+ {n:"NIVEL 4 · MAESTRO",s:"Defender y aplicar",e:"LA GRAN DUDA",tint:0xff9a9a,hc:30,items:[
+  {t:"op",a:"«La Biblia contiene la Palabra de Dios, pero también errores humanos.» ¿Qué texto responde mejor?",ok:"1 Tesalonicenses 2:13",bad:["Hebreos 4:12","Juan 5:39","Salmo 119:105"],ref:"1 Tesalonicenses 2:13",ex:"Se recibió como palabra de Dios, no solo de hombres."},
+  {t:"op",a:"«Me basta mi conciencia; no necesito la Biblia.» ¿Qué falla tiene ese razonamiento?",ok:"Pone el sentimiento sobre la prueba de la Escritura",bad:["Olvida que la Biblia debe leerse en latín","Supone que Dios nunca habla a las personas","Ignora que la iglesia decide por cada creyente"],ref:"Isaías 8:20",ex:"La conciencia se prueba con la Escritura, no al revés."},
+  {t:"orden",a:"Arma el argumento de la autoridad de la Biblia:",seq:["La Biblia es inspirada por Dios","Dios es verdad y no miente","Por tanto su Palabra es verdad","Por tanto prueba toda doctrina"],ref:"2 Timoteo 3:16; Juan 17:17",ex:"Inspirada, verdadera y, por tanto, norma."},
+  {t:"op",a:"Mateo 4:1-11: ante la tentación, Jesús responde «Escrito está». ¿Qué lección práctica aplica a ti?",ok:"Conocer la Escritura es la defensa ante el engaño",bad:["Solo Jesús podía usar la Escritura así","La Escritura sirve sobre todo para debatir","Resistir depende solo de la fuerza de voluntad"],ref:"Mateo 4:1-11",ex:"Guardar la Palabra en el corazón protege (Sal. 119:11)."},
+  {t:"op",a:"Objeción final: «Eso es solo tu interpretación.» ¿Cuál es la mejor respuesta?",ok:"Comparar textos y someter toda interpretación, incluida la mía, a la Escritura",bad:["Decir que nadie puede interpretar la Biblia","Apelar a la opinión de la mayoría","Citar a un líder famoso como última palabra"],ref:"Isaías 8:20",ex:"La prueba final es la Escritura, no la persona."}]}
+];
+const Q=[];TIERS.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;Q.push(x)}));
+const PERG={
+0:"Ninguna profecía de la Escritura proviene de interpretación privada ni de voluntad humana. Los hombres santos de Dios hablaron movidos por el Espíritu Santo.",
+2:"Los hombres santos de Dios hablaron movidos por el Espíritu Santo. Así, la profecía no nació de la voluntad humana.",
+3:"Tu palabra es lámpara para mis pasos y luz para mi sendero.",
+5:"Santifícalos en tu verdad: tu palabra es verdad. (Oración de Jesús por sus discípulos.)",
+7:"¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+9:"Comenzando por Moisés y por todos los profetas, Jesús les explicó en todas las Escrituras lo que decían de Él.",
+10:"Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
+12:"En las cartas de Pablo hay cosas difíciles de entender, que los ignorantes e inestables tuercen, como también las demás Escrituras, para su propia perdición.",
+13:"Abre mis ojos, para que contemple las maravillas de tu ley.",
+14:"Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
+16:"¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+17:"Toda la Escritura es inspirada por Dios. Tu palabra es verdad.",
+19:"¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos."};
+Object.keys(PERG).forEach(k=>{Q[k].p=PERG[k]});
+Object.assign(Q[1],{a:"Lee el pergamino (2 Timoteo 3:16-17).\n¿Cuántos usos distintos tiene la Escritura y cuál es su meta final?",ok:"Cuatro usos; que la persona esté completamente preparada para toda buena obra",bad:["Tres usos; que la persona alcance sabiduría humana","Cuatro usos; que la persona quede libre de toda prueba","Cinco usos; que la persona esté preparada para toda buena obra"],ex:"Enseñar, reprender, corregir e instruir: meta, toda buena obra.",p:"Toda la Escritura es inspirada por Dios y sirve para enseñar, para reprender, para corregir y para instruir en justicia, a fin de que la persona de Dios esté completamente preparada para toda buena obra."});
+Object.assign(Q[6],{a:"Lee el pergamino (Proverbios 30:5-6).\n¿Qué le ocurre a quien añade a las palabras de Dios?",ok:"Es reprendido y hallado mentiroso",bad:["Es corregido en privado y perdonado","Es llevado a juicio por los sacerdotes","Es exaltado por su sabiduría añadida"],ex:"Añadir al texto lo hace pasar por palabra de Dios.",p:"Toda palabra de Dios es limpia y probada; es escudo para los que se refugian en Él. No añadas a sus palabras, no sea que te reprenda y seas hallado mentiroso."});
+Object.assign(Q[8],{a:"Lee el pergamino (Marcos 7:6-9).\n¿Qué se enseña en vano como si fuera doctrina?",ok:"Mandamientos de hombres",bad:["Mandamientos de ángeles","Tradiciones de los profetas","Leyes del templo"],ex:"Se deja el mandamiento de Dios por la tradición humana.",p:"Jesús dijo: Este pueblo me honra con los labios, pero su corazón está lejos de mí. En vano me adoran, enseñando como doctrinas mandamientos de hombres. Dejan el mandamiento de Dios para guardar la tradición de los hombres."});
+Object.assign(Q[11],{a:"Lee el pergamino (Hechos 17:11).\n¿Cada cuánto examinaban las Escrituras los de Berea y para qué?",ok:"Cada día, para ver si lo enseñado era así",bad:["Cada sábado, para memorizar lo enseñado","Cada mes, para elegir a un líder","Cada día, para refutar a Pablo"],ex:"Comprobaban a diario cada enseñanza en el texto.",p:"Los de Berea recibieron la palabra con toda disposición y examinaban cada día las Escrituras para ver si estas cosas eran así. Por eso muchos de ellos creyeron."});
+Object.assign(Q[15],{a:"Lee el pergamino (1 Tesalonicenses 2:13).\nLa palabra de Dios «actúa». ¿En quiénes?",ok:"En los que creen",bad:["En los apóstoles que la predican","En todos, crean o no","En los que la estudian a escondidas"],ex:"Es palabra de Dios, no de hombres, y actúa en los que creen.",p:"Cuando recibieron la palabra de Dios que oyeron de nosotros, la aceptaron no como palabra de hombres, sino como lo que realmente es: palabra de Dios, la cual actúa en ustedes los que creen."});
+Object.assign(Q[18],{a:"Lee el pergamino (Mateo 4:1-11).\n¿Cuántas veces fue tentado Jesús y con qué respondió?",ok:"Tres veces; con la Escritura",bad:["Dos veces; con oración y ayuno","Tres veces; con un milagro","Cuatro veces; con silencio"],ex:"Cada vez respondió «Escrito está».",p:"Tras ayunar cuarenta días, Jesús fue tentado tres veces. En cada ocasión respondió con la Escritura: «Escrito está». Después el diablo lo dejó."});
+
+
+const op=(a,ok,bad,ref,ex,p)=>({t:'op',a,ok,bad,ref,ex,p}),od=(a,seq,ref,ex,p)=>({t:'orden',a,seq,ref,ex,p});
+const T2=[
+{n:"NIVEL 1 · BÁSICO",s:"Un solo Dios, tres Personas",e:"EL SOLITARIO",hc:10,items:[
+ op("Lee el pergamino (Deuteronomio 6:4).\n¿Qué se declara sobre el Señor?","Que el Señor es uno",["Que hay varios dioses con distintas funciones","Que Dios cambia de nombre según la época","Que solo un pueblo puede conocerlo"],"Deuteronomio 6:4","Hay un solo Dios.","Oye, Israel: el Señor nuestro Dios, el Señor uno es."),
+ op("Lee el pergamino (Mateo 28:19).\nEl bautismo es «en el nombre» de... ¿cuántas Personas aparecen?","Tres: Padre, Hijo y Espíritu Santo",["Una: solo el Padre","Dos: el Padre y el Hijo","Cuatro: las tres y los ángeles"],"Mateo 28:19","Un solo nombre, tres Personas.","Vayan y hagan discípulos a todas las naciones, bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo."),
+ od("Mateo 3:16-17: ordena lo que ocurre en el bautismo de Jesús:",["Jesús sale del agua","Se abren los cielos","El Espíritu desciende como paloma","El Padre habla desde el cielo"],"Mateo 3:16-17","Las tres Personas aparecen en la misma escena.","Al ser bautizado, Jesús salió del agua; los cielos se abrieron, el Espíritu de Dios descendió como paloma sobre Él, y una voz del cielo dijo: Este es mi Hijo amado, en quien tengo complacencia."),
+ op("Lee el pergamino (2 Corintios 13:14).\n¿Qué se asocia a cada Persona?","Gracia al Señor Jesucristo, amor a Dios (el Padre) y comunión al Espíritu Santo",["Amor al Espíritu, gracia a Dios y comunión al Hijo","Gracia al Padre, amor al Hijo y comunión a los ángeles","Las tres cosas solo al Padre"],"2 Corintios 13:14","Cada Persona se nombra con su don.","La gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo sean con todos ustedes."),
+ op("¿Qué afirma la creencia 2 sobre Dios?","Un solo Dios: Padre, Hijo y Espíritu Santo, unidad de tres Personas coeternas",["Un Dios que se manifiesta en tres formas sucesivas","Tres dioses distintos que cooperan","Un Dios con dos Personas y una fuerza impersonal"],"Creencia 2","Es unidad de tres Personas, no tres dioses ni una sola.")]},
+{n:"NIVEL 2 · INTERMEDIO",s:"Cada Persona es Dios",e:"LOS TRES DIOSES",hc:15,items:[
+ op("Lee el pergamino (Juan 1:1-2,14).\n¿Qué se dice del Verbo en relación con Dios?","Estaba con Dios y era Dios",["Fue creado antes de todo lo demás","Era solo un mensajero de Dios","Se convirtió en Dios al hacerse carne"],"Juan 1:1-14","Distinto en persona, igual en divinidad.","En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios. Él estaba en el principio con Dios. Y el Verbo se hizo carne y habitó entre nosotros."),
+ op("Lee el pergamino (Hechos 5:3-4).\n¿A quién mintió Ananías, según Pedro?","Al Espíritu Santo, a quien Pedro identifica con Dios",["A una fuerza impersonal de la iglesia","Solo a los apóstoles","A Satanás"],"Hechos 5:3-4","Mentir al Espíritu es mentir a Dios.","Pedro dijo: Ananías, ¿por qué llenó Satanás tu corazón para que mintieras al Espíritu Santo? No has mentido a los hombres, sino a Dios."),
+ od("Ordena la promesa de Juan 14:16-17:",["Jesús ruega al Padre","El Padre da otro Consolador","Es el Espíritu de verdad","Permanece con ustedes para siempre"],"Juan 14:16-17","Las tres Personas actúan juntas.","Yo rogaré al Padre, y les dará otro Consolador, para que esté con ustedes para siempre: el Espíritu de verdad."),
+ op("Lee el pergamino (Efesios 4:4-6).\n¿Cuántos «Señor» y cuántos «Dios y Padre» hay?","Un solo Señor y un solo Dios y Padre",["Un Señor y tres Dios y Padre","Dos Señores y un solo Dios","Un Espíritu y tres bautismos"],"Efesios 4:4-6","Todo es «uno»: la fe, el bautismo, el Señor y Dios.","Hay un solo cuerpo y un solo Espíritu, así como fueron llamados a una misma esperanza; un solo Señor, una sola fe, un solo bautismo; un solo Dios y Padre de todos, que es sobre todos, por todos y en todos."),
+ op("Lee el pergamino (1 Pedro 1:2).\n¿Qué papel tiene cada Persona en la salvación?","El Padre elige, el Espíritu santifica y la sangre de Jesucristo purifica",["Solo el Padre actúa; las otras dos observan","El Hijo elige, el Padre santifica y el Espíritu paga","Cada Persona salva por separado y en contradicción"],"1 Pedro 1:2","Obran juntas en la salvación.","Elegidos según la previsión de Dios Padre, por la obra santificadora del Espíritu, para obedecer y ser rociados con la sangre de Jesucristo.")]},
+{n:"NIVEL 3 · PROFUNDO",s:"Unidad sin confusión",e:"EL ROSTRO CAMBIANTE",hc:20,items:[
+ op("Lee el pergamino (Génesis 1:26).\nDios dice «Hagamos» y «nuestra». ¿Qué sugiere?","Pluralidad dentro de la unidad de Dios desde la creación",["Que varios dioses crearon al ser humano","Que Dios habla con ángeles que crean con Él","Que es solo un modo poético sin significado"],"Génesis 1:26","Un Dios, con pluralidad (ver también Gén. 1:1-2).","Dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza."),
+ op("Lee el pergamino (Juan 10:30).\nJesús dice «uno somos». ¿Qué dos verdades combina?","Distinción (somos: dos Personas) y unidad (uno: un mismo ser)",["Igualdad de rango, pero con distinto poder","Una sola Persona que habla de sí misma","Una cooperación temporal entre dos seres"],"Juan 10:30","Distintos en persona, uno en esencia.","Yo y el Padre uno somos."),
+ op("Lee el pergamino (1 Corintios 12:4-6).\n¿Cómo se nombra a las tres Personas junto a «diversidad»?","Espíritu (dones), Señor (ministerios) y Dios (operaciones), cada uno «el mismo»",["Tres seres distintos que compiten por servir","El Espíritu (operaciones), el Señor (dones) y el Hijo (ministerios)","Solo el Padre repartiendo tres tareas"],"1 Corintios 12:4-6","Diversidad de obras, unidad de Dios.","Hay diversidad de dones, pero el Espíritu es el mismo; diversidad de ministerios, pero el Señor es el mismo; diversidad de operaciones, pero Dios, que hace todas las cosas en todos, es el mismo."),
+ od("Isaías 55:8-9: ordena el argumento sobre por qué Dios supera nuestra mente:",["Los pensamientos de Dios no son los nuestros","Sus caminos no son nuestros caminos","Los cielos están más altos que la tierra","Así sus caminos superan los nuestros"],"Isaías 55:8-9","Dios es más grande que nuestra comprensión.","Mis pensamientos no son sus pensamientos, ni sus caminos son mis caminos, dice el Señor. Como los cielos son más altos que la tierra, así mis caminos son más altos que sus caminos."),
+ op("Lee el pergamino (Romanos 11:33).\nAnte lo que supera nuestra mente, ¿qué actitud enseña?","Adorar con humildad, sin reducir a Dios a lo que entendemos",["Aceptar solo lo que podamos explicar por completo","Dejar de estudiar lo que Dios reveló","Simplificarlo con una fórmula humana"],"Romanos 11:33","Insondable no es lo mismo que irreal.","¡Oh profundidad de las riquezas, de la sabiduría y de la ciencia de Dios! ¡Cuán insondables son sus juicios e inescrutables sus caminos!")]},
+{n:"NIVEL 4 · MAESTRO",s:"Defender y adorar",e:"LA GRAN CONFUSIÓN",hc:30,items:[
+ op("¿Qué pergamino prueba que el Espíritu Santo es Dios?","Pergamino B (Hechos 5:3-4)",["Pergamino A (Deuteronomio 6:4)","Pergamino C (Isaías 55:8-9)","Pergamino D (Efesios 4:4-6)"],"Hechos 5:3-4","Mentir al Espíritu es mentir a Dios.","A (Dt 6:4): el Señor uno es. B (Hch 5:3-4): mentir al Espíritu Santo es mentir a Dios. C (Is 55:8-9): sus pensamientos son más altos. D (Ef 4:4-6): un solo Señor, un Dios y Padre."),
+ op("«Dios es una sola Persona con tres máscaras, según el momento.» Lee Mateo 3:16-17. ¿Qué detalle lo refuta?","Las tres Personas aparecen al mismo tiempo en la misma escena",["Jesús estaba solo en el agua cuando habló la voz","El Espíritu apareció después de que el Padre dejó de hablar","El Padre habló en una escena y el Hijo en otra"],"Mateo 3:16-17","Aparecen juntas y distintas.","Al ser bautizado, Jesús salió del agua; los cielos se abrieron, el Espíritu de Dios descendió como paloma sobre Él, y una voz del cielo dijo: Este es mi Hijo amado."),
+ od("Arma el argumento: un solo Dios, tres Personas:",["Hay un solo Dios (Dt 6:4)","Padre, Hijo y Espíritu son llamados Dios","Actúan juntos y distintos (Mt 3:16-17)","Por tanto: un Dios en tres Personas"],"Dt 6:4; Jn 1:1; Mt 3:16","Un Dios, tres Personas.","Un solo Dios (Dt 6:4). Al Padre, al Verbo y al Espíritu se les llama Dios (Jn 1:1; Hch 5:3-4). Aparecen juntos y distintos en el bautismo (Mt 3:16-17)."),
+ op("Lee el pergamino (Apocalipsis 4:11).\n¿Por qué es digno de recibir gloria, honra y poder?","Porque creó todas las cosas, y por su voluntad existen",["Porque nos explica todo lo que necesitamos comprender","Porque nos dio una doctrina clara","Porque nos libra de todo sufrimiento"],"Apocalipsis 4:11","La adoración responde a quién es Dios.","Digno eres, Señor, de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas."),
+ op("«Si no puedo explicarlo del todo, no puede ser verdad.» ¿Cuál es la mejor respuesta? (Isaías 55:8-9)","Dios se revela, pero es infinito: acepto lo revelado y adoro lo que no abarco",["Admito que no hay evidencia y lo creo por tradición","Mejor evitar el tema, porque divide","Lo simplifico: Dios es una persona con tres nombres"],"Isaías 55:8-9","Lo revelado se acepta; lo infinito se adora.","Mis pensamientos no son sus pensamientos, ni sus caminos son mis caminos, dice el Señor. Como los cielos son más altos que la tierra, así mis caminos son más altos que sus caminos.")]}
+];
+const Q2=[];T2.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;Q2.push(x)}));
+
+const T3=[
+{n:"NIVEL 1 · BÁSICO",s:"Creador, Sustentador y Soberano",e:"EL DIOS LEJANO",hc:10,items:[
+ op("Lee el pergamino (Génesis 1:1).\n¿Qué se afirma sobre el origen de todo?","Dios es el Creador de los cielos y la tierra",["El universo existió siempre sin causa","Dios solo organizó materia que ya existía por azar","Varios dioses se repartieron la creación"],"Génesis 1:1","Todo comienza en Dios como Creador.","En el principio creó Dios los cielos y la tierra."),
+ op("Lee el pergamino (Salmo 104:27-28).\n¿Qué papel de Dios muestra?","Sustentador: provee a cada criatura a su tiempo",["Creador que se retira y deja todo funcionando solo","Juez que reparte según el mérito","Maestro que solo enseña a los humanos"],"Salmo 104:27-28","El Padre sostiene lo que creó.","Todos esperan en ti, para que les des su comida a su tiempo. Les das, y ellos recogen; abres tu mano, y se sacian de bien."),
+ od("Éxodo 34:6-7: ordena cómo Dios se describe a sí mismo:",["Misericordioso y clemente","Lento para la ira","Grande en misericordia y verdad","Perdona, pero no declara inocente al culpable"],"Éxodo 34:6-7","Misericordia y justicia van juntas.","El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable."),
+ op("Lee el pergamino (1 Juan 4:8).\n¿Qué se dice de quien no ama?","No ha conocido a Dios",["Es juzgado de inmediato","Ya fue perdonado de antemano","Aún no conoce las leyes de Dios"],"1 Juan 4:8","Dios es amor.","El que no ama, no ha conocido a Dios, porque Dios es amor."),
+ op("¿Qué afirma la creencia 3 sobre Dios el Padre?","Es Creador, Sustentador y Soberano; justo y santo, misericordioso, lento para airarse y abundante en amor",["Es un juez distante que interviene solo al final","Es solo amor y no tiene justicia","Es un poder impersonal que ordena el universo"],"Creencia 3","Su carácter une justicia y amor.")]},
+{n:"NIVEL 2 · INTERMEDIO",s:"Justo y misericordioso",e:"EL JUEZ SIN PIEDAD",hc:15,items:[
+ op("Lee el pergamino (Salmo 103:8-10).\n¿Cómo trata el Señor nuestros pecados?","No nos trata según nuestros pecados ni nos paga conforme a nuestras iniquidades",["Nos paga exactamente conforme a lo que hicimos","Los ignora porque no le importan","Los esconde sin que haya justicia"],"Salmo 103:8-10","Su misericordia supera lo que merecemos.","Misericordioso y clemente es el Señor, lento para la ira y grande en misericordia. No contenderá para siempre, ni para siempre guardará el enojo. No nos ha tratado según nuestros pecados, ni nos ha pagado conforme a nuestras iniquidades."),
+ op("Lee el pergamino (Deuteronomio 32:4).\n¿Qué se dice de los caminos de Dios?","Todos son justos; en Él no hay iniquidad",["Son justos solo cuando los entendemos","Son misteriosos y a veces injustos","Son justos para unos y duros para otros"],"Deuteronomio 32:4","Su justicia es perfecta.","Él es la Roca, cuya obra es perfecta, porque todos sus caminos son justos; Dios de verdad, sin ninguna iniquidad en Él; es justo y recto."),
+ od("Isaías 55:7: ordena el camino del perdón:",["El impío deja su camino","Se vuelve al Señor","El Señor tiene misericordia de él","Dios es amplio en perdonar"],"Isaías 55:7","Dios perdona a quien se vuelve a Él.","Deje el impío su camino, y el hombre inicuo sus pensamientos, y vuélvase al Señor, el cual tendrá de él misericordia, y al Dios nuestro, el cual será amplio en perdonar."),
+ op("Lee el pergamino (Lamentaciones 3:22-23).\n¿Cuándo se renuevan las misericordias del Señor?","Cada mañana",["Cada año, en la fiesta del perdón","Solo después de un sacrificio","Cuando alcanzamos cierta santidad"],"Lamentaciones 3:22-23","Su fidelidad es grande y nueva cada día.","Por la misericordia del Señor no hemos sido consumidos, porque nunca decaen sus misericordias. Nuevas son cada mañana; grande es tu fidelidad."),
+ op("Lee el pergamino (Santiago 1:17).\n¿Qué dice sobre el carácter del Padre?","Es fuente de todo don bueno y no cambia",["Da dones solo a quienes los merecen más","Cambia según cómo nos portemos","Da lo bueno y lo malo con el mismo propósito"],"Santiago 1:17","El Padre es constante.","Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en quien no hay mudanza ni sombra de variación.")]},
+{n:"NIVEL 3 · PROFUNDO",s:"El Padre revelado en Cristo",e:"LA IMAGEN DEFORMADA",hc:20,items:[
+ op("Lee el pergamino (Juan 3:16).\n¿Qué hizo el Padre por amor y con qué fin?","Dio a su Hijo, para que el que cree no se pierda sino tenga vida eterna",["Envió a un ángel para que nos juzgara","Dio una ley nueva para salvarnos con obras","Dio a su Hijo para que todos se salven sin importar su respuesta"],"Juan 3:16","El don del Padre es su Hijo.","Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda, mas tenga vida eterna."),
+ op("Lee el pergamino (Juan 14:9).\n¿Qué enseña Jesús sobre conocer al Padre?","Quien ve a Jesús ve al Padre: Cristo revela su carácter",["El Padre es distinto de lo que Jesús muestra","Solo se conoce al Padre después de morir","El Padre se conoce únicamente por la ley"],"Juan 14:9","Jesús muestra cómo es el Padre.","Jesús le dijo: ¿Tanto tiempo hace que estoy con ustedes, y no me has conocido, Felipe? El que me ha visto, ha visto al Padre."),
+ op("Lee el pergamino (Romanos 5:8).\n¿Cuándo mostró Dios su amor?","Cuando aún éramos pecadores",["Cuando llegamos a ser justos","Cuando cumplimos la ley","Cuando nos arrepentimos de todo"],"Romanos 5:8","Su amor no espera a que lo merezcamos.","Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."),
+ od("Salmo 103:11-12: ordena la medida de su misericordia:",["Los cielos son más altos que la tierra","Así es de grande su misericordia","El oriente está lejos del occidente","Así alejó de nosotros nuestras rebeliones"],"Salmo 103:11-12","Su perdón no tiene medida humana.","Como la altura de los cielos sobre la tierra, así de grande es su misericordia para los que le temen. Cuanto está lejos el oriente del occidente, así alejó de nosotros nuestras rebeliones."),
+ op("Lee el pergamino (Mateo 6:26).\n¿Qué argumento usa Jesús sobre el cuidado del Padre?","Si el Padre alimenta a las aves, cuánto más cuidará a sus hijos",["Las aves trabajan más y por eso reciben alimento","El Padre cuida solo a quienes no se preocupan","Debemos dejar de trabajar y esperar que Dios provea"],"Mateo 6:26","Del cuidado pequeño se deduce el grande.","Miren las aves del cielo: no siembran, ni siegan, ni recogen en graneros, y su Padre celestial las alimenta. ¿No valen ustedes mucho más que ellas?")]},
+{n:"NIVEL 4 · MAESTRO",s:"Defender su carácter",e:"EL ACUSADOR",hc:30,items:[
+ op("«Dios es solo un juez que espera castigar.» Lee Éxodo 34:6-7. ¿Qué parte lo refuta?","Que se presenta como misericordioso, clemente y lento para la ira",["Que no tendrá por inocente al culpable","Que su nombre se repite dos veces","Que habla desde la nube con Moisés"],"Éxodo 34:6-7","Se define primero por misericordia, sin negar la justicia.","El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable."),
+ op("«Si Dios es bueno, no debería haber dolor.» Lee Romanos 8:31-32. ¿Qué prueba da Pablo del amor del Padre?","Entregó a su propio Hijo por nosotros",["Evita que los creyentes sufran","Nos da todo lo que pedimos","Explica cada sufrimiento con detalle"],"Romanos 8:31-32","La cruz es la prueba de su amor.","Si Dios es por nosotros, ¿quién contra nosotros? El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con Él todas las cosas?"),
+ od("Arma el argumento sobre el carácter del Padre:",["Dios es Creador y Sustentador","Es justo y misericordioso a la vez","Se reveló plenamente en Jesús","Por tanto podemos confiar en Él"],"Gn 1:1; Éx 34:6; Jn 14:9","Creador, justo, misericordioso y revelado en Cristo.","El Padre crea y sustenta (Gn 1:1; Sal 104). Es justo y misericordioso (Éx 34:6-7). Jesús lo revela (Jn 14:9). Su amor se prueba en la cruz (Ro 5:8)."),
+ op("Lee el pergamino (1 Juan 3:1).\n¿Qué nos ha dado el Padre y cómo somos llamados?","Amor; somos llamados hijos de Dios",["Poder; somos llamados siervos de Dios","Ley; somos llamados discípulos de Dios","Gloria; somos llamados amigos de los ángeles"],"1 Juan 3:1","Su amor nos da identidad.","Miren cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios."),
+ op("«Dios es amor, así que no tiene justicia ni juicio.» ¿Cuál es la mejor respuesta? (Éxodo 34:6-7)","Su carácter une misericordia y justicia: perdona, pero no declara inocente al culpable",["Es cierto: el amor elimina toda justicia","La justicia es solo una idea humana","Su justicia es solo para los que no creen"],"Éxodo 34:6-7","Amor y justicia no se oponen en Dios.","El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.")]}
+];
+const Q3=[];T3.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;Q3.push(x)}));
+const BEL=[{n:"ESCRITURAS",ok:1,tiers:TIERS,Q:Q,ally:"Esdras",piece:"Muralla de la Palabra"},{n:"TRINIDAD",ok:1,tiers:T2,Q:Q2,ally:"Juan",piece:"Puerta de los Tres"},{n:"EL PADRE",ok:1,tiers:T3,Q:Q3,ally:"Abraham",piece:"Fuente del Padre"},{n:"",ok:0}];
+const HEROES=[
+ {k:'moi',n:'MOISÉS',d:'PISTA\nGRATIS',info:'Moisés: una pista gratis por nivel.',ab:'PISTA GRATIS',hair:0xe9e4d6,shirt:0x8a5a2b,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'dav',n:'DAVID',d:'GOLPE\nFUERTE',info:'David: tu próximo acierto será crítico (una vez por nivel).',ab:'GOLPE FUERTE',hair:0x4a2e1b,shirt:0xb0452f,extra:[1,7.3,6,.6,0xf2b632]},
+ {k:'ped',n:'PEDRO',d:'ESCUDO\nCONTRA\nERROR',info:'Pedro: te cubre del próximo error (una vez por nivel).',ab:'ESCUDO',hair:0x7a5a3a,shirt:0x2d6cdf,extra:[6.2,6,1.6,1.6,0xc9b98f]}
+];
+function sprite(sc,key,p,w,h,rects){
+ if(sc.textures.exists(key))return;
+ const g=sc.make.graphics({x:0,y:0,add:false});
+ rects.forEach(r=>{g.fillStyle(r[4],1);g.fillRect(r[0]*p,r[1]*p,r[2]*p,r[3]*p)});
+ g.generateTexture(key,w*p,h*p);g.destroy()
+}
+function mkBosses(sc){
+ const o=r=>r.map(a=>[a[0]+2,a[1]+3,a[2],a[3],a[4]]);
+ const B=0x6b4a2b,PG=0xf4e4bc,RE=0xff8a7a,GD=0xf2b632,DK=0x1b1630;
+ const f0=[[1,2,10,7,B],[1,2,1,7,0x4a3220],[5,4,2,2,GD],[3,4,1.4,1.4,RE],[8,4,1.4,1.4,RE]];
+ const f1=[[1,2,10,7,0x5a3b6b],[0,4,12,1,0x9aa0b4],[0,6.5,12,1,0x9aa0b4],[2,0.5,8,1.5,PG],[3,-0.5,6,1,0xffffff],[3,3,1.4,1.4,RE],[8,3,1.4,1.4,RE],[4,7.8,4,1,DK],[5,4,2,2,GD]];
+ const f2=[[1,2,5,7,0x7a3b3b],[6.5,2.5,4.5,7,0x7a3b3b],[0,0,2,2,PG],[10,-1,2,2,PG],[5,-1,1.5,1.5,PG],[11,8,1.5,1.5,PG],[1,9,1.5,1.5,PG],[2.5,3,2,2,RE],[7.5,3,2,2,RE],[2.5,7,7,2,DK],[3,7,.8,1,0xffffff],[4.8,7,.8,1,0xffffff],[6.6,7,.8,1,0xffffff],[8.4,7,.8,1,0xffffff]];
+ const f3=[[0,3,2,7,DK],[10,3,2,7,DK],[-1,2,2,4,0x3a2a5a],[11,2,2,4,0x3a2a5a],[1,2,10,7,0x2b1b4a],[2,-1,8,1.5,GD],[2,-2,1.5,1.5,GD],[5.2,-2.5,1.5,2,GD],[8.5,-2,1.5,1.5,GD],[0,0,1.5,2.5,0xff6a3d],[10.5,0,1.5,2.5,0xff6a3d],[2.5,3,2.2,2.2,0xffffff],[7.3,3,2.2,2.2,0xffffff],[3.2,3.7,.8,.8,RE],[8,3.7,.8,.8,RE],[5,5,2,2,RE],[2.5,7,7,2,DK],[3,7,.8,1.2,0xffffff],[4.6,7,.8,1.2,0xffffff],[6.2,7,.8,1.2,0xffffff],[7.8,7,.8,1.2,0xffffff]];
+ [f0,f1,f2,f3].forEach((f,i)=>sprite(sc,'b0_'+i,6,16,14,o(f)));
+ const T3=c=>[[1,3,4,6,c],[5.5,2,4,7,c],[10,3,4,6,c],[2,4.5,1,1,RE],[3.3,4.5,1,1,RE],[6.5,4,1,1,RE],[7.8,4,1,1,RE],[11,4.5,1,1,RE],[12.3,4.5,1,1,RE]];
+ const A2=[[0,7,15,1,0x9aa0b4],[0,9,15,1,0x9aa0b4]],A3=[[0,0,2,2,PG],[13,-1,2,2,PG],[6,-1,1.5,1.5,PG],[14,9,1.5,1.5,PG],[0,10,1.5,1.5,PG],[3,8,9,1.2,DK]],A4=[[0,2,1.5,7,DK],[14,2,1.5,7,DK],[2,-1,12,1.5,GD],[2,-2,1.5,1.5,GD],[7,-2.5,1.5,2,GD],[12,-2,1.5,1.5,GD],[0,0,1.5,2.5,0xff6a3d],[14,0,1.5,2.5,0xff6a3d],[7.2,6,1.5,1.5,GD]];
+ [T3(0x7d7f8c),T3(0x6a6c80).concat(A2),T3(0x5a4a6a).concat(A2,A3),T3(0x2b1b4a).concat(A2,A3,A4)].forEach((f,i)=>sprite(sc,'b1_'+i,6,18,14,o(f)));
+ const J=c=>[[5,1,4,3,c],[3.5,4,7,6,c],[10.5,3,3,1.5,0x6b4a2b],[11.5,1.5,1.5,5.5,0x6b4a2b],[5.8,2,.8,.8,RE],[7.4,2,.8,.8,RE],[1,6,2.5,4,c],[11,7,2.5,3,c]];
+ [J(0x8a8fa3),J(0x777c92).concat(A2),J(0x5a4a6a).concat(A2,A3),J(0x2b1b4a).concat(A2,A3,A4)].forEach((f,i)=>sprite(sc,'b2_'+i,6,18,14,o(f)))
+}
+function mkHeroes(sc){
+ HEROES.forEach(h=>{
+  const r=[[2,1,4,3,0xf0c08a],[2,0,4,1.5,h.hair],[1.5,1,1,1.5,h.hair],[5.5,1,1,1.5,h.hair],[3,2.2,.7,.7,0x1b1630],[4.4,2.2,.7,.7,0x1b1630],[1,4,6,4,h.shirt],[0,4.5,1,2.5,0xf0c08a],[7,4.5,1,2.5,0xf0c08a],[2,8,1.7,2,0x3a2a1c],[4.3,8,1.7,2,0x3a2a1c],h.extra];
+  if(h.beard)r.push([2.5,3,3,1.3,0xe9e4d6]);
+  sprite(sc,h.k,6,8,10,r)
+ });
+ mkBosses(sc)
+}
+const T=(sc,x,y,s,o)=>sc.add.text(x,y,s,Object.assign({fontFamily:F,fontSize:'10px',color:'#f4e4bc',align:'center'},o||{})).setOrigin(.5);
+function btn(sc,x,y,w,h,label,fill,cb,fs){
+ const r=sc.add.rectangle(x,y,w,h,fill).setStrokeStyle(3,0x8d82c4).setInteractive({useHandCursor:true});
+ const t=T(sc,x,y,label,{fontSize:fs||'9px',wordWrap:{width:w-16}});
+ const o={r:r,t:t,set:l=>t.setText(l),color:c=>r.setFillStyle(c),show:v=>{r.setVisible(v);t.setVisible(v);r.input.enabled=v}};
+ r.on('pointerdown',()=>cb(o));return o
+}
+function stars(sc){
+ sc.cameras.main.setBackgroundColor('#1b1630');
+ for(let i=0;i<30;i++)sc.add.rectangle(R(0,W),R(60,340),2,2,0xf4e4bc,.3)
+}
+
+
+const SAVE={};try{Object.assign(SAVE,JSON.parse(localStorage.getItem('pgs')||'{}'))}catch(e){}
+class Mapa extends Phaser.Scene{
+ constructor(){super('Mapa')}
+ init(d){this.d=d;this.B=BEL[d.b]}
+ create(){
+  const P=this,d=P.d,B=P.B,S=SAVE[d.b]||[0,0,0,0];stars(P);
+  T(P,180,28,'CREENCIA '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
+  btn(P,60,62,100,26,'CAMBIAR',0x251d44,()=>P.scene.start('Select'),'8px');
+  T(P,285,62,'ESTRELLAS '+S.reduce((a,b)=>a+b,0)+'/20',{fontSize:'8px',color:'#f2b632'});
+  P.pos=[[110,500],[250,385],[110,270],[250,155]];
+  for(let i=0;i<3;i++){const a=P.pos[i],b=P.pos[i+1];for(let k=1;k<9;k++)P.add.rectangle(a[0]+(b[0]-a[0])*k/9,a[1]+(b[1]-a[1])*k/9,5,5,S[i]>0?0xf2b632:0x4a3f78)}
+  P.sel=-1;
+  P.pos.forEach((p,i)=>{
+   const ok=i===0||S[i-1]>0;
+   const r=P.add.rectangle(p[0],p[1],74,74,ok?0x251d44:0x15112a).setStrokeStyle(3,S[i]>0?0x3fd1b0:(ok?0xf2b632:0x4a3f78));
+   const im=P.add.image(p[0],p[1]-2,'b'+d.b+'_'+i).setScale(.6);if(!ok)im.setTint(0x333344);
+   T(P,p[0],p[1]+48,'NIVEL '+(i+1),{fontSize:'8px',color:ok?'#f4e4bc':'#a79bd6'});
+   for(let k=0;k<5;k++)P.add.rectangle(p[0]-32+k*16,p[1]+62,12,6,k<S[i]?0xf2b632:0x4a3f78);
+   if(ok){r.setInteractive({useHandCursor:true}).on('pointerdown',()=>P.walk(i))}
+  });
+  const st=Math.max(0,S.findIndex(v=>v===0)),p0=P.pos[st<0?3:st];
+  P.hero=P.add.image(p0[0]-52,p0[1]+10,d.hero.k).setScale(.7).setDepth(5);
+  P.tweens.add({targets:P.hero,scaleY:.74,duration:500,yoyo:true,repeat:-1});
+  P.info=T(P,180,566,'Toca un nivel para caminar hasta él',{fontSize:'8px',wordWrap:{width:340},lineSpacing:6,color:'#c9b98f'});
+  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true);P.scene.start('Batalla',{hero:d.hero,b:d.b,level:P.sel,studio:d.studio})},'9px');
+  P.play.t.setColor('#1b1630');P.play.show(false);
+  if(S.findIndex(v=>v===0)>=0)P.walk(Math.max(0,S.findIndex(v=>v===0)));
+ }
+ walk(i){
+  const P=this,p=P.pos[i],t=P.B.tiers[i];P.sel=i;sfx.click();
+  P.tweens.add({targets:P.hero,x:p[0]-52,y:p[1]+10,duration:550,ease:'Sine.easeInOut'});
+  P.info.setText(t.n+'\n'+t.s+'\nJefe: '+t.e);P.play.set('JUGAR NIVEL '+(i+1));P.play.show(true)
+ }
+}
+class Select extends Phaser.Scene{
+ constructor(){super('Select')}
+ create(){
+  const P=this;stars(P);mkHeroes(P);P.pick=null;
+  T(P,180,60,'EL PEREGRINO',{fontSize:'18px',color:'#f2b632'});
+  T(P,180,100,'Elige tu personaje',{fontSize:'9px'});
+  P.cards=HEROES.map((h,i)=>{
+   const x=65+i*115,r=P.add.rectangle(x,230,104,190,0x251d44).setStrokeStyle(3,0x4a3f78).setInteractive({useHandCursor:true});
+   const s=P.add.image(x,190,h.k).setScale(1.1);
+   T(P,x,262,h.n,{fontSize:'9px'});T(P,x,300,h.d,{fontSize:'8px',color:'#3fd1b0',lineSpacing:6});
+   P.tweens.add({targets:s,y:186,duration:500+i*80,yoyo:true,repeat:-1});
+   r.on('pointerdown',()=>{const a=ctx();if(a&&a.resume)a.resume();sfx.click();P.pick=h;
+    P.cards.forEach(c=>c.setStrokeStyle(3,0x4a3f78).setFillStyle(0x251d44));r.setStrokeStyle(4,0xf2b632).setFillStyle(0x3a2f66);
+    P.info.setText(h.info)});
+   return r
+  });
+  P.info=T(P,180,372,'Toca un personaje',{fontSize:'8px',wordWrap:{width:300},lineSpacing:6,color:'#c9b98f'});
+  P.studio=false;
+  btn(P,180,405,250,28,'MODO: NORMAL',0x251d44,o=>{P.studio=!P.studio;o.set(P.studio?'MODO ESTUDIO (SIN VIDAS)':'MODO: NORMAL')},'8px');
+  BEL.forEach((b,i)=>{const g=btn(P,180,448+i*44,300,38,'CREENCIA '+(i+1)+': '+(b.ok?b.n:'PRÓXIMAMENTE'),b.ok?0xf2b632:0x251d44,()=>{if(!P.pick||!b.ok)return;music(true);P.scene.start('Mapa',{hero:P.pick,b:i,studio:P.studio})},'8px');if(b.ok)g.t.setColor('#1b1630');else g.t.setAlpha(.5)});
+  T(P,180,626,'Prototipo · contenido de ejemplo',{fontSize:'7px',color:'#a79bd6'})
+ }
+}
+
+class Batalla extends Phaser.Scene{
+ constructor(){super('Batalla')}
+ init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.B=BEL[this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio}
+ create(){
+  const P=this;stars(P);
+  P.add.rectangle(W/2,348,W,2,0x4a3f78);
+  P.hero=P.add.image(180,296,P.H.k);
+  P.enemy=P.add.image(180,132,'b'+P.bi+'_0').setScale(0);
+  P.tweens.add({targets:P.hero,y:292,duration:600,yoyo:true,repeat:-1});
+  P.tweens.add({targets:P.enemy,scale:1,duration:600,ease:'Back.easeOut',onComplete:()=>P.tweens.add({targets:P.enemy,y:126,duration:800,yoyo:true,repeat:-1})});
+  T(P,110,12,'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'8px'});
+  btn(P,310,12,80,20,muted?'SON: NO':'SON: SI',0x251d44,o=>{muted=!muted;o.set(muted?'SON: NO':'SON: SI');music(!muted)},'8px');
+  P.tierT=T(P,180,30,'',{fontSize:'8px',color:'#f2b632'});
+  P.ename=T(P,180,45,'',{fontSize:'8px',color:'#ff8a7a'});
+  P.add.rectangle(180,60,244,14,0x251d44).setStrokeStyle(3,0x4a3f78);
+  P.ebar=P.add.rectangle(60,60,240,10,0xff8a7a).setOrigin(0,.5);
+  P.trail=[];for(let i=0;i<5;i++)P.trail.push(P.add.rectangle(120+i*30,78,22,12,0x4a3f78));
+  P.speech=T(P,180,214,'',{fontSize:'8px',color:'#ff8a7a',wordWrap:{width:330},lineSpacing:5});
+  P.msgT=T(P,180,354,'',{fontSize:'8px',wordWrap:{width:340},lineSpacing:4});
+  P.streakT=T(P,310,330,'',{fontSize:'8px',color:'#f2b632'});
+  P.btns=[0,1,2,3].map(i=>btn(P,180,392+i*46,314,40,'',0x2e2552,o=>P.answer(o),'8px'));
+  P.hintB=btn(P,45,586,82,40,'',0x251d44,()=>P.hint(false),'8px');
+  P.prayB=btn(P,135,586,82,40,'ORAR +1',0x251d44,()=>P.pray(),'8px');
+  P.abB=btn(P,225,586,82,40,P.H.ab,0x2e2552,()=>P.ability(),'8px');
+  P.readB=btn(P,315,586,82,40,'LEER PERGAMINO',0x2d4f9c,()=>P.readP(),'8px');
+  P.hearts=[0,1,2,3,4].map(i=>P.add.rectangle(22+i*18,628,12,12,0xff8a7a));
+  P.coinT=T(P,276,628,'',{fontSize:'8px',color:'#f2b632'});
+  Object.assign(P,{hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
+  P.tierSetup();P.time.delayedCall(1000,()=>P.ask())
+ }
+ tier(){return Math.floor(this.n/5)}
+ tierSetup(){
+  const P=this,t=this.TI[P.tier()];
+  P.ehp=5;P.hc=t.hc;P.ename.setText(t.e);P.enemy.setTexture('b'+P.bi+'_'+P.tier());
+  P.healed=false;P.abUsed=false;P.prayB.t.setAlpha(1);P.abB.t.setAlpha(1);P.abB.r.setAlpha(1);
+  P.hintB.set('PISTA -'+P.hc);P.upd();
+  const a=T(P,180,222,t.n,{fontSize:'12px',color:'#f2b632'}).setDepth(25).setAlpha(0),b=T(P,180,246,t.s,{fontSize:'8px'}).setDepth(25).setAlpha(0);
+  P.tweens.add({targets:[a,b],alpha:1,duration:300,hold:1300,yoyo:true,onComplete:()=>{a.destroy();b.destroy()}})
+ }
+ cur(){return this.Q[this.n]}
+ upd(){const P=this,t=P.tier();P.ebar.width=240*(P.ehp/5);P.hearts.forEach((h,i)=>h.setAlpha(i<P.hp?1:.15));P.coinT.setText('LUZ '+P.coins);P.streakT.setText(P.streak>0?'RACHA x'+P.streak:'');
+  P.tierT.setText(this.TI[Math.min(t,3)].n+'  '+Math.min(P.n%5+1,5)+'/5');
+  P.trail.forEach((s,i)=>{const m=P.n-P.lv*5;s.setFillStyle(i<m?0x3fd1b0:(i===m?0xf2b632:0x4a3f78))})}
+ msg(t,c){this.msgT.setText(t).setColor(c||'#f4e4bc')}
+ flash(o,c){o.setTintFill(c||0xffffff);this.time.delayedCall(90,()=>o.clearTint())}
+ float(x,y,s,c,sz){const f=T(this,x,y,s,{fontSize:sz||'14px',color:c}).setDepth(20);this.tweens.add({targets:f,y:y-40,alpha:0,duration:800,onComplete:()=>f.destroy()})}
+ burst(x,y,cols,n,spd){const P=this;for(let i=0;i<n;i++){const s=R(4,9),r=P.add.rectangle(x,y,s,s,Phaser.Utils.Array.GetRandom(cols)).setDepth(15);
+  P.tweens.add({targets:r,x:x+R(-spd,spd),y:y+R(-spd,spd),alpha:0,angle:R(-180,180),duration:R(300,600),onComplete:()=>r.destroy()})}}
+ shatter(x,y,n,cols,big){const P=this;for(let i=0;i<n;i++){const s=R(6,big?20:12),r=P.add.rectangle(x+R(-30,30),y+R(-20,20),s,s,Phaser.Utils.Array.GetRandom(cols)).setDepth(15);
+  P.tweens.add({targets:r,x:r.x+R(-170,170),y:r.y+R(-120,200),angle:R(-360,360),alpha:0,duration:R(600,1100),ease:'Quad.easeOut',onComplete:()=>r.destroy()})}}
+ ring(x,y,c){const r=this.add.circle(x,y,10).setStrokeStyle(4,c).setFillStyle(c,0).setDepth(15);this.tweens.add({targets:r,scale:11,alpha:0,duration:700,onComplete:()=>r.destroy()})}
+ ask(){
+  const P=this,q=P.cur();
+  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='orden'?'Toca los pasos en el orden correcto':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
+  const o=Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
+  P.btns.forEach((b,i)=>{b.ref=o[i];b.set(o[i]);b.color(0x2e2552);b.dis=false;b.t.setAlpha(1)});
+  P.tweens.add({targets:P.enemy,scale:P.enemy.scale*1.1,duration:140,yoyo:true})
+ }
+ answer(b){
+  const P=this,q=P.cur();if(P.lock||b.dis)return;sfx.click();
+  if(q.t==='orden'){
+   if(b.ref===q.seq[P.pos]){b.dis=true;b.color(0x1f6b57);P.pos++;b.set(P.pos+'. '+b.ref);
+    if(P.pos<q.seq.length){P.msg('Bien, sigue...');return}
+    P.lock=true;P.right()}
+   else{P.lock=true;b.color(0x7a2d2d);P.wrong()}
+   return}
+  P.lock=true;
+  if(b.ref===q.ok){b.color(0x1f6b57);P.right()}
+  else{b.color(0x7a2d2d);const c=P.btns.find(x=>x.ref===q.ok);if(c)c.color(0x1f6b57);P.wrong()}
+ }
+ right(){
+  const P=this,q=P.cur();sfx.ok();P.msg('Correcto · '+q.ex,'#3fd1b0');
+  let crit=false;P.streak++;if(P.streak>=3){crit=true;P.streak=0}
+  P.coins+=(P.read?2:0);P.fails=0;P.attack(crit)
+ }
+ wrong(){
+  const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.msg('Revisa '+q.ref+': '+q.ex,'#ff8a7a');P.enemyHit()
+ }
+ attack(crit){
+  const P=this;
+  P.tweens.add({targets:P.hero,y:P.hero.y-26,duration:120,yoyo:true});
+  const pr=P.add.rectangle(P.hero.x,P.hero.y-30,crit?18:10,crit?18:10,crit?0xffffff:0xf2b632);
+  P.tweens.add({targets:pr,x:P.enemy.x,y:P.enemy.y,duration:260,onComplete:()=>{
+   pr.destroy();sfx.hit();P.flash(P.enemy);P.cameras.main.shake(120,.01);
+   P.burst(P.enemy.x,P.enemy.y,[0xf2b632,0xffffff,0x3fd1b0],crit?24:10,crit?110:60);
+   if(crit){sfx.crit();P.cameras.main.flash(160,255,220,120);P.ring(P.enemy.x,P.enemy.y,0xf2b632);P.float(P.enemy.x,P.enemy.y-60,'¡CRÍTICO! +10','#ffffff','10px')}
+   P.float(P.enemy.x,P.enemy.y-34,'-1','#f2b632');
+   P.n++;P.ehp=P.n%5===0?0:5-(P.n%5);P.upd();
+   P.time.delayedCall(2000,()=>{if(P.n%5===0){if(P.lv===3)P.bossDown();else P.levelDone()}else P.ask()})
+  }})
+ }
+ enemyHit(){
+  const P=this;
+  P.tweens.add({targets:P.enemy,y:P.enemy.y+40,duration:140,yoyo:true,onComplete:()=>{
+   if(P.shield){P.shield=false;sfx.heal();P.flash(P.hero,0x3f8fd1);P.ring(P.hero.x,P.hero.y,0x3f8fd1);P.float(P.hero.x,P.hero.y-44,'¡BLOQUEO!','#7fb7ff','10px');P.time.delayedCall(2600,()=>P.ask());return}
+   sfx.hit();P.cameras.main.shake(160,.015);P.flash(P.hero,0xff8a7a);if(!P.studio)P.hp--;P.upd();
+   P.float(P.hero.x,P.hero.y-44,'-1','#ff8a7a');
+   if(P.hp<=0)P.time.delayedCall(900,()=>P.end(false));else P.time.delayedCall(2600,()=>P.ask())
+  }})
+ }
+ tierUp(){
+  const P=this,e=P.enemy;sfx.boom();P.speech.setText('');
+  P.cameras.main.shake(300,.02);P.cameras.main.flash(200,255,255,255);
+  P.shatter(e.x,e.y,32,[0x5b3a8c,0xff8a7a,0xffffff],0);P.ring(e.x,e.y,0xff8a7a);
+  e.setVisible(false);P.hp=Math.min(5,P.hp+2);P.upd();P.msg('Nivel superado · +2 vidas · habilidades renovadas','#f2b632');
+  P.time.delayedCall(1100,()=>{P.tierSetup();sfx.up();e.setVisible(true).setScale(0);
+   P.tweens.add({targets:e,scale:1+P.tier()*.12,duration:500,ease:'Back.easeOut',onComplete:()=>P.time.delayedCall(1300,()=>P.ask())})})
+ }
+ bossDown(){
+  const P=this,e=P.enemy;P.lock=true;music(false);P.speech.setText('');
+  P.tweens.timeScale=.35;P.time.timeScale=.35;sfx.boom();
+  P.cameras.main.flash(300,255,255,255);P.cameras.main.shake(800,.025);
+  P.shatter(e.x,e.y,70,[0x5b3a8c,0xff8a7a,0xf2b632,0xffffff],1);
+  P.ring(e.x,e.y,0xffffff);P.ring(e.x,e.y,0xf2b632);P.time.delayedCall(300,()=>P.ring(e.x,e.y,0xff8a7a));
+  e.setVisible(false);P.ename.setText('¡DERROTADA!').setColor('#f2b632');P.msg('','#fff');
+  P.time.delayedCall(650,()=>{P.tweens.timeScale=1;P.time.timeScale=1;P.end(true)})
+ }
+ hint(free){
+  const P=this,q=P.cur();free=free||P.fails>=2;if(P.lock||P.hinted)return false;
+  if(!free&&P.coins<P.hc){P.msg('No tienes Luz suficiente','#ff8a7a');return false}
+  const t=q.t==='orden'?P.btns.find(b=>b.ref===q.seq[P.pos]&&!b.dis):P.btns.find(b=>b.ref!==q.ok&&!b.dis);
+  if(!t)return false;
+  if(q.t==='orden')t.color(0x2d4f9c);else{t.dis=true;t.color(0x1b1630);t.t.setAlpha(.3)}
+  if(!free)P.coins-=P.hc;P.hinted=true;P.hintsUsed=true;sfx.click();P.msg('Pista usada','#a79bd6');P.upd();return true
+ }
+ readP(){
+  const P=this,q=P.cur();if(P.lock||P.ovl)return;
+  if(q.p)P.read=true;
+  const c=P.ovl=P.add.container(0,0).setDepth(40);
+  const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
+  const pa=P.add.rectangle(180,270,320,340,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
+  const t1=T(P,180,128,'PERGAMINO · '+q.ref,{fontSize:'9px',color:'#6b4a2b',wordWrap:{width:290}});
+  const t2=T(P,180,250,q.p||'Este nodo no tiene pergamino. Razona con lo que ya investigaste.',{fontSize:'9px',color:'#1b1630',wordWrap:{width:290},lineSpacing:8});
+  const t3=T(P,180,356,'Paráfrasis de prueba. En el juego real se lee el texto bíblico completo. Leer antes de responder da +2 Luz.',{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:290},lineSpacing:4});
+  const cb=btn(P,180,420,160,40,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
+  c.add([bg,pa,t1,t2,t3,cb.r,cb.t]);sfx.click()
+ }
+ ability(){
+  const P=this;if(P.abUsed||P.lock)return;const k=P.H.k;
+  if(k==='moi'){if(!P.hint(true))return}
+  else if(k==='dav'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto será crítico','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else{P.shield=true;P.msg('¡Escudo listo! Cubre tu próximo error','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x3f8fd1)}
+  sfx.up();P.abUsed=true;P.abB.t.setAlpha(.3);P.abB.r.setAlpha(.5)
+ }
+ pray(){
+  const P=this;if(P.lock||P.healed||P.hp>=5)return;
+  P.healed=true;P.hp++;sfx.heal();P.ring(P.hero.x,P.hero.y,0x3fd1b0);P.upd();P.msg('Recuperas 1 vida','#3fd1b0');P.prayB.t.setAlpha(.3)
+ }
+ levelDone(){
+  const P=this,e=P.enemy;sfx.boom();P.speech.setText('');
+  P.cameras.main.shake(300,.02);P.cameras.main.flash(200,255,255,255);
+  P.shatter(e.x,e.y,50,[0x5b3a8c,0xff8a7a,0xf2b632,0xffffff],1);P.ring(e.x,e.y,0xffffff);
+  e.setVisible(false);P.ename.setText('¡DERROTADO!').setColor('#f2b632');P.msg('','#fff');
+  P.time.delayedCall(1200,()=>P.end(true))
+ }
+ end(win){
+  const P=this,full=P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm={hero:P.H,b:P.bi,studio:P.studio,level:P.lv};
+  P.lock=true;music(false);win?sfx.win():sfx.lose();
+  if(win){P.coins+=10;const a=SAVE[P.bi]||(SAVE[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);try{localStorage.setItem('pgs',JSON.stringify(SAVE))}catch(e){}}
+  P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
+  const ti=T(P,180,150,win?(full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
+  if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
+  T(P,180,win?330:260,win?(full?'Pieza de Sion:\n'+P.B.piece+'\nAliado: '+P.B.ally+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+'Estrellas: '+st+'/5\n+10 Luz\nLuz: '+P.coins:'Caíste en el nivel '+(P.lv+1)+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
+  const b=btn(P,180,500,280,48,win?'VOLVER AL MAPA':'REINTENTAR NIVEL',0xf2b632,()=>win?P.scene.start('Mapa',prm):P.scene.start('Batalla',prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
+  if(!win){const c=btn(P,180,556,280,40,'IR AL MAPA',0x251d44,()=>P.scene.start('Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
+  else{
+   P.tweens.add({targets:ti,scale:1.1,duration:500,yoyo:true,repeat:-1});
+   const cols=[0xf2b632,0x3fd1b0,0xff8a7a,0xffffff,0x7fb7ff];
+   P.time.addEvent({delay:full?70:140,loop:true,callback:()=>{const z=R(5,10),r=P.add.rectangle(R(0,W),-10,z,z,Phaser.Utils.Array.GetRandom(cols)).setDepth(30);
+    P.tweens.add({targets:r,y:H+20,x:r.x+R(-40,40),angle:R(-360,360),duration:R(1800,3000),onComplete:()=>r.destroy()})}})
+  }
+ }
+}
+document.fonts.load('10px "Press Start 2P"').catch(()=>{}).then(()=>{
+ new Phaser.Game({type:Phaser.AUTO,parent:'game',width:W,height:H,pixelArt:true,backgroundColor:'#1b1630',
+  scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},scene:[Select,Mapa,Batalla]})
+});
+</script>
+</body>
+</html>

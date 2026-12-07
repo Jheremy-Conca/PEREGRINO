@@ -26,15 +26,15 @@ Fuente: capítulo 5 («Dios el Espíritu Santo», pp. 67-75) del libro de las 28
 | 3 Profundo | Verdaderamente Dios | **El Dios Menor** | Hch 5:3-4 · Gn 1:2 y Sal 104:30 · Ro 8:11 · *ordenar*: la vida de Jesús por el Espíritu · 1 Co 12:4-6 |
 | 4 Maestro | Su obra en nosotros | **El Fuego Extraño** | Jn 16:8-11 · Jn 16:13-14 contra «el Espíritu me reveló algo contrario a la Biblia» · *ordenar*: Hch 19:1-6 · 2 Co 3:18 · Jn 16:7 contra «mejor que Jesús se quedara» |
 
-### Jefes (propuesta)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **nube oscura** sin rostro claro: representa la idea de que el Espíritu es solo una fuerza o una influencia. Cambia de color por nivel (gris, gris azulado, morado y oscuro) y lleva los mismos accesorios acumulativos de las otras creencias: cadenas, páginas rotas, corona, alas y llamas.
 - **El Espíritu Ausente**: «el Espíritu fue solo para los apóstoles». Lo refutan Jn 14:16 («para siempre») y Hch 2:17 («toda carne»).
 - **La Fuerza Sin Rostro**: el Espíritu como energía impersonal. Los retos muestran que habla, elige, se entristece, intercede y decide.
 - **El Dios Menor**: el Espíritu como algo inferior a Dios.
 - **El Fuego Extraño** (Lv 10:1): una falsa «espiritualidad» que contradice la Escritura o quita a Cristo del centro. Es el jefe final.
 
-### Aliado y pieza de Sion (propuesta: confirmar con `GAME_DESIGN.md`)
-- **Aliado: Bezalel.** Fue «lleno del Espíritu de Dios» para construir el santuario (Éx 31:3); el libro lo menciona entre los capacitados por el Espíritu. Encaja con el juego: es un constructor, y el jugador construye Sion. Si `GAME_DESIGN.md` (sección 5) dice otro, se cambia en `contenido/creencias.json` y en el prototipo.
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
+- **Aliado: Bezalel.** Fue «lleno del Espíritu de Dios» para construir el santuario (Éx 31:3); el libro lo menciona entre los capacitados por el Espíritu. Encaja con el juego: es un constructor, y el jugador construye Sion.
 - **Pieza de Sion: Candelabro de Oro** (Zac 4:2-6: «no con ejército ni con fuerza, sino con mi Espíritu»).
 
 Textos de la declaración oficial incluidos: Gn 1:2 (la declaración cita Gn 1:1-2); Lc 1:35; Lc 4:18; Hch 10:38 (en la explicación); Hch 1:8; 2 Co 3:18; Jn 14:16-18; Jn 16:7-13. Faltan 2 Pe 1:21 (ya está en la creencia 1), Ef 4:11-12, Jn 14:26 y Jn 15:26-27 (Jn 15:26 está en la creencia 2). Son candidatos para nodos de repaso.

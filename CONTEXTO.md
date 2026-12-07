@@ -44,7 +44,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista y 5 Bezalel (propuestos; confirmar con la lista de `GAME_DESIGN.md`).
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista (propuesto; confirmar con la lista de `GAME_DESIGN.md`) y 5 Bezalel (aprobado por el autor, 7 dic 2026).
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7.
@@ -76,7 +76,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 2 | La Trinidad | El Dios No Conocido, El Dios Limitado, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
 | 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
 | 4 | Dios el Hijo | El Falso Mesías, El Simple Maestro, El Fantasma, La Serpiente Antigua | Juan el Bautista (propuesto) | Trono del Cordero |
-| 5 | Dios el Espíritu Santo | El Espíritu Ausente, La Fuerza Sin Rostro, El Dios Menor, El Fuego Extraño | Bezalel (propuesto) | Candelabro de Oro |
+| 5 | Dios el Espíritu Santo | El Espíritu Ausente, La Fuerza Sin Rostro, El Dios Menor, El Fuego Extraño | Bezalel (aprobado) | Candelabro de Oro (aprobado) |
 
 Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.
 

@@ -25,14 +25,14 @@ Fuente: capítulo 7 («La naturaleza humana», pp. 87-108) del libro de las 28 c
 | 3 Profundo | La caída | **La Primera Mentira** | Gn 3:1-5 · Gn 3:6 · Gn 3:11-13 · *ordenar*: Gn 3:7-8 · Ro 5:12 |
 | 4 Maestro | Restaurados | **El Corazón de Piedra** | Sal 51:5, 10 contra «nací bueno» · Ro 7:19, 24-25 contra «yo solo puedo» · Gn 3:15 · *ordenar*: del plan antes de la creación a la cruz · 2 Co 5:18-20 contra «solo falta ciencia y educación» |
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **vasija de barro rota** con una grieta (Jer 18; Is 64:8: Dios es el alfarero). Representa la imagen de Dios desfigurada. Cambia de color por nivel (barro, barro oscuro, morado y oscuro) y lleva los accesorios acumulativos de siempre.
 - **El Sin Origen**: el ser humano como producto del azar, sin Padre. Lo responde Lc 3:38.
 - **El Alma Fugitiva**: el alma como algo separado que escapa del cuerpo y sigue consciente.
 - **La Primera Mentira**: «no moriréis» (Gn 3:4).
 - **El Corazón de Piedra** (Ez 11:19): la naturaleza caída que no puede cambiarse sola.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Adán.** Es el primer hombre y el centro del capítulo: formado del polvo, caído y con la primera promesa de redención.
 - **Pieza de Sion: Casa del Alfarero** (Jer 18:1-6; Is 64:8: «nosotros barro, y tú el que nos formaste»).
 

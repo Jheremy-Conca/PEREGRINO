@@ -2,7 +2,7 @@
 
 Uso: python3 herramientas/json_a_prototipo.py 1
 Reemplaza el bloque entre «// <creencia-N>» y «// </creencia-N>» del prototipo.
-(Las creencias 1 a 9 tienen marcadores. Para una creencia nueva, agrega sus marcadores y su entrada en VARS.)
+(Las creencias 1 a 10 tienen marcadores. Para una creencia nueva, agrega sus marcadores y su entrada en VARS.)
 """
 import json, re, sys
 from pathlib import Path
@@ -10,7 +10,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 JSON = RAIZ / "contenido" / "creencias.json"
 HTML = RAIZ / "prototipo" / "peregrino-prototipo.html"
-VARS = {1: ("TIERS", "Q"), 2: ("T2", "Q2"), 3: ("T3", "Q3"), 4: ("T4", "Q4"), 5: ("T5", "Q5"), 6: ("T6", "Q6"), 7: ("T7", "Q7"), 8: ("T8", "Q8"), 9: ("T9", "Q9")}
+VARS = {1: ("TIERS", "Q"), 2: ("T2", "Q2"), 3: ("T3", "Q3"), 4: ("T4", "Q4"), 5: ("T5", "Q5"), 6: ("T6", "Q6"), 7: ("T7", "Q7"), 8: ("T8", "Q8"), 9: ("T9", "Q9"), 10: ("T10", "Q10")}
 TINTES = ["0xffffff", "0xbbddff", "0xffd9a0", "0xff9a9a"]
 
 def js(v):
@@ -30,8 +30,10 @@ def bloque(n, creencia):
         items = ",\n".join(nodo(x) for x in nv["nodos"])
         f = nv["jefeFicha"]
         ficha = f["aspecto"] + "\n\nSu mentira: " + f["mentira"] + "\n\nCómo vencerlo: " + f["comoVencerlo"]
-        niveles.append("{n:%s,s:%s,e:%s,ef:%s,tint:%s,hc:%d,items:[\n%s]}" % (
-            js(nv["nombre"]), js(nv["subtitulo"]), js(nv["jefe"]), js(ficha), TINTES[i], nv["costoPistaLuz"], items))
+        # "transformacion" (opcional): el jefe no se destruye, se transforma (ej. Saulo -> Pablo)
+        tr = (",tr:" + js(nv["transformacion"])) if nv.get("transformacion") else ""
+        niveles.append("{n:%s,s:%s,e:%s,ef:%s,tint:%s,hc:%d%s,items:[\n%s]}" % (
+            js(nv["nombre"]), js(nv["subtitulo"]), js(nv["jefe"]), js(ficha), TINTES[i], nv["costoPistaLuz"], tr, items))
     return (f"// <creencia-{n}> (generado con herramientas/json_a_prototipo.py; no editar a mano)\n"
             f"const {t}=[\n" + ",\n".join(niveles) + "\n];\n"
             f"const {q}=[];{t}.forEach((t,i)=>t.items.forEach(x=>{{x.tier=i;{q}.push(x)}}));\n"

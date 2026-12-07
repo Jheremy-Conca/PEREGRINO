@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 27 escritas con base en los capítulos 1 a 27 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 28 escritas con base en los capítulos 1 a 28 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -10470,6 +10470,392 @@
       "...RRYYYYYRR....S.",
       "....rRRRRRr.....S.",
       "..rrrrrrrrrrrr..S."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "nombre": "La Tierra Nueva",
+   "nombreCorto": "TIERRA NUEVA",
+   "aliadoQueDesbloquea": "Isaías",
+   "piezaDeSion": "Las Puertas de Perla",
+   "fuente": "Escrita a partir del capítulo 28 del libro de las 28 creencias (La Tierra Nueva). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una tierra real",
+     "jefe": "EL CIELO DE NUBES",
+     "jefeFicha": {
+      "aspecto": "Una figura sin cuerpo sentada en una nube, con un arpa y nada que hacer.",
+      "mentira": "«El cielo es flotar en una nube sin cuerpo, lejos de esta tierra.»",
+      "comoVencerlo": "Dios hará «cielos nuevos y tierra nueva» (2 P 3:13): un hogar real para personas reales."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 5:5).\n¿Qué recibirán por heredad los mansos?",
+       "referencia": "Mateo 5:5",
+       "explicacion": "La herencia de los salvos es esta tierra renovada, no un lugar sin forma ni cuerpo.",
+       "pergamino": "Bienaventurados los mansos, porque ellos recibirán la tierra por heredad.",
+       "respuestaCorrecta": "La tierra",
+       "distractores": [
+        "Una nube en el cielo",
+        "Las riquezas del rey",
+        "Un lugar en el templo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 37:11, 29).\n¿Dónde vivirán para siempre los justos?",
+       "referencia": "Salmo 37:11, 29",
+       "explicacion": "El plan del Edén se cumple: los justos habitarán la tierra para siempre (Sal 115:16).",
+       "pergamino": "Pero los mansos heredarán la tierra, y se recrearán con abundancia de paz. Los justos heredarán la tierra, y vivirán para siempre sobre ella.",
+       "respuestaCorrecta": "Sobre la tierra que heredarán",
+       "distractores": [
+        "En el seol, esperando el juicio",
+        "En un paraíso lejos de la tierra",
+        "En las nubes, sin un cuerpo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los tres mundos de los que habla Pedro:",
+       "referencia": "2 Pedro 3:5-7, 13",
+       "explicacion": "El tercer mundo será tan real como los dos primeros, y en él morará la justicia.",
+       "pergamino": "Por la palabra de Dios fueron hechos los cielos y la tierra, y el mundo de entonces pereció anegado en agua; pero la tierra que existe ahora está guardada para el fuego. Y nosotros esperamos cielos nuevos y tierra nueva, en los cuales mora la justicia.",
+       "secuenciaCorrecta": [
+        "Por la palabra de Dios fueron los cielos y la tierra",
+        "El mundo de entonces pereció en el agua",
+        "La tierra de ahora está guardada para el fuego",
+        "Esperamos cielos nuevos y tierra nueva"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 21:1).\n¿Qué ya no existía en la tierra nueva que vio Juan?",
+       "referencia": "Apocalipsis 21:1",
+       "explicacion": "Es esta misma tierra, purificada por fuego y renovada: nos parecerá conocida, nuestro hogar.",
+       "pergamino": "Vi un cielo nuevo y una tierra nueva; porque el primer cielo y la primera tierra pasaron, y el mar ya no existía más.",
+       "respuestaCorrecta": "El mar",
+       "distractores": [
+        "Los ríos",
+        "Los montes",
+        "Los árboles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:10).\n¿Qué pedimos en el Padre Nuestro acerca de la voluntad de Dios?",
+       "referencia": "Mateo 6:10",
+       "explicacion": "Cuando la Nueva Jerusalén baje a la tierra, esta oración se cumplirá más allá de lo esperado.",
+       "pergamino": "Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra.",
+       "respuestaCorrecta": "Que se haga en la tierra como en el cielo",
+       "distractores": [
+        "Que solo se haga en el cielo, lejos de aquí",
+        "Que se cumpla cuando dejemos la tierra",
+        "Que la conozcan solo los sacerdotes"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......GGGGG.......",
+      "......WWWWW.......",
+      "......WKWKW.......",
+      "......WWKWW...G...",
+      "......WWWWW..GYG..",
+      ".....WWWWWWW.G.G..",
+      "....WWWWWWWWWGYG..",
+      "...ssWWWWWWWss.G..",
+      "..sWWWWWWWWWWWWs..",
+      ".sWWWWWWWWWWWWWWs.",
+      "sWWWWWWWWWWWWWWWWs",
+      ".sssWWWsssWWWsss..",
+      "....sss...sss....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La ciudad de Dios",
+     "jefe": "LOS DE AFUERA",
+     "jefeFicha": {
+      "aspecto": "Una figura encorvada, como un perro, junto a la puerta cerrada de la ciudad.",
+      "mentira": "«Entraré a la ciudad con mis pecados; Dios no puede dejarme afuera.»",
+      "comoVencerlo": "Solo entran los que lavan sus ropas (Ap 22:14); en la tierra nueva el pecado no entra jamás."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 11:9-10).\n¿Qué esperaba Abraham mientras vivía en tiendas?",
+       "referencia": "Hebreos 11:9-10",
+       "explicacion": "La Nueva Jerusalén es la ciudad que buscaban los patriarcas; allí Jesús prepara moradas (Jn 14:2).",
+       "pergamino": "Por la fe habitó como extranjero en la tierra prometida, morando en tiendas con Isaac y Jacob; porque esperaba la ciudad que tiene fundamentos, cuyo arquitecto y constructor es Dios.",
+       "respuestaCorrecta": "La ciudad cuyo arquitecto es Dios",
+       "distractores": [
+        "Volver a su casa en Ur de los caldeos",
+        "Que sus hijos le edificaran un palacio",
+        "Conquistar las ciudades de Canaán"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 21:2).\n¿Cómo vio Juan descender la nueva Jerusalén?",
+       "referencia": "Apocalipsis 21:2",
+       "explicacion": "Jerusalén significa «ciudad de paz»; la nueva hará honor a su nombre como capital del universo.",
+       "pergamino": "Y yo Juan vi la santa ciudad, la nueva Jerusalén, descender del cielo, de Dios, dispuesta como una esposa ataviada para su marido.",
+       "respuestaCorrecta": "Como una esposa ataviada para su marido",
+       "distractores": [
+        "Como un ejército listo para la batalla",
+        "Como una nube oscura sobre el mar",
+        "Como un templo levantado por manos humanas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 21:21).\n¿De qué estaban hechas las doce puertas de la ciudad?",
+       "referencia": "Apocalipsis 21:21",
+       "explicacion": "La perla nace del sufrimiento: entramos por el sufrimiento infinito de Cristo.",
+       "pergamino": "Las doce puertas eran doce perlas; cada una de las puertas era una perla. Y la calle de la ciudad era de oro puro, transparente como vidrio.",
+       "respuestaCorrecta": "Cada una, de una sola perla",
+       "distractores": [
+        "De oro puro, transparente como vidrio",
+        "De jaspe y de zafiro",
+        "De bronce bruñido"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que le mostró el ángel a Juan:",
+       "referencia": "Apocalipsis 22:1-2",
+       "explicacion": "El árbol que se perdió en el Edén vuelve: su fruto quita la vejez y el cansancio (Gn 3:22).",
+       "pergamino": "Después me mostró un río limpio de agua de vida, que salía del trono de Dios y del Cordero. En medio de la calle de la ciudad, y a uno y otro lado del río, estaba el árbol de la vida; y las hojas del árbol eran para la sanidad de las naciones.",
+       "secuenciaCorrecta": [
+        "Un río de agua de vida sale del trono",
+        "Corre en medio de la calle de la ciudad",
+        "A cada lado del río, el árbol de la vida",
+        "Sus hojas son para sanidad de las naciones"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 22:14-15).\n¿Quiénes tienen derecho a entrar por las puertas en la ciudad?",
+       "referencia": "Apocalipsis 22:14-15",
+       "explicacion": "Afuera quedan los que aman y hacen mentira: la tierra nueva sigue nueva porque el pecado no entra (Ap 21:8).",
+       "pergamino": "Bienaventurados los que lavan sus ropas, para tener derecho al árbol de la vida, y para entrar por las puertas en la ciudad. Mas los perros estarán afuera, y los hechiceros, los fornicarios, los homicidas, los idólatras, y todo aquel que ama y hace mentira.",
+       "respuestaCorrecta": "Los que lavan sus ropas",
+       "distractores": [
+        "Los que nacieron en Jerusalén",
+        "Los que hicieron más obras",
+        "Todos, aunque amen la mentira"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..........GGGGGGGG",
+      "..........GYYYYYYG",
+      "..........GYWWWWYG",
+      "..........GYWWWWYG",
+      "..........GYWWWWYG",
+      "...bbb....GYWWWWYG",
+      "..bbbbbb..GYWWWWYG",
+      "..bKbbbbb.GYWWWWYG",
+      "..bbbbbRb.GYWWWWYG",
+      "...bbbbb..GYWWWWYG",
+      "..bbbbbb..GYYYYYYG",
+      "..bb..bb..GGGGGGGG",
+      "..b....b..GGGGGGGG",
+      "EEEEEEEEEEEEEEEEEE"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Edificarán casas",
+     "jefe": "EL ABURRIMIENTO",
+     "jefeFicha": {
+      "aspecto": "Una figura gris que bosteza sentada en un banco, mirando un reloj.",
+      "mentira": "«La eternidad será aburrida: siglos sin nada nuevo que hacer.»",
+      "comoVencerlo": "Edificarán, plantarán, aprenderán y servirán (Is 65:21; Ap 22:3): siempre habrá nuevas maravillas que admirar."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que Dios promete en Isaías 65:",
+       "referencia": "Isaías 65:21-25",
+       "explicacion": "La vida allí restaura el plan del Edén: crear, cultivar y disfrutar en paz (Gn 2:15).",
+       "pergamino": "Edificarán casas, y morarán en ellas; plantarán viñas, y comerán el fruto de ellas. Y antes que clamen, responderé yo. El lobo y el cordero serán apacentados juntos; no afligirán, ni harán mal en todo mi santo monte.",
+       "secuenciaCorrecta": [
+        "Edificarán casas y morarán en ellas",
+        "Plantarán viñas y comerán su fruto",
+        "Antes que clamen, Dios responderá",
+        "El lobo y el cordero pacerán juntos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 8:11).\n¿Con quiénes se sentarán los que vengan del oriente y del occidente?",
+       "referencia": "Mateo 8:11",
+       "explicacion": "Allí cada uno conserva su nombre: reconoceremos a los que amamos, como reconocieron a Jesús resucitado.",
+       "pergamino": "Y os digo que vendrán muchos del oriente y del occidente, y se sentarán con Abraham e Isaac y Jacob en el reino de los cielos.",
+       "respuestaCorrecta": "Con Abraham, Isaac y Jacob",
+       "distractores": [
+        "Con los reyes de la tierra",
+        "Con los doce sumos sacerdotes",
+        "Con los sabios de Babilonia"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 22:29-30).\nSegún Jesús, ¿cómo serán en la resurrección?",
+       "referencia": "Mateo 22:29-30",
+       "explicacion": "Dios no quitará el bien a nadie (Sal 84:11): tendrá algo aún mejor, y nadie estará solo.",
+       "pergamino": "Respondiendo Jesús, les dijo: Erráis, ignorando las Escrituras y el poder de Dios. Porque en la resurrección ni se casarán ni se darán en casamiento, sino serán como los ángeles de Dios en el cielo.",
+       "respuestaCorrecta": "Como los ángeles: ni se casan ni se dan en casamiento",
+       "distractores": [
+        "Cada uno vuelve a casarse con su primer esposo",
+        "Se casan otra vez con quien ellos escojan",
+        "Viven como hoy, cada uno con todas sus familias juntas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 22:3-5).\n¿Qué harán los siervos de Dios en la ciudad?",
+       "referencia": "Apocalipsis 22:3-5",
+       "explicacion": "Reinarán con él para siempre y contarán su amor al universo; la ciencia favorita será la de la cruz.",
+       "pergamino": "Y no habrá más maldición; y el trono de Dios y del Cordero estará en ella, y sus siervos le servirán, y verán su rostro, y su nombre estará en sus frentes. No habrá allí más noche; y reinarán por los siglos de los siglos.",
+       "respuestaCorrecta": "Le servirán y verán su rostro",
+       "distractores": [
+        "Descansarán sin hacer nada",
+        "Esperarán el fin de los siglos",
+        "Cantarán sin ver nunca a Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 66:22-23).\n¿Cada cuánto vendrán todos a adorar ante Dios?",
+       "referencia": "Isaías 66:22-23",
+       "explicacion": "El sábado del Edén sigue en la eternidad: los salvos adorarán juntos semana tras semana.",
+       "pergamino": "Porque como los cielos nuevos y la nueva tierra que yo hago permanecerán delante de mí, así permanecerá vuestra descendencia. Y de día de reposo en día de reposo, vendrán todos a adorar delante de mí, dijo Jehová.",
+       "respuestaCorrecta": "De día de reposo en día de reposo",
+       "distractores": [
+        "Solo una vez al año, en la fiesta",
+        "Cada vez que cada uno lo desee",
+        "Solo el primer día de cada semana"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......aaaa........",
+      ".....aaaaaa.......",
+      ".....aKaaKa.......",
+      ".....aaaaaa..SSS..",
+      ".....aaKKaa.SWKWS.",
+      "......aKKa..SWKKS.",
+      "....aaaaaaa.SWWWS.",
+      "...aaaaaaaaa.SSS..",
+      "...a.aaaaa.a......",
+      "...F.aaaaa.F......",
+      ".....aa.aa........",
+      "....SSSSSSSS......",
+      "....S......S......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "No habrá más",
+     "jefe": "EL PECADO",
+     "jefeFicha": {
+      "aspecto": "Una sombra negra de muchas caras y ojos rojos: la raíz de todo mal.",
+      "mentira": "«Volveré a levantarme; el universo nunca se librará de mí.»",
+      "comoVencerlo": "«La aflicción no se levantará dos veces» (Nah 1:9): Dios hace nuevas todas las cosas (Ap 21:5)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que oyó Juan desde el trono:",
+       "referencia": "Apocalipsis 21:3-5",
+       "explicacion": "El propósito de «Dios con nosotros» se cumple: el Padre y el Hijo viven con su pueblo para siempre.",
+       "pergamino": "Y oí una gran voz del cielo que decía: He aquí el tabernáculo de Dios con los hombres, y él morará con ellos. Enjugará Dios toda lágrima; y ya no habrá muerte, ni llanto, ni dolor. Y el que estaba en el trono dijo: He aquí, yo hago nuevas todas las cosas.",
+       "secuenciaCorrecta": [
+        "Una gran voz sale del cielo",
+        "El tabernáculo de Dios está con los hombres",
+        "Enjugará toda lágrima; no habrá más muerte",
+        "Yo hago nuevas todas las cosas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 35:5-6).\n¿Qué pasará con el cojo y con el mudo?",
+       "referencia": "Isaías 35:5-6",
+       "explicacion": "Desaparece toda huella del pecado; solo Cristo conservará las marcas de la cruz.",
+       "pergamino": "Entonces los ojos de los ciegos serán abiertos, y los oídos de los sordos se abrirán. Entonces el cojo saltará como un ciervo, y cantará la lengua del mudo; porque aguas serán cavadas en el desierto, y torrentes en la soledad.",
+       "respuestaCorrecta": "El cojo saltará y el mudo cantará",
+       "distractores": [
+        "Serán sanados poco a poco con los siglos",
+        "Seguirán igual, pero sin sentir dolor",
+        "Vivirán en una ciudad aparte"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 33:24).\n¿Qué le pasará al pueblo que more en la ciudad?",
+       "referencia": "Isaías 33:24",
+       "explicacion": "Nadie enfermará: las hojas del árbol de la vida restauran a los redimidos a la imagen de Dios (Ap 22:2).",
+       "pergamino": "No dirá el morador: Estoy enfermo; al pueblo que more en ella le será perdonada la iniquidad.",
+       "respuestaCorrecta": "Le será perdonada la iniquidad",
+       "distractores": [
+        "Pagará sus pecados con trabajo",
+        "Olvidará el nombre de su Dios",
+        "Vivirá con temor del enemigo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si el pecado empezó una vez, podrá volver a empezar».\n¿Qué promete Nahúm?",
+       "referencia": "Nahúm 1:9",
+       "explicacion": "El recuerdo de lo que costó el pecado y la justicia de Dios, vista por todos, aseguran que nunca volverá.",
+       "pergamino": "¿Qué pensáis contra Jehová? Él hará consumación; la aflicción no se levantará dos veces.",
+       "respuestaCorrecta": "La aflicción no se levantará dos veces",
+       "distractores": [
+        "El pecado volverá, pero será vencido otra vez",
+        "Cada mil años habrá una nueva prueba",
+        "Satanás tendrá otra oportunidad de arrepentirse"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 5:13).\nAl final, ¿quiénes alaban al que está en el trono y al Cordero?",
+       "referencia": "Apocalipsis 5:13",
+       "explicacion": "El gran conflicto ha terminado: todo el universo declara que Dios es amor, por los siglos de los siglos.",
+       "pergamino": "Y a todo lo creado que está en el cielo, y sobre la tierra, y debajo de la tierra, y en el mar, oí decir: Al que está sentado en el trono, y al Cordero, sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos.",
+       "respuestaCorrecta": "Toda criatura en el cielo, la tierra y el mar",
+       "distractores": [
+        "Solo los ángeles que nunca cayeron, junto al trono",
+        "Solo los veinticuatro ancianos",
+        "Solo los que fueron trasladados vivos"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".......KKKK.......",
+      ".....KKKKKKKK.....",
+      "...KKRKKKKKKRKK...",
+      "..KKKKKKKRKKKKKK..",
+      ".KKRKKKKKKKKKRKKK.",
+      ".KKKKKKKKKKKKKKKK.",
+      "KKKKKRRKKKKRRKKKKK",
+      "KKKKKKKKKKKKKKKKKK",
+      "KKKKKKKKKKKKKKKKKK",
+      ".KKKKKWWWWWWKKKK..",
+      ".KKKKKKWKWKKKKKKK.",
+      "..KKKKKKKKKKKKKK..",
+      "..K.KK.KK.KK.KK...",
+      ".K..K..K...K..K..."
      ]
     }
    ]

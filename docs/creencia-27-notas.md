@@ -26,13 +26,13 @@ Fuente: capítulo 27 («El milenio y el fin del pecado», desde la p. 403) del l
 
 No se repiten pasajes de otras creencias. Ya estaban usados: Jn 14:1-3, 1 Ts 4:16-17, Lv 16:8-22, Ap 19:19-20, Fil 2:5-11, Ez 28:12-17, Mt 10:28, Mt 25:40, Dn 7:9-14 y 7:25-26, 2 P 3:8-9. Se dejan para la creencia 28: Ap 21:1-5 y 2 P 3:13.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Prisionero del Abismo** (Ap 20:1-3): Satanás atado mil años en la tierra desolada. El ordenar del nivel 1 cuenta su historia. Es distinto de Lucifer y del Gran Dragón (creencia 8) en nombre y dibujo.
 - **Los Ángeles Caídos** (Jud 6): el reto 2.5 cuenta su historia; el 2.4 muestra que los santos los juzgarán.
 - **Gog y Magog** (Ap 20:8): las naciones que Satanás engaña al final; el ordenar del nivel 3 cuenta su historia.
 - **El Tormento sin Fin**: la enseñanza de un infierno que arde para siempre. Jefe abstracto; los retos del nivel 4 la desmienten.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Noé.** Halló gracia y fue guardado en el arca cuando el diluvio «se los llevó a todos» (Gn 6:8; Mt 24:39); Jesús comparó su venida con aquellos días. Habilidad: escudo.
 - **Pieza de Sion: El Gran Trono Blanco** (Ap 20:11): donde se cierra el juicio y la justicia de Dios queda clara para todos.
 

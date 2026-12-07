@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 y 2 rehechas con base en los capítulos 1 y 2 del libro de las 28 creencias (preguntas y paráfrasis propias). Creencia 3: borrador anterior. Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 3 rehechas con base en los capítulos 1 a 3 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -608,221 +608,223 @@
    "nombre": "El Padre",
    "aliadoQueDesbloquea": "Abraham",
    "piezaDeSion": "Fuente del Padre",
+   "fuente": "Rehecha a partir del capítulo 3 del libro de las 28 creencias (Dios el Padre). Preguntas originales; no se copian párrafos del libro.",
    "niveles": [
     {
      "nombre": "NIVEL 1 · BÁSICO",
-     "subtitulo": "Creador, Sustentador y Soberano",
+     "subtitulo": "Creador, Sustentador y Padre",
      "jefe": "EL DIOS LEJANO",
      "costoPistaLuz": 10,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 1:1).\n¿Qué se afirma sobre el origen de todo?",
-       "referencia": "Génesis 1:1",
-       "explicacion": "Todo comienza en Dios como Creador.",
-       "pergamino": "En el principio creó Dios los cielos y la tierra.",
-       "respuestaCorrecta": "Dios es el Creador de los cielos y la tierra",
+       "enunciado": "Lee el pergamino (Apocalipsis 4:11).\n¿Por qué es digno el Señor de recibir gloria, honra y poder?",
+       "referencia": "Génesis 1:1; Apocalipsis 4:11",
+       "explicacion": "Adoramos al Padre como Creador: todo existe porque Él quiso darle vida.",
+       "pergamino": "En el principio creó Dios los cielos y la tierra (Gn 1:1). Los ancianos se postran ante el trono y dicen: Digno eres, Señor, de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen (Ap 4:11).",
+       "respuestaCorrecta": "Porque creó todas las cosas y por su voluntad existen",
        "distractores": [
-        "El universo existió siempre sin causa",
-        "Dios solo organizó materia que ya existía por azar",
-        "Varios dioses se repartieron la creación"
+        "Porque venció a todos sus enemigos en batalla",
+        "Porque explicó sus misterios a los veinticuatro ancianos",
+        "Porque eligió a Israel entre todos los pueblos"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 104:27-28).\n¿Qué papel de Dios muestra?",
-       "referencia": "Salmo 104:27-28",
-       "explicacion": "El Padre sostiene lo que creó.",
-       "pergamino": "Todos esperan en ti, para que les des su comida a su tiempo. Les das, y ellos recogen; abres tu mano, y se sacian de bien.",
-       "respuestaCorrecta": "Sustentador: provee a cada criatura a su tiempo",
+       "enunciado": "Lee el pergamino (Malaquías 2:10).\n¿Con qué relaciona el profeta que Dios sea nuestro Padre?",
+       "referencia": "Malaquías 2:10; Deuteronomio 32:6",
+       "explicacion": "Dios es nuestro Padre por la creación, y también por la redención.",
+       "pergamino": "¿No tenemos todos un mismo Padre? ¿No nos ha creado un mismo Dios? (Mal 2:10). ¿No es Él tu Padre, que te creó? Él te hizo y te estableció (Dt 32:6).",
+       "respuestaCorrecta": "Con que un mismo Dios nos creó",
        "distractores": [
-        "Creador que se retira y deja todo funcionando solo",
-        "Juez que reparte según el mérito",
-        "Maestro que solo enseña a los humanos"
+        "Con que nos dio la ley en el Sinaí",
+        "Con que nos eligió por nuestras buenas obras",
+        "Con que habita en el templo de Jerusalén"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 25:8).\n¿Para qué pidió Dios que le hicieran un santuario?",
+       "referencia": "Éxodo 25:8",
+       "explicacion": "El Padre no es un amo ausente: quiere vivir cerca de su pueblo.",
+       "pergamino": "Me harán un santuario, y habitaré en medio de ellos.",
+       "respuestaCorrecta": "Para habitar en medio de su pueblo",
+       "distractores": [
+        "Para que los sacerdotes vivieran allí",
+        "Para guardar el oro que sacaron de Egipto",
+        "Para recibir ofrendas lejos del campamento"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Éxodo 34:6-7: ordena cómo Dios se describe a sí mismo:",
-       "referencia": "Éxodo 34:6-7",
-       "explicacion": "Misericordia y justicia van juntas.",
-       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
+       "enunciado": "Salmo 104:27-30: ordena cómo sostiene Dios a sus criaturas:",
+       "referencia": "Salmo 104:27-30",
+       "explicacion": "El Padre no solo creó: sostiene cada día la vida que hizo.",
+       "pergamino": "Todos ellos esperan en ti, para que les des su comida a su tiempo. Tú les das, y ellos recogen; abres tu mano, y se sacian de bien. Envías tu Espíritu, son creados, y renuevas la faz de la tierra.",
        "secuenciaCorrecta": [
-        "Misericordioso y clemente",
-        "Lento para la ira",
-        "Grande en misericordia y verdad",
-        "Perdona, pero no declara inocente al culpable"
+        "Todos esperan en Él",
+        "Les da su comida a su tiempo",
+        "Abre su mano y se sacian de bien",
+        "Envía su Espíritu y son creados"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 4:8).\n¿Qué se dice de quien no ama?",
-       "referencia": "1 Juan 4:8",
-       "explicacion": "Dios es amor.",
-       "pergamino": "El que no ama, no ha conocido a Dios, porque Dios es amor.",
-       "respuestaCorrecta": "No ha conocido a Dios",
-       "distractores": [
-        "Es juzgado de inmediato",
-        "Ya fue perdonado de antemano",
-        "Aún no conoce las leyes de Dios"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "¿Qué afirma la creencia 3 sobre Dios el Padre?",
+       "enunciado": "Lee el pergamino (Creencia 3).\n¿Qué dice la creencia sobre las cualidades del Padre?",
        "referencia": "Creencia 3",
-       "explicacion": "Su carácter une justicia y amor.",
-       "respuestaCorrecta": "Es Creador, Sustentador y Soberano; justo y santo, misericordioso, lento para airarse y abundante en amor",
+       "explicacion": "Lo que vemos en Jesús y en el Espíritu es también el carácter del Padre.",
+       "pergamino": "El Padre eterno es Creador, origen, sustentador y soberano de todo. Es justo y santo, misericordioso y clemente, lento para la ira y abundante en amor y fidelidad. Sus cualidades se manifiestan también en el Hijo y en el Espíritu Santo.",
+       "respuestaCorrecta": "Se ven también en el Hijo y en el Espíritu",
        "distractores": [
-        "Es un juez distante que interviene solo al final",
-        "Es solo amor y no tiene justicia",
-        "Es un poder impersonal que ordena el universo"
+        "Son distintas de las del Hijo y del Espíritu",
+        "Solo se muestran en el Antiguo Testamento",
+        "Se revelarán recién en el día del juicio"
        ]
       }
      ]
     },
     {
      "nombre": "NIVEL 2 · INTERMEDIO",
-     "subtitulo": "Justo y misericordioso",
+     "subtitulo": "El mismo Dios en el Antiguo Testamento",
      "jefe": "EL JUEZ SIN PIEDAD",
      "costoPistaLuz": 15,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 103:8-10).\n¿Cómo trata el Señor nuestros pecados?",
-       "referencia": "Salmo 103:8-10",
-       "explicacion": "Su misericordia supera lo que merecemos.",
-       "pergamino": "Misericordioso y clemente es el Señor, lento para la ira y grande en misericordia. No contenderá para siempre, ni para siempre guardará el enojo. No nos ha tratado según nuestros pecados, ni nos ha pagado conforme a nuestras iniquidades.",
-       "respuestaCorrecta": "No nos trata según nuestros pecados ni nos paga conforme a nuestras iniquidades",
+       "enunciado": "Lee el pergamino (Éxodo 34:6-7).\n¿A cuántos guarda misericordia y hasta dónde visita la maldad?",
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "Su misericordia alcanza a millares; su justicia es real, pero mucho más limitada.",
+       "pergamino": "El Señor proclamó: Dios misericordioso y clemente, lento para la ira y grande en amor y verdad; que guarda misericordia a millares y perdona la maldad, pero no tiene por inocente al culpable: visita la maldad hasta la tercera y cuarta generación.",
+       "respuestaCorrecta": "A millares; hasta la tercera y cuarta generación",
        "distractores": [
-        "Nos paga exactamente conforme a lo que hicimos",
-        "Los ignora porque no le importan",
-        "Los esconde sin que haya justicia"
+        "A millares; hasta la décima generación de su casa",
+        "A cientos; hasta la tercera y cuarta generación",
+        "A todos por igual; nunca visita la maldad"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 32:4).\n¿Qué se dice de los caminos de Dios?",
-       "referencia": "Deuteronomio 32:4",
-       "explicacion": "Su justicia es perfecta.",
-       "pergamino": "Él es la Roca, cuya obra es perfecta, porque todos sus caminos son justos; Dios de verdad, sin ninguna iniquidad en Él; es justo y recto.",
-       "respuestaCorrecta": "Todos son justos; en Él no hay iniquidad",
+       "enunciado": "Lee el pergamino (Salmo 103:13-14).\n¿Por qué se compadece el Señor de los que le temen?",
+       "referencia": "Salmo 103:13-14",
+       "explicacion": "Como un padre con sus hijos: conoce nuestra fragilidad.",
+       "pergamino": "Como el padre se compadece de los hijos, se compadece el Señor de los que le temen. Porque Él conoce nuestra condición; se acuerda de que somos polvo.",
+       "respuestaCorrecta": "Porque conoce nuestra condición: somos polvo",
        "distractores": [
-        "Son justos solo cuando los entendemos",
-        "Son misteriosos y a veces injustos",
-        "Son justos para unos y duros para otros"
+        "Porque le ofrecemos los sacrificios a tiempo",
+        "Porque somos mejores que los otros pueblos",
+        "Porque olvida por completo lo que hicimos"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Isaías 55:7: ordena el camino del perdón:",
-       "referencia": "Isaías 55:7",
-       "explicacion": "Dios perdona a quien se vuelve a Él.",
-       "pergamino": "Deje el impío su camino, y el hombre inicuo sus pensamientos, y vuélvase al Señor, el cual tendrá de él misericordia, y al Dios nuestro, el cual será amplio en perdonar.",
+       "enunciado": "Isaías 44:21-22: ordena lo que Dios dice a Israel infiel:",
+       "referencia": "Isaías 44:21-22",
+       "explicacion": "Primero Dios perdona y redime; luego invita a volver. Su gracia va delante.",
+       "pergamino": "Acuérdate de esto, Israel: yo te formé, siervo mío eres; Israel, no me olvides. Deshice como una nube tus rebeliones, y como niebla tus pecados. Vuélvete a mí, porque yo te redimí.",
        "secuenciaCorrecta": [
-        "El impío deja su camino",
-        "Se vuelve al Señor",
-        "El Señor tiene misericordia de él",
-        "Dios es amplio en perdonar"
+        "Israel, no me olvides",
+        "Deshice como nube tus rebeliones",
+        "Y como niebla tus pecados",
+        "Vuélvete a mí, porque yo te redimí"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lamentaciones 3:22-23).\n¿Cuándo se renuevan las misericordias del Señor?",
-       "referencia": "Lamentaciones 3:22-23",
-       "explicacion": "Su fidelidad es grande y nueva cada día.",
-       "pergamino": "Por la misericordia del Señor no hemos sido consumidos, porque nunca decaen sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.",
-       "respuestaCorrecta": "Cada mañana",
+       "enunciado": "Lee el pergamino (Isaías 35:4).\n¿A quiénes se dirige el mensaje y para qué viene Dios?",
+       "referencia": "Isaías 35:4",
+       "explicacion": "La «venganza» de Dios en los profetas es para defender y salvar a su pueblo oprimido.",
+       "pergamino": "Digan a los de corazón temeroso: Esfuércense, no teman. Miren, su Dios viene con retribución; Dios mismo vendrá y los salvará.",
+       "respuestaCorrecta": "A los de corazón temeroso; viene a salvarlos",
        "distractores": [
-        "Cada año, en la fiesta del perdón",
-        "Solo después de un sacrificio",
-        "Cuando alcanzamos cierta santidad"
+        "A sus enemigos; viene a destruirlos para siempre",
+        "A los sacerdotes; viene a juzgar el templo",
+        "A los de corazón temeroso; viene a probarlos"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 1:17).\n¿Qué dice sobre el carácter del Padre?",
-       "referencia": "Santiago 1:17",
-       "explicacion": "El Padre es constante.",
-       "pergamino": "Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en quien no hay mudanza ni sombra de variación.",
-       "respuestaCorrecta": "Es fuente de todo don bueno y no cambia",
+       "enunciado": "Lee el pergamino (Isaías 41:9-10).\nAunque Israel le fue infiel, ¿qué dice Dios que no hizo con él?",
+       "referencia": "Isaías 41:9-10",
+       "explicacion": "Pese a la infidelidad de su pueblo, Dios siguió siendo fiel a su elección.",
+       "pergamino": "Tú eres mi siervo; te escogí y no te deseché. No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios. Te fortaleceré, siempre te ayudaré, te sostendré con mi diestra victoriosa.",
+       "respuestaCorrecta": "No lo desechó",
        "distractores": [
-        "Da dones solo a quienes los merecen más",
-        "Cambia según cómo nos portemos",
-        "Da lo bueno y lo malo con el mismo propósito"
+        "No lo corrigió",
+        "No lo escuchó",
+        "No le habló más"
        ]
       }
      ]
     },
     {
      "nombre": "NIVEL 3 · PROFUNDO",
-     "subtitulo": "El Padre revelado en Cristo",
+     "subtitulo": "El Padre revelado en Jesús",
      "jefe": "LA IMAGEN DEFORMADA",
      "costoPistaLuz": 20,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 3:16).\n¿Qué hizo el Padre por amor y con qué fin?",
-       "referencia": "Juan 3:16",
-       "explicacion": "El don del Padre es su Hijo.",
-       "pergamino": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda, mas tenga vida eterna.",
-       "respuestaCorrecta": "Dio a su Hijo, para que el que cree no se pierda sino tenga vida eterna",
+       "enunciado": "Lee el pergamino (Juan 1:18).\nSi nadie ha visto jamás a Dios, ¿cómo lo conocemos?",
+       "referencia": "Juan 1:18",
+       "explicacion": "Jesús es la revelación más clara del Padre.",
+       "pergamino": "A Dios nadie lo ha visto jamás; el Hijo único, que está en el seno del Padre, Él lo ha dado a conocer.",
+       "respuestaCorrecta": "El Hijo único, junto al Padre, lo dio a conocer",
        "distractores": [
-        "Envió a un ángel para que nos juzgara",
-        "Dio una ley nueva para salvarnos con obras",
-        "Dio a su Hijo para que todos se salven sin importar su respuesta"
+        "Los profetas lo vieron y nos lo describieron",
+        "Moisés vio su rostro en el monte y lo describió",
+        "Los ángeles lo muestran en sueños a los fieles"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 14:9).\n¿Qué enseña Jesús sobre conocer al Padre?",
-       "referencia": "Juan 14:9",
-       "explicacion": "Jesús muestra cómo es el Padre.",
-       "pergamino": "Jesús le dijo: ¿Tanto tiempo hace que estoy con ustedes, y no me has conocido, Felipe? El que me ha visto, ha visto al Padre.",
-       "respuestaCorrecta": "Quien ve a Jesús ve al Padre: Cristo revela su carácter",
+       "enunciado": "Lee el pergamino (Juan 14:8-9).\n¿Qué pidió Felipe y qué le respondió Jesús?",
+       "referencia": "Juan 14:8-9",
+       "explicacion": "Conocer a Jesús es conocer al Padre.",
+       "pergamino": "Felipe le dijo: Señor, muéstranos al Padre, y eso nos basta. Jesús le respondió: ¿Tanto tiempo hace que estoy con ustedes, y no me has conocido, Felipe? El que me ha visto a mí, ha visto al Padre.",
+       "respuestaCorrecta": "«Muéstranos al Padre»; quien me ha visto, ha visto al Padre",
        "distractores": [
-        "El Padre es distinto de lo que Jesús muestra",
-        "Solo se conoce al Padre después de morir",
-        "El Padre se conoce únicamente por la ley"
+        "«Enséñanos a orar»; cuando oren, digan: Padre nuestro",
+        "«Muéstranos al Padre»; nadie puede ver al Padre jamás",
+        "«Auméntanos la fe»; si tuvieran fe como un grano de mostaza"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 5:8).\n¿Cuándo mostró Dios su amor?",
-       "referencia": "Romanos 5:8",
-       "explicacion": "Su amor no espera a que lo merezcamos.",
-       "pergamino": "Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.",
-       "respuestaCorrecta": "Cuando aún éramos pecadores",
+       "enunciado": "Lee el pergamino (Mateo 5:44-45).\n¿Sobre quiénes hace el Padre salir su sol y llover?",
+       "referencia": "Mateo 5:44-45",
+       "explicacion": "El Padre ama aun a sus enemigos; así deben amar sus hijos.",
+       "pergamino": "Amen a sus enemigos y oren por los que los persiguen, para que sean hijos de su Padre que está en los cielos, que hace salir su sol sobre malos y buenos, y hace llover sobre justos e injustos.",
+       "respuestaCorrecta": "Sobre malos y buenos, justos e injustos",
        "distractores": [
-        "Cuando llegamos a ser justos",
-        "Cuando cumplimos la ley",
-        "Cuando nos arrepentimos de todo"
+        "Solo sobre los justos que le obedecen",
+        "Sobre los buenos; a los malos les retiene la lluvia",
+        "Sobre Israel, y no sobre las demás naciones"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Salmo 103:11-12: ordena la medida de su misericordia:",
-       "referencia": "Salmo 103:11-12",
-       "explicacion": "Su perdón no tiene medida humana.",
-       "pergamino": "Como la altura de los cielos sobre la tierra, así de grande es su misericordia para los que le temen. Cuanto está lejos el oriente del occidente, así alejó de nosotros nuestras rebeliones.",
+       "enunciado": "Lucas 15:4-6: ordena lo que hace el pastor en la parábola:",
+       "referencia": "Lucas 15:4-7",
+       "explicacion": "La salvación empieza por iniciativa de Dios: Él sale a buscar, y el cielo celebra.",
+       "pergamino": "¿Quién de ustedes, si tiene cien ovejas y pierde una, no deja las noventa y nueve en el campo y va tras la perdida hasta encontrarla? Al encontrarla, la pone sobre sus hombros gozoso, y al llegar a casa reúne a sus amigos: ¡Alégrense conmigo!",
        "secuenciaCorrecta": [
-        "Los cielos son más altos que la tierra",
-        "Así es de grande su misericordia",
-        "El oriente está lejos del occidente",
-        "Así alejó de nosotros nuestras rebeliones"
+        "Pierde una de sus cien ovejas",
+        "Deja las noventa y nueve en el campo",
+        "Busca la perdida hasta encontrarla",
+        "La carga en hombros y celebra con amigos"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 6:26).\n¿Qué argumento usa Jesús sobre el cuidado del Padre?",
-       "referencia": "Mateo 6:26",
-       "explicacion": "Del cuidado pequeño se deduce el grande.",
-       "pergamino": "Miren las aves del cielo: no siembran, ni siegan, ni recogen en graneros, y su Padre celestial las alimenta. ¿No valen ustedes mucho más que ellas?",
-       "respuestaCorrecta": "Si el Padre alimenta a las aves, cuánto más cuidará a sus hijos",
+       "enunciado": "Lee el pergamino (Gálatas 4:4-6).\n¿A quién envía Dios a nuestros corazones y qué clama?",
+       "referencia": "Gálatas 4:4-6",
+       "explicacion": "Por Cristo somos adoptados, y el Espíritu nos enseña a llamar a Dios con confianza de hijos.",
+       "pergamino": "Cuando llegó el tiempo, Dios envió a su Hijo, nacido de mujer, para redimir a los que estaban bajo la ley, a fin de que fuéramos adoptados como hijos. Y porque son hijos, Dios envió a sus corazones el Espíritu de su Hijo, que clama: ¡Abba, Padre!",
+       "respuestaCorrecta": "Al Espíritu de su Hijo, que clama: ¡Abba, Padre!",
        "distractores": [
-        "Las aves trabajan más y por eso reciben alimento",
-        "El Padre cuida solo a quienes no se preocupan",
-        "Debemos dejar de trabajar y esperar que Dios provea"
+        "A un ángel guardián, que clama: ¡Santo, santo, santo!",
+        "Al Espíritu de su Hijo, que clama: ¡Hosanna!",
+        "A su ley escrita, que clama: ¡Obedece y vivirás!"
        ]
       }
      ]
@@ -835,67 +837,67 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "«Dios es solo un juez que espera castigar.» Lee Éxodo 34:6-7. ¿Qué parte lo refuta?",
-       "referencia": "Éxodo 34:6-7",
-       "explicacion": "Se define primero por misericordia, sin negar la justicia.",
-       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
-       "respuestaCorrecta": "Que se presenta como misericordioso, clemente y lento para la ira",
+       "enunciado": "«El Dios del Antiguo Testamento es otro: duro y vengativo.»\nLee 1 Corintios 10:1-4. ¿Quién era la roca que seguía a Israel?",
+       "referencia": "1 Corintios 10:1-4",
+       "explicacion": "El mismo Dios actúa en ambos Testamentos: Cristo ya acompañaba a Israel en el desierto.",
+       "pergamino": "Nuestros padres pasaron todos el mar, comieron el mismo alimento espiritual y bebieron la misma bebida espiritual, porque bebían de la roca espiritual que los seguía, y la roca era Cristo.",
+       "respuestaCorrecta": "Cristo",
        "distractores": [
-        "Que no tendrá por inocente al culpable",
-        "Que su nombre se repite dos veces",
-        "Que habla desde la nube con Moisés"
+        "Moisés",
+        "Un ángel enviado",
+        "El arca del pacto"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "«Si Dios es bueno, no debería haber dolor.» Lee Romanos 8:31-32. ¿Qué prueba da Pablo del amor del Padre?",
-       "referencia": "Romanos 8:31-32",
-       "explicacion": "La cruz es la prueba de su amor.",
-       "pergamino": "Si Dios es por nosotros, ¿quién contra nosotros? El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con Él todas las cosas?",
-       "respuestaCorrecta": "Entregó a su propio Hijo por nosotros",
+       "enunciado": "«Jesús es bueno, pero hay que convencer al Padre de que nos ame.»\nLee Juan 16:26-27. ¿Qué dice Jesús?",
+       "referencia": "Juan 16:26-27",
+       "explicacion": "Jesús no vino a cambiar al Padre, sino a mostrarlo: el Padre ya nos amaba.",
+       "pergamino": "En aquel día pedirán en mi nombre, y no les digo que yo rogaré al Padre por ustedes, porque el Padre mismo los ama, ya que ustedes me han amado y han creído que yo salí de Dios.",
+       "respuestaCorrecta": "Que el Padre mismo nos ama",
        "distractores": [
-        "Evita que los creyentes sufran",
-        "Nos da todo lo que pedimos",
-        "Explica cada sufrimiento con detalle"
+        "Que Él rogará al Padre para que nos ame",
+        "Que el Padre ama solo a los perfectos",
+        "Que el Padre nos amará cuando Él muera"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Arma el argumento sobre el carácter del Padre:",
-       "referencia": "Gn 1:1; Éx 34:6; Jn 14:9",
-       "explicacion": "Creador, justo, misericordioso y revelado en Cristo.",
-       "pergamino": "El Padre crea y sustenta (Gn 1:1; Sal 104). Es justo y misericordioso (Éx 34:6-7). Jesús lo revela (Jn 14:9). Su amor se prueba en la cruz (Ro 5:8).",
+       "enunciado": "Daniel 7:9-10: ordena la escena del juicio que preside el Padre:",
+       "referencia": "Daniel 7:9-10",
+       "explicacion": "El juicio es público y con registros: revela la justicia de Dios ante todo el universo.",
+       "pergamino": "Mientras miraba, se colocaron tronos y se sentó el Anciano de días; su vestido era blanco como la nieve. Miles de millares le servían, y millones de millones estaban delante de Él. El tribunal se sentó, y los libros fueron abiertos.",
        "secuenciaCorrecta": [
-        "Dios es Creador y Sustentador",
-        "Es justo y misericordioso a la vez",
-        "Se reveló plenamente en Jesús",
-        "Por tanto podemos confiar en Él"
+        "Se colocan tronos",
+        "El Anciano de días se sienta",
+        "Millones le sirven delante de Él",
+        "El tribunal se sienta y se abren los libros"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 3:1).\n¿Qué nos ha dado el Padre y cómo somos llamados?",
-       "referencia": "1 Juan 3:1",
-       "explicacion": "Su amor nos da identidad.",
-       "pergamino": "Miren cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios.",
-       "respuestaCorrecta": "Amor; somos llamados hijos de Dios",
+       "enunciado": "«Dios solo ama a quienes primero lo aman.»\nLee el pergamino. ¿Qué éramos cuando nos reconcilió por su Hijo?",
+       "referencia": "1 Juan 4:9; Romanos 5:10",
+       "explicacion": "El Padre dio a su Hijo cuando éramos enemigos: su amor toma la iniciativa.",
+       "pergamino": "En esto se mostró el amor de Dios: envió a su Hijo único al mundo para que vivamos por Él (1 Jn 4:9). Siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo (Ro 5:10).",
+       "respuestaCorrecta": "Enemigos",
        "distractores": [
-        "Poder; somos llamados siervos de Dios",
-        "Ley; somos llamados discípulos de Dios",
-        "Gloria; somos llamados amigos de los ángeles"
+        "Amigos arrepentidos",
+        "Siervos obedientes",
+        "Justos en camino"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "«Dios es amor, así que no tiene justicia ni juicio.» ¿Cuál es la mejor respuesta? (Éxodo 34:6-7)",
-       "referencia": "Éxodo 34:6-7",
-       "explicacion": "Amor y justicia no se oponen en Dios.",
-       "pergamino": "El Señor, el Señor, Dios misericordioso y clemente, lento para la ira y grande en misericordia y verdad; que perdona la iniquidad, pero que de ningún modo tendrá por inocente al culpable.",
-       "respuestaCorrecta": "Su carácter une misericordia y justicia: perdona, pero no declara inocente al culpable",
+       "enunciado": "Objeción final: «El Padre y el Hijo compiten por el poder.»\nLee 1 Corintios 15:24-28. ¿Cómo termina la historia?",
+       "referencia": "1 Corintios 15:24-28",
+       "explicacion": "No hay rivalidad: el Hijo entrega el reino y Dios llena todo con su presencia.",
+       "pergamino": "Luego viene el fin, cuando Cristo entregue el reino a Dios el Padre, después de haber destruido todo dominio. Cuando todo le haya sido sometido, el Hijo mismo se sujetará al que le sujetó todo, para que Dios sea todo en todos.",
+       "respuestaCorrecta": "El Hijo entrega el reino al Padre y Dios es todo en todos",
        "distractores": [
-        "Es cierto: el amor elimina toda justicia",
-        "La justicia es solo una idea humana",
-        "Su justicia es solo para los que no creen"
+        "El Padre aparta al Hijo para reinar él solo en todo el universo",
+        "El Hijo reina para siempre sin el Padre, que se retira",
+        "Dios se aleja y deja el universo en manos de los ángeles"
        ]
       }
      ]

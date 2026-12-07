@@ -2,7 +2,7 @@
 
 Uso: python3 herramientas/json_a_prototipo.py 1
 Reemplaza el bloque entre «// <creencia-N>» y «// </creencia-N>» del prototipo.
-(Por ahora tienen marcadores las creencias 1 y 2; la 3 sigue escrita a mano.)
+(Las creencias 1 a 3 tienen marcadores. Para una creencia nueva, agrega sus marcadores y su entrada en VARS.)
 """
 import json, re, sys
 from pathlib import Path

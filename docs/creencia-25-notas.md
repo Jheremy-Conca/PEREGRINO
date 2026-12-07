@@ -24,13 +24,13 @@ Fuente: capítulo 25 («La segunda venida de Cristo», desde la p. 372) del libr
 
 No se repiten pasajes de otras creencias. Ya estaban usados: Jn 14:1-3, Mt 24:4 y 24, Mt 24:14, 2 Ts 2:3-4 y 2:7, Mt 25:14-29, Ap 13:3-5, Ap 14:6-7 y 2 P 3:8-9. Se dejan para la creencia 26: 1 Ts 4:13-14 y 1 Co 15:51-54.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Rapto Secreto**: la idea de una venida invisible que se lleva a los creyentes en secreto. Jefe abstracto; los retos 1.1 a 1.4 lo desmienten.
 - **La Lámpara Apagada** (Mt 25): el ordenar del nivel 2 cuenta su historia. Representa a los creyentes que esperan sin el aceite del Espíritu.
 - **Los Amadores de Sí** (2 Ti 3:1-5): el reto 3.3 cuenta su historia. Es la decadencia religiosa de los últimos días.
 - **La Bestia** (Ap 19:19-20): el reto 4.3 cuenta su fin. Es el poder que impone su marca y su culto, junto con el falso profeta.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Enoc.** Profetizó la venida del Señor con sus santos (Jud 14) y fue llevado al cielo sin ver muerte, como los vivos que serán trasladados. Habilidad: +15 de Luz.
 - **Pieza de Sion: La Trompeta de Dios** (1 Ts 4:16): la trompeta que despierta a los muertos en Cristo.
 

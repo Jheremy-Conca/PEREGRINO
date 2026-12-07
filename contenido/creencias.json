@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 25 escritas con base en los capítulos 1 a 25 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 26 escritas con base en los capítulos 1 a 26 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -9698,6 +9698,392 @@
       "....bb.bb..bb.bbY.",
       "....bb.bb..bb.bb..",
       ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "La muerte y la resurrección",
+   "nombreCorto": "LA RESURRECCIÓN",
+   "aliadoQueDesbloquea": "Lázaro",
+   "piezaDeSion": "Las Llaves de la Muerte",
+   "fuente": "Escrita a partir del capítulo 26 del libro de las 28 creencias (La muerte y la resurrección). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Polvo eres",
+     "jefe": "EL ALMA INMORTAL",
+     "jefeFicha": {
+      "aspecto": "Una vasija griega de la que sale un alma blanca con alas de mariposa.",
+      "mentira": "«Tu alma es inmortal: al morir sigues viviendo en otro lugar.»",
+      "comoVencerlo": "Solo Dios «tiene inmortalidad» (1 Ti 6:16); el salvo la recibe en la resurrección (1 Co 15:53)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:19).\n¿Qué le dijo Dios a Adán después de que pecó?",
+       "referencia": "Génesis 3:19",
+       "explicacion": "La sentencia anuncia el fin de la vida, no que siga en otro lugar: la paga del pecado es muerte (Ro 6:23).",
+       "pergamino": "Con el sudor de tu rostro comerás el pan hasta que vuelvas a la tierra, porque de ella fuiste tomado; pues polvo eres, y al polvo volverás.",
+       "respuestaCorrecta": "Polvo eres, y al polvo volverás",
+       "distractores": [
+        "Tu espíritu seguirá consciente sin tu cuerpo",
+        "Tu alma subirá a mí cuando mueras",
+        "Vivirás de nuevo en otro cuerpo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:23-24).\n¿Qué guardaban los querubines con la espada encendida?",
+       "referencia": "Génesis 3:23-24",
+       "explicacion": "La inmortalidad dependía de obedecer: al pecar, el hombre perdió el acceso a la fuente de vida (Gn 3:22).",
+       "pergamino": "Y lo sacó Jehová del huerto del Edén, para que labrase la tierra de que fue tomado. Echó, pues, fuera al hombre, y puso al oriente del huerto querubines, y una espada encendida que se revolvía, para guardar el camino del árbol de la vida.",
+       "respuestaCorrecta": "El camino del árbol de la vida",
+       "distractores": [
+        "La entrada al árbol de la ciencia",
+        "La fuente del río que regaba el huerto",
+        "El lugar donde Adán fue formado"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Timoteo 6:15-16).\n¿Quién es el único que tiene inmortalidad?",
+       "referencia": "1 Timoteo 6:15-16",
+       "explicacion": "El ser humano no posee un alma inmortal: la Biblia nunca une «alma» con «inmortal».",
+       "pergamino": "La cual a su tiempo mostrará el bienaventurado y solo Soberano, Rey de reyes, y Señor de señores, el único que tiene inmortalidad, que habita en luz inaccesible; a quien ninguno de los hombres ha visto ni puede ver.",
+       "respuestaCorrecta": "El Rey de reyes y Señor de señores",
+       "distractores": [
+        "Toda alma humana desde que es creada",
+        "Los ángeles y los seres humanos",
+        "Los que mueren firmes en la fe"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Timoteo 1:10).\n¿Qué hizo nuestro Salvador Jesucristo?",
+       "referencia": "2 Timoteo 1:10",
+       "explicacion": "La inmortalidad es un don que viene por Cristo; quien rechaza el evangelio no la recibirá.",
+       "pergamino": "Pero que ahora ha sido manifestada por la aparición de nuestro Salvador Jesucristo, el cual quitó la muerte y sacó a luz la vida y la inmortalidad por el evangelio.",
+       "respuestaCorrecta": "Quitó la muerte y sacó a luz la vida y la inmortalidad",
+       "distractores": [
+        "Reveló que toda alma humana es inmortal desde el principio",
+        "Enseñó que el alma sigue viva después de la muerte",
+        "Abrió el camino para que el alma suba al cielo al morir"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo recibiremos la inmortalidad:",
+       "referencia": "1 Corintios 15:51-54",
+       "explicacion": "Dios no da la inmortalidad al morir, sino en la resurrección, cuando Cristo vuelva.",
+       "pergamino": "No todos dormiremos; pero todos seremos transformados, en un instante, a la final trompeta; y los muertos serán resucitados incorruptibles, y nosotros seremos transformados. Cuando esto mortal se vista de inmortalidad, sorbida es la muerte en victoria.",
+       "secuenciaCorrecta": [
+        "Suena la final trompeta",
+        "Los muertos resucitan incorruptibles",
+        "Los vivos son transformados",
+        "Sorbida es la muerte en victoria"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".......WWWW.......",
+      "......WKWWKW......",
+      "..ss..WWWWWW..ss..",
+      ".sWWs..WWWW..sWWs.",
+      ".sWWWs.WWWW.sWWWs.",
+      "..sWWWsWWWWsWWWs..",
+      "...sss..WW..sss...",
+      "........ss........",
+      ".....LLLLLLLL.....",
+      "...l.LLLLLLLL.l...",
+      "...lLKLKLKLKLLl...",
+      "....LLLLLLLLLL....",
+      ".....LLLLLLLL.....",
+      "......llllll......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Duermen en el polvo",
+     "jefe": "LA DESESPERANZA",
+     "jefeFicha": {
+      "aspecto": "Una mujer vestida de luto, encorvada, que llora junto a una tumba.",
+      "mentira": "«Se fue para siempre; nunca lo volverás a ver.»",
+      "comoVencerlo": "Los que duermen en Jesús despertarán: no os entristezcáis «como los que no tienen esperanza» (1 Ts 4:13)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Eclesiastés 9:5-6).\n¿Qué saben los muertos?",
+       "referencia": "Eclesiastés 9:5-6",
+       "explicacion": "Su amor, su odio y su envidia terminaron: los muertos están inconscientes hasta la resurrección.",
+       "pergamino": "Porque los que viven saben que han de morir; pero los muertos nada saben, ni tienen más paga. También su amor y su odio y su envidia fenecieron ya; y nunca más tendrán parte en todo lo que se hace debajo del sol.",
+       "respuestaCorrecta": "Nada saben",
+       "distractores": [
+        "Todo lo que pasa en la tierra",
+        "Solo lo que Dios les permite ver",
+        "Lo que sus familiares les piden"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 115:17-18).\n¿Qué no hacen los muertos, según el salmista?",
+       "referencia": "Salmo 115:17-18",
+       "explicacion": "Si los muertos estuvieran en el cielo, alabarían a Dios; la muerte es silencio hasta que él los despierte.",
+       "pergamino": "No alabarán los muertos a JAH, ni cuantos descienden al silencio; pero nosotros bendeciremos a JAH desde ahora y para siempre. Aleluya.",
+       "respuestaCorrecta": "No alaban a Dios",
+       "distractores": [
+        "No olvidan a sus seres queridos",
+        "No dejan de orar por los vivos",
+        "No descansan hasta el juicio"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 9:23-25).\n¿Qué dijo Jesús de la hija del principal, que había muerto?",
+       "referencia": "Mateo 9:23-25",
+       "explicacion": "Para Jesús la muerte es un sueño, y él puede despertar de él a quien quiera.",
+       "pergamino": "Al entrar Jesús en la casa del principal, viendo a los que tocaban flautas, y la gente que hacía alboroto, les dijo: Apartaos, porque la niña no está muerta, sino duerme. Y se burlaban de él. Pero entró, la tomó de la mano, y la niña se levantó.",
+       "respuestaCorrecta": "No está muerta, sino duerme",
+       "distractores": [
+        "Su espíritu ya está con el Padre",
+        "Su alma volverá en tres días",
+        "Ya descansa en el seno de Abraham"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con Lázaro:",
+       "referencia": "Juan 11:11-14, 43",
+       "explicacion": "Jesús llamó sueño a la muerte de Lázaro y lo despertó con su voz, como hará con todos (Jn 5:28).",
+       "pergamino": "Nuestro amigo Lázaro duerme; mas voy para despertarle. Ellos pensaron que hablaba del reposar del sueño. Entonces Jesús les dijo claramente: Lázaro ha muerto. Y en la tumba clamó a gran voz: ¡Lázaro, ven fuera!",
+       "secuenciaCorrecta": [
+        "Jesús dice: Nuestro amigo Lázaro duerme",
+        "Los discípulos creen que habla del reposo",
+        "Jesús les dice claramente: Lázaro ha muerto",
+        "Jesús clama: ¡Lázaro, ven fuera!"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Tesalonicenses 4:13-14).\n¿Qué hará Dios con los que durmieron en Jesús?",
+       "referencia": "1 Tesalonicenses 4:13-14",
+       "explicacion": "El duelo del creyente tiene esperanza: los que duermen en Cristo resucitarán cuando él venga.",
+       "pergamino": "Tampoco queremos, hermanos, que ignoréis acerca de los que duermen, para que no os entristezcáis como los otros que no tienen esperanza. Porque si creemos que Jesús murió y resucitó, así también traerá Dios con Jesús a los que durmieron en él.",
+       "respuestaCorrecta": "Los traerá con Jesús",
+       "distractores": [
+        "Los guarda mirando desde el cielo",
+        "Los deja descansar con Abraham",
+        "Los hace nacer en otra vida"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....KKKK..........",
+      "...KKKKKK...SSSS..",
+      "...KFUFKK..SSSSSS.",
+      "...KFFFKK..SSKKSS.",
+      "...KKKKKKK.SKKKKS.",
+      "..KKKKKKKKKSSKKSS.",
+      "..KKKKKKKKKSSKKSS.",
+      "..KKKFFKKK.SSSSSS.",
+      "..KKKKKKKK.SSSSSS.",
+      ".KKKKKKKKKKSSSSSS.",
+      ".KKKKKKKKKKSSSSSS.",
+      "EEEEEEEEEEEEEEEEEE",
+      "eeeeeeeeeeeeeeeeee"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "¿Consultará a los muertos?",
+     "jefe": "LA PITONISA DE ENDOR",
+     "jefeFicha": {
+      "aspecto": "Una mujer con velo oscuro que agita el humo de un caldero en la noche.",
+      "mentira": "«Puedo traer a tus muertos para que te hablen y te consuelen.»",
+      "comoVencerlo": "«¿Consultará a los muertos por los vivos? ¡A la ley y al testimonio!» (Is 8:19-20)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Samuel 28:5-6).\nSaúl tuvo miedo de los filisteos. ¿Cómo le respondió Jehová?",
+       "referencia": "1 Samuel 28:5-6",
+       "explicacion": "Dios ya no le hablaba; por eso, lo que pasó después en Endor no vino de Dios.",
+       "pergamino": "Y cuando vio Saúl el campamento de los filisteos, tuvo miedo, y se turbó su corazón en gran manera. Y consultó Saúl a Jehová; pero Jehová no le respondió ni por sueños, ni por Urim, ni por profetas.",
+       "respuestaCorrecta": "No le respondió de ninguna manera",
+       "distractores": [
+        "Le habló en sueños esa misma noche",
+        "Le respondió por medio del Urim",
+        "Le envió un profeta con un mensaje"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en Endor:",
+       "referencia": "1 Samuel 28:8-19",
+       "explicacion": "Un demonio se disfrazó de Samuel: Saúl no vio nada, solo «entendió» lo que la mujer describía.",
+       "pergamino": "Y se disfrazó Saúl, y fue de noche a la mujer. Y ella dijo: He visto dioses que suben de la tierra; un hombre anciano viene, cubierto de un manto. Saúl entonces entendió que era Samuel, y se postró. Y la voz dijo: Mañana estaréis conmigo, tú y tus hijos.",
+       "secuenciaCorrecta": [
+        "Saúl se disfraza y va de noche a la mujer",
+        "Ella ve dioses que suben de la tierra",
+        "Saúl entiende que es Samuel y se postra",
+        "La voz anuncia: mañana estarás conmigo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Samuel 31:4).\nAl día siguiente perdió Israel la batalla. ¿Cómo murió Saúl?",
+       "referencia": "1 Samuel 31:4",
+       "explicacion": "Endor no le dio esperanza; y si aquella voz fuera Samuel, el fiel profeta y el rey rebelde estarían juntos.",
+       "pergamino": "Entonces dijo Saúl a su escudero: Saca tu espada, y traspásame con ella, para que no vengan estos incircuncisos y me escarnezcan. Mas su escudero no quería, porque tenía gran temor. Entonces tomó Saúl su propia espada y se echó sobre ella.",
+       "respuestaCorrecta": "Se echó sobre su propia espada",
+       "distractores": [
+        "Lo mató su escudero mientras dormía",
+        "Lo apedrearon los filisteos en Gilboa",
+        "Lo traspasó un capitán de los filisteos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 19:31).\n¿Qué mandó Dios acerca de los encantadores y adivinos?",
+       "referencia": "Levítico 19:31",
+       "explicacion": "Dios lo llama abominación: quien dice hablar con los muertos se comunica con espíritus de demonios.",
+       "pergamino": "No os volváis a los encantadores ni a los adivinos; no los consultéis, contaminándoos con ellos. Yo Jehová vuestro Dios.",
+       "respuestaCorrecta": "No los consultéis, para no contaminaros",
+       "distractores": [
+        "Consultadlos solo en tiempo de guerra",
+        "Pedidles una señal para probar su poder",
+        "Llevadlos al sacerdote para que oren"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 16:13-14).\n¿Qué hacen los espíritus inmundos semejantes a ranas?",
+       "referencia": "Apocalipsis 16:13-14",
+       "explicacion": "En el engaño final Satanás usará milagros; solo resiste quien tiene la Biblia como única autoridad.",
+       "pergamino": "Y vi salir de la boca del dragón, de la bestia y del falso profeta, tres espíritus inmundos a manera de ranas; pues son espíritus de demonios, que hacen señales, y van a los reyes de la tierra para reunirlos a la batalla de aquel gran día.",
+       "respuestaCorrecta": "Hacen señales y reúnen a los reyes",
+       "distractores": [
+        "Anuncian el evangelio eterno a toda nación",
+        "Llaman a los muertos a juicio ante el trono",
+        "Protegen a los reyes de las siete plagas"
+       ]
+      }
+     ],
+     "dibujo": [
+      "...........s......",
+      "....VVVV....s.....",
+      "...VVVVVV..s......",
+      "...VFKFKV...s.....",
+      "...VFFFFV..s.s....",
+      "...VVFFVV.s...s...",
+      "..VVVVVVVVFEEEE...",
+      "..VVVVVVV..EEEE...",
+      "..VvVVVvV.KKKKKK..",
+      "..VVVVVVV.KKKKKK..",
+      "..VvVVVvV..KKKK...",
+      "..VVVVVVV..KKKK...",
+      "..VVVVVVV..R..R...",
+      "..vv..vv..RrRRrR.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Saldrán de los sepulcros",
+     "jefe": "EL ÚLTIMO ENEMIGO",
+     "jefeFicha": {
+      "aspecto": "Una calavera con capa negra, una guadaña y un reloj de arena.",
+      "mentira": "«Yo tengo la última palabra: de mi sepulcro nadie sale.»",
+      "comoVencerlo": "Cristo tiene «las llaves de la muerte y del Hades» (Ap 1:18): su voz abrirá los sepulcros (Jn 5:28)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasará al fin, según Daniel:",
+       "referencia": "Daniel 12:1-2",
+       "explicacion": "Los muertos duermen en el polvo hasta que despiertan: unos para vida eterna y otros para vergüenza.",
+       "pergamino": "En aquel tiempo se levantará Miguel, el gran príncipe; y será tiempo de angustia, cual nunca fue; pero será libertado tu pueblo, todos los que se hallen escritos en el libro. Y muchos de los que duermen en el polvo de la tierra serán despertados.",
+       "secuenciaCorrecta": [
+        "Se levanta Miguel, el gran príncipe",
+        "Viene un tiempo de angustia sin igual",
+        "Es librado el pueblo escrito en el libro",
+        "Despiertan los que duermen en el polvo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 5:28-29).\n¿A qué saldrán de los sepulcros los que hicieron lo malo?",
+       "referencia": "Juan 5:28-29",
+       "explicacion": "Hay dos resurrecciones: la de vida, en la venida de Cristo, y la de condenación, mil años después (Ap 20:5).",
+       "pergamino": "No os maravilléis de esto; porque vendrá hora cuando todos los que están en los sepulcros oirán su voz; y los que hicieron lo bueno, saldrán a resurrección de vida; mas los que hicieron lo malo, a resurrección de condenación.",
+       "respuestaCorrecta": "A resurrección de condenación",
+       "distractores": [
+        "A una nueva vida para corregirse",
+        "A nacer otra vez en otro cuerpo",
+        "A seguir durmiendo para siempre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «En la resurrección seremos espíritus sin cuerpo».\n¿Qué enseña Pablo?",
+       "referencia": "Filipenses 3:20-21",
+       "explicacion": "Como Cristo resucitado, que comió delante de ellos, los santos tendrán cuerpos reales y glorificados.",
+       "pergamino": "Mas nuestra ciudadanía está en los cielos, de donde también esperamos al Salvador, al Señor Jesucristo; el cual transformará el cuerpo de la humillación nuestra, para que sea semejante al cuerpo de la gloria suya.",
+       "respuestaCorrecta": "Cristo transformará nuestro cuerpo como su cuerpo glorioso",
+       "distractores": [
+        "El cuerpo se queda en la tierra y solo el alma sube al cielo",
+        "Solo resucitará el espíritu, porque la carne no vale nada",
+        "Recibiremos cuerpos de ángeles, sin carne ni huesos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Ezequiel 18:31-32).\n¿Qué le dice Dios al que va camino a la muerte?",
+       "referencia": "Ezequiel 18:31-32",
+       "explicacion": "Los perdidos podían evitar su fin: Dios no quiere la muerte de nadie y ofrece un corazón nuevo.",
+       "pergamino": "Echad de vosotros todas vuestras transgresiones con que habéis pecado, y haceos un corazón nuevo y un espíritu nuevo. ¿Por qué moriréis? Porque no quiero la muerte del que muere, dice Jehová el Señor; convertíos, pues, y viviréis.",
+       "respuestaCorrecta": "Convertíos, y viviréis",
+       "distractores": [
+        "Pagad por vuestros pecados, y viviréis",
+        "Esperad otra oportunidad al morir",
+        "Ofreced más sacrificios, y viviréis"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 2:11).\n¿Qué promete Cristo al que venciere?",
+       "referencia": "Apocalipsis 2:11",
+       "explicacion": "La segunda muerte es el castigo final, sin resurrección; con ella la muerte misma será destruida (1 Co 15:26).",
+       "pergamino": "El que tiene oído, oiga lo que el Espíritu dice a las iglesias. El que venciere, no sufrirá daño de la segunda muerte.",
+       "respuestaCorrecta": "No sufrirá daño de la segunda muerte",
+       "distractores": [
+        "No tendrá que pasar por la primera muerte",
+        "Recibirá su corona en el momento de morir",
+        "Su alma subirá al cielo sin ver la tumba"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".SSSSSS...........",
+      "S.....bS..KKKKKK..",
+      "......b..KKWWWWWK.",
+      "......b..KKWKWKWK.",
+      "......b..KKWWWWWK.",
+      "......b..KKKWSWKK.",
+      "......bKKKKKKKKKK.",
+      "......bKKKKKKKKKKK",
+      ".....WbWKKKKKKKKK.",
+      "......bKKKKKKGGGK.",
+      "......bKKKKKKKYK..",
+      "......bKKKKKKGGGK.",
+      "......bKKKKKKKKKK.",
+      "......b.KK..KK...."
      ]
     }
    ]

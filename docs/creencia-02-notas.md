@@ -48,3 +48,7 @@ Textos de la declaración oficial incluidos: Dt 6:4; Mt 28:19; 2 Co 13:14; 1 Pe 
 
 ## 4. Aliado y pieza de Sion
 Se mantienen **Juan** (su evangelio y sus cartas son los que más hablan de la relación entre Padre, Hijo y Espíritu; Jn 15:26; 17:24; 1 Jn 4:8) y la **Puerta de los Tres**.
+
+
+## Cambio de jefe (7 dic 2026)
+A pedido del autor, el jefe «El Dios Limitado» se reemplazó por el dios pagano **Dagón (1 Sa 5)**, que muestra la misma idea con una historia bíblica. Ver el plan de dioses paganos en `docs/creencia-08-notas.md`.

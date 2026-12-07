@@ -44,7 +44,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026), 8 Elías (propuesto).
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026), 8 Elías (aprobado por el autor, 7 dic 2026).
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7. **Pedido del autor (7 dic 2026): usar dioses paganos como jefes donde su historia enseñe la creencia.** Plan en `docs/creencia-08-notas.md`, sección 4.
@@ -76,13 +76,13 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | # | Creencia | Jefes (nivel 1 a 4) | Aliado | Pieza de Sion |
 |---|---|---|---|---|
 | 1 | Las Sagradas Escrituras | El Libro Sellado, La Pluma Humana, La Tradición Humana, La Gran Duda | Esdras | Muralla de la Palabra |
-| 2 | La Trinidad | El Dios No Conocido, El Dios Limitado, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
-| 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
+| 2 | La Trinidad | El Dios No Conocido, Dagón, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
+| 3 | El Padre | Bel y Nebo, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
 | 4 | Dios el Hijo | El Falso Mesías, El Simple Maestro, El Fantasma, La Serpiente Antigua | Juan el Bautista (aprobado) | Trono del Cordero |
 | 5 | Dios el Espíritu Santo | El Espíritu Ausente, La Fuerza Sin Rostro, El Dios Menor, El Fuego Extraño | Bezalel (aprobado) | Candelabro de Oro (aprobado) |
 | 6 | La creación | El Caos, Las Edades Sin Fin, El Azar Ciego, El Gran Olvido | Job (aprobado) | Jardín del Edén (aprobado) |
 | 7 | La naturaleza humana | El Sin Origen, El Alma Fugitiva, La Primera Mentira, El Corazón de Piedra | Adán (aprobado) | Casa del Alfarero (aprobada) |
-| 8 | El gran conflicto | Lucifer, Moloc, Baal, El Gran Dragón | Elías (propuesto) | Torre de la Armería (propuesta) |
+| 8 | El gran conflicto | Lucifer, Moloc, Baal, El Gran Dragón | Elías (aprobado) | Torre de la Armería (aprobada) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 

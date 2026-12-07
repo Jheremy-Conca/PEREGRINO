@@ -43,3 +43,7 @@ Textos de la declaración oficial incluidos: Gn 1:1; Ap 4:11; 1 Co 15:28; Éx 34
 
 ## 4. Aliado y pieza de Sion
 Se mantienen **Abraham** (con él Dios hizo pacto y lo llamó amigo; el libro lo menciona entre los pactos del Padre) y la **Fuente del Padre**.
+
+
+## Cambio de jefe (7 dic 2026)
+A pedido del autor, el jefe «El Dios Lejano» se reemplazó por el dios pagano **Bel y Nebo (Is 46:1-4)**, que muestra la misma idea con una historia bíblica. Ver el plan de dioses paganos en `docs/creencia-08-notas.md`.

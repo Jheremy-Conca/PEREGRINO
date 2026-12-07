@@ -44,7 +44,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo, 12 Priscila (todos aprobados por el autor, 7 dic 2026) y 13 Daniel (propuesto).
+- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo, 12 Priscila y 13 Daniel (todos aprobados por el autor, 7 dic 2026).
 - **Jefes transformados también se desbloquean** (pedido del autor, 7 dic 2026): al vencer al jefe que se transforma, ese personaje se une al jugador. Hechos: Pablo (vencer a Saulo, creencia 10 nivel 3) y Nabucodonosor (creencia 11 nivel 2).
 - **En el prototipo (hecho, 7 dic 2026):** todos los desbloqueados son **jugables**. El selector muestra 3 personajes por página; los bloqueados aparecen como sombra y, al tocarlos, dicen cómo se desbloquean. Al ganar, la pantalla final anuncia «¡Nuevo personaje!». El desbloqueo se calcula con el progreso guardado (`pgs`), así que vale también para partidas anteriores. Lista en `HEROES` (campo `u` = creencia y nivel que lo desbloquean; `tr` = jefe transformado).
 - **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo, Priscila), golpe fuerte (David, Elías, Pablo), escudo (Pedro, Abraham, Juan el Bautista, Daniel), +2 vidas (Job, Adán, Nabucodonosor) y +15 de Luz (Juan, Bezalel, Zaqueo). +2 vidas y +15 de Luz son nuevas.
@@ -77,7 +77,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Creencia 10 escrita con el libro** (7 dic 2026): basada en el capítulo 10 («La experiencia de la salvación»). Primer jefe que se transforma: Saulo → Pablo. Notas en `docs/creencia-10-notas.md`.
 - **Creencia 11 escrita con el libro** (7 dic 2026): basada en el capítulo 11 («Crecer en Cristo»). Jefes de la lista del autor o con historia propia: Legión, Nabucodonosor (se transforma: alaba al Rey del cielo), Sanbalat y Goliat. Notas en `docs/creencia-11-notas.md`.
 - **Creencia 12 escrita con el libro** (7 dic 2026): basada en el capítulo 12 («La iglesia»). Jefes: El Faraón, Diótrefes, Anás y Caifás, Coré. Notas en `docs/creencia-12-notas.md`.
-- **Creencia 13 escrita con el libro** (7 dic 2026): basada en el capítulo 13 («El remanente y su misión»). Jefes: Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande. **Decisión: no se nombra a ninguna iglesia en el juego**; los retos usan solo textos bíblicos (ver la revisión doctrinal en `docs/creencia-13-notas.md`).
+- **Creencia 13 escrita con el libro** (7 dic 2026): basada en el capítulo 13 («El remanente y su misión»). Jefes: Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande. **Decisión (confirmada por el autor, 7 dic 2026): no se nombra a ninguna iglesia en el juego**; los retos usan solo textos bíblicos (ver la revisión doctrinal en `docs/creencia-13-notas.md`).
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -98,7 +98,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 10 | La experiencia de la salvación | El Rey Saúl, Simón el Mago, Saulo de Tarso (se transforma en Pablo), El Fariseo | Zaqueo (aprobado) | El Manantial Abierto (aprobada) |
 | 11 | Crecer en Cristo | Legión, Nabucodonosor (se transforma), Sanbalat, Goliat | Timoteo (aprobado) | El Árbol Junto a las Aguas (aprobada) |
 | 12 | La iglesia | El Faraón, Diótrefes, Anás y Caifás, Coré | Priscila (aprobada) | La Piedra Angular (aprobada) |
-| 13 | El remanente y su misión | Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande | Daniel (propuesto) | La Torre del Atalaya (propuesta) |
+| 13 | El remanente y su misión | Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande | Daniel (aprobado) | La Torre del Atalaya (aprobada) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 

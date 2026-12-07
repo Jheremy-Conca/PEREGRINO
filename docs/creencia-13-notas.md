@@ -24,14 +24,14 @@ Fuente: capítulo 13 («El remanente y su misión», pp. 180-199) del libro de l
 
 Ap 14:7 no se repite porque ya está en la creencia 2.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 Todos siguen la regla: un reto de su nivel cuenta su historia.
 - **Jezabel** (1 Re 19): amenaza a Elías, que cree estar solo; Dios le muestra siete mil fieles. Es la idea del remanente en el AT.
 - **El Lobo Rapaz** (Hch 20:29-30): el aviso de Pablo sobre el error que entraría en la iglesia.
 - **El Falso Profeta** (Ap 13:11-14; 19:20): engaña con señales, aun fuego del cielo. Contraste: el testimonio de Jesús es el espíritu de profecía.
 - **Babilonia la Grande** (Ap 14:8; 18:2-4): la religión falsa que mezcla verdad y error. Jefe final. Se dibujó como una ciudad dorada que se agrieta, no como una mujer, para que sea apto para niños.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Daniel.** Fiel en Babilonia (Dn 1:8) y profeta del tiempo del fin. Habilidad: escudo («Dios cerró la boca de los leones», Dn 6:22).
 - **Pieza de Sion: La Torre del Atalaya** (Ez 33:7; Is 62:6): el que vigila y avisa, como el remanente que anuncia el último mensaje.
 
@@ -39,7 +39,7 @@ Textos de la declaración oficial incluidos: Ap 12:17 · Ap 14:6-12 (14:6 y el o
 
 ## 3. Para la revisión doctrinal (importante)
 
-- **Decisión de diseño: no se nombra a ninguna iglesia en el juego.** El libro identifica la apostasía, el «hombre de pecado» y Babilonia con el papado y con el protestantismo apóstata. En el juego los retos usan solo textos bíblicos (Hch 20, 2 Ts 2, Ap 12-14, 18) y las fichas hablan de «religión falsa que mezcla verdad y error». La interpretación histórica (538-1798, la marca de la bestia) queda para más adelante, cuando haya una revisión doctrinal y se defina la edad de los jugadores.
+- **Decisión de diseño (confirmada por el autor, 7 dic 2026): no se nombra a ninguna iglesia en el juego.** El libro identifica la apostasía, el «hombre de pecado» y Babilonia con el papado y con el protestantismo apóstata. En el juego los retos usan solo textos bíblicos (Hch 20, 2 Ts 2, Ap 12-14, 18) y las fichas hablan de «religión falsa que mezcla verdad y error». La interpretación histórica (538-1798, la marca de la bestia) queda para más adelante, cuando haya una revisión doctrinal y se defina la edad de los jugadores.
 - **Humildad del remanente**: reto 4.4 (Ro 11:5-6, «escogido por gracia») y reto 4.5 («Salid de ella, pueblo mío»: Dios tiene hijos en otras iglesias). Siguen al libro; revisar que el tono no suene a superioridad.
 - **Ap 14:1, 4** (reto 1.4): se citan los 144.000 sin explicar quiénes son; la pregunta es solo «siguen al Cordero».
 - **Ap 19:10** (reto 3.2): el libro lo une al don de profecía (creencia 18). El reto no menciona a Elena G. de White.

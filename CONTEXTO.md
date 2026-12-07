@@ -44,13 +44,13 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026), 8 Elías (aprobado por el autor, 7 dic 2026).
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026), 8 Elías (aprobado por el autor, 7 dic 2026), 9 María Magdalena (propuesta).
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7. **Pedido del autor (7 dic 2026): usar dioses paganos como jefes donde su historia enseñe la creencia.** Plan en `docs/creencia-08-notas.md`, sección 4.
 
 ### Ciudad de Sion (planeada, no implementada)
-Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8).
+Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8), La Tumba Vacía (9).
 
 ## 4. Estado actual del prototipo
 
@@ -58,7 +58,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
 - Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript, sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
-- **Contenido**: creencias **1 a 8 completas** (20 retos cada una, 4 jefes cada una). La creencia 9 aparece como "Próximamente". Todo en `contenido/creencias.json`.
+- **Contenido**: creencias **1 a 9 completas** (20 retos cada una, 4 jefes cada una). La creencia 10 aparece como "Próximamente". Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/json_a_prototipo.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
 - **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/json_a_prototipo.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Creencia 3 rehecha con el libro** (7 dic 2026): basada en el capítulo 3 («Dios el Padre»). Notas en `docs/creencia-03-notas.md`. Con esto, las **creencias 1 a 3 ya están rehechas** con el libro y se generan desde el JSON.
@@ -67,6 +67,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Creencia 6 escrita con el libro** (7 dic 2026): basada en el capítulo 6 («La creación»). Jefes con base de mundo roto (Gn 1:2). Notas en `docs/creencia-06-notas.md`. El menú llegó a su límite: siete botones.
 - **Creencia 7 escrita con el libro** (7 dic 2026): basada en el capítulo 7 («La naturaleza humana»). Jefes con base de vasija de barro rota (Jer 18). Notas en `docs/creencia-07-notas.md`. **El menú de creencias pasó a páginas** (5 por página, botones `<` y `>`), así que ya caben las 28.
 - **Creencia 8 escrita con el libro** (7 dic 2026): basada en el capítulo 8 («El gran conflicto»). Primera con **dioses paganos** como jefes (Moloc y Baal), a pedido del autor. Notas y plan de dioses paganos para otras creencias en `docs/creencia-08-notas.md`.
+- **Creencia 9 escrita con el libro** (7 dic 2026): basada en el capítulo 9 («La vida, muerte y resurrección de Cristo»). Usa a Quemos, dios de Moab, para mostrar que la cruz no es aplacar a un dios enojado. Notas en `docs/creencia-09-notas.md`.
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -83,6 +84,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 6 | La creación | El Caos, Las Edades Sin Fin, El Azar Ciego, El Gran Olvido | Job (aprobado) | Jardín del Edén (aprobado) |
 | 7 | La naturaleza humana | El Sin Origen, El Alma Fugitiva, La Primera Mentira, El Corazón de Piedra | Adán (aprobado) | Casa del Alfarero (aprobada) |
 | 8 | El gran conflicto | Lucifer, Moloc, Baal, El Gran Dragón | Elías (aprobado) | Torre de la Armería (aprobada) |
+| 9 | Vida, muerte y resurrección de Cristo | La Deuda Impagable, Quemos, El Amo del Pecado, El Sepulcro Sellado | María Magdalena (propuesta) | La Tumba Vacía (propuesta) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 
@@ -157,7 +159,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 
 | Orden | Qué | Resultado |
 |---|---|---|
-| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 8 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 9 (La vida, muerte y resurrección de Cristo) con el libro | Creencia 1 de referencia |
+| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 9 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 10 (La experiencia de la salvación) con el libro | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
@@ -173,8 +175,8 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `CONTEXTO.md` | Este resumen (fuente de verdad) |
 | `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
 | `prototipo/peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
-| `contenido/creencias.json` | Contenido de las creencias 1 a 8: 160 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
-| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 8) |
+| `contenido/creencias.json` | Contenido de las creencias 1 a 9: 180 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
+| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 9) |
 | `herramientas/json_a_prototipo.py` | Copia una creencia del JSON al prototipo |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |
 

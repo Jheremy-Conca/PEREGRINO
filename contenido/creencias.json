@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 8 escritas con base en los capítulos 1 a 8 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 9 escritas con base en los capítulos 1 a 9 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -2563,6 +2563,327 @@
         "Ninguna, hasta que Cristo vuelva a la tierra",
         "Ángeles, pero solo para los profetas",
         "Ayuda solo a los que nunca pecan"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "La vida, muerte y resurrección de Cristo",
+   "aliadoQueDesbloquea": "María Magdalena",
+   "piezaDeSion": "La Tumba Vacía",
+   "fuente": "Escrita a partir del capítulo 9 del libro de las 28 creencias (La vida, muerte y resurrección de Cristo). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El Cordero digno",
+     "jefe": "LA DEUDA IMPAGABLE",
+     "jefeFicha": {
+      "aspecto": "Un rollo de cuentas sin fin, atado con una cadena.",
+      "mentira": "«Tu pecado es tan grande que nada puede pagarlo.»",
+      "comoVencerlo": "El Cordero fue inmolado y con su sangre nos redimió; la vida eterna es un regalo (Ap 5:9; Ro 6:23)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 5:2-5).\n¿Quién fue hallado digno de abrir el libro?",
+       "referencia": "Apocalipsis 5:2-5",
+       "explicacion": "Nadie en el cielo ni en la tierra era digno; solo Cristo podía rescatarnos.",
+       "pergamino": "Vi a un ángel fuerte que pregonaba: ¿Quién es digno de abrir el libro y desatar sus sellos? Y ninguno podía. Yo lloraba mucho. Uno de los ancianos me dijo: No llores; el León de la tribu de Judá, la raíz de David, ha vencido.",
+       "respuestaCorrecta": "El León de Judá, la raíz de David",
+       "distractores": [
+        "El más anciano de los veinticuatro",
+        "Un ángel fuerte de la presencia de Dios",
+        "Juan, el apóstol que lloraba"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 5:9).\n¿Con qué redimió el Cordero a gente de toda nación?",
+       "referencia": "Apocalipsis 5:9",
+       "explicacion": "El rescate no fue barato: costó la vida del Hijo de Dios.",
+       "pergamino": "Y cantaban un nuevo cántico: Digno eres de tomar el libro y de abrir sus sellos; porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje y lengua y pueblo y nación.",
+       "respuestaCorrecta": "Con su sangre",
+       "distractores": [
+        "Con oro y plata del templo",
+        "Con la ley dada en el Sinaí",
+        "Con sus milagros y enseñanzas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 3:16).\n¿Qué le pasa a todo el que cree en el Hijo?",
+       "referencia": "Juan 3:16",
+       "explicacion": "La salvación nace del amor de Dios, no de que nosotros lo convenzamos.",
+       "pergamino": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+       "respuestaCorrecta": "No se pierde y tiene vida eterna",
+       "distractores": [
+        "Nunca vuelve a sufrir en esta vida",
+        "Es salvo si guarda bien la ley",
+        "Recibe riquezas y salud"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena del trono en Apocalipsis 5:",
+       "referencia": "Apocalipsis 5:2-6",
+       "explicacion": "Se anuncia un León y aparece un Cordero: Cristo venció entregándose.",
+       "pergamino": "Un ángel preguntó: ¿Quién es digno de abrir el libro? Nadie podía, y Juan lloraba. Un anciano le dijo: No llores; el León de Judá ha vencido. Y Juan miró, y vio en medio del trono un Cordero como inmolado.",
+       "secuenciaCorrecta": [
+        "Un ángel pregunta quién es digno",
+        "Juan llora porque nadie puede",
+        "Un anciano anuncia al León de Judá",
+        "Juan ve un Cordero como inmolado"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 6:23).\nSegún Pablo, ¿cómo se recibe la vida eterna?",
+       "referencia": "Romanos 6:23",
+       "explicacion": "Lo que ganamos es muerte; lo que Dios regala es vida.",
+       "pergamino": "Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+       "respuestaCorrecta": "Como dádiva de Dios en Cristo",
+       "distractores": [
+        "Como paga por una vida buena",
+        "Como premio por guardar la ley",
+        "Como herencia de los padres"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El sacrificio",
+     "jefe": "QUEMOS",
+     "jefeFicha": {
+      "aspecto": "El dios de Moab: un ídolo oscuro con fuego en el altar a sus pies.",
+      "mentira": "«Dios está enojado; tienes que darle lo más valioso para calmarlo.»",
+      "comoVencerlo": "No compramos el amor de Dios: Él nos amó primero y dio a su propio Hijo (1 Jn 4:10; Jn 3:16)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 17:11).\n¿Por qué la sangre servía para hacer expiación?",
+       "referencia": "Levítico 17:11",
+       "explicacion": "Una vida se entregaba en lugar de otra: figura de Cristo.",
+       "pergamino": "Porque la vida de la carne en la sangre está, y yo os la he dado para hacer expiación sobre el altar por vuestras almas; y la misma sangre hará expiación de la persona.",
+       "respuestaCorrecta": "Porque la vida de la carne está en la sangre",
+       "distractores": [
+        "Porque su color recordaba el fuego del altar",
+        "Porque calmaba la ira de los dioses",
+        "Porque el sacerdote la necesitaba para comer"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 3:24-26).\n¿Para qué puso Dios a Cristo como propiciación?",
+       "referencia": "Romanos 3:24-26",
+       "explicacion": "La cruz muestra a la vez la justicia de Dios y su misericordia.",
+       "pergamino": "Siendo justificados gratuitamente por su gracia, mediante la redención en Cristo Jesús, a quien Dios puso como propiciación por medio de la fe en su sangre... a fin de que él sea el justo, y el que justifica al que es de la fe de Jesús.",
+       "respuestaCorrecta": "Para ser justo y justificar al que cree",
+       "distractores": [
+        "Para calmar su enojo con un regalo",
+        "Para mostrar que el pecado no importa",
+        "Para que los hombres se justifiquen solos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 4:10).\n¿Quién dio el primer paso, según Juan?",
+       "referencia": "1 Juan 4:10",
+       "explicacion": "No es un dios airado al que hay que aplacar: Dios mismo da el sacrificio.",
+       "pergamino": "En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados.",
+       "respuestaCorrecta": "Dios, que nos amó y envió a su Hijo",
+       "distractores": [
+        "Nosotros, que amamos primero a Dios",
+        "Los sacerdotes, con sus ofrendas",
+        "Los ángeles, que rogaron por nosotros"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ofrenda por el pecado de una persona del pueblo:",
+       "referencia": "Levítico 4:27-30",
+       "explicacion": "La mano sobre la cabeza mostraba que el pecado pasaba al sustituto.",
+       "pergamino": "Si alguna persona del pueblo pecare, traerá por su ofrenda una cabra sin defecto. Pondrá su mano sobre la cabeza de la ofrenda, y la degollará en el lugar del holocausto. El sacerdote tomará de la sangre y la pondrá sobre los cuernos del altar.",
+       "secuenciaCorrecta": [
+        "Trae una cabra sin defecto",
+        "Pone su mano sobre la cabeza del animal",
+        "Lo degüella en el lugar del holocausto",
+        "El sacerdote pone la sangre en el altar"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Reyes 3:26-27).\n¿Qué hizo el rey de Moab para que su dios lo ayudara?",
+       "referencia": "2 Reyes 3:26-27",
+       "explicacion": "Los paganos daban a sus hijos para aplacar a sus dioses; Dios dio a su Hijo para salvarnos.",
+       "pergamino": "Cuando el rey de Moab vio que la batalla le era adversa, tomó a su primogénito, que había de reinar en su lugar, y lo sacrificó en holocausto sobre el muro. (Quemos era el dios de Moab: Nm 21:29.)",
+       "respuestaCorrecta": "Sacrificó a su propio hijo",
+       "distractores": [
+        "Ofreció todo el oro de su palacio",
+        "Ayunó siete días con su pueblo",
+        "Rompió las estatuas de otros dioses"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Rescate y sustituto",
+     "jefe": "EL AMO DEL PECADO",
+     "jefeFicha": {
+      "aspecto": "Un capataz encapuchado, con látigo y cadenas.",
+      "mentira": "«Eres mío; nadie puede pagar tu rescate.»",
+      "comoVencerlo": "Cristo dio su vida en rescate: fuimos comprados por precio (Mt 20:28; 1 Co 6:20)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 49:7-8).\n¿Qué no puede hacer ningún ser humano?",
+       "referencia": "Salmo 49:7-8",
+       "explicacion": "Ningún humano puede comprar la vida de otro; solo Dios puede redimir.",
+       "pergamino": "Ninguno de ellos podrá en manera alguna redimir al hermano, ni dar a Dios su rescate, porque la redención de su vida es de gran precio, y no se logrará jamás.",
+       "respuestaCorrecta": "Redimir a su hermano ni pagar su rescate",
+       "distractores": [
+        "Perdonar a quien le ha hecho daño",
+        "Ofrecer sacrificios en el templo",
+        "Pagar sus deudas con el oro y la plata del rey"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 20:28).\n¿A qué vino el Hijo del Hombre?",
+       "referencia": "Mateo 20:28",
+       "explicacion": "Rescate es el precio que libera a un esclavo: Cristo pagó con su vida.",
+       "pergamino": "Como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.",
+       "respuestaCorrecta": "A servir y dar su vida en rescate",
+       "distractores": [
+        "A ser servido como rey de Israel",
+        "A enseñar una nueva ley de obras",
+        "A juzgar a los que no le siguieron"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 6:19-20).\n¿Por qué ya no somos nuestros?",
+       "referencia": "1 Corintios 6:19-20",
+       "explicacion": "Cristo nos compró del pecado; ahora vivimos para Él, también con el cuerpo.",
+       "pergamino": "¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros, y que no sois vuestros? Porque habéis sido comprados por precio; glorificad, pues, a Dios en vuestro cuerpo.",
+       "respuestaCorrecta": "Porque fuimos comprados por precio",
+       "distractores": [
+        "Porque nacimos en una familia creyente",
+        "Porque somos esclavos de la ley",
+        "Porque así lo decidió la iglesia"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Pablo sobre Adán y Cristo:",
+       "referencia": "1 Corintios 15:21-22",
+       "explicacion": "Adán y Cristo representan a toda la humanidad: uno trajo muerte; el otro, vida.",
+       "pergamino": "Por cuanto la muerte entró por un hombre, también por un hombre la resurrección de los muertos. Porque así como en Adán todos mueren, también en Cristo todos serán vivificados.",
+       "secuenciaCorrecta": [
+        "Por un hombre entró la muerte",
+        "Por un hombre, la resurrección",
+        "En Adán todos mueren",
+        "En Cristo todos serán vivificados"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 5:21).\n¿Qué intercambio describe Pablo?",
+       "referencia": "2 Corintios 5:21",
+       "explicacion": "Muerte vicaria: Cristo tomó nuestro lugar para darnos el suyo.",
+       "pergamino": "Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros fuésemos hechos justicia de Dios en él.",
+       "respuestaCorrecta": "Él fue hecho pecado; nosotros, justicia de Dios",
+       "distractores": [
+        "Él recibió honra; nosotros, su poder sobre todo",
+        "Él guardó la ley; nosotros ya no debemos guardarla",
+        "Él pagó una parte; nosotros pagamos el resto"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Su vida y su resurrección",
+     "jefe": "EL SEPULCRO SELLADO",
+     "jefeFicha": {
+      "aspecto": "Una tumba de roca con la piedra sellada.",
+      "mentira": "«Cristo sigue muerto; la fe es solo un recuerdo.»",
+      "comoVencerlo": "La tumba quedó vacía: Cristo resucitó, primicias de los que duermen (1 Co 15:17, 20)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Basta con su muerte; la vida de Jesús no importa».\n¿Qué añade Pablo?",
+       "referencia": "Romanos 5:10",
+       "explicacion": "Necesitamos su muerte para el perdón y su vida perfecta como manto de justicia.",
+       "pergamino": "Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida.",
+       "respuestaCorrecta": "Que seremos salvos por su vida",
+       "distractores": [
+        "Que su vida fue solo un buen ejemplo",
+        "Que su muerte no era necesaria",
+        "Que cada uno se salva por su propia vida"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Nos salvamos por nuestras buenas obras».\n¿Qué lugar tienen las obras?",
+       "referencia": "Efesios 2:8-10",
+       "explicacion": "Somos salvos por gracia, mediante la fe; las buenas obras vienen después, como fruto.",
+       "pergamino": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe. Porque somos hechura suya, creados en Cristo Jesús para buenas obras.",
+       "respuestaCorrecta": "Son el fruto de la salvación, no su causa",
+       "distractores": [
+        "Son la causa de la salvación",
+        "No importan en la vida cristiana",
+        "Completan lo que le faltó a la obra de la cruz"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del vestido de bodas:",
+       "referencia": "Mateo 22:10-13",
+       "explicacion": "No basta aceptar la invitación: necesitamos el manto de justicia de Cristo.",
+       "pergamino": "Los siervos juntaron a todos, y las bodas fueron llenas de convidados. Y entró el rey para ver a los convidados, y vio allí a un hombre que no estaba vestido de boda... Entonces dijo: Atadle y echadle en las tinieblas de afuera.",
+       "secuenciaCorrecta": [
+        "Los siervos llenan la boda de invitados",
+        "El rey entra a ver a los convidados",
+        "Ve a uno sin vestido de boda",
+        "Lo echan a las tinieblas de afuera"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Da igual si resucitó; importa su ejemplo».\n¿Qué pasaría si Cristo no resucitó?",
+       "referencia": "1 Corintios 15:14, 17, 20",
+       "explicacion": "Sin resurrección no hay evangelio; pero Cristo resucitó.",
+       "pergamino": "Si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe... aún estáis en vuestros pecados. Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.",
+       "respuestaCorrecta": "Nuestra fe sería vana y seguiríamos en pecado",
+       "distractores": [
+        "Nada cambia: su buen ejemplo basta para salvarnos",
+        "Solo los apóstoles quedarían en mal lugar",
+        "Tendríamos que esperar otro Mesías"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús resucitó solo en espíritu».\n¿Qué hizo Jesús para mostrar lo contrario?",
+       "referencia": "Lucas 24:39-43",
+       "explicacion": "Resucitó con un cuerpo real: se lo podía tocar y comió delante de ellos.",
+       "pergamino": "Mirad mis manos y mis pies, que yo mismo soy; palpad, y ved; porque un espíritu no tiene carne ni huesos, como veis que yo tengo. Le dieron parte de un pez asado, y él lo tomó, y comió delante de ellos.",
+       "respuestaCorrecta": "Mostró manos y pies, y comió pescado",
+       "distractores": [
+        "Atravesó la pared sin dejar huella",
+        "Desapareció ante sus ojos al instante",
+        "Habló con ellos solo en un sueño"
        ]
       }
      ]

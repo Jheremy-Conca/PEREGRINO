@@ -53,7 +53,7 @@ Dioses y falsos dioses de la Biblia, ubicados donde su historia enseña la creen
 | Dagón (filisteo) | Cae dos veces ante el arca (1 Sa 5:1-5) | 2 · **hecho**: reemplaza a El Dios Limitado |
 | Bel y Nebo (Babilonia) | Ídolos que hay que cargar; Dios carga a su pueblo (Is 46:1-4) | 3 · **hecho**: reemplaza a El Dios Lejano |
 | Becerro de oro | Israel adora un ídolo al pie del Sinaí (Éx 32) | 19 · La ley de Dios |
-| Quemos (Moab) | Salomón le hace un altar (1 Re 11:7) | 23 · Matrimonio y familia (las esposas extranjeras desviaron su corazón) |
+| Quemos (Moab) | El rey de Moab le sacrifica a su hijo (2 Re 3:27) | 9 · **hecho**: la cruz no es aplacar a un dios enojado (antes previsto para la 23) |
 | Asera y Astarot | Culto que Josías destruyó (2 Re 23:4-14) | 13 · El remanente (reforma y fidelidad) |
 | La estatua de oro | Nabucodonosor manda adorarla (Dn 3) | 20 · El sábado, o 13 · El remanente (adoración y fidelidad bajo presión) |
 | Baal-zebub (Ecrón) | Ocozías consulta a otro dios por su salud (2 Re 1) | 22 · La conducta cristiana (salud) |

@@ -25,13 +25,13 @@ Fuente: capítulo 23 («El matrimonio y la familia», desde la p. 330) del libro
 
 No se repiten pasajes de otras creencias: Gn 1:26-28 y Gn 2:18-24 (creencia 6), Gn 3 (creencia 7), Ef 5:25-27 (creencia 12), Éx 20:12 (creencia 19), Mt 19:13-14 (creencia 15), Col 3:13-14 (creencia 14), 1 Pe 3:3-4 (creencia 22) y 1 S 3:4-10 (creencia 18) ya estaban usados.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Repudio**: la carta de divorcio. Jefe abstracto; los retos 1.1, 1.3 y 1.4 muestran a Jesús y a Malaquías enfrentándolo.
 - **Dalila** (Jue 16): estaba en la lista de antagonistas del autor. El ordenar del nivel 2 cuenta su historia; enseña el peligro de unirse a quien no sirve a Dios.
 - **La Mujer Extraña** (Pr 7): el ordenar del nivel 3 cuenta su historia; representa el adulterio y la seducción.
 - **Los Hijos de Elí** (1 S 2-4): el ordenar del nivel 4 cuenta su historia; enseña lo que pasa cuando un padre no disciplina a sus hijos.
 
-### Aliada y pieza de Sion (propuestas)
+### Aliada y pieza de Sion (aprobadas por el autor, 7 dic 2026)
 - **Aliada: Ana.** Oró por un hijo y lo dedicó a Jehová (1 S 1:27-28), igual que los padres adventistas presentan a sus hijos en la iglesia. Habilidad: +2 vidas.
 - **Pieza de Sion: El Altar Familiar**: el culto de la familia, mañana y tarde, que el libro pide al padre como sacerdote del hogar.
 

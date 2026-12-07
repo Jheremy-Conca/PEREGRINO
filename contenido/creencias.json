@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 23 escritas con base en los capítulos 1 a 23 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 24 escritas con base en los capítulos 1 a 24 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -8926,6 +8926,392 @@
       ".WWWWWW....WWWWWW.",
       "..WWWW......WWWW..",
       "..bb.bb....bb.bb.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "El ministerio de Cristo en el santuario celestial",
+   "nombreCorto": "EL SANTUARIO",
+   "aliadoQueDesbloquea": "Aarón",
+   "piezaDeSion": "El Altar del Incienso",
+   "fuente": "Escrita a partir del capítulo 24 del libro de las 28 creencias (El ministerio de Cristo en el Santuario celestial). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El santuario del cielo",
+     "jefe": "LA SOMBRA",
+     "jefeFicha": {
+      "aspecto": "Una silueta oscura con forma de altar de cuatro cuernos; su humo sube y vuelve a empezar, año tras año.",
+      "mentira": "«La sangre de toros y machos cabríos puede quitar los pecados.»",
+      "comoVencerlo": "Cristo entró al cielo «por su propia sangre, una vez para siempre» (Heb 9:12); el santuario terrenal solo era sombra."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 25:8-9).\n¿Para qué mandó Dios a Moisés hacer un santuario?",
+       "referencia": "Éxodo 25:8-9",
+       "explicacion": "Moisés lo hizo conforme al modelo que vio en el monte: una copia del santuario del cielo.",
+       "pergamino": "Y harán un santuario para mí, y habitaré en medio de ellos. Conforme a todo lo que yo te muestre, el diseño del tabernáculo y el diseño de todos sus utensilios, así lo haréis.",
+       "respuestaCorrecta": "Para habitar en medio de su pueblo",
+       "distractores": [
+        "Para guardar el tesoro de las tribus",
+        "Para que los jueces resolvieran pleitos",
+        "Para reunir al ejército antes de la guerra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 8:5).\nSegún Hebreos, ¿qué era el santuario donde servían los sacerdotes?",
+       "referencia": "Hebreos 8:5",
+       "explicacion": "Hay un santuario real en el cielo; el terrenal servía para enseñar cómo salva Dios.",
+       "pergamino": "Los cuales sirven a lo que es figura y sombra de las cosas celestiales, como se le advirtió a Moisés cuando iba a erigir el tabernáculo, diciéndole: Mira, haz todas las cosas conforme al modelo que se te ha mostrado en el monte.",
+       "respuestaCorrecta": "Figura y sombra de las cosas celestiales",
+       "distractores": [
+        "El único lugar donde Dios oía las oraciones",
+        "Un recuerdo de la salida de Egipto",
+        "La casa que David quiso construir"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Moisés levantó el tabernáculo:",
+       "referencia": "Éxodo 40:20-34",
+       "explicacion": "Atrio, Lugar Santo y Lugar Santísimo enseñan la obra de Cristo: sacrificio, mediación y juicio.",
+       "pergamino": "Moisés puso el testimonio dentro del arca y la metió en el tabernáculo, tras el velo. Puso la mesa y el candelero en el tabernáculo de reunión, y el altar del holocausto a la entrada. Entonces una nube cubrió el tabernáculo, y la gloria de Jehová lo llenó.",
+       "secuenciaCorrecta": [
+        "Pone el arca con el testimonio tras el velo",
+        "Pone la mesa y el candelero en el Lugar Santo",
+        "Pone el altar del holocausto a la entrada",
+        "La nube cubre el tabernáculo y la gloria lo llena"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 10:1, 4).\n¿Qué no podía hacer la sangre de los toros y de los machos cabríos?",
+       "referencia": "Hebreos 10:1, 4",
+       "explicacion": "Los sacrificios se repetían año tras año porque eran sombra: solo apuntaban a Cristo.",
+       "pergamino": "Porque la ley, teniendo la sombra de los bienes venideros, nunca puede, por los mismos sacrificios que se ofrecen cada año, hacer perfectos a los que se acercan. Porque la sangre de los toros y de los machos cabríos no puede quitar los pecados.",
+       "respuestaCorrecta": "Quitar los pecados",
+       "distractores": [
+        "Señalar al Cordero de Dios",
+        "Rociar el altar del atrio",
+        "Consagrar a los sacerdotes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 9:11-12).\n¿Con qué sangre entró Cristo en el Lugar Santísimo?",
+       "referencia": "Hebreos 9:11-12",
+       "explicacion": "Su sacrificio fue una vez para siempre (Heb 9:28); desde la ascensión ministra como Sumo Sacerdote.",
+       "pergamino": "Pero estando ya presente Cristo, sumo sacerdote, por un más perfecto tabernáculo, no hecho de manos, y no por sangre de machos cabríos ni de becerros, sino por su propia sangre, entró una vez para siempre en el Lugar Santísimo, obteniendo eterna redención.",
+       "respuestaCorrecta": "Con su propia sangre",
+       "distractores": [
+        "Con la de un cordero sin defecto",
+        "Con la de un becerro del rebaño",
+        "Con la del macho cabrío de Jehová"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......vv..vv......",
+      ".....v..vv..v.....",
+      "......vv..vv......",
+      ".......v..v.......",
+      "..V..V......V..V..",
+      "..VVVVVVVVVVVVVV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvRRvvvvvvRRvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvvvKKKKKKvvvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VVVVVVVVVVVVVV..",
+      ".vvvvvvvvvvvvvvvv.",
+      "vvvvvvvvvvvvvvvvvv"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Nuestro Sumo Sacerdote",
+     "jefe": "AZAZEL",
+     "jefeFicha": {
+      "aspecto": "Un macho cabrío gris, de cuernos negros y ojo rojo, que es llevado al desierto.",
+      "mentira": "«El pecado no es culpa mía: Dios es el responsable de todo el mal.»",
+      "comoVencerlo": "Azazel no se sacrificaba ni daba perdón: representa a Satanás, que cargará la culpa del pecado que él inició (Lv 16:20-22)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 7:25).\n¿Para qué vive siempre Cristo, según Hebreos?",
+       "referencia": "Hebreos 7:25",
+       "explicacion": "Desde su ascensión ministra en el Lugar Santo: intercede, perdona y reconcilia al que se arrepiente.",
+       "pergamino": "Por lo cual puede también salvar perpetuamente a los que por él se acercan a Dios, viviendo siempre para interceder por ellos.",
+       "respuestaCorrecta": "Para interceder por ellos",
+       "distractores": [
+        "Para juzgar a los reyes de la tierra",
+        "Para reinar sobre los ángeles caídos",
+        "Para ofrecer sacrificios cada día"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 4:16).\n¿Cómo nos invita Hebreos a acercarnos al trono de la gracia?",
+       "referencia": "Hebreos 4:16",
+       "explicacion": "Por Cristo tenemos acceso directo y constante a Dios; ningún ser humano tiene que mediar.",
+       "pergamino": "Acerquémonos, pues, confiadamente al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.",
+       "respuestaCorrecta": "Confiadamente",
+       "distractores": [
+        "De lejos y con temor",
+        "Solo por medio de un sacerdote",
+        "Después de largos ayunos"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el Día de la Expiación:",
+       "referencia": "Levítico 16:8-22",
+       "explicacion": "Azazel representa a Satanás: no se sacrificaba ni daba perdón, y el santuario ya estaba limpio (Lv 16:20).",
+       "pergamino": "Aarón echará suertes sobre los dos machos cabríos: una por Jehová y otra por Azazel. Matará el de Jehová y esparcirá su sangre sobre el propiciatorio. Luego pondrá sus manos sobre el vivo, confesará sobre él las iniquidades del pueblo y lo enviará al desierto.",
+       "secuenciaCorrecta": [
+        "Se echan suertes sobre dos machos cabríos",
+        "El sumo sacerdote mata el de Jehová",
+        "Rocía la sangre sobre el propiciatorio",
+        "Confiesa los pecados sobre Azazel y lo envía lejos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 16:30).\n¿Qué pasaba con el pueblo en el Día de la Expiación?",
+       "referencia": "Levítico 16:30",
+       "explicacion": "Era un día de juicio: se purificaban el santuario y el pueblo, como hoy lo hace Cristo en el cielo.",
+       "pergamino": "Porque en este día se hará expiación por vosotros, y seréis limpios de todos vuestros pecados delante de Jehová.",
+       "respuestaCorrecta": "Era limpio de todos sus pecados",
+       "distractores": [
+        "Recibía su parte de la tierra",
+        "Celebraba la cosecha del año",
+        "Presentaba las primicias del trigo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 23:27-29).\n¿Qué le pasaba a quien no afligía su alma en el Día de la Expiación?",
+       "referencia": "Levítico 23:27-29",
+       "explicacion": "Hoy vivimos el gran día antitípico de la expiación: Dios llama a un arrepentimiento de corazón.",
+       "pergamino": "A los diez días de este mes séptimo será el día de expiación; tendréis santa convocación, y afligiréis vuestras almas. Porque toda persona que no se afligiere en este mismo día, será cortada de su pueblo.",
+       "respuestaCorrecta": "Era cortado de su pueblo",
+       "distractores": [
+        "Ofrecía una ofrenda doble",
+        "Esperaba el año siguiente",
+        "Ayunaba siete días más"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..K.K.............",
+      ".K...K............",
+      ".K.AAK............",
+      "..AAAAA...........",
+      ".ARAAAA...........",
+      "AAAAAAAAAAAAAAA...",
+      "AaAAAAAAAAAAAAAA..",
+      ".a.aAAAAAAAAAAAA.A",
+      "...AAAAAAAAAAAAA..",
+      "....AAAAAAAAAAA...",
+      "....A.A.....A.A...",
+      "....A.A.....A.A...",
+      "GGGGgGgGGGGGgGgGGG",
+      "GGGGGGGGGGGGGGGGGG"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "2.300 tardes y mañanas",
+     "jefe": "EL CUERNO QUE CRECIÓ",
+     "jefeFicha": {
+      "aspecto": "Un cuerno enorme que brota de la cabeza del macho cabrío y echa por tierra las piedras del santuario.",
+      "mentira": "«Para alcanzar el perdón necesitas a un sacerdote humano en la tierra.»",
+      "comoVencerlo": "Hay «un solo mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5), que ministra en el santuario del cielo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visión de Daniel 8:",
+       "referencia": "Daniel 8:3-9",
+       "explicacion": "Media-Persia, Grecia, sus cuatro reinos y Roma, pagana y papal (Dn 8:20-23).",
+       "pergamino": "Un carnero con dos cuernos hería al poniente, al norte y al sur. Y un macho cabrío venía del lado del poniente, y lo derribó. Su gran cuerno fue quebrado, y en su lugar salieron otros cuatro. Y de uno de ellos salió un cuerno pequeño, que creció mucho.",
+       "secuenciaCorrecta": [
+        "Un carnero de dos cuernos embiste al poniente, norte y sur",
+        "Un macho cabrío del poniente lo derriba",
+        "El gran cuerno se quiebra y salen cuatro",
+        "De uno sale un cuerno pequeño que crece mucho"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Daniel 8:11-12).\n¿Qué hizo el cuerno pequeño con la verdad?",
+       "referencia": "Daniel 8:11-12",
+       "explicacion": "Roma papal oscureció el ministerio de Cristo con un sacerdocio humano que pretende perdonar pecados.",
+       "pergamino": "Aun se engrandeció contra el príncipe de los ejércitos, y por él fue quitado el continuo sacrificio, y el lugar de su santuario fue echado por tierra. Echó por tierra la verdad, e hizo cuanto quiso, y prosperó.",
+       "respuestaCorrecta": "La echó por tierra",
+       "distractores": [
+        "La escribió en tablas",
+        "La guardó en el templo",
+        "La enseñó a las naciones"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Daniel 8:13-14).\n¿Qué pasaría al terminar las 2.300 tardes y mañanas?",
+       "referencia": "Daniel 8:13-14",
+       "explicacion": "La visión es para el tiempo del fin (Dn 8:17); el templo terrenal cayó en el año 70: es el santuario del cielo.",
+       "pergamino": "Un santo preguntó: ¿Hasta cuándo durará la visión del continuo sacrificio y de la prevaricación asoladora, entregando el santuario y el ejército para ser pisoteados? Y él dijo: Hasta dos mil trescientas tardes y mañanas; luego el santuario será purificado.",
+       "respuestaCorrecta": "El santuario sería purificado",
+       "distractores": [
+        "El templo sería reedificado",
+        "Jerusalén volvería a ser libre",
+        "Jesús volvería en las nubes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Números 14:34).\n¿Cuánto tiempo valió cada día que los espías recorrieron la tierra?",
+       "referencia": "Números 14:34",
+       "explicacion": "En la profecía simbólica un día es un año (Ez 4:6): las 2.300 tardes y mañanas son 2.300 años.",
+       "pergamino": "Conforme al número de los días, de los cuarenta días en que reconocisteis la tierra, llevaréis vuestras iniquidades cuarenta años, un año por cada día.",
+       "respuestaCorrecta": "Un año",
+       "distractores": [
+        "Una semana",
+        "Un mes",
+        "Un sábado de años"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Daniel 8:27; 9:22-23).\nDaniel no entendía la visión. ¿Para qué volvió Gabriel?",
+       "referencia": "Daniel 8:27; 9:22-23",
+       "explicacion": "Daniel 9 explica el tiempo de Daniel 8: las 70 semanas (490 años) fueron «cortadas» de los 2.300 años.",
+       "pergamino": "Y yo Daniel quedé quebrantado, y estaba espantado a causa de la visión, y no la entendía. Gabriel me dijo: Daniel, ahora he salido para darte sabiduría y entendimiento. Entiende, pues, la orden, y entiende la visión.",
+       "respuestaCorrecta": "Para darle sabiduría y entendimiento",
+       "distractores": [
+        "Para anunciarle la caída de Babilonia",
+        "Para llevarlo de regreso a Jerusalén",
+        "Para sellar el libro hasta el fin"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....L.............",
+      "....LL............",
+      "....LlL...........",
+      ".....LlL..........",
+      ".....LlL..........",
+      ".....LlLL.........",
+      "......LlL.........",
+      "....AALlLAA.......",
+      "...AAAAAAAAA......",
+      "...AKRAAARKA......",
+      "...AAAAAAAAA..S...",
+      "....AAAKAAA..SSs..",
+      ".....aaaaa..SsSSs.",
+      "......aaa..SSssSSs"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La hora de su juicio",
+     "jefe": "EL FALSO CREYENTE",
+     "jefeFicha": {
+      "aspecto": "Un hombre de túnica blanca que sostiene una máscara sonriente; detrás, su rostro real está en sombra.",
+      "mentira": "«Basta con decir “Señor, Señor” y hacer obras en su nombre.»",
+      "comoVencerlo": "Hacer la voluntad del Padre, cubierto por la justicia de Cristo y no por la propia (Mt 7:21; Fil 3:9)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las fechas de los 2.300 años:",
+       "referencia": "Cap. 24 del libro",
+       "explicacion": "En 1844 el error fue el suceso, no la fecha: Jesús no volvió; comenzó el juicio investigador.",
+       "pergamino": "Las 70 semanas fueron cortadas de los 2.300 años y empiezan con la orden de Artajerjes, en el 457 a.C. Terminan en el año 34 d.C. Al restar 490 de 2.300 quedan 1.810 años, que llegan hasta 1844. Ese año Cristo comenzó la fase final de su ministerio.",
+       "secuenciaCorrecta": [
+        "457 a.C.: la orden de reedificar Jerusalén",
+        "34 d.C.: terminan las 70 semanas (490 años)",
+        "Quedan 1.810 años de los 2.300",
+        "1844: comienza la purificación del santuario"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Daniel 7:13-14).\n¿Ante quién llega el Hijo del Hombre con las nubes del cielo?",
+       "referencia": "Daniel 7:13-14",
+       "explicacion": "No es la venida a la tierra: en 1844 Cristo se presentó ante el Padre para el juicio y para recibir el reino.",
+       "pergamino": "Miraba yo en la visión de la noche, y he aquí con las nubes del cielo venía uno como un hijo de hombre, que vino hasta el Anciano de días, y le hicieron acercarse delante de él. Y le fue dado dominio, gloria y reino.",
+       "respuestaCorrecta": "Ante el Anciano de días",
+       "distractores": [
+        "Ante los reyes de la tierra",
+        "Ante el monte de los Olivos",
+        "Ante los santos de Jerusalén"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 7:21-23).\nAlgunos dirán que hicieron milagros en su nombre. ¿Qué les dirá Jesús?",
+       "referencia": "Mateo 7:21-23",
+       "explicacion": "El juicio separa al creyente genuino del que solo profesa; a este se lo borra del libro (Éx 32:33).",
+       "pergamino": "No todo el que me dice: Señor, Señor, entrará en el reino de los cielos, sino el que hace la voluntad de mi Padre. Muchos me dirán: ¿no profetizamos en tu nombre, e hicimos muchos milagros? Y entonces les declararé: Nunca os conocí; apartaos de mí.",
+       "respuestaCorrecta": "Nunca os conocí; apartaos de mí",
+       "distractores": [
+        "Entrad en el gozo de vuestro señor",
+        "Esperad hasta la segunda resurrección",
+        "Volved y haced más obras en mi nombre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si hay un juicio, nunca podré estar seguro de mi salvación».\n¿Qué responde Pablo?",
+       "referencia": "Romanos 8:34",
+       "explicacion": "El que está en Cristo no teme el juicio: es para el universo, que verá la justicia de Dios al salvarlo.",
+       "pergamino": "¿Quién es el que condenará? Cristo es el que murió; más aun, el que también resucitó, el que además está a la diestra de Dios, el que también intercede por nosotros.",
+       "respuestaCorrecta": "Cristo murió, resucitó y ahora intercede por nosotros",
+       "distractores": [
+        "El juicio es solo para los que no están en la iglesia",
+        "Basta con haber sido bautizado alguna vez",
+        "Nadie sabrá su destino hasta el día final"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 22:11-12).\n¿Qué trae Jesús consigo cuando viene?",
+       "referencia": "Apocalipsis 22:11-12",
+       "explicacion": "El juicio termina antes de su venida; entonces se cierra el tiempo de gracia para todos (Ap 22:11).",
+       "pergamino": "El que es injusto, sea injusto todavía; y el que es santo, santifíquese todavía. He aquí yo vengo pronto, y mi galardón conmigo, para recompensar a cada uno según sea su obra.",
+       "respuestaCorrecta": "Su galardón",
+       "distractores": [
+        "El libro sellado",
+        "El arca del pacto",
+        "Una espada de fuego"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".....KKKK.........",
+      "....KKKKKK........",
+      "....KssssK..WWWW..",
+      "....KsRsRK.WKWWKW.",
+      "....KssssK.WWWWWW.",
+      ".....sKKs..WKWWKW.",
+      "....WWWWWW..WKKW..",
+      "...WWWYWWWW...g...",
+      "..WWWWYWWWWFFFg...",
+      "..W.WWYWWWW.......",
+      "....WWYWWW........",
+      "....WWWWWW........",
+      "....WWWWWW........",
+      "....bb..bb........"
      ]
     }
    ]

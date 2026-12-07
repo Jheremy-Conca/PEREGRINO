@@ -33,7 +33,8 @@ const HEROES=[
  {k:'neh',n:'NEHEMÍAS',t:'escudo',why:'Cerró las puertas de Jerusalén para guardar el sábado (Neh 13:19).',u:{b:19,lv:3},hair:0x2b1b10,shirt:0x6b4a2b,beard:1,bc:0x2b1b10,extra:[5.6,8.6,2.2,1,0x9aa0b4]},
  {k:'ber',n:'BERNABÉ',t:'luz',why:'Vendió su heredad y la dio para los necesitados (Hch 4:36-37).',u:{b:20,lv:3},hair:0x6b4a2b,shirt:0x6f9a4a,beard:1,bc:0x6b4a2b,extra:[5.6,8.6,2.2,1,0xf2b632]},
  {k:'jse',n:'JOSÉ',t:'escudo',why:'Huyó de la tentación y fue fiel a Dios en Egipto (Gn 39:12).',u:{b:21,lv:3},hair:0x2b1b10,shirt:0xf0c08a,extra:[5.6,8.6,2.2,1,0xc8323c]},
- {k:'ana',n:'ANA',t:'vida',why:'Dedicó a su hijo Samuel a Jehová «todos los días que viva» (1 S 1:28).',u:{b:22,lv:3},hair:0x3a2414,shirt:0x5a3b6b,long:1,extra:[6.3,5,1.5,2,0xf2b632]}
+ {k:'ana',n:'ANA',t:'vida',why:'Dedicó a su hijo Samuel a Jehová «todos los días que viva» (1 S 1:28).',u:{b:22,lv:3},hair:0x3a2414,shirt:0x5a3b6b,long:1,extra:[6.3,5,1.5,2,0xf2b632]},
+ {k:'aar',n:'AARÓN',t:'escudo',why:'Como sumo sacerdote entraba al Lugar Santísimo una vez al año con la sangre (Lv 16:34).',u:{b:23,lv:3},hair:0xe8e8e8,shirt:0x2d4f9c,beard:1,bc:0xe8e8e8,extra:[5.6,8.6,2.2,1,0xf2b632]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

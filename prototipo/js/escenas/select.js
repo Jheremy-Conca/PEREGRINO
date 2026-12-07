@@ -37,6 +37,6 @@ class Select extends Phaser.Scene{
   P.prev=btn(P,62,592,64,24,'<',0x251d44,()=>{if(P.pg>0){sfx.click();P.pg--;draw()}},'10px');
   P.next=btn(P,298,592,64,24,'>',0x251d44,()=>{if(P.pg<NP-1){sfx.click();P.pg++;draw()}},'10px');
   draw();
-  T(P,180,626,'Prototipo · contenido de ejemplo',{fontSize:'7px',color:'#a79bd6'})
+  T(P,180,626,'Versión beta · contenido en revisión doctrinal',{fontSize:'7px',color:'#a79bd6'})
  }
 }

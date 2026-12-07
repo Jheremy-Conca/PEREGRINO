@@ -39,12 +39,15 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 - **Pista gratis** tras 2 errores seguidos en el mismo nodo (dificultad adaptativa).
 - **Modo estudio**: sin pérdida de vidas, para repasar con calma.
 - **Racha**: 3 aciertos seguidos dan golpe crítico (efecto visual; ya no da recompensa).
-- **Habilidades de personaje** (una vez por nivel): Moisés = pista gratis; David = el próximo acierto es crítico; Pedro = escudo contra el próximo error.
+- **Habilidades de personaje** (una vez por nivel): Moisés = pista gratis; David = el próximo acierto es crítico; Pedro = escudo contra el próximo error. Los personajes desbloqueables usan estas y dos nuevas (+2 vidas, +15 de Luz): ver «Personajes».
 - Habilidades y pista no se usan mientras se muestra la respuesta (bloqueo del turno).
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026), 8 Elías (aprobado por el autor, 7 dic 2026), 9 María Magdalena (propuesta).
+- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo (todos aprobados por el autor, 7 dic 2026) y 11 Timoteo (aprobado).
+- **Jefes transformados también se desbloquean** (pedido del autor, 7 dic 2026): al vencer al jefe que se transforma, ese personaje se une al jugador. Hechos: Pablo (vencer a Saulo, creencia 10 nivel 3) y Nabucodonosor (creencia 11 nivel 2).
+- **En el prototipo (hecho, 7 dic 2026):** todos los desbloqueados son **jugables**. El selector muestra 3 personajes por página; los bloqueados aparecen como sombra y, al tocarlos, dicen cómo se desbloquean. Al ganar, la pantalla final anuncia «¡Nuevo personaje!». El desbloqueo se calcula con el progreso guardado (`pgs`), así que vale también para partidas anteriores. Lista en `HEROES` (campo `u` = creencia y nivel que lo desbloquean; `tr` = jefe transformado).
+- **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo), golpe fuerte (David, Elías, Pablo), escudo (Pedro, Abraham, Juan el Bautista), +2 vidas (Job, Adán, Nabucodonosor) y +15 de Luz (Juan, Bezalel, Zaqueo). +2 vidas y +15 de Luz son nuevas.
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7. **Pedido del autor (7 dic 2026): usar dioses paganos como jefes donde su historia enseñe la creencia.** Plan en `docs/creencia-08-notas.md`, sección 4.
@@ -91,7 +94,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 8 | El gran conflicto | Lucifer, Moloc, Baal, El Gran Dragón | Elías (aprobado) | Torre de la Armería (aprobada) |
 | 9 | Vida, muerte y resurrección de Cristo | La Deuda Impagable, Quemos, El Amo del Pecado, El Sepulcro Sellado | María Magdalena (aprobada) | La Tumba Vacía (aprobada) |
 | 10 | La experiencia de la salvación | El Rey Saúl, Simón el Mago, Saulo de Tarso (se transforma en Pablo), El Fariseo | Zaqueo (aprobado) | El Manantial Abierto (aprobada) |
-| 11 | Crecer en Cristo | Legión, Nabucodonosor (se transforma), Sanbalat, Goliat | Timoteo (propuesto) | El Árbol Junto a las Aguas (propuesta) |
+| 11 | Crecer en Cristo | Legión, Nabucodonosor (se transforma), Sanbalat, Goliat | Timoteo (aprobado) | El Árbol Junto a las Aguas (aprobada) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 

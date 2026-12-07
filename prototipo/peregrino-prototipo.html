@@ -364,11 +364,32 @@ const T11=[
 const Q11=[];T11.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;Q11.push(x)}));
 // </creencia-11>
 const BEL=[{n:"ESCRITURAS",ok:1,tiers:TIERS,Q:Q,ally:"Esdras",piece:"Muralla de la Palabra"},{n:"TRINIDAD",ok:1,tiers:T2,Q:Q2,ally:"Juan",piece:"Puerta de los Tres"},{n:"EL PADRE",ok:1,tiers:T3,Q:Q3,ally:"Abraham",piece:"Fuente del Padre"},{n:"EL HIJO",ok:1,tiers:T4,Q:Q4,ally:"Juan el Bautista",piece:"Trono del Cordero"},{n:"EL ESPÍRITU",ok:1,tiers:T5,Q:Q5,ally:"Bezalel",piece:"Candelabro de Oro"},{n:"LA CREACIÓN",ok:1,tiers:T6,Q:Q6,ally:"Job",piece:"Jardín del Edén"},{n:"NATURALEZA HUMANA",ok:1,tiers:T7,Q:Q7,ally:"Adán",piece:"Casa del Alfarero"},{n:"EL GRAN CONFLICTO",ok:1,tiers:T8,Q:Q8,ally:"Elías",piece:"Torre de la Armería"},{n:"MUERTE Y RESURRECCIÓN",ok:1,tiers:T9,Q:Q9,ally:"María Magdalena",piece:"La Tumba Vacía"},{n:"SALVACIÓN",ok:1,tiers:T10,Q:Q10,ally:"Zaqueo",piece:"El Manantial Abierto"},{n:"CRECER EN CRISTO",ok:1,tiers:T11,Q:Q11,ally:"Timoteo",piece:"El Árbol Junto a las Aguas"},{n:"",ok:0}];
+// Personajes jugables. t = habilidad: pista, golpe, escudo, vida (+2 vidas) o luz (+15 Luz).
+// u = cómo se desbloquea: {b: creencia (índice), lv: nivel (índice)}; sin u, disponible desde el inicio.
+// tr = se desbloquea al transformarse un jefe (no al completar la creencia).
+const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',vida:'+2 VIDAS',luz:'+15 LUZ'};
+const ABD={pista:'una pista gratis',golpe:'tu próximo acierto será crítico',escudo:'te cubre del próximo error',vida:'recuperas 2 vidas',luz:'ganas 15 de Luz'};
 const HEROES=[
- {k:'moi',n:'MOISÉS',d:'PISTA\nGRATIS',info:'Moisés: una pista gratis por nivel.',ab:'PISTA GRATIS',hair:0xe9e4d6,shirt:0x8a5a2b,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
- {k:'dav',n:'DAVID',d:'GOLPE\nFUERTE',info:'David: tu próximo acierto será crítico (una vez por nivel).',ab:'GOLPE FUERTE',hair:0x4a2e1b,shirt:0xb0452f,extra:[1,7.3,6,.6,0xf2b632]},
- {k:'ped',n:'PEDRO',d:'ESCUDO\nCONTRA\nERROR',info:'Pedro: te cubre del próximo error (una vez por nivel).',ab:'ESCUDO',hair:0x7a5a3a,shirt:0x2d6cdf,extra:[6.2,6,1.6,1.6,0xc9b98f]}
+ {k:'moi',n:'MOISÉS',t:'pista',why:'Habló con Dios cara a cara (Éx 33:11).',hair:0xe9e4d6,shirt:0x8a5a2b,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'dav',n:'DAVID',t:'golpe',why:'Venció a Goliat en el nombre del Señor.',hair:0x4a2e1b,shirt:0xb0452f,extra:[1,7.3,6,.6,0xf2b632]},
+ {k:'ped',n:'PEDRO',t:'escudo',why:'Cayó, fue restaurado y quedó firme (Jn 21).',hair:0x7a5a3a,shirt:0x2d6cdf,extra:[6.2,6,1.6,1.6,0xc9b98f]},
+ {k:'esd',n:'ESDRAS',t:'pista',why:'Escriba que estudió la ley y la enseñó (Esd 7:10).',u:{b:0,lv:3},hair:0xe9e4d6,shirt:0x2d4f9c,beard:1,extra:[6.2,4.5,1.6,2.5,0xf4e4bc]},
+ {k:'jua',n:'JUAN',t:'luz',why:'«Dios es luz» (1 Jn 1:5).',u:{b:1,lv:3},hair:0xc8902f,shirt:0xc8323c,extra:[6.4,4.6,1.2,1.6,0xffd34d]},
+ {k:'abr',n:'ABRAHAM',t:'escudo',why:'«Yo soy tu escudo» (Gn 15:1).',u:{b:2,lv:3},hair:0xe9e4d6,shirt:0xb07a52,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'jbt',n:'JUAN EL BAUTISTA',t:'escudo',why:'Se mantuvo firme ante Herodes.',u:{b:3,lv:3},hair:0x2a1a10,shirt:0xa8751a,beard:1,bc:0x2a1a10,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'bez',n:'BEZALEL',t:'luz',why:'Lleno del Espíritu para construir (Éx 31:3).',u:{b:4,lv:3},hair:0x6b4a2b,shirt:0x5a3b6b,extra:[6.4,5.6,1.6,1,0x9aa0b4]},
+ {k:'job',n:'JOB',t:'vida',why:'Dios le devolvió el doble (Job 42:10).',u:{b:5,lv:3},hair:0x9a9aae,shirt:0x8a5a3a,beard:1,bc:0x9a9aae,extra:[6.5,7,1,1,0xf4e4bc]},
+ {k:'ada',n:'ADÁN',t:'vida',why:'Dios le sopló aliento de vida (Gn 2:7).',u:{b:6,lv:3},hair:0x6b4a2b,shirt:0x2f4a34,extra:[6.4,4.6,1.4,1.2,0x6f9a4a]},
+ {k:'eli',n:'ELÍAS',t:'golpe',why:'Oró y cayó fuego del cielo (1 Re 18:38).',u:{b:7,lv:3},hair:0x4a3220,shirt:0x6b4a2b,beard:1,bc:0x4a3220,extra:[6.5,2.6,1.2,1.6,0xff6a3d]},
+ {k:'mag',n:'MARÍA MAGDALENA',t:'pista',why:'La primera en ver a Jesús resucitado (Jn 20:18).',u:{b:8,lv:3},hair:0x4a2e1b,shirt:0x7fb7ff,long:1,extra:[6.4,6,1.4,1.8,0xf4e4bc]},
+ {k:'zaq',n:'ZAQUEO',t:'luz',why:'Devolvió cuatro veces lo que había quitado (Lc 19:8).',u:{b:9,lv:3},hair:0x1b1630,shirt:0xf2b632,extra:[6.4,6.4,1.4,1.4,0xffd34d]},
+ {k:'pab',n:'PABLO',t:'golpe',why:'Saulo transformado: peleó la buena batalla (2 Ti 4:7).',u:{b:9,lv:2},tr:1,hair:0x9a9aae,shirt:0x2d4f9c,beard:1,bc:0x6a6c80,extra:[6.2,4.5,1.6,2.5,0xf4e4bc]},
+ {k:'tim',n:'TIMOTEO',t:'pista',why:'Conoció las Escrituras desde niño (2 Ti 3:15).',u:{b:10,lv:3},hair:0x7a5a3a,shirt:0x3fd1b0,extra:[6.3,5,1.5,2,0x6b4a2b]},
+ {k:'nab',n:'NABUCODONOSOR',t:'vida',why:'Humillado y restaurado, alabó a Dios (Dn 4:36-37).',u:{b:10,lv:1},tr:1,hair:0x4a3220,shirt:0xf4e4bc,beard:1,bc:0x4a3220,extra:[5.6,8.6,2.2,1,0xf2b632]}
 ];
+HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
+function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}
+function howUnlock(h){const B=BEL[h.u.b];return h.tr?'Vence a '+B.tiers[h.u.lv].e+' (creencia '+(h.u.b+1)+')':'Completa la creencia '+(h.u.b+1)}
 function sprite(sc,key,p,w,h,rects){
  if(sc.textures.exists(key))return;
  const g=sc.make.graphics({x:0,y:0,add:false});
@@ -445,7 +466,8 @@ function mkBosses(sc){
 function mkHeroes(sc){
  HEROES.forEach(h=>{
   const r=[[2,1,4,3,0xf0c08a],[2,0,4,1.5,h.hair],[1.5,1,1,1.5,h.hair],[5.5,1,1,1.5,h.hair],[3,2.2,.7,.7,0x1b1630],[4.4,2.2,.7,.7,0x1b1630],[1,4,6,4,h.shirt],[0,4.5,1,2.5,0xf0c08a],[7,4.5,1,2.5,0xf0c08a],[2,8,1.7,2,0x3a2a1c],[4.3,8,1.7,2,0x3a2a1c],h.extra];
-  if(h.beard)r.push([2.5,3,3,1.3,0xe9e4d6]);
+  if(h.long)r.push([1.5,1,1,4,h.hair],[5.5,1,1,4,h.hair]);
+  if(h.beard)r.push([2.5,3,3,1.3,h.bc||0xe9e4d6]);
   sprite(sc,h.k,6,8,10,r)
  });
  mkBosses(sc)
@@ -503,17 +525,27 @@ class Select extends Phaser.Scene{
   const P=this;stars(P);mkHeroes(P);P.pick=null;
   T(P,180,60,'EL PEREGRINO',{fontSize:'18px',color:'#f2b632'});
   T(P,180,100,'Elige tu personaje',{fontSize:'9px'});
-  P.cards=HEROES.map((h,i)=>{
-   const x=65+i*115,r=P.add.rectangle(x,230,104,190,0x251d44).setStrokeStyle(3,0x4a3f78).setInteractive({useHandCursor:true});
-   const s=P.add.image(x,190,h.k).setScale(1.1);
-   T(P,x,262,h.n,{fontSize:'9px'});T(P,x,300,h.d,{fontSize:'8px',color:'#3fd1b0',lineSpacing:6});
-   P.tweens.add({targets:s,y:186,duration:500+i*80,yoyo:true,repeat:-1});
-   r.on('pointerdown',()=>{const a=ctx();if(a&&a.resume)a.resume();sfx.click();P.pick=h;
-    P.cards.forEach(c=>c.setStrokeStyle(3,0x4a3f78).setFillStyle(0x251d44));r.setStrokeStyle(4,0xf2b632).setFillStyle(0x3a2f66);
-    P.info.setText(h.info)});
-   return r
-  });
+  // Personajes por páginas (3 por página). Los bloqueados se ven como sombra con su condición.
+  P.hpg=0;P.cards=[];const HP=Math.ceil(HEROES.length/3);
+  const drawH=()=>{P.cards.forEach(o=>o.forEach(x=>x.destroy()));P.cards=[];
+   HEROES.slice(P.hpg*3,P.hpg*3+3).forEach((h,i)=>{
+    const ok=unlocked(h),x=65+i*115,sel=P.pick===h;
+    const r=P.add.rectangle(x,226,104,182,sel?0x3a2f66:0x251d44).setStrokeStyle(sel?4:3,sel?0xf2b632:0x4a3f78).setInteractive({useHandCursor:true});
+    const s=P.add.image(x,186,h.k).setScale(1.1);if(!ok)s.setTintFill(0x0e0a1c);
+    const n=T(P,x,256,ok?h.n:'???',{fontSize:h.n.length>10&&ok?'7px':'9px',wordWrap:{width:96},lineSpacing:4});
+    const d=T(P,x,292,ok?h.d:'BLOQUEADO',{fontSize:'8px',color:ok?'#3fd1b0':'#6a6c80',lineSpacing:6});
+    const tw=P.tweens.add({targets:s,y:182,duration:500+i*80,yoyo:true,repeat:-1});
+    r.on('pointerdown',()=>{const a=ctx();if(a&&a.resume)a.resume();sfx.click();
+     if(!ok){P.info.setText('Bloqueado. '+howUnlock(h)+' para desbloquear a este personaje.');return}
+     P.pick=h;P.info.setText(h.info);drawH()});
+    P.cards.push([r,s,n,d,{destroy:()=>tw.remove()}])});
+   const nu=HEROES.filter(unlocked).length;
+   P.hl.setText('PERSONAJES '+nu+'/'+HEROES.length+' · '+(P.hpg+1)+'/'+HP);P.hpgrev.r.setAlpha(P.hpg>0?1:.35);P.hnext.r.setAlpha(P.hpg<HP-1?1:.35)};
+  P.hl=T(P,180,336,'',{fontSize:'7px',color:'#c9b98f'});
+  P.hpgrev=btn(P,30,336,44,20,'<',0x251d44,()=>{if(P.hpg>0){sfx.click();P.hpg--;drawH()}},'9px');
+  P.hnext=btn(P,330,336,44,20,'>',0x251d44,()=>{if(P.hpg<HP-1){sfx.click();P.hpg++;drawH()}},'9px');
   P.info=T(P,180,372,'Toca un personaje',{fontSize:'8px',wordWrap:{width:300},lineSpacing:6,color:'#c9b98f'});
+  drawH();
   P.studio=false;
   btn(P,180,405,250,28,'MODO: NORMAL',0x251d44,o=>{P.studio=!P.studio;o.set(P.studio?'MODO ESTUDIO (SIN VIDAS)':'MODO: NORMAL')},'8px');
   // Menú de creencias por páginas (5 por página) para que entren las 28
@@ -680,9 +712,11 @@ class Batalla extends Phaser.Scene{
   c.add([bg,pa,t1,t2,t3,cb.r,cb.t]);sfx.click()
  }
  ability(){
-  const P=this;if(P.abUsed||P.lock)return;const k=P.H.k;
-  if(k==='moi'){if(!P.hint(true))return}
-  else if(k==='dav'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto será crítico','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  const P=this;if(P.abUsed||P.lock)return;const k=P.H.t;
+  if(k==='pista'){if(!P.hint(true))return}
+  else if(k==='vida'){if(P.hp>=5){P.msg('Ya tienes todas tus vidas','#a79bd6');return}P.hp=Math.min(5,P.hp+2);P.upd();P.msg('¡Recuperas 2 vidas!','#3fd1b0');P.ring(P.hero.x,P.hero.y,0x3fd1b0)}
+  else if(k==='luz'){P.coins+=15;P.upd();P.msg('¡+15 de Luz!','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto será crítico','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
   else{P.shield=true;P.msg('¡Escudo listo! Cubre tu próximo error','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x3f8fd1)}
   sfx.up();P.abUsed=true;P.abB.t.setAlpha(.3);P.abB.r.setAlpha(.5)
  }
@@ -706,11 +740,13 @@ class Batalla extends Phaser.Scene{
  end(win){
   const P=this,full=P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm={hero:P.H,b:P.bi,studio:P.studio,level:P.lv};
   P.lock=true;music(false);win?sfx.win():sfx.lose();
+  const had=HEROES.filter(unlocked);
   if(win){P.coins+=10;const a=SAVE[P.bi]||(SAVE[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);try{localStorage.setItem('pgs',JSON.stringify(SAVE))}catch(e){}}
+  const nue=HEROES.filter(h=>unlocked(h)&&!had.includes(h)).map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
   P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
   const ti=T(P,180,150,win?(full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
   if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
-  T(P,180,win?330:260,win?(full?'Pieza de Sion:\n'+P.B.piece+'\nAliado: '+P.B.ally+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+'Estrellas: '+st+'/5\n+10 Luz\nLuz: '+P.coins:'Caíste en el nivel '+(P.lv+1)+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
+  T(P,180,win?330:260,win?(full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+10 Luz\nLuz: '+P.coins:'Caíste en el nivel '+(P.lv+1)+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
   const b=btn(P,180,500,280,48,win?'VOLVER AL MAPA':'REINTENTAR NIVEL',0xf2b632,()=>win?P.scene.start('Mapa',prm):P.scene.start('Batalla',prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
   if(!win){const c=btn(P,180,556,280,40,'IR AL MAPA',0x251d44,()=>P.scene.start('Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
   else{

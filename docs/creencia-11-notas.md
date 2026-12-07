@@ -22,14 +22,14 @@ Fuente: capítulo 11 («Crecer en Cristo», pp. 147-160) del libro de las 28 cre
 | 3 Profundo | Raíces y fruto | **Sanbalat** | Sal 119:9-11 · Ef 6:18 · Jn 13:34-35 · *ordenar*: Neh 4:1-17 · Jn 15:4-5 |
 | 4 Maestro | Firmes en la batalla | **Goliat** | Ro 6:1-2 (gracia barata) · Heb 10:24-25 · Mt 20:25-27 · *ordenar*: David y Goliat (1 Sa 17:38-45) · 1 Jn 4:4 |
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 Todos siguen la regla: un reto de su nivel cuenta su historia.
 - **Legión** (Mc 5): el poder que ataba al hombre de Gadara. Jesús lo deja «sentado, vestido y en su juicio cabal»: libres para crecer.
 - **Nabucodonosor** (Dn 4): el orgullo del «yo lo edifiqué». Es el segundo jefe que **se transforma**: al vencerlo aparece humillado, con la corona a sus pies y las manos alzadas, y sale el mensaje «¡Nabucodonosor no fue destruido! Alzó los ojos al cielo y alabó a Dios (Dn 4:34)».
 - **Sanbalat** (Neh 4): se burla y amenaza la obra; Nehemías responde orando y velando. Enseña la oración y la vigilancia.
 - **Goliat** (1 Sa 17): el enemigo que parece invencible. David no usa la armadura de Saúl y vence en el nombre del Señor. Jefe final: la guerra espiritual.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Timoteo.** Conoció las Escrituras desde niño y creció hasta ser ejemplo de los creyentes (2 Ti 3:15; 1 Ti 4:12). Pedro era la primera idea (el libro lo pone como ejemplo de cambio), pero ya es un personaje jugable.
 - **Pieza de Sion: El Árbol Junto a las Aguas** (Sal 1:3), del Salmo 1 que cita la declaración oficial: el que medita en la Palabra crece y da fruto a su tiempo.
 

@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 24 escritas con base en los capítulos 1 a 24 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 25 escritas con base en los capítulos 1 a 25 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -9312,6 +9312,392 @@
       "....WWWWWW........",
       "....WWWWWW........",
       "....bb..bb........"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "nombre": "La segunda venida de Cristo",
+   "nombreCorto": "SU VENIDA",
+   "aliadoQueDesbloquea": "Enoc",
+   "piezaDeSion": "La Trompeta de Dios",
+   "fuente": "Escrita a partir del capítulo 25 del libro de las 28 creencias (La segunda venida de Cristo). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Así vendrá",
+     "jefe": "EL RAPTO SECRETO",
+     "jefeFicha": {
+      "aspecto": "Una figura gris con capucha que se desvanece en puntos y pide silencio con el dedo en los labios.",
+      "mentira": "«Jesús vendrá en secreto y se llevará a los suyos sin que nadie lo note.»",
+      "comoVencerlo": "«Todo ojo le verá» (Ap 1:7): vendrá con voz de mando, trompeta y gloria, como el relámpago."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 1:10-11).\nJesús subió al cielo en una nube. ¿Qué dijeron los dos varones de blanco?",
+       "referencia": "Hechos 1:10-11",
+       "explicacion": "Volverá el mismo Jesús, de carne y hueso: su venida será tan literal y personal como su ascensión.",
+       "pergamino": "Mientras miraban al cielo, se pusieron junto a ellos dos varones con vestiduras blancas, que les dijeron: Varones galileos, ¿por qué estáis mirando al cielo? Este mismo Jesús, que ha sido tomado al cielo, así vendrá como le habéis visto ir.",
+       "respuestaCorrecta": "Así vendrá, como le habéis visto ir al cielo",
+       "distractores": [
+        "Su espíritu se quedará con vosotros en su lugar",
+        "Volverá cuando reconstruyan el templo",
+        "Vendrá en secreto a los que le esperan"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 1:7).\n¿Quiénes verán a Jesús cuando venga con las nubes?",
+       "referencia": "Apocalipsis 1:7",
+       "explicacion": "Justos e impíos lo verán al mismo tiempo; no será una experiencia interior ni invisible.",
+       "pergamino": "He aquí que viene con las nubes, y todo ojo le verá, y los que le traspasaron; y todos los linajes de la tierra harán lamentación por él. Sí, amén.",
+       "respuestaCorrecta": "Todo ojo, aun los que le traspasaron",
+       "distractores": [
+        "Solo los que estén velando en oración",
+        "Solo los fieles que sean arrebatados",
+        "Los que estén en Jerusalén ese día"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:26-27).\nSi dicen «Mirad, está en el desierto», ¿con qué compara Jesús su venida?",
+       "referencia": "Mateo 24:26-27",
+       "explicacion": "No hay que creer anuncios de una venida escondida: se verá de oriente a occidente.",
+       "pergamino": "Así que, si os dijeren: Mirad, está en el desierto, no salgáis; o mirad, está en los aposentos, no lo creáis. Porque como el relámpago que sale del oriente y se muestra hasta el occidente, así será también la venida del Hijo del Hombre.",
+       "respuestaCorrecta": "Con el relámpago",
+       "distractores": [
+        "Con la luz del alba",
+        "Con un viento suave",
+        "Con la lluvia tardía"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasará cuando el Señor descienda:",
+       "referencia": "1 Tesalonicenses 4:16-17",
+       "explicacion": "No hay rapto secreto: hay voz, trompeta y gloria, y todos los salvos suben juntos.",
+       "pergamino": "Porque el Señor mismo con voz de mando y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero. Luego nosotros los que vivimos seremos arrebatados juntamente con ellos en las nubes para recibir al Señor en el aire.",
+       "secuenciaCorrecta": [
+        "El Señor desciende con trompeta de Dios",
+        "Los muertos en Cristo resucitan primero",
+        "Los vivos son arrebatados junto con ellos",
+        "Reciben al Señor en el aire, para siempre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 16:27).\n¿Cómo vendrá el Hijo del Hombre?",
+       "referencia": "Mateo 16:27",
+       "explicacion": "Vendrá como Rey de reyes, en caballo blanco y con los ejércitos del cielo (Ap 19:11-16).",
+       "pergamino": "Porque el Hijo del Hombre vendrá en la gloria de su Padre con sus ángeles, y entonces pagará a cada uno conforme a sus obras.",
+       "respuestaCorrecta": "En la gloria de su Padre",
+       "distractores": [
+        "Como un viajero en silencio",
+        "Como un niño en un pesebre",
+        "En espíritu, dentro del corazón"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......ssss........",
+      ".....sSSSSs.......",
+      "....sSKKKKSs......",
+      "....sKWKKWKs......",
+      "....sKKKKKKs......",
+      "....sKKFFKKs......",
+      ".....sSFSSs.......",
+      "....sSSFSSSs......",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s...s...s..s...",
+      "..s..s...s...s...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Como en los días de Noé",
+     "jefe": "LA LÁMPARA APAGADA",
+     "jefeFicha": {
+      "aspecto": "Una lámpara de barro sin llama; solo le queda un hilo de humo y un poco de aceite seco.",
+      "mentira": "«Hay tiempo de sobra; ya me prepararé cuando vea que él viene.»",
+      "comoVencerlo": "Velar y llenarse del Espíritu hoy, porque el Hijo del Hombre vendrá a la hora que no pensamos (Mt 24:44)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:37-39).\n¿Qué hacía la gente hasta el día en que llegó el diluvio?",
+       "referencia": "Mateo 24:37-39",
+       "explicacion": "Noé predicó por años, pero el diluvio los sorprendió: la venida será inesperada para el mundo.",
+       "pergamino": "Mas como en los días de Noé, así será la venida del Hijo del Hombre. Estaban comiendo y bebiendo, casándose y dando en casamiento, hasta el día en que Noé entró en el arca, y no entendieron hasta que vino el diluvio y se los llevó a todos.",
+       "respuestaCorrecta": "Comían, bebían y se casaban",
+       "distractores": [
+        "Ayudaban a Noé a construir",
+        "Ayunaban y oraban sin cesar",
+        "Huían a los montes más altos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Tesalonicenses 5:2-4).\n¿Qué estará diciendo la gente cuando venga la destrucción repentina?",
+       "referencia": "1 Tesalonicenses 5:2-4",
+       "explicacion": "Lo que llega como ladrón es el día, no Jesús en secreto: será inesperado, no invisible.",
+       "pergamino": "Vosotros sabéis que el día del Señor vendrá así como ladrón en la noche; que cuando digan: Paz y seguridad, entonces vendrá sobre ellos destrucción repentina. Mas vosotros, hermanos, no estáis en tinieblas, para que aquel día os sorprenda como ladrón.",
+       "respuestaCorrecta": "Paz y seguridad",
+       "distractores": [
+        "Arrepentíos, que el fin llega",
+        "Velemos y oremos",
+        "Huyamos a los montes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:36).\n¿Quién sabe el día y la hora de la venida?",
+       "referencia": "Mateo 24:36",
+       "explicacion": "Nadie puede fijar la fecha; por eso hay que estar listos en todo tiempo.",
+       "pergamino": "Pero del día y la hora nadie sabe, ni aun los ángeles de los cielos, sino solo mi Padre.",
+       "respuestaCorrecta": "Solo el Padre",
+       "distractores": [
+        "Los ángeles del cielo",
+        "Los profetas de Dios",
+        "Quien estudia las fechas"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de las diez vírgenes:",
+       "referencia": "Mateo 25:5-12",
+       "explicacion": "La lámpara es la Palabra y el aceite, el Espíritu Santo; las insensatas tenían forma de piedad sin poder.",
+       "pergamino": "Tardándose el esposo, cabecearon todas y se durmieron. A la medianoche se oyó un clamor: ¡Aquí viene el esposo; salid a recibirle! Mientras las insensatas iban a comprar aceite, vino el esposo, y se cerró la puerta. Al volver ellas, él dijo: No os conozco.",
+       "secuenciaCorrecta": [
+        "El esposo tarda y todas se duermen",
+        "A medianoche se oye: ¡Aquí viene el esposo!",
+        "Las insensatas van a comprar aceite",
+        "Se cierra la puerta: No os conozco"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:43-44).\n¿Por qué debemos estar preparados?",
+       "referencia": "Mateo 24:43-44",
+       "explicacion": "No vendrá cuando todos se conviertan, sino cuando el evangelio llegue a todos (Mt 24:14).",
+       "pergamino": "Pero sabed esto, que si el padre de familia supiese a qué hora el ladrón habría de venir, velaría. Por tanto, también vosotros estad preparados; porque el Hijo del Hombre vendrá a la hora que no pensáis.",
+       "respuestaCorrecta": "Vendrá a la hora que no pensáis",
+       "distractores": [
+        "Vendrá cuando todos se conviertan",
+        "Vendrá al terminar el siglo",
+        "Vendrá cuando reedifiquen el templo"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..........s.......",
+      ".........s........",
+      "..........s.......",
+      ".........s........",
+      "..........s.......",
+      ".........LK.......",
+      "...LLLLLLLLL......",
+      "..LLLLLLLLLLLL....",
+      ".LLKLLLLLKLLLLLL..",
+      ".LLLLLLLLLLLLLLLL.",
+      "..LLLKKKKKLLLLL...",
+      "...llllllllll.....",
+      "....llllllll......",
+      "......llll........"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las señales del fin",
+     "jefe": "LOS AMADORES DE SÍ",
+     "jefeFicha": {
+      "aspecto": "Un hombre coronado que se admira en un espejo y abraza una bolsa de oro.",
+      "mentira": "«Lo importante es disfrutar y quererse a uno mismo; Dios puede esperar.»",
+      "comoVencerlo": "Velar y perseverar: «el que persevere hasta el fin, éste será salvo» (Mt 24:13)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:29).\n¿Qué pasaría después de la tribulación de aquellos días?",
+       "referencia": "Mateo 24:29",
+       "explicacion": "La tribulación de 1.260 años fue acortada (Mt 24:22); después llegaron las señales del cielo.",
+       "pergamino": "E inmediatamente después de la tribulación de aquellos días, el sol se oscurecerá, y la luna no dará su resplandor, y las estrellas caerán del cielo, y las potencias de los cielos serán conmovidas.",
+       "respuestaCorrecta": "El sol se oscurecería y caerían las estrellas",
+       "distractores": [
+        "Jerusalén volvería a ser la capital del mundo",
+        "Todas las naciones se unirían en paz",
+        "El templo de Jerusalén sería reedificado"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las señales según su fecha:",
+       "referencia": "Apocalipsis 6:12-13; Cap. 25 del libro",
+       "explicacion": "Las señales llegaron en el orden profetizado y llevaron a muchos a estudiar las profecías (Dn 12:4).",
+       "pergamino": "Hubo un gran terremoto; y el sol se puso negro como tela de cilicio, y la luna se volvió toda como sangre; y las estrellas del cielo cayeron sobre la tierra, como la higuera deja caer sus higos cuando es sacudida por un fuerte viento.",
+       "secuenciaCorrecta": [
+        "1755: el gran terremoto de Lisboa",
+        "1780: el sol se oscurece y la luna parece sangre",
+        "1798: terminan los 1.260 años de dominio papal",
+        "1833: la gran lluvia de estrellas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Timoteo 3:1-5).\n¿Qué tendrían los hombres de los últimos días, según Pablo?",
+       "referencia": "2 Timoteo 3:1-5",
+       "explicacion": "El amor al yo, al dinero y al placer reemplaza a Cristo; el libro incluye la inmoralidad y el crimen.",
+       "pergamino": "En los postreros días vendrán tiempos peligrosos. Porque habrá hombres amadores de sí mismos, avaros, vanagloriosos, soberbios, ingratos, amadores de los deleites más que de Dios, que tendrán apariencia de piedad, pero negarán la eficacia de ella.",
+       "respuestaCorrecta": "Apariencia de piedad sin poder",
+       "distractores": [
+        "Mucho celo por la ley de Moisés",
+        "Gran hambre de oír la Palabra",
+        "Temor de Dios en todas las naciones"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:12-13).\n¿Qué pasaría con el amor de muchos?",
+       "referencia": "Mateo 24:12-13",
+       "explicacion": "El desprecio por la ley de Dios multiplica la maldad, aun dentro de la cristiandad.",
+       "pergamino": "Y por haberse multiplicado la maldad, el amor de muchos se enfriará. Mas el que persevere hasta el fin, éste será salvo.",
+       "respuestaCorrecta": "Se enfriaría por la maldad",
+       "distractores": [
+        "Crecería por las pruebas",
+        "Se volvería a los ídolos",
+        "Se dividiría entre dos señores"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Tesalonicenses 2:8-9).\n¿Cómo destruirá el Señor al inicuo?",
+       "referencia": "2 Tesalonicenses 2:8-9",
+       "explicacion": "El papado recobra su influencia con prodigios mentirosos (Ap 13:3); solo resiste quien sigue la Biblia (Ap 14:12).",
+       "pergamino": "Y entonces se manifestará aquel inicuo, a quien el Señor matará con el espíritu de su boca, y destruirá con el resplandor de su venida; inicuo cuyo advenimiento es por obra de Satanás, con gran poder y señales y prodigios mentirosos.",
+       "respuestaCorrecta": "Con el resplandor de su venida",
+       "distractores": [
+        "Con el ejército de los reyes de la tierra",
+        "Con una gran hambre en todo el mundo",
+        "Con un terremoto en la gran ciudad"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....GYGYG.........",
+      "....KKKKK.........",
+      "...KFFFFFK...SSS..",
+      "...KFKFKFK..SaaaS.",
+      "...KFFFFFK..SaaaS.",
+      "....FRRRF..FFSSS..",
+      "...rrrrrrrF..s....",
+      "..rrrrrrrr...s....",
+      "..rFrrrrrr........",
+      "..FgGgrrrr........",
+      "..gGYGgrrr........",
+      "..gGGGgrrr........",
+      "...rrrrrrr........",
+      "...bb...bb........"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Le hemos esperado",
+     "jefe": "LA BESTIA",
+     "jefeFicha": {
+      "aspecto": "Una bestia de piel de leopardo con varias cabezas, cuernos y coronas.",
+      "mentira": "«Ninguna religión tiene la verdad; únete a todas y obedece al poder de la tierra.»",
+      "comoVencerlo": "Guardar «los mandamientos de Dios y la fe de Jesús» (Ap 14:12); el Rey de reyes la vence en su venida."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la imagen que soñó Nabucodonosor:",
+       "referencia": "Daniel 2:32-35",
+       "explicacion": "Babilonia, Medo-Persia, Grecia, Roma y sus divisiones; la piedra es el reino que Cristo traerá al volver.",
+       "pergamino": "La cabeza de esta imagen era de oro fino; su pecho y sus brazos, de plata; su vientre y sus muslos, de bronce; sus piernas, de hierro; sus pies, de hierro y de barro cocido. Una piedra fue cortada, no con mano, e hirió a la imagen en sus pies.",
+       "secuenciaCorrecta": [
+        "La cabeza de oro fino",
+        "El pecho y los brazos de plata",
+        "El vientre de bronce y las piernas de hierro",
+        "Una piedra hiere los pies y llena la tierra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 6:15-17).\n¿Qué piden a los montes los reyes y los poderosos?",
+       "referencia": "Apocalipsis 6:15-17",
+       "explicacion": "Para quien rechazó la gracia, la venida es terror; para quien la espera, es liberación.",
+       "pergamino": "Y los reyes de la tierra, y los grandes, los ricos, los poderosos, se escondieron en las cuevas y entre las peñas de los montes; y decían: Caed sobre nosotros, y escondednos del rostro de aquel que está sentado sobre el trono, y de la ira del Cordero.",
+       "respuestaCorrecta": "Que caigan sobre ellos y los escondan",
+       "distractores": [
+        "Que les abran camino hacia el mar",
+        "Que les den oro para comprar perdón",
+        "Que les sirvan de fortaleza en la guerra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 19:19-20).\n¿Qué les pasó a la bestia y al falso profeta?",
+       "referencia": "Apocalipsis 19:19-20",
+       "explicacion": "Los poderes que imponen la marca de la bestia serán destruidos cuando venga Cristo.",
+       "pergamino": "Y vi a la bestia, a los reyes de la tierra y a sus ejércitos, reunidos para guerrear contra el que montaba el caballo. Y la bestia fue apresada, y con ella el falso profeta; estos dos fueron lanzados vivos dentro de un lago de fuego que arde con azufre.",
+       "respuestaCorrecta": "Lanzados vivos al lago de fuego",
+       "distractores": [
+        "Hicieron paz con el Rey de reyes",
+        "Huyeron a las cuevas de los montes",
+        "Fueron atados por mil años"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Cristo ya vino una vez; no hace falta que vuelva».\n¿Qué enseña Hebreos?",
+       "referencia": "Hebreos 9:28",
+       "explicacion": "La primera venida, que venció al pecado, garantiza la segunda: es la «esperanza bienaventurada» (Tit 2:13).",
+       "pergamino": "Así también Cristo fue ofrecido una sola vez para llevar los pecados de muchos; y aparecerá por segunda vez, sin relación con el pecado, para salvar a los que le esperan.",
+       "respuestaCorrecta": "Aparecerá otra vez para salvar a los que le esperan",
+       "distractores": [
+        "Su venida es solo su presencia dentro de cada corazón",
+        "Ya volvió en espíritu cuando vino el día de Pentecostés",
+        "Su reino llegará cuando todo el mundo esté convertido"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 25:9).\n¿Qué dirá el pueblo de Dios cuando lo vea venir?",
+       "referencia": "Isaías 25:9",
+       "explicacion": "La venida es la gran culminación del evangelio: el día de la liberación del pueblo de Dios.",
+       "pergamino": "Y se dirá en aquel día: He aquí, éste es nuestro Dios, le hemos esperado, y nos salvará; éste es Jehová a quien hemos esperado, nos gozaremos y nos alegraremos en su salvación.",
+       "respuestaCorrecta": "He aquí, éste es nuestro Dios, le hemos esperado",
+       "distractores": [
+        "Escondednos del rostro del que está sentado en el trono",
+        "Señor, Señor, ábrenos la puerta de la fiesta",
+        "Paz y seguridad, ya no hay nada que temer"
+       ]
+      }
+     ],
+     "dibujo": [
+      "G.G.G....G.G......",
+      "KYK.KYK..KYK......",
+      "YYYKYYY..YYY......",
+      "YRYKYRY.YRYY......",
+      "YYY.YYY..YYYY.....",
+      ".Y...Y....YY......",
+      "..YY.YY..YY.......",
+      "...YKYYYYKYYYY....",
+      "...YYYYKYYYYKYY...",
+      "...YKYYYYYKYYYY..Y",
+      "...YYYYKYYYYYKY.Y.",
+      "....bb.bb..bb.bbY.",
+      "....bb.bb..bb.bb..",
+      ".................."
      ]
     }
    ]

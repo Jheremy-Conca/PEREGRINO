@@ -25,13 +25,13 @@ Fuente: capítulo 24 («El ministerio de Cristo en el Santuario celestial», des
 
 No se repiten pasajes de otras creencias: Heb 8:1-2, Heb 4:15, Dn 7:9-10, Dn 9:24-27, Dn 7:25-26, Ez 4:6, Lv 4:27-30, Mt 22:10-13, Mt 27:50-51, Zac 3:1-4, 1 Jn 2:1 y Ap 14:6-7 ya estaban usados.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **La Sombra**: los sacrificios que se repetían sin poder quitar el pecado (Heb 10:1-4). Jefe abstracto; los retos 1.2, 1.4 y 1.5 lo enfrentan.
 - **Azazel** (Lv 16): el ordenar del nivel 2 cuenta su historia. Representa a Satanás, que cargará la responsabilidad del pecado que inició.
 - **El Cuerno que Creció** (Dn 8:9-12): el ordenar del nivel 3 cuenta su historia. Es Roma pagana y papal; el nombre es distinto del Cuerno Pequeño de la creencia 19 (Dn 7) y su dibujo también.
 - **El Falso Creyente** (Mt 7:21-23): el reto 4.3 cuenta su historia; es la tercera clase de personas del libro, los que parecen creyentes y no lo son.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Aarón.** El primer sumo sacerdote: entraba al Lugar Santísimo una vez al año con la sangre (Lv 16:34). Habilidad: escudo.
 - **Pieza de Sion: El Altar del Incienso** (Ap 8:3): la intercesión de Cristo ante el trono. «El Arca del Pacto» ya era la pieza de la creencia 19.
 

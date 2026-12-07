@@ -25,7 +25,8 @@ const HEROES=[
  {k:'dan',n:'DANIEL',t:'escudo',why:'Dios cerró la boca de los leones (Dn 6:22).',u:{b:12,lv:3},hair:0x2a1a10,shirt:0x5a3b6b,extra:[6.2,4.5,1.6,2.5,0xf2b632]},
  {k:'rut',n:'RUT',t:'vida',why:'«Tu pueblo será mi pueblo, y tu Dios mi Dios» (Rt 1:16).',u:{b:13,lv:3},hair:0x6b4a2b,shirt:0x6f9a4a,long:1,extra:[6.3,5,1.5,2,0xf2b632]},
  {k:'fel',n:'FELIPE',t:'pista',why:'Explicó Isaías al etíope y lo bautizó (Hch 8:35-38).',u:{b:14,lv:3},hair:0x4a2e1b,shirt:0x2d6c8f,extra:[6.3,5,1.5,2,0xf4e4bc]},
- {k:'naa',n:'NAAMÁN',t:'vida',why:'Se zambulló siete veces y su carne quedó como la de un niño (2 Re 5:14).',u:{b:14,lv:2},tr:1,hair:0x4a3220,shirt:0x7fb7ff,extra:[5.6,8.6,2.2,1,0x8fd6e8]}
+ {k:'naa',n:'NAAMÁN',t:'vida',why:'Se zambulló siete veces y su carne quedó como la de un niño (2 Re 5:14).',u:{b:14,lv:2},tr:1,hair:0x4a3220,shirt:0x7fb7ff,extra:[5.6,8.6,2.2,1,0x8fd6e8]},
+ {k:'mbe',n:'MARÍA DE BETANIA',t:'luz',why:'Ungió los pies de Jesús con perfume de nardo (Jn 12:3).',u:{b:15,lv:3},hair:0x2a1a10,shirt:0x9a6bd0,long:1,extra:[6.3,5,1.5,2,0xf4e4bc]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

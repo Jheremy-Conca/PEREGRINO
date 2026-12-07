@@ -24,13 +24,13 @@ Fuente: capítulo 15 («El bautismo», pp. 211-222) del libro de las 28 creencia
 
 No se repiten pasajes de otras creencias: Mt 3:16-17 y 28:19 (creencia 2), Ro 6:3-4 (creencia 11), Hch 2:36-41 (creencia 10), 1 Pe 3:20 (creencia 13), 1 Co 10:1-4 (creencia 3) y Gá 3:27-28 (creencia 14) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Atajo**: letrero torcido que rodea el río. Jefe abstracto.
 - **El Viejo Hombre** (Ro 6:6): figura gris con cadenas. Un reto de su nivel cita el pasaje.
 - **Naamán** (2 Re 5): general sirio orgulloso que no quería lavarse en el Jordán. El ordenar del nivel 3 cuenta su historia. **Se transforma**: al vencerlo queda limpio y alaba al Dios de Israel (2 Re 5:15), y se desbloquea como personaje (habilidad +2 vidas).
 - **La Excusa**: reloj de arena que nunca termina. Jefe abstracto; su respuesta es Hch 22:16.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Felipe** (el evangelista). Explicó Isaías al etíope y lo bautizó (Hch 8:35-38). Habilidad: pista gratis.
 - **Pieza de Sion: El Río de la Vida** (Ap 22:1).
 

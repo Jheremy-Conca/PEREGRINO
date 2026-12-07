@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 15 escritas con base en los capítulos 1 a 15 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 16 escritas con base en los capítulos 1 a 16 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -5838,6 +5838,392 @@
       "...gYYYYYYYYYYg...",
       "..GGGGGGGGGGGGGG..",
       "..gggggggggggggg.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "nombre": "La Cena del Señor",
+   "nombreCorto": "LA SANTA CENA",
+   "aliadoQueDesbloquea": "María de Betania",
+   "piezaDeSion": "La Mesa de las Bodas",
+   "fuente": "Escrita a partir del capítulo 16 del libro de las 28 creencias (La Cena del Señor). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El aposento alto",
+     "jefe": "EL MÁS GRANDE",
+     "jefeFicha": {
+      "aspecto": "Una figura altiva con corona, de pie sobre un pedestal dorado, que mira a todos desde arriba.",
+      "mentira": "«Que otro lave los pies. Tú mereces el primer lugar.»",
+      "comoVencerlo": "Jesús, el Maestro, tomó la toalla y lavó los pies: «Ejemplo os he dado» (Jn 13:15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 22:24-26).\n¿Sobre qué discutían los discípulos en la última cena?",
+       "referencia": "Lucas 22:24-26",
+       "explicacion": "En el reino de Jesús, el mayor es el que sirve.",
+       "pergamino": "Hubo también entre ellos una disputa sobre quién de ellos sería el mayor. Pero él les dijo: Los reyes de las naciones se enseñorean de ellas; mas no así vosotros, sino sea el mayor entre vosotros como el más joven, y el que dirige, como el que sirve.",
+       "respuestaCorrecta": "Quién de ellos sería el mayor",
+       "distractores": [
+        "Quién debía comprar el cordero",
+        "Dónde celebrarían la próxima Pascua",
+        "Quién pagaría la cena de la Pascua"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Jesús en la cena:",
+       "referencia": "Juan 13:4-5",
+       "explicacion": "El Maestro hizo el trabajo del siervo que nadie quería hacer.",
+       "pergamino": "Se levantó de la cena, y se quitó su manto, y tomando una toalla, se la ciñó. Luego puso agua en un lebrillo, y comenzó a lavar los pies de los discípulos, y a enjugarlos con la toalla con que estaba ceñido.",
+       "secuenciaCorrecta": [
+        "Se levanta de la cena y se quita el manto",
+        "Se ciñe una toalla",
+        "Echa agua en un lebrillo",
+        "Lava los pies de los discípulos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 13:6-8).\n¿Qué le dijo Jesús a Pedro cuando no quería dejarse lavar?",
+       "referencia": "Juan 13:6-8",
+       "explicacion": "Para tener parte con Jesús hay que dejarse limpiar por él.",
+       "pergamino": "Entonces vino a Simón Pedro; y Pedro le dijo: Señor, ¿tú me lavas los pies? Respondió Jesús: Lo que yo hago, tú no lo comprendes ahora. Pedro le dijo: No me lavarás los pies jamás. Jesús le respondió: Si no te lavare, no tendrás parte conmigo.",
+       "respuestaCorrecta": "Si no te lavare, no tendrás parte conmigo",
+       "distractores": [
+        "Lávate tú mismo antes de sentarte a la mesa",
+        "Después lavarás tú los pies de todos los demás",
+        "Eres el primero porque eres el más fiel"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 13:14-15).\n¿Qué pidió Jesús después de lavarles los pies?",
+       "referencia": "Juan 13:14-15",
+       "explicacion": "El lavamiento de los pies enseña a servir con humildad, como Jesús.",
+       "pergamino": "Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavaros los pies los unos a los otros. Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.",
+       "respuestaCorrecta": "Que se lavaran los pies unos a otros",
+       "distractores": [
+        "Que no contaran a nadie lo que había hecho",
+        "Que lavaran solo los pies de los pobres",
+        "Que lo recordaran una vez al año"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 22:15-16).\n¿Qué dijo Jesús que había deseado mucho?",
+       "referencia": "Lucas 22:15-16",
+       "explicacion": "Jesús quería pasar esa última cena con sus amigos: los amaba hasta el fin.",
+       "pergamino": "Y les dijo: ¡Cuánto he deseado comer con vosotros esta pascua antes que padezca! Porque os digo que no la comeré más, hasta que se cumpla en el reino de Dios.",
+       "respuestaCorrecta": "Comer esa Pascua con ellos antes de padecer",
+       "distractores": [
+        "Ver el templo lleno de gente en la fiesta de la Pascua",
+        "Volver a Galilea antes de la fiesta",
+        "Enseñar en Jerusalén por última vez"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "......FFFFF.......",
+      "......FRFRF.......",
+      "......FFFFF.......",
+      ".......FKF........",
+      "....VVVVVVVVV.....",
+      "...FVVVVGVVVVF....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VV.....VV.....",
+      "..GGGGGGGGGGGGG...",
+      "..gGgGgGgGgGgGg...",
+      "..ggggggggggggg..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Pan y copa",
+     "jefe": "LA LEVADURA",
+     "jefeFicha": {
+      "aspecto": "Una masa blanca e inflada, con ojos rojos, que crece y crece sobre la mesa.",
+      "mentira": "«Un poquito de pecado no hace daño. Nadie lo nota.»",
+      "comoVencerlo": "«Un poco de levadura leuda toda la masa»: Cristo, nuestra pascua, nos limpia (1 Co 5:6-7)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 26:26).\n¿Qué dijo Jesús al dar el pan a sus discípulos?",
+       "referencia": "Mateo 26:26",
+       "explicacion": "El pan partido representa el cuerpo de Jesús, entregado por nosotros.",
+       "pergamino": "Y mientras comían, tomó Jesús el pan, y bendijo, y lo partió, y dio a sus discípulos, y dijo: Tomad, comed; esto es mi cuerpo.",
+       "respuestaCorrecta": "Tomad, comed; esto es mi cuerpo",
+       "distractores": [
+        "Comed, que mañana será un día largo",
+        "Este es el pan que comieron en Egipto",
+        "Guardad este pan para los pobres"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 26:27-28).\n¿Para qué dijo Jesús que se derramaba su sangre?",
+       "referencia": "Mateo 26:27-28",
+       "explicacion": "La copa representa la sangre de Jesús, que sella el nuevo pacto de perdón.",
+       "pergamino": "Y tomando la copa, y habiendo dado gracias, les dio, diciendo: Bebed de ella todos; porque esto es mi sangre del nuevo pacto, que por muchos es derramada para remisión de los pecados.",
+       "respuestaCorrecta": "Para remisión de los pecados",
+       "distractores": [
+        "Para sanar a todos los enfermos",
+        "Para comenzar una fiesta nueva",
+        "Para mostrar su poder a los romanos"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la primera Pascua en Egipto:",
+       "referencia": "Éxodo 12:3-8",
+       "explicacion": "La sangre del cordero salvó a Israel; la Santa Cena recuerda a Jesús, nuestro Cordero.",
+       "pergamino": "Tómese cada uno un cordero por familia, sin defecto. Y lo inmolará toda la congregación entre las dos tardes. Y tomarán de la sangre, y la pondrán en los dos postes y en el dintel. Y comerán la carne con panes sin levadura.",
+       "secuenciaCorrecta": [
+        "Cada familia toma un cordero sin defecto",
+        "Lo sacrifican al caer la tarde",
+        "Ponen la sangre en los postes de la puerta",
+        "Comen el cordero con pan sin levadura"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 5:7-8).\n¿Quién es nuestra pascua, según Pablo?",
+       "referencia": "1 Corintios 5:7-8",
+       "explicacion": "La Santa Cena toma el lugar de la Pascua: Jesús es el Cordero que nos libera.",
+       "pergamino": "Limpiaos, pues, de la vieja levadura, para que seáis nueva masa, sin levadura como sois; porque nuestra pascua, que es Cristo, ya fue sacrificada por nosotros. Así que celebremos la fiesta con panes sin levadura, de sinceridad y de verdad.",
+       "respuestaCorrecta": "Cristo, que fue sacrificado por nosotros",
+       "distractores": [
+        "El cordero que se come cada año en familia",
+        "La fiesta que celebraban los judíos",
+        "El pan sin levadura de la mesa"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 6:35).\n¿Qué dijo Jesús del que viene a él?",
+       "referencia": "Juan 6:35",
+       "explicacion": "Jesús es el pan de vida: lo que el pan hace por el cuerpo, él lo hace por el alma.",
+       "pergamino": "Jesús les dijo: Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.",
+       "respuestaCorrecta": "Nunca tendrá hambre",
+       "distractores": [
+        "Será rico en esta tierra",
+        "Ya no tendrá que trabajar",
+        "No volverá a enfermarse"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......aaaaa.......",
+      "....aaWWWWWaa.....",
+      "...aWAWWWWWAWa....",
+      "..aWWWWWWWWWWWa...",
+      "..aWWRRWWWWRRWWa..",
+      ".aWWWKKWWWWKKWWWa.",
+      ".aWAWWWWWWWWWWAWa.",
+      ".aWWWWWKKKKWWWWWa.",
+      "aWWWAWWWWWWWWAWWWa",
+      "aWWWWWWWWWWWWWWWWa",
+      ".aAWWWWWAWWWWWWAa.",
+      "..BBBBBBBBBBBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Pruébese cada uno",
+     "jefe": "JUDAS ISCARIOTE",
+     "jefeFicha": {
+      "aspecto": "Un discípulo de manto oscuro con una bolsa de monedas, que sale a la noche.",
+      "mentira": "«Puedes sentarte a la mesa con Jesús y seguir con tu plan a escondidas.»",
+      "comoVencerlo": "Examinarse con sinceridad y entregarle a Jesús todo el corazón: «Pruébese cada uno a sí mismo» (1 Co 11:28)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con Judas en la cena:",
+       "referencia": "Juan 13:21-30",
+       "explicacion": "Jesús compartió la mesa aun con Judas, pero Judas eligió irse a la noche.",
+       "pergamino": "Jesús dijo: De cierto os digo, que uno de vosotros me va a entregar. Juan le dijo: Señor, ¿quién es? Respondió Jesús: A quien yo diere el pan mojado. Y lo dio a Judas. Cuando él tomó el bocado, luego salió; y era ya de noche.",
+       "secuenciaCorrecta": [
+        "Jesús dice: «Uno de vosotros me va a entregar»",
+        "Juan pregunta: «Señor, ¿quién es?»",
+        "Jesús da el bocado mojado a Judas",
+        "Judas sale en seguida; era de noche"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 11:27-28).\n¿Qué debe hacer cada uno antes de comer el pan?",
+       "referencia": "1 Corintios 11:27-28",
+       "explicacion": "Antes de la Cena revisamos el corazón, confesamos y nos reconciliamos.",
+       "pergamino": "De manera que cualquiera que comiere este pan o bebiere esta copa del Señor indignamente, será culpado del cuerpo y de la sangre del Señor. Por tanto, pruébese cada uno a sí mismo, y coma así del pan, y beba de la copa.",
+       "respuestaCorrecta": "Probarse a sí mismo",
+       "distractores": [
+        "Pagar una ofrenda",
+        "Ayunar un día entero",
+        "Lavarse las manos tres veces"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 10:16-17).\n¿Qué muestra el único pan que se parte, según Pablo?",
+       "referencia": "1 Corintios 10:16-17",
+       "explicacion": "Al compartir el mismo pan mostramos que somos una sola familia en Cristo.",
+       "pergamino": "La copa de bendición que bendecimos, ¿no es la comunión de la sangre de Cristo? El pan que partimos, ¿no es la comunión del cuerpo de Cristo? Siendo uno solo el pan, nosotros, con ser muchos, somos un cuerpo.",
+       "respuestaCorrecta": "Que, siendo muchos, somos un cuerpo",
+       "distractores": [
+        "Que el pan alcanza solo para algunos",
+        "Que cada uno debe comer en su casa",
+        "Que los apóstoles eran los únicos dignos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:14-15).\n¿Qué pasa si no perdonamos a los demás, según Jesús?",
+       "referencia": "Mateo 6:14-15",
+       "explicacion": "Perdonar es parte de prepararse para la Cena: recibimos perdón y lo damos.",
+       "pergamino": "Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial; mas si no perdonáis a los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas.",
+       "respuestaCorrecta": "El Padre tampoco nos perdonará",
+       "distractores": [
+        "Dios nos perdona igual, sin importar",
+        "Tenemos que ofrecer un sacrificio",
+        "Perdemos el derecho de orar en el templo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 5:23-24).\n¿Qué pide Jesús si tu hermano tiene algo contra ti?",
+       "referencia": "Mateo 5:23-24",
+       "explicacion": "Antes de acercarnos a Dios, buscamos la paz con el hermano.",
+       "pergamino": "Por tanto, si traes tu ofrenda al altar, y allí te acuerdas de que tu hermano tiene algo contra ti, deja allí tu ofrenda delante del altar, y anda, reconcíliate primero con tu hermano, y entonces ven y presenta tu ofrenda.",
+       "respuestaCorrecta": "Reconciliarte primero con él",
+       "distractores": [
+        "Dejar la ofrenda y no volver",
+        "Esperar a que él te busque",
+        "Contarlo a los sacerdotes"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......vvvvv.......",
+      ".....vvvvvvv......",
+      "....vvFFFFFvv.....",
+      "....vvFRFRFvv.....",
+      "....vvFFFFFvv.....",
+      "....v.bbbbb.v.....",
+      "...NNNNNNNNNNN....",
+      "..NNNNNNNNNNNNN...",
+      "..FNNNNNNNNNNNF...",
+      "..LLNNNNNNNNNN....",
+      ".LGLLNNNNNNNNN....",
+      ".LLGLNNNNNNNNN....",
+      "..LL.NNNNNNNNN....",
+      ".....bb....bb....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Hasta que él venga",
+     "jefe": "EL RITO SIN CORAZÓN",
+     "jefeFicha": {
+      "aspecto": "Una máscara de piedra, fría y hueca, que repite gestos sin vida.",
+      "mentira": "«Es solo una costumbre. Cúmplela y no pienses.»",
+      "comoVencerlo": "La Cena no es un rito vacío: recordamos a Jesús y anunciamos su muerte «hasta que él venga» (1 Co 11:26)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La Santa Cena solo mira al pasado».\n¿Qué anunciamos al comer el pan y beber la copa?",
+       "referencia": "1 Corintios 11:26",
+       "explicacion": "La Cena une la cruz con la segunda venida: mira atrás y adelante.",
+       "pergamino": "Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que él venga.",
+       "respuestaCorrecta": "La muerte del Señor, hasta que él venga",
+       "distractores": [
+        "Que la historia de Jesús ya terminó",
+        "Que ya no hace falta esperar nada más de parte de Dios",
+        "Que somos mejores que los demás"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús nunca volverá a comer con sus discípulos».\n¿Qué prometió Jesús?",
+       "referencia": "Mateo 26:29",
+       "explicacion": "Cada Santa Cena nos recuerda la gran fiesta que tendremos con Jesús en su reino.",
+       "pergamino": "Y os digo que desde ahora no beberé más de este fruto de la vid, hasta aquel día en que lo beba nuevo con vosotros en el reino de mi Padre.",
+       "respuestaCorrecta": "Beberlo nuevo con ellos en el reino del Padre",
+       "distractores": [
+        "Volver a la tierra para celebrar otra Pascua",
+        "Mandar a un ángel a comer en su lugar",
+        "Comer con ellos solo una vez más, junto al mar de Galilea"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «En el cielo Jesús solo será servido».\n¿Qué hará el Señor con los siervos que halle velando?",
+       "referencia": "Lucas 12:35-37",
+       "explicacion": "Jesús, que lavó los pies, seguirá sirviendo con amor a los suyos.",
+       "pergamino": "Estén ceñidos vuestros lomos, y vuestras lámparas encendidas. Bienaventurados aquellos siervos a los cuales su señor, cuando venga, halle velando; de cierto os digo que se ceñirá, y hará que se sienten a la mesa, y vendrá a servirles.",
+       "respuestaCorrecta": "Los sentará a la mesa y él mismo les servirá",
+       "distractores": [
+        "Les dará una corona y los dejará solos",
+        "Los pondrá a servir a los ángeles",
+        "Les dirá que esperen afuera hasta que termine la fiesta"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en Emaús:",
+       "referencia": "Lucas 24:28-31",
+       "explicacion": "Al partir el pan, los discípulos reconocieron a Jesús resucitado.",
+       "pergamino": "Ellos le obligaron a quedarse, diciendo: Quédate con nosotros. Y aconteció que estando sentado con ellos a la mesa, tomó el pan y lo bendijo, lo partió, y les dio. Entonces les fueron abiertos los ojos, y le reconocieron.",
+       "secuenciaCorrecta": [
+        "Los dos discípulos invitan a Jesús a quedarse",
+        "Jesús toma el pan y lo bendice",
+        "Lo parte y se lo da",
+        "Se les abren los ojos y lo reconocen"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús solo cena con los más importantes».\n¿Qué promete Jesús al que oye su voz?",
+       "referencia": "Apocalipsis 3:20",
+       "explicacion": "Jesús llama a la puerta de cada corazón y quiere cenar con todos.",
+       "pergamino": "He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.",
+       "respuestaCorrecta": "Si abre la puerta, cenará con él",
+       "distractores": [
+        "Si es rico, le dará la mejor mesa",
+        "Si es perfecto, lo dejará pasar",
+        "Si es sacerdote, comerá primero"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSsSSSSSSSSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..SSKKKSSSSKKKSS..",
+      "..SSKRKSSSSKRKSS..",
+      "..SSKKKSSSSKKKSS..",
+      "..SSSSSSssSSSSSS..",
+      "..SSSSSSssSSSSSS..",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSKKKKKKSSS...",
+      "...SSSSSSSSSSSS...",
+      "....SSSSSSSSSS....",
+      ".....ssssssss....."
      ]
     }
    ]

@@ -25,13 +25,13 @@ Fuente: capítulo 28 («La Tierra Nueva», desde la p. 415) del libro de las 28 
 
 No se repiten pasajes de otras creencias. Ya estaban usados: Is 65:17 (creencia 6), Is 35:4, Jn 14:1-3, Jn 20:24-28, Lc 24:28-31 y 24:39-43, Ap 3:20, Ap 5:2-9, Ap 11:18, Ap 22:11-12, Heb 11:3, Sal 37:10, 20, 2 P 3:8-11, Mt 22:10-13.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Cielo de Nubes**: la idea de un cielo etéreo, sin cuerpo ni tierra. Jefe abstracto; todos los retos del nivel 1 muestran una tierra real.
 - **Los de Afuera** (Ap 22:15): los que aman y hacen mentira y quedan fuera de la ciudad. El reto 2.5 cuenta su historia.
 - **El Aburrimiento**: la idea de una eternidad sin nada que hacer. Jefe abstracto; los retos del nivel 3 muestran casas, viñas, amigos, servicio y adoración.
 - **El Pecado**: la raíz de todo mal, que no volverá. El «Alguien dice» del nivel 4 (Nah 1:9) cuenta su fin.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Isaías.** Vio cielos nuevos y tierra nueva, donde el lobo y el cordero pacerán juntos (Is 65:17, 25). Habilidad: pista gratis.
 - **Pieza de Sion: Las Puertas de Perla** (Ap 21:21): las puertas de la ciudad, hechas de perla, que el libro relaciona con el sufrimiento de Cristo. Es la pieza que completa Sion.
 

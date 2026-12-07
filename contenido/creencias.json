@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 6 escritas con base en los capítulos 1 a 6 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 7 escritas con base en los capítulos 1 a 7 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -1801,6 +1801,307 @@
         "Tienes razón: el origen no cambia en nada la fe",
         "Importa solo para la ciencia, no para la salvación",
         "El Génesis es solo un mito con una buena enseñanza moral"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "nombre": "La naturaleza humana",
+   "aliadoQueDesbloquea": "Adán",
+   "piezaDeSion": "Casa del Alfarero",
+   "fuente": "Escrita a partir del capítulo 7 del libro de las 28 creencias (La naturaleza humana). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hechos a su imagen",
+     "jefe": "EL SIN ORIGEN",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:26).\n¿Según qué modelo dijo Dios que haría al hombre?",
+       "referencia": "Génesis 1:26",
+       "explicacion": "Los animales fueron hechos «según su especie»; el ser humano, según el modelo de Dios.",
+       "pergamino": "Entonces dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza; y señoree en los peces del mar, en las aves de los cielos, en las bestias y en toda la tierra.",
+       "respuestaCorrecta": "A su imagen, conforme a su semejanza",
+       "distractores": [
+        "Según su especie, como a los animales",
+        "Según el modelo de los ángeles del cielo",
+        "A imagen de la tierra de donde salió"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:27-28).\n¿Qué les dijo Dios a varón y hembra al bendecirlos?",
+       "referencia": "Génesis 1:27-28",
+       "explicacion": "Dios les confió la tierra como sus representantes: gobernar con bondad, como Él gobierna.",
+       "pergamino": "Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó. Y los bendijo Dios, y les dijo: Fructificad y multiplicaos; llenad la tierra, y sojuzgadla, y señoread en los peces, las aves y las bestias.",
+       "respuestaCorrecta": "Fructificad, llenad la tierra y señoread",
+       "distractores": [
+        "Construid una ciudad y un altar para mí",
+        "Guardad el huerto y no salgáis de él",
+        "Nombrad cada estrella que hay en el cielo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la genealogía de Lucas, de Noé hacia el principio:",
+       "referencia": "Lucas 3:36-38",
+       "explicacion": "La lista no termina en un animal ni en el azar: termina en Dios.",
+       "pergamino": "...hijo de Noé, hijo de Lamec, hijo de Matusalén, hijo de Enoc, hijo de Jared, hijo de Mahalaleel, hijo de Cainán, hijo de Enós, hijo de Set, hijo de Adán, hijo de Dios.",
+       "secuenciaCorrecta": [
+        "Noé, hijo de Lamec",
+        "Enoc, hijo de Jared",
+        "Set, hijo de Adán",
+        "Adán, hijo de Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 17:24-26).\n¿De dónde vienen todas las naciones, según Pablo?",
+       "referencia": "Hechos 17:24-26",
+       "explicacion": "Toda la humanidad es una sola familia: nadie vale más por su origen.",
+       "pergamino": "El Dios que hizo el mundo y todo lo que en él hay... da a todos vida, aliento y todas las cosas. Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra.",
+       "respuestaCorrecta": "De una sola sangre: un mismo linaje",
+       "distractores": [
+        "Cada nación salió de un pueblo distinto",
+        "De varias parejas creadas al mismo tiempo",
+        "De los hijos de Noé y de los ángeles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 8:4-6).\n¿De qué coronó Dios al hombre, según David?",
+       "referencia": "Salmo 8:4-6",
+       "explicacion": "Pequeño ante el universo, el ser humano tiene un lugar de honra porque Dios se lo dio.",
+       "pergamino": "¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, para que lo visites? Le has hecho poco menor que los ángeles, y lo coronaste de gloria y de honra. Le hiciste señorear sobre las obras de tus manos.",
+       "respuestaCorrecta": "De gloria y de honra",
+       "distractores": [
+        "De sabiduría y de riquezas",
+        "De fuerza y de larga vida",
+        "De poder sobre los ángeles"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Un ser completo",
+     "jefe": "EL ALMA FUGITIVA",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 2:7).\n¿Qué llegó a ser el hombre cuando Dios sopló en él?",
+       "referencia": "Génesis 2:7",
+       "explicacion": "Polvo + aliento de vida = un ser viviente. El hombre no recibió un alma: llegó a ser un alma.",
+       "pergamino": "Entonces el Señor Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente.",
+       "respuestaCorrecta": "Un ser viviente (un alma viviente)",
+       "distractores": [
+        "Un cuerpo que recibió un alma aparte",
+        "Un espíritu encerrado en el barro",
+        "Un ángel con un cuerpo de tierra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 7:21-22).\n¿Qué muestra este texto sobre el «aliento de vida»?",
+       "referencia": "Génesis 7:21-22",
+       "explicacion": "El aliento de vida es la chispa que Dios da a toda criatura; no es un alma inmortal.",
+       "pergamino": "Y murió toda carne que se mueve sobre la tierra, así de aves como de ganado y de bestias, y todo hombre. Todo lo que tenía aliento de espíritu de vida en sus narices, en la tierra seca, murió.",
+       "respuestaCorrecta": "Que los animales también lo tenían",
+       "distractores": [
+        "Que solo los seres humanos lo tenían",
+        "Que era el alma inmortal del hombre",
+        "Que nadie lo perdió en el diluvio"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 146:4; Eclesiastés 12:7).\nAl morir alguien, ¿qué pasa con sus pensamientos?",
+       "referencia": "Salmo 146:4; Eclesiastés 12:7",
+       "explicacion": "El «espíritu» que vuelve a Dios es el aliento de vida, no una persona consciente.",
+       "pergamino": "Sale su aliento, y vuelve a la tierra; en ese mismo día perecen sus pensamientos. (Sal 146:4)\nY el polvo vuelve a la tierra, como era, y el espíritu vuelve a Dios que lo dio. (Ec 12:7)",
+       "respuestaCorrecta": "En ese mismo día perecen",
+       "distractores": [
+        "Siguen activos en otro lugar",
+        "Pasan a otra persona que nace",
+        "Quedan esperando junto a Dios"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la oración de Pablo por los tesalonicenses:",
+       "referencia": "1 Tesalonicenses 5:23",
+       "explicacion": "Dios quiere santificar a la persona entera: no hay una parte que no le importe.",
+       "pergamino": "Y el mismo Dios de paz os santifique por completo; y todo vuestro ser, espíritu, alma y cuerpo, sea guardado irreprensible para la venida de nuestro Señor Jesucristo.",
+       "secuenciaCorrecta": [
+        "El mismo Dios de paz",
+        "os santifique por completo;",
+        "y todo vuestro ser, espíritu, alma y cuerpo,",
+        "sea guardado irreprensible hasta que venga Cristo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 10:28).\nSegún Jesús, ¿qué puede destruir Dios?",
+       "referencia": "Mateo 10:28",
+       "explicacion": "El alma no es inmortal por naturaleza: solo Dios tiene inmortalidad y puede destruirla.",
+       "pergamino": "Y no temáis a los que matan el cuerpo, mas el alma no pueden matar; temed más bien a aquel que puede destruir el alma y el cuerpo en el infierno.",
+       "respuestaCorrecta": "El alma y el cuerpo, los dos",
+       "distractores": [
+        "Solo el cuerpo; el alma no muere",
+        "Solo el alma; el cuerpo no importa",
+        "Nada, porque todo lo creado es eterno"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La caída",
+     "jefe": "LA PRIMERA MENTIRA",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:1-5).\n¿Qué le dijo la serpiente a Eva sobre el fruto?",
+       "referencia": "Génesis 3:1-5",
+       "explicacion": "La primera mentira negó la palabra de Dios y sembró desconfianza en su bondad.",
+       "pergamino": "La serpiente dijo a la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto? ... No moriréis; sino que sabe Dios que el día que comáis de él serán abiertos vuestros ojos, y seréis como Dios.",
+       "respuestaCorrecta": "No moriréis; seréis como Dios",
+       "distractores": [
+        "Comed solo un poco y no pasará nada",
+        "Dios os dará otro árbol mejor",
+        "Moriréis, pero volveréis a vivir"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:6).\n¿Qué vio Eva en el árbol antes de comer?",
+       "referencia": "Génesis 3:6",
+       "explicacion": "Eva confió en lo que veía más que en lo que Dios había dicho.",
+       "pergamino": "Y vio la mujer que el árbol era bueno para comer, y que era agradable a los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dio también a su marido, el cual comió así como ella.",
+       "respuestaCorrecta": "Bueno, agradable y codiciable",
+       "distractores": [
+        "Que su fruto brillaba como el oro",
+        "Que era el árbol de la vida",
+        "Que Adán ya había comido de él"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:11-13).\nCuando Dios le preguntó, ¿qué hizo Adán?",
+       "referencia": "Génesis 3:11-13",
+       "explicacion": "El pecado rompió la relación con Dios y entre ellos: cada uno culpó a otro.",
+       "pergamino": "¿Has comido del árbol de que yo te mandé no comieses? Y el hombre respondió: La mujer que me diste por compañera me dio del árbol, y yo comí. Y la mujer dijo: La serpiente me engañó, y comí.",
+       "respuestaCorrecta": "Culpó a la mujer que Dios le dio",
+       "distractores": [
+        "Confesó su pecado y pidió perdón",
+        "Culpó directamente a la serpiente",
+        "Dijo que no había comido nada"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó justo después de comer el fruto:",
+       "referencia": "Génesis 3:7-8",
+       "explicacion": "En vez de ser como Dios, sintieron vergüenza y miedo, y huyeron de Él.",
+       "pergamino": "Entonces fueron abiertos los ojos de ambos, y conocieron que estaban desnudos; cosieron hojas de higuera y se hicieron delantales. Y oyeron la voz del Señor Dios que se paseaba en el huerto, y se escondieron entre los árboles.",
+       "secuenciaCorrecta": [
+        "Se les abren los ojos y se ven desnudos",
+        "Se cubren con hojas de higuera",
+        "Oyen la voz de Dios en el huerto",
+        "Se esconden entre los árboles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 5:12).\n¿Por medio de quién entró el pecado al mundo?",
+       "referencia": "Romanos 5:12",
+       "explicacion": "Adán abrió la puerta; por eso la muerte alcanzó a toda la humanidad.",
+       "pergamino": "Por tanto, como el pecado entró en el mundo por un hombre, y por el pecado la muerte, así la muerte pasó a todos los hombres, por cuanto todos pecaron.",
+       "respuestaCorrecta": "Por un solo hombre",
+       "distractores": [
+        "Por cada persona al nacer",
+        "Por la ley dada en el Sinaí",
+        "Por la serpiente, no por el hombre"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Restaurados",
+     "jefe": "EL CORAZÓN DE PIEDRA",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Nací bueno; el mal solo lo aprendí de otros».\n¿Qué dice David en el Salmo 51?",
+       "referencia": "Salmo 51:5, 10",
+       "explicacion": "Heredamos una naturaleza inclinada al mal; solo Dios puede crear un corazón limpio.",
+       "pergamino": "He aquí, en maldad he sido formado, y en pecado me concibió mi madre. ... Crea en mí, oh Dios, un corazón limpio, y renueva un espíritu recto dentro de mí.",
+       "respuestaCorrecta": "Nació inclinado al mal y pide un corazón nuevo",
+       "distractores": [
+        "Que el mal solo se aprende de los demás",
+        "Que basta con portarse mejor cada día que pasa",
+        "Que su madre tuvo la culpa de su pecado"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Con suficiente esfuerzo dejaré el pecado yo solo».\n¿Qué aprendió Pablo?",
+       "referencia": "Romanos 7:19, 24-25",
+       "explicacion": "La fuerza propia fracasa; la victoria viene de Cristo y de vivir por el Espíritu.",
+       "pergamino": "Porque no hago el bien que quiero, sino el mal que no quiero, eso hago. ¡Miserable de mí! ¿Quién me librará de este cuerpo de muerte? Gracias doy a Dios, por Jesucristo Señor nuestro.",
+       "respuestaCorrecta": "Que solo Dios, por Cristo, lo libra",
+       "distractores": [
+        "Que con disciplina lo logró al final",
+        "Que el pecado no importa si eres creyente",
+        "Que la ley de Dios era el problema"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:15).\n¿Qué esperanza dio Dios en medio del juicio?",
+       "referencia": "Génesis 3:15",
+       "explicacion": "Es la primera promesa del evangelio: Cristo, la Simiente, venció a Satanás en la cruz.",
+       "pergamino": "Y pondré enemistad entre ti y la mujer, y entre tu simiente y la simiente suya; esta te herirá en la cabeza, y tú le herirás en el calcañar.",
+       "respuestaCorrecta": "Que la simiente de la mujer heriría a la serpiente",
+       "distractores": [
+        "Que Adán y Eva volverían pronto al jardín del Edén",
+        "Que la serpiente sería perdonada con el tiempo",
+        "Que el hombre vencería solo con su esfuerzo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan de Dios para rescatar al ser humano:",
+       "referencia": "Efesios 1:4; Génesis 3:15; Juan 19:30",
+       "explicacion": "El rescate no fue un plan de emergencia: Dios lo preparó antes de crear.",
+       "pergamino": "Nos escogió en Cristo antes de la fundación del mundo (Ef 1:4). Cristo, destinado desde antes de la fundación del mundo (1 Pe 1:20). Pondré enemistad... (Gn 3:15). Jesús dijo: Consumado es (Jn 19:30).",
+       "secuenciaCorrecta": [
+        "Antes de la creación: el plan de rescate",
+        "La caída en el Edén",
+        "La promesa de la Simiente",
+        "En la cruz: «Consumado es»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El ser humano es bueno; solo le falta más ciencia y educación».\n¿De dónde viene la restauración?",
+       "referencia": "2 Corintios 5:18-20",
+       "explicacion": "La imagen de Dios se restaura cuando nos reconciliamos con Él por Cristo.",
+       "pergamino": "Todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo... Dios estaba en Cristo reconciliando consigo al mundo, no tomándoles en cuenta sus pecados. Os rogamos: Reconciliaos con Dios.",
+       "respuestaCorrecta": "De Dios, que reconcilia por medio de Cristo",
+       "distractores": [
+        "Del progreso de la ciencia y de la educación",
+        "Del esfuerzo de cada uno por cambiar",
+        "De olvidar el pasado y empezar de nuevo"
        ]
       }
      ]

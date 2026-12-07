@@ -305,7 +305,7 @@ const T9=[
 ];
 const Q9=[];T9.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;Q9.push(x)}));
 // </creencia-9>
-const BEL=[{n:"ESCRITURAS",ok:1,tiers:TIERS,Q:Q,ally:"Esdras",piece:"Muralla de la Palabra"},{n:"TRINIDAD",ok:1,tiers:T2,Q:Q2,ally:"Juan",piece:"Puerta de los Tres"},{n:"EL PADRE",ok:1,tiers:T3,Q:Q3,ally:"Abraham",piece:"Fuente del Padre"},{n:"EL HIJO",ok:1,tiers:T4,Q:Q4,ally:"Juan el Bautista",piece:"Trono del Cordero"},{n:"EL ESPÍRITU",ok:1,tiers:T5,Q:Q5,ally:"Bezalel",piece:"Candelabro de Oro"},{n:"LA CREACIÓN",ok:1,tiers:T6,Q:Q6,ally:"Job",piece:"Jardín del Edén"},{n:"NATURALEZA HUMANA",ok:1,tiers:T7,Q:Q7,ally:"Adán",piece:"Casa del Alfarero"},{n:"EL GRAN CONFLICTO",ok:1,tiers:T8,Q:Q8,ally:"Elías",piece:"Torre de la Armería"},{n:"VIDA, MUERTE Y RESURRECCIÓN",ok:1,tiers:T9,Q:Q9,ally:"María Magdalena",piece:"La Tumba Vacía"},{n:"",ok:0}];
+const BEL=[{n:"ESCRITURAS",ok:1,tiers:TIERS,Q:Q,ally:"Esdras",piece:"Muralla de la Palabra"},{n:"TRINIDAD",ok:1,tiers:T2,Q:Q2,ally:"Juan",piece:"Puerta de los Tres"},{n:"EL PADRE",ok:1,tiers:T3,Q:Q3,ally:"Abraham",piece:"Fuente del Padre"},{n:"EL HIJO",ok:1,tiers:T4,Q:Q4,ally:"Juan el Bautista",piece:"Trono del Cordero"},{n:"EL ESPÍRITU",ok:1,tiers:T5,Q:Q5,ally:"Bezalel",piece:"Candelabro de Oro"},{n:"LA CREACIÓN",ok:1,tiers:T6,Q:Q6,ally:"Job",piece:"Jardín del Edén"},{n:"NATURALEZA HUMANA",ok:1,tiers:T7,Q:Q7,ally:"Adán",piece:"Casa del Alfarero"},{n:"EL GRAN CONFLICTO",ok:1,tiers:T8,Q:Q8,ally:"Elías",piece:"Torre de la Armería"},{n:"MUERTE Y RESURRECCIÓN",ok:1,tiers:T9,Q:Q9,ally:"María Magdalena",piece:"La Tumba Vacía"},{n:"",ok:0}];
 const HEROES=[
  {k:'moi',n:'MOISÉS',d:'PISTA\nGRATIS',info:'Moisés: una pista gratis por nivel.',ab:'PISTA GRATIS',hair:0xe9e4d6,shirt:0x8a5a2b,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
  {k:'dav',n:'DAVID',d:'GOLPE\nFUERTE',info:'David: tu próximo acierto será crítico (una vez por nivel).',ab:'GOLPE FUERTE',hair:0x4a2e1b,shirt:0xb0452f,extra:[1,7.3,6,.6,0xf2b632]},
@@ -469,7 +469,7 @@ class Batalla extends Phaser.Scene{
   P.enemy=P.add.image(180,132,'b'+P.bi+'_0').setScale(0);
   P.tweens.add({targets:P.hero,y:292,duration:600,yoyo:true,repeat:-1});
   P.tweens.add({targets:P.enemy,scale:1,duration:600,ease:'Back.easeOut',onComplete:()=>P.tweens.add({targets:P.enemy,y:126,duration:800,yoyo:true,repeat:-1})});
-  T(P,110,12,'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'8px'});
+  T(P,6,12,'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'7px'}).setOrigin(0,.5);
   btn(P,310,12,80,20,muted?'SON: NO':'SON: SI',0x251d44,o=>{muted=!muted;o.set(muted?'SON: NO':'SON: SI');music(!muted)},'8px');
   P.tierT=T(P,180,30,'',{fontSize:'8px',color:'#f2b632'});
   P.ename=T(P,180,45,'',{fontSize:'8px',color:'#ff8a7a'});

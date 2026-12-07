@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 12 escritas con base en los capítulos 1 a 12 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 13 escritas con base en los capítulos 1 a 13 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -3849,6 +3849,327 @@
         "La dejó sola hasta el día de su regreso",
         "La fundó, pero se ocupa de otras cosas",
         "La usa mientras le sirve, y luego la deja"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "nombre": "El remanente y su misión",
+   "aliadoQueDesbloquea": "Daniel",
+   "piezaDeSion": "La Torre del Atalaya",
+   "fuente": "Escrita a partir del capítulo 13 del libro de las 28 creencias (El remanente y su misión). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Un pueblo fiel",
+     "jefe": "JEZABEL",
+     "jefeFicha": {
+      "aspecto": "Una reina con corona alta, ojos pintados y un pergamino de amenaza en la mano.",
+      "mentira": "«Mañana a esta hora acabaré contigo. Estás solo: nadie más es fiel.»",
+      "comoVencerlo": "Dios siempre guarda un pueblo fiel: se reservó siete mil que no se arrodillaron ante Baal (1 Re 19:18)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Pedro 3:20).\n¿Cuántas personas se salvaron en el arca de Noé?",
+       "referencia": "1 Pedro 3:20",
+       "explicacion": "Aun cuando casi todos se apartan, Dios guarda un remanente fiel.",
+       "pergamino": "...los que en otro tiempo desobedecieron, cuando una vez esperaba la paciencia de Dios en los días de Noé, mientras se preparaba el arca, en la cual pocas personas, es decir, ocho, fueron salvadas por agua.",
+       "respuestaCorrecta": "Ocho",
+       "distractores": [
+        "Siete",
+        "Doce",
+        "Cuarenta"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 10:20-21).\n¿En quién se apoyará el remanente de Israel?",
+       "referencia": "Isaías 10:20-21",
+       "explicacion": "«Remanente» es el resto que queda fiel y vuelve a Dios cuando muchos se apartan.",
+       "pergamino": "Acontecerá en aquel tiempo, que los que hayan quedado de Israel... nunca más se apoyarán en el que los hirió, sino que se apoyarán con verdad en el Señor, el Santo de Israel. El remanente volverá, el remanente de Jacob volverá al Dios fuerte.",
+       "respuestaCorrecta": "En el Señor, el Santo de Israel",
+       "distractores": [
+        "En el rey que antes los hirió",
+        "En sus muros y sus ejércitos",
+        "En los dioses de las naciones vecinas"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó entre Jezabel y Elías:",
+       "referencia": "1 Reyes 19:1-18",
+       "explicacion": "Elías creyó que estaba solo, pero Dios tenía un remanente fiel que él no veía.",
+       "pergamino": "Jezabel envió a decir a Elías: Mañana a estas horas tu vida será como la de uno de ellos. Elías se fue al desierto. Dijo: Solo yo he quedado. Y Dios le dijo: Yo haré que queden en Israel siete mil, cuyas rodillas no se doblaron ante Baal.",
+       "secuenciaCorrecta": [
+        "Jezabel jura matar a Elías",
+        "Elías huye al desierto",
+        "Elías dice: «Solo yo he quedado»",
+        "Dios: «Me reservé siete mil fieles»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 14:1, 4).\n¿Qué hacen los que están con el Cordero en el monte de Sion?",
+       "referencia": "Apocalipsis 14:1, 4",
+       "explicacion": "El pueblo fiel de los últimos días se reconoce porque sigue a Jesús en todo.",
+       "pergamino": "Miré, y he aquí el Cordero estaba en pie sobre el monte de Sion, y con él ciento cuarenta y cuatro mil, que tenían el nombre de él y el de su Padre escrito en la frente. Estos son los que siguen al Cordero por dondequiera que va.",
+       "respuestaCorrecta": "Siguen al Cordero por dondequiera que va",
+       "distractores": [
+        "Esperan sentados a que el Cordero los llame",
+        "Gobiernan sobre todas las naciones de la tierra",
+        "Guardan las puertas de la ciudad santa"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Daniel 1:8).\n¿Qué propuso Daniel en su corazón en Babilonia?",
+       "referencia": "Daniel 1:8",
+       "explicacion": "El remanente es fiel a Dios aun lejos de casa y en minoría.",
+       "pergamino": "Y Daniel propuso en su corazón no contaminarse con la porción de la comida del rey, ni con el vino que él bebía; pidió, por tanto, al jefe de los eunucos que no se le obligase a contaminarse.",
+       "respuestaCorrecta": "No contaminarse con la comida del rey",
+       "distractores": [
+        "Aprender bien las costumbres de Babilonia",
+        "Volver a Jerusalén en cuanto pudiera",
+        "Servir al rey en todo lo que mandara"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Avisos de apostasía",
+     "jefe": "EL LOBO RAPAZ",
+     "jefeFicha": {
+      "aspecto": "Un lobo gris con piel de oveja a medio caer, que se acerca al rebaño.",
+      "mentira": "«Soy uno de ustedes. Síganme a mí, no a la Palabra.»",
+      "comoVencerlo": "Velar y probar todo con la Palabra: Pablo avisó que vendrían lobos y hablarían cosas perversas (Hch 20:29-31)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 20:29-30).\n¿Qué dijo Pablo que entraría después de su partida?",
+       "referencia": "Hechos 20:29-30",
+       "explicacion": "Pablo avisó que el error vendría de afuera y también desde adentro de la iglesia.",
+       "pergamino": "Porque yo sé que después de mi partida entrarán en medio de vosotros lobos rapaces, que no perdonarán al rebaño. Y de vosotros mismos se levantarán hombres que hablen cosas perversas para arrastrar tras sí a los discípulos.",
+       "respuestaCorrecta": "Lobos rapaces que no perdonarían al rebaño",
+       "distractores": [
+        "Pastores fieles que cuidarían al rebaño",
+        "Soldados romanos que cerrarían las iglesias",
+        "Una gran hambre en toda la tierra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 24:4, 24).\n¿Qué harán los falsos cristos y los falsos profetas?",
+       "referencia": "Mateo 24:4, 24",
+       "explicacion": "No todo milagro viene de Dios: hay que probarlo todo con la Palabra.",
+       "pergamino": "Respondiendo Jesús, les dijo: Mirad que nadie os engañe. Porque se levantarán falsos cristos, y falsos profetas, y harán grandes señales y prodigios, de tal manera que engañarán, si fuere posible, aun a los escogidos.",
+       "respuestaCorrecta": "Grandes señales para engañar aun a los escogidos",
+       "distractores": [
+        "Predicarán que Jesús volverá muy pronto y en secreto",
+        "Perseguirán a todos los que lean la Biblia",
+        "Se esconderán en el desierto para siempre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Tesalonicenses 2:3-4).\n¿Qué dijo Pablo que vendría antes del regreso de Cristo?",
+       "referencia": "2 Tesalonicenses 2:3-4",
+       "explicacion": "Pablo anunció un gran apartamiento de la verdad antes de la segunda venida.",
+       "pergamino": "Nadie os engañe en ninguna manera; porque no vendrá sin que antes venga la apostasía, y se manifieste el hombre de pecado, el cual se opone y se levanta contra todo lo que se llama Dios, tanto que se sienta en el templo de Dios como Dios.",
+       "respuestaCorrecta": "La apostasía y el hombre de pecado",
+       "distractores": [
+        "Una paz completa entre todas las naciones",
+        "La conversión de todo el mundo",
+        "El regreso de todos los apóstoles"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que vio Juan en Apocalipsis 12:",
+       "referencia": "Apocalipsis 12:4-6, 17",
+       "explicacion": "La mujer es la iglesia fiel: perseguida, pero protegida por Dios hasta el fin.",
+       "pergamino": "El dragón se paró para devorar al hijo de la mujer. Y su hijo fue arrebatado para Dios y para su trono. Y la mujer huyó al desierto, donde la sustentan por 1.260 días. Entonces el dragón se fue a hacer guerra contra el resto de la descendencia de ella.",
+       "secuenciaCorrecta": [
+        "El dragón espera para devorar al niño",
+        "El niño es arrebatado al trono de Dios",
+        "La mujer huye al desierto 1.260 días",
+        "El dragón hace guerra contra el resto"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 2:2-4).\n¿Qué le reprochó Jesús a la iglesia de Éfeso?",
+       "referencia": "Apocalipsis 2:2-4",
+       "explicacion": "El alejamiento de Dios empieza cuando se enfría el primer amor por Cristo.",
+       "pergamino": "Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser apóstoles, y no lo son. Pero tengo contra ti, que has dejado tu primer amor.",
+       "respuestaCorrecta": "Que había dejado su primer amor",
+       "distractores": [
+        "Que no trabajaba lo suficiente",
+        "Que toleraba a los falsos apóstoles",
+        "Que no tenía paciencia en las pruebas"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Mandamientos y fe de Jesús",
+     "jefe": "EL FALSO PROFETA",
+     "jefeFicha": {
+      "aspecto": "Una figura con cuernos de cordero y voz de dragón que hace caer fuego del cielo.",
+      "mentira": "«Mira mis señales: eso prueba que vengo de Dios.»",
+      "comoVencerlo": "La señal no prueba la verdad: el remanente guarda los mandamientos de Dios y tiene el testimonio de Jesús (Ap 12:17; 19:10)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 12:17).\n¿Cómo describe Juan al resto con el que pelea el dragón?",
+       "referencia": "Apocalipsis 12:17",
+       "explicacion": "Dos señas del remanente: obediencia a Dios y el testimonio de Jesús.",
+       "pergamino": "Entonces el dragón se llenó de ira contra la mujer; y se fue a hacer guerra contra el resto de la descendencia de ella, los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo.",
+       "respuestaCorrecta": "Guardan los mandamientos y el testimonio de Jesús",
+       "distractores": [
+        "Tienen el templo más grande y rico de toda la tierra",
+        "Son la mayoría de los habitantes del mundo",
+        "Hacen más milagros que todos los demás"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 19:10).\n¿Qué es el testimonio de Jesús, según el ángel?",
+       "referencia": "Apocalipsis 19:10",
+       "explicacion": "Dios guía a su pueblo del tiempo del fin por medio del don de profecía.",
+       "pergamino": "Yo me postré a sus pies para adorarle. Y él me dijo: Mira, no lo hagas; yo soy consiervo tuyo, y de tus hermanos que retienen el testimonio de Jesús. Adora a Dios; porque el testimonio de Jesús es el espíritu de la profecía.",
+       "respuestaCorrecta": "El espíritu de la profecía",
+       "distractores": [
+        "El libro de los Salmos",
+        "La voz de la conciencia",
+        "Los milagros de los apóstoles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 13:11-14).\n¿Cómo engaña la bestia que sube de la tierra?",
+       "referencia": "Apocalipsis 13:11-14; 19:20",
+       "explicacion": "Por eso se le llama «el falso profeta»: sus señales engañan, pero no prueban que venga de Dios.",
+       "pergamino": "Después vi otra bestia que subía de la tierra; y tenía dos cuernos semejantes a los de un cordero, pero hablaba como dragón. Hace grandes señales, de tal manera que aun hace descender fuego del cielo a la tierra, y engaña a los moradores de la tierra.",
+       "respuestaCorrecta": "Con grandes señales, aun fuego del cielo",
+       "distractores": [
+        "Con ejércitos y guerras en todo el mundo",
+        "Con hambre y pestes sobre las ciudades",
+        "Con libros que prohíben leer la Biblia"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Dios libró a Josafat y a Judá:",
+       "referencia": "2 Crónicas 20:1-22",
+       "explicacion": "Creer a los profetas de Dios es confiar en su Palabra: «creed a sus profetas, y seréis prosperados» (v. 20).",
+       "pergamino": "Vino contra Josafat una gran multitud. Josafat proclamó ayuno en todo Judá. Vino el Espíritu sobre Jahaziel: No temáis, porque no es vuestra la guerra, sino de Dios. Y cuando comenzaron a cantar alabanzas, el Señor puso emboscadas contra sus enemigos.",
+       "secuenciaCorrecta": [
+        "Un gran ejército viene contra Judá",
+        "El rey y el pueblo ayunan y oran",
+        "Un profeta dice: «No es vuestra la guerra»",
+        "Cantan alabanzas y Dios les da la victoria"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 7:21).\n¿Quién entrará en el reino de los cielos, según Jesús?",
+       "referencia": "Mateo 7:21",
+       "explicacion": "La fe verdadera se ve en la obediencia, no solo en las palabras.",
+       "pergamino": "No todo el que me dice: Señor, Señor, entrará en el reino de los cielos, sino el que hace la voluntad de mi Padre que está en los cielos.",
+       "respuestaCorrecta": "El que hace la voluntad del Padre",
+       "distractores": [
+        "Todo el que dice: Señor, Señor",
+        "El que hace milagros en su nombre",
+        "El que pertenece a una iglesia grande"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El mensaje final",
+     "jefe": "BABILONIA LA GRANDE",
+     "jefeFicha": {
+      "aspecto": "Una ciudad con torres doradas que se agrietan y una copa de vino en lo alto.",
+      "mentira": "«Todas las religiones son lo mismo. Bebe de mi copa y no preguntes.»",
+      "comoVencerlo": "Dios llama a su pueblo con amor: «Salid de ella, pueblo mío» (Ap 18:4). Su verdad se prueba con la Escritura."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El mensaje de Dios es solo para unos pocos».\n¿A quiénes lleva el primer ángel el evangelio eterno?",
+       "referencia": "Apocalipsis 14:6",
+       "explicacion": "El remanente no es un club cerrado: su misión es llevar el evangelio a todos.",
+       "pergamino": "Vi volar por en medio del cielo a otro ángel, que tenía el evangelio eterno para predicarlo a los moradores de la tierra, a toda nación, tribu, lengua y pueblo.",
+       "respuestaCorrecta": "A toda nación, tribu, lengua y pueblo",
+       "distractores": [
+        "Solo a los que ya guardan la ley",
+        "Solo a los que viven en Jerusalén",
+        "Solo a los reyes y gobernantes de las naciones"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús puede volver sin que el mundo oiga el evangelio».\n¿Qué dijo Jesús?",
+       "referencia": "Mateo 24:14",
+       "explicacion": "La misión mundial prepara el regreso de Cristo, y cada creyente es parte de ella.",
+       "pergamino": "Y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin.",
+       "respuestaCorrecta": "Será predicado en todo el mundo, y vendrá el fin",
+       "distractores": [
+        "Volverá cuando la iglesia sea perfecta",
+        "Volverá solo cuando todo el mundo se haya convertido",
+        "Nadie oirá el evangelio antes del fin"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que vio Juan en Apocalipsis 14:",
+       "referencia": "Apocalipsis 14:6-14",
+       "explicacion": "Los tres mensajes son el último llamado de Dios antes de la cosecha de la tierra.",
+       "pergamino": "Vi otro ángel con el evangelio eterno: la hora de su juicio ha llegado. Otro ángel le siguió: Ha caído Babilonia. Y el tercer ángel: Si alguno adora a la bestia... Miré, y he aquí una nube blanca, y sobre ella sentado uno semejante al Hijo del Hombre.",
+       "secuenciaCorrecta": [
+        "Primer ángel: el evangelio eterno y el juicio",
+        "Segundo ángel: ha caído Babilonia",
+        "Tercer ángel: no adoréis a la bestia",
+        "El Hijo del Hombre viene sobre una nube"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El remanente se cree mejor que los demás».\n¿Por qué existe un remanente, según Pablo?",
+       "referencia": "Romanos 11:5-6",
+       "explicacion": "El remanente existe por la gracia de Dios, no por méritos; eso pide humildad.",
+       "pergamino": "Así también aun en este tiempo ha quedado un remanente escogido por gracia. Y si por gracia, ya no es por obras; de otra manera la gracia ya no es gracia.",
+       "respuestaCorrecta": "Por la elección de la gracia, no por obras",
+       "distractores": [
+        "Porque sus miembros son más buenos que otros",
+        "Porque nacieron en la familia correcta",
+        "Porque cumplieron la ley sin fallar nunca"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios no tiene hijos fuera de nuestra iglesia».\n¿A quiénes llama la voz del cielo a salir de Babilonia?",
+       "referencia": "Apocalipsis 18:2-4",
+       "explicacion": "Dios tiene hijos sinceros en muchos lugares y los llama con amor a su verdad.",
+       "pergamino": "Clamó con voz potente: Ha caído, ha caído la gran Babilonia. Y oí otra voz del cielo, que decía: Salid de ella, pueblo mío, para que no seáis partícipes de sus pecados, ni recibáis parte de sus plagas.",
+       "respuestaCorrecta": "A su pueblo: «Salid de ella, pueblo mío»",
+       "distractores": [
+        "A los ángeles que la estaban vigilando",
+        "A los reyes de la tierra que gobernaban con ella",
+        "A los mercaderes que vendían en ella"
        ]
       }
      ]

@@ -26,7 +26,7 @@ Fuente: capítulo 12 («La iglesia», pp. 161-179) del libro de las 28 creencias
 | 3 Profundo | Columna de la verdad | **Anás y Caifás** | Hch 4:5-6, 18-20 · 1 Ti 3:15 · Mt 28:18-20 · *ordenar*: los siete (Hch 6:1-7) · Ef 4:11-12 |
 | 4 Maestro | Trigo y cizaña | **Coré** | Mt 13:29-30 · Nm 16:1-5 · *ordenar*: Mt 18:15-17 · 2 Co 2:6-8 · Ef 5:25-27 |
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 Todos siguen la regla: un reto de su nivel cuenta su historia.
 - **El Faraón** (Éx 5): no quería dejar salir al pueblo a adorar. La iglesia son los «llamados a salir» para adorar a Dios.
 - **Diótrefes** (3 Jn 9-10): quería el primer lugar y echaba a los hermanos. Es lo contrario del cuerpo y la familia.
@@ -34,7 +34,7 @@ Todos siguen la regla: un reto de su nivel cuenta su historia.
 - **Coré** (Nm 16): «toda la congregación es santa; ¿por qué os levantáis?». Usó una verdad a medias para rechazar a los que Dios había llamado a guiar. Jefe final.
 - No hay transformación en esta creencia.
 
-### Aliada y pieza de Sion (propuestas)
+### Aliada y pieza de Sion (aprobadas por el autor, 7 dic 2026)
 - **Aliada: Priscila.** Con su esposo Aquila abrió su casa a la iglesia (Ro 16:3-5) y explicó a Apolos el camino de Dios con más exactitud (Hch 18:26). Habilidad: pista gratis. Ya está en el selector de personajes.
 - **Pieza de Sion: La Piedra Angular** (Ef 2:20; 1 Pe 2:6).
 

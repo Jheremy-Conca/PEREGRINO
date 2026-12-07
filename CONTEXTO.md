@@ -44,10 +44,10 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo (todos aprobados por el autor, 7 dic 2026) y 12 Priscila (propuesta).
+- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo, 12 Priscila (todos aprobados por el autor, 7 dic 2026) y 13 Daniel (propuesto).
 - **Jefes transformados también se desbloquean** (pedido del autor, 7 dic 2026): al vencer al jefe que se transforma, ese personaje se une al jugador. Hechos: Pablo (vencer a Saulo, creencia 10 nivel 3) y Nabucodonosor (creencia 11 nivel 2).
 - **En el prototipo (hecho, 7 dic 2026):** todos los desbloqueados son **jugables**. El selector muestra 3 personajes por página; los bloqueados aparecen como sombra y, al tocarlos, dicen cómo se desbloquean. Al ganar, la pantalla final anuncia «¡Nuevo personaje!». El desbloqueo se calcula con el progreso guardado (`pgs`), así que vale también para partidas anteriores. Lista en `HEROES` (campo `u` = creencia y nivel que lo desbloquean; `tr` = jefe transformado).
-- **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo, Priscila), golpe fuerte (David, Elías, Pablo), escudo (Pedro, Abraham, Juan el Bautista), +2 vidas (Job, Adán, Nabucodonosor) y +15 de Luz (Juan, Bezalel, Zaqueo). +2 vidas y +15 de Luz son nuevas.
+- **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo, Priscila), golpe fuerte (David, Elías, Pablo), escudo (Pedro, Abraham, Juan el Bautista, Daniel), +2 vidas (Job, Adán, Nabucodonosor) y +15 de Luz (Juan, Bezalel, Zaqueo). +2 vidas y +15 de Luz son nuevas.
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7. **Pedido del autor (7 dic 2026): usar dioses paganos como jefes donde su historia enseñe la creencia.** Plan en `docs/creencia-08-notas.md`, sección 4.
@@ -64,7 +64,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
 - Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript, sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
-- **Contenido**: creencias **1 a 12 completas** (20 retos cada una, 4 jefes cada una). La creencia 13 aparece como "Próximamente". Todo en `contenido/creencias.json`.
+- **Contenido**: creencias **1 a 13 completas** (20 retos cada una, 4 jefes cada una). La creencia 14 aparece como "Próximamente". Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/json_a_prototipo.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
 - **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/json_a_prototipo.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Creencia 3 rehecha con el libro** (7 dic 2026): basada en el capítulo 3 («Dios el Padre»). Notas en `docs/creencia-03-notas.md`. Con esto, las **creencias 1 a 3 ya están rehechas** con el libro y se generan desde el JSON.
@@ -77,6 +77,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Creencia 10 escrita con el libro** (7 dic 2026): basada en el capítulo 10 («La experiencia de la salvación»). Primer jefe que se transforma: Saulo → Pablo. Notas en `docs/creencia-10-notas.md`.
 - **Creencia 11 escrita con el libro** (7 dic 2026): basada en el capítulo 11 («Crecer en Cristo»). Jefes de la lista del autor o con historia propia: Legión, Nabucodonosor (se transforma: alaba al Rey del cielo), Sanbalat y Goliat. Notas en `docs/creencia-11-notas.md`.
 - **Creencia 12 escrita con el libro** (7 dic 2026): basada en el capítulo 12 («La iglesia»). Jefes: El Faraón, Diótrefes, Anás y Caifás, Coré. Notas en `docs/creencia-12-notas.md`.
+- **Creencia 13 escrita con el libro** (7 dic 2026): basada en el capítulo 13 («El remanente y su misión»). Jefes: Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande. **Decisión: no se nombra a ninguna iglesia en el juego**; los retos usan solo textos bíblicos (ver la revisión doctrinal en `docs/creencia-13-notas.md`).
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -96,7 +97,8 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 9 | Vida, muerte y resurrección de Cristo | La Deuda Impagable, Quemos, El Amo del Pecado, El Sepulcro Sellado | María Magdalena (aprobada) | La Tumba Vacía (aprobada) |
 | 10 | La experiencia de la salvación | El Rey Saúl, Simón el Mago, Saulo de Tarso (se transforma en Pablo), El Fariseo | Zaqueo (aprobado) | El Manantial Abierto (aprobada) |
 | 11 | Crecer en Cristo | Legión, Nabucodonosor (se transforma), Sanbalat, Goliat | Timoteo (aprobado) | El Árbol Junto a las Aguas (aprobada) |
-| 12 | La iglesia | El Faraón, Diótrefes, Anás y Caifás, Coré | Priscila (propuesta) | La Piedra Angular (propuesta) |
+| 12 | La iglesia | El Faraón, Diótrefes, Anás y Caifás, Coré | Priscila (aprobada) | La Piedra Angular (aprobada) |
+| 13 | El remanente y su misión | Jezabel, El Lobo Rapaz, El Falso Profeta, Babilonia la Grande | Daniel (propuesto) | La Torre del Atalaya (propuesta) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 
@@ -171,7 +173,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 
 | Orden | Qué | Resultado |
 |---|---|---|
-| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 12 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 13 (El remanente y su misión) con el libro | Creencia 1 de referencia |
+| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 13 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 14 (La unidad en el cuerpo de Cristo) con el libro | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
@@ -187,8 +189,8 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `CONTEXTO.md` | Este resumen (fuente de verdad) |
 | `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
 | `prototipo/peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
-| `contenido/creencias.json` | Contenido de las creencias 1 a 12: 240 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
-| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 12) |
+| `contenido/creencias.json` | Contenido de las creencias 1 a 13: 260 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
+| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 13) |
 | `herramientas/json_a_prototipo.py` | Copia una creencia del JSON al prototipo |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |
 

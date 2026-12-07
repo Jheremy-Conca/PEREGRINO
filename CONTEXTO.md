@@ -68,6 +68,12 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
   - `python3 herramientas/generar_creencias.py` crea `prototipo/js/creencias/creencia-NN.js` (uno por creencia) y actualiza la lista de scripts de `index.html`. Esos archivos no se editan a mano.
   - El código del juego está dividido por tema: `js/base.js` (constantes, sonido, registro de creencias), `js/personajes.js`, `js/graficos.js`, `js/ui.js`, `js/escenas/` (`select.js`, `mapa.js`, `batalla.js`) y `js/main.js` (arranque). El orden de carga está en `index.html`.
   - Para publicar el artifact se suben todos los archivos de `prototipo/` con sus rutas.
+- **Publicación para jugadores (7 dic 2026, pedido del autor para compartir con amigos):** GitHub Pages, gratis porque el repositorio es público. Dirección: https://jheremy-conca.github.io/PEREGRINO/
+  - `.github/workflows/publicar.yml` publica la carpeta `prototipo/` en cada push que la cambie (rama `claude/youthful-cannon-vhcqxd` o `main`), o a mano desde la pestaña Actions («Run workflow»).
+  - Requisito, una sola vez: en GitHub, Settings > Pages > Build and deployment > Source: **GitHub Actions**.
+  - `index.html` tiene título, descripción, ícono (`img/icono.png`) e imagen para la vista previa al compartir (`img/portada.png`, 1200×630).
+  - El pie del menú dice «Versión beta · contenido en revisión doctrinal».
+  - El progreso de cada jugador se guarda solo en su navegador (localStorage); si borra los datos o cambia de celular, empieza de cero.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
 - **Contenido**: creencias **1 a 13 completas** (20 retos cada una, 4 jefes cada una). La creencia 14 aparece como "Próximamente". Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/generar_creencias.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
@@ -196,6 +202,8 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `prototipo/index.html` | Entrada del prototipo: carga Phaser y los scripts en orden |
 | `prototipo/js/` | Código del juego por tema (base, personajes, gráficos, interfaz, escenas, arranque) y `creencias/` (generado, uno por creencia) |
 | `prototipo/css/estilo.css` | Estilo de la página |
+| `prototipo/img/` | Ícono e imagen de vista previa para compartir |
+| `.github/workflows/publicar.yml` | Publica `prototipo/` en GitHub Pages |
 | `contenido/creencias.json` | Contenido de las creencias 1 a 13: 260 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
 | `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 13) |
 | `herramientas/generar_creencias.py` | Genera `prototipo/js/creencias/` desde el JSON y actualiza `index.html` |

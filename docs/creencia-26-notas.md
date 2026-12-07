@@ -26,13 +26,13 @@ Fuente: capítulo 26 («La muerte y la resurrección», desde la p. 389) del lib
 
 No se repiten pasajes de otras creencias. Ya estaban usados: Gn 2:7, Gn 3:1-5, Gn 3:22, Sal 146:4 y Ec 12:7 (creencia 7), Ro 6:23, 1 Co 15:14-22 y Lc 24:39-43 (creencia 9), 1 Jn 5:11-13, Is 8:20, Dt 18:21-22, 1 Co 15:24-28 y 1 Ts 4:16-17. Apocalipsis 20 se deja para la creencia 27 (el milenio).
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Alma Inmortal**: la enseñanza de que el alma vive por sí misma después de la muerte («no moriréis», filosofía griega). Jefe abstracto; todos los retos del nivel 1 la desmienten. Es distinto del Alma Fugitiva de la creencia 7 en nombre y dibujo (aquí, una vasija griega con un alma alada).
 - **La Desesperanza** (1 Ts 4:13): el luto de «los que no tienen esperanza». El reto 2.5 la nombra, y el 2.3 muestra a los que se burlaban de Jesús junto a la niña muerta.
 - **La Pitonisa de Endor** (1 S 28): el ordenar del nivel 3 cuenta su historia.
 - **El Último Enemigo** (1 Co 15:26): la muerte misma. Los retos 4.1, 4.2 y 4.5 muestran que no tiene la última palabra.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Lázaro.** Jesús dijo «nuestro amigo Lázaro duerme» y lo despertó con su voz (Jn 11:11, 43). Habilidad: +2 vidas.
 - **Pieza de Sion: Las Llaves de la Muerte** (Ap 1:18): Cristo tiene las llaves de la muerte y del Hades. «La Tumba Vacía» ya era la pieza de la creencia 9.
 

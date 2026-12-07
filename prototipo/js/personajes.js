@@ -36,7 +36,8 @@ const HEROES=[
  {k:'ana',n:'ANA',t:'vida',why:'Dedicó a su hijo Samuel a Jehová «todos los días que viva» (1 S 1:28).',u:{b:22,lv:3},hair:0x3a2414,shirt:0x5a3b6b,long:1,extra:[6.3,5,1.5,2,0xf2b632]},
  {k:'aar',n:'AARÓN',t:'escudo',why:'Como sumo sacerdote entraba al Lugar Santísimo una vez al año con la sangre (Lv 16:34).',u:{b:23,lv:3},hair:0xe8e8e8,shirt:0x2d4f9c,beard:1,bc:0xe8e8e8,extra:[5.6,8.6,2.2,1,0xf2b632]},
  {k:'eno',n:'ENOC',t:'luz',why:'Profetizó: «He aquí, vino el Señor con sus santas decenas de millares» (Jud 14); Dios se lo llevó.',u:{b:24,lv:3},hair:0xd8d8d8,shirt:0xf4e4bc,beard:1,bc:0xd8d8d8,extra:[6.2,4.5,1.6,2.5,0xf2b632]},
- {k:'laz',n:'LÁZARO',t:'vida',why:'Jesús dijo: «Nuestro amigo Lázaro duerme», y lo llamó: «¡Lázaro, ven fuera!» (Jn 11:11, 43).',u:{b:25,lv:3},hair:0x4a3220,shirt:0xf4e4bc,beard:1,bc:0x4a3220,extra:[5.8,4.2,2.4,1.2,0xe8e8e8]}
+ {k:'laz',n:'LÁZARO',t:'vida',why:'Jesús dijo: «Nuestro amigo Lázaro duerme», y lo llamó: «¡Lázaro, ven fuera!» (Jn 11:11, 43).',u:{b:25,lv:3},hair:0x4a3220,shirt:0xf4e4bc,beard:1,bc:0x4a3220,extra:[5.8,4.2,2.4,1.2,0xe8e8e8]},
+ {k:'noe',n:'NOÉ',t:'escudo',why:'Halló gracia ante Jehová y fue guardado en el arca cuando el diluvio «se los llevó a todos» (Gn 6:8; Mt 24:39).',u:{b:26,lv:3},hair:0xbdbdbd,shirt:0x8a5a3a,beard:1,bc:0xbdbdbd,extra:[5.6,8.6,2.2,1,0x6b4a2b]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

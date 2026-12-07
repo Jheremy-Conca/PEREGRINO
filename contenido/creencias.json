@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 14 escritas con base en los capítulos 1 a 14 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 15 escritas con base en los capítulos 1 a 15 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -5435,6 +5435,409 @@
       "..b..bB.B.Bb..b...",
       ".b..b..B.B..b..b..",
       "b..b..b...b..b..b."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "El bautismo",
+   "nombreCorto": "EL BAUTISMO",
+   "aliadoQueDesbloquea": "Felipe",
+   "piezaDeSion": "El Río de la Vida",
+   "fuente": "Escrita a partir del capítulo 15 del libro de las 28 creencias (El bautismo). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El ejemplo de Jesús",
+     "jefe": "EL ATAJO",
+     "jefeFicha": {
+      "aspecto": "Un letrero torcido con ojos rojos que señala un camino que rodea el río.",
+      "mentira": "«Jesús no necesitaba bautizarse, y tú tampoco. Toma el atajo.»",
+      "comoVencerlo": "Jesús mismo bajó al Jordán «para cumplir toda justicia» y nos invita a seguirlo (Mt 3:15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 3:13-15).\n¿Qué le respondió Jesús a Juan cuando no quería bautizarlo?",
+       "referencia": "Mateo 3:13-15",
+       "explicacion": "Jesús no tenía pecado, pero se bautizó para darnos ejemplo.",
+       "pergamino": "Jesús vino de Galilea a Juan al Jordán, para ser bautizado por él. Mas Juan se le oponía, diciendo: Yo necesito ser bautizado por ti, ¿y tú vienes a mí? Pero Jesús le respondió: Deja ahora, porque así conviene que cumplamos toda justicia.",
+       "respuestaCorrecta": "Así conviene que cumplamos toda justicia",
+       "distractores": [
+        "Yo necesito que tú me enseñes primero",
+        "Hazlo para que todo el pueblo me conozca",
+        "Nadie más que tú tiene permiso de hacerlo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 1:9-10).\n¿Qué vio Jesús cuando subía del agua?",
+       "referencia": "Marcos 1:9-10",
+       "explicacion": "Jesús fue sumergido en el Jordán y «subía del agua»: así era el bautismo.",
+       "pergamino": "Aconteció en aquellos días, que Jesús vino de Nazaret de Galilea, y fue bautizado por Juan en el Jordán. Y luego, cuando subía del agua, vio abrirse los cielos, y al Espíritu como paloma que descendía sobre él.",
+       "respuestaCorrecta": "Los cielos abiertos y al Espíritu como paloma",
+       "distractores": [
+        "A Juan llorando de alegría en la orilla",
+        "Una multitud que lo esperaba para seguirlo",
+        "A los fariseos que se iban enojados de la orilla del río"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Felipe y el etíope:",
+       "referencia": "Hechos 8:26-38",
+       "explicacion": "El etíope entendió las Escrituras, creyó y pidió ser bautizado ese mismo día.",
+       "pergamino": "Un ángel habló a Felipe: Ve hacia el camino que desciende a Gaza. Un etíope volvía sentado en su carro, leyendo al profeta Isaías. Felipe le anunció el evangelio de Jesús. Y descendieron ambos al agua, Felipe y el eunuco, y le bautizó.",
+       "secuenciaCorrecta": [
+        "Un ángel envía a Felipe al camino de Gaza",
+        "El etíope lee al profeta Isaías en su carro",
+        "Felipe le anuncia el evangelio de Jesús",
+        "Bajan los dos al agua y Felipe lo bautiza"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 3:23).\n¿Por qué bautizaba Juan en Enón, junto a Salim?",
+       "referencia": "Juan 3:23",
+       "explicacion": "Bautizar es sumergir: por eso Juan buscaba lugares con mucha agua.",
+       "pergamino": "Juan bautizaba también en Enón, junto a Salim, porque había allí muchas aguas; y venían, y eran bautizados.",
+       "respuestaCorrecta": "Porque había allí muchas aguas",
+       "distractores": [
+        "Porque allí vivía su familia",
+        "Porque estaba cerca del templo",
+        "Porque los soldados no llegaban allí"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 16:15-16).\n¿Qué va antes del bautismo, según Jesús?",
+       "referencia": "Marcos 16:15-16",
+       "explicacion": "El bautismo es la respuesta de quien ya cree en Jesús.",
+       "pergamino": "Y les dijo: Id por todo el mundo y predicad el evangelio a toda criatura. El que creyere y fuere bautizado, será salvo; mas el que no creyere, será condenado.",
+       "respuestaCorrecta": "Creer en el evangelio que se predica",
+       "distractores": [
+        "Cumplir doce años de edad",
+        "Ayunar cuarenta días en el desierto",
+        "Saber de memoria toda la ley de Moisés"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......BBBBBBBBBBB.",
+      "....BBLLLLLLLLLLB.",
+      "...BLLRRLLLLRRLLB.",
+      "....BBLLLKKKLLLLB.",
+      "......BBBBBBBBBBB.",
+      "........bB........",
+      "........bB........",
+      ".PPPPPPPbBPP......",
+      "PLLLLLLLbBLLP.....",
+      ".PPPPPPPbBPP......",
+      "........bB........",
+      "......EEbBEE......",
+      ".....EEEEEEEEE...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Sepultados y resucitados",
+     "jefe": "EL VIEJO HOMBRE",
+     "jefeFicha": {
+      "aspecto": "Un hombre gris y harapiento, arrastrando cadenas, que se niega a quedarse en el agua.",
+      "mentira": "«Puedes bautizarte y seguir siendo el mismo de siempre.»",
+      "comoVencerlo": "El viejo hombre fue crucificado con Cristo; ahora somos libres para vivir para Dios (Ro 6:6, 11)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Colosenses 2:12).\n¿Qué pasa con el creyente en el bautismo, según Pablo?",
+       "referencia": "Colosenses 2:12",
+       "explicacion": "Bajar al agua es como una sepultura; salir de ella, como una resurrección.",
+       "pergamino": "Sepultados con él en el bautismo, en el cual fuisteis también resucitados con él, mediante la fe en el poder de Dios que le levantó de los muertos.",
+       "respuestaCorrecta": "Es sepultado y resucitado con Cristo",
+       "distractores": [
+        "Recibe un nombre nuevo de parte del pastor",
+        "Queda libre de toda tentación para siempre",
+        "Se convierte en un ángel del Señor"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 6:5-6).\n¿Qué le pasó a nuestro viejo hombre, según Pablo?",
+       "referencia": "Romanos 6:5-6",
+       "explicacion": "El bautismo muestra que la vida vieja murió con Cristo y ya no manda.",
+       "pergamino": "Porque si fuimos plantados juntamente con él en la semejanza de su muerte, así también lo seremos en la de su resurrección; sabiendo esto, que nuestro viejo hombre fue crucificado juntamente con él, a fin de que no sirvamos más al pecado.",
+       "respuestaCorrecta": "Fue crucificado juntamente con Cristo",
+       "distractores": [
+        "Fue perdonado, pero sigue mandando igual",
+        "Se fue debilitando poco a poco con los años",
+        "Quedó dormido hasta el día del juicio"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Israel cruzó el mar:",
+       "referencia": "Éxodo 14:9-28",
+       "explicacion": "Pablo dice que Israel fue «bautizado en la nube y en el mar»: pasó por el agua a una vida libre.",
+       "pergamino": "Los egipcios los alcanzaron acampados junto al mar. Y extendió Moisés su mano sobre el mar, y las aguas quedaron divididas. Los hijos de Israel entraron por en medio del mar, en seco. Y volvieron las aguas, y cubrieron el ejército de Faraón.",
+       "secuenciaCorrecta": [
+        "Israel acampa junto al mar, y Faraón lo alcanza",
+        "Moisés extiende su mano sobre el mar",
+        "Israel pasa en seco entre las aguas",
+        "Las aguas vuelven y cubren a los egipcios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 6:11).\n¿Cómo debemos considerarnos, según Pablo?",
+       "referencia": "Romanos 6:11",
+       "explicacion": "Después del bautismo vivimos una vida nueva con el poder de Cristo resucitado.",
+       "pergamino": "Así también vosotros consideraos muertos al pecado, pero vivos para Dios en Cristo Jesús, Señor nuestro.",
+       "respuestaCorrecta": "Muertos al pecado, pero vivos para Dios",
+       "distractores": [
+        "Pecadores sin remedio hasta la muerte",
+        "Santos que ya nunca podrán caer",
+        "Libres de obedecer los mandamientos de Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 3:3-5).\n¿De qué dijo Jesús a Nicodemo que hay que nacer?",
+       "referencia": "Juan 3:3-5",
+       "explicacion": "El bautismo es señal del nuevo nacimiento que obra el Espíritu.",
+       "pergamino": "Respondió Jesús: De cierto te digo, que el que no naciere de nuevo, no puede ver el reino de Dios. Nicodemo le dijo: ¿Cómo puede un hombre nacer siendo viejo? Jesús respondió: El que no naciere de agua y del Espíritu, no puede entrar.",
+       "respuestaCorrecta": "Del agua y del Espíritu",
+       "distractores": [
+        "De padres que sean judíos",
+        "De nuevo, al llegar a viejo",
+        "De la ley y de los profetas"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......AAAAA.......",
+      ".....AAAAAAA......",
+      "....AAFFFFFAA.....",
+      "....A.FRFRF.A.....",
+      "......FFFFF.......",
+      "......AaaaA.......",
+      "......aAAAa.......",
+      "...bbbbbbbbbbb....",
+      "..bbBbbbBbbbBbb...",
+      "..FbbbbBbbbbbbF...",
+      "..S.bbbbbbbbb.S...",
+      "..SSSbbbbbbbSSS...",
+      "....bb.bb.bb......",
+      "....SS.SS.SS......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Una decisión con frutos",
+     "jefe": "NAAMÁN",
+     "jefeFicha": {
+      "aspecto": "Un general sirio con casco rojo y armadura brillante, con manchas blancas de lepra en la piel.",
+      "mentira": "«¿Lavarme en ese río pequeño? Los ríos de Damasco son mejores.»",
+      "comoVencerlo": "Obedecer con humildad: se zambulló siete veces en el Jordán y su carne quedó como la de un niño (2 Re 5:14)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Naamán:",
+       "referencia": "2 Reyes 5:1-14",
+       "explicacion": "Naamán fue limpio cuando dejó su orgullo y obedeció; así es también el bautismo.",
+       "pergamino": "La niña dijo: Si rogase mi señor al profeta, él lo sanaría. Eliseo le envió a decir: Ve y lávate siete veces en el Jordán. Naamán se fue enojado. Pero descendió y se zambulló siete veces, y su carne se volvió como la de un niño.",
+       "secuenciaCorrecta": [
+        "Una niña cautiva habla del profeta de Israel",
+        "Eliseo manda: «Lávate siete veces en el Jordán»",
+        "Naamán se enoja y se va",
+        "Se zambulle siete veces y queda limpio"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 3:7-8).\n¿Qué pidió Juan a los fariseos que venían a su bautismo?",
+       "referencia": "Mateo 3:7-8",
+       "explicacion": "El bautismo sigue a un cambio real de vida, no a una costumbre.",
+       "pergamino": "Al ver él que muchos de los fariseos y de los saduceos venían a su bautismo, les decía: ¡Generación de víboras! ¿Quién os enseñó a huir de la ira venidera? Haced, pues, frutos dignos de arrepentimiento.",
+       "respuestaCorrecta": "Frutos dignos de arrepentimiento",
+       "distractores": [
+        "Una ofrenda para los pobres del río",
+        "Que trajeran a sus hijos pequeños",
+        "Que se lavaran antes las manos y los pies"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 16:30-33).\n¿Qué hizo el carcelero de Filipos aquella misma noche?",
+       "referencia": "Hechos 16:30-33",
+       "explicacion": "Creyó en Jesús y se bautizó en seguida, junto con toda su familia.",
+       "pergamino": "Les dijo: Señores, ¿qué debo hacer para ser salvo? Ellos dijeron: Cree en el Señor Jesucristo, y serás salvo, tú y tu casa. Y tomándolos en aquella misma hora de la noche, les lavó las heridas; y en seguida se bautizó él con todos los suyos.",
+       "respuestaCorrecta": "Lavó sus heridas y se bautizó con los suyos",
+       "distractores": [
+        "Los dejó libres y huyó de la ciudad",
+        "Les pidió que se fueran de la ciudad antes del amanecer",
+        "Fue a contarle todo a los magistrados"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 8:12).\n¿Quiénes se bautizaban en Samaria al creer lo que Felipe anunciaba?",
+       "referencia": "Hechos 8:12",
+       "explicacion": "Se bautizaban los que creían: personas que podían entender y decidir.",
+       "pergamino": "Pero cuando creyeron a Felipe, que anunciaba el evangelio del reino de Dios y el nombre de Jesucristo, se bautizaban hombres y mujeres.",
+       "respuestaCorrecta": "Hombres y mujeres",
+       "distractores": [
+        "Solo los ancianos",
+        "Solo los sacerdotes",
+        "Solo los niños recién nacidos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 10:14, 17).\n¿De dónde viene la fe, según Pablo?",
+       "referencia": "Romanos 10:14, 17",
+       "explicacion": "Por eso antes del bautismo se estudia la Biblia: la fe nace de la Palabra.",
+       "pergamino": "¿Cómo creerán en aquel de quien no han oído? ¿Y cómo oirán sin haber quien les predique? Así que la fe es por el oír, y el oír, por la palabra de Dios.",
+       "respuestaCorrecta": "Del oír la palabra de Dios",
+       "distractores": [
+        "De ver grandes milagros",
+        "De nacer en una familia creyente",
+        "De sentir una emoción muy fuerte"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".......rrr........",
+      "......SSSSS.......",
+      ".....SSSSSSS......",
+      ".....SFFWFFS......",
+      ".....SFRFRFS......",
+      ".....SFFFFWS......",
+      "......bbbbb.......",
+      "...SSSSSSSSSSS....",
+      "..SSSWSSSSSSWSSS..",
+      "..FSSSSGGGSSSSSF..",
+      "..W.SSSSSSSSS..W..",
+      "....rrrrrrrrr.....",
+      "....rr.....rr.....",
+      "....bb.....bb....."
+     ],
+     "transformacion": "¡Naamán no fue destruido! Quedó limpio y alabó al Dios de Israel (2 Re 5:15).",
+     "dibujoTransformado": [
+      "..................",
+      "......bbbbb.......",
+      ".....bbbbbbb......",
+      ".....bFFFFFb......",
+      ".....bFKFKFb......",
+      ".....FFFFFFF......",
+      "......FKKKF.......",
+      "...uuuuuuuuuuu....",
+      "..uuuuuuuuuuuuu...",
+      "..FuuuuuuuuuuuF...",
+      "....uuuuuuuuu.....",
+      "..CCCCCCCCCCCCCC..",
+      ".CcCCcCCCcCCcCCCc.",
+      "cCCcCCCcCCCcCCCcCC"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La nueva vida",
+     "jefe": "LA EXCUSA",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena con ojos rojos que nunca termina de vaciarse.",
+      "mentira": "«Ahora no. Algún día, cuando seas mejor, te bautizas.»",
+      "comoVencerlo": "No esperar a ser perfecto: «¿Por qué te detienes? Levántate y bautízate» (Hch 22:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Ya me bauticé; estoy salvo, viva como viva».\n¿Qué advierte Pablo con la historia de Israel?",
+       "referencia": "1 Corintios 10:11-12",
+       "explicacion": "Israel pasó por el mar, pero muchos se apartaron: el bautismo no es un seguro automático.",
+       "pergamino": "Y estas cosas les acontecieron como ejemplo, y están escritas para amonestarnos a nosotros, a quienes han alcanzado los fines de los siglos. Así que, el que piensa estar firme, mire que no caiga.",
+       "respuestaCorrecta": "El que piensa estar firme, mire que no caiga",
+       "distractores": [
+        "El que se bautizó una vez ya no puede caer",
+        "El que pasó por el mar ya no necesita nada más de Dios",
+        "El que cae una vez ya no puede levantarse"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Primero tengo que ser perfecto para bautizarme».\n¿Qué le dijo Ananías a Saulo?",
+       "referencia": "Hechos 22:16",
+       "explicacion": "No esperamos a ser perfectos: el bautismo es para quien viene a Cristo tal como es.",
+       "pergamino": "Ahora, pues, ¿por qué te detienes? Levántate y bautízate, y lava tus pecados, invocando su nombre.",
+       "respuestaCorrecta": "«¿Por qué te detienes? Levántate y bautízate»",
+       "distractores": [
+        "«Espera un año para ver si de verdad cambiaste»",
+        "«Primero devuelve todo lo que hiciste mal»",
+        "«Ve al templo y ofrece un sacrificio antes»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Los niños no le importan a Jesús hasta que se bautizan».\n¿Qué dijo Jesús?",
+       "referencia": "Mateo 19:13-14",
+       "explicacion": "Jesús ama y bendice a los niños; el bautismo llega cuando pueden entender y decidir.",
+       "pergamino": "Entonces le fueron presentados unos niños, para que pusiese las manos sobre ellos, y orase; y los discípulos les reprendieron. Pero Jesús dijo: Dejad a los niños venir a mí, y no se lo impidáis; porque de los tales es el reino de los cielos.",
+       "respuestaCorrecta": "«Dejad a los niños venir a mí»",
+       "distractores": [
+        "«Los niños deben esperar a crecer»",
+        "«Traedlos cuando ya sepan leer»",
+        "«Los niños no entienden nada del reino»"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Lidia:",
+       "referencia": "Hechos 16:13-15",
+       "explicacion": "Después del bautismo, Lidia puso su casa al servicio del evangelio.",
+       "pergamino": "Salimos fuera de la puerta, junto al río, y hablamos a las mujeres. Lidia estaba oyendo, y el Señor abrió el corazón de ella. Y cuando fue bautizada, y su familia, nos rogó diciendo: Entrad en mi casa, y posad. Y nos obligó a quedarnos.",
+       "secuenciaCorrecta": [
+        "Pablo habla con unas mujeres junto al río",
+        "El Señor abre el corazón de Lidia",
+        "Lidia y su familia son bautizadas",
+        "Lidia invita a Pablo a quedarse en su casa"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Con el bautismo ya llegué a la meta».\n¿Qué pide Pablo a los que resucitaron con Cristo?",
+       "referencia": "Colosenses 3:1-2",
+       "explicacion": "El bautismo no es la meta sino el comienzo de una vida con Cristo.",
+       "pergamino": "Si, pues, habéis resucitado con Cristo, buscad las cosas de arriba, donde está Cristo sentado a la diestra de Dios. Poned la mira en las cosas de arriba, no en las de la tierra.",
+       "respuestaCorrecta": "Buscar las cosas de arriba, donde está Cristo",
+       "distractores": [
+        "Descansar, porque ya hicieron lo más importante",
+        "Esperar quietos a que Cristo vuelva por ellos",
+        "Olvidar a los que todavía no se han bautizado"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..gggggggggggggg..",
+      "..GGGGGGGGGGGGGG..",
+      "...g..........g...",
+      "...gYYYYYYYYYYg...",
+      "....gYRRYYRRYg....",
+      ".....gYYYYYYg.....",
+      "......gYYYYg......",
+      ".......gYYg.......",
+      "......g..Y.g......",
+      ".....g...Y..g.....",
+      "....g...YYY..g....",
+      "...gYYYYYYYYYYg...",
+      "..GGGGGGGGGGGGGG..",
+      "..gggggggggggggg.."
      ]
     }
    ]

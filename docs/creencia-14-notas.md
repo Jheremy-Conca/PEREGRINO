@@ -24,13 +24,13 @@ Fuente: capítulo 14 («La unidad en el cuerpo de Cristo», pp. 200-210) del lib
 
 No se repiten pasajes de otras creencias: Jn 13:34-35 (creencia 11), 1 Co 12:4-21 (creencias 5 y 12), Jn 15:4-5 (creencia 11) y Ef 4:11-12 (creencia 12) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **La Discordia**: figura partida en dos mitades que tira hacia ambos lados. Jefe abstracto.
 - **La Pared Intermedia** (Ef 2:14): muro de ladrillos con ojos. Un reto de su nivel cuenta cómo Cristo la derribó.
 - **Absalón** (2 S 15): príncipe de cabello largo que dividió a Israel con quejas y promesas. El ordenar del nivel 3 cuenta su historia. No se transforma (muere en su rebelión).
 - **La Raíz de Amargura** (Heb 12:15): raíz retorcida con ojos amarillos. Jefe abstracto.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Rut.** Moabita que se unió al pueblo de Dios: «Tu pueblo será mi pueblo, y tu Dios mi Dios» (Rt 1:16). Habilidad: +2 vidas.
 - **Pieza de Sion: La Plaza de las Naciones** (Ap 7:9): el lugar donde se reúnen todas las naciones, tribus y lenguas.
 

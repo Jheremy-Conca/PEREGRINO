@@ -22,14 +22,14 @@ Fuente: capítulo 10 («La experiencia de la salvación») del libro de las 28 c
 | 3 Profundo | Una vida nueva | **Saulo de Tarso** (se transforma) | Stg 2:17-22 · Gá 5:22-23 · Fil 3:7-9 · *ordenar*: Hch 9:3-18 · Gá 2:20 |
 | 4 Maestro | Ya, pero todavía no | **El Fariseo** | Lc 18:10-14 · Fil 3:12-14 · 1 Jn 2:1 · *ordenar*: 2 Pe 1:4-7 · 1 Jn 5:11-13 |
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 Los cuatro salen de la lista de antagonistas del autor o del propio pasaje, y cada uno tiene un reto que cuenta su historia (la regla de `CONTEXTO.md`):
 - **El Rey Saúl** (1 Sa 15): culpó al pueblo en vez de arrepentirse. Mentira: arrepentirse sin dejar las excusas.
 - **Simón el Mago** (Hch 8): quiso comprar el don de Dios. Mentira: la salvación se paga.
 - **Saulo de Tarso** (Hch 9; Fil 3): confiaba en su celo y su justicia propia. **Es el primer jefe que se transforma**: al vencerlo no se rompe; aparece Pablo con un halo dorado y el mensaje «¡Saulo no fue destruido! Jesús lo transformó en Pablo, el apóstol (Hch 9:15)». Es la idea del autor de los jefes que se transforman.
 - **El Fariseo** (Lc 18): se cree aceptado por ser mejor que los demás.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Zaqueo.** «Hoy ha venido la salvación a esta casa» (Lc 19:9): se arrepintió, devolvió lo robado y su vida cambió. Resume la creencia.
 - **Pieza de Sion: El Manantial Abierto** (Zac 13:1: un manantial abierto para lavar el pecado).
 

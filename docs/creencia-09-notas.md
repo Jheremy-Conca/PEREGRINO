@@ -28,13 +28,13 @@ Fuente: capítulo 9 («La vida, muerte y resurrección de Cristo», pp. 118-130)
 
 Para no repetir la creencia 4 (que ya usa Is 53, 1 Co 15:3-4 y Fil 2:5-11), aquí se usan otros textos del capítulo.
 
-### Jefes (propuestos)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **La Deuda Impagable**: un rollo de cuentas atado con una cadena. «Tu pecado es tan grande que nada puede pagarlo.»
 - **Quemos**: dios de Moab (Nm 21:29). El rey de Moab le sacrificó a su hijo (2 Re 3:27). Enseña la diferencia que marca el libro: la cruz no es aplacar a un dios enojado; Dios mismo da a su Hijo. *Cambio al plan de dioses paganos*: Quemos estaba previsto para la creencia 23, pero encaja mejor aquí.
 - **El Amo del Pecado**: capataz con látigo y cadenas (Ro 6:17). «Nadie puede pagar tu rescate.»
 - **El Sepulcro Sellado** (Mt 27:66): tumba con la piedra sellada. Jefe final.
 
-### Aliado y pieza de Sion (propuestos)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: María Magdalena.** Primera testigo de la resurrección (Jn 20:11-18). Sería la primera aliada mujer.
 - **Pieza de Sion: La Tumba Vacía.**
 

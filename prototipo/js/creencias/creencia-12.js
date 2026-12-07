@@ -1,6 +1,6 @@
 // Creencia 12: La iglesia
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angular",tiers:[
+registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angular",pi:"piedra",pt:"Cristo es la piedra angular de la iglesia, y sobre él se edifica todo el edificio.",pr:"Efesios 2:20",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Llamados a salir",
   e:"EL FARAÓN",

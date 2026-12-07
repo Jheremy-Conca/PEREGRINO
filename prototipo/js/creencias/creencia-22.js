@@ -1,6 +1,6 @@
 // Creencia 22: La conducta cristiana
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Blancas",tiers:[
+registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Blancas",pi:"vestidura",pt:"Los redimidos se visten de lino fino y blanco: una vida que refleja la justicia de Cristo.",pr:"Apocalipsis 19:8",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Templo del Espíritu",
   e:"EL PEREZOSO",

@@ -1,6 +1,6 @@
 // Creencia 4: Dios el Hijo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Cordero",tiers:[
+registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Cordero",pi:"trono",pt:"Cristo, el Cordero que fue inmolado y vive, reina sentado con el Padre.",pr:"Apocalipsis 5:12",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Prometido y cumplido",
   e:"EL FALSO MESÍAS",

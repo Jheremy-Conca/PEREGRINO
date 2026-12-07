@@ -25,7 +25,7 @@ class Libro extends Phaser.Scene{
  constructor(){super('Libro')}
  init(d){this.d=d||{}}
  create(){
-  const P=this,d=P.d;stars(P);mkHeroes(P);
+  const P=this,d=P.d;P.ovl=null;stars(P);mkHeroes(P);
   P.E=libroEntradas();
   const all=[].concat(...LIBRO_SECC.map(s=>P.E[s.k])),nok=all.filter(e=>e.ok).length;
   T(P,180,26,'EL LIBRO DEL PEREGRINO',{fontSize:'11px',color:'#f2b632'});

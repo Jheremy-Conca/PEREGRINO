@@ -1,6 +1,6 @@
 // Creencia 11: Crecer en Cristo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol Junto a las Aguas",tiers:[
+registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol Junto a las Aguas",pi:"arbol2",pt:"Quien permanece en Cristo crece como árbol junto a corrientes de aguas y da fruto a su tiempo.",pr:"Salmo 1:3",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Libres para crecer",
   e:"LEGIÓN",

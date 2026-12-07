@@ -1,6 +1,6 @@
 // Creencia 7: La naturaleza humana
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfarero",tiers:[
+registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfarero",pi:"vasija",pt:"Somos barro en manos del Alfarero: Dios nos formó y puede rehacernos.",pr:"Jeremías 18:6",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Hechos a su imagen",
   e:"EL SIN ORIGEN",

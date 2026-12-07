@@ -1,6 +1,6 @@
 // Creencia 18: El don de profecía
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en la Oscuridad",tiers:[
+registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en la Oscuridad",pi:"antorcha",pt:"El don de profecía es una lámpara que alumbra en lugar oscuro hasta que el día esclarezca.",pr:"2 Pedro 1:19",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Dios habla a su pueblo",
   e:"EL SILENCIO",

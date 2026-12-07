@@ -1,6 +1,6 @@
 // Creencia 24: El ministerio de Cristo en el santuario celestial
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Incienso",tiers:[
+registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Incienso",pi:"incienso",pt:"Cristo intercede por nosotros en el santuario celestial, y sus oraciones suben como incienso ante el trono.",pr:"Apocalipsis 8:3-4; Hebreos 7:25",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El santuario del cielo",
   e:"LA SOMBRA",

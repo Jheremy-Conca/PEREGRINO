@@ -1,6 +1,6 @@
 // Creencia 27: El milenio y el fin del pecado
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco",tiers:[
+registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco",pi:"tronoB",pt:"Dios juzga con justicia y pone fin al pecado: el Gran Trono Blanco cierra el tiempo del mal.",pr:"Apocalipsis 20:11-12",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Comienza el milenio",
   e:"EL PRISIONERO DEL ABISMO",

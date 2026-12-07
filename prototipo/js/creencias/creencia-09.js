@@ -1,6 +1,6 @@
 // Creencia 9: La vida, muerte y resurrección de Cristo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piece:"La Tumba Vacía",tiers:[
+registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piece:"La Tumba Vacía",pi:"tumba",pt:"Cristo murió por nuestros pecados y resucitó. La tumba vacía es la garantía de nuestra victoria.",pr:"Mateo 28:6",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El Cordero digno",
   e:"LA DEUDA IMPAGABLE",

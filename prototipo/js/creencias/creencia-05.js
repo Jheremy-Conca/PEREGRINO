@@ -1,6 +1,6 @@
 // Creencia 5: Dios el Espíritu Santo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Oro",tiers:[
+registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Oro",pi:"candelabro",pt:"El Espíritu Santo ilumina la ciudad: no con ejército ni con fuerza, sino con su Espíritu.",pr:"Zacarías 4:2, 6",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Prometido y derramado",
   e:"EL ESPÍRITU AUSENTE",

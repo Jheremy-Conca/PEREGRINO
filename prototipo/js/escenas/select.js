@@ -5,6 +5,7 @@ class Select extends Phaser.Scene{
   const P=this;stars(P);mkHeroes(P);P.pick=null;
   T(P,180,60,'EL PEREGRINO',{fontSize:'18px',color:'#f2b632'});
   T(P,180,100,'Elige tu personaje',{fontSize:'9px'});
+  btn(P,226,22,80,24,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion')},'8px');
   btn(P,314,22,80,24,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro')},'8px');
   // Personajes por páginas (3 por página). Los bloqueados se ven como sombra con su condición.
   P.hpg=0;P.cards=[];const HP=Math.ceil(HEROES.length/3);

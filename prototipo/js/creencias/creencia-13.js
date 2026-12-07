@@ -1,6 +1,6 @@
 // Creencia 13: El remanente y su misión
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Atalaya",tiers:[
+registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Atalaya",pi:"torre2",pt:"El remanente vigila desde la torre y proclama los mensajes de los tres ángeles hasta el fin.",pr:"Apocalipsis 14:12",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Un pueblo fiel",
   e:"JEZABEL",

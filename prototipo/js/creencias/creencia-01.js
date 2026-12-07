@@ -1,6 +1,6 @@
 // Creencia 1: Las Sagradas Escrituras
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palabra",tiers:[
+registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palabra",pi:"muralla",pt:"La Biblia es la muralla de la ciudad: toda la Escritura es inspirada por Dios y es la regla de nuestra fe.",pr:"2 Timoteo 3:16-17",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"¿Qué es y de dónde viene?",
   e:"EL LIBRO SELLADO",

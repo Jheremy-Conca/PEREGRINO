@@ -1,6 +1,6 @@
 // Creencia 19: La ley de Dios
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del Pacto",tiers:[
+registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del Pacto",pi:"arca",pt:"La ley de Dios, guardada dentro del arca, es el fundamento de su trono.",pr:"Éxodo 25:16, 21",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Las Diez Palabras",
   e:"EL BECERRO DE ORO",

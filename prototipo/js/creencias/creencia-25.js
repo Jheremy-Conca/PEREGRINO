@@ -1,6 +1,6 @@
 // Creencia 25: La segunda venida de Cristo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:25,n:"SU VENIDA",ally:"Enoc",piece:"La Trompeta de Dios",tiers:[
+registrarCreencia({num:25,n:"SU VENIDA",ally:"Enoc",piece:"La Trompeta de Dios",pi:"trompeta",pt:"El Señor descenderá con trompeta de Dios y los muertos en Cristo resucitarán primero.",pr:"1 Tesalonicenses 4:16",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Así vendrá",
   e:"EL RAPTO SECRETO",

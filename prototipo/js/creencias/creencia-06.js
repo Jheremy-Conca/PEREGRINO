@@ -1,6 +1,6 @@
 // Creencia 6: La creación
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",tiers:[
+registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",pi:"arbol",pt:"Dios creó todo en seis días y lo vio muy bueno; el jardín recuerda un mundo hecho por su mano.",pr:"Génesis 1:31; 2:8",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Seis días y un reposo",
   e:"EL CAOS",

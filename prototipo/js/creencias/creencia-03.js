@@ -1,6 +1,6 @@
 // Creencia 3: El Padre
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",tiers:[
+registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",pi:"fuente",pt:"Del Padre brota todo bien: es el origen de la vida y de todo don perfecto.",pr:"Santiago 1:17",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Creador, Sustentador y Padre",
   e:"BEL Y NEBO",

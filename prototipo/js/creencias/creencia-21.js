@@ -1,6 +1,6 @@
 // Creencia 21: La mayordomía
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas de los Cielos",tiers:[
+registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas de los Cielos",pi:"ventana",pt:"Todo es de Dios, y él abre las ventanas de los cielos para el que le es fiel con diezmos y ofrendas.",pr:"Malaquías 3:10",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Todo es de Dios",
   e:"EL RICO INSENSATO",

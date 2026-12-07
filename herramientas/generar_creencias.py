@@ -64,8 +64,8 @@ def archivo(c):
     return (
         f"// Creencia {n}: {c['nombre']}\n"
         "// Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.\n"
-        "registrarCreencia({num:%d,n:%s,ally:%s,piece:%s,tiers:[\n%s]});\n"
-        % (n, js(c["nombreCorto"]), js(c["aliadoQueDesbloquea"]), js(c["piezaDeSion"]), niveles)
+        "registrarCreencia({num:%d,n:%s,ally:%s,piece:%s,pi:%s,pt:%s,pr:%s,tiers:[\n%s]});\n"
+        % (n, js(c["nombreCorto"]), js(c["aliadoQueDesbloquea"]), js(c["piezaDeSion"]), js(c.get("piezaIcono", "muralla")), js(c.get("piezaTexto", "")), js(c.get("piezaReferencia", "")), niveles)
     )
 
 

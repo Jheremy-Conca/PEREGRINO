@@ -1,6 +1,6 @@
 // Creencia 28: La Tierra Nueva
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de Perla",tiers:[
+registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de Perla",pi:"perla",pt:"Las puertas de perla se abren a la Nueva Jerusalén, donde Dios enjugará toda lágrima.",pr:"Apocalipsis 21:4, 21",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Una tierra real",
   e:"EL CIELO DE NUBES",

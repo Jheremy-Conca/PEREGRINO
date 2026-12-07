@@ -1,6 +1,6 @@
 // Creencia 17: Los dones y ministerios espirituales
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Dones",tiers:[
+registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Dones",pi:"taller",pt:"Cada miembro recibe dones del Espíritu para servir y edificar el cuerpo de Cristo.",pr:"1 Corintios 12:7",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Dones para todos",
   e:"EL SIERVO NEGLIGENTE",

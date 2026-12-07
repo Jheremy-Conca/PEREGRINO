@@ -1,6 +1,6 @@
 // Creencia 16: La Cena del Señor
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La Mesa de las Bodas",tiers:[
+registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La Mesa de las Bodas",pi:"mesa",pt:"Cada Cena del Señor anuncia su muerte hasta que él venga, y apunta a la mesa de las bodas del Cordero.",pr:"1 Corintios 11:26; Apocalipsis 19:9",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El aposento alto",
   e:"EL MÁS GRANDE",

@@ -1,6 +1,6 @@
 // Creencia 26: La muerte y la resurrección
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves de la Muerte",tiers:[
+registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves de la Muerte",pi:"llave",pt:"Cristo tiene las llaves de la muerte y del Hades: los que duermen en él esperan la resurrección.",pr:"Apocalipsis 1:18",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Polvo eres",
   e:"EL ALMA INMORTAL",

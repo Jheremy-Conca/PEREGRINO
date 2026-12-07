@@ -1,6 +1,6 @@
 // Creencia 8: El gran conflicto
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la Armería",tiers:[
+registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la Armería",pi:"torre",pt:"En el gran conflicto entre el bien y el mal, la armadura de Dios nos defiende del enemigo.",pr:"Efesios 6:11",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Comenzó en el cielo",
   e:"LUCIFER",

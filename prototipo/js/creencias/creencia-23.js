@@ -1,6 +1,6 @@
 // Creencia 23: El matrimonio y la familia
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",tiers:[
+registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",pi:"altar",pt:"La familia que sirve a Dios lo hace junto: «Yo y mi casa serviremos a Jehová».",pr:"Josué 24:15",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Lo que Dios juntó",
   e:"EL REPUDIO",

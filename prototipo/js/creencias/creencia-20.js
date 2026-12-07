@@ -1,6 +1,6 @@
 // Creencia 20: El sábado
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Oración",tiers:[
+registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Oración",pi:"templo",pt:"El sábado es un santuario en el tiempo: Dios invita a todos los pueblos a su casa de oración.",pr:"Isaías 56:7; Éxodo 20:8-11",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El día que Dios bendijo",
   e:"EL GUSANO DEL MANÁ",

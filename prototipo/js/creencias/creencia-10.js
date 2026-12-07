@@ -1,6 +1,6 @@
 // Creencia 10: La experiencia de la salvación
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abierto",tiers:[
+registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abierto",pi:"manantial",pt:"Hay un manantial abierto para quitar el pecado: la salvación es por gracia, mediante la fe.",pr:"Zacarías 13:1; Efesios 2:8",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Arrepentirse y volver",
   e:"EL REY SAÚL",

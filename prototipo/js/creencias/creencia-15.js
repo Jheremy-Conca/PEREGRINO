@@ -1,6 +1,6 @@
 // Creencia 15: El bautismo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vida",tiers:[
+registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vida",pi:"rio",pt:"En el bautismo morimos al hombre viejo y resucitamos a una vida nueva.",pr:"Romanos 6:4",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El ejemplo de Jesús",
   e:"EL ATAJO",

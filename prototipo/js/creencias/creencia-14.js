@@ -1,6 +1,6 @@
 // Creencia 14: La unidad en el cuerpo de Cristo
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Naciones",tiers:[
+registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Naciones",pi:"plaza",pt:"Gente de toda nación, tribu y lengua se reúne en un solo cuerpo en Cristo.",pr:"Apocalipsis 7:9",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Un solo cuerpo",
   e:"LA DISCORDIA",

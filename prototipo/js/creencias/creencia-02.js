@@ -1,6 +1,6 @@
 // Creencia 2: La Trinidad
 // Generado con herramientas/generar_creencias.py desde contenido/creencias.json. No editar a mano.
-registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",tiers:[
+registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",pi:"puerta",pt:"Un solo Dios en tres personas, Padre, Hijo y Espíritu Santo, abre la entrada a la ciudad.",pr:"Mateo 28:19",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Un Dios que se da a conocer",
   e:"EL DIOS NO CONOCIDO",

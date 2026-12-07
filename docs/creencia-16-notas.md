@@ -23,13 +23,13 @@ Fuente: capítulo 16 («La Cena del Señor», pp. 225-235) del libro de las 28 c
 
 No se repiten pasajes de otras creencias: Mt 20:25-28 (creencias 9 y 11), Jn 13:34-35 (creencia 11), Mt 25:40 (creencia 14), Fil 2:5-11 (creencia 4) y Lc 24:39-43 (creencia 9) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Más Grande** (Lc 22:24): figura con corona sobre un pedestal. Representa la disputa de los discípulos. Jefe abstracto.
 - **La Levadura** (1 Co 5:6-8): masa inflada con ojos. Un reto de su nivel cita el pasaje.
 - **Judas Iscariote** (Jn 13:21-30): de la lista de antagonistas del autor. El ordenar del nivel 3 cuenta su historia. No se transforma.
 - **El Rito sin Corazón**: máscara de piedra hueca. Jefe abstracto.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliada: María de Betania.** Ungió los pies de Jesús con perfume de nardo antes de la Pascua (Jn 12:3). Habilidad: +15 de Luz («la casa se llenó del olor del perfume»).
 - **Pieza de Sion: La Mesa de las Bodas** (Ap 19:9): la cena de las bodas del Cordero que anuncia cada Santa Cena.
 

@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 16 escritas con base en los capítulos 1 a 16 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 17 escritas con base en los capítulos 1 a 17 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -6224,6 +6224,392 @@
       "...SSSSSSSSSSSS...",
       "....SSSSSSSSSS....",
       ".....ssssssss....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "nombre": "Los dones y ministerios espirituales",
+   "nombreCorto": "LOS DONES",
+   "aliadoQueDesbloquea": "Dorcas",
+   "piezaDeSion": "El Taller de los Dones",
+   "fuente": "Escrita a partir del capítulo 17 del libro de las 28 creencias (Los dones y ministerios espirituales). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dones para todos",
+     "jefe": "EL SIERVO NEGLIGENTE",
+     "jefeFicha": {
+      "aspecto": "Un siervo con una pala, junto al hoyo donde enterró el talento que le dio su señor.",
+      "mentira": "«Yo no tengo ningún don. Mejor lo escondo y no arriesgo nada.»",
+      "comoVencerlo": "Usar lo que Dios te dio, aunque parezca poco: «Bien, buen siervo y fiel; sobre poco has sido fiel» (Mt 25:21)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de los talentos:",
+       "referencia": "Mateo 25:14-19",
+       "explicacion": "Cada uno recibe algo de Dios y es responsable de usarlo.",
+       "pergamino": "Un hombre, yéndose lejos, entregó sus bienes a sus siervos: a uno dio cinco talentos, a otro dos, y a otro uno. El que había recibido cinco ganó otros cinco. Pero el que había recibido uno cavó en la tierra y escondió el dinero. Después volvió su señor.",
+       "secuenciaCorrecta": [
+        "El señor reparte cinco, dos y un talento",
+        "El de cinco negocia y gana otros cinco",
+        "El de un talento cava y lo esconde",
+        "El señor vuelve y les pide cuentas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Efesios 4:7-8).\n¿Qué hizo Cristo al subir a lo alto?",
+       "referencia": "Efesios 4:7-8",
+       "explicacion": "Cada creyente recibe gracia y dones de parte de Cristo.",
+       "pergamino": "Pero a cada uno de nosotros fue dada la gracia conforme a la medida del don de Cristo. Por lo cual dice: Subiendo a lo alto, llevó cautiva la cautividad, y dio dones a los hombres.",
+       "respuestaCorrecta": "Dio dones a los hombres",
+       "distractores": [
+        "Cerró las puertas del cielo",
+        "Se llevó todos los dones con él",
+        "Dio dones solo a los apóstoles"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:22).\n¿Cómo son los miembros del cuerpo que parecen más débiles?",
+       "referencia": "1 Corintios 12:22",
+       "explicacion": "Ningún don es pequeño: cada miembro es necesario para el cuerpo.",
+       "pergamino": "Antes bien los miembros del cuerpo que parecen más débiles, son los más necesarios; y aquellos del cuerpo que nos parecen menos dignos, a éstos vestimos más dignamente.",
+       "respuestaCorrecta": "Los más necesarios",
+       "distractores": [
+        "Los que sobran",
+        "Los menos importantes",
+        "Los que deben esconderse"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 35:30-31, 35).\n¿Con qué llenó Dios a Bezalel para hacer las obras del tabernáculo?",
+       "referencia": "Éxodo 35:30-35",
+       "explicacion": "Los dones también incluyen trabajar con las manos para la obra de Dios.",
+       "pergamino": "Mirad, el Señor ha nombrado a Bezalel, y lo ha llenado del Espíritu de Dios, en sabiduría, en inteligencia, en ciencia y en todo arte. Y los ha llenado de sabiduría de corazón, para que hagan toda obra de arte.",
+       "respuestaCorrecta": "Con el Espíritu de Dios, en sabiduría",
+       "distractores": [
+        "Con mucho oro traído de Egipto",
+        "Con la fuerza de cien hombres trabajando juntos",
+        "Con libros de los sabios de Egipto"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 9:36-39).\n¿Qué le mostraban las viudas a Pedro cuando murió Dorcas?",
+       "referencia": "Hechos 9:36-39",
+       "explicacion": "Coser para los pobres también es un don: Dorcas servía con sus manos.",
+       "pergamino": "Había en Jope una discípula llamada Tabita, que traducido quiere decir, Dorcas. Esta abundaba en buenas obras y en limosnas. Cuando murió, todas las viudas rodearon a Pedro, llorando y mostrando las túnicas y los vestidos que Dorcas hacía.",
+       "respuestaCorrecta": "Las túnicas y los vestidos que ella hacía",
+       "distractores": [
+        "Las monedas que ella había ahorrado",
+        "Las cartas que ella les había escrito a cada una de ellas",
+        "Los panes que ella había horneado"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....bbbbb........",
+      "....bbbbbbb.......",
+      "....bFFFFFb.......",
+      "....FRFFRFF.......",
+      "....FFFFFFF....S..",
+      ".....FKKKF.....S..",
+      "...LLLLLLLLL...S..",
+      "..LLLLLLLLLLLF.S..",
+      "..FLLLLLLLLL..SSS.",
+      "....LLLLLLL...SSS.",
+      "....bb...bb.......",
+      "..BBBBBBBBBGBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Muchos dones, un cuerpo",
+     "jefe": "EL OJO ORGULLOSO",
+     "jefeFicha": {
+      "aspecto": "Un ojo gigante con corona que mira a los demás miembros por encima.",
+      "mentira": "«Yo no necesito a nadie. Los demás dones valen menos que el mío.»",
+      "comoVencerlo": "Dios ordenó el cuerpo para que se cuiden unos a otros: «si un miembro padece, todos se duelen con él» (1 Co 12:26)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:25-26).\n¿Qué pasa cuando un miembro del cuerpo sufre?",
+       "referencia": "1 Corintios 12:25-26",
+       "explicacion": "En la iglesia nos cuidamos unos a otros: el dolor de uno es de todos.",
+       "pergamino": "Para que no haya desavenencia en el cuerpo, sino que los miembros todos se preocupen los unos por los otros. De manera que si un miembro padece, todos los miembros se duelen con él, y si un miembro recibe honra, todos con él se gozan.",
+       "respuestaCorrecta": "Todos los miembros se duelen con él",
+       "distractores": [
+        "Los demás miembros siguen como si nada",
+        "Los miembros fuertes lo dejan atrás",
+        "Solo los miembros cercanos lo notan"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 12:6-8).\n¿Cómo debe hacer misericordia el que tiene ese don?",
+       "referencia": "Romanos 12:6-8",
+       "explicacion": "Cada don se usa con el espíritu correcto: el que ayuda, ayuda con alegría.",
+       "pergamino": "Teniendo diferentes dones, según la gracia que nos es dada, si el de profecía, úsese conforme a la medida de la fe; el que enseña, en la enseñanza; el que exhorta, en la exhortación; el que reparte, con liberalidad; el que hace misericordia, con alegría.",
+       "respuestaCorrecta": "Con alegría",
+       "distractores": [
+        "Con prisa",
+        "Solo con su familia",
+        "Con cuidado de no gastar"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que aprendió Moisés de Jetro:",
+       "referencia": "Éxodo 18:13-26",
+       "explicacion": "Nadie puede hacer toda la obra solo: Dios reparte el trabajo entre muchos.",
+       "pergamino": "Moisés se sentó a juzgar al pueblo desde la mañana hasta la tarde. Su suegro le dijo: No está bien lo que haces; el trabajo es demasiado pesado para ti. Escogió Moisés varones de virtud y los puso por jefes; y ellos juzgaban todo asunto pequeño.",
+       "secuenciaCorrecta": [
+        "Moisés juzga al pueblo de la mañana a la tarde",
+        "Jetro le dice: «No está bien lo que haces»",
+        "Moisés escoge hombres capaces como jefes",
+        "Ellos juzgan los asuntos pequeños"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:28).\n¿Qué dones nombra Pablo justo después de «los que sanan»?",
+       "referencia": "1 Corintios 12:28",
+       "explicacion": "Ayudar y administrar también son dones del Espíritu, igual que los más visibles.",
+       "pergamino": "Y a unos puso Dios en la iglesia, primeramente apóstoles, luego profetas, lo tercero maestros, luego los que hacen milagros, después los que sanan, los que ayudan, los que administran, los que tienen don de lenguas.",
+       "respuestaCorrecta": "Los que ayudan y los que administran",
+       "distractores": [
+        "Los que cantan y los que tocan música",
+        "Los que ayunan y los que oran de noche",
+        "Los que construyen y los que siembran"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Pedro 4:11).\n¿Para qué se deben usar los dones, según Pedro?",
+       "referencia": "1 Pedro 4:11",
+       "explicacion": "Los dones no son para lucirse: son para que se vea a Dios.",
+       "pergamino": "Si alguno habla, hable conforme a las palabras de Dios; si alguno ministra, ministre conforme al poder que Dios da, para que en todo sea Dios glorificado por Jesucristo, a quien pertenecen la gloria y el imperio.",
+       "respuestaCorrecta": "Para que en todo Dios sea glorificado",
+       "distractores": [
+        "Para que la gente admire al que los tiene",
+        "Para ganar un buen puesto en la iglesia",
+        "Para mostrar quién es más espiritual"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "....WWWWWWWWWW....",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWrrrrrrWWWWW.",
+      "WWWWWrrKKKKrrWWWWW",
+      "WWWWrrKKKKKKrrWWWW",
+      "WWWWrrKKKKKKrrWWWW",
+      "WWWWWrrKKKKrrWWWWW",
+      ".WWWWWrrrrrrWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "....WWWWWWWWWW....",
+      "....A..A..A..A....",
+      "...A..A..A..A....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El camino más excelente",
+     "jefe": "LOS HIJOS DE ESCEVA",
+     "jefeFicha": {
+      "aspecto": "Siete hermanos que repiten el nombre de Jesús como una fórmula mágica, sin conocerlo.",
+      "mentira": "«Copia las palabras y tendrás el poder. No hace falta conocer a Jesús.»",
+      "comoVencerlo": "El poder no se imita: viene del Espíritu a quien conoce a Jesús y ama como él (Hch 19:15; 1 Co 13:2)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con los hijos de Esceva:",
+       "referencia": "Hechos 19:13-16",
+       "explicacion": "Los dones del Espíritu no se copian: son para los que conocen a Jesús.",
+       "pergamino": "Algunos exorcistas intentaron invocar el nombre del Señor Jesús. Eran siete hijos de un tal Esceva. Pero el espíritu malo respondió: A Jesús conozco, y sé quién es Pablo; pero vosotros, ¿quiénes sois? Y el hombre saltó sobre ellos, y huyeron heridos.",
+       "secuenciaCorrecta": [
+        "Unos exorcistas usan el nombre de Jesús",
+        "Los siete hijos de Esceva lo intentan",
+        "El espíritu malo: «¿Vosotros quiénes sois?»",
+        "El hombre los vence y huyen heridos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 13:1-2).\n¿Qué es el que habla lenguas sin amor, según Pablo?",
+       "referencia": "1 Corintios 13:1-2",
+       "explicacion": "Sin amor, el don más impresionante no vale nada.",
+       "pergamino": "Si yo hablase lenguas humanas y angélicas, y no tengo amor, vengo a ser como metal que resuena, o címbalo que retiñe. Y si tuviese profecía, y entendiese todos los misterios, y no tengo amor, nada soy.",
+       "respuestaCorrecta": "Como metal que resuena o címbalo que retiñe",
+       "distractores": [
+        "Un profeta grande, aunque no ame a nadie",
+        "Alguien que todavía puede ayudar a otros",
+        "Una voz que el cielo escucha siempre con mucho agrado"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 13:13).\n¿Cuál es el mayor de los tres que permanecen?",
+       "referencia": "1 Corintios 13:13",
+       "explicacion": "Los dones pasarán cuando Cristo vuelva; el amor permanece para siempre.",
+       "pergamino": "Y ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.",
+       "respuestaCorrecta": "El amor",
+       "distractores": [
+        "La fe",
+        "La esperanza",
+        "La profecía"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:31; 13:4).\n¿Qué muestra Pablo después de hablar de los dones?",
+       "referencia": "1 Corintios 12:31; 13:4",
+       "explicacion": "El camino más excelente es el amor: sin él, los dones dividen.",
+       "pergamino": "Procurad, pues, los dones mejores. Mas yo os muestro un camino aun más excelente. El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece.",
+       "respuestaCorrecta": "Un camino aun más excelente",
+       "distractores": [
+        "Una lista de dones prohibidos",
+        "Un camino para tener todos los dones",
+        "Una forma de medir quién es mejor"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Pedro 4:7-8).\n¿Qué pide Pedro «ante todo», porque el fin se acerca?",
+       "referencia": "1 Pedro 4:7-8",
+       "explicacion": "Antes de hablar de los dones, Pedro pone primero el amor.",
+       "pergamino": "Mas el fin de todas las cosas se acerca; sed, pues, sobrios, y velad en oración. Y ante todo, tened entre vosotros ferviente amor; porque el amor cubrirá multitud de pecados.",
+       "respuestaCorrecta": "Tener entre vosotros ferviente amor",
+       "distractores": [
+        "Tener muchos dones para mostrar",
+        "Dejar de trabajar y esperar el fin",
+        "Separarse de los que piensan distinto"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..bb....bb....bb..",
+      ".bFFb..bFFb..bFFb.",
+      ".FRRF..FRRF..FRRF.",
+      ".FFFF..FFFF..FFFF.",
+      "..KK....KK....KK..",
+      ".VVVV..VVVV..VVVV.",
+      "FVVVVFFVVVVFFVVVVF",
+      ".VVVV..VVVV..VVVV.",
+      ".VrVV..VVrV..VrVV.",
+      ".VVVV..VVVV..VVVV.",
+      ".b..b..b..b..b..b.",
+      ".b..b..b..b..b..b.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Descubre tu don",
+     "jefe": "EL MIEDO",
+     "jefeFicha": {
+      "aspecto": "Una figura encogida detrás de un escudo, con ojos asustados que espían.",
+      "mentira": "«No sirves para nada. Deja que lo hagan otros.»",
+      "comoVencerlo": "Dios no pide que seas grande sino disponible: él «produce en vosotros así el querer como el hacer» (Fil 2:13)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «No sé cuál es mi don».\n¿Qué aconseja Santiago al que le falta sabiduría?",
+       "referencia": "Santiago 1:5",
+       "explicacion": "Orar, estudiar y escuchar a la iglesia ayuda a descubrir el propio don.",
+       "pergamino": "Y si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche, y le será dada.",
+       "respuestaCorrecta": "Pedirla a Dios, que da a todos sin reproche",
+       "distractores": [
+        "Esperar a que algún hermano se lo diga algún día",
+        "Probar todos los dones hasta acertar",
+        "Aceptar que algunos no tienen ningún don"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «No puedo servir a Dios: soy muy joven».\n¿Qué le respondió Dios a Jeremías?",
+       "referencia": "Jeremías 1:6-8",
+       "explicacion": "Dios usa a los jóvenes y promete estar con ellos.",
+       "pergamino": "Y yo dije: ¡Ah! ¡ah, Señor Dios! He aquí, no sé hablar, porque soy niño. Y me dijo el Señor: No digas: Soy un niño; porque a todo lo que te envíe irás tú. No temas delante de ellos, porque contigo estoy.",
+       "respuestaCorrecta": "«No digas: soy un niño; irás a donde te envíe»",
+       "distractores": [
+        "«Espera a ser mayor y entonces te llamaré»",
+        "«Busca a alguien mayor y con experiencia que hable por ti»",
+        "«Primero estudia muchos años en el templo»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Mi don se apagó; ya no sirvo».\n¿Qué le pidió Pablo a Timoteo?",
+       "referencia": "2 Timoteo 1:6-7",
+       "explicacion": "Un don se fortalece cuando se usa; Dios da espíritu de poder, no de cobardía.",
+       "pergamino": "Por lo cual te aconsejo que avives el fuego del don de Dios que está en ti. Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.",
+       "respuestaCorrecta": "Que avivara el fuego del don de Dios",
+       "distractores": [
+        "Que buscara otro don más fácil de usar",
+        "Que dejara el ministerio a los mayores",
+        "Que esperara a que Dios le diera otro"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó cuando Dios llamó a Moisés:",
+       "referencia": "Éxodo 3:10-11; 4:10-12",
+       "explicacion": "Dios no se desanima con nuestras excusas: él capacita a quien llama.",
+       "pergamino": "Ven, te enviaré a Faraón. Moisés respondió: ¿Quién soy yo para que vaya? Dijo Moisés: Nunca he sido hombre de fácil palabra; soy tardo en el habla. Y el Señor le respondió: Ahora, pues, ve, y yo estaré con tu boca.",
+       "secuenciaCorrecta": [
+        "Dios lo llama desde la zarza",
+        "Moisés dice: «¿Quién soy yo?»",
+        "Moisés: «Soy tardo en el habla»",
+        "Dios: «Yo estaré con tu boca»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si no uso mi talento, no pasa nada».\n¿Qué le pasó al siervo que lo escondió?",
+       "referencia": "Mateo 25:24-29",
+       "explicacion": "Un don que no se usa se pierde: Dios nos los da para servir.",
+       "pergamino": "Llegando también el que había recibido un talento, dijo: Tuve miedo, y fui y escondí tu talento en la tierra. Su señor le dijo: Siervo malo y negligente. Quitadle, pues, el talento, y dadlo al que tiene diez talentos.",
+       "respuestaCorrecta": "Le quitaron el talento y se lo dieron a otro",
+       "distractores": [
+        "Su señor lo felicitó por cuidarlo tan bien",
+        "Recibió otro talento para intentarlo de nuevo",
+        "No le pasó nada, porque no lo había perdido"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "........aaaa......",
+      ".......aAAAAa.....",
+      "......aAYAYAAa....",
+      "....SSSSSSAAAa....",
+      "...SsssssSAAAAa...",
+      "...SsSSSsSAAAAa...",
+      "...SsSKSsSAAAAAa..",
+      "...SsSSSsSAAAAAa..",
+      "...SsssssSAAAAAa..",
+      "....SsssSAAAAAAa..",
+      ".....SSSaAAAAAa...",
+      "........aa..aa....",
+      ".................."
      ]
     }
    ]

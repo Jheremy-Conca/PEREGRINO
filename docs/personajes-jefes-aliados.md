@@ -89,6 +89,6 @@ Jefes en orden de nivel: Básico · Intermedio · Profundo · Maestro.
 ## 3. Jefes según su tipo
 
 - **Personas de la Biblia (22):** el rey Saúl, Simón el Mago, Saulo de Tarso, Nabucodonosor, Sanbalat, Goliat, el Faraón, Diótrefes, Anás y Caifás, Coré, Jezabel, Absalón, Naamán, Judas Iscariote, los hijos de Esceva, Hananías, Giezi, Belsasar, Acán, Dalila, los hijos de Elí y la pitonisa de Endor.
-- **Seres espirituales y dioses falsos (9):** Lucifer, Legión, Dagón, Bel y Nebo, Moloc, Baal, Quemos, Azazel, Gog y Magog.
+- **Seres espirituales y dioses falsos (10):** Lucifer, Legión, los ángeles caídos, Dagón, Bel y Nebo, Moloc, Baal, Quemos, Azazel, Gog y Magog.
 - **Figuras de parábolas y profecías (14):** el rico insensato, el siervo negligente, el fariseo, el burlador, el perezoso, la mujer extraña, el lobo rapaz, el falso profeta, Babilonia la grande, el gran dragón, la serpiente antigua, el cuerno pequeño, el cuerno que creció y la bestia.
-- **Ideas y mentiras (67):** el resto (por ejemplo El Libro Sellado, La Gran Duda, El Rapto Secreto, El Alma Inmortal, El Tormento sin Fin, El Pecado).
+- **Ideas y mentiras (66):** el resto (por ejemplo El Libro Sellado, La Gran Duda, El Rapto Secreto, El Alma Inmortal, El Tormento sin Fin, El Pecado).

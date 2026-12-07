@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 3 rehechas con base en los capítulos 1 a 3 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 4 escritas con base en los capítulos 1 a 4 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -898,6 +898,307 @@
         "El Padre aparta al Hijo para reinar él solo en todo el universo",
         "El Hijo reina para siempre sin el Padre, que se retira",
         "Dios se aleja y deja el universo en manos de los ángeles"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "nombre": "Dios el Hijo",
+   "aliadoQueDesbloquea": "Juan el Bautista",
+   "piezaDeSion": "Trono del Cordero",
+   "fuente": "Escrita a partir del capítulo 4 del libro de las 28 creencias (Dios el Hijo). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Prometido y cumplido",
+     "jefe": "EL FALSO MESÍAS",
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 3:15).\n¿Qué haría la descendencia de la mujer a la serpiente, y qué sufriría?",
+       "referencia": "Génesis 3:15",
+       "explicacion": "Primera promesa del Salvador: vencería a Satanás, pero no sin sufrir.",
+       "pergamino": "Dios dijo a la serpiente: Pondré enemistad entre ti y la mujer, y entre tu descendencia y la descendencia de ella; Él te aplastará la cabeza, y tú le herirás el talón.",
+       "respuestaCorrecta": "Le aplastaría la cabeza; sería herido en el talón",
+       "distractores": [
+        "Le aplastaría la cabeza; saldría sin ninguna herida",
+        "La expulsaría del Edén; sería herido en la mano",
+        "Le heriría el talón; sería aplastado en la cabeza"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Miqueas 5:2).\n¿Dónde nacería el gobernante y desde cuándo son sus orígenes?",
+       "referencia": "Miqueas 5:2",
+       "explicacion": "El Mesías nacería en un lugar anunciado, pero ya existía desde siempre.",
+       "pergamino": "Pero tú, Belén Efrata, pequeña entre las familias de Judá, de ti saldrá el que será Señor en Israel; sus orígenes son desde el principio, desde los días de la eternidad.",
+       "respuestaCorrecta": "En Belén; desde los días de la eternidad",
+       "distractores": [
+        "En Nazaret; desde los días del rey David",
+        "En Belén; desde los días de Abraham",
+        "En Jerusalén; desde los días de la eternidad"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 53:5-7).\n¿Cómo reaccionó el siervo cuando lo maltrataron?",
+       "referencia": "Isaías 53:5-7",
+       "explicacion": "Siete siglos antes, Isaías describió el sufrimiento silencioso y sustituto de Jesús.",
+       "pergamino": "Fue herido por nuestras rebeliones, molido por nuestros pecados; el castigo que nos trae paz cayó sobre Él, y por sus llagas fuimos sanados. Fue oprimido y afligido, pero no abrió su boca; como oveja ante sus trasquiladores, enmudeció.",
+       "respuestaCorrecta": "Calló, como oveja ante sus trasquiladores",
+       "distractores": [
+        "Se defendió con palabras llenas de poder y autoridad",
+        "Llamó a los ángeles para que lo libraran",
+        "Maldijo a los que lo golpeaban y herían"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que anunciaron los profetas sobre su muerte, en el orden en que ocurrió:",
+       "referencia": "Sal 41:9; Is 50:6; Sal 22:18; Zac 12:10",
+       "explicacion": "Solo Jesús cumplió estos detalles anunciados siglos antes (Jn 13:18; 19:1, 23-24, 34).",
+       "pergamino": "Los profetas anunciaron que un amigo de confianza lo traicionaría (Sal 41:9); que lo escupirían y azotarían (Is 50:6); que echarían suertes sobre su ropa (Sal 22:18); y que mirarían al que traspasaron (Zac 12:10).",
+       "secuenciaCorrecta": [
+        "Un amigo lo traiciona (Sal 41:9)",
+        "Lo escupen y azotan (Is 50:6)",
+        "Echan suertes sobre su ropa (Sal 22:18)",
+        "Le traspasan el costado (Zac 12:10)"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Creencia 4).\nSegún la creencia, ¿qué hace hoy Cristo después de ascender?",
+       "referencia": "Creencia 4",
+       "explicacion": "Su obra continúa: intercede ahora por nosotros y volverá en gloria.",
+       "pergamino": "El Hijo eterno se hizo hombre en Jesucristo; por Él todo fue creado. Nació de la virgen María, vivió sin pecar, murió en nuestro lugar y resucitó. Ascendió para ministrar a nuestro favor en el santuario celestial, y volverá en gloria.",
+       "respuestaCorrecta": "Ministra por nosotros en el santuario celestial",
+       "distractores": [
+        "Descansa en el cielo hasta su regreso",
+        "Reina solo sobre los ángeles del cielo",
+        "Espera que la iglesia termine la obra de salvación"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Verdaderamente Dios",
+     "jefe": "EL SIMPLE MAESTRO",
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 1:1-3).\n¿Qué parte de la creación se hizo sin el Verbo?",
+       "referencia": "Juan 1:1-3",
+       "explicacion": "Si todo fue hecho por Él, Él no es parte de lo creado: es el Creador.",
+       "pergamino": "En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios. Él estaba en el principio con Dios. Todas las cosas fueron hechas por medio de Él, y sin Él nada de lo que ha sido hecho fue hecho.",
+       "respuestaCorrecta": "Ninguna: sin Él nada de lo hecho fue hecho",
+       "distractores": [
+        "Los ángeles, que fueron creados antes que Él",
+        "El primer día, cuando solo estaba el Padre",
+        "El ser humano, que hizo solo el Padre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 8:57-59).\n¿Por qué tomaron piedras para arrojárselas a Jesús?",
+       "referencia": "Juan 8:57-59",
+       "explicacion": "Usó el nombre «Yo soy» de Éxodo 3:14: se identificó con el Dios eterno.",
+       "pergamino": "Le dijeron: Aún no tienes cincuenta años, ¿y has visto a Abraham? Jesús les dijo: De cierto les digo: antes que Abraham existiera, yo soy. Entonces tomaron piedras para arrojárselas.",
+       "respuestaCorrecta": "Porque dijo: «Antes que Abraham fuese, yo soy»",
+       "distractores": [
+        "Porque sanó a un enfermo en sábado frente a todos",
+        "Porque dijo que destruiría el templo",
+        "Porque llamó hipócritas a los fariseos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 2:5-7).\n¿Qué pensaron los escribas cuando Jesús perdonó al paralítico?",
+       "referencia": "Marcos 2:5-7",
+       "explicacion": "Tenían razón en que solo Dios perdona pecados; Jesús lo hizo porque es Dios.",
+       "pergamino": "Al ver la fe de ellos, Jesús dijo al paralítico: Hijo, tus pecados te son perdonados. Algunos escribas pensaban: ¿Por qué habla así? Blasfema. ¿Quién puede perdonar pecados sino solo Dios?",
+       "respuestaCorrecta": "Que blasfemaba, porque solo Dios perdona pecados",
+       "distractores": [
+        "Que era un buen rabino con mucha autoridad",
+        "Que debía ofrecer antes un sacrificio en el templo",
+        "Que solo un sacerdote podía declararlo limpio"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Juan 20:24-28: ordena el encuentro de Tomás con Jesús resucitado:",
+       "referencia": "Juan 20:24-28",
+       "explicacion": "Jesús aceptó que lo llamaran Dios: no corrigió a Tomás.",
+       "pergamino": "Tomás no estaba con ellos cuando vino Jesús, y dijo: Si no veo en sus manos la señal de los clavos, no creeré. Ocho días después Jesús le dijo: Pon aquí tu dedo y mira mis manos; no seas incrédulo, sino creyente. Tomás respondió: ¡Señor mío y Dios mío!",
+       "secuenciaCorrecta": [
+        "Tomás no estaba con los discípulos",
+        "Dice que no creerá sin ver las heridas",
+        "Jesús le muestra sus manos",
+        "Tomás exclama: ¡Señor mío y Dios mío!"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Colosenses 1:16-17).\n¿Qué hace Cristo hoy con todo lo creado?",
+       "referencia": "Colosenses 1:16-17",
+       "explicacion": "Creador y Sustentador: obras que solo Dios hace.",
+       "pergamino": "En Él fueron creadas todas las cosas, en los cielos y en la tierra, visibles e invisibles; todo fue creado por medio de Él y para Él. Él es antes de todas las cosas, y todas las cosas subsisten en Él.",
+       "respuestaCorrecta": "Lo sostiene: todo subsiste en Él",
+       "distractores": [
+        "Lo deja funcionar por sí solo",
+        "Lo entrega al cuidado de los ángeles",
+        "Lo juzga para destruirlo pronto"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Verdaderamente hombre",
+     "jefe": "EL FANTASMA",
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 4:2-3).\n¿Qué confiesa el espíritu que es de Dios?",
+       "referencia": "1 Juan 4:2-3",
+       "explicacion": "Negar que Jesús fue humano de verdad es un error grave, no un detalle.",
+       "pergamino": "En esto conocen el Espíritu de Dios: todo espíritu que confiesa que Jesucristo ha venido en carne es de Dios; y todo espíritu que no confiesa a Jesús no es de Dios.",
+       "respuestaCorrecta": "Que Jesucristo ha venido en carne",
+       "distractores": [
+        "Que Jesús fue solo un espíritu de luz",
+        "Que Jesucristo vendrá algún día en carne",
+        "Que Jesús era un ángel con apariencia humana"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 2:51-52).\n¿En qué crecía Jesús de niño?",
+       "referencia": "Lucas 2:51-52",
+       "explicacion": "Jesús se desarrolló como cualquier niño: creció de verdad.",
+       "pergamino": "Descendió con ellos a Nazaret y les estaba sujeto. Y Jesús crecía en sabiduría, en estatura y en gracia para con Dios y los hombres.",
+       "respuestaCorrecta": "En sabiduría, en estatura y en gracia",
+       "distractores": [
+        "Solo en estatura: ya lo sabía todo",
+        "En poder, en fama y en riquezas",
+        "En sabiduría y en gracia, pero no en estatura"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 4:15).\n¿Cómo fue tentado Jesús y con qué resultado?",
+       "referencia": "Hebreos 4:15",
+       "explicacion": "Su tentación fue real; por eso puede compadecerse de nosotros.",
+       "pergamino": "No tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado.",
+       "respuestaCorrecta": "En todo como nosotros, pero sin pecado",
+       "distractores": [
+        "Solo una vez, en el desierto, y sin pecado",
+        "En todo como nosotros, y cayó una sola vez",
+        "En nada: como era Dios no podía ser tentado"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Filipenses 2:6-8: ordena el camino de humillación del Hijo:",
+       "referencia": "Filipenses 2:5-11",
+       "explicacion": "El movimiento es de Dios hacia el hombre: el Hijo eterno tomó nuestra humanidad.",
+       "pergamino": "Siendo en forma de Dios, no consideró el ser igual a Dios como algo a qué aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y se humilló, haciéndose obediente hasta la muerte, y muerte de cruz.",
+       "secuenciaCorrecta": [
+        "Era en forma de Dios",
+        "Se despojó a sí mismo",
+        "Tomó forma de siervo y se hizo hombre",
+        "Obedeció hasta la muerte de cruz"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 2:14-18).\n¿Por qué tuvo que hacerse semejante a sus hermanos?",
+       "referencia": "Hebreos 2:9-18",
+       "explicacion": "Solo como hombre podía morir; y por haber sido tentado puede socorrer a los tentados.",
+       "pergamino": "Como los hijos son de carne y sangre, Él también lo fue, para destruir por su muerte al que tenía el poder de la muerte. Debía ser en todo semejante a sus hermanos, para ser un sumo sacerdote misericordioso; y como sufrió siendo tentado, puede ayudar a los tentados.",
+       "respuestaCorrecta": "Para morir por nosotros y ser sacerdote compasivo",
+       "distractores": [
+        "Para dejar de ser Dios durante su vida en la tierra",
+        "Para que los ángeles pudieran adorarlo",
+        "Para conocer el pecado desde adentro y juzgarlo"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Su obra: ayer, hoy y mañana",
+     "jefe": "LA SERPIENTE ANTIGUA",
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Jesús fue solo un buen ejemplo.»\nLee Juan 3:14-15. Como la serpiente de bronce, ¿qué debía pasar con el Hijo?",
+       "referencia": "Juan 3:14-15; Números 21:9",
+       "explicacion": "No basta admirarlo: hay que mirarlo con fe, como el israelita mordido miraba la serpiente.",
+       "pergamino": "Como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado, para que todo el que cree en Él tenga vida eterna (Jn 3:14-15). El que era mordido miraba la serpiente de bronce y vivía (Nm 21:9).",
+       "respuestaCorrecta": "Ser levantado, para que quien cree tenga vida",
+       "distractores": [
+        "Ser escondido, para que nadie lo matara antes de tiempo",
+        "Ser imitado, para que todos vivan mejor",
+        "Ser destruido, como la serpiente del desierto"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Daniel 9:25: arma el cálculo de la profecía que anunció al Mesías:",
+       "referencia": "Daniel 9:24-27; Ezequiel 4:6",
+       "explicacion": "La profecía anunció cuándo aparecería el Mesías; Jesús dijo: «El tiempo se ha cumplido» (Mc 1:15).",
+       "pergamino": "Desde la orden de restaurar Jerusalén hasta el Mesías Príncipe habrá siete semanas y sesenta y dos semanas (Dn 9:25). Un día por cada año (Ez 4:6). La orden del rey Artajerjes entró en vigor en el 457 a.C. (Esd 7).",
+       "secuenciaCorrecta": [
+        "Un día profético equivale a un año",
+        "69 semanas son 483 años",
+        "Desde el 457 a.C. se llega al 27 d.C.",
+        "Ese año Jesús es bautizado y ungido"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 8:1-2).\n¿Dónde ministra hoy nuestro sumo sacerdote?",
+       "referencia": "Hebreos 8:1-2",
+       "explicacion": "Su obra no terminó en la cruz: intercede ahora por nosotros (Heb 7:25).",
+       "pergamino": "Tenemos tal sumo sacerdote, el cual se sentó a la derecha del trono de la Majestad en los cielos, ministro del santuario y del verdadero tabernáculo que levantó el Señor, y no el hombre.",
+       "respuestaCorrecta": "En el santuario celestial, que levantó el Señor",
+       "distractores": [
+        "En el templo de Jerusalén, que fue reconstruido",
+        "En cada iglesia donde se reúnen a adorarlo",
+        "En el santuario celestial, que levantaron hombres"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:1-3).\n¿Qué hará Jesús después de preparar lugar?",
+       "referencia": "Juan 14:1-3",
+       "explicacion": "El reino de la gracia de hoy culmina en el reino de gloria cuando Él vuelva.",
+       "pergamino": "No se turbe su corazón; crean en Dios, crean también en mí. En la casa de mi Padre hay muchas moradas; voy a preparar lugar para ustedes. Y si me voy, vendré otra vez y los tomaré conmigo, para que donde yo estoy, ustedes también estén.",
+       "respuestaCorrecta": "Vendrá otra vez y nos llevará consigo",
+       "distractores": [
+        "Enviará ángeles a buscarnos uno por uno",
+        "Nos esperará allá hasta que muramos",
+        "Vendrá otra vez, pero para reinar sin nosotros"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Objeción final: «Si Jesús era Dios, no murió de verdad; y si murió, no era Dios.»\n¿Qué responde mejor el pergamino?",
+       "referencia": "Colosenses 2:9; 1 Corintios 15:3-4",
+       "explicacion": "El Hijo eterno no dejó de ser Dios: tomó nuestra humanidad, y en ella murió por nosotros.",
+       "pergamino": "En Él habita corporalmente toda la plenitud de la Deidad (Col 2:9). Cristo murió por nuestros pecados, conforme a las Escrituras; fue sepultado y resucitó al tercer día (1 Co 15:3-4).",
+       "respuestaCorrecta": "Una persona, dos naturalezas: murió como hombre",
+       "distractores": [
+        "Dejó de ser Dios por completo mientras vivió en la tierra",
+        "Solo pareció morir en la cruz; en realidad nunca murió",
+        "Fue un hombre común que llegó a ser Dios al resucitar"
        ]
       }
      ]

@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 7 escritas con base en los capítulos 1 a 7 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 8 escritas con base en los capítulos 1 a 8 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -2242,6 +2242,327 @@
         "Del progreso de la ciencia y de la educación",
         "Del esfuerzo de cada uno por cambiar",
         "De olvidar el pasado y empezar de nuevo"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "El gran conflicto",
+   "aliadoQueDesbloquea": "Elías",
+   "piezaDeSion": "Torre de la Armería",
+   "fuente": "Escrita a partir del capítulo 8 del libro de las 28 creencias (El gran conflicto). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Comenzó en el cielo",
+     "jefe": "LUCIFER",
+     "jefeFicha": {
+      "aspecto": "Un ángel caído, con alas rotas y la corona torcida.",
+      "mentira": "«Seré semejante al Altísimo.» Quiso el trono de Dios, pero no su amor.",
+      "comoVencerlo": "Fue vencido en el cielo y arrojado a la tierra; Jesús lo vio caer como un rayo (Ap 12:9; Lc 10:18)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Ezequiel 28:12-15).\n¿Cómo era este querubín cuando fue creado?",
+       "referencia": "Ezequiel 28:12-15",
+       "explicacion": "Dios no creó un diablo: creó un ángel perfecto que eligió rebelarse.",
+       "pergamino": "Tú eras el sello de la perfección, lleno de sabiduría y acabado de hermosura. Tú, querubín grande, protector... Perfecto eras en todos tus caminos desde el día que fuiste creado, hasta que se halló en ti maldad.",
+       "respuestaCorrecta": "Perfecto, hasta que se halló en él maldad",
+       "distractores": [
+        "Malo desde el mismo día en que Dios lo creó",
+        "Perfecto, y nunca dejó de serlo",
+        "Débil, y por eso cayó sin querer"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Ezequiel 28:17).\n¿A causa de qué se enalteció su corazón?",
+       "referencia": "Ezequiel 28:17",
+       "explicacion": "El pecado empezó con orgullo: miró su propia gloria en vez de la de Dios.",
+       "pergamino": "Se enalteció tu corazón a causa de tu hermosura; corrompiste tu sabiduría a causa de tu esplendor.",
+       "respuestaCorrecta": "A causa de su hermosura",
+       "distractores": [
+        "A causa de un engaño de los hombres",
+        "A causa de su soledad en el cielo",
+        "A causa de una orden injusta de Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 14:12-14).\n¿Qué quería llegar a ser Lucifer?",
+       "referencia": "Isaías 14:12-14",
+       "explicacion": "Quiso la posición de Dios, pero no su carácter de amor.",
+       "pergamino": "¡Cómo caíste del cielo, oh Lucero, hijo de la mañana! Tú que decías en tu corazón: Subiré al cielo; junto a las estrellas de Dios levantaré mi trono... y seré semejante al Altísimo.",
+       "respuestaCorrecta": "Semejante al Altísimo",
+       "distractores": [
+        "Rey de la tierra en lugar de Adán",
+        "Guardián del árbol de la vida",
+        "Un ángel más cerca de los hombres"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en el cielo:",
+       "referencia": "Apocalipsis 12:7-9",
+       "explicacion": "El conflicto empezó en el cielo, pero Satanás perdió su lugar allí.",
+       "pergamino": "Después hubo una gran batalla en el cielo: Miguel y sus ángeles luchaban contra el dragón; y luchaban el dragón y sus ángeles, pero no prevalecieron. Y fue lanzado fuera el gran dragón, y sus ángeles fueron arrojados con él.",
+       "secuenciaCorrecta": [
+        "Hubo una gran batalla en el cielo",
+        "Miguel y sus ángeles luchan contra el dragón",
+        "El dragón y sus ángeles no prevalecen",
+        "Son arrojados a la tierra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Apocalipsis 12:3-4).\n¿Qué parte de las estrellas arrastró la cola del dragón?",
+       "referencia": "Apocalipsis 12:3-4",
+       "explicacion": "Las estrellas representan ángeles: un tercio se unió a la rebelión.",
+       "pergamino": "También apareció otra señal en el cielo: he aquí un gran dragón escarlata, que tenía siete cabezas y diez cuernos... y su cola arrastraba la tercera parte de las estrellas del cielo, y las arrojó sobre la tierra.",
+       "respuestaCorrecta": "La tercera parte",
+       "distractores": [
+        "La mitad de ellas",
+        "La cuarta parte",
+        "Todas las estrellas"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Llegó a la tierra",
+     "jefe": "MOLOC",
+     "jefeFicha": {
+      "aspecto": "Un ídolo de bronce con cabeza de toro y un horno encendido en el pecho.",
+      "mentira": "Dios de los amonitas, al que se le ofrecían hasta los hijos (Lv 18:21; 2 Re 23:10). Pide lo que más amas y no da nada.",
+      "comoVencerlo": "Detrás de los ídolos estaban los demonios; solo el Dios vivo merece adoración (Dt 32:17)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 6:5).\n¿Cómo eran los pensamientos humanos antes del diluvio?",
+       "referencia": "Génesis 6:5-6",
+       "explicacion": "El pecado se extendió rápido: la imagen de Dios en el ser humano quedó muy dañada.",
+       "pergamino": "Y vio el Señor que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos de su corazón era de continuo solamente el mal. Y le dolió en su corazón.",
+       "respuestaCorrecta": "De continuo solamente el mal",
+       "distractores": [
+        "Buenos, pero débiles a veces",
+        "Malos solo en algunas ciudades",
+        "Confundidos por muchas lenguas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 11:4).\n¿Para qué construyeron la torre de Babel?",
+       "referencia": "Génesis 11:4-8",
+       "explicacion": "Querían gloria propia y seguridad sin Dios; Él confundió su lengua.",
+       "pergamino": "Y dijeron: Vamos, edifiquémonos una ciudad y una torre, cuya cúspide llegue al cielo; y hagámonos un nombre, por si fuéremos esparcidos sobre la faz de toda la tierra.",
+       "respuestaCorrecta": "Para hacerse un nombre y no ser esparcidos",
+       "distractores": [
+        "Para adorar al Dios del cielo más de cerca",
+        "Para vigilar a sus enemigos desde lo alto",
+        "Para guardar el arca de Noé en la cima"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Job 1:8-11).\n¿De qué acusó Satanás a Job?",
+       "referencia": "Job 1:8-11",
+       "explicacion": "Satanás acusa a Dios y a sus siervos; la fidelidad de Job lo dejó en evidencia.",
+       "pergamino": "Dijo el Señor a Satanás: ¿No has considerado a mi siervo Job, que no hay otro como él? Satanás respondió: ¿Acaso teme Job a Dios de balde? ¿No le has cercado alrededor? Extiende tu mano, y verás si no blasfema contra ti.",
+       "respuestaCorrecta": "De servir a Dios solo por interés",
+       "distractores": [
+        "De haber robado a sus vecinos",
+        "De adorar a dioses extranjeros",
+        "De no ofrecer sacrificios por sus hijos"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en el libro de Job:",
+       "referencia": "Job 1:6-22",
+       "explicacion": "Este mundo es un escenario observado por el universo (1 Co 4:9).",
+       "pergamino": "Un día vinieron los hijos de Dios a presentarse delante del Señor, y entre ellos vino también Satanás... Job perdió sus bienes y sus hijos. Entonces se postró y adoró: El Señor dio, y el Señor quitó. En todo esto no pecó Job.",
+       "secuenciaCorrecta": [
+        "Los hijos de Dios se presentan ante el Señor",
+        "Satanás dice que Job sirve por interés",
+        "Job pierde sus bienes y sus hijos",
+        "Job adora y no culpa a Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 32:16-17).\n¿A quién ofrecían de verdad los sacrificios a dioses ajenos?",
+       "referencia": "Deuteronomio 32:16-17; 1 Corintios 10:20",
+       "explicacion": "Detrás de Moloc, Baal y los otros ídolos estaba el enemigo: la guerra es por la adoración.",
+       "pergamino": "Le despertaron a celos con dioses ajenos... Sacrificaron a los demonios, y no a Dios; a dioses que no habían conocido. (Dt 32:16-17)\nLo que los gentiles sacrifican, a los demonios lo sacrifican. (1 Co 10:20)",
+       "respuestaCorrecta": "A los demonios, no a Dios",
+       "distractores": [
+        "A Dios, aunque con otro nombre",
+        "A nadie: los ídolos no son nada",
+        "A los reyes que hacían los ídolos"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La ley y la adoración",
+     "jefe": "BAAL",
+     "jefeFicha": {
+      "aspecto": "El dios cananeo de la tormenta, con casco de cuernos y un rayo en la mano.",
+      "mentira": "«Puedes servir a Dios y a Baal a la vez.»",
+      "comoVencerlo": "En el Carmelo Baal no respondió; el Señor respondió con fuego (1 Re 18:21, 38)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 4:8-10).\n¿Qué le ofreció Satanás a Jesús si lo adoraba?",
+       "referencia": "Mateo 4:8-10",
+       "explicacion": "El centro del conflicto es la adoración; Jesús venció con «Escrito está».",
+       "pergamino": "El diablo le llevó a un monte alto y le mostró todos los reinos del mundo y la gloria de ellos, y le dijo: Todo esto te daré, si postrado me adorares. Jesús le dijo: Vete, Satanás, porque escrito está: Al Señor tu Dios adorarás, y a él solo servirás.",
+       "respuestaCorrecta": "Todos los reinos del mundo y su gloria",
+       "distractores": [
+        "Bajar de la cruz sin tener que morir",
+        "Pan para alimentar a la multitud",
+        "Una legión de ángeles para servirle siempre"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 3:4).\n¿Qué es el pecado, según Juan?",
+       "referencia": "1 Juan 3:4",
+       "explicacion": "Satanás ataca la ley de Dios; pecar es rechazar su gobierno de amor.",
+       "pergamino": "Todo aquel que comete pecado, infringe también la ley; pues el pecado es infracción de la ley.",
+       "respuestaCorrecta": "Infracción de la ley",
+       "distractores": [
+        "Un error sin importancia",
+        "Solo hacer daño a otros",
+        "Cualquier sentimiento de tristeza"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Reyes 18:21).\n¿Qué le reprochó Elías al pueblo en el Carmelo?",
+       "referencia": "1 Reyes 18:21",
+       "explicacion": "En el gran conflicto no hay terreno neutral: o el Señor, o Baal.",
+       "pergamino": "Y acercándose Elías a todo el pueblo, dijo: ¿Hasta cuándo claudicaréis vosotros entre dos pensamientos? Si el Señor es Dios, seguidle; y si Baal, id en pos de él. Y el pueblo no respondió palabra.",
+       "respuestaCorrecta": "Claudicar entre dos pensamientos",
+       "distractores": [
+        "Haber matado a los profetas de Dios",
+        "No haber traído ofrendas al templo",
+        "Haber huido del rey Acab"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en el monte Carmelo:",
+       "referencia": "1 Reyes 18:22-38",
+       "explicacion": "Baal no podía oír ni responder; el Dios vivo respondió con fuego.",
+       "pergamino": "Los profetas de Baal clamaron desde la mañana hasta el mediodía, y no hubo voz. Elías hizo que derramaran agua sobre el holocausto tres veces. Entonces cayó fuego del Señor, y consumió el holocausto, la leña, las piedras y el agua.",
+       "secuenciaCorrecta": [
+        "Elías reta a los profetas de Baal",
+        "Los de Baal claman todo el día sin respuesta",
+        "Elías empapa su altar con agua",
+        "Cae fuego del Señor sobre el altar"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Reyes 18:26-27).\n¿Cómo se burló Elías de los profetas de Baal?",
+       "referencia": "1 Reyes 18:26-27",
+       "explicacion": "Un dios que hay que despertar no puede salvar a nadie.",
+       "pergamino": "Invocaron el nombre de Baal desde la mañana hasta el mediodía: ¡Baal, respóndenos! Pero no había voz. Al mediodía, Elías se burlaba: Gritad en alta voz, porque dios es; quizá tiene algún trabajo, o va de camino; tal vez duerme, y hay que despertarle.",
+       "respuestaCorrecta": "Les dijo que quizá Baal dormía",
+       "distractores": [
+        "Les dijo que Baal pedía más sangre",
+        "Les dijo que Baal solo oía de noche",
+        "Les dijo que Baal estaba enojado"
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La victoria de Cristo",
+     "jefe": "EL GRAN DRAGÓN",
+     "jefeFicha": {
+      "aspecto": "Un dragón escarlata de varias cabezas, con coronas.",
+      "mentira": "Acusa a Dios de injusto y dice que su ley no se puede obedecer.",
+      "comoVencerlo": "En la cruz el príncipe de este mundo fue echado fuera; lo vencen por la sangre del Cordero (Jn 12:31; Ap 12:11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si Dios es bueno, ¿por qué hay tanto mal? Él lo causa».\n¿Qué responde la parábola?",
+       "referencia": "Mateo 13:27-28",
+       "explicacion": "Dios no es el autor del mal: el sufrimiento se entiende a la luz del gran conflicto.",
+       "pergamino": "Los siervos le dijeron: Señor, ¿no sembraste buena semilla en tu campo? ¿De dónde, pues, tiene cizaña? Él les dijo: Un enemigo ha hecho esto.",
+       "respuestaCorrecta": "Un enemigo sembró el mal, no Dios",
+       "distractores": [
+        "Dios sembró ambas cosas a propósito",
+        "El campo produjo cizaña por sí solo",
+        "Los siervos sembraron mal la semilla"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 12:31-32).\nAl hablar de la cruz, ¿qué dijo Jesús del príncipe de este mundo?",
+       "referencia": "Juan 12:31-32",
+       "explicacion": "En la cruz el amor de Cristo dejó sin base las acusaciones de Satanás.",
+       "pergamino": "Ahora es el juicio de este mundo; ahora el príncipe de este mundo será echado fuera. Y yo, si fuere levantado de la tierra, a todos atraeré a mí mismo.",
+       "respuestaCorrecta": "Que sería echado fuera",
+       "distractores": [
+        "Que sería perdonado al final",
+        "Que reinaría hasta el fin del mundo",
+        "Que lo vencería con un ejército"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús fue solo un profeta más».\n¿Qué respondió Pedro a la pregunta de Jesús?",
+       "referencia": "Mateo 16:13-17",
+       "explicacion": "Es la pregunta central del conflicto: el enemigo quiere quitar a Cristo del centro.",
+       "pergamino": "Jesús preguntó: ¿Quién dicen los hombres que es el Hijo del Hombre? Ellos dijeron: Unos, Juan el Bautista; otros, Elías; y otros, Jeremías. Él les dijo: Y vosotros, ¿quién decís que soy yo? Pedro respondió: Tú eres el Cristo, el Hijo del Dios viviente.",
+       "respuestaCorrecta": "Tú eres el Cristo, el Hijo del Dios viviente",
+       "distractores": [
+        "Tú eres Juan el Bautista, que resucitó de nuevo",
+        "Tú eres un gran profeta, como Jeremías",
+        "Tú eres el Maestro, hijo de José"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la armadura de Dios como la nombra Pablo:",
+       "referencia": "Efesios 6:12-16",
+       "explicacion": "No luchamos contra personas, sino contra el mal espiritual, y con armas de Dios.",
+       "pergamino": "No tenemos lucha contra sangre y carne, sino contra huestes espirituales de maldad. Estad firmes, ceñidos con la verdad, vestidos con la coraza de justicia, calzados con el evangelio de la paz. Sobre todo, tomad el escudo de la fe.",
+       "secuenciaCorrecta": [
+        "Ceñidos con la verdad",
+        "Vestidos con la coraza de justicia",
+        "Calzados con el evangelio de la paz",
+        "Con el escudo de la fe"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «En esta batalla, Dios nos dejó solos».\n¿Qué ayuda envía Dios a su pueblo?",
+       "referencia": "Juan 14:16; Hebreos 1:14",
+       "explicacion": "Cristo no nos dejó huérfanos: el Espíritu y los ángeles sostienen a su pueblo.",
+       "pergamino": "Yo rogaré al Padre, y os dará otro Consolador, para que esté con vosotros para siempre. (Jn 14:16)\n¿No son todos los ángeles espíritus ministradores, enviados para servicio a favor de los que serán herederos de la salvación? (Heb 1:14)",
+       "respuestaCorrecta": "El Espíritu Santo y sus ángeles",
+       "distractores": [
+        "Ninguna, hasta que Cristo vuelva a la tierra",
+        "Ángeles, pero solo para los profetas",
+        "Ayuda solo a los que nunca pecan"
        ]
       }
      ]

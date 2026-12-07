@@ -22,7 +22,8 @@ const HEROES=[
  {k:'tim',n:'TIMOTEO',t:'pista',why:'Conoció las Escrituras desde niño (2 Ti 3:15).',u:{b:10,lv:3},hair:0x7a5a3a,shirt:0x3fd1b0,extra:[6.3,5,1.5,2,0x6b4a2b]},
  {k:'nab',n:'NABUCODONOSOR',t:'vida',why:'Humillado y restaurado, alabó a Dios (Dn 4:36-37).',u:{b:10,lv:1},tr:1,hair:0x4a3220,shirt:0xf4e4bc,beard:1,bc:0x4a3220,extra:[5.6,8.6,2.2,1,0xf2b632]},
  {k:'pri',n:'PRISCILA',t:'pista',why:'Explicó a Apolos el camino de Dios con más exactitud (Hch 18:26).',u:{b:11,lv:3},hair:0x8a5a3a,shirt:0xc8323c,long:1,extra:[6.3,5,1.5,2,0xf4e4bc]},
- {k:'dan',n:'DANIEL',t:'escudo',why:'Dios cerró la boca de los leones (Dn 6:22).',u:{b:12,lv:3},hair:0x2a1a10,shirt:0x5a3b6b,extra:[6.2,4.5,1.6,2.5,0xf2b632]}
+ {k:'dan',n:'DANIEL',t:'escudo',why:'Dios cerró la boca de los leones (Dn 6:22).',u:{b:12,lv:3},hair:0x2a1a10,shirt:0x5a3b6b,extra:[6.2,4.5,1.6,2.5,0xf2b632]},
+ {k:'rut',n:'RUT',t:'vida',why:'«Tu pueblo será mi pueblo, y tu Dios mi Dios» (Rt 1:16).',u:{b:13,lv:3},hair:0x6b4a2b,shirt:0x6f9a4a,long:1,extra:[6.3,5,1.5,2,0xf2b632]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

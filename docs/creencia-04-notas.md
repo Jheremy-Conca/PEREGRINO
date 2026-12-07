@@ -28,14 +28,14 @@ Fuente: capítulo 4 («Dios el Hijo», pp. 41-66) del libro de las 28 creencias.
 | 3 Profundo | Verdaderamente hombre | **El Fantasma** | 1 Jn 4:2-3 · Lc 2:51-52 · Heb 4:15 · *ordenar*: Fil 2:6-8 · Heb 2:14-18 |
 | 4 Maestro | Su obra: ayer, hoy y mañana | **La Serpiente Antigua** | Jn 3:14-15 y Nm 21:9 · *ordenar*: cálculo de Dn 9:25 · Heb 8:1-2 · Jn 14:1-3 · Col 2:9 y 1 Co 15:3-4 |
 
-### Jefes (propuesta)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **serpiente**, por la serpiente de bronce con que abre el capítulo y la promesa de Gn 3:15. Cada nivel la cambia de color (bronce, verde, morado y oscuro) y le suma los mismos accesorios acumulativos de las otras creencias: cadenas, páginas rotas, corona, alas y llamas.
 - **El Falso Mesías**: alguien que dice ser el Salvador sin cumplir las profecías.
 - **El Simple Maestro**: «Jesús fue un buen maestro, no Dios».
 - **El Fantasma**: «Jesús solo parecía humano». Es el error que denuncia 1 Jn 4:2-3.
 - **La Serpiente Antigua** (Ap 12:9): el enemigo vencido de Gn 3:15. Es el jefe final.
 
-### Aliado y pieza de Sion (propuesta: confirmar con `GAME_DESIGN.md`)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Juan el Bautista.** Señaló a Jesús como «el Cordero de Dios» (Jn 1:29) y estuvo en su bautismo, cuando fue ungido como Mesías. Se escribe completo para no confundirlo con **Juan**, el aliado de la creencia 2. `GAME_DESIGN.md` (sección 5) tiene su propia lista de aliados, que no estaba disponible al escribir esto; si allí figura otro, se cambia en `contenido/creencias.json` y en el prototipo.
 - **Pieza de Sion: Trono del Cordero** (Ap 22:1): resume a Cristo como Sacerdote y Rey.
 

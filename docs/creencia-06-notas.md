@@ -26,14 +26,14 @@ Fuente: capítulo 6 («La creación», pp. 76-86) del libro de las 28 creencias.
 | 3 Profundo | Creados con propósito | **El Azar Ciego** | Gn 1:26-28 · Sal 95:6-7 · Sal 139:13-14 · *ordenar*: el matrimonio (Gn 2:18-24) · Sal 96:5 |
 | 4 Maestro | Creación y redención | **El Gran Olvido** | 2 Pe 3:8-9 contra «los días fueron eras» · Mt 8:8 · 2 Co 5:17 y Sal 51:10 · *ordenar*: de la creación a la nueva creación · Ef 2:10 e Is 65:17 contra «el origen no importa» |
 
-### Jefes (propuesta)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** un **mundo roto y oscuro**, la tierra «desordenada y vacía» de Gn 1:2. Cambia de color por nivel (tierra, gris azulado, morado y oscuro) y lleva los mismos accesorios acumulativos de las otras creencias.
 - **El Caos**: la tierra sin forma antes de que Dios hablara.
 - **Las Edades Sin Fin**: la idea de que los días de Génesis fueron eras de millones de años.
 - **El Azar Ciego**: la vida sin Creador y, por eso, sin propósito ni valor.
 - **El Gran Olvido**: olvidar al Creador. El sábado comienza con «Acuérdate» (Éx 20:8). Es el jefe final.
 
-### Aliado y pieza de Sion (propuesta: confirmar)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Job.** En Job 38-41 Dios le muestra su obra creadora («¿Dónde estabas tú cuando yo fundaba la tierra?»), y el libro cita Job 1 y 26. Adán también encajaría, pero parece mejor para la creencia 7 (la naturaleza humana).
 - **Pieza de Sion: Jardín del Edén** (Gn 2:8). Dejé el **Árbol de la Vida** libre para la creencia 28 (la tierra nueva).
 

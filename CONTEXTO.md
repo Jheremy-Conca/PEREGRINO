@@ -44,7 +44,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista (propuesto; confirmar con la lista de `GAME_DESIGN.md`) 5 Bezalel (aprobado por el autor, 7 dic 2026), 6 Job (propuesto) y 7 Adán (aprobado por el autor, 7 dic 2026).
+- **Desbloqueables (28)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job y 7 Adán (de la 4 a la 7, aprobados por el autor, 7 dic 2026).
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7.
@@ -77,9 +77,9 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 1 | Las Sagradas Escrituras | El Libro Sellado, La Pluma Humana, La Tradición Humana, La Gran Duda | Esdras | Muralla de la Palabra |
 | 2 | La Trinidad | El Dios No Conocido, El Dios Limitado, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
 | 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
-| 4 | Dios el Hijo | El Falso Mesías, El Simple Maestro, El Fantasma, La Serpiente Antigua | Juan el Bautista (propuesto) | Trono del Cordero |
+| 4 | Dios el Hijo | El Falso Mesías, El Simple Maestro, El Fantasma, La Serpiente Antigua | Juan el Bautista (aprobado) | Trono del Cordero |
 | 5 | Dios el Espíritu Santo | El Espíritu Ausente, La Fuerza Sin Rostro, El Dios Menor, El Fuego Extraño | Bezalel (aprobado) | Candelabro de Oro (aprobado) |
-| 6 | La creación | El Caos, Las Edades Sin Fin, El Azar Ciego, El Gran Olvido | Job (propuesto) | Jardín del Edén |
+| 6 | La creación | El Caos, Las Edades Sin Fin, El Azar Ciego, El Gran Olvido | Job (aprobado) | Jardín del Edén (aprobado) |
 | 7 | La naturaleza humana | El Sin Origen, El Alma Fugitiva, La Primera Mentira, El Corazón de Piedra | Adán (aprobado) | Casa del Alfarero (aprobada) |
 
 Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.

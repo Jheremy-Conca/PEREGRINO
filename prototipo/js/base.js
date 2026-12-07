@@ -1,6 +1,6 @@
 // base.js: constantes de la pantalla, sonido (efectos y música) y el registro de creencias.
 // Se carga primero: los demás archivos usan lo que se define aquí.
-const W=360,H=640,F="'Press Start 2P', monospace";
+const W=360,H=640,F="'Peregrino Tildes', 'Press Start 2P', monospace";
 const R=(a,b)=>Phaser.Math.Between(a,b);const FT="Georgia,'Times New Roman',serif";
 let ac=null,muted=false,mt=null;
 function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}return ac}

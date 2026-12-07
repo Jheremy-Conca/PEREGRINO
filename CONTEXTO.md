@@ -16,7 +16,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 4. **Didáctico, interactivo y que alimente espiritualmente.**
 5. **Innovador**: efectos, jefes que evolucionan, personajes bíblicos, mapa.
 6. **Sin monedas por responder** (premiaban adivinar). Se premia investigar.
-7. Letra: **pixel (Press Start 2P)**. Se probó una letra serif y el autor prefirió la pixel.
+7. Letra: **pixel (Press Start 2P)**. Se probó una letra serif y el autor prefirió la pixel. Press Start 2P dibuja Á É Í Ó Ú Ü Ñ como minúsculas; por eso el juego usa delante una fuente propia, «Peregrino Tildes» (`prototipo/fuentes/tildes.woff2`, licencia OFL), que solo trae esas mayúsculas con el acento encima. Se genera con `herramientas/fuente_tildes.py`. Cada texto lleva un margen arriba para que Phaser no corte el acento (`PADT` en `js/ui.js`).
 
 ## 3. Estructura del juego (vigente)
 

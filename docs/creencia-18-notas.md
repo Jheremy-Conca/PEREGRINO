@@ -25,20 +25,20 @@ Fuente: capítulo 18 («El don de profecía», pp. 246-260) del libro de las 28 
 
 No se repiten pasajes de otras creencias: 2 Pe 1:20-21, Éx 7:1, Heb 1:1-2 e Is 8:20 (creencia 1), 1 Jn 4:2-3 (creencia 4), Jl 2:28, Hch 2:13-17, 13:2 y 16:6-10 (creencia 5), Ap 12:17, 19:10, Mt 24:24 y 2 Cr 20 (creencia 13) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Silencio**: rostro de piedra con la boca cosida. Jefe abstracto: la mentira de que Dios ya no habla.
 - **El Burlador** (1 Ts 5:20): bufón que se ríe de las profecías. Jefe abstracto.
 - **Hananías** (Jer 28): falso profeta que rompió el yugo de Jeremías y anunció paz falsa. El ordenar del nivel 3 cuenta su historia. No se transforma.
 - **La Venda en los Ojos**: no examinar nada. Jefe abstracto; su respuesta es 1 Ts 5:21.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Samuel.** Dios lo llamó de niño y fue profeta de Israel: «Habla, que tu siervo oye» (1 S 3:10). Habilidad: pista gratis.
 - **Pieza de Sion: La Antorcha en la Oscuridad** (2 Pe 1:19): la palabra profética que alumbra hasta que Cristo vuelva.
 
 Textos de la declaración oficial incluidos: ninguno directo, porque Jl 2:28-29, Hch 2:14-21, Heb 1:1-3, Ap 12:17 y 19:10 ya se usaron en las creencias 1, 5 y 13. Se eligieron textos nuevos sobre el mismo tema.
 
 ## 3. Para la revisión doctrinal (importante)
-- **Elena G. de White no se menciona en los retos**, siguiendo la decisión de la creencia 13 de no nombrar iglesias. Pero en esta creencia ella es el centro del capítulo y de la declaración oficial. **Pregunta abierta al autor**: ¿se agrega un reto o una ficha sobre ella (por ejemplo en el nivel 4), o se deja solo con textos bíblicos?
+- **Elena G. de White no se menciona en los retos.** Decisión del autor (7 dic 2026, opción A): la creencia 18 queda solo con textos bíblicos, siguiendo la regla de la creencia 13 de no nombrar iglesias, aunque ella es el centro del capítulo y de la declaración oficial.
 - **Ap 22:8-9** (reto 4.1): el libro lo usa para mostrar que el «testimonio de Jesús» es de los profetas. El reto solo enseña que los profetas son siervos y que se adora a Dios.
 - **Lluvia tardía** (Jl 2:23): no se usó; es un tema del libro que podría ir en un nodo de repaso.
 - **1 R 22** (ordenar 4.4): Acab muere en batalla. Revisar que sea apto para la edad.

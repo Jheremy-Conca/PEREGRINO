@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 18 escritas con base en los capítulos 1 a 18 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 19 escritas con base en los capítulos 1 a 19 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -6996,6 +6996,392 @@
       "...lllllllllll....",
       "....bb.....bb.....",
       "....bb.....bb....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "nombre": "La ley de Dios",
+   "nombreCorto": "LA LEY DE DIOS",
+   "aliadoQueDesbloquea": "Josías",
+   "piezaDeSion": "El Arca del Pacto",
+   "fuente": "Escrita a partir del capítulo 19 del libro de las 28 creencias (La ley de Dios). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Las Diez Palabras",
+     "jefe": "EL BECERRO DE ORO",
+     "jefeFicha": {
+      "aspecto": "Un becerro de oro brillante sobre un pedestal de piedra, con un ojo rojo.",
+      "mentira": "«Moisés tarda. Hazte un dios que puedas ver y tocar.»",
+      "comoVencerlo": "«No tendrás dioses ajenos delante de mí» (Éx 20:3): el Dios que nos libró merece todo el corazón."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó al pie del Sinaí:",
+       "referencia": "Éxodo 32:1-19; 34:1",
+       "explicacion": "El pueblo rompió el pacto, pero Dios volvió a escribir su ley: su voluntad no cambia.",
+       "pergamino": "El pueblo dijo a Aarón: Haznos dioses que vayan delante de nosotros. Aarón tomó los zarcillos e hizo un becerro de fundición. Moisés vio el becerro y quebró las tablas. Y el Señor dijo: Escribiré sobre esas tablas las palabras que estaban en las primeras.",
+       "secuenciaCorrecta": [
+        "El pueblo pide a Aarón: «Haznos dioses»",
+        "Aarón funde los zarcillos en un becerro",
+        "Moisés baja y quiebra las tablas",
+        "Dios escribe otra vez las mismas palabras"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 31:18).\n¿Con qué escribió Dios las tablas del testimonio?",
+       "referencia": "Éxodo 31:18",
+       "explicacion": "Los Diez Mandamientos son las únicas palabras que Dios escribió con su propio dedo.",
+       "pergamino": "Y dio a Moisés, cuando acabó de hablar con él en el monte de Sinaí, dos tablas del testimonio, tablas de piedra escritas con el dedo de Dios.",
+       "respuestaCorrecta": "Con su dedo",
+       "distractores": [
+        "Con un cincel",
+        "Con fuego",
+        "Con la mano de Moisés"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 20:1-2).\n¿Cómo se presenta Dios justo antes de dar los mandamientos?",
+       "referencia": "Éxodo 20:1-2",
+       "explicacion": "Primero Dios salvó a su pueblo y después le dio su ley: la obediencia responde a su amor.",
+       "pergamino": "Y habló Dios todas estas palabras, diciendo: Yo soy el Señor tu Dios, que te saqué de la tierra de Egipto, de casa de servidumbre.",
+       "respuestaCorrecta": "Como el que los sacó de la esclavitud",
+       "distractores": [
+        "Como el juez que castiga toda falta",
+        "Como el rey más fuerte de la tierra",
+        "Como el que exige sacrificios cada día"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 20:12).\n¿Qué promesa trae el mandamiento de honrar a los padres?",
+       "referencia": "Éxodo 20:12",
+       "explicacion": "Pablo lo llama «el primer mandamiento con promesa» (Ef 6:2).",
+       "pergamino": "Honra a tu padre y a tu madre, para que tus días se alarguen en la tierra que el Señor tu Dios te da.",
+       "respuestaCorrecta": "Que tus días se alarguen en la tierra",
+       "distractores": [
+        "Que tendrás muchas riquezas y ganado",
+        "Que tus hijos te honrarán a ti también",
+        "Que nunca te faltará pan en la mesa"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 10:1-5).\n¿Dónde puso Moisés las nuevas tablas de la ley?",
+       "referencia": "Deuteronomio 10:1-5",
+       "explicacion": "Los Diez Mandamientos se guardaban en el arca, en el centro del santuario.",
+       "pergamino": "En aquel tiempo el Señor me dijo: Lábrate dos tablas de piedra, y hazte un arca de madera. Y escribiré en aquellas tablas las palabras. Y descendí del monte, y puse las tablas en el arca que había hecho; y allí están.",
+       "respuestaCorrecta": "Dentro del arca de madera",
+       "distractores": [
+        "En una cueva en lo alto del monte",
+        "Junto al altar de bronce",
+        "En la tienda de Aarón"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..G...............",
+      "..GG..GGGGGGGGG...",
+      ".GGGGGGGGGGGGGGG..",
+      ".GRGGGGGGGGGGGGGG.",
+      ".GGGGGgGGGGGGGGgG.",
+      "..GKGGGGGGGGGGGG..",
+      "....GG.GG..GG.GG..",
+      "....GG.GG..GG.GG..",
+      "....gg.gg..gg.gg..",
+      "..SSSSSSSSSSSSSS..",
+      "..SsSsSsSsSsSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..ssssssssssssss.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Para qué sirve la ley",
+     "jefe": "EL ESPEJO EMPAÑADO",
+     "jefeFicha": {
+      "aspecto": "Un espejo de marco dorado cubierto de vaho, con ojos rojos detrás del vidrio.",
+      "mentira": "«No te mires en el espejo. Si no ves la mancha, no existe.»",
+      "comoVencerlo": "Mirar la ley perfecta, la de la libertad, y ponerla en práctica (Stg 1:25); la mancha la lava Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 1:23-25).\n¿A quién se parece el que oye la palabra y no la hace?",
+       "referencia": "Santiago 1:23-25",
+       "explicacion": "La ley es como un espejo: muestra la mancha para que busquemos limpieza en Cristo.",
+       "pergamino": "Si alguno es oidor de la palabra pero no hacedor de ella, éste es semejante al hombre que considera en un espejo su rostro natural. Porque él se considera a sí mismo, y se va, y luego olvida cómo era.",
+       "respuestaCorrecta": "Al que se mira al espejo y se olvida de cómo es",
+       "distractores": [
+        "Al que construye su casa sobre la roca firme",
+        "Al que siembra en tierra buena y cosecha mucho fruto",
+        "Al que guarda su tesoro en el cielo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 7:7).\n¿Cómo conoció Pablo que codiciar era pecado?",
+       "referencia": "Romanos 7:7",
+       "explicacion": "La ley no es mala: nos muestra lo que es el pecado.",
+       "pergamino": "¿Qué diremos, pues? ¿La ley es pecado? En ninguna manera. Pero yo no conocí el pecado sino por la ley; porque tampoco conociera la codicia, si la ley no dijera: No codiciarás.",
+       "respuestaCorrecta": "Porque la ley decía: «No codiciarás»",
+       "distractores": [
+        "Porque su conciencia se lo gritaba cada día",
+        "Porque los demás se burlaban de él",
+        "Porque lo castigaron sus maestros"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 19:7-8).\n¿Qué hace la ley perfecta del Señor, según David?",
+       "referencia": "Salmo 19:7-8",
+       "explicacion": "El Espíritu usa la ley para llevarnos a Dios y alegrar el corazón.",
+       "pergamino": "La ley del Señor es perfecta, que convierte el alma; el testimonio del Señor es fiel, que hace sabio al sencillo. Los mandamientos del Señor son rectos, que alegran el corazón.",
+       "respuestaCorrecta": "Convierte el alma",
+       "distractores": [
+        "Asusta al pecador",
+        "Castiga sin piedad",
+        "Pesa sobre el alma"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en tiempos del rey Josías:",
+       "referencia": "2 Reyes 22:8-23:3",
+       "explicacion": "Al oír la ley, Josías vio su pecado y llevó al pueblo de vuelta a Dios.",
+       "pergamino": "Hilcías dijo: He hallado el libro de la ley en la casa del Señor. Safán lo leyó delante del rey. Y cuando el rey oyó las palabras del libro, rasgó sus vestidos. Y leyó a oídos de todo el pueblo, e hizo pacto delante del Señor.",
+       "secuenciaCorrecta": [
+        "Hilcías halla el libro de la ley en el templo",
+        "Safán lo lee delante del rey",
+        "Josías rasga sus vestidos",
+        "El rey lee el libro al pueblo y hacen pacto"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Gálatas 3:24).\n¿Para qué fue la ley nuestro ayo, según Pablo?",
+       "referencia": "Gálatas 3:24",
+       "explicacion": "La ley muestra que necesitamos un Salvador y nos señala a Jesús.",
+       "pergamino": "De manera que la ley ha sido nuestro ayo, para llevarnos a Cristo, a fin de que fuésemos justificados por la fe.",
+       "respuestaCorrecta": "Para llevarnos a Cristo",
+       "distractores": [
+        "Para salvarnos sin Cristo",
+        "Para separarnos de otros",
+        "Para castigarnos siempre"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......GGGGGG......",
+      "....GGgggggGGG....",
+      "...GgAAAAAAAAgG...",
+      "..GgAAuuAAAuAAgG..",
+      "..GgAAAAAAAAAAgG..",
+      "..GgARRAAAARRAgG..",
+      "..GgAAAAAAAAAAgG..",
+      "..GgAuAAAAAuuAgG..",
+      "..GgAAAKKKKAAAgG..",
+      "...GgAAAAAAAAgG...",
+      "....GGgggggGGG....",
+      "......GGGGGG......",
+      "........gg........",
+      "......gggggg......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Ley y gracia",
+     "jefe": "LA BALANZA DE OBRAS",
+     "jefeFicha": {
+      "aspecto": "Una balanza dorada con ojos rojos que pesa obras buenas y malas.",
+      "mentira": "«Si cumples bastante, Dios te debe la salvación.»",
+      "comoVencerlo": "Somos salvos por gracia; la obediencia es el fruto del amor, no el precio: «Si me amáis, guardad mis mandamientos» (Jn 14:15)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 3:20).\n¿Qué viene por medio de la ley, según Pablo?",
+       "referencia": "Romanos 3:20",
+       "explicacion": "La ley muestra el pecado, pero no puede salvar: para eso está Cristo.",
+       "pergamino": "Ya que por las obras de la ley ningún ser humano será justificado delante de él; porque por medio de la ley es el conocimiento del pecado.",
+       "respuestaCorrecta": "El conocimiento del pecado",
+       "distractores": [
+        "La salvación completa y segura",
+        "El perdón de las faltas",
+        "La vida eterna segura"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 3:31).\n¿Qué hace la fe con la ley, según Pablo?",
+       "referencia": "Romanos 3:31",
+       "explicacion": "La gracia no elimina la ley; nos da poder para vivirla.",
+       "pergamino": "¿Luego por la fe invalidamos la ley? En ninguna manera, sino que confirmamos la ley.",
+       "respuestaCorrecta": "La confirma",
+       "distractores": [
+        "La anula",
+        "La reemplaza",
+        "La borra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 27:50-51).\n¿Qué pasó con el velo del templo cuando murió Jesús?",
+       "referencia": "Mateo 27:50-51",
+       "explicacion": "Al morir Cristo terminaron los sacrificios que lo anunciaban; la ley moral sigue.",
+       "pergamino": "Mas Jesús, habiendo otra vez clamado a gran voz, entregó el espíritu. Y he aquí, el velo del templo se rasgó en dos, de arriba abajo; y la tierra tembló, y las rocas se partieron.",
+       "respuestaCorrecta": "Se rasgó en dos, de arriba abajo",
+       "distractores": [
+        "Se quemó con un fuego del cielo",
+        "Se cayó con el viento de la tormenta",
+        "Los sacerdotes lo cortaron con miedo"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conversación de Jesús con el joven rico:",
+       "referencia": "Mateo 19:16-22",
+       "explicacion": "La ley toca el corazón: el joven cumplía por fuera, pero amaba más sus riquezas.",
+       "pergamino": "Un joven dijo: Maestro, ¿qué bien haré para tener la vida eterna? Jesús le dijo: Si quieres entrar en la vida, guarda los mandamientos. El joven le dijo: Todo esto lo he guardado. Y se fue triste, porque tenía muchas posesiones.",
+       "secuenciaCorrecta": [
+        "El joven pregunta qué hacer para la vida eterna",
+        "Jesús: «Guarda los mandamientos»",
+        "El joven: «Todo esto lo he guardado»",
+        "Se va triste, porque tenía muchos bienes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:15).\n¿Cómo mostramos que amamos a Jesús, según él mismo?",
+       "referencia": "Juan 14:15",
+       "explicacion": "La obediencia nace del amor; no es para ganar la salvación.",
+       "pergamino": "Si me amáis, guardad mis mandamientos.",
+       "respuestaCorrecta": "Guardando sus mandamientos",
+       "distractores": [
+        "Diciéndolo en voz muy alta",
+        "Yendo al templo cada fiesta",
+        "Sintiendo mucha emoción"
+       ]
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      "..GGGGGGGGGGGGGG..",
+      "..G.....GG.....G..",
+      ".G.G....GG....G.G.",
+      "G...G...GG...G...G",
+      "GGGGG...GG...GGGGG",
+      ".LLL....GG....PP..",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GgRGGRgG.....",
+      ".....GGGKKGGG.....",
+      "....GGGGGGGGGG....",
+      "...gggggggggggg..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una ley para siempre",
+     "jefe": "EL CUERNO PEQUEÑO",
+     "jefeFicha": {
+      "aspecto": "Un cuerno con ojos de hombre y una boca que habla grandes cosas.",
+      "mentira": "«La ley de Dios se puede cambiar. Yo decido lo que vale.»",
+      "comoVencerlo": "«Hasta que pasen el cielo y la tierra, ni una jota ni una tilde pasará de la ley» (Mt 5:18)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús vino a quitar la ley».\n¿Qué dijo Jesús en el sermón del monte?",
+       "referencia": "Mateo 5:17-18",
+       "explicacion": "Jesús vivió la ley y mostró su sentido más profundo.",
+       "pergamino": "No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir. Porque de cierto os digo que hasta que pasen el cielo y la tierra, ni una jota ni una tilde pasará de la ley.",
+       "respuestaCorrecta": "No vine a abolirla, sino a cumplirla",
+       "distractores": [
+        "Vine a cambiar los mandamientos viejos",
+        "Vine a dejar solo la mitad de la ley",
+        "Vine a dar una ley solo para los judíos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Nadie intentará cambiar la ley de Dios».\n¿Qué anunció Daniel del cuerno pequeño?",
+       "referencia": "Daniel 7:25-26",
+       "explicacion": "Un poder intentaría cambiar la ley de Dios, pero el juicio de Dios le quitará su dominio.",
+       "pergamino": "Y hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará, y pensará en cambiar los tiempos y la ley. Pero se sentará el Juez, y le quitarán su dominio para que sea destruido.",
+       "respuestaCorrecta": "Que pensaría en cambiar los tiempos y la ley",
+       "distractores": [
+        "Que defendería la ley ante todos los reyes",
+        "Que escribiría una ley mucho mejor que la de Dios",
+        "Que olvidaría la ley por falta de tiempo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Los mandamientos son una carga pesada».\n¿Qué dice Juan de ellos?",
+       "referencia": "1 Juan 5:3",
+       "explicacion": "Para quien ama, obedecer es una alegría y no una carga.",
+       "pergamino": "Pues este es el amor a Dios, que guardemos sus mandamientos; y sus mandamientos no son gravosos.",
+       "respuestaCorrecta": "Que no son gravosos para el que ama a Dios",
+       "distractores": [
+        "Que son pesados, pero hay que soportarlos sin quejarse",
+        "Que solo los perfectos pueden guardarlos",
+        "Que ya no son necesarios desde la cruz"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en el monte Sinaí:",
+       "referencia": "Éxodo 19:16-20:3",
+       "explicacion": "Dios mismo proclamó su ley ante todo el pueblo: son palabras de valor eterno.",
+       "pergamino": "Vinieron truenos y relámpagos, y espesa nube sobre el monte, y sonido de bocina muy fuerte. El sonido de la bocina iba aumentando en extremo. Y llamó el Señor a Moisés a la cumbre del monte. Y habló Dios todas estas palabras.",
+       "secuenciaCorrecta": [
+        "Truenos y una espesa nube sobre el monte",
+        "La bocina suena cada vez más fuerte",
+        "Moisés sube a la cumbre del monte",
+        "Dios habla los Diez Mandamientos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La ley solo estaba en piedra, lejos de nosotros».\n¿Dónde promete Dios escribirla en el nuevo pacto?",
+       "referencia": "Hebreos 8:10",
+       "explicacion": "En el nuevo pacto, Dios pone su ley dentro de nosotros por su Espíritu.",
+       "pergamino": "Por lo cual, este es el pacto que haré con la casa de Israel después de aquellos días, dice el Señor: Pondré mis leyes en la mente de ellos, y sobre su corazón las escribiré; y seré a ellos por Dios, y ellos me serán a mí por pueblo.",
+       "respuestaCorrecta": "En la mente y en el corazón",
+       "distractores": [
+        "En tablas de oro en el cielo",
+        "En las paredes de cada templo",
+        "En un libro solo para sabios"
+       ]
+      }
+     ],
+     "dibujo": [
+      "............S.....",
+      "...........SS.....",
+      "..........SSS.....",
+      ".........SSSs.....",
+      "........SSSSs.....",
+      ".......SSFFSs.....",
+      "......SSKFKFSs....",
+      ".....SSSFFFSSs....",
+      "....SSSSrrrSSs....",
+      "...SSSSSrWrSSs....",
+      "..sSSSSSSSSSSs....",
+      "..sssssssssssss...",
+      "..aaaaaaaaaaaaa...",
+      "..AAAAAAAAAAAAA..."
      ]
     }
    ]

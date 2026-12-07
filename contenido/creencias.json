@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 17 escritas con base en los capítulos 1 a 17 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 18 escritas con base en los capítulos 1 a 18 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -6610,6 +6610,392 @@
       ".....SSSaAAAAAa...",
       "........aa..aa....",
       ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "nombre": "El don de profecía",
+   "nombreCorto": "LA PROFECÍA",
+   "aliadoQueDesbloquea": "Samuel",
+   "piezaDeSion": "La Antorcha en la Oscuridad",
+   "fuente": "Escrita a partir del capítulo 18 del libro de las 28 creencias (El don de profecía). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dios habla a su pueblo",
+     "jefe": "EL SILENCIO",
+     "jefeFicha": {
+      "aspecto": "Un rostro gris de piedra con la boca cosida y ojos rojos.",
+      "mentira": "«Dios ya no le habla a nadie. Estás solo.»",
+      "comoVencerlo": "Dios habla a su pueblo: «no hará nada sin que revele su secreto a sus siervos los profetas» (Am 3:7)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Dios llamó a Samuel:",
+       "referencia": "1 Samuel 3:4-10",
+       "explicacion": "Dios llamó a un niño para ser su profeta; Samuel aprendió a escuchar.",
+       "pergamino": "El Señor llamó a Samuel; y él respondió: Heme aquí. Y corriendo a Elí, dijo: Heme aquí; ¿para qué me llamaste? Entonces entendió Elí que el Señor llamaba al joven. Y Samuel dijo: Habla, porque tu siervo oye.",
+       "secuenciaCorrecta": [
+        "El Señor llama a Samuel de noche",
+        "Samuel corre a Elí: «Heme aquí»",
+        "Elí entiende que es Dios quien llama",
+        "Samuel dice: «Habla, que tu siervo oye»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Amós 3:7).\n¿Qué hace el Señor antes de actuar, según Amós?",
+       "referencia": "Amós 3:7",
+       "explicacion": "Dios no deja a su pueblo a oscuras: les habla por medio de sus profetas.",
+       "pergamino": "Porque no hará nada el Señor Dios, sin que revele su secreto a sus siervos los profetas.",
+       "respuestaCorrecta": "Revela su secreto a sus siervos los profetas",
+       "distractores": [
+        "Consulta primero a los reyes de la tierra",
+        "Manda primero una gran señal en el cielo para todos",
+        "Avisa solo a los sacerdotes del templo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Samuel 9:9).\n¿Cómo se llamaba antes al profeta en Israel?",
+       "referencia": "1 Samuel 9:9",
+       "explicacion": "El profeta «ve» lo que Dios le muestra y lo comunica al pueblo.",
+       "pergamino": "Antiguamente en Israel cualquiera que iba a consultar a Dios, decía así: Venid y vamos al vidente; porque al que hoy se llama profeta, entonces se le llamaba vidente.",
+       "respuestaCorrecta": "Vidente",
+       "distractores": [
+        "Maestro",
+        "Escriba",
+        "Juez"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Números 12:6).\n¿Cómo se daba a conocer Dios a un profeta?",
+       "referencia": "Números 12:6",
+       "explicacion": "Las visiones y los sueños son formas en que Dios habla a sus profetas.",
+       "pergamino": "Y él les dijo: Oíd ahora mis palabras. Cuando haya entre vosotros profeta del Señor, le apareceré en visión, en sueños hablaré con él.",
+       "respuestaCorrecta": "En visión y en sueños",
+       "distractores": [
+        "Con una voz desde el templo",
+        "Con fuego sobre el altar",
+        "Con suertes echadas en una urna"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 2:36-38).\n¿Qué hacía la profetisa Ana en el templo?",
+       "referencia": "Lucas 2:36-38",
+       "explicacion": "Dios también dio el don de profecía a mujeres; Ana reconoció al niño Jesús.",
+       "pergamino": "Estaba también allí Ana, profetisa, de edad muy avanzada, y no se apartaba del templo, sirviendo de noche y de día con ayunos y oraciones. Y presentándose en la misma hora, hablaba del niño a todos los que esperaban la redención.",
+       "respuestaCorrecta": "Servía noche y día con ayunos y oraciones",
+       "distractores": [
+        "Enseñaba la ley de Moisés a los niños del pueblo",
+        "Vendía palomas para los sacrificios",
+        "Cuidaba las lámparas del lugar santo"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....aaaaaaaaaa....",
+      "...aAAAAAAAAAAa...",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKKAAAAKKAAa..",
+      "..aAAKRAAAAKRAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAAAAaaAAAAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "..aAAAKKKKKKAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "...aAAAAAAAAAAa...",
+      "....aaaaaaaaaa....",
+      ".......aaaa......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Profetas en la iglesia",
+     "jefe": "EL BURLADOR",
+     "jefeFicha": {
+      "aspecto": "Un bufón de dos colores que se ríe de todo lo que Dios dice.",
+      "mentira": "«¿Profecías? Puros cuentos. Ríete y no les hagas caso.»",
+      "comoVencerlo": "«No menospreciéis las profecías»: Dios las da para edificar, exhortar y consolar (1 Ts 5:20; 1 Co 14:3)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Oseas 12:13).\n¿Por medio de quién sacó Dios a Israel de Egipto?",
+       "referencia": "Oseas 12:13",
+       "explicacion": "Dios guió a su pueblo en el éxodo por un profeta, Moisés.",
+       "pergamino": "Y por un profeta el Señor hizo subir a Israel de Egipto, y por un profeta fue guardado.",
+       "respuestaCorrecta": "Por medio de un profeta",
+       "distractores": [
+        "Por medio de un rey",
+        "Por medio de un ejército",
+        "Por medio de un sacerdote"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 14:3).\n¿Para qué habla el que profetiza, según Pablo?",
+       "referencia": "1 Corintios 14:3",
+       "explicacion": "La profecía verdadera fortalece, anima y consuela a la iglesia.",
+       "pergamino": "Pero el que profetiza habla a los hombres para edificación, exhortación y consolación.",
+       "respuestaCorrecta": "Para edificar, exhortar y consolar",
+       "distractores": [
+        "Para asustar a los que no creen",
+        "Para mostrar que es mejor que otros",
+        "Para adivinar el futuro de cada uno"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo el profeta Agabo:",
+       "referencia": "Hechos 21:10-14",
+       "explicacion": "Dios avisó a Pablo por un profeta; Pablo siguió adelante con valor.",
+       "pergamino": "Descendió de Judea un profeta llamado Agabo, quien tomó el cinto de Pablo, y atándose los pies y las manos, dijo: Así atarán los judíos en Jerusalén al varón de quien es este cinto. Pablo respondió: Estoy dispuesto a morir por el nombre del Señor.",
+       "secuenciaCorrecta": [
+        "Agabo baja de Judea a Cesarea",
+        "Toma el cinto de Pablo y se ata",
+        "Dice: «Así atarán a su dueño en Jerusalén»",
+        "Pablo: «Estoy dispuesto a morir por Jesús»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 21:8-9).\n¿Qué tenía Felipe el evangelista?",
+       "referencia": "Hechos 21:8-9",
+       "explicacion": "En la iglesia del Nuevo Testamento había profetas, hombres y mujeres.",
+       "pergamino": "Al otro día, saliendo Pablo y los que con él estábamos, fuimos a Cesarea; y entrando en casa de Felipe el evangelista, posamos con él. Este tenía cuatro hijas doncellas que profetizaban.",
+       "respuestaCorrecta": "Cuatro hijas doncellas que profetizaban",
+       "distractores": [
+        "Una escuela de profetas en la ciudad de Cesarea",
+        "Doce discípulos que lo seguían",
+        "Un libro con todas las profecías"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 15:32).\n¿Qué hicieron Judas y Silas, que eran profetas?",
+       "referencia": "Hechos 15:32",
+       "explicacion": "El don de profecía une a la iglesia y la confirma en la verdad.",
+       "pergamino": "Y Judas y Silas, como ellos también eran profetas, consolaron y confirmaron a los hermanos con abundancia de palabras.",
+       "respuestaCorrecta": "Consolaron y confirmaron a los hermanos",
+       "distractores": [
+        "Escribieron un libro nuevo de la Biblia",
+        "Fundaron una iglesia solo para ellos",
+        "Juzgaron a los que no estaban de acuerdo"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..O.........U.....",
+      "..OO.......UU.....",
+      "...OOO...UUU......",
+      "....OOOFUUU.......",
+      "....FFFFFFF.......",
+      "....FRFFFRF.......",
+      "....FFFFFFF.......",
+      "....FKKKKKF.......",
+      ".....FWWWF........",
+      "..OOOOOUUUUU......",
+      "..OOOOOUUUUU......",
+      "..FOOOOUUUUF......",
+      "...OOOOUUUU.......",
+      "...bb.....bb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cómo probar a un profeta",
+     "jefe": "HANANÍAS",
+     "jefeFicha": {
+      "aspecto": "Un falso profeta con el yugo de madera roto que le quitó a Jeremías.",
+      "mentira": "«Dios me dijo que todo saldrá bien. No hace falta probar lo que digo.»",
+      "comoVencerlo": "Probar todo con la Palabra: el profeta verdadero dice lo que Dios dice, y su palabra se cumple (Jer 28:9, 15)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con Hananías:",
+       "referencia": "Jeremías 28:2-17",
+       "explicacion": "Hananías hablaba lo que la gente quería oír, no lo que Dios decía.",
+       "pergamino": "Hananías habló: Dentro de dos años romperé el yugo del rey de Babilonia. Y quitó el yugo del cuello de Jeremías, y lo quebró. Dijo Jeremías: Oye, Hananías: el Señor no te envió. Y en el mismo año murió Hananías.",
+       "secuenciaCorrecta": [
+        "Hananías anuncia paz en dos años",
+        "Rompe el yugo del cuello de Jeremías",
+        "Jeremías: «El Señor no te envió»",
+        "Hananías muere ese mismo año"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 18:21-22).\n¿Cómo se sabe que una palabra no viene del Señor?",
+       "referencia": "Deuteronomio 18:21-22",
+       "explicacion": "Una prueba del profeta verdadero: lo que Dios le muestra se cumple.",
+       "pergamino": "Y si dijeres en tu corazón: ¿Cómo conoceremos la palabra que el Señor no ha hablado? Si el profeta hablare en nombre del Señor, y no se cumpliere lo que dijo, ni aconteciere, es palabra que el Señor no ha hablado.",
+       "respuestaCorrecta": "Lo que el profeta dijo no se cumple",
+       "distractores": [
+        "El profeta es muy joven todavía",
+        "El profeta no es de familia rica",
+        "Mucha gente no está de acuerdo con él"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 7:15-16).\n¿Cómo conoceremos a los falsos profetas, según Jesús?",
+       "referencia": "Mateo 7:15-16",
+       "explicacion": "La vida del profeta y el bien que produce muestran si viene de Dios.",
+       "pergamino": "Guardaos de los falsos profetas, que vienen a vosotros con vestidos de ovejas, pero por dentro son lobos rapaces. Por sus frutos los conoceréis.",
+       "respuestaCorrecta": "Por sus frutos",
+       "distractores": [
+        "Por su ropa",
+        "Por su voz",
+        "Por sus milagros"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 4:1).\n¿Qué pide Juan antes de creer a todo espíritu?",
+       "referencia": "1 Juan 4:1",
+       "explicacion": "No todo el que dice hablar de parte de Dios es enviado por él.",
+       "pergamino": "Amados, no creáis a todo espíritu, sino probad los espíritus si son de Dios; porque muchos falsos profetas han salido por el mundo.",
+       "respuestaCorrecta": "Probar si son de Dios",
+       "distractores": [
+        "Esperar a ver un milagro",
+        "Preguntar a los ancianos",
+        "Creer si habla bonito"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 5:17).\n¿Cómo describe Santiago a Elías?",
+       "referencia": "Santiago 5:17",
+       "explicacion": "Los profetas son personas como nosotros; el poder viene de Dios.",
+       "pergamino": "Elías era hombre sujeto a pasiones semejantes a las nuestras, y oró fervientemente para que no lloviese, y no llovió sobre la tierra por tres años y seis meses.",
+       "respuestaCorrecta": "Un hombre sujeto a pasiones como nosotros",
+       "distractores": [
+        "Un ángel que vino del cielo en forma humana",
+        "Un hombre perfecto que nunca se equivocó",
+        "Un sacerdote del templo de Jerusalén"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......WWWWW.......",
+      ".....WWWWWWW......",
+      ".....WFFFFFW......",
+      ".....FRFFRFF......",
+      ".....FFFFFFF......",
+      "......bbbbb.......",
+      "..BB..bbbbb...BB..",
+      "..BBBBVVVVVBBBBB..",
+      "....FVVVVVVVF.....",
+      "....VVVVGVVVV.....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VVVVVVVVV.....",
+      "....bb.....bb....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Luz para el tiempo del fin",
+     "jefe": "LA VENDA EN LOS OJOS",
+     "jefeFicha": {
+      "aspecto": "Una figura con los ojos vendados que avanza a tientas.",
+      "mentira": "«No examines nada: o lo crees todo, o no crees nada.»",
+      "comoVencerlo": "«Examinadlo todo; retened lo bueno» (1 Ts 5:21): la Biblia es la regla para probar todo mensaje."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Los profetas son seres superiores a nosotros».\n¿Qué le dijo el ángel a Juan cuando quiso adorarlo?",
+       "referencia": "Apocalipsis 22:8-9",
+       "explicacion": "Los profetas son siervos de Dios; solo Dios recibe adoración.",
+       "pergamino": "Yo Juan me postré para adorar a los pies del ángel. Pero él me dijo: Mira, no lo hagas; porque yo soy consiervo tuyo, de tus hermanos los profetas, y de los que guardan las palabras de este libro. Adora a Dios.",
+       "respuestaCorrecta": "«Soy consiervo tuyo y de los profetas; adora a Dios»",
+       "distractores": [
+        "«Adórame a mí, porque soy un gran profeta del cielo»",
+        "«Los profetas son ángeles; adóralos a ellos»",
+        "«Solo los apóstoles pueden hablar conmigo»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si un predicador lo dijo, no hace falta revisar».\n¿Qué hacían los de Berea con lo que Pablo enseñaba?",
+       "referencia": "Hechos 17:11",
+       "explicacion": "Todo mensaje, aun el de un apóstol, se compara con la Biblia.",
+       "pergamino": "Y éstos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así.",
+       "respuestaCorrecta": "Escudriñaban cada día las Escrituras",
+       "distractores": [
+        "Lo creían todo sin hacer preguntas",
+        "Lo rechazaban porque era extranjero",
+        "Esperaban a que lo aprobaran los jefes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Las profecías son cosas oscuras que nadie entiende».\n¿Cómo describe Pedro la palabra profética?",
+       "referencia": "2 Pedro 1:19",
+       "explicacion": "La profecía es luz para el camino hasta que Cristo vuelva.",
+       "pergamino": "Tenemos también la palabra profética más segura, a la cual hacéis bien en estar atentos como a una antorcha que alumbra en lugar oscuro, hasta que el día esclarezca y el lucero de la mañana salga en vuestros corazones.",
+       "respuestaCorrecta": "Una antorcha que alumbra en lugar oscuro",
+       "distractores": [
+        "Un misterio que solo entienden los sabios",
+        "Un libro sellado que nadie debe abrir",
+        "Un sueño confuso que cada uno interpreta"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Micaías:",
+       "referencia": "1 Reyes 22:6-37",
+       "explicacion": "La verdad no depende de la mayoría: un solo profeta fiel tenía razón.",
+       "pergamino": "Acab reunió a cuatrocientos profetas, que dijeron: Sube. Josafat dijo: ¿Hay aún aquí algún profeta del Señor? Micaías dijo: Vi a todo Israel esparcido por los montes. Y el rey murió en la batalla, conforme a la palabra del Señor.",
+       "secuenciaCorrecta": [
+        "Cuatrocientos profetas le dicen a Acab: «Sube»",
+        "Josafat pregunta: «¿No hay otro profeta?»",
+        "Micaías anuncia que Israel será derrotado",
+        "Acab muere en la batalla, como dijo Micaías"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Hay que creer a todo el que dice que es profeta».\n¿Qué aconseja Pablo?",
+       "referencia": "1 Tesalonicenses 5:19-21",
+       "explicacion": "Ni creerlo todo ni despreciarlo todo: examinar con la Palabra.",
+       "pergamino": "No apaguéis al Espíritu. No menospreciéis las profecías. Examinadlo todo; retened lo bueno.",
+       "respuestaCorrecta": "Examinarlo todo y retener lo bueno",
+       "distractores": [
+        "Creer a los que hablan con más fuerza",
+        "Rechazar toda profecía por si acaso",
+        "Seguir al que tenga más seguidores"
+       ]
+      }
+     ],
+     "dibujo": [
+      "......bbbbb.......",
+      ".....bbbbbbb......",
+      ".....FFFFFFF......",
+      "....SSSSSSSSS.....",
+      "....SSSSSSSSSSS...",
+      ".....FFFFFFF..S...",
+      "......FKKKF.......",
+      "...lllllllllll....",
+      "F.lllllllllllll.F.",
+      ".Flllllllllllll.F.",
+      "...lllllllllll....",
+      "...lllllllllll....",
+      "....bb.....bb.....",
+      "....bb.....bb....."
      ]
     }
    ]

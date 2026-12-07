@@ -25,13 +25,13 @@ Fuente: capítulo 17 («Los dones y ministerios espirituales», pp. 237-245) del
 
 No se repiten pasajes de otras creencias: 1 Co 12:4-21 (creencias 5 y 12), Ro 12:4-5 y 1 Pe 4:10 (creencia 14), Ef 4:11-15 (creencias 12 y 14), Hch 6:1-7 (creencia 12) y Hch 1:8 (creencia 5) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Siervo Negligente** (Mt 25): el que enterró su talento. El ordenar del nivel 1 cuenta su historia y el reto 4.5 su final.
 - **El Ojo Orgulloso** (1 Co 12): un ojo con corona que desprecia a los demás miembros. Jefe abstracto basado en el pasaje.
 - **Los hijos de Esceva** (Hch 19:13-16): quisieron usar el nombre de Jesús como fórmula sin conocerlo. El ordenar del nivel 3 cuenta su historia. Se dibujaron tres de los siete hermanos.
 - **El Miedo**: figura escondida detrás de un escudo. Jefe abstracto; su respuesta es Fil 2:13 y 2 Ti 1:7.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliada: Dorcas** (Tabita). Hacía túnicas y vestidos para las viudas; Dios la levantó de la muerte por medio de Pedro (Hch 9:36-41). Habilidad: +2 vidas.
 - **Pieza de Sion: El Taller de los Dones** (Éx 35:35): donde cada uno trabaja con el don que Dios le dio.
 

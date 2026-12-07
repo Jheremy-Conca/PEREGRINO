@@ -7,6 +7,7 @@ registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves 
   ef:"Una vasija griega de la que sale un alma blanca con alas de mariposa.\n\nSu mentira: «Tu alma es inmortal: al morir sigues viviendo en otro lugar.»\n\nCómo vencerlo: Solo Dios «tiene inmortalidad» (1 Ti 6:16); el salvo la recibe en la resurrección (1 Co 15:53).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    ".......WWWW.......",
    "......WKWWKW......",
@@ -34,6 +35,7 @@ registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves 
   ef:"Una mujer vestida de luto, encorvada, que llora junto a una tumba.\n\nSu mentira: «Se fue para siempre; nunca lo volverás a ver.»\n\nCómo vencerlo: Los que duermen en Jesús despertarán: no os entristezcáis «como los que no tienen esperanza» (1 Ts 4:13).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..................",
    "....KKKK..........",
@@ -61,6 +63,7 @@ registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves 
   ef:"Una mujer con velo oscuro que agita el humo de un caldero en la noche.\n\nSu mentira: «Puedo traer a tus muertos para que te hablen y te consuelen.»\n\nCómo vencerlo: «¿Consultará a los muertos por los vivos? ¡A la ley y al testimonio!» (Is 8:19-20).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "...........s......",
    "....VVVV....s.....",
@@ -88,6 +91,7 @@ registrarCreencia({num:26,n:"LA RESURRECCIÓN",ally:"Lázaro",piece:"Las Llaves 
   ef:"Una calavera con capa negra, una guadaña y un reloj de arena.\n\nSu mentira: «Yo tengo la última palabra: de mi sepulcro nadie sale.»\n\nCómo vencerlo: Cristo tiene «las llaves de la muerte y del Hades» (Ap 1:18): su voz abrirá los sepulcros (Jn 5:28).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    ".SSSSSS...........",
    "S.....bS..KKKKKK..",

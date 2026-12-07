@@ -45,6 +45,9 @@ def nivel(i, nv):
         "n:" + js(nv["nombre"]), "s:" + js(nv["subtitulo"]), "e:" + js(nv["jefe"]), "ef:" + js(ficha),
         "tint:" + TINTES[i], "hc:%d" % nv["costoPistaLuz"],
     ]
+    # "tipoJefe": persona, espiritu, figura o idea (sección del Libro del Peregrino)
+    if nv.get("tipoJefe"):
+        partes.append("k:" + js(nv["tipoJefe"]))
     # "transformacion" (opcional): el jefe no se destruye, se transforma (ej. Saulo -> Pablo)
     if nv.get("transformacion"):
         partes.append("tr:" + js(nv["transformacion"]))

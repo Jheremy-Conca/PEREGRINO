@@ -7,6 +7,7 @@ registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",tie
   ef:"Un altar de piedra sin nombre, como el de Atenas.\n\nSu mentira: «A Dios no se le puede conocer.»\n\nCómo vencerlo: Pablo anunció al Dios que ellos adoraban sin conocer: Él se da a conocer (Hch 17:23).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    ".......AA.........",
    "......A..A........",
@@ -34,6 +35,7 @@ registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",tie
   ef:"Ídolo filisteo de piedra, mitad hombre y mitad pez.\n\nSu mentira: «Mi dios es más fuerte que el Dios de Israel.» Un dios con límites, que hay que levantar del suelo.\n\nCómo vencerlo: Dagón cayó dos veces ante el arca y se le rompieron la cabeza y las manos (1 Sa 5:3-4).",
   tint:0xbbddff,
   hc:15,
+  k:"espiritu",
   dib:[
    "......AAAAA.......",
    ".....AAAAAAA......",
@@ -61,6 +63,7 @@ registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",tie
   ef:"Una máscara con dos caras distintas.\n\nSu mentira: «Dios es una sola Persona que cambia de máscara: a veces Padre, a veces Hijo.»\n\nCómo vencerlo: Padre, Hijo y Espíritu actúan a la vez, cada uno con su obra (2 Co 13:14; 1 Pe 1:2).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    ".....WWWWVVVV.....",
    "....WWWWWVVVVV....",
@@ -88,6 +91,7 @@ registrarCreencia({num:2,n:"TRINIDAD",ally:"Juan",piece:"Puerta de los Tres",tie
   ef:"Una torre como la de Babel, llena de ventanas oscuras.\n\nSu mentira: «Si Dios lo sabe todo, nuestra libertad es falsa y Él elige quién se salva.»\n\nCómo vencerlo: Dios quiere que todos se salven y nos llama a escoger la vida (1 Ti 2:4; Dt 30:19).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    ".O......GG......O.",
    ".O.....LLLL.....O.",

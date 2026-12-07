@@ -7,6 +7,7 @@ registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",t
   ef:"Aguas oscuras y profundas, sin forma.\n\nSu mentira: La tierra «desordenada y vacía» antes de que Dios hablara.\n\nCómo vencerlo: Dios dijo «Sea la luz», y en seis días puso orden y vida (Gn 1:3; Sal 33:9).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "....c......c......",
@@ -34,6 +35,7 @@ registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",t
   ef:"Un reloj de arena que nunca se vacía.\n\nSu mentira: «Los días de Génesis fueron eras de millones de años.»\n\nCómo vencerlo: «Fue la tarde y la mañana»: días reales, como los de nuestra semana (Gn 1:5; Éx 20:11).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..BBBBBBBBBBBBBB..",
    "...uuuuuuuuuuuu...",
@@ -61,6 +63,7 @@ registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",t
   ef:"Un dado con los ojos vendados.\n\nSu mentira: «La vida salió del azar, sin Creador y sin propósito.»\n\nCómo vencerlo: Dios nos formó con cuidado en el vientre de nuestra madre (Sal 139:13-14).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "..................",
    "....WWWWWWWWWW....",
@@ -88,6 +91,7 @@ registrarCreencia({num:6,n:"LA CREACIÓN",ally:"Job",piece:"Jardín del Edén",t
   ef:"Un calendario roto al que le falta el séptimo día.\n\nSu mentira: Olvidar al Creador y el día que Él apartó para recordarlo.\n\nCómo vencerlo: El mandamiento empieza con «Acuérdate» (Éx 20:8-11).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "...S....S....S....",
    ".rrSrrrrSrrrrSrrr.",

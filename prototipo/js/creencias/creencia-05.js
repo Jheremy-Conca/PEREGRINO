@@ -7,6 +7,7 @@ registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Or
   ef:"Una lámpara apagada que solo echa humo.\n\nSu mentira: «El Espíritu fue solo para los apóstoles.»\n\nCómo vencerlo: Jesús lo prometió para estar con nosotros para siempre, sobre toda carne (Jn 14:16; Hch 2:17).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "........A.........",
    ".......A.A........",
@@ -34,6 +35,7 @@ registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Or
   ef:"Una nube de tormenta sin rostro.\n\nSu mentira: «El Espíritu Santo es solo una fuerza o energía.»\n\nCómo vencerlo: El Espíritu habla, elige, intercede y se entristece: es una Persona (Hch 13:2; Ef 4:30).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "......AAAA........",
    "...AAAAAAAAAA.....",
@@ -61,6 +63,7 @@ registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Or
   ef:"Una figura pequeña en el escalón más bajo.\n\nSu mentira: «El Espíritu es un dios menor, por debajo del Padre y del Hijo.»\n\nCómo vencerlo: Mentirle al Espíritu Santo es mentirle a Dios (Hch 5:3-4).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "....G.G.G.........",
    "....GGgGG.........",
@@ -88,6 +91,7 @@ registrarCreencia({num:5,n:"EL ESPÍRITU",ally:"Bezalel",piece:"Candelabro de Or
   ef:"Un incensario con fuego verde y morado.\n\nSu mentira: Una falsa espiritualidad que contradice la Biblia o quita a Cristo del centro (Lv 10:1).\n\nCómo vencerlo: El Espíritu de verdad no habla por su cuenta: glorifica a Cristo (Jn 16:13-14).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "......E..E..E.....",
    ".....EE.EVE.EE....",

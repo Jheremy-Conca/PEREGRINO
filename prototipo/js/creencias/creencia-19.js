@@ -7,6 +7,7 @@ registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del P
   ef:"Un becerro de oro brillante sobre un pedestal de piedra, con un ojo rojo.\n\nSu mentira: «Moisés tarda. Hazte un dios que puedas ver y tocar.»\n\nCómo vencerlo: «No tendrás dioses ajenos delante de mí» (Éx 20:3): el Dios que nos libró merece todo el corazón.",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "..G...............",
@@ -34,6 +35,7 @@ registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del P
   ef:"Un espejo de marco dorado cubierto de vaho, con ojos rojos detrás del vidrio.\n\nSu mentira: «No te mires en el espejo. Si no ves la mancha, no existe.»\n\nCómo vencerlo: Mirar la ley perfecta, la de la libertad, y ponerla en práctica (Stg 1:25); la mancha la lava Cristo.",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "......GGGGGG......",
    "....GGgggggGGG....",
@@ -61,6 +63,7 @@ registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del P
   ef:"Una balanza dorada con ojos rojos que pesa obras buenas y malas.\n\nSu mentira: «Si cumples bastante, Dios te debe la salvación.»\n\nCómo vencerlo: Somos salvos por gracia; la obediencia es el fruto del amor, no el precio: «Si me amáis, guardad mis mandamientos» (Jn 14:15).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "........GG........",
    "........GG........",
@@ -88,6 +91,7 @@ registrarCreencia({num:19,n:"LA LEY DE DIOS",ally:"Josías",piece:"El Arca del P
   ef:"Un cuerno con ojos de hombre y una boca que habla grandes cosas: el poder papal de Daniel 7.\n\nSu mentira: «La ley de Dios se puede cambiar. Yo decido lo que vale.»\n\nCómo vencerlo: «Hasta que pasen el cielo y la tierra, ni una jota ni una tilde pasará de la ley» (Mt 5:18).",
   tint:0xff9a9a,
   hc:30,
+  k:"figura",
   dib:[
    "............S.....",
    "...........SS.....",

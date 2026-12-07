@@ -13,6 +13,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "¿Qué es y de dónde viene?",
      "jefe": "EL LIBRO SELLADO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un libro cerrado con cadenas y un sello rojo.",
       "mentira": "«Dios no habla; la Biblia es un libro cerrado que nadie puede entender.»",
@@ -107,6 +108,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Cómo inspiró Dios",
      "jefe": "LA PLUMA HUMANA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una pluma que escribe sola.",
       "mentira": "«La Biblia la escribieron solo hombres, con sus propias ideas.»",
@@ -201,6 +203,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Autoridad: Jesús y el Espíritu",
      "jefe": "LA TRADICIÓN HUMANA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una torre de rollos con reglas de hombres.",
       "mentira": "«Las tradiciones y costumbres valen tanto como la Palabra.»",
@@ -295,6 +298,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Verdad, exactitud y defensa",
      "jefe": "LA GRAN DUDA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un gran signo de pregunta coronado.",
       "mentira": "«Nada en la Biblia es seguro: los relatos son mitos y el texto cambió.»",
@@ -399,6 +403,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Un Dios que se da a conocer",
      "jefe": "EL DIOS NO CONOCIDO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un altar de piedra sin nombre, como el de Atenas.",
       "mentira": "«A Dios no se le puede conocer.»",
@@ -493,6 +498,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Nombres, obras y atributos",
      "jefe": "DAGÓN",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Ídolo filisteo de piedra, mitad hombre y mitad pez.",
       "mentira": "«Mi dios es más fuerte que el Dios de Israel.» Un dios con límites, que hay que levantar del suelo.",
@@ -587,6 +593,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Tres Personas, un solo Dios",
      "jefe": "EL ROSTRO CAMBIANTE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una máscara con dos caras distintas.",
       "mentira": "«Dios es una sola Persona que cambia de máscara: a veces Padre, a veces Hijo.»",
@@ -681,6 +688,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Soberanía, libertad y adoración",
      "jefe": "LA GRAN CONFUSIÓN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una torre como la de Babel, llena de ventanas oscuras.",
       "mentira": "«Si Dios lo sabe todo, nuestra libertad es falsa y Él elige quién se salva.»",
@@ -785,6 +793,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Creador, Sustentador y Padre",
      "jefe": "BEL Y NEBO",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Dos ídolos de Babilonia, atados sobre un animal cansado.",
       "mentira": "«Dios está lejos; necesitas un dios que puedas ver y cargar.»",
@@ -879,6 +888,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "El mismo Dios en el Antiguo Testamento",
      "jefe": "EL JUEZ SIN PIEDAD",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un juez con mazo, que solo busca castigar.",
       "mentira": "«El Dios del Antiguo Testamento es duro y vengativo.»",
@@ -973,6 +983,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "El Padre revelado en Jesús",
      "jefe": "LA IMAGEN DEFORMADA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un espejo roto que muestra una cara torcida.",
       "mentira": "«El Padre no es como Jesús: es más severo.»",
@@ -1067,6 +1078,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Defender su carácter",
      "jefe": "EL ACUSADOR",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura con cuernos que señala y lleva una lista de cargos.",
       "mentira": "Satanás acusa a Dios de injusto y a nosotros de no tener perdón.",
@@ -1171,6 +1183,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Prometido y cumplido",
      "jefe": "EL FALSO MESÍAS",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un rey con corona y aureola falsas.",
       "mentira": "«Yo soy el Cristo», sin cumplir las profecías.",
@@ -1265,6 +1278,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Verdaderamente Dios",
      "jefe": "EL SIMPLE MAESTRO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una pizarra que solo da lecciones.",
       "mentira": "«Jesús fue un buen maestro, pero no Dios.»",
@@ -1359,6 +1373,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Verdaderamente hombre",
      "jefe": "EL FANTASMA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un fantasma que parece una persona, pero no tiene cuerpo.",
       "mentira": "«Jesús solo parecía humano.»",
@@ -1453,6 +1468,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Su obra: ayer, hoy y mañana",
      "jefe": "LA SERPIENTE ANTIGUA",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "La serpiente antigua, coronada.",
       "mentira": "El enemigo que engañó en el Edén y quiere seguir reinando.",
@@ -1557,6 +1573,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Prometido y derramado",
      "jefe": "EL ESPÍRITU AUSENTE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una lámpara apagada que solo echa humo.",
       "mentira": "«El Espíritu fue solo para los apóstoles.»",
@@ -1651,6 +1668,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Una Persona, no una fuerza",
      "jefe": "LA FUERZA SIN ROSTRO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una nube de tormenta sin rostro.",
       "mentira": "«El Espíritu Santo es solo una fuerza o energía.»",
@@ -1745,6 +1763,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Verdaderamente Dios",
      "jefe": "EL DIOS MENOR",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura pequeña en el escalón más bajo.",
       "mentira": "«El Espíritu es un dios menor, por debajo del Padre y del Hijo.»",
@@ -1839,6 +1858,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Su obra en nosotros",
      "jefe": "EL FUEGO EXTRAÑO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un incensario con fuego verde y morado.",
       "mentira": "Una falsa espiritualidad que contradice la Biblia o quita a Cristo del centro (Lv 10:1).",
@@ -1943,6 +1963,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Seis días y un reposo",
      "jefe": "EL CAOS",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Aguas oscuras y profundas, sin forma.",
       "mentira": "La tierra «desordenada y vacía» antes de que Dios hablara.",
@@ -2037,6 +2058,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Días de verdad",
      "jefe": "LAS EDADES SIN FIN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un reloj de arena que nunca se vacía.",
       "mentira": "«Los días de Génesis fueron eras de millones de años.»",
@@ -2131,6 +2153,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Creados con propósito",
      "jefe": "EL AZAR CIEGO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un dado con los ojos vendados.",
       "mentira": "«La vida salió del azar, sin Creador y sin propósito.»",
@@ -2225,6 +2248,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Creación y redención",
      "jefe": "EL GRAN OLVIDO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un calendario roto al que le falta el séptimo día.",
       "mentira": "Olvidar al Creador y el día que Él apartó para recordarlo.",
@@ -2329,6 +2353,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Hechos a su imagen",
      "jefe": "EL SIN ORIGEN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un frasco de laboratorio con algo verde que burbujea.",
       "mentira": "«El ser humano no tiene Padre: es producto del azar.»",
@@ -2423,6 +2448,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Un ser completo",
      "jefe": "EL ALMA FUGITIVA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un alma azul que huye del cuerpo.",
       "mentira": "«El alma es una parte aparte que sale del cuerpo y sigue consciente.»",
@@ -2517,6 +2543,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "La caída",
      "jefe": "LA PRIMERA MENTIRA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un fruto rojo con lengua partida.",
       "mentira": "«No moriréis; seréis como Dios.» La primera mentira.",
@@ -2611,6 +2638,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Restaurados",
      "jefe": "EL CORAZÓN DE PIEDRA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un corazón de piedra agrietado.",
       "mentira": "«Puedo cambiar mi corazón con mi propio esfuerzo.»",
@@ -2715,6 +2743,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Comenzó en el cielo",
      "jefe": "LUCIFER",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Un ángel caído, con alas rotas y la corona torcida.",
       "mentira": "«Seré semejante al Altísimo.» Quiso el trono de Dios, pero no su amor.",
@@ -2809,6 +2838,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Llegó a la tierra",
      "jefe": "MOLOC",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Un ídolo de bronce con cabeza de toro y un horno encendido en el pecho.",
       "mentira": "Dios de los amonitas, al que se le ofrecían hasta los hijos (Lv 18:21; 2 Re 23:10). Pide lo que más amas y no da nada.",
@@ -2903,6 +2933,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "La ley y la adoración",
      "jefe": "BAAL",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "El dios cananeo de la tormenta, con casco de cuernos y un rayo en la mano.",
       "mentira": "«Puedes servir a Dios y a Baal a la vez.»",
@@ -2997,6 +3028,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "La victoria de Cristo",
      "jefe": "EL GRAN DRAGÓN",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un dragón escarlata de varias cabezas, con coronas.",
       "mentira": "Acusa a Dios de injusto y dice que su ley no se puede obedecer.",
@@ -3101,6 +3133,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "El Cordero digno",
      "jefe": "LA DEUDA IMPAGABLE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un rollo de cuentas sin fin, atado con una cadena.",
       "mentira": "«Tu pecado es tan grande que nada puede pagarlo.»",
@@ -3195,6 +3228,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "El sacrificio",
      "jefe": "QUEMOS",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "El dios de Moab: un ídolo oscuro con fuego en el altar a sus pies.",
       "mentira": "«Dios está enojado; tienes que darle lo más valioso para calmarlo.»",
@@ -3289,6 +3323,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Rescate y sustituto",
      "jefe": "EL AMO DEL PECADO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un capataz encapuchado, con látigo y cadenas.",
       "mentira": "«Eres mío; nadie puede pagar tu rescate.»",
@@ -3383,6 +3418,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Su vida y su resurrección",
      "jefe": "EL SEPULCRO SELLADO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una tumba de roca con la piedra sellada.",
       "mentira": "«Cristo sigue muerto; la fe es solo un recuerdo.»",
@@ -3487,6 +3523,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Arrepentirse y volver",
      "jefe": "EL REY SAÚL",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un rey con corona y lanza; detrás asoma una oveja del botín.",
       "mentira": "«He pecado, pero fue culpa del pueblo.» Arrepentirse sin dejar las excusas.",
@@ -3581,6 +3618,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Justificados por la fe",
      "jefe": "SIMÓN EL MAGO",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un mago con sombrero de estrellas y una bolsa de monedas.",
       "mentira": "«El don de Dios se puede comprar.»",
@@ -3675,6 +3713,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Una vida nueva",
      "jefe": "SAULO DE TARSO",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un fariseo joven, con cadenas para llevar presos a los cristianos.",
       "mentira": "«Mi celo y mi justicia propia me hacen agradable a Dios.»",
@@ -3786,6 +3825,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Ya, pero todavía no",
      "jefe": "EL FARISEO",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un hombre de túnica blanca y filacteria grande, que ora mirando a los demás.",
       "mentira": "«Dios me acepta porque soy mejor que los demás.»",
@@ -3890,6 +3930,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Libres para crecer",
      "jefe": "LEGIÓN",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Una sombra de muchas caras que arrastra cadenas rotas entre los sepulcros.",
       "mentira": "«Lo que te ata es más fuerte que Jesús; nunca serás libre.»",
@@ -3984,6 +4025,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Morir al yo",
      "jefe": "NABUCODONOSOR",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un rey enorme con corona de oro, de pie sobre los muros de Babilonia.",
       "mentira": "«Todo esto lo edifiqué yo, con mi poder y para mi gloria.»",
@@ -4095,6 +4137,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Raíces y fruto",
      "jefe": "SANBALAT",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un gobernador burlón con turbante, que señala un muro a medio construir.",
       "mentira": "«¿Para qué orar y leer? Esa obra nunca se terminará.»",
@@ -4189,6 +4232,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Firmes en la batalla",
      "jefe": "GOLIAT",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un gigante con casco de bronce, una lanza enorme y un escudo.",
       "mentira": "«Eres pequeño; esta batalla no la puedes ganar.»",
@@ -4293,6 +4337,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Llamados a salir",
      "jefe": "EL FARAÓN",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un rey con tocado de rayas azul y oro y un látigo en la mano.",
       "mentira": "«¿Quién es el Señor para que yo lo obedezca? Tu pueblo no saldrá a adorar.»",
@@ -4387,6 +4432,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Un cuerpo, una familia",
      "jefe": "DIÓTREFES",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un hombre de túnica fina que cierra con llave la puerta de la iglesia.",
       "mentira": "«Esta iglesia es mía; aquí se hace lo que yo digo.»",
@@ -4481,6 +4527,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Columna de la verdad",
      "jefe": "ANÁS Y CAIFÁS",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Dos sumos sacerdotes con mitra que sostienen un rollo sellado: «PROHIBIDO».",
       "mentira": "«Callen. Nadie habla de Jesús sin nuestro permiso.»",
@@ -4575,6 +4622,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Trigo y cizaña",
      "jefe": "CORÉ",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un levita con un incensario humeante y la tierra resquebrajada a sus pies.",
       "mentira": "«Todos somos santos; nadie tiene derecho a guiarnos.»",
@@ -4679,6 +4727,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Un pueblo fiel",
      "jefe": "JEZABEL",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Una reina con corona alta, ojos pintados y un pergamino de amenaza en la mano.",
       "mentira": "«Mañana a esta hora acabaré contigo. Estás solo: nadie más es fiel.»",
@@ -4773,6 +4822,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Avisos de apostasía",
      "jefe": "EL LOBO RAPAZ",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un lobo gris con piel de oveja a medio caer, que se acerca al rebaño.",
       "mentira": "«Soy uno de ustedes. Síganme a mí, no a la Palabra.»",
@@ -4867,6 +4917,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Mandamientos y fe de Jesús",
      "jefe": "EL FALSO PROFETA",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Una figura con cuernos de cordero y voz de dragón que hace caer fuego del cielo.",
       "mentira": "«Mira mis señales: eso prueba que vengo de Dios.»",
@@ -4961,6 +5012,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "El mensaje final",
      "jefe": "BABILONIA LA GRANDE",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Una gran ciudad dorada que se agrieta: la religión apóstata de Roma y de las iglesias que dejaron la Reforma.",
       "mentira": "«Todas las religiones son lo mismo. Bebe de mi copa y no preguntes.»",
@@ -5065,6 +5117,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Un solo cuerpo",
      "jefe": "LA DISCORDIA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura partida en dos mitades de distinto color que tira de una cuerda hacia ambos lados.",
       "mentira": "«Cada uno por su lado. No necesitas a nadie.»",
@@ -5159,6 +5212,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Sin muros entre nosotros",
      "jefe": "LA PARED INTERMEDIA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un muro de ladrillos con ojos rojos que separa a la gente en dos lados.",
       "mentira": "«Ellos no son como tú. Quédate de tu lado del muro.»",
@@ -5253,6 +5307,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Muchos dones, un Espíritu",
      "jefe": "ABSALÓN",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un príncipe hermoso de cabello larguísimo y corona, que espera junto a la puerta de la ciudad.",
       "mentira": "«El rey no te escucha. Si yo mandara, a ti sí te haría justicia.»",
@@ -5347,6 +5402,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "El amor que une",
      "jefe": "LA RAÍZ DE AMARGURA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una raíz retorcida con ojos amarillos que brota bajo los pies y enreda a muchos.",
       "mentira": "«Él te ofendió. Guárdalo en el corazón y apártate.»",
@@ -5451,6 +5507,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "El ejemplo de Jesús",
      "jefe": "EL ATAJO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un letrero torcido con ojos rojos que señala un camino que rodea el río.",
       "mentira": "«Jesús no necesitaba bautizarse, y tú tampoco. Toma el atajo.»",
@@ -5545,6 +5602,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Sepultados y resucitados",
      "jefe": "EL VIEJO HOMBRE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un hombre gris y harapiento, arrastrando cadenas, que se niega a quedarse en el agua.",
       "mentira": "«Puedes bautizarte y seguir siendo el mismo de siempre.»",
@@ -5639,6 +5697,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Una decisión con frutos",
      "jefe": "NAAMÁN",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un general sirio con casco rojo y armadura brillante, con manchas blancas de lepra en la piel.",
       "mentira": "«¿Lavarme en ese río pequeño? Los ríos de Damasco son mejores.»",
@@ -5750,6 +5809,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "La nueva vida",
      "jefe": "LA EXCUSA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un reloj de arena con ojos rojos que nunca termina de vaciarse.",
       "mentira": "«Ahora no. Algún día, cuando seas mejor, te bautizas.»",
@@ -5854,6 +5914,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "El aposento alto",
      "jefe": "EL MÁS GRANDE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura altiva con corona, de pie sobre un pedestal dorado, que mira a todos desde arriba.",
       "mentira": "«Que otro lave los pies. Tú mereces el primer lugar.»",
@@ -5948,6 +6009,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Pan y copa",
      "jefe": "LA LEVADURA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una masa blanca e inflada, con ojos rojos, que crece y crece sobre la mesa.",
       "mentira": "«Un poquito de pecado no hace daño. Nadie lo nota.»",
@@ -6042,6 +6104,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Pruébese cada uno",
      "jefe": "JUDAS ISCARIOTE",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un discípulo de manto oscuro con una bolsa de monedas, que sale a la noche.",
       "mentira": "«Puedes sentarte a la mesa con Jesús y seguir con tu plan a escondidas.»",
@@ -6136,6 +6199,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Hasta que él venga",
      "jefe": "EL RITO SIN CORAZÓN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una máscara de piedra, fría y hueca, que repite gestos sin vida.",
       "mentira": "«Es solo una costumbre. Cúmplela y no pienses.»",
@@ -6240,6 +6304,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Dones para todos",
      "jefe": "EL SIERVO NEGLIGENTE",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un siervo con una pala, junto al hoyo donde enterró el talento que le dio su señor.",
       "mentira": "«Yo no tengo ningún don. Mejor lo escondo y no arriesgo nada.»",
@@ -6334,6 +6399,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Muchos dones, un cuerpo",
      "jefe": "EL OJO ORGULLOSO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un ojo gigante con corona que mira a los demás miembros por encima.",
       "mentira": "«Yo no necesito a nadie. Los demás dones valen menos que el mío.»",
@@ -6428,6 +6494,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "El camino más excelente",
      "jefe": "LOS HIJOS DE ESCEVA",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Siete hermanos que repiten el nombre de Jesús como una fórmula mágica, sin conocerlo.",
       "mentira": "«Copia las palabras y tendrás el poder. No hace falta conocer a Jesús.»",
@@ -6522,6 +6589,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Descubre tu don",
      "jefe": "EL MIEDO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura encogida detrás de un escudo, con ojos asustados que espían.",
       "mentira": "«No sirves para nada. Deja que lo hagan otros.»",
@@ -6626,6 +6694,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Dios habla a su pueblo",
      "jefe": "EL SILENCIO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un rostro gris de piedra con la boca cosida y ojos rojos.",
       "mentira": "«Dios ya no le habla a nadie. Estás solo.»",
@@ -6720,6 +6789,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Profetas en la iglesia",
      "jefe": "EL BURLADOR",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un bufón de dos colores que se ríe de todo lo que Dios dice.",
       "mentira": "«¿Profecías? Puros cuentos. Ríete y no les hagas caso.»",
@@ -6814,6 +6884,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Cómo probar a un profeta",
      "jefe": "HANANÍAS",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un falso profeta con el yugo de madera roto que le quitó a Jeremías.",
       "mentira": "«Dios me dijo que todo saldrá bien. No hace falta probar lo que digo.»",
@@ -6908,6 +6979,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "El don en el tiempo del fin",
      "jefe": "LA VENDA EN LOS OJOS",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura con los ojos vendados que avanza a tientas.",
       "mentira": "«No examines nada: o lo crees todo, o no crees nada.»",
@@ -7012,6 +7084,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Las Diez Palabras",
      "jefe": "EL BECERRO DE ORO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un becerro de oro brillante sobre un pedestal de piedra, con un ojo rojo.",
       "mentira": "«Moisés tarda. Hazte un dios que puedas ver y tocar.»",
@@ -7106,6 +7179,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Para qué sirve la ley",
      "jefe": "EL ESPEJO EMPAÑADO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un espejo de marco dorado cubierto de vaho, con ojos rojos detrás del vidrio.",
       "mentira": "«No te mires en el espejo. Si no ves la mancha, no existe.»",
@@ -7200,6 +7274,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Ley y gracia",
      "jefe": "LA BALANZA DE OBRAS",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una balanza dorada con ojos rojos que pesa obras buenas y malas.",
       "mentira": "«Si cumples bastante, Dios te debe la salvación.»",
@@ -7294,6 +7369,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Una ley para siempre",
      "jefe": "EL CUERNO PEQUEÑO",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un cuerno con ojos de hombre y una boca que habla grandes cosas: el poder papal de Daniel 7.",
       "mentira": "«La ley de Dios se puede cambiar. Yo decido lo que vale.»",
@@ -7398,6 +7474,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "El día que Dios bendijo",
      "jefe": "EL GUSANO DEL MANÁ",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un gusano verde y gordo, enroscado sobre una canasta de maná.",
       "mentira": "«Guarda más, por si acaso. Sal a recoger también el séptimo día.»",
@@ -7492,6 +7569,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Señal y pacto",
      "jefe": "EL MERCADER DE TIRO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un mercader de turbante morado con un pescado en una mano y una bolsa de monedas en la otra.",
       "mentira": "«El sábado es un buen día para vender. Nadie se va a dar cuenta.»",
@@ -7586,6 +7664,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Jesús, Señor del sábado",
      "jefe": "LA CARGA DE REGLAS",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un fardo enorme de rollos atados con cuerda, con ojos rojos y boca enojada.",
       "mentira": "«El sábado es una lista de prohibiciones. Mejor dejar sufrir que hacer el bien.»",
@@ -7680,6 +7759,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Un reposo para siempre",
      "jefe": "EL PORTILLO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una brecha oscura en el muro de la ley, abierta al cambiar el sábado por el domingo, con ojos rojos que miran.",
       "mentira": "«Esa brecha en el muro ya no importa. Nadie necesita repararla.»",
@@ -7784,6 +7864,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Todo es de Dios",
      "jefe": "EL RICO INSENSATO",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un hombre rico de túnica morada y gorro de oro, junto a sus sacos de grano.",
       "mentira": "«Lo que tengo es mío. Guárdalo todo y diviértete.»",
@@ -7878,6 +7959,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Diezmos y ofrendas",
      "jefe": "EL DEVORADOR",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una langosta enorme y verde, de ojos rojos, lista para comerse la cosecha.",
       "mentira": "«Si das a Dios, te quedarás sin nada.»",
@@ -7972,6 +8054,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "El corazón que da",
      "jefe": "EL SACO ROTO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un saco de tela con ojos rojos y un agujero por donde se escapan las monedas.",
       "mentira": "«Primero lo tuyo. La casa de Dios puede esperar.»",
@@ -8066,6 +8149,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Mayordomos de todo",
      "jefe": "GIEZI",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un siervo con la piel blanca de lepra, cargando dos talentos de plata.",
       "mentira": "«Aprovecha: toma lo que puedas, nadie lo sabrá.»",
@@ -8170,6 +8254,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Templo del Espíritu",
      "jefe": "EL PEREZOSO",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un hombre dormido bajo su manta azul, roncando «Zz» a media mañana.",
       "mentira": "«Un poco de sueño, un poco de descanso… mañana empiezas a cuidarte.»",
@@ -8264,6 +8349,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Lo que comemos y bebemos",
      "jefe": "BELSASAR",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un rey de corona dorada y túnica roja que levanta una copa de oro del templo.",
       "mentira": "«Bebe y diviértete. Nada de lo que hagas tiene consecuencias.»",
@@ -8358,6 +8444,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Lo que miramos y pensamos",
      "jefe": "ACÁN",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Un hombre de ojos inquietos que esconde un manto babilónico y un lingote de oro.",
       "mentira": "«Solo míralo. Mirar no hace daño.»",
@@ -8452,6 +8539,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Luz del mundo",
      "jefe": "EL CAMALEÓN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un camaleón verde de ojos que giran, con manchas que cambian de color.",
       "mentira": "«Sé igual que todos. Si no te notan, no te molestan.»",
@@ -8556,6 +8644,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Lo que Dios juntó",
      "jefe": "EL REPUDIO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una carta de divorcio rota en dos mitades, con el sello rojo partido.",
       "mentira": "«Si ya no hay amor, cualquier motivo basta para separarse.»",
@@ -8650,6 +8739,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Una sola carne",
      "jefe": "DALILA",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Una filistea de cabello negro y vestido violeta, con tijeras en la mano y un mechón cortado a sus pies.",
       "mentira": "«El amor no necesita compartir la misma fe.»",
@@ -8744,6 +8834,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Lejos del ideal",
      "jefe": "LA MUJER EXTRAÑA",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Una mujer de velo rojo que llama desde la esquina al anochecer. Su casa es camino al sepulcro (Pr 7:27).",
       "mentira": "«Unas horas de placer no le hacen daño a nadie.»",
@@ -8838,6 +8929,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "La familia de Dios",
      "jefe": "LOS HIJOS DE ELÍ",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Ofni y Finees, sacerdotes de lino blanco; uno clava el garfio de tres dientes en la carne del sacrificio.",
       "mentira": "«Un padre no debe estorbar a sus hijos; que hagan lo que quieran.»",
@@ -8942,6 +9034,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "El santuario del cielo",
      "jefe": "LA SOMBRA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una silueta oscura con forma de altar de cuatro cuernos; su humo sube y vuelve a empezar, año tras año.",
       "mentira": "«La sangre de toros y machos cabríos puede quitar los pecados.»",
@@ -9036,6 +9129,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Nuestro Sumo Sacerdote",
      "jefe": "AZAZEL",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Un macho cabrío gris, de cuernos negros y ojo rojo, que es llevado al desierto.",
       "mentira": "«El pecado no es culpa mía: Dios es el responsable de todo el mal.»",
@@ -9130,6 +9224,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "2.300 tardes y mañanas",
      "jefe": "EL CUERNO QUE CRECIÓ",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Un cuerno enorme que brota de la cabeza del macho cabrío y echa por tierra las piedras del santuario.",
       "mentira": "«Para alcanzar el perdón necesitas a un sacerdote humano en la tierra.»",
@@ -9224,6 +9319,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "La hora de su juicio",
      "jefe": "EL FALSO CREYENTE",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un hombre de túnica blanca que sostiene una máscara sonriente; detrás, su rostro real está en sombra.",
       "mentira": "«Basta con decir “Señor, Señor” y hacer obras en su nombre.»",
@@ -9328,6 +9424,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Así vendrá",
      "jefe": "EL RAPTO SECRETO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura gris con capucha que se desvanece en puntos y pide silencio con el dedo en los labios.",
       "mentira": "«Jesús vendrá en secreto y se llevará a los suyos sin que nadie lo note.»",
@@ -9422,6 +9519,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Como en los días de Noé",
      "jefe": "LA LÁMPARA APAGADA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una lámpara de barro sin llama; solo le queda un hilo de humo y un poco de aceite seco.",
       "mentira": "«Hay tiempo de sobra; ya me prepararé cuando vea que él viene.»",
@@ -9516,6 +9614,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Las señales del fin",
      "jefe": "LOS AMADORES DE SÍ",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un hombre coronado que se admira en un espejo y abraza una bolsa de oro.",
       "mentira": "«Lo importante es disfrutar y quererse a uno mismo; Dios puede esperar.»",
@@ -9610,6 +9709,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Le hemos esperado",
      "jefe": "LA BESTIA",
+     "tipoJefe": "figura",
      "jefeFicha": {
       "aspecto": "Una bestia de piel de leopardo con varias cabezas, cuernos y coronas.",
       "mentira": "«Ninguna religión tiene la verdad; únete a todas y obedece al poder de la tierra.»",
@@ -9714,6 +9814,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Polvo eres",
      "jefe": "EL ALMA INMORTAL",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una vasija griega de la que sale un alma blanca con alas de mariposa.",
       "mentira": "«Tu alma es inmortal: al morir sigues viviendo en otro lugar.»",
@@ -9808,6 +9909,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Duermen en el polvo",
      "jefe": "LA DESESPERANZA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una mujer vestida de luto, encorvada, que llora junto a una tumba.",
       "mentira": "«Se fue para siempre; nunca lo volverás a ver.»",
@@ -9902,6 +10004,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "¿Consultará a los muertos?",
      "jefe": "LA PITONISA DE ENDOR",
+     "tipoJefe": "persona",
      "jefeFicha": {
       "aspecto": "Una mujer con velo oscuro que agita el humo de un caldero en la noche.",
       "mentira": "«Puedo traer a tus muertos para que te hablen y te consuelen.»",
@@ -9996,6 +10099,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Saldrán de los sepulcros",
      "jefe": "EL ÚLTIMO ENEMIGO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una calavera con capa negra, una guadaña y un reloj de arena.",
       "mentira": "«Yo tengo la última palabra: de mi sepulcro nadie sale.»",
@@ -10100,6 +10204,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Comienza el milenio",
      "jefe": "EL PRISIONERO DEL ABISMO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Un ser con cuernos, encadenado en el fondo de un pozo oscuro.",
       "mentira": "«Siempre habrá alguien a quien engañar; nadie podrá detenerme.»",
@@ -10194,6 +10299,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Reinarán con él",
      "jefe": "LOS ÁNGELES CAÍDOS",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Un ángel de alas negras y rotas, con ojos rojos y cuerpo gris.",
       "mentira": "«Dios no es justo; nadie podrá juzgar lo que hicimos.»",
@@ -10288,6 +10394,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Al fin de los mil años",
      "jefe": "GOG Y MAGOG",
+     "tipoJefe": "espiritu",
      "jefeFicha": {
       "aspecto": "Un guerrero con yelmo, lanza y escudo, al frente de un ejército sin fin.",
       "mentira": "«Somos muchos como la arena del mar: tomaremos la ciudad por la fuerza.»",
@@ -10382,6 +10489,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Ni raíz ni rama",
      "jefe": "EL TORMENTO SIN FIN",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una llama con ojos que nunca se apaga, junto a un tridente.",
       "mentira": "«Dios atormentará a los perdidos por toda la eternidad.»",
@@ -10486,6 +10594,7 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Una tierra real",
      "jefe": "EL CIELO DE NUBES",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura sin cuerpo sentada en una nube, con un arpa y nada que hacer.",
       "mentira": "«El cielo es flotar en una nube sin cuerpo, lejos de esta tierra.»",
@@ -10580,6 +10689,7 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "La ciudad de Dios",
      "jefe": "LOS DE AFUERA",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura encorvada, como un perro, junto a la puerta cerrada de la ciudad.",
       "mentira": "«Entraré a la ciudad con mis pecados; Dios no puede dejarme afuera.»",
@@ -10674,6 +10784,7 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Edificarán casas",
      "jefe": "EL ABURRIMIENTO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una figura gris que bosteza sentada en un banco, mirando un reloj.",
       "mentira": "«La eternidad será aburrida: siglos sin nada nuevo que hacer.»",
@@ -10768,6 +10879,7 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "No habrá más",
      "jefe": "EL PECADO",
+     "tipoJefe": "idea",
      "jefeFicha": {
       "aspecto": "Una sombra negra de muchas caras y ojos rojos: la raíz de todo mal.",
       "mentira": "«Volveré a levantarme; el universo nunca se librará de mí.»",

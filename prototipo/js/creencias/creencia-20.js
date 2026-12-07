@@ -7,6 +7,7 @@ registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Orac
   ef:"Un gusano verde y gordo, enroscado sobre una canasta de maná.\n\nSu mentira: «Guarda más, por si acaso. Sal a recoger también el séptimo día.»\n\nCómo vencerlo: Confiar en Dios: el sexto día dio pan para dos días, y el sábado el maná no se dañó (Éx 16:29).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..........EEEE....",
    ".........EEEEEE...",
@@ -34,6 +35,7 @@ registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Orac
   ef:"Un mercader de turbante morado con un pescado en una mano y una bolsa de monedas en la otra.\n\nSu mentira: «El sábado es un buen día para vender. Nadie se va a dar cuenta.»\n\nCómo vencerlo: Cerrar las puertas al negocio, como Nehemías, y santificar el día de reposo (Neh 13:19, 22).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    ".......VVVVV......",
    "......VVVVVVV.....",
@@ -61,6 +63,7 @@ registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Orac
   ef:"Un fardo enorme de rollos atados con cuerda, con ojos rojos y boca enojada.\n\nSu mentira: «El sábado es una lista de prohibiciones. Mejor dejar sufrir que hacer el bien.»\n\nCómo vencerlo: «Es lícito hacer el bien en los días de reposo» (Mt 12:12): Jesús sanaba y servía en sábado.",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "....LLLLLLLLLL....",
    "...LFFLFFLFFLFL...",
@@ -88,6 +91,7 @@ registrarCreencia({num:20,n:"EL SÁBADO",ally:"Nehemías",piece:"La Casa de Orac
   ef:"Una brecha oscura en el muro de la ley, abierta al cambiar el sábado por el domingo, con ojos rojos que miran.\n\nSu mentira: «Esa brecha en el muro ya no importa. Nadie necesita repararla.»\n\nCómo vencerlo: Ser «reparador de portillos»: llamar al sábado delicia y honrarlo (Is 58:12-13).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "SSSSSS......SSSSSS",
    "SsSSsS......SsSSsS",

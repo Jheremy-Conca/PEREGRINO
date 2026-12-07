@@ -7,6 +7,7 @@ registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Nacion
   ef:"Una figura partida en dos mitades de distinto color que tira de una cuerda hacia ambos lados.\n\nSu mentira: «Cada uno por su lado. No necesitas a nadie.»\n\nCómo vencerlo: Cristo nos unió en un solo cuerpo: «¡Cuán bueno y cuán delicioso es habitar los hermanos juntos en armonía!» (Sal 133:1).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "....VVVV.OOOO.....",
@@ -34,6 +35,7 @@ registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Nacion
   ef:"Un muro de ladrillos con ojos rojos que separa a la gente en dos lados.\n\nSu mentira: «Ellos no son como tú. Quédate de tu lado del muro.»\n\nCómo vencerlo: Cristo derribó la pared de separación e hizo de los dos pueblos uno solo (Ef 2:14).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..................",
    "SSSSSSSSSSSSSSSSSS",
@@ -61,6 +63,7 @@ registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Nacion
   ef:"Un príncipe hermoso de cabello larguísimo y corona, que espera junto a la puerta de la ciudad.\n\nSu mentira: «El rey no te escucha. Si yo mandara, a ti sí te haría justicia.»\n\nCómo vencerlo: No sigas a quien divide al pueblo de Dios: Cristo es la cabeza que une a todo el cuerpo (Ef 4:15-16).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "......G.G.G.......",
    "......GGGGG.......",
@@ -88,6 +91,7 @@ registrarCreencia({num:14,n:"LA UNIDAD",ally:"Rut",piece:"La Plaza de las Nacion
   ef:"Una raíz retorcida con ojos amarillos que brota bajo los pies y enreda a muchos.\n\nSu mentira: «Él te ofendió. Guárdalo en el corazón y apártate.»\n\nCómo vencerlo: Perdonar como Cristo nos perdonó y vestirse de amor, que es el vínculo perfecto (Col 3:13-14; Heb 12:15).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..E.....E.....E...",
    ".EEE...EEE...EEE..",

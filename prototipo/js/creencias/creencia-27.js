@@ -7,6 +7,7 @@ registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco
   ef:"Un ser con cuernos, encadenado en el fondo de un pozo oscuro.\n\nSu mentira: «Siempre habrá alguien a quien engañar; nadie podrá detenerme.»\n\nCómo vencerlo: Un ángel lo ata mil años en la tierra desolada, «para que no engañase más a las naciones» (Ap 20:3).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "SSSSSSSSSSSSSSSSSS",
    "Ss..............sS",
@@ -34,6 +35,7 @@ registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco
   ef:"Un ángel de alas negras y rotas, con ojos rojos y cuerpo gris.\n\nSu mentira: «Dios no es justo; nadie podrá juzgar lo que hicimos.»\n\nCómo vencerlo: Los santos juzgarán aun a los ángeles (1 Co 6:3): el juicio del milenio muestra la justicia de Dios.",
   tint:0xbbddff,
   hc:15,
+  k:"espiritu",
   dib:[
    "..................",
    "K.K.KK....KK.K.K..",
@@ -61,6 +63,7 @@ registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco
   ef:"Un guerrero con yelmo, lanza y escudo, al frente de un ejército sin fin.\n\nSu mentira: «Somos muchos como la arena del mar: tomaremos la ciudad por la fuerza.»\n\nCómo vencerlo: «De Dios descendió fuego del cielo, y los consumió» (Ap 20:9): nadie entra a la ciudad por la fuerza.",
   tint:0xffd9a0,
   hc:20,
+  k:"espiritu",
   dib:[
    "S...S...S...S...S.",
    "b...b...b...b...b.",
@@ -88,6 +91,7 @@ registrarCreencia({num:27,n:"EL MILENIO",ally:"Noé",piece:"El Gran Trono Blanco
   ef:"Una llama con ojos que nunca se apaga, junto a un tridente.\n\nSu mentira: «Dios atormentará a los perdidos por toda la eternidad.»\n\nCómo vencerlo: La paga del pecado es muerte (Ro 6:23): el fuego no les deja «ni raíz ni rama» (Mal 4:1), y luego se apaga.",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "........R.........",
    ".......RR.....S.S.",

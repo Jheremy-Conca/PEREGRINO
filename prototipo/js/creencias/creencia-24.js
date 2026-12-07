@@ -7,6 +7,7 @@ registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Inc
   ef:"Una silueta oscura con forma de altar de cuatro cuernos; su humo sube y vuelve a empezar, año tras año.\n\nSu mentira: «La sangre de toros y machos cabríos puede quitar los pecados.»\n\nCómo vencerlo: Cristo entró al cielo «por su propia sangre, una vez para siempre» (Heb 9:12); el santuario terrenal solo era sombra.",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "......vv..vv......",
    ".....v..vv..v.....",
@@ -34,6 +35,7 @@ registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Inc
   ef:"Un macho cabrío gris, de cuernos negros y ojo rojo, que es llevado al desierto.\n\nSu mentira: «El pecado no es culpa mía: Dios es el responsable de todo el mal.»\n\nCómo vencerlo: Azazel no se sacrificaba ni daba perdón: representa a Satanás, que cargará la culpa del pecado que él inició (Lv 16:20-22).",
   tint:0xbbddff,
   hc:15,
+  k:"espiritu",
   dib:[
    "..K.K.............",
    ".K...K............",
@@ -61,6 +63,7 @@ registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Inc
   ef:"Un cuerno enorme que brota de la cabeza del macho cabrío y echa por tierra las piedras del santuario.\n\nSu mentira: «Para alcanzar el perdón necesitas a un sacerdote humano en la tierra.»\n\nCómo vencerlo: Hay «un solo mediador entre Dios y los hombres, Jesucristo hombre» (1 Ti 2:5), que ministra en el santuario del cielo.",
   tint:0xffd9a0,
   hc:20,
+  k:"figura",
   dib:[
    "....L.............",
    "....LL............",
@@ -88,6 +91,7 @@ registrarCreencia({num:24,n:"EL SANTUARIO",ally:"Aarón",piece:"El Altar del Inc
   ef:"Un hombre de túnica blanca que sostiene una máscara sonriente; detrás, su rostro real está en sombra.\n\nSu mentira: «Basta con decir “Señor, Señor” y hacer obras en su nombre.»\n\nCómo vencerlo: Hacer la voluntad del Padre, cubierto por la justicia de Cristo y no por la propia (Mt 7:21; Fil 3:9).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    ".....KKKK.........",
    "....KKKKKK........",

@@ -7,6 +7,7 @@ registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vid
   ef:"Un letrero torcido con ojos rojos que señala un camino que rodea el río.\n\nSu mentira: «Jesús no necesitaba bautizarse, y tú tampoco. Toma el atajo.»\n\nCómo vencerlo: Jesús mismo bajó al Jordán «para cumplir toda justicia» y nos invita a seguirlo (Mt 3:15).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "......BBBBBBBBBBB.",
@@ -34,6 +35,7 @@ registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vid
   ef:"Un hombre gris y harapiento, arrastrando cadenas, que se niega a quedarse en el agua.\n\nSu mentira: «Puedes bautizarte y seguir siendo el mismo de siempre.»\n\nCómo vencerlo: El viejo hombre fue crucificado con Cristo; ahora somos libres para vivir para Dios (Ro 6:6, 11).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "......AAAAA.......",
    ".....AAAAAAA......",
@@ -61,6 +63,7 @@ registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vid
   ef:"Un general sirio con casco rojo y armadura brillante, con manchas blancas de lepra en la piel.\n\nSu mentira: «¿Lavarme en ese río pequeño? Los ríos de Damasco son mejores.»\n\nCómo vencerlo: Obedecer con humildad: se zambulló siete veces en el Jordán y su carne quedó como la de un niño (2 Re 5:14).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   tr:"¡Naamán no fue destruido! Quedó limpio y alabó al Dios de Israel (2 Re 5:15).",
   dib:[
    ".......rrr........",
@@ -104,6 +107,7 @@ registrarCreencia({num:15,n:"EL BAUTISMO",ally:"Felipe",piece:"El Río de la Vid
   ef:"Un reloj de arena con ojos rojos que nunca termina de vaciarse.\n\nSu mentira: «Ahora no. Algún día, cuando seas mejor, te bautizas.»\n\nCómo vencerlo: No esperar a ser perfecto: «¿Por qué te detienes? Levántate y bautízate» (Hch 22:16).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..gggggggggggggg..",
    "..GGGGGGGGGGGGGG..",

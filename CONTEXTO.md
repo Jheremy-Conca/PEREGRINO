@@ -66,7 +66,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Organización en archivos (7 dic 2026, pedido del autor para que ningún archivo se sature):**
   - `contenido/creencias.json` es la **única fuente del contenido**: retos, fichas, aliado, pieza, nombre corto y también los **dibujos de los jefes** (`dibujo` y `dibujoTransformado` de cada nivel, 14 filas de 18 letras; cada letra es un color de la paleta `BPAL` de `js/graficos.js`).
   - `python3 herramientas/generar_creencias.py` crea `prototipo/js/creencias/creencia-NN.js` (uno por creencia) y actualiza la lista de scripts de `index.html`. Esos archivos no se editan a mano.
-  - El código del juego está dividido por tema: `js/base.js` (constantes, sonido, registro de creencias), `js/personajes.js`, `js/graficos.js`, `js/ui.js`, `js/escenas/` (`select.js`, `mapa.js`, `batalla.js`) y `js/main.js` (arranque). El orden de carga está en `index.html`.
+  - El código del juego está dividido por tema: `js/base.js` (constantes, sonido, registro de creencias), `js/personajes.js`, `js/graficos.js`, `js/ui.js`, `js/escenas/` (`select.js`, `mapa.js`, `batalla.js`, `libro.js`) y `js/main.js` (arranque). El orden de carga está en `index.html`.
   - Para publicar el artifact se suben todos los archivos de `prototipo/` con sus rutas.
 - **Publicación para jugadores (7 dic 2026, pedido del autor para compartir con amigos):** GitHub Pages, gratis porque el repositorio es público. Dirección: https://jheremy-conca.github.io/PEREGRINO/
   - `.github/workflows/publicar.yml` publica la carpeta `prototipo/` en cada push que la cambie (rama `claude/youthful-cannon-vhcqxd` o `main`), o a mano desde la pestaña Actions («Run workflow»).
@@ -74,7 +74,8 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
   - `index.html` tiene título, descripción, ícono (`img/icono.png`) e imagen para la vista previa al compartir (`img/portada.png`, 1200×630).
   - El pie del menú dice «Versión beta · contenido en revisión doctrinal».
   - El progreso de cada jugador se guarda solo en su navegador (localStorage); si borra los datos o cambia de celular, empieza de cero.
-- **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
+- **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe), `Libro` (el Libro del Peregrino).
+- **Libro del Peregrino (7 dic 2026, pedido del autor):** guarda el pergamino de cada figura descubierta, en 6 secciones: Héroes de la fe (31), Transformados por Dios (3), Personas de la Biblia (19), Dioses falsos y espíritus del mal (10), Figuras de parábolas y profecías (14), Ideas y mentiras (66). Un jefe se descubre al vencer su nivel y un héroe al desbloquearlo; lo no descubierto se ve como sombra con «???». Se abre con el botón LIBRO del menú y del mapa, y con «VER EN EL LIBRO» al ganar un nivel (abre directo el pergamino de ese jefe). La sección de cada jefe sale del campo `tipoJefe` del JSON (`persona`, `espiritu`, `figura`, `idea`); los transformados se detectan por `transformacion`. Las entradas sin leer llevan un cuadrito dorado (localStorage `pgl`).
 - **Contenido**: creencias **1 a 28 completas** (20 retos cada una, 4 jefes cada una). Ya no aparece la entrada "Próximamente": `main.js` solo la agrega mientras haya menos de 28 creencias. Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/generar_creencias.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
 - **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/generar_creencias.py 2`. Solo la creencia 3 sigue en el borrador anterior.
@@ -176,7 +177,7 @@ Tipo `ordenar` usa `secuenciaCorrecta` (4 pasos) en lugar de respuesta y distrac
 3. **Nodos de pausa espiritual**: pasaje, pregunta de reflexión personal (se guarda, no se califica) y oración breve opcional.
 4. **Devocional diario corto** fuera de la travesía.
 5. **Tipos de reto nuevos**: completar el texto, ubicar el pasaje, unir pasajes, detectar el error del enemigo, responder una objeción con dos textos.
-6. **Ficha de personajes y galería de aliados.**
+6. ~~**Ficha de personajes y galería de aliados.**~~ Hecho con el Libro del Peregrino (7 dic 2026).
 7. **Unificar los 9 pasos de `GAME_DESIGN.md` con los 4 niveles** (decisión recomendada, no confirmada): cada nivel incorpora una de esas mecánicas.
 8. **Animación real** con hojas de sprites (reposo, caminar, atacar, golpe, celebrar) y sprites definitivos; hoy son bocetos hechos en código.
 9. **Música y efectos** con licencia clara, registrados en `CREDITS.md`.

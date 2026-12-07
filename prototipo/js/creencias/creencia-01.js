@@ -7,6 +7,7 @@ registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palab
   ef:"Un libro cerrado con cadenas y un sello rojo.\n\nSu mentira: «Dios no habla; la Biblia es un libro cerrado que nadie puede entender.»\n\nCómo vencerlo: Dios se revela en la creación y en su Palabra, que es lámpara para el camino (Sal 119:105).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "...BBBBBBBBBBBB...",
@@ -34,6 +35,7 @@ registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palab
   ef:"Una pluma que escribe sola.\n\nSu mentira: «La Biblia la escribieron solo hombres, con sus propias ideas.»\n\nCómo vencerlo: Los escritores hablaron movidos por el Espíritu Santo (2 Pe 1:21); toda la Escritura es inspirada por Dios (2 Ti 3:16).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..............WWW.",
    "............WWWWW.",
@@ -61,6 +63,7 @@ registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palab
   ef:"Una torre de rollos con reglas de hombres.\n\nSu mentira: «Las tradiciones y costumbres valen tanto como la Palabra.»\n\nCómo vencerlo: Jesús respondió «Escrito está» y reprendió a quienes dejaban el mandamiento por la tradición (Mt 4:4; Mc 7:8).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "....pPPPPPPPPp....",
    "....pPKKKKKKPp....",
@@ -88,6 +91,7 @@ registrarCreencia({num:1,n:"ESCRITURAS",ally:"Esdras",piece:"Muralla de la Palab
   ef:"Un gran signo de pregunta coronado.\n\nSu mentira: «Nada en la Biblia es seguro: los relatos son mitos y el texto cambió.»\n\nCómo vencerlo: Jesús trató a Jonás y a Noé como hechos reales, y la palabra de Dios permanece para siempre (Mt 12:40; Is 40:8).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    ".....GG.GG.GG.....",
    ".....GGGGGGGG.....",

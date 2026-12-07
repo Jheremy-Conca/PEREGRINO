@@ -7,6 +7,7 @@ registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abier
   ef:"Un rey con corona y lanza; detrás asoma una oveja del botín.\n\nSu mentira: «He pecado, pero fue culpa del pueblo.» Arrepentirse sin dejar las excusas.\n\nCómo vencerlo: El que confiesa su pecado y se aparta alcanza misericordia (Pr 28:13).",
   tint:0xffffff,
   hc:10,
+  k:"persona",
   dib:[
    "......G.G.G......S",
    "......GGGGG......S",
@@ -34,6 +35,7 @@ registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abier
   ef:"Un mago con sombrero de estrellas y una bolsa de monedas.\n\nSu mentira: «El don de Dios se puede comprar.»\n\nCómo vencerlo: La salvación es gracia: Dios nos salvó por su misericordia, no por lo que pagamos (Hch 8:20; Tit 3:5).",
   tint:0xbbddff,
   hc:15,
+  k:"persona",
   dib:[
    "........V.........",
    ".......VVV........",
@@ -61,6 +63,7 @@ registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abier
   ef:"Un fariseo joven, con cadenas para llevar presos a los cristianos.\n\nSu mentira: «Mi celo y mi justicia propia me hacen agradable a Dios.»\n\nCómo vencerlo: Jesús no lo destruyó: lo transformó en Pablo, el apóstol (Hch 9:15; Fil 3:7-9).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   tr:"¡Saulo no fue destruido! Jesús lo transformó en Pablo, el apóstol (Hch 9:15).",
   dib:[
    "......AAAAA.......",
@@ -104,6 +107,7 @@ registrarCreencia({num:10,n:"SALVACIÓN",ally:"Zaqueo",piece:"El Manantial Abier
   ef:"Un hombre de túnica blanca y filacteria grande, que ora mirando a los demás.\n\nSu mentira: «Dios me acepta porque soy mejor que los demás.»\n\nCómo vencerlo: El publicano que pidió misericordia volvió justificado; el que se enaltece será humillado (Lc 18:14).",
   tint:0xff9a9a,
   hc:30,
+  k:"figura",
   dib:[
    "......WWWWW.......",
    ".....WWWWWWW......",

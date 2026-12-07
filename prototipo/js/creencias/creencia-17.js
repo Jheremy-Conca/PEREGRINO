@@ -7,6 +7,7 @@ registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Do
   ef:"Un siervo con una pala, junto al hoyo donde enterró el talento que le dio su señor.\n\nSu mentira: «Yo no tengo ningún don. Mejor lo escondo y no arriesgo nada.»\n\nCómo vencerlo: Usar lo que Dios te dio, aunque parezca poco: «Bien, buen siervo y fiel; sobre poco has sido fiel» (Mt 25:21).",
   tint:0xffffff,
   hc:10,
+  k:"figura",
   dib:[
    "..................",
    ".....bbbbb........",
@@ -34,6 +35,7 @@ registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Do
   ef:"Un ojo gigante con corona que mira a los demás miembros por encima.\n\nSu mentira: «Yo no necesito a nadie. Los demás dones valen menos que el mío.»\n\nCómo vencerlo: Dios ordenó el cuerpo para que se cuiden unos a otros: «si un miembro padece, todos se duelen con él» (1 Co 12:26).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "......G.G.G.......",
    "......GGGGG.......",
@@ -61,6 +63,7 @@ registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Do
   ef:"Siete hermanos que repiten el nombre de Jesús como una fórmula mágica, sin conocerlo.\n\nSu mentira: «Copia las palabras y tendrás el poder. No hace falta conocer a Jesús.»\n\nCómo vencerlo: El poder no se imita: viene del Espíritu a quien conoce a Jesús y ama como él (Hch 19:15; 1 Co 13:2).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "..................",
    "..bb....bb....bb..",
@@ -88,6 +91,7 @@ registrarCreencia({num:17,n:"LOS DONES",ally:"Dorcas",piece:"El Taller de los Do
   ef:"Una figura encogida detrás de un escudo, con ojos asustados que espían.\n\nSu mentira: «No sirves para nada. Deja que lo hagan otros.»\n\nCómo vencerlo: Dios no pide que seas grande sino disponible: él «produce en vosotros así el querer como el hacer» (Fil 2:13).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..................",
    "........aaaa......",

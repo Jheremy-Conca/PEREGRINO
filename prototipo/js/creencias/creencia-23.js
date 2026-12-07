@@ -7,6 +7,7 @@ registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",ti
   ef:"Una carta de divorcio rota en dos mitades, con el sello rojo partido.\n\nSu mentira: «Si ya no hay amor, cualquier motivo basta para separarse.»\n\nCómo vencerlo: «Lo que Dios juntó, no lo separe el hombre» (Mt 19:6): el matrimonio es un pacto para toda la vida.",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    ".gGGGGGGg.gGGGGGg.",
@@ -34,6 +35,7 @@ registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",ti
   ef:"Una filistea de cabello negro y vestido violeta, con tijeras en la mano y un mechón cortado a sus pies.\n\nSu mentira: «El amor no necesita compartir la misma fe.»\n\nCómo vencerlo: Unirse solo con quien sirve al mismo Dios (2 Co 6:14). Así no se entrega la fuerza que Dios da.",
   tint:0xbbddff,
   hc:15,
+  k:"persona",
   dib:[
    "....KKKKK.........",
    "...KKKKKKK........",
@@ -61,6 +63,7 @@ registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",ti
   ef:"Una mujer de velo rojo que llama desde la esquina al anochecer. Su casa es camino al sepulcro (Pr 7:27).\n\nSu mentira: «Unas horas de placer no le hacen daño a nadie.»\n\nCómo vencerlo: Guardar el corazón y huir; el séptimo mandamiento sigue en pie: «No cometerás adulterio» (Éx 20:14).",
   tint:0xffd9a0,
   hc:20,
+  k:"figura",
   dib:[
    "..Y...............",
    ".YY.....rrrr......",
@@ -88,6 +91,7 @@ registrarCreencia({num:23,n:"LA FAMILIA",ally:"Ana",piece:"El Altar Familiar",ti
   ef:"Ofni y Finees, sacerdotes de lino blanco; uno clava el garfio de tres dientes en la carne del sacrificio.\n\nSu mentira: «Un padre no debe estorbar a sus hijos; que hagan lo que quieran.»\n\nCómo vencerlo: Criar a los hijos «en disciplina y amonestación del Señor» (Ef 6:4) y honrar a Dios antes que a ellos (1 S 2:29).",
   tint:0xff9a9a,
   hc:30,
+  k:"persona",
   dib:[
    ".......RRr........",
    "..KKKK.RrR..KKKK..",

@@ -7,6 +7,7 @@ registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en l
   ef:"Un rostro gris de piedra con la boca cosida y ojos rojos.\n\nSu mentira: «Dios ya no le habla a nadie. Estás solo.»\n\nCómo vencerlo: Dios habla a su pueblo: «no hará nada sin que revele su secreto a sus siervos los profetas» (Am 3:7).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "....aaaaaaaaaa....",
    "...aAAAAAAAAAAa...",
@@ -34,6 +35,7 @@ registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en l
   ef:"Un bufón de dos colores que se ríe de todo lo que Dios dice.\n\nSu mentira: «¿Profecías? Puros cuentos. Ríete y no les hagas caso.»\n\nCómo vencerlo: «No menospreciéis las profecías»: Dios las da para edificar, exhortar y consolar (1 Ts 5:20; 1 Co 14:3).",
   tint:0xbbddff,
   hc:15,
+  k:"figura",
   dib:[
    "..O.........U.....",
    "..OO.......UU.....",
@@ -61,6 +63,7 @@ registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en l
   ef:"Un falso profeta con el yugo de madera roto que le quitó a Jeremías.\n\nSu mentira: «Dios me dijo que todo saldrá bien. No hace falta probar lo que digo.»\n\nCómo vencerlo: Probar todo con la Palabra: el profeta verdadero dice lo que Dios dice, y su palabra se cumple (Jer 28:9, 15).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "......WWWWW.......",
    ".....WWWWWWW......",
@@ -88,6 +91,7 @@ registrarCreencia({num:18,n:"LA PROFECÍA",ally:"Samuel",piece:"La Antorcha en l
   ef:"Una figura con los ojos vendados que avanza a tientas.\n\nSu mentira: «No examines nada: o lo crees todo, o no crees nada.»\n\nCómo vencerlo: «Examinadlo todo; retened lo bueno» (1 Ts 5:21): la Biblia es la regla para probar todo mensaje.",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "......bbbbb.......",
    ".....bbbbbbb......",

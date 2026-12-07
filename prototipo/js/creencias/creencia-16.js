@@ -7,6 +7,7 @@ registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La M
   ef:"Una figura altiva con corona, de pie sobre un pedestal dorado, que mira a todos desde arriba.\n\nSu mentira: «Que otro lave los pies. Tú mereces el primer lugar.»\n\nCómo vencerlo: Jesús, el Maestro, tomó la toalla y lavó los pies: «Ejemplo os he dado» (Jn 13:15).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "......G.G.G.......",
    "......GGGGG.......",
@@ -34,6 +35,7 @@ registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La M
   ef:"Una masa blanca e inflada, con ojos rojos, que crece y crece sobre la mesa.\n\nSu mentira: «Un poquito de pecado no hace daño. Nadie lo nota.»\n\nCómo vencerlo: «Un poco de levadura leuda toda la masa»: Cristo, nuestra pascua, nos limpia (1 Co 5:6-7).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..................",
    "......aaaaa.......",
@@ -61,6 +63,7 @@ registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La M
   ef:"Un discípulo de manto oscuro con una bolsa de monedas, que sale a la noche.\n\nSu mentira: «Puedes sentarte a la mesa con Jesús y seguir con tu plan a escondidas.»\n\nCómo vencerlo: Examinarse con sinceridad y entregarle a Jesús todo el corazón: «Pruébese cada uno a sí mismo» (1 Co 11:28).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "......vvvvv.......",
    ".....vvvvvvv......",
@@ -88,6 +91,7 @@ registrarCreencia({num:16,n:"LA SANTA CENA",ally:"María de Betania",piece:"La M
   ef:"Una máscara de piedra, fría y hueca, que repite gestos sin vida.\n\nSu mentira: «Es solo una costumbre. Cúmplela y no pienses.»\n\nCómo vencerlo: La Cena no es un rito vacío: recordamos a Jesús y anunciamos su muerte «hasta que él venga» (1 Co 11:26).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "....SSSSSSSSSS....",
    "...SSSSSSSSSSSS...",

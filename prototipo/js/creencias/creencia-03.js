@@ -7,6 +7,7 @@ registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",ti
   ef:"Dos ídolos de Babilonia, atados sobre un animal cansado.\n\nSu mentira: «Dios está lejos; necesitas un dios que puedas ver y cargar.»\n\nCómo vencerlo: Los ídolos tienen que ser cargados; Dios carga a su pueblo desde el vientre hasta la vejez (Is 46:1-4).",
   tint:0xffffff,
   hc:10,
+  k:"espiritu",
   dib:[
    "...G.......G......",
    "..GGG.....GGG.....",
@@ -34,6 +35,7 @@ registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",ti
   ef:"Un juez con mazo, que solo busca castigar.\n\nSu mentira: «El Dios del Antiguo Testamento es duro y vengativo.»\n\nCómo vencerlo: Él mismo se describe misericordioso, lento para la ira y grande en amor (Éx 34:6-7).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "......WWWWW.......",
    ".....WWWWWWW......",
@@ -61,6 +63,7 @@ registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",ti
   ef:"Un espejo roto que muestra una cara torcida.\n\nSu mentira: «El Padre no es como Jesús: es más severo.»\n\nCómo vencerlo: Jesús dijo: «El que me ha visto a mí, ha visto al Padre» (Jn 14:9).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "...GGGGGGGGGGGG...",
    "..GggggggggggggG..",
@@ -88,6 +91,7 @@ registrarCreencia({num:3,n:"EL PADRE",ally:"Abraham",piece:"Fuente del Padre",ti
   ef:"Una figura con cuernos que señala y lleva una lista de cargos.\n\nSu mentira: Satanás acusa a Dios de injusto y a nosotros de no tener perdón.\n\nCómo vencerlo: El Padre mismo nos ama y dio a su Hijo para darnos vida (Jn 16:27; 1 Jn 4:9).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..r............r..",
    "..rr..NNNNNN..rr..",

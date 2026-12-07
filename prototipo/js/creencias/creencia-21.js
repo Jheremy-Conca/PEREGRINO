@@ -7,6 +7,7 @@ registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas
   ef:"Un hombre rico de túnica morada y gorro de oro, junto a sus sacos de grano.\n\nSu mentira: «Lo que tengo es mío. Guárdalo todo y diviértete.»\n\nCómo vencerlo: «La vida del hombre no consiste en la abundancia de los bienes» (Lc 12:15): ser rico para con Dios.",
   tint:0xffffff,
   hc:10,
+  k:"figura",
   dib:[
    "....GGGGGG........",
    "...GVVVVVVG.......",
@@ -34,6 +35,7 @@ registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas
   ef:"Una langosta enorme y verde, de ojos rojos, lista para comerse la cosecha.\n\nSu mentira: «Si das a Dios, te quedarás sin nada.»\n\nCómo vencerlo: Confiar y devolver a Dios lo suyo: él promete reprender al devorador (Mal 3:11).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..E..........E....",
    "...E........E.....",
@@ -61,6 +63,7 @@ registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas
   ef:"Un saco de tela con ojos rojos y un agujero por donde se escapan las monedas.\n\nSu mentira: «Primero lo tuyo. La casa de Dios puede esperar.»\n\nCómo vencerlo: Poner primero la casa de Dios: «Subid al monte, traed madera y reedificad la casa» (Hag 1:8).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    ".......l..l.......",
    "......llllll......",
@@ -88,6 +91,7 @@ registrarCreencia({num:21,n:"LA MAYORDOMÍA",ally:"Bernabé",piece:"Las Ventanas
   ef:"Un siervo con la piel blanca de lepra, cargando dos talentos de plata.\n\nSu mentira: «Aprovecha: toma lo que puedas, nadie lo sabrá.»\n\nCómo vencerlo: Ser fiel en lo poco: «El que es fiel en lo muy poco, también en lo más es fiel» (Lc 16:10).",
   tint:0xff9a9a,
   hc:30,
+  k:"persona",
   dib:[
    ".....bbbbbb.......",
    "....bbbbbbbb......",

@@ -7,6 +7,7 @@ registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Ata
   ef:"Una reina con corona alta, ojos pintados y un pergamino de amenaza en la mano.\n\nSu mentira: «Mañana a esta hora acabaré contigo. Estás solo: nadie más es fiel.»\n\nCómo vencerlo: Dios siempre guarda un pueblo fiel: se reservó siete mil que no se arrodillaron ante Baal (1 Re 19:18).",
   tint:0xffffff,
   hc:10,
+  k:"persona",
   dib:[
    ".....G.G.G........",
    ".....GYGYG........",
@@ -34,6 +35,7 @@ registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Ata
   ef:"Un lobo gris con piel de oveja a medio caer, que se acerca al rebaño.\n\nSu mentira: «Soy uno de ustedes. Síganme a mí, no a la Palabra.»\n\nCómo vencerlo: Velar y probar todo con la Palabra: Pablo avisó que vendrían lobos y hablarían cosas perversas (Hch 20:29-31).",
   tint:0xbbddff,
   hc:15,
+  k:"figura",
   dib:[
    "..................",
    "..A.A.............",
@@ -61,6 +63,7 @@ registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Ata
   ef:"Una figura con cuernos de cordero y voz de dragón que hace caer fuego del cielo.\n\nSu mentira: «Mira mis señales: eso prueba que vengo de Dios.»\n\nCómo vencerlo: La señal no prueba la verdad: el remanente guarda los mandamientos de Dios y tiene el testimonio de Jesús (Ap 12:17; 19:10).",
   tint:0xffd9a0,
   hc:20,
+  k:"figura",
   dib:[
    "....O.......O.....",
    "...OYO.....OYO....",
@@ -88,6 +91,7 @@ registrarCreencia({num:13,n:"EL REMANENTE",ally:"Daniel",piece:"La Torre del Ata
   ef:"Una gran ciudad dorada que se agrieta: la religión apóstata de Roma y de las iglesias que dejaron la Reforma.\n\nSu mentira: «Todas las religiones son lo mismo. Bebe de mi copa y no preguntes.»\n\nCómo vencerlo: Dios llama a su pueblo con amor: «Salid de ella, pueblo mío» (Ap 18:4). Su verdad se prueba con la Escritura.",
   tint:0xff9a9a,
   hc:30,
+  k:"figura",
   dib:[
    ".......YY.........",
    "......GYYG........",

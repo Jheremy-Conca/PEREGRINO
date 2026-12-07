@@ -7,6 +7,7 @@ registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de 
   ef:"Una figura sin cuerpo sentada en una nube, con un arpa y nada que hacer.\n\nSu mentira: «El cielo es flotar en una nube sin cuerpo, lejos de esta tierra.»\n\nCómo vencerlo: Dios hará «cielos nuevos y tierra nueva» (2 P 3:13): un hogar real para personas reales.",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "..................",
    "......GGGGG.......",
@@ -34,6 +35,7 @@ registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de 
   ef:"Una figura encorvada, como un perro, junto a la puerta cerrada de la ciudad.\n\nSu mentira: «Entraré a la ciudad con mis pecados; Dios no puede dejarme afuera.»\n\nCómo vencerlo: Solo entran los que lavan sus ropas (Ap 22:14); en la tierra nueva el pecado no entra jamás.",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..........GGGGGGGG",
    "..........GYYYYYYG",
@@ -61,6 +63,7 @@ registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de 
   ef:"Una figura gris que bosteza sentada en un banco, mirando un reloj.\n\nSu mentira: «La eternidad será aburrida: siglos sin nada nuevo que hacer.»\n\nCómo vencerlo: Edificarán, plantarán, aprenderán y servirán (Is 65:21; Ap 22:3): siempre habrá nuevas maravillas que admirar.",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "..................",
    "......aaaa........",
@@ -88,6 +91,7 @@ registrarCreencia({num:28,n:"TIERRA NUEVA",ally:"Isaías",piece:"Las Puertas de 
   ef:"Una sombra negra de muchas caras y ojos rojos: la raíz de todo mal.\n\nSu mentira: «Volveré a levantarme; el universo nunca se librará de mí.»\n\nCómo vencerlo: «La aflicción no se levantará dos veces» (Nah 1:9): Dios hace nuevas todas las cosas (Ap 21:5).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    ".......KKKK.......",
    ".....KKKKKKKK.....",

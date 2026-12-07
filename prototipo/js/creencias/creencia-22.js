@@ -7,6 +7,7 @@ registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Bla
   ef:"Un hombre dormido bajo su manta azul, roncando «Zz» a media mañana.\n\nSu mentira: «Un poco de sueño, un poco de descanso… mañana empiezas a cuidarte.»\n\nCómo vencerlo: Aprender de la hormiga (Pr 6:6) y cuidar el cuerpo, que es templo del Espíritu.",
   tint:0xffffff,
   hc:10,
+  k:"figura",
   dib:[
    "...........KKK....",
    "............K.....",
@@ -34,6 +35,7 @@ registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Bla
   ef:"Un rey de corona dorada y túnica roja que levanta una copa de oro del templo.\n\nSu mentira: «Bebe y diviértete. Nada de lo que hagas tiene consecuencias.»\n\nCómo vencerlo: «El vino es escarnecedor» (Pr 20:1): el templo del Espíritu se guarda limpio de alcohol, tabaco y drogas.",
   tint:0xbbddff,
   hc:15,
+  k:"persona",
   dib:[
    "......G.G.G.......",
    "......GGGGG.......",
@@ -61,6 +63,7 @@ registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Bla
   ef:"Un hombre de ojos inquietos que esconde un manto babilónico y un lingote de oro.\n\nSu mentira: «Solo míralo. Mirar no hace daño.»\n\nCómo vencerlo: Poner los ojos en lo bueno: «No pondré delante de mis ojos cosa injusta» (Sal 101:3).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    ".....LLLLLL.......",
    "....LLLLLLLL......",
@@ -88,6 +91,7 @@ registrarCreencia({num:22,n:"LA CONDUCTA",ally:"José",piece:"Las Vestiduras Bla
   ef:"Un camaleón verde de ojos que giran, con manchas que cambian de color.\n\nSu mentira: «Sé igual que todos. Si no te notan, no te molestan.»\n\nCómo vencerlo: «No os conforméis a este siglo, sino transformaos» (Ro 12:2): ser luz, no camuflaje.",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..................",
    "......EEEEE.......",

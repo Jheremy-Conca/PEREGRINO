@@ -7,6 +7,7 @@ registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfa
   ef:"Un frasco de laboratorio con algo verde que burbujea.\n\nSu mentira: «El ser humano no tiene Padre: es producto del azar.»\n\nCómo vencerlo: Lucas termina la genealogía en «Adán, hijo de Dios» (Lc 3:38).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    ".......SSSS.......",
    "........uu........",
@@ -34,6 +35,7 @@ registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfa
   ef:"Un alma azul que huye del cuerpo.\n\nSu mentira: «El alma es una parte aparte que sale del cuerpo y sigue consciente.»\n\nCómo vencerlo: El hombre llegó a ser un ser viviente: polvo más aliento de vida (Gn 2:7; Sal 146:4).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    "..........uuuu....",
    "........uuUUUUu...",
@@ -61,6 +63,7 @@ registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfa
   ef:"Un fruto rojo con lengua partida.\n\nSu mentira: «No moriréis; seréis como Dios.» La primera mentira.\n\nCómo vencerlo: Dios había dicho la verdad: el pecado trajo la muerte (Gn 2:17; Ro 5:12).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "........b.........",
    "........bEE.......",
@@ -88,6 +91,7 @@ registrarCreencia({num:7,n:"NATURALEZA HUMANA",ally:"Adán",piece:"Casa del Alfa
   ef:"Un corazón de piedra agrietado.\n\nSu mentira: «Puedo cambiar mi corazón con mi propio esfuerzo.»\n\nCómo vencerlo: Solo Dios crea un corazón limpio y nos reconcilia por Cristo (Sal 51:10; 2 Co 5:18).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "..................",
    "...aaaa....aaaa...",

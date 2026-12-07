@@ -7,6 +7,7 @@ registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol J
   ef:"Una sombra de muchas caras que arrastra cadenas rotas entre los sepulcros.\n\nSu mentira: «Lo que te ata es más fuerte que Jesús; nunca serás libre.»\n\nCómo vencerlo: Cristo nos libró de la potestad de las tinieblas (Col 1:13). El hombre de Gadara quedó sentado, vestido y en su juicio cabal.",
   tint:0xffffff,
   hc:10,
+  k:"espiritu",
   dib:[
    "...V....VV...V....",
    "..VVV..VVVV.VVV...",
@@ -34,6 +35,7 @@ registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol J
   ef:"Un rey enorme con corona de oro, de pie sobre los muros de Babilonia.\n\nSu mentira: «Todo esto lo edifiqué yo, con mi poder y para mi gloria.»\n\nCómo vencerlo: Morir al yo: el que se humilla ante Dios recibe una vida nueva (Lc 9:23; Dn 4:37).",
   tint:0xbbddff,
   hc:15,
+  k:"persona",
   tr:"¡Nabucodonosor no fue destruido! Alzó los ojos al cielo y alabó a Dios (Dn 4:34).",
   dib:[
    "....G.G.G.G.......",
@@ -77,6 +79,7 @@ registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol J
   ef:"Un gobernador burlón con turbante, que señala un muro a medio construir.\n\nSu mentira: «¿Para qué orar y leer? Esa obra nunca se terminará.»\n\nCómo vencerlo: Orar y velar: Nehemías oró a Dios y puso guardia, y el muro se terminó (Neh 4:9; 6:15).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "....WWWWWW........",
    "...WWCWWWWW.......",
@@ -104,6 +107,7 @@ registrarCreencia({num:11,n:"CRECER EN CRISTO",ally:"Timoteo",piece:"El Árbol J
   ef:"Un gigante con casco de bronce, una lanza enorme y un escudo.\n\nSu mentira: «Eres pequeño; esta batalla no la puedes ganar.»\n\nCómo vencerlo: La batalla es del Señor: David venció en su nombre (1 Sa 17:45-47). Mayor es el que está en nosotros (1 Jn 4:4).",
   tint:0xff9a9a,
   hc:30,
+  k:"persona",
   dib:[
    "....gggggg......S.",
    "...gGGGGGGg....SSS",

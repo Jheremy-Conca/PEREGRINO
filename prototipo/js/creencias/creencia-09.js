@@ -7,6 +7,7 @@ registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piec
   ef:"Un rollo de cuentas sin fin, atado con una cadena.\n\nSu mentira: «Tu pecado es tan grande que nada puede pagarlo.»\n\nCómo vencerlo: El Cordero fue inmolado y con su sangre nos redimió; la vida eterna es un regalo (Ap 5:9; Ro 6:23).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "....pPPPPPPPPp....",
    "...pPPPPPPPPPPp...",
@@ -34,6 +35,7 @@ registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piec
   ef:"El dios de Moab: un ídolo oscuro con fuego en el altar a sus pies.\n\nSu mentira: «Dios está enojado; tienes que darle lo más valioso para calmarlo.»\n\nCómo vencerlo: No compramos el amor de Dios: Él nos amó primero y dio a su propio Hijo (1 Jn 4:10; Jn 3:16).",
   tint:0xbbddff,
   hc:15,
+  k:"espiritu",
   dib:[
    "......vvvvv.......",
    ".....vNNNNNv......",
@@ -61,6 +63,7 @@ registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piec
   ef:"Un capataz encapuchado, con látigo y cadenas.\n\nSu mentira: «Eres mío; nadie puede pagar tu rescate.»\n\nCómo vencerlo: Cristo dio su vida en rescate: fuimos comprados por precio (Mt 20:28; 1 Co 6:20).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "......rrrrr.......",
    ".....rrrrrrr......",
@@ -88,6 +91,7 @@ registrarCreencia({num:9,n:"MUERTE Y RESURRECCIÓN",ally:"María Magdalena",piec
   ef:"Una tumba de roca con la piedra sellada.\n\nSu mentira: «Cristo sigue muerto; la fe es solo un recuerdo.»\n\nCómo vencerlo: La tumba quedó vacía: Cristo resucitó, primicias de los que duermen (1 Co 15:17, 20).",
   tint:0xff9a9a,
   hc:30,
+  k:"idea",
   dib:[
    "...aaaaaaaaaaa....",
    "..aAAAAAAAAAAAa...",

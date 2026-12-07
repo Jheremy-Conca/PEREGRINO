@@ -7,6 +7,7 @@ registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la 
   ef:"Un ángel caído, con alas rotas y la corona torcida.\n\nSu mentira: «Seré semejante al Altísimo.» Quiso el trono de Dios, pero no su amor.\n\nCómo vencerlo: Fue vencido en el cielo y arrojado a la tierra; Jesús lo vio caer como un rayo (Ap 12:9; Lc 10:18).",
   tint:0xffffff,
   hc:10,
+  k:"espiritu",
   dib:[
    "..a.....GgG....a..",
    ".aAa...G.G.G..aAa.",
@@ -34,6 +35,7 @@ registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la 
   ef:"Un ídolo de bronce con cabeza de toro y un horno encendido en el pecho.\n\nSu mentira: Dios de los amonitas, al que se le ofrecían hasta los hijos (Lv 18:21; 2 Re 23:10). Pide lo que más amas y no da nada.\n\nCómo vencerlo: Dios dice que nunca pidió eso (Jer 32:35); detrás de los ídolos estaban los demonios (Dt 32:17).",
   tint:0xbbddff,
   hc:15,
+  k:"espiritu",
   dib:[
    ".g..............g.",
    ".gg............gg.",
@@ -61,6 +63,7 @@ registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la 
   ef:"El dios cananeo de la tormenta, con casco de cuernos y un rayo en la mano.\n\nSu mentira: «Puedes servir a Dios y a Baal a la vez.»\n\nCómo vencerlo: En el Carmelo Baal no respondió; el Señor respondió con fuego (1 Re 18:21, 38).",
   tint:0xffd9a0,
   hc:20,
+  k:"espiritu",
   dib:[
    "....S......S...Y..",
    "....SS....SS..YY..",
@@ -88,6 +91,7 @@ registrarCreencia({num:8,n:"EL GRAN CONFLICTO",ally:"Elías",piece:"Torre de la 
   ef:"Un dragón escarlata de varias cabezas, con coronas.\n\nSu mentira: Acusa a Dios de injusto y dice que su ley no se puede obedecer.\n\nCómo vencerlo: En la cruz el príncipe de este mundo fue echado fuera; lo vencen por la sangre del Cordero (Jn 12:31; Ap 12:11).",
   tint:0xff9a9a,
   hc:30,
+  k:"figura",
   dib:[
    ".G.G..G.G..G.G....",
    ".rrr..rrr..rrr....",

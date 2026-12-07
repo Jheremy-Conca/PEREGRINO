@@ -7,6 +7,7 @@ registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angula
   ef:"Un rey con tocado de rayas azul y oro y un látigo en la mano.\n\nSu mentira: «¿Quién es el Señor para que yo lo obedezca? Tu pueblo no saldrá a adorar.»\n\nCómo vencerlo: Dios llama a su pueblo a salir para adorarlo, y ningún poder lo detiene (Éx 5:1; 12:31; 1 Pe 2:9).",
   tint:0xffffff,
   hc:10,
+  k:"persona",
   dib:[
    "......GGGGG.......",
    ".....UGUGUGU......",
@@ -34,6 +35,7 @@ registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angula
   ef:"Un hombre de túnica fina que cierra con llave la puerta de la iglesia.\n\nSu mentira: «Esta iglesia es mía; aquí se hace lo que yo digo.»\n\nCómo vencerlo: Cristo es la cabeza (Col 1:18). En su cuerpo cada miembro es necesario y se recibe a los hermanos (1 Co 12:21; 3 Jn 11).",
   tint:0xbbddff,
   hc:15,
+  k:"persona",
   dib:[
    "..............BBBB",
    "....bbbbb.....BbbB",
@@ -61,6 +63,7 @@ registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angula
   ef:"Dos sumos sacerdotes con mitra que sostienen un rollo sellado: «PROHIBIDO».\n\nSu mentira: «Callen. Nadie habla de Jesús sin nuestro permiso.»\n\nCómo vencerlo: La iglesia recibe su autoridad de Cristo: hay que obedecer a Dios antes que a los hombres (Hch 4:19-20; 5:29).",
   tint:0xffd9a0,
   hc:20,
+  k:"persona",
   dib:[
    "..WWW.......WWW...",
    "..WGW.......WGW...",
@@ -88,6 +91,7 @@ registrarCreencia({num:12,n:"LA IGLESIA",ally:"Priscila",piece:"La Piedra Angula
   ef:"Un levita con un incensario humeante y la tierra resquebrajada a sus pies.\n\nSu mentira: «Todos somos santos; nadie tiene derecho a guiarnos.»\n\nCómo vencerlo: Cristo es la cabeza de la iglesia y llama a quienes la guían; la iglesia se edifica con humildad y orden (Nm 16:5; 1 Co 14:40).",
   tint:0xff9a9a,
   hc:30,
+  k:"persona",
   dib:[
    "............AA....",
    "...........A..A...",

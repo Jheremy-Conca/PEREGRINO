@@ -7,6 +7,7 @@ registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Co
   ef:"Un rey con corona y aureola falsas.\n\nSu mentira: «Yo soy el Cristo», sin cumplir las profecías.\n\nCómo vencerlo: Jesús nació en Belén y cumplió lo anunciado siglos antes (Miq 5:2; Is 53:5).",
   tint:0xffffff,
   hc:10,
+  k:"idea",
   dib:[
    "...GGGGGGGGGGG....",
    "..G...G.G.G...G...",
@@ -34,6 +35,7 @@ registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Co
   ef:"Una pizarra que solo da lecciones.\n\nSu mentira: «Jesús fue un buen maestro, pero no Dios.»\n\nCómo vencerlo: El Verbo era Dios, y por Él fueron hechas todas las cosas (Jn 1:1-3; Col 1:16).",
   tint:0xbbddff,
   hc:15,
+  k:"idea",
   dib:[
    ".BBBBBBBBBBBBBBBB.",
    ".BeeeeeeeeeeeeeeB.",
@@ -61,6 +63,7 @@ registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Co
   ef:"Un fantasma que parece una persona, pero no tiene cuerpo.\n\nSu mentira: «Jesús solo parecía humano.»\n\nCómo vencerlo: Todo espíritu que confiesa que Jesucristo vino en carne es de Dios (1 Jn 4:2).",
   tint:0xffd9a0,
   hc:20,
+  k:"idea",
   dib:[
    "......WWWWWW......",
    "....WWWWWWWWWW....",
@@ -88,6 +91,7 @@ registrarCreencia({num:4,n:"EL HIJO",ally:"Juan el Bautista",piece:"Trono del Co
   ef:"La serpiente antigua, coronada.\n\nSu mentira: El enemigo que engañó en el Edén y quiere seguir reinando.\n\nCómo vencerlo: Cristo, la Simiente prometida, la hirió en la cabeza: su victoria es segura (Gn 3:15; Ap 12:9).",
   tint:0xff9a9a,
   hc:30,
+  k:"figura",
   dib:[
    "........G.G.G.....",
    "........GGGGG.....",

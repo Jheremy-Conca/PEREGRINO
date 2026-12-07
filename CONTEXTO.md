@@ -56,17 +56,22 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 - **Idea del autor: jefes que se transforman.** Algunos antagonistas cambiaron: Saulo terminó siguiendo a Jesús y Nabucodonosor reconoció al Dios verdadero (Dn 4:34-37). Pueden ser jefes que, al ser vencidos, se convierten en aliados. También Manasés (2 Cr 33:12-13). **Hecho en la creencia 10** (Saulo → Pablo) **y en la creencia 11** (Nabucodonosor alaba al Rey del cielo) (campo `"transformacion"` del nivel en el JSON).
 
 ### Ciudad de Sion (planeada, no implementada)
-Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8), La Tumba Vacía (9).
+Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8), La Tumba Vacía (9), El Manantial Abierto (10), El Árbol Junto a las Aguas (11), La Piedra Angular (12), La Torre del Atalaya (13). Hoy el prototipo solo muestra el nombre de la pieza al completar la creencia.
 
 ## 4. Estado actual del prototipo
 
-- **Prototipo jugable**: https://claude.ai/artifact/Vfp1GakuPDx14U1UCt1o8m (archivo `peregrino-prototipo.html`, una sola página).
+- **Prototipo jugable**: https://claude.ai/artifact/RYB3Lsuks2qSZ1pkvQQvWB (carpeta `prototipo/`, se abre con `prototipo/index.html`).
 - **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
-- Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript, sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código.
+- Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript sin módulos (scripts normales, funciona abriendo el archivo directamente), sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código, progreso en localStorage (`pgs`).
+- **Organización en archivos (7 dic 2026, pedido del autor para que ningún archivo se sature):**
+  - `contenido/creencias.json` es la **única fuente del contenido**: retos, fichas, aliado, pieza, nombre corto y también los **dibujos de los jefes** (`dibujo` y `dibujoTransformado` de cada nivel, 14 filas de 18 letras; cada letra es un color de la paleta `BPAL` de `js/graficos.js`).
+  - `python3 herramientas/generar_creencias.py` crea `prototipo/js/creencias/creencia-NN.js` (uno por creencia) y actualiza la lista de scripts de `index.html`. Esos archivos no se editan a mano.
+  - El código del juego está dividido por tema: `js/base.js` (constantes, sonido, registro de creencias), `js/personajes.js`, `js/graficos.js`, `js/ui.js`, `js/escenas/` (`select.js`, `mapa.js`, `batalla.js`) y `js/main.js` (arranque). El orden de carga está en `index.html`.
+  - Para publicar el artifact se suben todos los archivos de `prototipo/` con sus rutas.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
 - **Contenido**: creencias **1 a 13 completas** (20 retos cada una, 4 jefes cada una). La creencia 14 aparece como "Próximamente". Todo en `contenido/creencias.json`.
-- **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/json_a_prototipo.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
-- **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/json_a_prototipo.py 2`. Solo la creencia 3 sigue en el borrador anterior.
+- **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/generar_creencias.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
+- **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/generar_creencias.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Creencia 3 rehecha con el libro** (7 dic 2026): basada en el capítulo 3 («Dios el Padre»). Notas en `docs/creencia-03-notas.md`. Con esto, las **creencias 1 a 3 ya están rehechas** con el libro y se generan desde el JSON.
 - **Creencia 4 escrita con el libro** (7 dic 2026): primera creencia nueva, basada en el capítulo 4 («Dios el Hijo»). Jefes con base de serpiente (Gn 3:15; Nm 21). Notas en `docs/creencia-04-notas.md`. El prototipo la muestra en el menú; el mapa se ajustó para que la etiqueta del nivel 1 no se encime con el texto.
 - **Creencia 5 escrita con el libro** (7 dic 2026): basada en el capítulo 5 («Dios el Espíritu Santo»). Jefes con base de nube oscura (la idea de una fuerza sin rostro). Notas en `docs/creencia-05-notas.md`. El menú se compactó para que entren seis botones.
@@ -187,11 +192,13 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | Archivo | Para qué |
 |---|---|
 | `CONTEXTO.md` | Este resumen (fuente de verdad) |
-| `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
-| `prototipo/peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
+| `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada). **No está en el repositorio**: falta subirlo |
+| `prototipo/index.html` | Entrada del prototipo: carga Phaser y los scripts en orden |
+| `prototipo/js/` | Código del juego por tema (base, personajes, gráficos, interfaz, escenas, arranque) y `creencias/` (generado, uno por creencia) |
+| `prototipo/css/estilo.css` | Estilo de la página |
 | `contenido/creencias.json` | Contenido de las creencias 1 a 13: 260 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
 | `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 13) |
-| `herramientas/json_a_prototipo.py` | Copia una creencia del JSON al prototipo |
+| `herramientas/generar_creencias.py` | Genera `prototipo/js/creencias/` desde el JSON y actualiza `index.html` |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |
 
 ## 12. Cómo retomar en una conversación nueva

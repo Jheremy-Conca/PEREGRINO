@@ -1,0 +1,29 @@
+// personajes.js: personajes jugables, sus habilidades y cómo se desbloquean.
+// Personajes jugables. t = habilidad: pista, golpe, escudo, vida (+2 vidas) o luz (+15 Luz).
+// u = cómo se desbloquea: {b: creencia (índice), lv: nivel (índice)}; sin u, disponible desde el inicio.
+// tr = se desbloquea al transformarse un jefe (no al completar la creencia).
+const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',vida:'+2 VIDAS',luz:'+15 LUZ'};
+const ABD={pista:'una pista gratis',golpe:'tu próximo acierto será crítico',escudo:'te cubre del próximo error',vida:'recuperas 2 vidas',luz:'ganas 15 de Luz'};
+const HEROES=[
+ {k:'moi',n:'MOISÉS',t:'pista',why:'Habló con Dios cara a cara (Éx 33:11).',hair:0xe9e4d6,shirt:0x8a5a2b,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'dav',n:'DAVID',t:'golpe',why:'Venció a Goliat en el nombre del Señor.',hair:0x4a2e1b,shirt:0xb0452f,extra:[1,7.3,6,.6,0xf2b632]},
+ {k:'ped',n:'PEDRO',t:'escudo',why:'Cayó, fue restaurado y quedó firme (Jn 21).',hair:0x7a5a3a,shirt:0x2d6cdf,extra:[6.2,6,1.6,1.6,0xc9b98f]},
+ {k:'esd',n:'ESDRAS',t:'pista',why:'Escriba que estudió la ley y la enseñó (Esd 7:10).',u:{b:0,lv:3},hair:0xe9e4d6,shirt:0x2d4f9c,beard:1,extra:[6.2,4.5,1.6,2.5,0xf4e4bc]},
+ {k:'jua',n:'JUAN',t:'luz',why:'«Dios es luz» (1 Jn 1:5).',u:{b:1,lv:3},hair:0xc8902f,shirt:0xc8323c,extra:[6.4,4.6,1.2,1.6,0xffd34d]},
+ {k:'abr',n:'ABRAHAM',t:'escudo',why:'«Yo soy tu escudo» (Gn 15:1).',u:{b:2,lv:3},hair:0xe9e4d6,shirt:0xb07a52,beard:1,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'jbt',n:'JUAN EL BAUTISTA',t:'escudo',why:'Se mantuvo firme ante Herodes.',u:{b:3,lv:3},hair:0x2a1a10,shirt:0xa8751a,beard:1,bc:0x2a1a10,extra:[7.1,3,.5,7,0x6b4a2b]},
+ {k:'bez',n:'BEZALEL',t:'luz',why:'Lleno del Espíritu para construir (Éx 31:3).',u:{b:4,lv:3},hair:0x6b4a2b,shirt:0x5a3b6b,extra:[6.4,5.6,1.6,1,0x9aa0b4]},
+ {k:'job',n:'JOB',t:'vida',why:'Dios le devolvió el doble (Job 42:10).',u:{b:5,lv:3},hair:0x9a9aae,shirt:0x8a5a3a,beard:1,bc:0x9a9aae,extra:[6.5,7,1,1,0xf4e4bc]},
+ {k:'ada',n:'ADÁN',t:'vida',why:'Dios le sopló aliento de vida (Gn 2:7).',u:{b:6,lv:3},hair:0x6b4a2b,shirt:0x2f4a34,extra:[6.4,4.6,1.4,1.2,0x6f9a4a]},
+ {k:'eli',n:'ELÍAS',t:'golpe',why:'Oró y cayó fuego del cielo (1 Re 18:38).',u:{b:7,lv:3},hair:0x4a3220,shirt:0x6b4a2b,beard:1,bc:0x4a3220,extra:[6.5,2.6,1.2,1.6,0xff6a3d]},
+ {k:'mag',n:'MARÍA MAGDALENA',t:'pista',why:'La primera en ver a Jesús resucitado (Jn 20:18).',u:{b:8,lv:3},hair:0x4a2e1b,shirt:0x7fb7ff,long:1,extra:[6.4,6,1.4,1.8,0xf4e4bc]},
+ {k:'zaq',n:'ZAQUEO',t:'luz',why:'Devolvió cuatro veces lo que había quitado (Lc 19:8).',u:{b:9,lv:3},hair:0x1b1630,shirt:0xf2b632,extra:[6.4,6.4,1.4,1.4,0xffd34d]},
+ {k:'pab',n:'PABLO',t:'golpe',why:'Saulo transformado: peleó la buena batalla (2 Ti 4:7).',u:{b:9,lv:2},tr:1,hair:0x9a9aae,shirt:0x2d4f9c,beard:1,bc:0x6a6c80,extra:[6.2,4.5,1.6,2.5,0xf4e4bc]},
+ {k:'tim',n:'TIMOTEO',t:'pista',why:'Conoció las Escrituras desde niño (2 Ti 3:15).',u:{b:10,lv:3},hair:0x7a5a3a,shirt:0x3fd1b0,extra:[6.3,5,1.5,2,0x6b4a2b]},
+ {k:'nab',n:'NABUCODONOSOR',t:'vida',why:'Humillado y restaurado, alabó a Dios (Dn 4:36-37).',u:{b:10,lv:1},tr:1,hair:0x4a3220,shirt:0xf4e4bc,beard:1,bc:0x4a3220,extra:[5.6,8.6,2.2,1,0xf2b632]},
+ {k:'pri',n:'PRISCILA',t:'pista',why:'Explicó a Apolos el camino de Dios con más exactitud (Hch 18:26).',u:{b:11,lv:3},hair:0x8a5a3a,shirt:0xc8323c,long:1,extra:[6.3,5,1.5,2,0xf4e4bc]},
+ {k:'dan',n:'DANIEL',t:'escudo',why:'Dios cerró la boca de los leones (Dn 6:22).',u:{b:12,lv:3},hair:0x2a1a10,shirt:0x5a3b6b,extra:[6.2,4.5,1.6,2.5,0xf2b632]}
+];
+HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
+function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}
+function howUnlock(h){const B=BEL[h.u.b];return h.tr?'Vence a '+B.tiers[h.u.lv].e+' (creencia '+(h.u.b+1)+')':'Completa la creencia '+(h.u.b+1)}

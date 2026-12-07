@@ -1,0 +1,34 @@
+// base.js: constantes de la pantalla, sonido (efectos y música) y el registro de creencias.
+// Se carga primero: los demás archivos usan lo que se define aquí.
+const W=360,H=640,F="'Press Start 2P', monospace";
+const R=(a,b)=>Phaser.Math.Between(a,b);const FT="Georgia,'Times New Roman',serif";
+let ac=null,muted=false,mt=null;
+function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}return ac}
+function beep(f,d,t,v,dl){if(muted)return;const a=ctx();if(!a)return;t=t||'square';v=v||.08;dl=dl||0;
+ const o=a.createOscillator(),g=a.createGain(),s=a.currentTime+dl;o.type=t;o.frequency.value=f;
+ g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g);g.connect(a.destination);o.start(s);o.stop(s+d)}
+const sfx={
+ click:()=>beep(440,.05),
+ ok:()=>{beep(520,.1);beep(780,.18,'square',.08,.1)},
+ bad:()=>beep(110,.3,'sawtooth',.1),
+ hit:()=>beep(200,.12,'square',.1),
+ crit:()=>[660,880,1100,1320].forEach((f,i)=>beep(f,.1,'square',.08,i*.05)),
+ boom:()=>{beep(80,.6,'sawtooth',.14);beep(55,.8,'square',.12,.05)},
+ heal:()=>{beep(660,.1,'sine');beep(880,.2,'sine',.08,.1)},
+ up:()=>[330,440,554,660].forEach((f,i)=>beep(f,.12,'square',.07,i*.08)),
+ win:()=>[523,659,784,1046,1318].forEach((f,i)=>beep(f,.22,'square',.08,i*.12)),
+ lose:()=>[392,330,262,196].forEach((f,i)=>beep(f,.25,'triangle',.1,i*.18))
+};
+const mel=[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0];
+function music(on){clearInterval(mt);if(!on||muted)return;let i=0;mt=setInterval(()=>{const n=mel[i++%mel.length];if(n)beep(n,.18,'triangle',.035)},230)}
+
+const op=(a,ok,bad,ref,ex,p)=>({t:'op',a,ok,bad,ref,ex,p}),od=(a,seq,ref,ex,p)=>({t:'orden',a,seq,ref,ex,p});
+
+// Registro de creencias. Cada archivo de js/creencias/ llama a registrarCreencia(...).
+// Esos archivos se generan con herramientas/generar_creencias.py a partir de contenido/creencias.json.
+const CREENCIAS=[];
+function registrarCreencia(c){
+ c.ok=1;c.Q=[];
+ c.tiers.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;c.Q.push(x)}));
+ CREENCIAS[c.num-1]=c
+}

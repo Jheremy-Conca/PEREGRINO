@@ -45,3 +45,8 @@ Textos de la declaración oficial incluidos: Éx 20:1-17 (20:1-3, 12 y el ordena
 ## 4. Cambios en el prototipo
 - La creencia 19 aparece en el menú, y la 20 queda como «Próximamente».
 - Se agregaron los dibujos `b18_0` a `b18_3` y Josías como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 4.2 (Dn 7:25-26) y ficha del Cuerno Pequeño: se identifica con el papado, que pretendió cambiar el sábado al domingo.

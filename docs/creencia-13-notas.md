@@ -49,3 +49,14 @@ Textos de la declaración oficial incluidos: Ap 12:17 · Ap 14:6-12 (14:6 y el o
 ## 4. Cambios en el prototipo
 - La creencia 13 aparece en el menú, y la 14 queda como «Próximamente».
 - Se agregaron los dibujos `b12_0` a `b12_3` y Daniel como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 2.3 (2 Ts 2:3-4): la explicación identifica al «hombre de pecado» con el sistema papal (el sistema, no las personas).
+- Reto 2.5: ahora es Ap 13:3-5 (42 meses = 1.260 años, 538-1798, la herida mortal cuando Berthier llevó preso al Papa). Sale Ap 2:2-4.
+- Reto 3.2 (Ap 19:10): la explicación nombra a Elena G. de White.
+- Reto 3.3 (Ap 13:11-14): la explicación define la imagen de la bestia.
+- Reto 3.5: ahora es Ap 13:16-17, la marca de la bestia (honrar el domingo sabiendo que no es el día de Dios). Sale Mt 7:21.
+- Reto 4.5 y ficha de Babilonia: Babilonia son las iglesias apóstatas, Roma papal y el protestantismo que dejó la Reforma.
+- La decisión anterior «no se nombra a ninguna iglesia» queda sin efecto.

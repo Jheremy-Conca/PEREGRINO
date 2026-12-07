@@ -47,3 +47,8 @@ Textos de la declaración oficial incluidos: 1 Cr 29:14 · Hag 1:3-11 (1:4-6) ·
 ## 4. Cambios en el prototipo
 - La creencia 21 aparece en el menú, y la 22 queda como «Próximamente».
 - Se agregaron los dibujos `b20_0` a `b20_3` y Bernabé como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 1.5: ahora es 1 Co 9:13-14: el diezmo sostiene a los pastores y la predicación, como sostenía a los levitas. Sale Stg 1:17.

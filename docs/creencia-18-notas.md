@@ -47,3 +47,14 @@ Textos de la declaración oficial incluidos: ninguno directo, porque Jl 2:28-29,
 ## 4. Cambios en el prototipo
 - La creencia 18 aparece en el menú, y la 19 queda como «Próximamente».
 - Se agregaron los dibujos `b17_0` a `b17_3` y Samuel como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- La opción A queda sin efecto. El nivel 4 («El don en el tiempo del fin») trata de **Elena G. de White**:
+  - 4.1 «luz menor que lleva a la luz mayor»; sus escritos no reemplazan a la Biblia.
+  - 4.2 Los pioneros formaron sus doctrinas estudiando la Biblia; ella confirmaba (sola Scriptura).
+  - 4.3 Su predicción sobre el espiritismo (1850); la explicación menciona también el acercamiento entre protestantes y católicos.
+  - 4.4 *ordenar*: 1844 primera visión, 1851 primer libro, trabajo en EE. UU., Europa y Australia, 1909 «Os recomiendo este Libro».
+  - 4.5 sigue 1 Ts 5:19-21.
+- Salen Ap 22:8-9, Hch 17:11, 2 Pe 1:19 y la historia de Micaías (1 R 22).

@@ -48,3 +48,13 @@ Textos de la declaración oficial incluidos: Lc 4:16 · Is 56:5-6 (56:6-7) · Is
 ## 4. Cambios en el prototipo
 - La creencia 20 aparece en el menú, y la 21 queda como «Próximamente».
 - Se agregaron los dibujos `b19_0` a `b19_3` y Nehemías como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 2.5: ahora es Mr 1:21, 32 (el sábado va de puesta a puesta de sol). Sale Lv 23:3.
+- Reto 3.5: ahora es Col 2:16-17 (los sábados anuales ceremoniales, sombra de Cristo). Sale Jn 5:8-10.
+- Reto 4.2: ahora es 2 Ts 2:7, el misterio de la iniquidad; ningún texto bíblico cambia el día. Sale Is 56:6-7.
+- Reto 4.3: el catecismo católico de 1977 y Juan Eck: la Iglesia Católica se atribuye el cambio. Sale Is 66:22-23.
+- Reto 4.4 *ordenar*: la historia del domingo (siglo II en Roma, Constantino 321, Laodicea hacia 364, Orleans 538). Sale Hch 13.
+- Ficha de El Portillo: la brecha la abrió el cambio del sábado por el domingo.

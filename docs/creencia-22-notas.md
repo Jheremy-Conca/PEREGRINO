@@ -26,13 +26,13 @@ Fuente: capítulo 22 («La conducta cristiana», desde la p. 312) del libro de l
 
 No se repiten pasajes de otras creencias: 1 Co 6:19-20 (creencia 9), 2 Co 3:18 (creencia 5), Dn 1:8 (creencia 13), Fil 2:5-11 (creencia 4), Gá 5:22-23 (creencia 10) y Ro 12:4-8 (creencias 14 y 17) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Perezoso** (Pr 6:6-11): personaje de Proverbios; el reto 1.1 lo nombra. Representa descuidar el cuerpo y el trabajo.
 - **Belsasar** (Dn 5): el rey que bebió vino en los vasos del templo; el ordenar del nivel 2 cuenta su historia.
 - **Acán** (Jos 7): el pecado que entra por los ojos; el ordenar del nivel 3 cuenta su confesión.
 - **El Camaleón**: jefe abstracto: cambiar de color para ser igual que todos. Su respuesta es Ro 12:2 y Mt 5:13-14.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: José.** Huyó de la tentación y fue fiel a Dios en Egipto (Gn 39, reto 3.4). Habilidad: escudo.
 - **Pieza de Sion: Las Vestiduras Blancas** (Ap 19:8): el lino fino de los santos, que son sus acciones justas.
 
@@ -49,3 +49,14 @@ Textos de la declaración oficial incluidos: Ro 12:1-2 (12:2) · Fil 4:8 · 1 Pe
 ## 4. Cambios en el prototipo
 - La creencia 22 aparece en el menú, y la 23 queda como «Próximamente».
 - Se agregaron los dibujos `b21_0` a `b21_3` y José como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 2.1 (Gn 1:29): la dieta vegetariana del Edén es el ideal; la carne se permitió tras el diluvio, sin sangre.
+- Reto 2.2 (Lv 11): animales limpios e inmundos como ley de salud vigente (cerdo, mariscos).
+- Reto 2.5: abstención de alcohol, tabaco y drogas, y de la cafeína (café, té, colas); el tabaco quebranta el «no matarás». Sale 1 Co 10:31.
+- Reto 3.3: recreación: películas y programas violentos o sensuales, música vulgar, juegos de azar, naipes, teatro y baile. Sale Sal 101:3.
+- Reto 3.4 (Gn 39): el pergamino recupera el texto bíblico completo.
+- Reto 4.2: 1 Ti 2:9-10; la explicación enseña no usar joyas de adorno ni cosméticos llamativos (2 R 9:30). Sale Mt 5:13-14.
+- Las secciones 3 anteriores que hablaban de «solo principios» o «suave para niños» quedan sin efecto.

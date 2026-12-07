@@ -46,3 +46,8 @@ Textos de la declaración oficial incluidos: Ro 12:6-8 · 1 Co 12:28 · Ef 4:7-8
 ## 4. Cambios en el prototipo
 - La creencia 17 aparece en el menú, y la 18 queda como «Próximamente».
 - Se agregaron los dibujos `b16_0` a `b16_3` y Dorcas como personaje desbloqueable.
+
+## 5. Corrección: el libro completo (7 dic 2026)
+
+El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
+- Reto 4.5 (Mt 25:24-29): la explicación dice que el siervo inútil fue echado a las tinieblas: despreciar los dones pone en peligro la vida eterna.

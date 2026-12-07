@@ -60,6 +60,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
 - **Contenido**: creencias **1, 2 y 3 completas** (20 retos cada una, 4 jefes cada una). La creencia 4 aparece como "Próximamente". Todo en `contenido/contenido-creencias-1-3.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/json_a_prototipo.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
+- **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/json_a_prototipo.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -69,7 +70,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | # | Creencia | Jefes (nivel 1 a 4) | Aliado | Pieza de Sion |
 |---|---|---|---|---|
 | 1 | Las Sagradas Escrituras | El Libro Sellado, La Pluma Humana, La Tradición Humana, La Gran Duda | Esdras | Muralla de la Palabra |
-| 2 | La Trinidad | El Solitario, Los Tres Dioses, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
+| 2 | La Trinidad | El Dios No Conocido, El Dios Limitado, El Rostro Cambiante, La Gran Confusión | Juan | Puerta de los Tres |
 | 3 | El Padre | El Dios Lejano, El Juez Sin Piedad, La Imagen Deformada, El Acusador | Abraham | Fuente del Padre |
 
 Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.
@@ -143,7 +144,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 
 | Orden | Qué | Resultado |
 |---|---|---|
-| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hecho (falta revisión doctrinal y prueba con personas). Siguiente: creencias 2 y 3 con el libro | Creencia 1 de referencia |
+| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas la 1 y la 2 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 3 con el libro | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
@@ -160,7 +161,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `GAME_DESIGN.md` | Especificación técnica y de contenido (parcialmente desactualizada) |
 | `prototipo/peregrino-prototipo.html` | Prototipo jugable completo en un archivo (Phaser, escenas Select, Mapa, Batalla) |
 | `contenido/contenido-creencias-1-3.json` | Contenido de las creencias 1 a 3: 60 retos, jefes, aliados y piezas |
-| `docs/creencia-01-notas.md` | Análisis del capítulo 1 del libro, estructura nueva y puntos para revisión doctrinal |
+| `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 y 2) |
 | `herramientas/json_a_prototipo.py` | Copia una creencia del JSON al prototipo |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |
 

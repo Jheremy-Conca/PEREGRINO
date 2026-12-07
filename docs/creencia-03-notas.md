@@ -20,7 +20,7 @@ Fuente: capítulo 3 («Dios el Padre», pp. 34-40) del libro de las 28 creencias
 
 | Nivel | Enfoque | Jefe | Retos (pasaje) |
 |---|---|---|---|
-| 1 Básico | Creador, Sustentador y Padre | El Dios Lejano | Gn 1:1 y Ap 4:11 · Mal 2:10 y Dt 32:6 · Éx 25:8 · *ordenar*: Sal 104:27-30 · declaración de la creencia |
+| 1 Básico | Creador, Sustentador y Padre | **Bel y Nebo** (antes El Dios Lejano) | Gn 1:1 y Ap 4:11 · Mal 2:10 y Dt 32:6 · Is 46:1-4 (los ídolos se cargan; Dios carga a su pueblo) · *ordenar*: Sal 104:27-30 · declaración de la creencia |
 | 2 Intermedio | El mismo Dios en el Antiguo Testamento | El Juez Sin Piedad | Éx 34:6-7 · Sal 103:13-14 · *ordenar*: Is 44:21-22 · Is 35:4 · Is 41:9-10 |
 | 3 Profundo | El Padre revelado en Jesús | La Imagen Deformada | Jn 1:18 · Jn 14:8-9 · Mt 5:44-45 · *ordenar*: Lc 15:4-6 · Gál 4:4-6 |
 | 4 Maestro | Defender su carácter | El Acusador | 1 Co 10:1-4 contra «el Dios del AT es otro» · Jn 16:26-27 contra «hay que convencer al Padre» · *ordenar*: Dn 7:9-10 · 1 Jn 4:9 y Ro 5:10 · 1 Co 15:24-28 |

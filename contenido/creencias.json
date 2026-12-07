@@ -459,15 +459,15 @@
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Timoteo 1:17).\n¿Qué títulos da Pablo a Dios en esta alabanza?",
-       "referencia": "1 Timoteo 1:17",
-       "explicacion": "Inmortal e invisible: Dios no depende de nada ni de nadie para existir.",
-       "pergamino": "Al Rey de los siglos, inmortal, invisible, al único y sabio Dios, sea honor y gloria por los siglos de los siglos. Amén.",
-       "respuestaCorrecta": "Rey de los siglos, inmortal, invisible, único Dios",
+       "enunciado": "Lee el pergamino (1 Samuel 5:2-4).\n¿Qué encontraron los filisteos la segunda mañana?",
+       "referencia": "1 Samuel 5:2-4",
+       "explicacion": "Un dios que hay que levantar del suelo tiene límites; el Señor no los tiene.",
+       "pergamino": "Los filisteos metieron el arca de Dios en la casa de Dagón, junto a Dagón. A la mañana, Dagón estaba postrado delante del arca; lo volvieron a su lugar. A la mañana siguiente había caído otra vez, y su cabeza y sus manos estaban cortadas.",
+       "respuestaCorrecta": "Dagón caído, sin cabeza ni manos",
        "distractores": [
-        "Rey de los siglos, inmortal, visible, único Dios",
-        "Rey de Israel, eterno, invisible, Dios fuerte",
-        "Señor de los ejércitos, santo, justo y el único Dios"
+        "Dagón de pie, y el arca en el suelo",
+        "El arca desaparecida del templo",
+        "Dagón partido en dos, junto al altar"
        ]
       },
       {
@@ -689,15 +689,15 @@
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 25:8).\n¿Para qué pidió Dios que le hicieran un santuario?",
-       "referencia": "Éxodo 25:8",
-       "explicacion": "El Padre no es un amo ausente: quiere vivir cerca de su pueblo.",
-       "pergamino": "Me harán un santuario, y habitaré en medio de ellos.",
-       "respuestaCorrecta": "Para habitar en medio de su pueblo",
+       "enunciado": "Lee el pergamino (Isaías 46:1-4).\n¿Qué contraste hace Dios con los ídolos Bel y Nebo?",
+       "referencia": "Isaías 46:1-4",
+       "explicacion": "El Padre no es un ídolo lejano que hay que cargar: Él sostiene a sus hijos toda la vida.",
+       "pergamino": "Se postró Bel, se abatió Nebo; sus imágenes fueron puestas sobre bestias, como carga pesada. Oídme, casa de Jacob: hasta vuestra vejez yo mismo, y hasta las canas os soportaré; yo hice, yo llevaré, yo soportaré y guardaré.",
+       "respuestaCorrecta": "Ellos son cargados; Dios carga a su pueblo",
        "distractores": [
-        "Para que los sacerdotes vivieran allí",
-        "Para guardar el oro que sacaron de Egipto",
-        "Para recibir ofrendas lejos del campamento"
+        "Ellos son fuertes; Dios es mucho más fuerte aún",
+        "Ellos castigan; Dios solo perdona siempre",
+        "Ellos hablan; Dios guarda silencio"
        ]
       },
       {
@@ -2340,21 +2340,21 @@
      "jefeFicha": {
       "aspecto": "Un ídolo de bronce con cabeza de toro y un horno encendido en el pecho.",
       "mentira": "Dios de los amonitas, al que se le ofrecían hasta los hijos (Lv 18:21; 2 Re 23:10). Pide lo que más amas y no da nada.",
-      "comoVencerlo": "Detrás de los ídolos estaban los demonios; solo el Dios vivo merece adoración (Dt 32:17)."
+      "comoVencerlo": "Dios dice que nunca pidió eso (Jer 32:35); detrás de los ídolos estaban los demonios (Dt 32:17)."
      },
      "costoPistaLuz": 15,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 6:5).\n¿Cómo eran los pensamientos humanos antes del diluvio?",
-       "referencia": "Génesis 6:5-6",
-       "explicacion": "El pecado se extendió rápido: la imagen de Dios en el ser humano quedó muy dañada.",
-       "pergamino": "Y vio el Señor que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos de su corazón era de continuo solamente el mal. Y le dolió en su corazón.",
-       "respuestaCorrecta": "De continuo solamente el mal",
+       "enunciado": "Lee el pergamino (Jeremías 32:35).\n¿Qué dice Dios de lo que hacían en honor a Moloc?",
+       "referencia": "Jeremías 32:35",
+       "explicacion": "Moloc pedía lo más querido y destruía; el Dios verdadero nunca pidió eso: Él dio a su propio Hijo.",
+       "pergamino": "Edificaron lugares altos a Baal en el valle del hijo de Hinom, para hacer pasar por el fuego a sus hijos y a sus hijas a Moloc; lo cual no les mandé, ni me vino al pensamiento que hiciesen esta abominación.",
+       "respuestaCorrecta": "Que nunca lo mandó ni lo pensó",
        "distractores": [
-        "Buenos, pero débiles a veces",
-        "Malos solo en algunas ciudades",
-        "Confundidos por muchas lenguas"
+        "Que lo aceptaba si se hacía con fe",
+        "Que era un error de los sacerdotes",
+        "Que era su manera antigua de ser adorado"
        ]
       },
       {

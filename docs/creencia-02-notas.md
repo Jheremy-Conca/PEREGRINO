@@ -24,11 +24,11 @@ Fuente: capítulo 2 («La Deidad», pp. 23-33) del libro de las 28 creencias. La
 | Nivel | Enfoque | Jefe | Retos (pasaje) |
 |---|---|---|---|
 | 1 Básico | Un Dios que se da a conocer | **El Dios No Conocido** (nuevo) | Hch 17:22-23 · Mt 28:19 · Dt 6:4-5 · *ordenar*: Ap 14:7 · declaración de la creencia |
-| 2 Intermedio | Nombres, obras y atributos | **El Dios Limitado** (nuevo) | Éx 3:13-14 · nombres hebreos (Éx 6:3) · Sal 139:7-10 · 1 Tim 1:17 · *ordenar*: Is 46:9-10 |
+| 2 Intermedio | Nombres, obras y atributos | **Dagón** (antes El Dios Limitado) | Éx 3:13-14 · nombres hebreos (Éx 6:3) · Sal 139:7-10 · 1 Sa 5:2-4 (Dagón cae ante el arca) · *ordenar*: Is 46:9-10 |
 | 3 Profundo | Tres Personas, un solo Dios | El Rostro Cambiante | Is 48:16 · Gn 1:26; 3:22; 11:7 · 2 Co 13:14 · *ordenar*: Jn 15:26 · 1 Pe 1:2 |
 | 4 Maestro | Soberanía, libertad y adoración | La Gran Confusión | Mt 3:16-17 contra «una Persona con tres máscaras» · 1 Tim 2:4 y 2 Pe 3:9 · *ordenar*: presciencia y libertad · Jacob y Esaú · 1 Jn 4:8 y Jn 17:24 |
 
-Textos de la declaración oficial incluidos: Dt 6:4; Mt 28:19; 2 Co 13:14; 1 Pe 1:2; 1 Tim 1:17; Ap 14:7. **Falta Ef 4:4-6**: se usó en el borrador anterior y quedó fuera por espacio. Se puede recuperar en un nodo de repaso.
+Textos de la declaración oficial incluidos: Dt 6:4; Mt 28:19; 2 Co 13:14; 1 Pe 1:2; Ap 14:7 (1 Tim 1:17 salió el 7 dic 2026 para dar lugar al reto de Dagón; queda como candidato para repaso). **Falta Ef 4:4-6**: se usó en el borrador anterior y quedó fuera por espacio. Se puede recuperar en un nodo de repaso.
 
 ### Cambios frente al borrador anterior
 - **Jefes**: el capítulo trata a Dios en general (existencia, nombres, atributos) antes de la Trinidad, así que los dos primeros jefes cambian. **El Dios No Conocido** (nivel 1) sale de Hechos 17:23. **El Dios Limitado** (nivel 2) es un dios con los límites que el Dios verdadero no tiene: de lugar, de tiempo, de saber y de poder. **El Rostro Cambiante** (una Persona con muchas caras) y **La Gran Confusión** se mantienen. Se retiran **El Solitario** y **Los Tres Dioses**, aunque la idea de los tres dioses se sigue refutando con Dt 6:4 y Mt 28:19 («nombre» en singular).

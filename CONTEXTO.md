@@ -44,10 +44,10 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 
 ### Personajes
 - **Iniciales (3)**: Moisés, David, Pedro. Se descartó guía mayor y aventurero: **solo personajes bíblicos**.
-- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo, 12 Priscila y 13 Daniel (todos aprobados por el autor, 7 dic 2026); 14 Rut (aprobada por el autor, 7 dic 2026); 15 Felipe (aprobado por el autor, 7 dic 2026); 16 María de Betania (aprobada por el autor, 7 dic 2026); 17 Dorcas (aprobada por el autor, 7 dic 2026); 18 Samuel (aprobado por el autor, 7 dic 2026); 19 Josías (aprobado por el autor, 7 dic 2026); 20 Nehemías (pendiente de aprobación).
+- **Desbloqueables (28 + transformados)**: uno por creencia al completarla (lista en `GAME_DESIGN.md` sección 5). Hechos: 1 Esdras, 2 Juan, 3 Abraham, 4 Juan el Bautista, 5 Bezalel, 6 Job, 7 Adán, 8 Elías, 9 María Magdalena, 10 Zaqueo, 11 Timoteo, 12 Priscila y 13 Daniel (todos aprobados por el autor, 7 dic 2026); 14 Rut (aprobada por el autor, 7 dic 2026); 15 Felipe (aprobado por el autor, 7 dic 2026); 16 María de Betania (aprobada por el autor, 7 dic 2026); 17 Dorcas (aprobada por el autor, 7 dic 2026); 18 Samuel (aprobado por el autor, 7 dic 2026); 19 Josías (aprobado por el autor, 7 dic 2026); 20 Nehemías (aprobado por el autor, 7 dic 2026); 21 Bernabé (pendiente de aprobación).
 - **Jefes transformados también se desbloquean** (pedido del autor, 7 dic 2026): al vencer al jefe que se transforma, ese personaje se une al jugador. Hechos: Pablo (vencer a Saulo, creencia 10 nivel 3) , Nabucodonosor (creencia 11 nivel 2) y Naamán (creencia 15 nivel 3).
 - **En el prototipo (hecho, 7 dic 2026):** todos los desbloqueados son **jugables**. El selector muestra 3 personajes por página; los bloqueados aparecen como sombra y, al tocarlos, dicen cómo se desbloquean. Al ganar, la pantalla final anuncia «¡Nuevo personaje!». El desbloqueo se calcula con el progreso guardado (`pgs`), así que vale también para partidas anteriores. Lista en `HEROES` (campo `u` = creencia y nivel que lo desbloquean; `tr` = jefe transformado).
-- **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo, Priscila, Felipe, Samuel), golpe fuerte (David, Elías, Pablo, Josías), escudo (Pedro, Abraham, Juan el Bautista, Daniel, Nehemías), +2 vidas (Job, Adán, Nabucodonosor, Rut, Naamán, Dorcas) y +15 de Luz (Juan, Bezalel, Zaqueo, María de Betania). +2 vidas y +15 de Luz son nuevas.
+- **Habilidades** (una vez por nivel; cada personaje tiene una, elegida por su historia): pista gratis (Moisés, Esdras, María Magdalena, Timoteo, Priscila, Felipe, Samuel), golpe fuerte (David, Elías, Pablo, Josías), escudo (Pedro, Abraham, Juan el Bautista, Daniel, Nehemías), +2 vidas (Job, Adán, Nabucodonosor, Rut, Naamán, Dorcas) y +15 de Luz (Juan, Bezalel, Zaqueo, María de Betania, Bernabé). +2 vidas y +15 de Luz son nuevas.
 - Cada personaje tendrá **ficha**: quién fue, su misión, dato curioso, referencias.
 - **Jesús**: guía narrativo en escenas clave, **no jugable** (por confirmar con revisión doctrinal).
 - Villanos bíblicos y dioses paganos como enemigos o jefes (Caín, Judas, Satanás/Lucifer, Balaam, Moloc, Nabucodonosor, Baal, etc.): ver `GAME_DESIGN.md` sección 7. **Pedido del autor (7 dic 2026): usar dioses paganos como jefes donde su historia enseñe la creencia.** Plan en `docs/creencia-08-notas.md`, sección 4.
@@ -56,7 +56,7 @@ Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express
 - **Idea del autor: jefes que se transforman.** Algunos antagonistas cambiaron: Saulo terminó siguiendo a Jesús y Nabucodonosor reconoció al Dios verdadero (Dn 4:34-37). Pueden ser jefes que, al ser vencidos, se convierten en aliados. También Manasés (2 Cr 33:12-13). **Hecho en la creencia 10** (Saulo → Pablo) **y en la creencia 11** (Nabucodonosor alaba al Rey del cielo) (campo `"transformacion"` del nivel en el JSON).
 
 ### Ciudad de Sion (planeada, no implementada)
-Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8), La Tumba Vacía (9), El Manantial Abierto (10), El Árbol Junto a las Aguas (11), La Piedra Angular (12), La Torre del Atalaya (13), La Plaza de las Naciones (14), El Río de la Vida (15), La Mesa de las Bodas (16), El Taller de los Dones (17), La Antorcha en la Oscuridad (18), El Arca del Pacto (19), La Casa de Oración (20, pendiente). Hoy el prototipo solo muestra el nombre de la pieza al completar la creencia.
+Cada creencia completada construye una pieza de la ciudad. Las piezas se debilitan si el repaso vence. Piezas hechas: Muralla de la Palabra (1), Puerta de los Tres (2), Fuente del Padre (3), Trono del Cordero (4), Candelabro de Oro (5), Jardín del Edén (6), Casa del Alfarero (7), Torre de la Armería (8), La Tumba Vacía (9), El Manantial Abierto (10), El Árbol Junto a las Aguas (11), La Piedra Angular (12), La Torre del Atalaya (13), La Plaza de las Naciones (14), El Río de la Vida (15), La Mesa de las Bodas (16), El Taller de los Dones (17), La Antorcha en la Oscuridad (18), El Arca del Pacto (19), La Casa de Oración (20), Las Ventanas de los Cielos (21, pendiente). Hoy el prototipo solo muestra el nombre de la pieza al completar la creencia.
 
 ## 4. Estado actual del prototipo
 
@@ -75,7 +75,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
   - El pie del menú dice «Versión beta · contenido en revisión doctrinal».
   - El progreso de cada jugador se guarda solo en su navegador (localStorage); si borra los datos o cambia de celular, empieza de cero.
 - **Escenas**: `Select` (personaje, modo normal/estudio, elegir creencia), `Mapa` (camino de 4 niveles con estrellas), `Batalla` (un nivel de 5 retos con jefe).
-- **Contenido**: creencias **1 a 20 completas** (20 retos cada una, 4 jefes cada una). La creencia 21 aparece como "Próximamente". Todo en `contenido/creencias.json`.
+- **Contenido**: creencias **1 a 21 completas** (20 retos cada una, 4 jefes cada una). La creencia 22 aparece como "Próximamente". Todo en `contenido/creencias.json`.
 - **Creencia 1 rehecha con el libro** (7 dic 2026): basada en el capítulo 1 del libro de las 28 creencias. Notas y cambios en `docs/creencia-01-notas.md`. El prototipo la toma del JSON con `python3 herramientas/generar_creencias.py 1`. Las creencias 2 y 3 siguen en el borrador anterior.
 - **Creencia 2 rehecha con el libro** (7 dic 2026): basada en el capítulo 2 («La Deidad»). Notas en `docs/creencia-02-notas.md`. Generada con `python3 herramientas/generar_creencias.py 2`. Solo la creencia 3 sigue en el borrador anterior.
 - **Creencia 3 rehecha con el libro** (7 dic 2026): basada en el capítulo 3 («Dios el Padre»). Notas en `docs/creencia-03-notas.md`. Con esto, las **creencias 1 a 3 ya están rehechas** con el libro y se generan desde el JSON.
@@ -95,7 +95,8 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 - **Creencia 17 escrita con el libro** (7 dic 2026): basada en el capítulo 17 («Los dones y ministerios espirituales»). Jefes: El Siervo Negligente, El Ojo Orgulloso, Los hijos de Esceva, El Miedo. Aliada Dorcas y pieza El Taller de los Dones, aprobadas por el autor (7 dic 2026) (ver `docs/creencia-17-notas.md`).
 - **Creencia 18 escrita con el libro** (7 dic 2026): basada en el capítulo 18 («El don de profecía»). Jefes: El Silencio, El Burlador, Hananías, La Venda en los Ojos. Aliado Samuel y pieza La Antorcha en la Oscuridad, aprobados por el autor (7 dic 2026). **Decisión del autor (opción A)**: aunque el capítulo trata de Elena G. de White, los retos usan solo textos bíblicos y no la mencionan (ver `docs/creencia-18-notas.md`).
 - **Creencia 19 escrita con el libro** (7 dic 2026): basada en el capítulo 19 («La ley de Dios»). Jefes: El Becerro de Oro, El Espejo Empañado, La Balanza de Obras, El Cuerno Pequeño (sin identificarlo con ninguna iglesia). Aliado Josías y pieza El Arca del Pacto, aprobados por el autor (7 dic 2026) (ver `docs/creencia-19-notas.md`).
-- **Creencia 20 escrita con el libro** (7 dic 2026): basada en el capítulo 20 («El sábado»). Jefes: El Gusano del Maná, El Mercader de Tiro, La Carga de Reglas, El Portillo. Solo textos bíblicos; no se nombra ninguna iglesia en el cambio del día. Aliado Nehemías y pieza La Casa de Oración, pendientes de aprobación (ver `docs/creencia-20-notas.md`).
+- **Creencia 20 escrita con el libro** (7 dic 2026): basada en el capítulo 20 («El sábado»). Jefes: El Gusano del Maná, El Mercader de Tiro, La Carga de Reglas, El Portillo. Solo textos bíblicos; no se nombra ninguna iglesia en el cambio del día. Aliado Nehemías y pieza La Casa de Oración, aprobados por el autor (7 dic 2026) (ver `docs/creencia-20-notas.md`).
+- **Creencia 21 escrita con el libro** (7 dic 2026): basada en el capítulo 21 («La mayordomía»). Jefes: El Rico Insensato, El Devorador, El Saco Roto, Giezi. Aliado Bernabé y pieza Las Ventanas de los Cielos, pendientes de aprobación (ver `docs/creencia-21-notas.md`).
 - **Persistencia**: estrellas en `localStorage` (clave `pgs`). Sin login.
 - **Efectos**: proyectiles, chispas, críticos con destello y anillos, jefe que se rompe en pedazos, cámara lenta en el jefe final, confeti.
 - **No probado en un dispositivo real.** Hay que verificar: sonido tras el primer toque, tamaño de texto, orden de fragmentos, rendimiento en móviles modestos.
@@ -123,7 +124,8 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 17 | Los dones y ministerios espirituales | El Siervo Negligente, El Ojo Orgulloso, Los hijos de Esceva, El Miedo | Dorcas (aprobada) | El Taller de los Dones (aprobada) |
 | 18 | El don de profecía | El Silencio, El Burlador, Hananías, La Venda en los Ojos | Samuel (aprobado) | La Antorcha en la Oscuridad (aprobada) |
 | 19 | La ley de Dios | El Becerro de Oro, El Espejo Empañado, La Balanza de Obras, El Cuerno Pequeño | Josías (aprobado) | El Arca del Pacto (aprobada) |
-| 20 | El sábado | El Gusano del Maná, El Mercader de Tiro, La Carga de Reglas, El Portillo | Nehemías (pendiente) | La Casa de Oración (pendiente) |
+| 20 | El sábado | El Gusano del Maná, El Mercader de Tiro, La Carga de Reglas, El Portillo | Nehemías (aprobado) | La Casa de Oración (aprobada) |
+| 21 | La mayordomía | El Rico Insensato, El Devorador, El Saco Roto, Giezi | Bernabé (pendiente) | Las Ventanas de los Cielos (pendiente) |
 
 Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
 
@@ -198,7 +200,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 
 | Orden | Qué | Resultado |
 |---|---|---|
-| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 20 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 21 (La mayordomía) con el libro | Creencia 1 de referencia |
+| 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las creencias 1 a 21 (falta revisión doctrinal y prueba con personas). Siguiente: creencia 22 (La conducta cristiana) con el libro | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
@@ -218,7 +220,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | `prototipo/css/estilo.css` | Estilo de la página |
 | `prototipo/img/` | Ícono e imagen de vista previa para compartir |
 | `.github/workflows/publicar.yml` | Publica `prototipo/` en GitHub Pages |
-| `contenido/creencias.json` | Contenido de las creencias 1 a 20: 400 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
+| `contenido/creencias.json` | Contenido de las creencias 1 a 21: 420 retos, jefes, aliados y piezas (antes `contenido-creencias-1-3.json`) |
 | `docs/creencia-0N-notas.md` | Análisis de cada capítulo del libro, estructura nueva y puntos para revisión doctrinal (hechas: 1 a 13) |
 | `herramientas/generar_creencias.py` | Genera `prototipo/js/creencias/` desde el JSON y actualiza `index.html` |
 | Libro PDF de las 28 creencias | Fuente de análisis. **No se sube al repo** (derechos de autor; `.gitignore` excluye los PDF) |

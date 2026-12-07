@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 20 escritas con base en los capítulos 1 a 20 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 21 escritas con base en los capítulos 1 a 21 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -7768,6 +7768,392 @@
       "SsSSsSSSssSSSsSSsS",
       "SSSSSSSSSSSSSSSSSS",
       "ssssssssssssssssss"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "nombre": "La mayordomía",
+   "nombreCorto": "LA MAYORDOMÍA",
+   "aliadoQueDesbloquea": "Bernabé",
+   "piezaDeSion": "Las Ventanas de los Cielos",
+   "fuente": "Escrita a partir del capítulo 21 del libro de las 28 creencias (La mayordomía). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Todo es de Dios",
+     "jefe": "EL RICO INSENSATO",
+     "jefeFicha": {
+      "aspecto": "Un hombre rico de túnica morada y gorro de oro, junto a sus sacos de grano.",
+      "mentira": "«Lo que tengo es mío. Guárdalo todo y diviértete.»",
+      "comoVencerlo": "«La vida del hombre no consiste en la abundancia de los bienes» (Lc 12:15): ser rico para con Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del rico insensato:",
+       "referencia": "Lucas 12:16-20",
+       "explicacion": "Lo que tenemos es prestado: el rico se olvidó de Dios y de los demás.",
+       "pergamino": "La heredad de un hombre rico había producido mucho. Y él pensaba: ¿Qué haré, porque no tengo dónde guardar mis frutos? Derribaré mis graneros, y los edificaré mayores. Pero Dios le dijo: Necio, esta noche vienen a pedirte tu alma.",
+       "secuenciaCorrecta": [
+        "La tierra de un rico da mucho fruto",
+        "Piensa: ¿dónde guardaré mis frutos?",
+        "Decide derribar sus graneros y hacerlos mayores",
+        "Dios le dice: «Necio, esta noche vienen por tu alma»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 24:1).\n¿De quién es la tierra y todo lo que hay en ella?",
+       "referencia": "Salmo 24:1",
+       "explicacion": "Dios es el dueño de todo; nosotros somos sus mayordomos.",
+       "pergamino": "Del Señor es la tierra y su plenitud; el mundo, y los que en él habitan.",
+       "respuestaCorrecta": "Del Señor",
+       "distractores": [
+        "De los reyes",
+        "De quien la trabaja",
+        "De los más fuertes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Crónicas 29:14).\n¿Qué reconoce David al ofrecer para el templo?",
+       "referencia": "1 Crónicas 29:14",
+       "explicacion": "Cuando damos a Dios, solo le devolvemos lo que ya es suyo.",
+       "pergamino": "Porque ¿quién soy yo, y quién es mi pueblo, para que pudiésemos ofrecer voluntariamente cosas semejantes? Pues todo es tuyo, y de lo recibido de tu mano te damos.",
+       "respuestaCorrecta": "Que todo es de Dios y le damos de lo suyo",
+       "distractores": [
+        "Que su ofrenda era la más grande de todas",
+        "Que el pueblo había trabajado mucho por ella",
+        "Que Dios le debía un reino aún más grande"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 8:17-18).\n¿Quién da el poder para hacer las riquezas?",
+       "referencia": "Deuteronomio 8:17-18",
+       "explicacion": "Aun la fuerza para trabajar es un regalo de Dios.",
+       "pergamino": "Y digas en tu corazón: Mi poder y la fuerza de mi mano me han traído esta riqueza. Sino acuérdate del Señor tu Dios, porque él te da el poder para hacer las riquezas.",
+       "respuestaCorrecta": "El Señor tu Dios",
+       "distractores": [
+        "Tu propio esfuerzo",
+        "La suerte de cada uno",
+        "El rey de la nación"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 1:17).\n¿De dónde viene toda buena dádiva y todo don perfecto?",
+       "referencia": "Santiago 1:17",
+       "explicacion": "Todo lo bueno que tenemos viene de Dios, que no cambia.",
+       "pergamino": "Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en el cual no hay mudanza, ni sombra de variación.",
+       "respuestaCorrecta": "De lo alto, del Padre de las luces",
+       "distractores": [
+        "Del esfuerzo y del trabajo de cada persona",
+        "De la bondad de los ricos",
+        "De la tierra y sus cosechas"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....GGGGGG........",
+      "...GVVVVVVG.......",
+      "...VVVVVVVV.......",
+      "...FFFFFFFF.......",
+      "...FKFFFFKF.......",
+      "...FFFrrFFF.......",
+      "....FFFFFF..LLL...",
+      "..VVVGGGGVVV.LgL..",
+      ".VVVVVGGVVVVLLLLL.",
+      ".VVVVVVVVVVVLgLgL.",
+      "FFVVVVVVVVVFLLLLL.",
+      ".VVVVVVVVVVLLLLLLL",
+      "..VVVVVVVV.LlLlLlL",
+      "..bb....bb.lllllll"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Diezmos y ofrendas",
+     "jefe": "EL DEVORADOR",
+     "jefeFicha": {
+      "aspecto": "Una langosta enorme y verde, de ojos rojos, lista para comerse la cosecha.",
+      "mentira": "«Si das a Dios, te quedarás sin nada.»",
+      "comoVencerlo": "Confiar y devolver a Dios lo suyo: él promete reprender al devorador (Mal 3:11)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 14:18-20).\n¿Qué le dio Abram a Melquisedec, sacerdote del Dios Altísimo?",
+       "referencia": "Génesis 14:18-20",
+       "explicacion": "El diezmo ya se daba mucho antes de Moisés.",
+       "pergamino": "Entonces Melquisedec, rey de Salem y sacerdote del Dios Altísimo, sacó pan y vino; y le bendijo. Y le dio Abram los diezmos de todo.",
+       "respuestaCorrecta": "Los diezmos de todo",
+       "distractores": [
+        "Su mejor espada",
+        "La mitad del ganado",
+        "Un altar de piedra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 28:20-22).\n¿Qué prometió Jacob en Betel?",
+       "referencia": "Génesis 28:20-22",
+       "explicacion": "Jacob respondió a la bondad de Dios con su diezmo.",
+       "pergamino": "E hizo Jacob voto, diciendo: Si fuere Dios conmigo, y me guardare en este viaje, y me diere pan para comer, el Señor será mi Dios. Y de todo lo que me dieres, el diezmo apartaré para ti.",
+       "respuestaCorrecta": "Dar a Dios el diezmo de lo que recibiera",
+       "distractores": [
+        "Construir un templo de oro en la ciudad",
+        "Volver a casa de su padre y pedirle perdón",
+        "Ofrecer cada año su mejor cordero"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 27:30).\n¿De quién es el diezmo de la tierra, según Levítico?",
+       "referencia": "Levítico 27:30",
+       "explicacion": "El diezmo no es un regalo nuestro: ya pertenece a Dios.",
+       "pergamino": "Y el diezmo de la tierra, así de la simiente de la tierra como del fruto de los árboles, del Señor es; es cosa dedicada al Señor.",
+       "respuestaCorrecta": "Del Señor; es cosa dedicada a él",
+       "distractores": [
+        "Del rey, para pagar a su ejército",
+        "Del que siembra y cosecha la tierra",
+        "De los vecinos que pasan necesidad"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó al construir el tabernáculo:",
+       "referencia": "Éxodo 36:3-7",
+       "explicacion": "Cuando el corazón está dispuesto, la ofrenda sobra.",
+       "pergamino": "Ellos seguían trayéndole ofrenda voluntaria cada mañana. Y los maestros hablaron a Moisés: El pueblo trae mucho más de lo que se necesita. Entonces Moisés mandó: Ningún hombre ni mujer haga más para la ofrenda. Así se le impidió al pueblo ofrecer más.",
+       "secuenciaCorrecta": [
+        "Moisés pide ofrendas voluntarias",
+        "El pueblo trae ofrendas cada mañana",
+        "Los artífices dicen: «Traen más de lo necesario»",
+        "Moisés manda que nadie traiga más"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Malaquías 3:10-11).\n¿Qué promete Dios hacer con el devorador?",
+       "referencia": "Malaquías 3:10-11",
+       "explicacion": "Dios invita a probarlo: él cuida al que es fiel.",
+       "pergamino": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, si no os abriré las ventanas de los cielos. Reprenderé también por vosotros al devorador, y no os destruirá el fruto de la tierra.",
+       "respuestaCorrecta": "Reprenderlo para que no destruya el fruto",
+       "distractores": [
+        "Enviarlo a la tierra de los enemigos",
+        "Dejarlo comer solo la mitad de la cosecha",
+        "Convertirlo en alimento para su pueblo"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..E..........E....",
+      "...E........E.....",
+      "....EEEEEEEEE.....",
+      "...EKKEEEEEKKE....",
+      "...EKREEEEERKE....",
+      "....EEErrrEEE.....",
+      "..eEEEEEEEEEEEe...",
+      ".e.EEeEEeEEeEE.e..",
+      "e..EEEEEEEEEEE..e.",
+      "...eEEeEEeEEeE....",
+      "....EEEEEEEEEE....",
+      "...e.e.e..e.e.e...",
+      "..e..e..e.e..e..e.",
+      ".e..e....e....e..e"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El corazón que da",
+     "jefe": "EL SACO ROTO",
+     "jefeFicha": {
+      "aspecto": "Un saco de tela con ojos rojos y un agujero por donde se escapan las monedas.",
+      "mentira": "«Primero lo tuyo. La casa de Dios puede esperar.»",
+      "comoVencerlo": "Poner primero la casa de Dios: «Subid al monte, traed madera y reedificad la casa» (Hag 1:8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hageo 1:4-6).\n¿Dónde echaba su jornal el que descuidaba la casa de Dios?",
+       "referencia": "Hageo 1:4-6",
+       "explicacion": "Cuando Dios no está primero, nada alcanza.",
+       "pergamino": "¿Es para vosotros tiempo de habitar en vuestras casas artesonadas, y esta casa está desierta? Sembráis mucho, y recogéis poco; coméis, y no os saciáis; y el que trabaja a jornal recibe su jornal en saco roto.",
+       "respuestaCorrecta": "En saco roto",
+       "distractores": [
+        "En el templo",
+        "En un cofre",
+        "En el campo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 4:36-37).\n¿Qué hizo Bernabé con la heredad que tenía?",
+       "referencia": "Hechos 4:36-37",
+       "explicacion": "Bernabé, «hijo de consolación», dio con alegría para ayudar a los necesitados.",
+       "pergamino": "Entonces José, a quien los apóstoles pusieron por nombre Bernabé (que traducido es, Hijo de consolación), levita, natural de Chipre, como tenía una heredad, la vendió y trajo el precio y lo puso a los pies de los apóstoles.",
+       "respuestaCorrecta": "La vendió y dio el dinero a los apóstoles",
+       "distractores": [
+        "La regaló a su familia en Chipre",
+        "La guardó para cuando fuera anciano y débil",
+        "La cambió por una casa en Jerusalén"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó junto al arca de las ofrendas:",
+       "referencia": "Marcos 12:41-44",
+       "explicacion": "Dios no mira cuánto damos, sino cuánto amor y entrega hay en lo que damos.",
+       "pergamino": "Estando Jesús sentado delante del arca de la ofrenda, miraba. Muchos ricos echaban mucho. Y vino una viuda pobre, y echó dos blancas. Entonces dijo: Esta viuda pobre echó más que todos; porque echó todo lo que tenía.",
+       "secuenciaCorrecta": [
+        "Jesús se sienta frente al arca de las ofrendas",
+        "Muchos ricos echan mucho",
+        "Una viuda pobre echa dos blancas",
+        "Jesús: «Ella echó más que todos»"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 9:7).\n¿A qué dador ama Dios?",
+       "referencia": "2 Corintios 9:7",
+       "explicacion": "Dar es una alegría, no una obligación triste.",
+       "pergamino": "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre.",
+       "respuestaCorrecta": "Al dador alegre",
+       "distractores": [
+        "Al que da mucho",
+        "Al que da en público",
+        "Al que da por obligación"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 23:23).\n¿Qué dejaban de lado los que diezmaban hasta la menta?",
+       "referencia": "Mateo 23:23",
+       "explicacion": "Jesús aprobó el diezmo, pero sin olvidar lo más importante: amar.",
+       "pergamino": "¡Ay de vosotros, escribas y fariseos, hipócritas! porque diezmáis la menta y el eneldo y el comino, y dejáis lo más importante de la ley: la justicia, la misericordia y la fe. Esto era necesario hacer, sin dejar de hacer aquello.",
+       "respuestaCorrecta": "La justicia, la misericordia y la fe",
+       "distractores": [
+        "El ayuno, la oración y el canto",
+        "Los sacrificios del templo de cada mañana",
+        "Las fiestas y las lunas nuevas"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".......l..l.......",
+      "......llllll......",
+      ".......LLLL.......",
+      ".....LLLLLLLL.....",
+      "....LLLLLLLLLL....",
+      "...LLRRLLLLRRLL...",
+      "...LLKKLLLLKKLL...",
+      "...LLLLLLLLLLLL...",
+      "...LLLLrrrrLLLL...",
+      "...LLLLLLLLLLLL...",
+      "....LLLLKKLLLL....",
+      ".....LLLKKLLL.....",
+      "........GG........",
+      "......G..G...G...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Mayordomos de todo",
+     "jefe": "GIEZI",
+     "jefeFicha": {
+      "aspecto": "Un siervo con la piel blanca de lepra, cargando dos talentos de plata.",
+      "mentira": "«Aprovecha: toma lo que puedas, nadie lo sabrá.»",
+      "comoVencerlo": "Ser fiel en lo poco: «El que es fiel en lo muy poco, también en lo más es fiel» (Lc 16:10)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Mi tiempo es mío; lo gasto como quiero».\n¿Qué aconseja Pablo?",
+       "referencia": "Efesios 5:15-16",
+       "explicacion": "El tiempo también es un regalo de Dios que administramos.",
+       "pergamino": "Mirad, pues, con diligencia cómo andéis, no como necios sino como sabios, aprovechando bien el tiempo, porque los días son malos.",
+       "respuestaCorrecta": "Aprovechar bien el tiempo, como sabios",
+       "distractores": [
+        "Descansar todo lo que se pueda, sin prisa",
+        "Trabajar sin parar día y noche",
+        "Pensar solo en el día de hoy"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si nadie me ve, hago el trabajo de cualquier manera».\n¿Cómo pide Pablo que hagamos todo?",
+       "referencia": "Colosenses 3:23-24",
+       "explicacion": "Todo trabajo bien hecho es un servicio a Cristo.",
+       "pergamino": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres; sabiendo que del Señor recibiréis la recompensa de la herencia, porque a Cristo el Señor servís.",
+       "respuestaCorrecta": "De corazón, como para el Señor",
+       "distractores": [
+        "Rápido, para terminar pronto",
+        "Solo cuando el jefe esté mirando",
+        "Igual que lo hacen los demás"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Giezi, el siervo de Eliseo:",
+       "referencia": "2 Reyes 5:20-27",
+       "explicacion": "La avaricia llevó a Giezi a mentir; un mayordomo fiel no se aprovecha de los demás.",
+       "pergamino": "Giezi dijo: Correré yo tras él, y tomaré de él alguna cosa. Y dijo: Mi señor me envía a decirte: te ruego que les des un talento de plata y dos vestidos. Y lo guardó en la casa. Y la lepra de Naamán se te pegará a ti.",
+       "secuenciaCorrecta": [
+        "Giezi corre detrás de Naamán",
+        "Le pide plata y vestidos con una mentira",
+        "Esconde todo en su casa",
+        "La lepra de Naamán se le pega a Giezi"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dar el diezmo es solo un consejo».\n¿Qué pregunta Dios en Malaquías?",
+       "referencia": "Malaquías 3:8",
+       "explicacion": "Guardar para uno lo que es de Dios es tomar lo ajeno.",
+       "pergamino": "¿Robará el hombre a Dios? Pues vosotros me habéis robado. Y dijisteis: ¿En qué te hemos robado? En vuestros diezmos y ofrendas.",
+       "respuestaCorrecta": "¿Robará el hombre a Dios?",
+       "distractores": [
+        "¿Quién podrá pagarme todo?",
+        "¿Para qué sirve dar?",
+        "¿Quién me necesita?"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La tierra se va a acabar; da igual cuidarla».\n¿A quiénes destruirá Dios en su juicio?",
+       "referencia": "Apocalipsis 11:18",
+       "explicacion": "Somos mayordomos también del planeta que Dios creó.",
+       "pergamino": "Y se airaron las naciones, y tu ira ha venido, y el tiempo de juzgar a los muertos, y de dar el galardón a tus siervos, y de destruir a los que destruyen la tierra.",
+       "respuestaCorrecta": "A los que destruyen la tierra",
+       "distractores": [
+        "A los que plantan muchos árboles",
+        "A los que viven en las ciudades",
+        "A los que trabajan en el campo"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".....bbbbbb.......",
+      "....bbbbbbbb......",
+      "....WWWWWWWW......",
+      "....WKWAWWKW......",
+      "....WWWWWAWW......",
+      "....WAWrrWWW......",
+      ".....WWWWWW.......",
+      "...BBBBBBBBBB.....",
+      "..BBBBBBBBBBBB.SS.",
+      ".WWBBBBBBBBBBWSsSS",
+      "..BBBBBBBBBBBBSSSS",
+      "..BBBBBBBBBBBB.SS.",
+      "...BBBBBBBBBB.....",
+      "....bb....bb......"
      ]
     }
    ]

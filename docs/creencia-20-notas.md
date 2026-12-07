@@ -25,13 +25,13 @@ Fuente: capítulo 20 («El sábado», desde la p. 280) del libro de las 28 creen
 
 No se repiten pasajes de otras creencias: Gn 2:1-3, Éx 20:9-11 y Gn 1:5 / Lv 23:32 (creencia 6), Dn 7:25-26 (creencia 19), Ap 14:7 (creencia 2), Hch 16:13 (creencia 15), Éx 31:18 (creencia 19) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Gusano del Maná** (Éx 16:19-20): el maná guardado por desconfianza se agusanó; el reto 1.2 lo cuenta. Su mentira: trabajar y acumular también el séptimo día.
 - **El Mercader de Tiro** (Neh 13:16): los de Tiro vendían pescado en Jerusalén en sábado; el ordenar del nivel 2 lo cuenta. Representa convertir el sábado en un día de negocio.
 - **La Carga de Reglas**: las reglas humanas que convertían el sábado en un peso y prohibían hacer el bien. Jefe abstracto; los retos 3.2, 3.3 y 3.5 muestran a Jesús enfrentándolas.
 - **El Portillo** (Is 58:12): la brecha abierta en el muro de la ley. Jefe abstracto. **No se dice quién la abrió**; el cambio del día solo se trató en la creencia 19 con el texto de Daniel.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Nehemías.** Cerró las puertas de Jerusalén para proteger el sábado del comercio (Neh 13:19). Habilidad: escudo.
 - **Pieza de Sion: La Casa de Oración** (Is 56:7): la casa de Dios abierta a todos los pueblos que guardan su sábado.
 

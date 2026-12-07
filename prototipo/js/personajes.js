@@ -31,7 +31,8 @@ const HEROES=[
  {k:'sam',n:'SAMUEL',t:'pista',why:'«Habla, que tu siervo oye» (1 S 3:10).',u:{b:17,lv:3},hair:0x7a5a3a,shirt:0xf4e4bc,extra:[6.2,4.5,1.6,2.5,0xc9b98f]},
  {k:'jos',n:'JOSÍAS',t:'golpe',why:'Halló el libro de la ley y derribó los ídolos (2 Re 23:2-3).',u:{b:18,lv:3},hair:0x4a2e1b,shirt:0x2d4f9c,extra:[5.6,8.6,2.2,1,0xf2b632]},
  {k:'neh',n:'NEHEMÍAS',t:'escudo',why:'Cerró las puertas de Jerusalén para guardar el sábado (Neh 13:19).',u:{b:19,lv:3},hair:0x2b1b10,shirt:0x6b4a2b,beard:1,bc:0x2b1b10,extra:[5.6,8.6,2.2,1,0x9aa0b4]},
- {k:'ber',n:'BERNABÉ',t:'luz',why:'Vendió su heredad y la dio para los necesitados (Hch 4:36-37).',u:{b:20,lv:3},hair:0x6b4a2b,shirt:0x6f9a4a,beard:1,bc:0x6b4a2b,extra:[5.6,8.6,2.2,1,0xf2b632]}
+ {k:'ber',n:'BERNABÉ',t:'luz',why:'Vendió su heredad y la dio para los necesitados (Hch 4:36-37).',u:{b:20,lv:3},hair:0x6b4a2b,shirt:0x6f9a4a,beard:1,bc:0x6b4a2b,extra:[5.6,8.6,2.2,1,0xf2b632]},
+ {k:'jse',n:'JOSÉ',t:'escudo',why:'Huyó de la tentación y fue fiel a Dios en Egipto (Gn 39:12).',u:{b:21,lv:3},hair:0x2b1b10,shirt:0xf0c08a,extra:[5.6,8.6,2.2,1,0xc8323c]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

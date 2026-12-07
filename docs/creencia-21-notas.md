@@ -25,13 +25,13 @@ Fuente: capítulo 21 («La mayordomía», desde la p. 301) del libro de las 28 c
 
 No se repiten pasajes de otras creencias: Gn 1:26-28 y 2:7-8, 15 (creencia 6), 1 Co 6:19-20 (creencia 9), Mt 25:14-29 (creencia 17), Mt 25:40 (creencia 14), Hch 4:32 (creencia 14), 2 R 5:1-14 (creencia 15) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Rico Insensato** (Lc 12:16-20): personaje de parábola; el ordenar del nivel 1 cuenta su historia.
 - **El Devorador** (Mal 3:11): la plaga que se come la cosecha; el reto 2.5 lo nombra. Su mentira es el miedo a quedarse sin nada por dar.
 - **El Saco Roto** (Hag 1:6): imagen del jornal que no rinde cuando Dios no está primero; el reto 3.1 la cuenta.
 - **Giezi** (2 R 5:20-27): el siervo de Eliseo que mintió para quedarse con la plata de Naamán; el ordenar del nivel 4 cuenta su historia. No se transforma: la Biblia no cuenta que se arrepintiera.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Bernabé.** Vendió su heredad y la puso a los pies de los apóstoles (Hch 4:36-37, reto 3.2). Habilidad: +15 de Luz.
 - **Pieza de Sion: Las Ventanas de los Cielos** (Mal 3:10): la promesa de bendición para el que es fiel.
 

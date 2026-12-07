@@ -30,6 +30,7 @@ Fuente: capítulo 4 («Dios el Hijo», pp. 41-66) del libro de las 28 creencias.
 
 ### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **serpiente**, por la serpiente de bronce con que abre el capítulo y la promesa de Gn 3:15. Cada nivel la cambia de color (bronce, verde, morado y oscuro) y le suma los mismos accesorios acumulativos de las otras creencias: cadenas, páginas rotas, corona, alas y llamas.
+  - *Actualización (7 dic 2026): el autor pidió jefes distintos entre sí. Ya no se usa esta base común; cada jefe tiene su propio dibujo y una ficha que se abre al tocarlo. Ver `CONTEXTO.md`.*
 - **El Falso Mesías**: alguien que dice ser el Salvador sin cumplir las profecías.
 - **El Simple Maestro**: «Jesús fue un buen maestro, no Dios».
 - **El Fantasma**: «Jesús solo parecía humano». Es el error que denuncia 1 Jn 4:2-3.

@@ -28,6 +28,7 @@ Fuente: capítulo 6 («La creación», pp. 76-86) del libro de las 28 creencias.
 
 ### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** un **mundo roto y oscuro**, la tierra «desordenada y vacía» de Gn 1:2. Cambia de color por nivel (tierra, gris azulado, morado y oscuro) y lleva los mismos accesorios acumulativos de las otras creencias.
+  - *Actualización (7 dic 2026): el autor pidió jefes distintos entre sí. Ya no se usa esta base común; cada jefe tiene su propio dibujo y una ficha que se abre al tocarlo. Ver `CONTEXTO.md`.*
 - **El Caos**: la tierra sin forma antes de que Dios hablara.
 - **Las Edades Sin Fin**: la idea de que los días de Génesis fueron eras de millones de años.
 - **El Azar Ciego**: la vida sin Creador y, por eso, sin propósito ni valor.

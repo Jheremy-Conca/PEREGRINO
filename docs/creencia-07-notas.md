@@ -27,6 +27,7 @@ Fuente: capítulo 7 («La naturaleza humana», pp. 87-108) del libro de las 28 c
 
 ### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **vasija de barro rota** con una grieta (Jer 18; Is 64:8: Dios es el alfarero). Representa la imagen de Dios desfigurada. Cambia de color por nivel (barro, barro oscuro, morado y oscuro) y lleva los accesorios acumulativos de siempre.
+  - *Actualización (7 dic 2026): el autor pidió jefes distintos entre sí. Ya no se usa esta base común; cada jefe tiene su propio dibujo y una ficha que se abre al tocarlo. Ver `CONTEXTO.md`.*
 - **El Sin Origen**: el ser humano como producto del azar, sin Padre. Lo responde Lc 3:38.
 - **El Alma Fugitiva**: el alma como algo separado que escapa del cuerpo y sigue consciente.
 - **La Primera Mentira**: «no moriréis» (Gn 3:4).

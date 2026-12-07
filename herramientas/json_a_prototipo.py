@@ -28,8 +28,10 @@ def bloque(n, creencia):
     niveles = []
     for i, nv in enumerate(creencia["niveles"]):
         items = ",\n".join(nodo(x) for x in nv["nodos"])
-        niveles.append("{n:%s,s:%s,e:%s,tint:%s,hc:%d,items:[\n%s]}" % (
-            js(nv["nombre"]), js(nv["subtitulo"]), js(nv["jefe"]), TINTES[i], nv["costoPistaLuz"], items))
+        f = nv["jefeFicha"]
+        ficha = f["aspecto"] + "\n\nSu mentira: " + f["mentira"] + "\n\nCómo vencerlo: " + f["comoVencerlo"]
+        niveles.append("{n:%s,s:%s,e:%s,ef:%s,tint:%s,hc:%d,items:[\n%s]}" % (
+            js(nv["nombre"]), js(nv["subtitulo"]), js(nv["jefe"]), js(ficha), TINTES[i], nv["costoPistaLuz"], items))
     return (f"// <creencia-{n}> (generado con herramientas/json_a_prototipo.py; no editar a mano)\n"
             f"const {t}=[\n" + ",\n".join(niveles) + "\n];\n"
             f"const {q}=[];{t}.forEach((t,i)=>t.items.forEach(x=>{{x.tier=i;{q}.push(x)}}));\n"

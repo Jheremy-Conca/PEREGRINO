@@ -12,6 +12,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "¿Qué es y de dónde viene?",
      "jefe": "EL LIBRO SELLADO",
+     "jefeFicha": {
+      "aspecto": "Un libro cerrado con cadenas y un sello rojo.",
+      "mentira": "«Dios no habla; la Biblia es un libro cerrado que nadie puede entender.»",
+      "comoVencerlo": "Dios se revela en la creación y en su Palabra, que es lámpara para el camino (Sal 119:105)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -85,6 +90,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Cómo inspiró Dios",
      "jefe": "LA PLUMA HUMANA",
+     "jefeFicha": {
+      "aspecto": "Una pluma que escribe sola.",
+      "mentira": "«La Biblia la escribieron solo hombres, con sus propias ideas.»",
+      "comoVencerlo": "Los escritores hablaron movidos por el Espíritu Santo (2 Pe 1:21); toda la Escritura es inspirada por Dios (2 Ti 3:16)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -158,6 +168,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Autoridad: Jesús y el Espíritu",
      "jefe": "LA TRADICIÓN HUMANA",
+     "jefeFicha": {
+      "aspecto": "Una torre de rollos con reglas de hombres.",
+      "mentira": "«Las tradiciones y costumbres valen tanto como la Palabra.»",
+      "comoVencerlo": "Jesús respondió «Escrito está» y reprendió a quienes dejaban el mandamiento por la tradición (Mt 4:4; Mc 7:8)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -231,6 +246,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Verdad, exactitud y defensa",
      "jefe": "LA GRAN DUDA",
+     "jefeFicha": {
+      "aspecto": "Un gran signo de pregunta coronado.",
+      "mentira": "«Nada en la Biblia es seguro: los relatos son mitos y el texto cambió.»",
+      "comoVencerlo": "Jesús trató a Jonás y a Noé como hechos reales, y la palabra de Dios permanece para siempre (Mt 12:40; Is 40:8)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -313,6 +333,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Un Dios que se da a conocer",
      "jefe": "EL DIOS NO CONOCIDO",
+     "jefeFicha": {
+      "aspecto": "Un altar de piedra sin nombre, como el de Atenas.",
+      "mentira": "«A Dios no se le puede conocer.»",
+      "comoVencerlo": "Pablo anunció al Dios que ellos adoraban sin conocer: Él se da a conocer (Hch 17:23)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -386,6 +411,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Nombres, obras y atributos",
      "jefe": "EL DIOS LIMITADO",
+     "jefeFicha": {
+      "aspecto": "Un ídolo pequeño encerrado en una jaula.",
+      "mentira": "«Dios tiene límites: no lo sabe todo, no está en todas partes.»",
+      "comoVencerlo": "No hay lugar donde Dios no esté, y Él anuncia lo por venir desde el principio (Sal 139:7-10; Is 46:9-10)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -459,6 +489,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Tres Personas, un solo Dios",
      "jefe": "EL ROSTRO CAMBIANTE",
+     "jefeFicha": {
+      "aspecto": "Una máscara con dos caras distintas.",
+      "mentira": "«Dios es una sola Persona que cambia de máscara: a veces Padre, a veces Hijo.»",
+      "comoVencerlo": "Padre, Hijo y Espíritu actúan a la vez, cada uno con su obra (2 Co 13:14; 1 Pe 1:2)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -532,6 +567,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Soberanía, libertad y adoración",
      "jefe": "LA GRAN CONFUSIÓN",
+     "jefeFicha": {
+      "aspecto": "Una torre como la de Babel, llena de ventanas oscuras.",
+      "mentira": "«Si Dios lo sabe todo, nuestra libertad es falsa y Él elige quién se salva.»",
+      "comoVencerlo": "Dios quiere que todos se salven y nos llama a escoger la vida (1 Ti 2:4; Dt 30:19)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -614,6 +654,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Creador, Sustentador y Padre",
      "jefe": "EL DIOS LEJANO",
+     "jefeFicha": {
+      "aspecto": "Una puerta cerrada con ojos detrás de la rendija.",
+      "mentira": "«Dios creó el mundo y se fue lejos; no le importamos.»",
+      "comoVencerlo": "El Padre sostiene la vida cada día y pidió un santuario para habitar con su pueblo (Sal 104:27-30; Éx 25:8)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -687,6 +732,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "El mismo Dios en el Antiguo Testamento",
      "jefe": "EL JUEZ SIN PIEDAD",
+     "jefeFicha": {
+      "aspecto": "Un juez con mazo, que solo busca castigar.",
+      "mentira": "«El Dios del Antiguo Testamento es duro y vengativo.»",
+      "comoVencerlo": "Él mismo se describe misericordioso, lento para la ira y grande en amor (Éx 34:6-7)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -760,6 +810,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "El Padre revelado en Jesús",
      "jefe": "LA IMAGEN DEFORMADA",
+     "jefeFicha": {
+      "aspecto": "Un espejo roto que muestra una cara torcida.",
+      "mentira": "«El Padre no es como Jesús: es más severo.»",
+      "comoVencerlo": "Jesús dijo: «El que me ha visto a mí, ha visto al Padre» (Jn 14:9)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -833,6 +888,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Defender su carácter",
      "jefe": "EL ACUSADOR",
+     "jefeFicha": {
+      "aspecto": "Una figura con cuernos que señala y lleva una lista de cargos.",
+      "mentira": "Satanás acusa a Dios de injusto y a nosotros de no tener perdón.",
+      "comoVencerlo": "El Padre mismo nos ama y dio a su Hijo para darnos vida (Jn 16:27; 1 Jn 4:9)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -915,6 +975,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Prometido y cumplido",
      "jefe": "EL FALSO MESÍAS",
+     "jefeFicha": {
+      "aspecto": "Un rey con corona y aureola falsas.",
+      "mentira": "«Yo soy el Cristo», sin cumplir las profecías.",
+      "comoVencerlo": "Jesús nació en Belén y cumplió lo anunciado siglos antes (Miq 5:2; Is 53:5)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -988,6 +1053,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Verdaderamente Dios",
      "jefe": "EL SIMPLE MAESTRO",
+     "jefeFicha": {
+      "aspecto": "Una pizarra que solo da lecciones.",
+      "mentira": "«Jesús fue un buen maestro, pero no Dios.»",
+      "comoVencerlo": "El Verbo era Dios, y por Él fueron hechas todas las cosas (Jn 1:1-3; Col 1:16)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -1061,6 +1131,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Verdaderamente hombre",
      "jefe": "EL FANTASMA",
+     "jefeFicha": {
+      "aspecto": "Un fantasma que parece una persona, pero no tiene cuerpo.",
+      "mentira": "«Jesús solo parecía humano.»",
+      "comoVencerlo": "Todo espíritu que confiesa que Jesucristo vino en carne es de Dios (1 Jn 4:2)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -1134,6 +1209,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Su obra: ayer, hoy y mañana",
      "jefe": "LA SERPIENTE ANTIGUA",
+     "jefeFicha": {
+      "aspecto": "La serpiente antigua, coronada.",
+      "mentira": "El enemigo que engañó en el Edén y quiere seguir reinando.",
+      "comoVencerlo": "Cristo, la Simiente prometida, la hirió en la cabeza: su victoria es segura (Gn 3:15; Ap 12:9)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -1216,6 +1296,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Prometido y derramado",
      "jefe": "EL ESPÍRITU AUSENTE",
+     "jefeFicha": {
+      "aspecto": "Una lámpara apagada que solo echa humo.",
+      "mentira": "«El Espíritu fue solo para los apóstoles.»",
+      "comoVencerlo": "Jesús lo prometió para estar con nosotros para siempre, sobre toda carne (Jn 14:16; Hch 2:17)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -1289,6 +1374,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Una Persona, no una fuerza",
      "jefe": "LA FUERZA SIN ROSTRO",
+     "jefeFicha": {
+      "aspecto": "Una nube de tormenta sin rostro.",
+      "mentira": "«El Espíritu Santo es solo una fuerza o energía.»",
+      "comoVencerlo": "El Espíritu habla, elige, intercede y se entristece: es una Persona (Hch 13:2; Ef 4:30)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -1362,6 +1452,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Verdaderamente Dios",
      "jefe": "EL DIOS MENOR",
+     "jefeFicha": {
+      "aspecto": "Una figura pequeña en el escalón más bajo.",
+      "mentira": "«El Espíritu es un dios menor, por debajo del Padre y del Hijo.»",
+      "comoVencerlo": "Mentirle al Espíritu Santo es mentirle a Dios (Hch 5:3-4)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -1435,6 +1530,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Su obra en nosotros",
      "jefe": "EL FUEGO EXTRAÑO",
+     "jefeFicha": {
+      "aspecto": "Un incensario con fuego verde y morado.",
+      "mentira": "Una falsa espiritualidad que contradice la Biblia o quita a Cristo del centro (Lv 10:1).",
+      "comoVencerlo": "El Espíritu de verdad no habla por su cuenta: glorifica a Cristo (Jn 16:13-14)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -1517,6 +1617,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Seis días y un reposo",
      "jefe": "EL CAOS",
+     "jefeFicha": {
+      "aspecto": "Aguas oscuras y profundas, sin forma.",
+      "mentira": "La tierra «desordenada y vacía» antes de que Dios hablara.",
+      "comoVencerlo": "Dios dijo «Sea la luz», y en seis días puso orden y vida (Gn 1:3; Sal 33:9)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -1590,6 +1695,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Días de verdad",
      "jefe": "LAS EDADES SIN FIN",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena que nunca se vacía.",
+      "mentira": "«Los días de Génesis fueron eras de millones de años.»",
+      "comoVencerlo": "«Fue la tarde y la mañana»: días reales, como los de nuestra semana (Gn 1:5; Éx 20:11)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -1663,6 +1773,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Creados con propósito",
      "jefe": "EL AZAR CIEGO",
+     "jefeFicha": {
+      "aspecto": "Un dado con los ojos vendados.",
+      "mentira": "«La vida salió del azar, sin Creador y sin propósito.»",
+      "comoVencerlo": "Dios nos formó con cuidado en el vientre de nuestra madre (Sal 139:13-14)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -1736,6 +1851,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Creación y redención",
      "jefe": "EL GRAN OLVIDO",
+     "jefeFicha": {
+      "aspecto": "Un calendario roto al que le falta el séptimo día.",
+      "mentira": "Olvidar al Creador y el día que Él apartó para recordarlo.",
+      "comoVencerlo": "El mandamiento empieza con «Acuérdate» (Éx 20:8-11)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {
@@ -1818,6 +1938,11 @@
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Hechos a su imagen",
      "jefe": "EL SIN ORIGEN",
+     "jefeFicha": {
+      "aspecto": "Un frasco de laboratorio con algo verde que burbujea.",
+      "mentira": "«El ser humano no tiene Padre: es producto del azar.»",
+      "comoVencerlo": "Lucas termina la genealogía en «Adán, hijo de Dios» (Lc 3:38)."
+     },
      "costoPistaLuz": 10,
      "nodos": [
       {
@@ -1891,6 +2016,11 @@
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Un ser completo",
      "jefe": "EL ALMA FUGITIVA",
+     "jefeFicha": {
+      "aspecto": "Un alma azul que huye del cuerpo.",
+      "mentira": "«El alma es una parte aparte que sale del cuerpo y sigue consciente.»",
+      "comoVencerlo": "El hombre llegó a ser un ser viviente: polvo más aliento de vida (Gn 2:7; Sal 146:4)."
+     },
      "costoPistaLuz": 15,
      "nodos": [
       {
@@ -1964,6 +2094,11 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "La caída",
      "jefe": "LA PRIMERA MENTIRA",
+     "jefeFicha": {
+      "aspecto": "Un fruto rojo con lengua partida.",
+      "mentira": "«No moriréis; seréis como Dios.» La primera mentira.",
+      "comoVencerlo": "Dios había dicho la verdad: el pecado trajo la muerte (Gn 2:17; Ro 5:12)."
+     },
      "costoPistaLuz": 20,
      "nodos": [
       {
@@ -2037,6 +2172,11 @@
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Restaurados",
      "jefe": "EL CORAZÓN DE PIEDRA",
+     "jefeFicha": {
+      "aspecto": "Un corazón de piedra agrietado.",
+      "mentira": "«Puedo cambiar mi corazón con mi propio esfuerzo.»",
+      "comoVencerlo": "Solo Dios crea un corazón limpio y nos reconcilia por Cristo (Sal 51:10; 2 Co 5:18)."
+     },
      "costoPistaLuz": 30,
      "nodos": [
       {

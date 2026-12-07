@@ -82,7 +82,9 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 | 6 | La creación | El Caos, Las Edades Sin Fin, El Azar Ciego, El Gran Olvido | Job (aprobado) | Jardín del Edén (aprobado) |
 | 7 | La naturaleza humana | El Sin Origen, El Alma Fugitiva, La Primera Mentira, El Corazón de Piedra | Adán (aprobado) | Casa del Alfarero (aprobada) |
 
-Diseño de jefes: base temática (libro, tótem de tres rostros, juez) más accesorios acumulativos por nivel (cadenas, páginas rotas, corona, alas, llamas). La base se hace con piezas modulares para no dibujar 112 jefes desde cero.
+Diseño de jefes (rehecho el 7 dic 2026 a pedido del autor): **cada jefe tiene su propio dibujo**, ligado a su nombre (libro con cadenas, pluma, juez con mazo, fantasma, reloj de arena, dado vendado, corazón de piedra, etc.). Ya no se usa una base por creencia con accesorios acumulativos. Los dibujos son cuadrículas de 18 x 14 píxeles en `mkBosses` del prototipo (una letra por color, «.» transparente). Para un jefe nuevo se agrega su cuadrícula.
+
+Ficha del jefe: en la batalla, al tocar al jefe o su nombre (lleva «[?]») se abre un pergamino con su aspecto, «su mentira» y «cómo vencerlo» (con texto bíblico). Se guarda en el JSON como `jefeFicha` en cada nivel ({aspecto, mentira, comoVencerlo}).
 
 ## 5. Formato de cada reto (para escribir contenido nuevo)
 

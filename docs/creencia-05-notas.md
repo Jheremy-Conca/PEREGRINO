@@ -28,6 +28,7 @@ Fuente: capítulo 5 («Dios el Espíritu Santo», pp. 67-75) del libro de las 28
 
 ### Jefes (aprobados por el autor, 7 dic 2026)
 - **Base visual:** una **nube oscura** sin rostro claro: representa la idea de que el Espíritu es solo una fuerza o una influencia. Cambia de color por nivel (gris, gris azulado, morado y oscuro) y lleva los mismos accesorios acumulativos de las otras creencias: cadenas, páginas rotas, corona, alas y llamas.
+  - *Actualización (7 dic 2026): el autor pidió jefes distintos entre sí. Ya no se usa esta base común; cada jefe tiene su propio dibujo y una ficha que se abre al tocarlo. Ver `CONTEXTO.md`.*
 - **El Espíritu Ausente**: «el Espíritu fue solo para los apóstoles». Lo refutan Jn 14:16 («para siempre») y Hch 2:17 («toda carne»).
 - **La Fuerza Sin Rostro**: el Espíritu como energía impersonal. Los retos muestran que habla, elige, se entristece, intercede y decide.
 - **El Dios Menor**: el Espíritu como algo inferior a Dios.

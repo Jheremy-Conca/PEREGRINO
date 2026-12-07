@@ -24,13 +24,13 @@ Fuente: capítulo 19 («La ley de Dios», pp. 262-281) del libro de las 28 creen
 
 No se repiten pasajes de otras creencias: Éx 20:9-11 (creencia 6), 1 Jn 3:4 (creencia 8), Ro 7:19-25 (creencia 7), Ef 2:8-10 y Stg 2:17-22 (creencia 10), Mt 7:21 y Ap 14:6-14 (creencia 13), Dt 6:4-5 (creencia 2) ya estaban usados.
 
-### Jefes (pendientes de aprobación)
+### Jefes (aprobados por el autor, 7 dic 2026)
 - **El Becerro de Oro** (Éx 32): ídolo con historia; el ordenar del nivel 1 la cuenta. Representa el primer y segundo mandamiento.
 - **El Espejo Empañado** (Stg 1:23-25): no querer ver el pecado. Jefe abstracto basado en el pasaje.
 - **La Balanza de Obras**: la idea de ganar la salvación cumpliendo. Jefe abstracto; su respuesta es Ro 3:20 y Jn 14:15.
 - **El Cuerno Pequeño** (Dn 7:25): el poder que «pensará en cambiar los tiempos y la ley». El reto 4.2 cuenta su historia. **No se identifica con ninguna iglesia** (regla de la creencia 13); solo se cita el texto de Daniel.
 
-### Aliado y pieza de Sion (pendientes de aprobación)
+### Aliado y pieza de Sion (aprobados por el autor, 7 dic 2026)
 - **Aliado: Josías.** Rey joven que halló el libro de la ley, se arrepintió, hizo pacto con el pueblo y derribó los ídolos (2 R 22-23). Habilidad: golpe fuerte.
 - **Pieza de Sion: El Arca del Pacto** (Ap 11:19): en el templo del cielo se ve el arca que guarda la ley.
 

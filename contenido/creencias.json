@@ -1,5 +1,5 @@
 {
- "_nota": "Borrador generado por Claude. Creencias 1 a 19 escritas con base en los capítulos 1 a 19 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencias 1 a 20 escritas con base en los capítulos 1 a 20 del libro de las 28 creencias (preguntas y paráfrasis propias). Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
@@ -7382,6 +7382,392 @@
       "..sssssssssssss...",
       "..aaaaaaaaaaaaa...",
       "..AAAAAAAAAAAAA..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "nombre": "El sábado",
+   "nombreCorto": "EL SÁBADO",
+   "aliadoQueDesbloquea": "Nehemías",
+   "piezaDeSion": "La Casa de Oración",
+   "fuente": "Escrita a partir del capítulo 20 del libro de las 28 creencias (El sábado). Preguntas originales; no se copian párrafos del libro.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El día que Dios bendijo",
+     "jefe": "EL GUSANO DEL MANÁ",
+     "jefeFicha": {
+      "aspecto": "Un gusano verde y gordo, enroscado sobre una canasta de maná.",
+      "mentira": "«Guarda más, por si acaso. Sal a recoger también el séptimo día.»",
+      "comoVencerlo": "Confiar en Dios: el sexto día dio pan para dos días, y el sábado el maná no se dañó (Éx 16:29)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasaba con el maná cada semana:",
+       "referencia": "Éxodo 16:21-27",
+       "explicacion": "Con el maná, Dios enseñó a su pueblo seis días de trabajo y el séptimo de reposo.",
+       "pergamino": "Lo recogían cada mañana. En el sexto día recogieron doble comida. Mañana es el santo día de reposo. Y lo guardaron hasta la mañana, y no se agusanó. Y aconteció que algunos salieron en el séptimo día a recoger, y no hallaron.",
+       "secuenciaCorrecta": [
+        "Cada mañana recogen el maná del día",
+        "El sexto día recogen el doble",
+        "El maná guardado para el sábado no se daña",
+        "Algunos salen el séptimo día y no hallan nada"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 16:19-20).\n¿Qué pasó con el maná que algunos guardaron para el día siguiente?",
+       "referencia": "Éxodo 16:19-20",
+       "explicacion": "Dios quería que confiaran en él cada día; solo el maná del sábado se conservaba.",
+       "pergamino": "Y les dijo Moisés: Ninguno deje nada de ello para mañana. Mas ellos no obedecieron, sino que algunos dejaron de ello para otro día, y crió gusanos, y hedió.",
+       "respuestaCorrecta": "Crió gusanos y olía mal",
+       "distractores": [
+        "Se volvió duro como piedra",
+        "Se lo comieron las aves",
+        "Se derritió con el sol"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 4:16).\n¿Qué hizo Jesús en Nazaret el día de reposo?",
+       "referencia": "Lucas 4:16",
+       "explicacion": "Jesús tenía la costumbre de adorar a Dios en sábado.",
+       "pergamino": "Vino a Nazaret, donde se había criado; y en el día de reposo entró en la sinagoga, conforme a su costumbre, y se levantó a leer.",
+       "respuestaCorrecta": "Entró en la sinagoga, como solía",
+       "distractores": [
+        "Se quedó en casa con su madre y hermanos",
+        "Salió a pescar con sus amigos",
+        "Subió solo a orar al monte"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 2:27-28).\n¿Por causa de quién fue hecho el día de reposo?",
+       "referencia": "Marcos 2:27-28",
+       "explicacion": "El sábado es un regalo para toda la humanidad, y Jesús es su Señor.",
+       "pergamino": "También les dijo: El día de reposo fue hecho por causa del hombre, y no el hombre por causa del día de reposo. Por tanto, el Hijo del Hombre es Señor aun del día de reposo.",
+       "respuestaCorrecta": "Del hombre",
+       "distractores": [
+        "De los sacerdotes",
+        "De los ángeles",
+        "De los fariseos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 40:28).\n¿Qué dice Isaías del Dios que creó la tierra?",
+       "referencia": "Isaías 40:28",
+       "explicacion": "Dios no reposó por cansancio: reposó para darnos ejemplo y un día de comunión.",
+       "pergamino": "¿No has sabido, no has oído que el Dios eterno es el Señor, el cual creó los confines de la tierra? No desfallece, ni se fatiga con cansancio.",
+       "respuestaCorrecta": "Que no desfallece ni se fatiga",
+       "distractores": [
+        "Que descansa porque se agota",
+        "Que duerme cuando cae la noche",
+        "Que necesita ayuda de los ángeles"
+       ]
+      }
+     ],
+     "dibujo": [
+      "..........EEEE....",
+      ".........EEEEEE...",
+      ".........EKEEKE...",
+      ".........EEEEEE...",
+      "..........ErrE....",
+      "...EEEE...EEEE....",
+      "..EeEEeE..EeEE....",
+      "..EEeeEEEEEEeE....",
+      "...EEEEeEEEEE.....",
+      "..AWWAWWAWWAWWA...",
+      "..LLLLLLLLLLLLLL..",
+      "..LlLlLlLlLlLlLL..",
+      "...LLLLLLLLLLLL...",
+      "....llllllllll...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Señal y pacto",
+     "jefe": "EL MERCADER DE TIRO",
+     "jefeFicha": {
+      "aspecto": "Un mercader de turbante morado con un pescado en una mano y una bolsa de monedas en la otra.",
+      "mentira": "«El sábado es un buen día para vender. Nadie se va a dar cuenta.»",
+      "comoVencerlo": "Cerrar las puertas al negocio, como Nehemías, y santificar el día de reposo (Neh 13:19, 22)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Nehemías en Jerusalén:",
+       "referencia": "Nehemías 13:15-21",
+       "explicacion": "Nehemías protegió el sábado del comercio para que fuera un día santo.",
+       "pergamino": "Vi en Judá a algunos que pisaban en lagares en el día de reposo. Y los de Tiro vendían pescado. Reprendí a los señores de Judá. Mandé que se cerrasen las puertas al caer la tarde. Y se quedaron fuera de Jerusalén los negociantes.",
+       "secuenciaCorrecta": [
+        "Ve gente que pisa lagares y vende en sábado",
+        "Reprende a los señores de Judá",
+        "Manda cerrar las puertas al oscurecer",
+        "Los mercaderes se quedan fuera del muro"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Ezequiel 20:12).\n¿Para qué dio Dios sus días de reposo como señal?",
+       "referencia": "Ezequiel 20:12",
+       "explicacion": "El sábado es señal de que Dios nos hace santos, no nosotros mismos.",
+       "pergamino": "Y les di también mis días de reposo, para que fuesen por señal entre mí y ellos, para que supiesen que yo soy el Señor que los santifico.",
+       "respuestaCorrecta": "Para que supieran que él los santifica",
+       "distractores": [
+        "Para que descansaran del calor del día",
+        "Para separar a los ricos de los pobres",
+        "Para contar los años de la cosecha"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 5:15).\n¿Qué debía recordar Israel al guardar el día de reposo?",
+       "referencia": "Deuteronomio 5:15",
+       "explicacion": "El sábado recuerda la creación y también la liberación: hoy, la libertad del pecado.",
+       "pergamino": "Acuérdate que fuiste siervo en tierra de Egipto, y que el Señor tu Dios te sacó de allá con mano fuerte y brazo extendido; por lo cual el Señor tu Dios te ha mandado que guardes el día de reposo.",
+       "respuestaCorrecta": "Que fue siervo en Egipto y Dios lo sacó",
+       "distractores": [
+        "Que caminó cuarenta años por el desierto",
+        "Que conquistó la tierra de Canaán",
+        "Que construyó un templo para Dios"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 31:16-17).\n¿Qué hizo Dios el séptimo día, según este pasaje?",
+       "referencia": "Éxodo 31:16-17",
+       "explicacion": "El sábado es señal para siempre entre Dios y su pueblo, y recuerda la creación.",
+       "pergamino": "Guardarán, pues, el día de reposo los hijos de Israel por pacto perpetuo. Señal es para siempre entre mí y los hijos de Israel; porque en seis días hizo el Señor los cielos y la tierra, y en el séptimo día cesó y reposó.",
+       "respuestaCorrecta": "Cesó y reposó",
+       "distractores": [
+        "Creó al hombre",
+        "Plantó el huerto",
+        "Juzgó al mundo"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Levítico 23:3).\n¿Cómo llama Levítico al séptimo día?",
+       "referencia": "Levítico 23:3",
+       "explicacion": "El sábado es para reposar y también para reunirse a adorar.",
+       "pergamino": "Seis días se trabajará, mas el séptimo día será de reposo, santa convocación; ningún trabajo haréis; día de reposo es del Señor en dondequiera que habitéis.",
+       "respuestaCorrecta": "Santa convocación",
+       "distractores": [
+        "Día de lamento",
+        "Fiesta de cosecha",
+        "Día de ayuno"
+       ]
+      }
+     ],
+     "dibujo": [
+      ".......VVVVV......",
+      "......VVVVVVV.....",
+      "......VvvvvvV.....",
+      "......FFFFFFF.....",
+      "......FKFFFKF.....",
+      "......FFFFFFF.....",
+      "......bbrrrbb.....",
+      ".......bbbbb......",
+      "....UUUUUUUUUU....",
+      "CC.UUUUUUUUUUUU.G.",
+      "cCCCUUUUUUUUUUUGGG",
+      "CC.UUUUUUUUUUUUGgG",
+      "...UUUUUUUUUUUU.G.",
+      "....bb......bb...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Jesús, Señor del sábado",
+     "jefe": "LA CARGA DE REGLAS",
+     "jefeFicha": {
+      "aspecto": "Un fardo enorme de rollos atados con cuerda, con ojos rojos y boca enojada.",
+      "mentira": "«El sábado es una lista de prohibiciones. Mejor dejar sufrir que hacer el bien.»",
+      "comoVencerlo": "«Es lícito hacer el bien en los días de reposo» (Mt 12:12): Jesús sanaba y servía en sábado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 12:11-12).\n¿Qué ejemplo usó Jesús para mostrar que es bueno hacer el bien en sábado?",
+       "referencia": "Mateo 12:11-12",
+       "explicacion": "Si se rescata a una oveja, ¡cuánto más se puede ayudar a una persona en sábado!",
+       "pergamino": "Él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si ésta cayere en un hoyo en día de reposo, no le eche mano, y la levante? Pues ¿cuánto más vale un hombre que una oveja?",
+       "respuestaCorrecta": "Una oveja caída en un hoyo",
+       "distractores": [
+        "Un buey que tira de un arado",
+        "Un pastor que busca agua",
+        "Un niño que pide pan"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en la sinagoga un sábado:",
+       "referencia": "Lucas 13:10-17",
+       "explicacion": "Jesús mostró que el sábado es un día para liberar, no para atar.",
+       "pergamino": "Enseñaba Jesús en una sinagoga en el día de reposo; y había allí una mujer que hacía dieciocho años andaba encorvada. Y puso las manos sobre ella; y ella se enderezó. Pero el principal de la sinagoga, enojado, dijo a la gente.",
+       "secuenciaCorrecta": [
+        "Jesús enseña en la sinagoga",
+        "Ve a una mujer encorvada hace dieciocho años",
+        "Pone las manos sobre ella y se endereza",
+        "El principal de la sinagoga se enoja"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 9:14-16).\n¿Qué decían algunos fariseos de Jesús tras sanar al ciego?",
+       "referencia": "Juan 9:14-16",
+       "explicacion": "El problema no era el sábado, sino las reglas humanas que le añadieron.",
+       "pergamino": "Y era día de reposo cuando Jesús había hecho el lodo, y le había abierto los ojos. Algunos de los fariseos decían: Ese hombre no procede de Dios, porque no guarda el día de reposo. Otros decían: ¿Cómo puede un pecador hacer estas señales?",
+       "respuestaCorrecta": "Que no venía de Dios, pues no guardaba el sábado",
+       "distractores": [
+        "Que era Elías que había vuelto del cielo a sanar",
+        "Que era un mago que engañaba con lodo a la gente",
+        "Que era un profeta y había que escucharlo bien"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 23:54-56).\n¿Qué hicieron las mujeres el sábado después de la muerte de Jesús?",
+       "referencia": "Lucas 23:54-56",
+       "explicacion": "Aun en su dolor, los seguidores de Jesús guardaron el sábado.",
+       "pergamino": "Era día de la preparación, y estaba para comenzar el día de reposo. Y las mujeres vieron el sepulcro. Y vueltas, prepararon especias aromáticas y ungüentos; y descansaron el día de reposo, conforme al mandamiento.",
+       "respuestaCorrecta": "Reposaron, conforme al mandamiento",
+       "distractores": [
+        "Fueron al sepulcro con las especias",
+        "Prepararon más perfumes y especias",
+        "Se escondieron con los discípulos"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 5:8-10).\n¿Qué le reprocharon al paralítico que Jesús sanó?",
+       "referencia": "Juan 5:8-10",
+       "explicacion": "Les importaba más su regla que la alegría de un hombre sanado.",
+       "pergamino": "Jesús le dijo: Levántate, toma tu lecho, y anda. Y al instante aquel hombre fue sanado, y tomó su lecho, y anduvo. Y era día de reposo aquel día. Entonces los judíos dijeron a aquel que había sido sanado: Es día de reposo; no te es lícito llevar tu lecho.",
+       "respuestaCorrecta": "Que llevaba su lecho en sábado",
+       "distractores": [
+        "Que no dio gracias en el templo",
+        "Que no se metió en el estanque",
+        "Que habló con un samaritano"
+       ]
+      }
+     ],
+     "dibujo": [
+      "....LLLLLLLLLL....",
+      "...LFFLFFLFFLFL...",
+      "..LFFLFFLFFLFFLL..",
+      "..lgggggggggggggl.",
+      "..LFFLFFLFFLFFLL..",
+      "..LFRRFFLFFRRFLL..",
+      "..LFKKFFLFFKKFLL..",
+      "..lgggggggggggggl.",
+      "..LFFLFFLFFLFFLL..",
+      "..LFFLFFrrrrFFLL..",
+      "...LFFLFFLFFLFL...",
+      "....LLLLLLLLLL....",
+      "....bb......bb....",
+      "...bbb......bbb..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Un reposo para siempre",
+     "jefe": "EL PORTILLO",
+     "jefeFicha": {
+      "aspecto": "Una brecha oscura en un muro de piedra, con ojos rojos que miran desde dentro.",
+      "mentira": "«Esa brecha en el muro ya no importa. Nadie necesita repararla.»",
+      "comoVencerlo": "Ser «reparador de portillos»: llamar al sábado delicia y honrarlo (Is 58:12-13)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Guardar el sábado es una carga triste».\n¿Cómo invita Isaías a llamar al sábado?",
+       "referencia": "Isaías 58:13-14",
+       "explicacion": "El sábado es un día para deleitarse en Dios, no para aburrirse.",
+       "pergamino": "Si retrajeres del día de reposo tu pie, de hacer tu voluntad en mi día santo, y lo llamares delicia, santo, glorioso del Señor; y lo venerares, no andando en tus propios caminos, entonces te deleitarás en el Señor.",
+       "respuestaCorrecta": "Delicia, santo, glorioso del Señor",
+       "distractores": [
+        "Día de ayuno, de silencio y de lágrimas",
+        "Una carga pesada pero necesaria",
+        "Un día solo para los sacerdotes"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El sábado era solo para Israel».\n¿Qué promete Dios a los extranjeros que lo guardan?",
+       "referencia": "Isaías 56:6-7",
+       "explicacion": "El sábado y la casa de Dios están abiertos a todos los pueblos.",
+       "pergamino": "Y a los hijos de los extranjeros que sigan al Señor, a todos los que guarden el día de reposo para no profanarlo, yo los llevaré a mi santo monte, y los recrearé en mi casa de oración.",
+       "respuestaCorrecta": "Llevarlos a su santo monte y su casa de oración",
+       "distractores": [
+        "Darles tierras lejos del pueblo de Israel",
+        "Dejarlos adorar solo en el atrio, lejos del templo",
+        "Hacerlos siervos de los hijos de Israel"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «En la tierra nueva ya no habrá sábado».\n¿Qué anuncia Isaías?",
+       "referencia": "Isaías 66:22-23",
+       "explicacion": "El sábado comenzó en el Edén y seguirá en la tierra nueva.",
+       "pergamino": "Porque como los cielos nuevos y la nueva tierra que yo hago permanecerán delante de mí, dice el Señor, así permanecerá vuestra descendencia. Y de día de reposo en día de reposo, vendrán todos a adorar delante de mí.",
+       "respuestaCorrecta": "De sábado en sábado, todos vendrán a adorar",
+       "distractores": [
+        "Solo los ángeles adorarán delante de su trono",
+        "Cada uno adorará en el día que prefiera",
+        "Ya no habrá días ni semanas para contar"
+       ]
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en Antioquía de Pisidia:",
+       "referencia": "Hechos 13:14-44",
+       "explicacion": "Los apóstoles siguieron adorando y predicando en sábado, a judíos y gentiles.",
+       "pergamino": "Pablo y los que con él estaban llegaron a Antioquía de Pisidia; y entraron en la sinagoga un día de reposo. Pablo les anunció a Jesús resucitado. Los gentiles les rogaron que el siguiente día de reposo les hablasen. Y se juntó casi toda la ciudad.",
+       "secuenciaCorrecta": [
+        "Pablo y Bernabé entran a la sinagoga en sábado",
+        "Pablo anuncia a Jesús resucitado",
+        "Los gentiles piden oír más el siguiente sábado",
+        "Casi toda la ciudad se junta a oír la palabra"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Guardar el sábado es querer salvarse por obras».\n¿Qué dice Hebreos del que entra en el reposo de Dios?",
+       "referencia": "Hebreos 4:9-10",
+       "explicacion": "El sábado es señal de que descansamos en Cristo, no en nuestras obras.",
+       "pergamino": "Por tanto, queda un reposo para el pueblo de Dios. Porque el que ha entrado en su reposo, también ha reposado de sus obras, como Dios de las suyas.",
+       "respuestaCorrecta": "Que reposó de sus obras, como Dios de las suyas",
+       "distractores": [
+        "Que trabaja el doble para ganarse su lugar allí",
+        "Que debe pagar por cada falta cometida",
+        "Que ya no necesita confiar en la gracia"
+       ]
+      }
+     ],
+     "dibujo": [
+      "SSSSSS......SSSSSS",
+      "SsSSsS......SsSSsS",
+      "SSSSSSS....SSSSSSS",
+      "sSSsSSS.KK.SSsSSsS",
+      "SSSSSS.KKKK.SSSSSS",
+      "SSsSS.KRKKRK.SSsSS",
+      "SSSSS.KKKKKK.SSSSS",
+      "SsSSS.KKrrKK.SSsSS",
+      "SSSSSS.KKKK.SSSSSS",
+      "sSSsSSS....SSSSsSS",
+      "SSSSSSSs..sSSSSSSS",
+      "SsSSsSSSssSSSsSSsS",
+      "SSSSSSSSSSSSSSSSSS",
+      "ssssssssssssssssss"
      ]
     }
    ]

@@ -29,7 +29,8 @@ const HEROES=[
  {k:'mbe',n:'MARÍA DE BETANIA',t:'luz',why:'Ungió los pies de Jesús con perfume de nardo (Jn 12:3).',u:{b:15,lv:3},hair:0x2a1a10,shirt:0x9a6bd0,long:1,extra:[6.3,5,1.5,2,0xf4e4bc]},
  {k:'dor',n:'DORCAS',t:'vida',why:'Hacía vestidos para las viudas; Dios la levantó por medio de Pedro (Hch 9:40).',u:{b:16,lv:3},hair:0x4a2e1b,shirt:0xc8902f,long:1,extra:[6.3,5,1.5,2,0xc8323c]},
  {k:'sam',n:'SAMUEL',t:'pista',why:'«Habla, que tu siervo oye» (1 S 3:10).',u:{b:17,lv:3},hair:0x7a5a3a,shirt:0xf4e4bc,extra:[6.2,4.5,1.6,2.5,0xc9b98f]},
- {k:'jos',n:'JOSÍAS',t:'golpe',why:'Halló el libro de la ley y derribó los ídolos (2 Re 23:2-3).',u:{b:18,lv:3},hair:0x4a2e1b,shirt:0x2d4f9c,extra:[5.6,8.6,2.2,1,0xf2b632]}
+ {k:'jos',n:'JOSÍAS',t:'golpe',why:'Halló el libro de la ley y derribó los ídolos (2 Re 23:2-3).',u:{b:18,lv:3},hair:0x4a2e1b,shirt:0x2d4f9c,extra:[5.6,8.6,2.2,1,0xf2b632]},
+ {k:'neh',n:'NEHEMÍAS',t:'escudo',why:'Cerró las puertas de Jerusalén para guardar el sábado (Neh 13:19).',u:{b:19,lv:3},hair:0x2b1b10,shirt:0x6b4a2b,beard:1,bc:0x2b1b10,extra:[5.6,8.6,2.2,1,0x9aa0b4]}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}

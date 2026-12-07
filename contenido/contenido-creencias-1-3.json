@@ -1,11 +1,12 @@
 {
- "_nota": "Borrador generado por Claude. Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
+ "_nota": "Borrador generado por Claude. Creencia 1 rehecha con base en el capítulo 1 del libro de las 28 creencias (preguntas y paráfrasis propias). Creencias 2 y 3: borrador anterior. Textos bíblicos en paráfrasis de prueba; requiere revisión doctrinal. Esquema: creencia > niveles (4) > nodos (5).",
  "creencias": [
   {
    "numero": 1,
    "nombre": "Las Sagradas Escrituras",
    "aliadoQueDesbloquea": "Esdras",
    "piezaDeSion": "Muralla de la Palabra",
+   "fuente": "Rehecha a partir del capítulo 1 del libro de las 28 creencias (La Palabra de Dios). Preguntas originales; no se copian párrafos del libro.",
    "niveles": [
     {
      "nombre": "NIVEL 1 · BÁSICO",
@@ -15,285 +16,286 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "«La Biblia nació de la imaginación humana.»\nSegún 2 Pedro 1:20-21, ¿de dónde NO vino la profecía?",
-       "referencia": "2 Pedro 1:20-21",
-       "explicacion": "Vino de hombres movidos por el Espíritu Santo.",
-       "pergamino": "Ninguna profecía de la Escritura proviene de interpretación privada ni de voluntad humana. Los hombres santos de Dios hablaron movidos por el Espíritu Santo.",
-       "respuestaCorrecta": "De la voluntad humana",
+       "enunciado": "Lee el pergamino (Romanos 1:20).\n¿Qué se ve con claridad por medio de lo creado?",
+       "referencia": "Salmo 19:1; Romanos 1:20",
+       "explicacion": "La creación muestra su poder, pero no explica la salvación: por eso Dios habló también por escrito.",
+       "pergamino": "Los cielos cuentan la gloria de Dios (Sal 19:1). Lo invisible de Dios, su eterno poder y su divinidad, se ve con claridad desde la creación del mundo, y se entiende por medio de las cosas hechas; así nadie tiene excusa.",
+       "respuestaCorrecta": "Su eterno poder y su divinidad",
        "distractores": [
-        "Del Espíritu Santo",
-        "De hombres movidos por Dios",
-        "De la inspiración divina"
+        "Su plan de salvar por medio de Cristo",
+        "El día y la hora de su regreso",
+        "El perdón que ofrece al pecador"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Timoteo 3:16-17).\n¿Cuántos usos distintos tiene la Escritura y cuál es su meta final?",
-       "referencia": "2 Timoteo 3:16-17",
-       "explicacion": "Enseñar, reprender, corregir e instruir: meta, toda buena obra.",
-       "pergamino": "Toda la Escritura es inspirada por Dios y sirve para enseñar, para reprender, para corregir y para instruir en justicia, a fin de que la persona de Dios esté completamente preparada para toda buena obra.",
-       "respuestaCorrecta": "Cuatro usos; que la persona esté completamente preparada para toda buena obra",
+       "enunciado": "Lee el pergamino (2 Pedro 1:20-21).\n¿Quiénes hablaron de parte de Dios y qué los movía?",
+       "referencia": "2 Pedro 1:20-21",
+       "explicacion": "La profecía no nació de la voluntad humana: el Espíritu Santo fue quien los impulsó.",
+       "pergamino": "Ninguna profecía de la Escritura es de interpretación privada, porque la profecía nunca fue traída por voluntad humana. Los hombres santos de Dios hablaron movidos por el Espíritu Santo.",
+       "respuestaCorrecta": "Hombres santos, movidos por el Espíritu Santo",
        "distractores": [
-        "Tres usos; que la persona alcance sabiduría humana",
-        "Cuatro usos; que la persona quede libre de toda prueba",
-        "Cinco usos; que la persona esté preparada para toda buena obra"
+        "Hombres santos, movidos por su propia voluntad",
+        "Ángeles enviados, movidos por orden del Padre",
+        "Sabios de Israel, movidos por su largo estudio"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 119:105).\n¿Qué dos imágenes usa el salmista para la Palabra?",
+       "referencia": "Salmo 119:105",
+       "explicacion": "La Palabra alumbra el paso de hoy y también el rumbo del camino.",
+       "pergamino": "Tu palabra es una lámpara para mis pies y una luz para mi camino.",
+       "respuestaCorrecta": "Lámpara para los pies y luz para el camino",
+       "distractores": [
+        "Espada para la batalla y escudo para el pecho",
+        "Lámpara para el templo y luz para el altar",
+        "Pan para el alma y agua para el camino"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Arma el camino de la Palabra hasta nosotros:",
-       "referencia": "2 Pedro 1:21",
-       "explicacion": "Dios inspira, los profetas escriben, nosotros estudiamos.",
-       "pergamino": "Los hombres santos de Dios hablaron movidos por el Espíritu Santo. Así, la profecía no nació de la voluntad humana.",
+       "enunciado": "Arma cómo llegó la Palabra hasta ti:",
+       "referencia": "2 Pedro 1:21; 1 Corintios 2:12",
+       "explicacion": "El mismo Espíritu que movió al escritor ayuda hoy al lector.",
+       "pergamino": "Los hombres santos hablaron de parte de Dios movidos por el Espíritu Santo (2 Pe 1:21). Nosotros hemos recibido el Espíritu que viene de Dios, para que entendamos lo que Dios nos ha dado (1 Co 2:12).",
        "secuenciaCorrecta": [
-        "Dios inspira por el Espíritu",
-        "Hombres santos hablan y escriben",
-        "Se forma el registro escrito",
-        "Lo estudiamos y obedecemos hoy"
+        "Dios decide revelarse",
+        "El Espíritu mueve a hombres santos",
+        "Ellos lo escriben con sus palabras",
+        "Hoy lo leemos con ayuda del Espíritu"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Salmo 119:105 llama a la Palabra lámpara a mis pies. ¿Qué enseña esa imagen?",
-       "referencia": "Salmo 119:105",
-       "explicacion": "Una lámpara ilumina el próximo paso del camino.",
-       "pergamino": "Tu palabra es lámpara para mis pasos y luz para mi sendero.",
-       "respuestaCorrecta": "Guía los pasos con la luz necesaria para avanzar",
-       "distractores": [
-        "Alumbra solo en tiempos de crisis",
-        "Reemplaza la oración personal",
-        "Ilumina solo a los líderes de la iglesia"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "¿Qué afirma la creencia 1 sobre las Escrituras?",
+       "enunciado": "Lee el pergamino (Creencia 1).\nSegún la creencia, ¿de qué es «norma» la Escritura y de qué es «prueba»?",
        "referencia": "Creencia 1",
-       "explicacion": "Son norma de carácter y prueba de toda doctrina.",
-       "respuestaCorrecta": "Son la revelación escrita de Dios, autoridad suprema",
+       "explicacion": "La Biblia mide quiénes somos y lo que vivimos; además es base de la doctrina y registro fiel de los actos de Dios.",
+       "pergamino": "La Biblia es la Palabra de Dios escrita, dada por inspiración. Revela lo necesario para la salvación y la voluntad de Dios: es norma del carácter, prueba de la experiencia, base de la doctrina y registro fiel de sus actos.",
+       "respuestaCorrecta": "Norma del carácter y prueba de la experiencia",
        "distractores": [
-        "Contienen verdad mezclada con errores humanos",
-        "Son una guía válida entre muchas iguales",
-        "Fueron útiles solo para el pueblo antiguo"
+        "Norma de la iglesia y prueba de la ciencia",
+        "Norma de la tradición y prueba de las visiones",
+        "Norma del culto y prueba de la cultura"
        ]
       }
      ]
     },
     {
      "nombre": "NIVEL 2 · INTERMEDIO",
-     "subtitulo": "Autoridad y verdad",
-     "jefe": "LA TRADICIÓN HUMANA",
+     "subtitulo": "Cómo inspiró Dios",
+     "jefe": "LA PLUMA HUMANA",
      "costoPistaLuz": 15,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "«La verdad es relativa; cada uno tiene la suya.»\nJuan 17:17 dice «Tu palabra es verdad». ¿Qué establece?",
-       "referencia": "Juan 17:17",
-       "explicacion": "Jesús ancla la verdad en la Palabra, no en opiniones.",
-       "pergamino": "Santifícalos en tu verdad: tu palabra es verdad. (Oración de Jesús por sus discípulos.)",
-       "respuestaCorrecta": "La Palabra de Dios es el estándar de la verdad",
+       "enunciado": "Lee el pergamino (2 Timoteo 3:16).\n¿Qué significa al pie de la letra la palabra griega que se traduce «inspirada»?",
+       "referencia": "2 Timoteo 3:16-17",
+       "explicacion": "Dios sopló su mensaje en la mente del escritor, y él lo expresó con su lenguaje.",
+       "pergamino": "Toda la Escritura es inspirada por Dios y útil para enseñar, reprender, corregir e instruir en justicia. (Nota: «inspirada» traduce el griego theopneustos, que significa literalmente «respirada por Dios».)",
+       "respuestaCorrecta": "Respirada por Dios",
        "distractores": [
-        "La verdad cambia según la época y la cultura",
-        "La verdad es lo que la mayoría acepta",
-        "La verdad solo puede sentirse, no comprobarse"
+        "Dictada palabra por palabra",
+        "Aprobada por los sabios",
+        "Copiada sin ninguna variante"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Proverbios 30:5-6).\n¿Qué le ocurre a quien añade a las palabras de Dios?",
+       "enunciado": "Lee el pergamino (Proverbios 30:5-6).\n¿Cómo es toda palabra de Dios y qué se prohíbe hacer con ella?",
        "referencia": "Proverbios 30:5-6",
-       "explicacion": "Añadir al texto lo hace pasar por palabra de Dios.",
-       "pergamino": "Toda palabra de Dios es limpia y probada; es escudo para los que se refugian en Él. No añadas a sus palabras, no sea que te reprenda y seas hallado mentiroso.",
-       "respuestaCorrecta": "Es reprendido y hallado mentiroso",
+       "explicacion": "Su palabra ya es pura; quien le añade hace pasar lo suyo por palabra de Dios.",
+       "pergamino": "Toda palabra de Dios es limpia y probada; Él es escudo para los que en Él confían. No añadas a sus palabras, no sea que te reprenda y seas hallado mentiroso.",
+       "respuestaCorrecta": "Es limpia y probada; se prohíbe añadirle palabras",
        "distractores": [
-        "Es corregido en privado y perdonado",
-        "Es llevado a juicio por los sacerdotes",
-        "Es exaltado por su sabiduría añadida"
+        "Es limpia y probada; se prohíbe enseñarla sin permiso",
+        "Es antigua y oculta; se prohíbe traducirla",
+        "Es santa y temible; se prohíbe leerla en voz alta"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Una enseñanza contradice el texto. Ordena la respuesta de Isaías 8:20:",
-       "referencia": "Isaías 8:20",
-       "explicacion": "La Escritura es la prueba de toda enseñanza.",
-       "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
+       "enunciado": "Éxodo 4 y 7 ilustran la inspiración. Ordena cómo llegaba el mensaje a Faraón:",
+       "referencia": "Éxodo 4:15-16; 7:1",
+       "explicacion": "Como Aarón, el escritor bíblico comunica con su propia voz el mensaje que viene de Dios.",
+       "pergamino": "Dios dijo a Moisés: Tú le hablarás a Aarón y pondrás las palabras en su boca; yo estaré con tu boca y con la suya. Él hablará por ti al pueblo. Mira, te he puesto como Dios para Faraón, y tu hermano Aarón será tu profeta.",
        "secuenciaCorrecta": [
-        "Acudir a la ley y al testimonio",
-        "Comparar la enseñanza con ellos",
-        "Notar si no concuerda con ellos",
-        "Concluir que no hay luz en esa enseñanza"
+        "Dios habla a Moisés",
+        "Moisés pone las palabras en boca de Aarón",
+        "Aarón habla con su propia voz",
+        "Faraón escucha el mensaje de Dios"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 7:6-9).\n¿Qué se enseña en vano como si fuera doctrina?",
-       "referencia": "Marcos 7:6-9",
-       "explicacion": "Se deja el mandamiento de Dios por la tradición humana.",
-       "pergamino": "Jesús dijo: Este pueblo me honra con los labios, pero su corazón está lejos de mí. En vano me adoran, enseñando como doctrinas mandamientos de hombres. Dejan el mandamiento de Dios para guardar la tradición de los hombres.",
-       "respuestaCorrecta": "Mandamientos de hombres",
+       "enunciado": "Lee el pergamino (1 Pedro 1:10-12).\n¿Qué hacían los profetas con lo que ellos mismos anunciaban?",
+       "referencia": "1 Pedro 1:10-12",
+       "explicacion": "No siempre entendían todo lo que escribían: el mensaje venía de Dios, no de ellos.",
+       "pergamino": "Los profetas que anunciaron la gracia que vendría investigaron con diligencia qué tiempo y qué circunstancias indicaba el Espíritu de Cristo que estaba en ellos, cuando anunciaba los sufrimientos de Cristo y la gloria que vendría después.",
+       "respuestaCorrecta": "Investigaban qué tiempo señalaba el Espíritu",
        "distractores": [
-        "Mandamientos de ángeles",
-        "Tradiciones de los profetas",
-        "Leyes del templo"
+        "Lo entendían todo al momento de escribirlo",
+        "Lo guardaban en secreto hasta que se cumpliera",
+        "Lo corregían según lo que veían ocurrir"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lucas 24:27: Jesús explicó lo que decían de Él todas las Escrituras. ¿Qué revela?",
-       "referencia": "Lucas 24:27",
-       "explicacion": "Moisés, profetas y salmos hablan de Él.",
-       "pergamino": "Comenzando por Moisés y por todos los profetas, Jesús les explicó en todas las Escrituras lo que decían de Él.",
-       "respuestaCorrecta": "El Antiguo Testamento apunta a Cristo y forma unidad con el Nuevo",
+       "enunciado": "Lee el pergamino (Lucas 1:1-4).\n¿Cómo preparó Lucas su Evangelio?",
+       "referencia": "Lucas 1:1-4",
+       "explicacion": "El Espíritu también guió la investigación de testigos y fuentes: la inspiración no anula el trabajo del escritor.",
+       "pergamino": "Muchos han ordenado un relato de los hechos, tal como lo transmitieron los testigos. A mí también me pareció bien, después de investigarlo todo con cuidado desde el principio, escribírtelo en orden, Teófilo, para que conozcas la verdad.",
+       "respuestaCorrecta": "Investigó todo con cuidado y lo escribió en orden",
        "distractores": [
-        "El Antiguo Testamento quedó anulado al venir Cristo",
-        "Solo el Nuevo Testamento fue inspirado por Dios",
-        "Jesús corrigió los errores del Antiguo Testamento"
+        "Lo recibió dictado, palabra por palabra, en una visión",
+        "Copió el relato de un solo testigo",
+        "Escribió solo lo que vio con sus ojos"
        ]
       }
      ]
     },
     {
      "nombre": "NIVEL 3 · PROFUNDO",
-     "subtitulo": "Cómo estudiar e interpretar",
-     "jefe": "EL TEXTO SUELTO",
+     "subtitulo": "Autoridad: Jesús y el Espíritu",
+     "jefe": "LA TRADICIÓN HUMANA",
      "costoPistaLuz": 20,
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Un amigo defiende una idea con un solo versículo aislado. ¿Qué principio ignora?",
-       "referencia": "Isaías 28:10",
-       "explicacion": "Precepto sobre precepto: cada texto se entiende con los demás.",
-       "pergamino": "Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
-       "respuestaCorrecta": "Comparar Escritura con Escritura y respetar el contexto",
+       "enunciado": "Lee el pergamino (Hebreos 1:1-2).\n¿Por medio de quién habló Dios antes y por medio de quién en estos últimos días?",
+       "referencia": "Hebreos 1:1-2",
+       "explicacion": "Jesús es la revelación máxima de Dios y el centro de toda la Escritura.",
+       "pergamino": "Dios, que muchas veces y de muchas maneras habló en otro tiempo a los padres por medio de los profetas, en estos últimos días nos ha hablado por medio del Hijo, a quien nombró heredero de todo y por quien hizo el universo.",
+       "respuestaCorrecta": "Antes por los profetas; ahora por el Hijo",
        "distractores": [
-        "Buscar primero el comentario de un erudito famoso",
-        "Leer solo el Nuevo Testamento para el tema",
-        "Memorizar el versículo en varios idiomas"
+        "Antes por los ángeles; ahora por el Hijo",
+        "Antes por los profetas; ahora por los apóstoles",
+        "Antes por los sacerdotes; ahora por el Espíritu"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 17:11).\n¿Cada cuánto examinaban las Escrituras los de Berea y para qué?",
-       "referencia": "Hechos 17:11",
-       "explicacion": "Comprobaban a diario cada enseñanza en el texto.",
-       "pergamino": "Los de Berea recibieron la palabra con toda disposición y examinaban cada día las Escrituras para ver si estas cosas eran así. Por eso muchos de ellos creyeron.",
-       "respuestaCorrecta": "Cada día, para ver si lo enseñado era así",
+       "enunciado": "Lee el pergamino (Mateo 4:1-4).\nEn la primera tentación, ¿de qué vive el ser humano según Jesús?",
+       "referencia": "Mateo 4:1-11",
+       "explicacion": "Las tres veces Jesús respondió «Escrito está»: usó la Escritura como autoridad final.",
+       "pergamino": "Tras ayunar cuarenta días, el tentador le dijo: Si eres Hijo de Dios, convierte estas piedras en pan. Jesús respondió: Escrito está: No solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios.",
+       "respuestaCorrecta": "De toda palabra que sale de la boca de Dios",
        "distractores": [
-        "Cada sábado, para memorizar lo enseñado",
-        "Cada mes, para elegir a un líder",
-        "Cada día, para refutar a Pablo"
+        "Del pan que Dios le provee cada día",
+        "De la fe que tiene en sus propias fuerzas",
+        "De toda ley que enseñan los ancianos del pueblo"
        ]
       },
       {
        "tipo": "opcion",
-       "enunciado": "2 Pedro 3:15-16: hay cosas difíciles en las cartas de Pablo que algunos tuercen. ¿Qué conclusión es correcta?",
-       "referencia": "2 Pedro 3:15-16",
-       "explicacion": "Torcer la Escritura tiene consecuencias serias.",
-       "pergamino": "En las cartas de Pablo hay cosas difíciles de entender, que los ignorantes e inestables tuercen, como también las demás Escrituras, para su propia perdición.",
-       "respuestaCorrecta": "Hay pasajes difíciles; se estudian con humildad, no se tuercen",
+       "enunciado": "Lee el pergamino (Juan 17:17).\n¿Qué pide Jesús al Padre y qué dice que es la verdad?",
+       "referencia": "Juan 17:17",
+       "explicacion": "Jesús ancla la verdad en la Palabra, no en opiniones ni en sentimientos.",
+       "pergamino": "Santifícalos en tu verdad: tu palabra es verdad. (Oración de Jesús por sus discípulos la noche antes de la cruz.)",
+       "respuestaCorrecta": "Que los santifique; su palabra es la verdad",
        "distractores": [
-        "Pablo se contradice y por eso es confuso",
-        "Los pasajes difíciles no deben leerse nunca",
-        "Solo los eruditos pueden entender la Biblia"
+        "Que los saque del mundo; su ley es la verdad",
+        "Que los haga sabios; la iglesia es la verdad",
+        "Que los santifique; la conciencia es la verdad"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 7:6-9).\n¿Qué enseñaban como si fuera doctrina?",
+       "referencia": "Marcos 7:6-9",
+       "explicacion": "Jesús puso la Escritura por encima de toda tradición: dejaban el mandamiento de Dios por la de los hombres.",
+       "pergamino": "Jesús dijo: Este pueblo me honra con los labios, pero su corazón está lejos de mí. En vano me adoran, enseñando como doctrinas mandamientos de hombres. Dejan el mandamiento de Dios para guardar la tradición de los hombres.",
+       "respuestaCorrecta": "Mandamientos de hombres",
+       "distractores": [
+        "Mandamientos de los ángeles",
+        "Profecías de Moisés",
+        "Leyes del templo"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena un método de estudio profundo:",
-       "referencia": "Salmo 119:18",
-       "explicacion": "Oración, contexto, comparación y aplicación.",
-       "pergamino": "Abre mis ojos, para que contemple las maravillas de tu ley.",
+       "enunciado": "1 Corintios 2:10-14: ordena, como en el pasaje, por qué necesitamos al Espíritu para entender:",
+       "referencia": "1 Corintios 2:10-14",
+       "explicacion": "El Espíritu que inspiró la Biblia es el mismo que abre nuestra mente para entenderla.",
+       "pergamino": "El Espíritu lo examina todo, aun lo profundo de Dios. Nadie conoce las cosas de Dios sino su Espíritu. Lo recibimos para entender lo que Dios nos ha dado. Pero la persona natural no percibe las cosas del Espíritu.",
        "secuenciaCorrecta": [
-        "Orar pidiendo entendimiento",
-        "Leer el contexto completo",
-        "Comparar con otros pasajes del tema",
-        "Aplicar lo aprendido a la vida"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Dos pasajes parecen chocar. ¿Qué hace un estudiante cuidadoso?",
-       "referencia": "Isaías 28:10",
-       "explicacion": "La Escritura se explica a sí misma.",
-       "pergamino": "Mandato sobre mandato, línea sobre línea, un poco aquí y un poco allá.",
-       "respuestaCorrecta": "Revisa contexto y otros pasajes hasta armonizarlos",
-       "distractores": [
-        "Se queda con el que le conviene más",
-        "Descarta ambos por ser dudosos",
-        "Concluye que la Biblia se contradice"
+        "El Espíritu examina lo profundo de Dios",
+        "Solo Él conoce las cosas de Dios",
+        "Lo recibimos para entender lo que Dios da",
+        "Sin Él, la persona natural no lo percibe"
        ]
       }
      ]
     },
     {
      "nombre": "NIVEL 4 · MAESTRO",
-     "subtitulo": "Defender y aplicar",
+     "subtitulo": "Verdad, exactitud y defensa",
      "jefe": "LA GRAN DUDA",
      "costoPistaLuz": 30,
      "nodos": [
       {
        "tipo": "opcion",
+       "enunciado": "«Jonás y el diluvio son solo mitos.»\nLee el pergamino (Mateo 12:40; 24:37-39). ¿Cómo usó Jesús esos relatos?",
+       "referencia": "Mateo 12:40; 24:37-39",
+       "explicacion": "Jesús los citó como hechos reales; la Biblia no enseña que unas partes sean inspiradas y otras no.",
+       "pergamino": "Como Jonás estuvo tres días y tres noches en el vientre del gran pez, así estará el Hijo del Hombre en el corazón de la tierra. Como en los días de Noé, hasta que vino el diluvio y se los llevó a todos, así será su venida.",
+       "respuestaCorrecta": "Como hechos reales que anuncian su muerte y su venida",
+       "distractores": [
+        "Como parábolas que Él mismo inventó para enseñar",
+        "Como leyendas útiles para enseñar, aunque no ocurrieron",
+        "Como relatos antiguos que vino a corregir"
+       ]
+      },
+      {
+       "tipo": "opcion",
        "enunciado": "Lee el pergamino (1 Tesalonicenses 2:13).\nLa palabra de Dios «actúa». ¿En quiénes?",
        "referencia": "1 Tesalonicenses 2:13",
-       "explicacion": "Es palabra de Dios, no de hombres, y actúa en los que creen.",
+       "explicacion": "Es palabra de Dios, no de hombres, y transforma a los que creen.",
        "pergamino": "Cuando recibieron la palabra de Dios que oyeron de nosotros, la aceptaron no como palabra de hombres, sino como lo que realmente es: palabra de Dios, la cual actúa en ustedes los que creen.",
        "respuestaCorrecta": "En los que creen",
        "distractores": [
         "En los apóstoles que la predican",
-        "En todos, crean o no",
-        "En los que la estudian a escondidas"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "«Me basta mi conciencia; no necesito la Biblia.» ¿Qué falla tiene ese razonamiento?",
-       "referencia": "Isaías 8:20",
-       "explicacion": "La conciencia se prueba con la Escritura, no al revés.",
-       "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
-       "respuestaCorrecta": "Pone el sentimiento sobre la prueba de la Escritura",
-       "distractores": [
-        "Olvida que la Biblia debe leerse en latín",
-        "Supone que Dios nunca habla a las personas",
-        "Ignora que la iglesia decide por cada creyente"
+        "En todos, crean o no crean",
+        "En los que la estudian en el templo"
        ]
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Arma el argumento de la autoridad de la Biblia:",
-       "referencia": "2 Timoteo 3:16; Juan 17:17",
-       "explicacion": "Inspirada, verdadera y, por tanto, norma.",
-       "pergamino": "Toda la Escritura es inspirada por Dios. Tu palabra es verdad.",
-       "secuenciaCorrecta": [
-        "La Biblia es inspirada por Dios",
-        "Dios es verdad y no miente",
-        "Por tanto su Palabra es verdad",
-        "Por tanto prueba toda doctrina"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 4:1-11).\n¿Cuántas veces fue tentado Jesús y con qué respondió?",
-       "referencia": "Mateo 4:1-11",
-       "explicacion": "Cada vez respondió «Escrito está».",
-       "pergamino": "Tras ayunar cuarenta días, Jesús fue tentado tres veces. En cada ocasión respondió con la Escritura: «Escrito está». Después el diablo lo dejó.",
-       "respuestaCorrecta": "Tres veces; con la Escritura",
-       "distractores": [
-        "Dos veces; con oración y ayuno",
-        "Tres veces; con un milagro",
-        "Cuatro veces; con silencio"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Objeción final: «Eso es solo tu interpretación.» ¿Cuál es la mejor respuesta?",
+       "enunciado": "Alguien dice: «Dios me reveló algo nuevo.» Ordena cómo se prueba según Isaías 8:20:",
        "referencia": "Isaías 8:20",
-       "explicacion": "La prueba final es la Escritura, no la persona.",
+       "explicacion": "Aun los sueños, visiones y dones se prueban con la Biblia, no la Biblia con ellos.",
        "pergamino": "¡A la ley y al testimonio! Si no hablan conforme a esta palabra, es porque no hay luz en ellos.",
-       "respuestaCorrecta": "Comparar textos y someter toda interpretación, incluida la mía, a la Escritura",
+       "secuenciaCorrecta": [
+        "Se recibe el mensaje sin aceptarlo aún",
+        "Se compara con la ley y el testimonio",
+        "Se nota si contradice la Escritura",
+        "Si la contradice, se rechaza: no hay luz"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Los copistas cambiaron la Biblia con los siglos.»\nSegún el pergamino, ¿qué mostraron los Rollos del Mar Muerto?",
+       "referencia": "Isaías 40:8",
+       "explicacion": "Hay pequeñas variantes de copia, pero el mensaje se transmitió con gran cuidado.",
+       "pergamino": "Nota histórica: en 1947 se hallaron los Rollos del Mar Muerto, con copias del Antiguo Testamento unos mil años más antiguas que las conocidas. Coinciden en lo esencial; las diferencias son detalles de copia. (Is 40:8: la palabra de Dios permanece para siempre.)",
+       "respuestaCorrecta": "Que el texto se copió con gran cuidado y coincide en lo esencial",
        "distractores": [
-        "Decir que nadie puede interpretar la Biblia",
-        "Apelar a la opinión de la mayoría",
-        "Citar a un líder famoso como última palabra"
+        "Que no hay ninguna diferencia entre las copias, ni de una sola letra",
+        "Que el texto original se perdió y fue reconstruido",
+        "Que cada copia enseñaba doctrinas distintas"
+       ]
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Objeción final: «Yo decido qué partes de la Biblia valen.»\nLee Hebreos 4:12. ¿Qué hace la Palabra que lo contradice?",
+       "referencia": "Hebreos 4:12",
+       "explicacion": "La Biblia es la regla que mide; no se mide con reglas humanas. Nos juzga; no la juzgamos.",
+       "pergamino": "La palabra de Dios es viva y eficaz, más cortante que toda espada de dos filos: penetra hasta partir el alma y el espíritu, las coyunturas y los tuétanos, y discierne los pensamientos y las intenciones del corazón.",
+       "respuestaCorrecta": "Discierne los pensamientos e intenciones del corazón",
+       "distractores": [
+        "Se adapta a lo que cada lector quiere creer",
+        "Guarda silencio ante quien la critica",
+        "Juzga solo a quienes nunca la han leído ni la conocen"
        ]
       }
      ]

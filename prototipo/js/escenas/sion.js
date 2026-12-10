@@ -69,7 +69,7 @@ class Sion extends Phaser.Scene{
     r.setInteractive({useHandCursor:true}).on('pointerdown',()=>P.show(i))}
    T(P,x,y+22,String(i+1),{fontSize:'7px',color:ok?'#f4e4bc':'#6a6c80'})}
   P.info=T(P,180,552,n===28?'¡La ciudad está completa!':'Cada creencia que completes construye una pieza.',{fontSize:'7px',wordWrap:{width:330},lineSpacing:5,color:'#c9b98f'});
-  btn(P,180,604,220,36,'VOLVER',0x251d44,()=>{sfx.click();const bk=d.back||{s:'Select'};P.scene.start(bk.s,bk.d)},'9px');
+  btn(P,180,604,220,36,'VOLVER',0x251d44,()=>{sfx.click();const bk=d.back||{s:'Inicio'};P.scene.start(bk.s,bk.d)},'9px');
   if(d.open!==undefined)P.show(d.open)
  }
  show(i){

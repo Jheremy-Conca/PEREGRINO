@@ -38,7 +38,7 @@ class Libro extends Phaser.Scene{
   P.prev=btn(P,62,520,64,24,'<',0x251d44,()=>{if(P.pg>0){sfx.click();P.pg--;P.draw()}},'10px');
   P.next=btn(P,298,520,64,24,'>',0x251d44,()=>{if(P.pg<P.np-1){sfx.click();P.pg++;P.draw()}},'10px');
   P.info=T(P,180,558,'Toca una figura para leer su pergamino.',{fontSize:'7px',wordWrap:{width:330},lineSpacing:5,color:'#c9b98f'});
-  const bk=d.back||{s:'Select'};
+  const bk=d.back||{s:'Inicio'};
   btn(P,180,606,220,36,'VOLVER',0x251d44,()=>{sfx.click();P.scene.start(bk.s,bk.d)},'9px');
   // Si se llegó desde una victoria, se abre directo la entrada de ese jefe
   if(d.open){const i=LIBRO_SECC.findIndex(s=>P.E[s.k].some(e=>e.id===d.open));

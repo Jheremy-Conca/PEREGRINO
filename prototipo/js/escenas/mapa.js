@@ -5,7 +5,7 @@ class Mapa extends Phaser.Scene{
  create(){
   const P=this,d=P.d,B=P.B,S=PG(P.LB)[d.b]||[0,0,0,0];stars(P);
   T(P,180,28,(ETQ[P.LB]||'unidad').toUpperCase()+' '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
-  btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Select'),'8px');
+  btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Unidades',{libro:P.LB}),'8px');
   btn(P,160,58,64,26,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro',{back:{s:'Mapa',d:d}})},'8px');
   btn(P,264,58,76,26,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion',{back:{s:'Mapa',d:d}})},'8px');
   T(P,180,92,'ESTRELLAS '+S.reduce((a,b)=>a+b,0)+'/20',{fontSize:'8px',color:'#f2b632'});

@@ -196,10 +196,10 @@ class Batalla extends Phaser.Scene{
   const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡'+(ETQ[P.LB]||'UNIDAD').toUpperCase()+' COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
   if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
   T(P,180,win?330:260,win?(P.EX?'Respondiste ante las 20 acusaciones\ncon la Palabra.\n\n':full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+'+(P.EX?30:10)+' Luz\nLuz: '+P.coins:'Caíste en el '+(P.EX?'juicio, ronda '+(P.tier()+1):'nivel '+(P.lv+1))+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
-  const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Select':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
+  const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Inicio':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
   if(win&&full&&!P.EX){const c=btn(P,180,604,280,32,'VER MI CIUDAD DE SION',0x251d44,()=>P.scene.start('Sion',{open:P.bi,back:{s:'Mapa',d:prm}}),'8px');c.r.setDepth(6);c.t.setDepth(7)}
   if(win&&!P.EX){const c=btn(P,180,556,280,40,'VER EN EL LIBRO',0x251d44,()=>P.scene.start('Libro',{open:JK(P.LB,P.bi,P.lv),back:{s:'Mapa',d:prm}}));c.r.setDepth(6);c.t.setDepth(7)}
-  if(!win){const c=btn(P,180,556,280,40,P.EX?'IR AL INICIO':'IR AL MAPA',0x251d44,()=>P.scene.start(P.EX?'Select':'Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
+  if(!win){const c=btn(P,180,556,280,40,P.EX?'IR AL INICIO':'IR AL MAPA',0x251d44,()=>P.scene.start(P.EX?'Inicio':'Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
   else{
    P.tweens.add({targets:ti,scale:1.1,duration:500,yoyo:true,repeat:-1});
    const cols=[0xf2b632,0x3fd1b0,0xff8a7a,0xffffff,0x7fb7ff];

@@ -44,7 +44,18 @@ export const OBJ={
  tijeras:[12,9,["s..s",".ss.",".ss.","b..b","b..b"]],
  tenedor:[11,6,["s.s.s","s.s.s","sssss","..b..","..b..","..b..","..b..","..b.."]],
  espejo:[12,8,[".ss.","sccs","sccs",".ss.","..b."]],
- antorcha:[13,4,[".o","oY","oY","bo","b.","b.","b.","b.","b.","b."]]
+ antorcha:[13,4,[".o","oY","oY","bo","b.","b.","b.","b.","b.","b."]],
+ cayado:[12,1,["bbb.","b..b","b...",...Array(15).fill("b...")]],
+ red:[11,6,["wkwkw","kwkwk","wkwkw","kwkwk",".wkw.","..b..","..b..","..b..","..b..","..b.."]],
+ trompeta:[11,8,["yyyy.","yYYyy","yyyyYY","....yY"]],
+ libro:[12,9,["nnnn","nlln","nlln","nnnn"]]
+};
+// Objetos de la mano izquierda (campo item2 del héroe)
+export const OBJ2={
+ escudo:[0,10,["ssss","sSSs","sSSs",".ss."]],
+ escudoR:[0,10,["rrrr","ryyr","ryyr",".rr."]],
+ libro:[0,11,["nnnn","nlln","nlln","nnnn"]],
+ trompeta:[0,10,[".yyyy","yYYyyY","yyyyYY"]]
 };
 // Piel
 export const PIEL={clara:0xf0c08a,media:0xd9a066,oscura:0xa8714a,negra:0x7a4a2c};
@@ -95,6 +106,9 @@ export function dibujarHeroe(h){
  const hc=v.hc;
  if(v.hair==='corto'){rect(5,2,6,2,hc);set(5,4,hc);set(10,4,hc)}
  if(v.hair==='largo'){rect(5,2,6,2,hc);rect(4,3,1,9,hc);rect(11,3,1,9,hc);set(5,4,hc);set(10,4,hc);rect(5,4,1,3,hc);rect(10,4,1,3,hc)}
+ if(v.hair==='trenza'){rect(5,2,6,2,hc);rect(4,3,1,5,hc);rect(11,3,1,5,hc);set(5,4,hc);set(10,4,hc);for(let y=8;y<15;y++)set(11+(y%2),y,hc)}
+ if(v.hair==='moño'){rect(5,2,6,2,hc);rect(7,0,2,2,hc);set(5,4,hc);set(10,4,hc)}
+ if(v.hair==='melena'){rect(5,2,6,2,hc);rect(4,3,1,7,hc);rect(11,3,1,7,hc);set(5,4,hc);set(10,4,hc)}
  if(v.hair==='calvo'){rect(5,5,1,2,hc);rect(10,5,1,2,hc);set(5,4,hc);set(10,4,hc)}
  if(v.hair==='rizado'){rect(4,2,8,2,hc);set(4,4,hc);set(11,4,hc);set(4,1,hc);set(11,1,hc);rect(6,1,4,1,hc)}
  if(v.hair==='salvaje'){for(let x=4;x<12;x+=2)set(x,0,hc),set(x+1,1,hc);rect(4,1,8,1,hc);rect(4,2,8,2,hc);rect(4,4,1,5,hc);rect(11,4,1,5,hc);set(5,4,hc);set(10,4,hc);set(5,5,hc);set(10,5,hc)}
@@ -108,6 +122,10 @@ export function dibujarHeroe(h){
  if(H==='tela'){rect(4,1,8,3,hd);rect(4,4,1,3,hd);rect(11,4,1,3,hd);for(let x=4;x<12;x+=2)set(x,2,hd2);rect(5,3,6,1,hd2)}
  if(H==='gorro'){rect(5,0,6,3,hd);rect(4,3,8,1,hd2)}
  if(H==='mitra'){rect(5,0,6,3,hd);rect(6,1,4,1,0xf2b632);rect(5,3,6,1,0x2d4f9c);rect(7,0,2,1,0xf2b632)}
+ if(H==='capucha'){rect(4,1,8,3,hd);rect(4,4,1,5,hd);rect(11,4,1,5,hd);rect(5,3,6,1,hd2);rect(4,9,1,1,hd2);rect(11,9,1,1,hd2)}
+ if(H==='laurel'){rect(5,2,6,1,hd);set(4,3,hd2);set(11,3,hd2);set(5,3,hd);set(10,3,hd);set(6,1,hd2);set(9,1,hd2)}
+ if(H==='sombrero'){rect(5,0,6,3,hd);rect(2,3,12,1,hd);rect(5,2,6,1,hd2)}
+ if(H==='pañuelo'){rect(4,1,8,3,hd);rect(4,4,1,3,hd);rect(11,4,1,6,hd);set(12,5,hd);set(12,6,hd2);set(12,7,hd2);rect(5,3,6,1,hd2)}
  if(H==='diadema'){rect(5,3,6,1,hd);set(8,3,hd2)}
  // barba
  const bc=v.bc;
@@ -120,6 +138,10 @@ export function dibujarHeroe(h){
  // cinturón y detalles de ropa visibles sobre la barba
  // objeto en la mano
  if(v.item){const o=OBJ[v.item];o[2].forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!=='.')set(o[0]+i,o[1]+j,(v.ic&&v.ic[ch]!=null)?v.ic[ch]:HI[ch])}));set(12,13,sk);set(12,14,sk)}
+ // objeto en la mano izquierda
+ if(v.item2){const o=OBJ2[v.item2];o[2].forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!=='.')set(o[0]+i,o[1]+j,HI[ch])}))}
+ // collar
+ if(v.acc==='collar'){for(let x=6;x<10;x++)set(x,10,x%2?0xf2b632:0xffe27a)}
  // mano levantada
  if(v.alza){rect(12,6,1,5,c1);set(12,5,sk);set(12,6,sk)}
  return G

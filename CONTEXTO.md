@@ -268,4 +268,17 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - 38 preguntas de razonamiento basadas en el libro (3 por capítulo, niveles 2–4, `referencia: "El camino a Cristo, cap. N"`, pergamino = paráfrasis propia).
 - 17 personajes nuevos en `juego/game/personajes.js` con `u.libro:'cc'`: uno al completar cada capítulo (Hijo pródigo, Jacob, Rey de Nínive, Publicano, Eliseo, Centurión, Nicodemo, Caleb, Lidia, Salomón, Ezequías, Gedeón, Habacuc) y 4 jefes que se transforman (Manasés, Carcelero de Filipos, Jonás, Tomás).
 - Jefes-persona nuevos (Fariseo, Joven rico, Siervo perezoso y los 4 transformados) definidos en `JEFEV` (`arte_jefes.js`).
-- Al desbloquear un personaje, `Batalla.desbloqueo()` muestra una animación (rayos, héroe, nombre, habilidad) antes de los resultados.
+- Al desbloquear un personaje, `Batalla.celebrar()` (antes `desbloqueo`) muestra una animación (rayos, héroe, nombre, habilidad) antes de los resultados.
+- Ahora hay 51 preguntas del libro en cc (3 por capítulo en niveles 2–4 + 1 más en el nivel 1 de cada capítulo).
+
+## Ronda de mejoras (10 dic 2026)
+- **PWA arreglada de verdad:** faltaba `<NuxtPwaAssets />` en `app.vue` (sin él no hay `<link rel=manifest>`) y el service worker fallaba al instalarse porque precacheaba `200.html`/`404.html` (en `nuxt.config.js` ahora `globIgnores`). Se registra desde `juego/plugins/sw.client.js`. Verificado en local con Playwright: SW activo, controla la página y el juego abre sin conexión.
+- **CI con `npm ci`:** `juego/package-lock.json` regenerado; el workflow ya no usa `npm install`.
+- **El Juicio por libro:** `crearExamen(libro)` y `unidadesCompletas(libro)` en `examen.js`. En Inicio, EL JUICIO abre un panel con un examen por libro (4 unidades completas del libro lo abren). La mejor nota se guarda en `pgx` (creencias) o `pgx_<libro>`.
+- **Personajes:** en Preparación hay filtros por libro, por habilidad y «solo míos»; los desbloqueados salen primero.
+- **Navegación:** `NAV` (localStorage `pgn`) recuerda el último capítulo; Inicio tiene «CONTINUAR» y Biblioteca marca «ÚLTIMO». Mapa y Preparación vuelven a la misma página de unidades.
+- **Ajustes** (Inicio > AJUSTES, localStorage `pga`): letra grande (+25 % en pregunta, respuestas y pergamino) y modo daltónico (azul/naranja y marcas OK / X). Ver `AJ`, `fz`, `COL` en `ui.js`.
+- **Música por libro:** `MELS` en `base.js`; `music(on, libro)`.
+- **Celebración genérica** `Batalla.celebrar(lista, fin)`: también anuncia «¡NUEVA PIEZA DE SION!» la primera vez que se completa una unidad.
+- **Arte:** peinados nuevos (trenza, moño, melena), tocados (capucha, laurel, sombrero, pañuelo), objetos (cayado, red, trompeta, libro), objeto en la mano izquierda (`item2`: escudo, escudoR, libro, trompeta) y collar (`acc:'collar'`).
+- **Prueba automática de partidas:** las 164 batallas (28 creencias × 4 + 13 capítulos × 4) se juegan de punta a punta sin errores (script en el scratchpad de la sesión, no está en el repo).

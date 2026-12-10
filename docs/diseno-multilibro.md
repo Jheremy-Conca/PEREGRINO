@@ -162,11 +162,11 @@ Se hace por pasos pequeños; cada uno deja el juego funcionando y publicado.
    - El generador escribe `prototipo/js/libros/<id>/unidad-NN.js` y llama a `registrarUnidad(libro, {...})` en vez de `registrarCreencia`. Quedó así: `contenido/libros.json`, `contenido/libros/creencias/unidades.json` (la clave es `unidades`), `herramientas/generar_unidades.py [libro] [N]`, `herramientas/revisar_unidad.py [libro] [N]`, notas en `docs/libros/creencias/unidad-NN-notas.md`. Los marcadores de `index.html` son `<!-- <unidades> -->`. No quedó alias de `registrarCreencia`: ya nadie lo llama.
 2. **HECHO — Registro por libro.** `BIBLIOTECA = { creencias: [...] }` (base.js, `registrarUnidad`). La Batalla y el Mapa reciben `{libro, b}` (por defecto `creencias`); el Libro del Peregrino recorre todos los libros. Las texturas y ids de jefe usan `JK(libro, b, nivel)`: en `creencias` siguen siendo `b{i}_{nivel}` (así no se pierden las entradas ya leídas del Libro), y en los demás libros serán `{libro}_{i}_{nivel}`. `BEL` sigue existiendo como atajo a las 28 creencias (+ «Próximamente» si faltan).
 3. **HECHO — Progreso `pgs2`** = `{libro: {unidad: [estrellas ×4]}}` (ui.js: `PROG`, `PG(libro)`, `guardarProg()`). Si existe `pgs` y no `pgs2`, se copia dentro de `creencias`; `pgs` queda intacto por si hay que volver atrás.
-4. **Pantalla Biblioteca** y menú de unidades por libro (con partes/separadores).
+4. **HECHO — Pantalla Biblioteca** y menú de unidades por libro (etiqueta de tipo, marca «ÚLTIMO», «CONTINUAR» en Inicio).
 5. **HECHO — Sion con barrios** (una pieza por unidad, agrupada por libro). La Ciudad abre en una vista general con un barrio por libro (`escenas/sion.js`: `ciudad()`); al tocar un barrio se ve su cuadrícula de piezas (`barrio()`). Desde el Mapa o al completar una unidad se abre directo el barrio de ese libro. Texturas de pieza: `SPK(libro,i)`; nombres de barrio en `BARRIO`.
 6. **Revisor por tipo de libro** (criterios de la sección 3; `fuenteDerechos` decide si el pergamino debe ser texto real o paráfrasis).
-7. **Primer libro de prueba: `cc` (El camino a Cristo, 13 unidades)**, para validar el sistema con poco contenido antes de empezar `gc` y `dtg`.
-8. **Juicio por libro y Gran Juicio.**
+7. **HECHO — Primer libro de prueba: `cc` (El camino a Cristo, 13 unidades)**, para validar el sistema con poco contenido antes de empezar `gc` y `dtg`.
+8. **Juicio por libro: HECHO** (panel en Inicio, `crearExamen(libro)`). Falta el «Gran Juicio» con todos los libros.
 
 Pruebas de cada paso: el mismo recorrido completo con Playwright que ya existe (`t6.js`), generalizado para recibir `libro` y número de unidad, más una prueba de que un progreso viejo (`pgs`) se migra bien.
 

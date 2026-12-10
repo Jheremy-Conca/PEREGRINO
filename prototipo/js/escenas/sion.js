@@ -42,7 +42,7 @@ function mkSion(sc){
   d.forEach((r,y)=>[...r].forEach((ch,x)=>{if(ch!=='.'){g.fillStyle(BPAL[m[ch]||ch],1);g.fillRect(x*SPRI,y*SPRI,SPRI,SPRI)}}));
   g.generateTexture(k,10*SPRI,10*SPRI);g.destroy()})
 }
-const sionOk=bi=>((SAVE[bi]||[])[3]||0)>0;
+const sionOk=bi=>((PG('creencias')[bi]||[])[3]||0)>0;
 class Sion extends Phaser.Scene{
  constructor(){super('Sion')}
  init(d){this.d=d||{}}

@@ -15,10 +15,10 @@ const LEIDO={};try{Object.assign(LEIDO,JSON.parse(localStorage.getItem('pgl')||'
 function libroEntradas(){
  const E={};LIBRO_SECC.forEach(s=>E[s.k]=[]);
  HEROES.forEach(h=>{if(!h.tr)E.heroe.push({tipo:'heroe',h:h,id:'h_'+h.k,ok:unlocked(h)})});
- BEL.forEach((B,bi)=>{if(!B.ok)return;B.tiers.forEach((t,lv)=>{
-  const e={tipo:'jefe',B:B,bi:bi,lv:lv,t:t,id:'b'+bi+'_'+lv,ok:(SAVE[bi]||[])[lv]>0};
-  if(t.tr)e.h=HEROES.find(h=>h.tr&&h.u.b===bi&&h.u.lv===lv);
-  E[t.tr?'trans':(t.k||'idea')].push(e)})});
+ Object.keys(BIBLIOTECA).forEach(L=>BIBLIOTECA[L].forEach((B,bi)=>{if(!B)return;B.tiers.forEach((t,lv)=>{
+  const e={tipo:'jefe',L:L,B:B,bi:bi,lv:lv,t:t,id:JK(L,bi,lv),ok:(PG(L)[bi]||[])[lv]>0};
+  if(t.tr)e.h=HEROES.find(h=>h.tr&&h.u.b===bi&&h.u.lv===lv&&(h.u.libro||'creencias')===L);
+  E[t.tr?'trans':(t.k||'idea')].push(e)})}));
  return E
 }
 class Libro extends Phaser.Scene{
@@ -65,7 +65,7 @@ class Libro extends Phaser.Scene{
     if(e.ok){P.show(e);return}
     sfx.click();
     P.info.setText(e.tipo==='heroe'?'Aún no descubierto. '+howUnlock(e.h)+' para desbloquear a este héroe.':
-     'Aún no descubierto. Vence al jefe del nivel '+(e.lv+1)+' de la creencia '+(e.bi+1)+' ('+e.B.n+').')});
+     'Aún no descubierto. Vence al jefe del nivel '+(e.lv+1)+' de la '+(ETQ[e.L]||'unidad')+' '+(e.bi+1)+' ('+e.B.n+').')});
   });
   P.pl.setText('PÁGINA '+(P.pg+1)+' / '+P.np);P.prev.r.setAlpha(P.pg>0?1:.35);P.next.r.setAlpha(P.pg<P.np-1?1:.35)
  }
@@ -80,12 +80,12 @@ class Libro extends Phaser.Scene{
   if(e.tipo==='heroe'){const h=e.h;
    it.push(P.add.image(180,90,h.k).setScale(1.9));
    nm=h.n;sub='HÉROE · '+h.ab.replace('\n',' ');
-   body=h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BEL[h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
+   body=h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BIBLIOTECA[h.u.libro||'creencias'][h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
   else{const t=e.t;
    if(t.tr){it.push(P.add.image(110,88,e.id).setScale(.75),P.add.image(250,88,e.id+'t').setScale(.75));
     it.push(T(P,180,88,'>',{fontSize:'14px',color:'#8a5a2b'}))}
    else it.push(P.add.image(180,88,e.id).setScale(.9));
-   nm=t.e;sub='CREENCIA '+(e.bi+1)+' · NIVEL '+(e.lv+1)+' · '+t.s.toUpperCase();
+   nm=t.e;sub=(ETQ[e.L]||'unidad').toUpperCase()+' '+(e.bi+1)+' · NIVEL '+(e.lv+1)+' · '+t.s.toUpperCase();
    body=t.ef+(t.tr?'\n\n'+t.tr+(e.h?' Ahora juega contigo: '+e.h.n+' ('+e.h.ab.replace('\n',' ')+').':''):'')}
   it.push(T(P,180,142,nm,{fontSize:'10px',color:'#8a2b2b',wordWrap:{width:300},lineSpacing:4}));
   it.push(T(P,180,166,sub,{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:300},lineSpacing:4}).setOrigin(.5,0));

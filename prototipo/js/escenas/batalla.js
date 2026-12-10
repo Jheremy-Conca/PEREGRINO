@@ -1,8 +1,8 @@
 // Escena Batalla: los 5 retos de un nivel contra su jefe.
 class Batalla extends Phaser.Scene{
  constructor(){super('Batalla')}
- init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.B=BEL[this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio;this.EX=d.exam||null;if(this.EX){this.B=this.EX;this.TI=this.B.tiers;this.Q=this.B.Q}}
- tex(t){return this.EX?this.TI[t].tex:'b'+this.bi+'_'+t}
+ init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.LB=d.libro||'creencias';this.B=BIBLIOTECA[this.LB][this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio;this.EX=d.exam||null;if(this.EX){this.B=this.EX;this.TI=this.B.tiers;this.Q=this.B.Q}}
+ tex(t){return this.EX?this.TI[t].tex:JK(this.LB,this.bi,t)}
  create(){
   const P=this;stars(P);
   P.add.rectangle(W/2,348,W,2,0x4a3f78);
@@ -176,7 +176,7 @@ class Batalla extends Phaser.Scene{
   const P=this,e=P.enemy,t=P.TI[P.lv];sfx.boom();P.speech.setText('');
   if(t.tr){ // jefe que se transforma (ej. Saulo -> Pablo): no se destruye
    P.cameras.main.flash(400,255,255,255);P.ring(e.x,e.y,0xf2b632);P.burst(e.x,e.y,[0xf2b632,0xffffff],30,90);
-   e.setTexture('b'+P.bi+'_'+P.lv+'t');sfx.heal();
+   e.setTexture(JK(P.LB,P.bi,P.lv)+'t');sfx.heal();
    P.ename.setText('¡TRANSFORMADO!').setColor('#f2b632');P.msg(t.tr,'#f2b632');
    P.time.delayedCall(3200,()=>P.end(true));return
   }
@@ -186,11 +186,11 @@ class Batalla extends Phaser.Scene{
   P.time.delayedCall(1200,()=>P.end(true))
  }
  end(win){
-  const P=this,full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1}:{hero:P.H,b:P.bi,studio:P.studio,level:P.lv};
+  const P=this,full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1}:{hero:P.H,libro:P.LB,b:P.bi,studio:P.studio,level:P.lv};
   P.lock=true;music(false);win?sfx.win():sfx.lose();
   const had=HEROES.filter(unlocked);
   if(win&&P.EX){P.coins+=30;try{const v=Math.max(st,+localStorage.getItem('pgx')||0);localStorage.setItem('pgx',v)}catch(e){}}
-  else if(win){P.coins+=10;const a=SAVE[P.bi]||(SAVE[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);try{localStorage.setItem('pgs',JSON.stringify(SAVE))}catch(e){}}
+  else if(win){P.coins+=10;const a=PG(P.LB)[P.bi]||(PG(P.LB)[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);guardarProg()}
   const nue=HEROES.filter(h=>unlocked(h)&&!had.includes(h)).map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
   P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
   const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
@@ -198,7 +198,7 @@ class Batalla extends Phaser.Scene{
   T(P,180,win?330:260,win?(P.EX?'Respondiste ante las 20 acusaciones\ncon la Palabra.\n\n':full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+'+(P.EX?30:10)+' Luz\nLuz: '+P.coins:'Caíste en el '+(P.EX?'juicio, ronda '+(P.tier()+1):'nivel '+(P.lv+1))+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
   const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Select':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
   if(win&&full&&!P.EX){const c=btn(P,180,604,280,32,'VER MI CIUDAD DE SION',0x251d44,()=>P.scene.start('Sion',{open:P.bi,back:{s:'Mapa',d:prm}}),'8px');c.r.setDepth(6);c.t.setDepth(7)}
-  if(win&&!P.EX){const c=btn(P,180,556,280,40,'VER EN EL LIBRO',0x251d44,()=>P.scene.start('Libro',{open:'b'+P.bi+'_'+P.lv,back:{s:'Mapa',d:prm}}));c.r.setDepth(6);c.t.setDepth(7)}
+  if(win&&!P.EX){const c=btn(P,180,556,280,40,'VER EN EL LIBRO',0x251d44,()=>P.scene.start('Libro',{open:JK(P.LB,P.bi,P.lv),back:{s:'Mapa',d:prm}}));c.r.setDepth(6);c.t.setDepth(7)}
   if(!win){const c=btn(P,180,556,280,40,P.EX?'IR AL INICIO':'IR AL MAPA',0x251d44,()=>P.scene.start(P.EX?'Select':'Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
   else{
    P.tweens.add({targets:ti,scale:1.1,duration:500,yoyo:true,repeat:-1});

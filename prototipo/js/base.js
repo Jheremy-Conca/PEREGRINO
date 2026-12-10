@@ -25,11 +25,16 @@ function music(on){clearInterval(mt);if(!on||muted)return;let i=0;mt=setInterval
 // r = 1 si el pergamino es el texto bíblico real (Reina-Valera 1909); 0 si es paráfrasis
 const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),oc=(a,ok,bad,ref,ex,p,r)=>({t:'completa',a,ok,bad,ref,ex,p,r}),oq=(a,ok,bad,ref,ex,p,r)=>({t:'quien',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r});
 
-// Registro de creencias. Cada archivo de js/creencias/ llama a registrarCreencia(...).
-// Esos archivos se generan con herramientas/generar_creencias.py a partir de contenido/creencias.json.
-const CREENCIAS=[];
-function registrarCreencia(c){
- c.ok=1;c.Q=[];
+// Registro de unidades por libro. Cada archivo de js/libros/<libro>/ llama a registrarUnidad(libro, {...}).
+// Esos archivos se generan con herramientas/generar_unidades.py a partir de contenido/libros/<libro>/unidades.json.
+// En el libro «creencias», cada unidad es una creencia. Ver docs/diseno-multilibro.md.
+const BIBLIOTECA={};
+function registrarUnidad(libro,c){
+ c.ok=1;c.libro=libro;c.Q=[];
  c.tiers.forEach((t,i)=>t.items.forEach(x=>{x.tier=i;c.Q.push(x)}));
- CREENCIAS[c.num-1]=c
+ (BIBLIOTECA[libro]||(BIBLIOTECA[libro]=[]))[c.num-1]=c
 }
+// Nombre de cada unidad en pantalla, por libro
+const ETQ={creencias:'creencia'};
+// Id del jefe de un nivel (también es el nombre de su textura). En «creencias» se conserva el formato antiguo b<n>_<nivel>.
+const JK=(libro,bi,lv)=>(libro==='creencias'?'b':libro+'_')+bi+'_'+lv;

@@ -1,7 +1,7 @@
 // Examen final: «El Juicio». 20 preguntas del nivel 4 (las objeciones) de las creencias que ya completaste,
 // repartidas en 4 rondas contra cuatro acusadores. Se arma con el mismo motor de la Batalla.
 const EXAMEN_MIN=4; // creencias completas necesarias
-function creenciasCompletas(){return BEL.map((b,i)=>b.ok&&(SAVE[i]||[])[3]>0?i:-1).filter(i=>i>=0)}
+function creenciasCompletas(){return BEL.map((b,i)=>b.ok&&(PG('creencias')[i]||[])[3]>0?i:-1).filter(i=>i>=0)}
 function crearExamen(){
  const ok=creenciasCompletas();if(ok.length<EXAMEN_MIN)return null;
  const sh=a=>Phaser.Utils.Array.Shuffle(a.slice());

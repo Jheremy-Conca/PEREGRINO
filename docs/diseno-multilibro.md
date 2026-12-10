@@ -2,7 +2,7 @@
 
 Pedido del autor (10 dic 2026): las 28 creencias son **solo un apartado**. Después vienen *El Deseado de todas las gentes*, *El conflicto de los siglos* y otros libros. Este documento fija cómo se organiza el juego para que cada libro nuevo entre sin rehacer el motor.
 
-Estado: **diseño aprobado en intención; aún no construido.** Hoy el juego tiene un solo libro (las 28 creencias) y todo está escrito pensando en él. La sección 9 dice qué cambia en el código y en qué orden.
+Estado (10 dic 2026): **pasos 1 a 3 de la sección 9 hechos** (datos por libro, registro por libro y progreso `pgs2`). Falta la pantalla Biblioteca (paso 4) y lo que sigue. Hoy hay un solo libro, `creencias`, y el jugador no nota ningún cambio.
 
 ---
 
@@ -156,12 +156,12 @@ Inicio → elegir personaje → BIBLIOTECA (estantería con los libros)
 
 Se hace por pasos pequeños; cada uno deja el juego funcionando y publicado.
 
-1. **Catálogo y migración de datos (sin cambiar lo que ve el jugador).**
+1. **HECHO — Catálogo y migración de datos (sin cambiar lo que ve el jugador).**
    - Crear `contenido/libros.json` con un solo libro (`creencias`).
    - Mover `contenido/creencias.json` a `contenido/libros/creencias/unidades.json` y renombrar las herramientas (`generar_unidades.py LIBRO [N]`, `revisar_unidad.py LIBRO [N]`).
-   - El generador escribe `prototipo/js/libros/<id>/unidad-NN.js` y llama a `registrarUnidad(libro, {...})` en vez de `registrarCreencia`. Se mantiene un alias `registrarCreencia` mientras dure la migración.
-2. **Registro por libro.** `BEL` pasa a `BIBLIOTECA = { creencias: [...], gc: [...] }`. La Batalla, el Mapa y el Libro reciben `{libro, b}` en lugar de solo `b`. Las texturas de jefe pasan de `b{i}_{nivel}` a `{libro}_{i}_{nivel}`.
-3. **Progreso `pgs2`** con migración desde `pgs`.
+   - El generador escribe `prototipo/js/libros/<id>/unidad-NN.js` y llama a `registrarUnidad(libro, {...})` en vez de `registrarCreencia`. Quedó así: `contenido/libros.json`, `contenido/libros/creencias/unidades.json` (la clave es `unidades`), `herramientas/generar_unidades.py [libro] [N]`, `herramientas/revisar_unidad.py [libro] [N]`, notas en `docs/libros/creencias/unidad-NN-notas.md`. Los marcadores de `index.html` son `<!-- <unidades> -->`. No quedó alias de `registrarCreencia`: ya nadie lo llama.
+2. **HECHO — Registro por libro.** `BIBLIOTECA = { creencias: [...] }` (base.js, `registrarUnidad`). La Batalla y el Mapa reciben `{libro, b}` (por defecto `creencias`); el Libro del Peregrino recorre todos los libros. Las texturas y ids de jefe usan `JK(libro, b, nivel)`: en `creencias` siguen siendo `b{i}_{nivel}` (así no se pierden las entradas ya leídas del Libro), y en los demás libros serán `{libro}_{i}_{nivel}`. `BEL` sigue existiendo como atajo a las 28 creencias (+ «Próximamente» si faltan).
+3. **HECHO — Progreso `pgs2`** = `{libro: {unidad: [estrellas ×4]}}` (ui.js: `PROG`, `PG(libro)`, `guardarProg()`). Si existe `pgs` y no `pgs2`, se copia dentro de `creencias`; `pgs` queda intacto por si hay que volver atrás.
 4. **Pantalla Biblioteca** y menú de unidades por libro (con partes/separadores).
 5. **Sion con barrios** (una pieza por unidad, agrupada por libro).
 6. **Revisor por tipo de libro** (criterios de la sección 3; `fuenteDerechos` decide si el pergamino debe ser texto real o paráfrasis).

@@ -14,7 +14,7 @@ function pix(sc,key,rows){
  g.generateTexture(key,18*p,14*p);g.destroy()
 }
 // Crea las texturas de todos los jefes a partir de los dibujos de cada creencia
-// (campo "dibujo" de cada nivel en contenido/creencias.json; "dibujoTransformado" si el jefe se transforma).
+// (campo "dibujo" de cada nivel en contenido/libros/creencias/unidades.json; "dibujoTransformado" si el jefe se transforma).
 // mkBosses (los dibujos de los jefes) está en arte_jefes.js
 function mkHeroes(sc){
  // Cada héroe se dibuja en 16 x 20 píxeles de 3 (48 x 60), ver arte_heroes.js

@@ -1,0 +1,15 @@
+{
+ "libros": [
+  {
+   "id": "creencias",
+   "titulo": "Las 28 creencias",
+   "subtitulo": "Lo que cree la iglesia, con la Biblia abierta",
+   "tipo": "doctrinal",
+   "unidades": 28,
+   "etiqueta": "CREENCIA",
+   "etiquetaPlural": "CREENCIAS",
+   "color": "0xf2b632",
+   "fuenteDerechos": "biblia"
+  }
+ ]
+}

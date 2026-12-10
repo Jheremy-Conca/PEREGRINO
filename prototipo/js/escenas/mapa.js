@@ -1,9 +1,9 @@
 // Escena Mapa: el camino con los 4 niveles de una creencia.
 class Mapa extends Phaser.Scene{
  constructor(){super('Mapa')}
- init(d){this.d=d;this.B=BEL[d.b]}
+ init(d){this.d=d;this.LB=d.libro||'creencias';this.B=BIBLIOTECA[this.LB][d.b]}
  create(){
-  const P=this,d=P.d,B=P.B,S=SAVE[d.b]||[0,0,0,0];stars(P);
+  const P=this,d=P.d,B=P.B,S=PG(P.LB)[d.b]||[0,0,0,0];stars(P);
   T(P,180,28,'CREENCIA '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
   btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Select'),'8px');
   btn(P,160,58,64,26,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro',{back:{s:'Mapa',d:d}})},'8px');
@@ -15,7 +15,7 @@ class Mapa extends Phaser.Scene{
   P.pos.forEach((p,i)=>{
    const ok=i===0||S[i-1]>0;
    const r=P.add.rectangle(p[0],p[1],74,74,ok?0x251d44:0x15112a).setStrokeStyle(3,S[i]>0?0x3fd1b0:(ok?0xf2b632:0x4a3f78));
-   const im=P.add.image(p[0],p[1]-2,'b'+d.b+'_'+i).setScale(.6);if(!ok)im.setTint(0x333344);
+   const im=P.add.image(p[0],p[1]-2,JK(P.LB,d.b,i)).setScale(.6);if(!ok)im.setTint(0x333344);
    T(P,p[0],p[1]+48,'NIVEL '+(i+1),{fontSize:'8px',color:ok?'#f4e4bc':'#a79bd6'});
    for(let k=0;k<5;k++)P.add.rectangle(p[0]-32+k*16,p[1]+62,12,6,k<S[i]?0xf2b632:0x4a3f78);
    if(ok){r.setInteractive({useHandCursor:true}).on('pointerdown',()=>P.walk(i))}
@@ -24,7 +24,7 @@ class Mapa extends Phaser.Scene{
   P.hero=P.add.image(p0[0]-52,p0[1]+10,d.hero.k).setScale(.7).setDepth(5);
   P.tweens.add({targets:P.hero,scaleY:.74,duration:500,yoyo:true,repeat:-1});
   P.info=T(P,180,566,'Toca un nivel para caminar hasta él',{fontSize:'8px',wordWrap:{width:340},lineSpacing:6,color:'#c9b98f'});
-  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true);P.scene.start('Batalla',{hero:d.hero,b:d.b,level:P.sel,studio:d.studio})},'9px');
+  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true);P.scene.start('Batalla',{hero:d.hero,libro:P.LB,b:d.b,level:P.sel,studio:d.studio})},'9px');
   P.play.t.setColor('#1b1630');P.play.show(false);
   if(S.findIndex(v=>v===0)>=0)P.walk(Math.max(0,S.findIndex(v=>v===0)));
  }

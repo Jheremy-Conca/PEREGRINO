@@ -2,7 +2,7 @@
 // 1) Jefes que son PERSONAS de la Biblia: se arman con el mismo sistema que los héroes (arte_heroes.js),
 //    pero con ojos rojos y cejas fruncidas (mal:1). JEFEV lo describe por nombre; «dos» dibuja a dos personas
 //    y «T» dice qué héroe aparece cuando el jefe se transforma.
-// 2) El resto de los jefes: se usan sus dibujos de 18 x 14 (contenido/creencias.json), pero se
+// 2) El resto de los jefes: se usan sus dibujos de 18 x 14 (contenido/libros/creencias/unidades.json), pero se
 //    suavizan (Scale2x, queda de 36 x 28), se les pone contorno oscuro y luz arriba / sombra abajo.
 const JEFEV={
  'EL REY SAÚL':{v:{sk:'media',hair:'corto',hc:0x1b1630,head:'corona',hd:0xf2b632,hd2:0xc8323c,beard:'corta',bc:0x1b1630,body:'larga',c1:0x8a2b2b,c2:0xf2b632,c3:0x4a3220,item:'lanza',mal:1}},
@@ -78,10 +78,10 @@ function jefePersona(sc,key,e,heroeT){
  pintar(sc,key,recortar(contorno(dibujarHeroe({v:e.v}))),e.p||5)
 }
 function mkBosses(sc){
- BEL.forEach((b,bi)=>{if(!b.ok)return;
+ Object.keys(BIBLIOTECA).forEach(L=>BIBLIOTECA[L].forEach((b,bi)=>{if(!b)return;
   b.tiers.forEach((t,lv)=>{
-   const k='b'+bi+'_'+lv,e=JEFEV[t.e];
+   const k=JK(L,bi,lv),e=JEFEV[t.e];
    if(e)jefePersona(sc,k,e);else jefeComun(sc,k,t.dib);
    if(t.dibT){if(e&&e.T)jefePersona(sc,k+'t',e,HEROES.find(h=>h.k===e.T));else jefeComun(sc,k+'t',t.dibT)}
-  })})
+  })}))
 }

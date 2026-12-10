@@ -1,4 +1,4 @@
-// ui.js: textos, botones, fondo de estrellas y progreso guardado (localStorage "pgs").
+// ui.js: textos, botones, fondo de estrellas y progreso guardado (localStorage "pgs2").
 // Las mayúsculas con tilde (fuente «Peregrino Tildes») suben 3 píxeles sobre la letra, y
 // Phaser las cortaría arriba. Por eso cada texto lleva un margen arriba (PADT) y su origen
 // se calcula sin contar ese margen: el texto queda en el mismo sitio de siempre.
@@ -19,4 +19,10 @@ function stars(sc){
 }
 
 
-const SAVE={};try{Object.assign(SAVE,JSON.parse(localStorage.getItem('pgs')||'{}'))}catch(e){}
+// Progreso: PROG = {libro: {unidad: [estrellas del nivel 1..4]}}, guardado en localStorage «pgs2».
+// El formato anterior («pgs», solo creencias) se migra la primera vez y se deja sin tocar.
+const PROG={};
+try{Object.assign(PROG,JSON.parse(localStorage.getItem('pgs2')||'{}'))}catch(e){}
+try{const v=localStorage.getItem('pgs');if(v&&!localStorage.getItem('pgs2')){PROG.creencias=JSON.parse(v);localStorage.setItem('pgs2',JSON.stringify(PROG))}}catch(e){}
+const PG=libro=>PROG[libro]||(PROG[libro]={});
+function guardarProg(){try{localStorage.setItem('pgs2',JSON.stringify(PROG))}catch(e){}}

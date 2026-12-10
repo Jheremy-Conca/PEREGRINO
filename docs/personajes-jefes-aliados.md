@@ -1,6 +1,6 @@
 # Personajes, jefes y aliados de El Peregrino
 
-Lista generada de `contenido/creencias.json` y `prototipo/js/personajes.js` (7 dic 2026). Todo está aprobado por el autor.
+Lista generada de `contenido/libros/creencias/unidades.json` y `prototipo/js/personajes.js` (7 dic 2026). Todo está aprobado por el autor.
 
 ## 1. Personajes jugables (34)
 

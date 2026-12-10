@@ -41,5 +41,5 @@ const HEROES=[
  {k:'isa',n:'ISAÍAS',t:'pista',why:'Vio cielos nuevos y tierra nueva, donde el lobo y el cordero pacerán juntos (Is 65:17, 25).',u:{b:27,lv:3},v:{sk:'media',hair:'corto',hc:0x2a1a10,beard:'larga',bc:0x2a1a10,body:'larga',c1:0x3f6fb0,c2:0xf4e4bc,c3:0x2d4f9c,item:'brasa'}}
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
-function unlocked(h){return !h.u||((SAVE[h.u.b]||[])[h.u.lv]>0)}
-function howUnlock(h){const B=BEL[h.u.b];return h.tr?'Vence a '+B.tiers[h.u.lv].e+' (creencia '+(h.u.b+1)+')':'Completa la creencia '+(h.u.b+1)}
+function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}
+function howUnlock(h){const B=BIBLIOTECA[h.u.libro||'creencias'][h.u.b];return h.tr?'Vence a '+B.tiers[h.u.lv].e+' (creencia '+(h.u.b+1)+')':'Completa la creencia '+(h.u.b+1)}

@@ -15,10 +15,7 @@ function pix(sc,key,rows){
 }
 // Crea las texturas de todos los jefes a partir de los dibujos de cada creencia
 // (campo "dibujo" de cada nivel en contenido/creencias.json; "dibujoTransformado" si el jefe se transforma).
-function mkBosses(sc){
- BEL.forEach((b,bi)=>{if(!b.ok)return;
-  b.tiers.forEach((t,lv)=>{pix(sc,'b'+bi+'_'+lv,t.dib);if(t.dibT)pix(sc,'b'+bi+'_'+lv+'t',t.dibT)})})
-}
+// mkBosses (los dibujos de los jefes) está en arte_jefes.js
 function mkHeroes(sc){
  // Cada héroe se dibuja en 16 x 20 píxeles de 3 (48 x 60), ver arte_heroes.js
  HEROES.forEach(h=>{

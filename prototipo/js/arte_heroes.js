@@ -33,6 +33,14 @@ const OBJ={
  brasa:[12,10,["ss..",".sss",".sso","..oY"]],
  copa:[12,9,["yyyy","yYYy",".yy.",".yy.","yyyy"]],
  espada:[13,4,["s","s","s","s","s","s","s","s","y","yk","b"]],
+ lanza:[13,0,["S","s",...Array(18).fill("b")]],
+ orbe:[12,8,[".pp.","pwpp","pppp",".pp."]],
+ cadenas:[12,10,["s.s.",".s.s","s.s.",".s.s"]],
+ yugo:[11,8,["bbbbbb","b....b"]],
+ lingote:[12,11,[".yyy","yYYy","yyyy"]],
+ tijeras:[12,9,["s..s",".ss.",".ss.","b..b","b..b"]],
+ tenedor:[11,6,["s.s.s","s.s.s","sssss","..b..","..b..","..b..","..b..","..b.."]],
+ espejo:[12,8,[".ss.","sccs","sccs",".ss.","..b."]],
  antorcha:[13,4,[".o","oY","oY","bo","b.","b.","b.","b.","b.","b."]]
 };
 // Piel
@@ -77,6 +85,9 @@ function dibujarHeroe(h){
  rect(5,3,6,6,sk);set(7,9,sk);set(8,9,sk);
  set(6,6,dk);set(9,6,dk);
  if(!v.beard)rect(7,8,2,1,0xa8523a);
+ // jefes: ojos rojos y cejas fruncidas; lepra: manchas blancas
+ if(v.mal){set(6,6,0xff4a3a);set(9,6,0xff4a3a);set(5,5,dk);set(6,5,dk);set(9,5,dk);set(10,5,dk)}
+ if(v.lepra){[[6,4],[9,3],[5,7],[10,6],[8,4],[3,11],[12,12],[7,9]].forEach(p=>set(p[0],p[1],0xffffff))}
  // peinado
  const hc=v.hc;
  if(v.hair==='corto'){rect(5,2,6,2,hc);set(5,4,hc);set(10,4,hc)}

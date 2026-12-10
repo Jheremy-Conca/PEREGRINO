@@ -1,4 +1,4 @@
-// cc · unidad 10: Conocimiento de Dios
+// cc · unidad 10: Los dos lenguajes de la providencia
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:10,n:"CONOCER A DIOS",ally:"",piece:"Observatorio de la Palabra",pi:"torre",pt:"Dios se da a conocer en su creación, en su Palabra y en Cristo.",pr:"Juan 17:3",tiers:[

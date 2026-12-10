@@ -1,4 +1,4 @@
-// cc · unidad 6: La fe y la aceptación
+// cc · unidad 6: Maravillas obradas por la fe
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:6,n:"FE Y ACEPTACIÓN",ally:"",piece:"Puente de la Fe",pi:"rio",pt:"Se cruza por la fe: la gracia sostiene el puente.",pr:"Romanos 5:2",tiers:[

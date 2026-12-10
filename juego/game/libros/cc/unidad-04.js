@@ -1,4 +1,4 @@
-// cc · unidad 4: La confesión
+// cc · unidad 4: Para obtener la paz interior
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:4,n:"CONFESIÓN",ally:"",piece:"Pozo de Aguas Claras",pi:"vasija",pt:"Quien confiesa y se aparta alcanza misericordia: el agua limpia corre.",pr:"Proverbios 28:13",tiers:[

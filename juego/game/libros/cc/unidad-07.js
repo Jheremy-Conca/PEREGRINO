@@ -1,4 +1,4 @@
-// cc · unidad 7: La prueba del discipulado
+// cc · unidad 7: Cómo lograr una magnífica renovación
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:7,n:"DISCIPULADO",ally:"",piece:"Viña de los Frutos",pi:"arbol",pt:"El que permanece en la vid lleva mucho fruto.",pr:"Juan 15:5",tiers:[

@@ -1,4 +1,4 @@
-// cc · unidad 1: El amor de Dios para el hombre
+// cc · unidad 1: Amor supremo
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:1,n:"AMOR DE DIOS",ally:"",piece:"Fuente del Amor",pi:"fuente",pt:"El amor de Dios no se agota: corre hacia el que vuelve.",pr:"Lucas 15:20",tiers:[

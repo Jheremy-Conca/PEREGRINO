@@ -1,4 +1,4 @@
-// cc · unidad 9: La obra y la vida
+// cc · unidad 9: El gozo de la colaboración
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:9,n:"OBRA Y VIDA",ally:"",piece:"Taller de los Siervos",pi:"taller",pt:"Servir es dejar que la luz de Cristo alumbre a otros.",pr:"Mateo 5:16",tiers:[

@@ -1,4 +1,4 @@
-// cc · unidad 2: El pecador necesita a Cristo
+// cc · unidad 2: La más urgente necesidad del hombre
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:2,n:"NECESITA A CRISTO",ally:"",piece:"Escalera de Jacob",pi:"puerta",pt:"Cristo es la escalera: une la tierra con el cielo.",pr:"Juan 1:51",tiers:[

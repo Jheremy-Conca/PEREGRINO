@@ -1,4 +1,4 @@
-// cc · unidad 3: El arrepentimiento
+// cc · unidad 3: Un poder misterioso que convence
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:3,n:"ARREPENTIMIENTO",ally:"",piece:"Puerta de la Misericordia",pi:"llave",pt:"La bondad de Dios nos lleva al arrepentimiento: la puerta está abierta.",pr:"Romanos 2:4",tiers:[

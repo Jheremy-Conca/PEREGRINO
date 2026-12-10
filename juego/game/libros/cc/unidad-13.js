@@ -1,4 +1,4 @@
-// cc · unidad 13: Regocijaos en el Señor
+// cc · unidad 13: La fuente de regocijo y felicidad
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:13,n:"REGOCIJO",ally:"",piece:"Jardín de la Alegría",pi:"manantial",pt:"El gozo de Jehová es nuestra fortaleza.",pr:"Nehemías 8:10",tiers:[

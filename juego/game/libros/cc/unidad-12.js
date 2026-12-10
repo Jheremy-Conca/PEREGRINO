@@ -1,4 +1,4 @@
-// cc · unidad 12: Qué hacer con la duda
+// cc · unidad 12: ¿Qué debe hacerse con la duda?
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:12,n:"LA DUDA",ally:"",piece:"Faro de la Esperanza",pi:"antorcha",pt:"Cuando todo se oscurece, la luz de la promesa sigue encendida.",pr:"Isaías 41:10",tiers:[

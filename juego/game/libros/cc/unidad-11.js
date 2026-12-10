@@ -1,4 +1,4 @@
-// cc · unidad 11: El privilegio de la oración
+// cc · unidad 11: ¿Puede el hombre comunicarse con la divinidad?
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:11,n:"LA ORACIÓN",ally:"",piece:"Cámara de Oración",pi:"incienso",pt:"La oración es abrir el corazón a un amigo que escucha.",pr:"Mateo 6:6",tiers:[

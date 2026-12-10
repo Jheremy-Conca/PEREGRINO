@@ -1,4 +1,4 @@
-// cc · unidad 8: Crecer en Cristo
+// cc · unidad 8: El secreto del crecimiento
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
 import {registrarUnidad,op,oc,oq,od} from '../../base.js'
 registrarUnidad("cc",{num:8,n:"CRECER EN CRISTO",ally:"",piece:"Jardín del Crecimiento",pi:"arbol2",pt:"Dios da el crecimiento: sembramos, regamos y esperamos.",pr:"1 Corintios 3:6-7",tiers:[

@@ -8,10 +8,10 @@ import {crearExamen} from './examen.js'
 // Escena Batalla: los 5 retos de un nivel contra su jefe.
 export class Batalla extends Phaser.Scene{
  constructor(){super('Batalla')}
- init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.LB=d.exam&&d.exam.libro||d.libro||'creencias';this.B=BIBLIOTECA[this.LB][this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio;this.EX=d.exam||null;if(this.EX){this.B=this.EX;this.TI=this.B.tiers;this.Q=this.B.Q}}
+ init(d){this.d0=d;this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.LB=d.exam&&d.exam.libro||d.libro||'creencias';this.B=BIBLIOTECA[this.LB][this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio;this.EX=d.exam||null;if(this.EX){this.B=this.EX;this.TI=this.B.tiers;this.Q=this.B.Q}}
  tex(t){return this.EX?this.TI[t].tex:JK(this.LB,this.bi,t)}
  create(){
-  const P=this;stars(P);
+  const P=this,d0=P.d0;stars(P);
   P.add.rectangle(W/2,348,W,2,0x4a3f78);
   P.hero=P.add.image(180,296,P.H.k);
   P.enemy=P.add.image(180,132,P.tex(0)).setScale(0);
@@ -37,6 +37,9 @@ export class Batalla extends Phaser.Scene{
   P.hearts=[0,1,2,3,4].map(i=>P.add.rectangle(22+i*18,628,12,12,0xff8a7a));
   P.coinT=T(P,276,628,'',{fontSize:'8px',color:'#f2b632'});
   Object.assign(P,{ovl:null,cq:null,cqn:-1,dodN:-1,ttw:null,tbar:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
+  const bo=d0.bono;
+  if(bo){P.coins+=bo.luz||0;P.hp=Math.max(1,P.hp+(bo.hp||0));if(bo.escudo)P.shield=true;if(bo.golpe)P.streak=2;
+   if(bo.txt)P.time.delayedCall(300,()=>P.float(180,300,bo.txt,'#f2b632','10px'))}
   P.tierSetup();P.time.delayedCall(1000,()=>P.ask())
  }
  tier(){return Math.floor(this.n/5)}

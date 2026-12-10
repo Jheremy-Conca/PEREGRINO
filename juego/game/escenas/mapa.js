@@ -1,7 +1,7 @@
 // Migrado de prototipo/js/escenas/mapa.js (módulo ES). No cambia la lógica del juego.
 import Phaser from 'phaser'
 import {BIBLIOTECA,ETQ,JK,music,sfx} from '../base.js'
-import {PG,T,btn,stars} from '../ui.js'
+import {AJ,PG,T,btn,stars} from '../ui.js'
 // Escena Mapa: el camino con los 4 niveles de una creencia.
 export class Mapa extends Phaser.Scene{
  constructor(){super('Mapa')}
@@ -28,7 +28,7 @@ export class Mapa extends Phaser.Scene{
   P.hero=P.add.image(p0[0]-52,p0[1]+10,d.hero.k).setScale(.7).setDepth(5);
   P.tweens.add({targets:P.hero,scaleY:.74,duration:500,yoyo:true,repeat:-1});
   P.info=T(P,180,566,'Toca un nivel para caminar hasta él',{fontSize:'8px',wordWrap:{width:340},lineSpacing:6,color:'#c9b98f'});
-  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true,P.LB);P.scene.start('Batalla',{hero:d.hero,libro:P.LB,b:d.b,level:P.sel,studio:d.studio})},'9px');
+  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true,P.LB);P.scene.start(AJ.nocamino?'Batalla':'Camino',{hero:d.hero,libro:P.LB,b:d.b,level:P.sel,studio:d.studio})},'9px');
   P.play.t.setColor('#1b1630');P.play.show(false);
   if(S.findIndex(v=>v===0)>=0)P.walk(Math.max(0,S.findIndex(v=>v===0)));
  }

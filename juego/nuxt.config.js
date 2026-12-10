@@ -36,6 +36,8 @@ export default defineNuxtConfig({
     }
   },
   nitro: { preset: 'static', prerender: { routes: ['/'] } },
+  // Phaser va en su propio archivo: el del juego pasaba de 2 MiB y el service worker no lo precargaba
+  vite: { build: { rollupOptions: { output: { manualChunks: id => (id.includes('node_modules/phaser') ? 'phaser' : undefined) } } } },
   // PWA: instalable y con el juego guardado para jugar sin conexión.
   pwa: {
     registerType: 'autoUpdate',

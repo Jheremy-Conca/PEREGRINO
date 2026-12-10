@@ -2309,6 +2309,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 7,
+   "nombre": "La niñez de Cristo",
+   "nombreCorto": "LA NIÑEZ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Banco del Carpintero",
+   "fuente": "Capítulo 7 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "En el taller de Nazaret, el Hijo de Dios trabajó con las manos y creció ante Dios y los hombres.",
+   "piezaReferencia": "Lucas 2:52",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una aldea de montaña",
+     "jefe": "EL PRESTIGIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una corona dorada colgada de una puerta de palacio.",
+      "mentira": "«Para ser alguien, tienes que vivir entre los grandes.»",
+      "comoVencerlo": "Jesús eligió el obscuro Nazaret y creció en sabiduría y gracia (Lc 2:40, 52)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lugares pasó por alto Jesús para vivir en Nazaret?",
+       "respuestaCorrecta": "Mansiones de ricos, cortes reales y atrios del saber",
+       "distractores": [
+        "Solo los templos de Jerusalén y de Belén",
+        "Las ciudades de Egipto, donde estuvo de niño según los escribas",
+        "Los palacios, pero no las escuelas del saber"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Habría sido un privilegio para cualquier palacio recibirlo; aun así escogió el pueblo obscuro y despreciado.",
+       "pergamino": "Paráfrasis del capítulo 7: Ningún lugar de la tierra habría dejado de sentirse honrado con su presencia. Pero Jesús pasó de largo ante las mansiones de los ricos, las cortes y los renombrados atrios del saber, y vivió su niñez y juventud en la aldea de montaña de Nazaret."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:40):\n«Y el niño crecía, y fortalecíase, y se henchía de ____; y la gracia de Dios era sobre él.»",
+       "respuestaCorrecta": "sabiduría",
+       "distractores": [
+        "poder",
+        "gloria",
+        "orgullo ya"
+       ],
+       "referencia": "Lucas 2:40",
+       "explicacion": "El breve relato de sus primeros años destaca la sabiduría y la gracia de Dios sobre el niño."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era el carácter de Jesús, pese a su inteligencia superior a sus años?",
+       "respuestaCorrecta": "De hermosa simetría, con facultades que crecían en armonía",
+       "distractores": [
+        "Orgulloso de su saber, aunque amable con sus padres",
+        "Distante y callado, por tener una mente adelantada",
+        "Desequilibrado, porque su intelecto corría más que su cuerpo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Su mente era viva y aguda, pero su desarrollo intelectual y físico seguía las leyes de la niñez.",
+       "pergamino": "Paráfrasis del capítulo 7: Jesús tenía una reflexión y una sabiduría que superaban a sus años; sin embargo su carácter era de hermosa simetría. Las facultades del intelecto y del cuerpo se desarrollaban poco a poco, en armonía con las leyes de la niñez, y su madre trataba de estimular esa mente receptiva."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 2:52, ¿en qué crecía Jesús?",
+       "respuestaCorrecta": "En sabiduría, en edad y en gracia para con Dios y los hombres",
+       "distractores": [
+        "En fuerza, en riqueza y en fama ante el pueblo",
+        "En sabiduría, en poder y en gloria ante los reyes",
+        "En edad, en obediencia y en milagros ante sus padres en todo caso"
+       ],
+       "referencia": "Lucas 2:52",
+       "explicacion": "Su crecimiento fue integral: mental, física, espiritual y social."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se formó la mente del niño Jesús:",
+       "secuenciaCorrecta": [
+        "Su madre le enseña de los rollos de los profetas",
+        "Aprende las lecciones que Dios escribió en la naturaleza",
+        "Estudia la vida de las plantas, los animales y los hombres",
+        "Saca de lo que ve ilustraciones para presentar la verdad"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Todo niño puede aprender como Jesús: acercándose a Dios por su Palabra y contemplando sus obras.",
+       "pergamino": "Paráfrasis del capítulo 7: La primera maestra humana de Jesús fue su madre, que le enseñó de los rollos de los profetas. Luego, apartado de los caminos profanos, estudió la naturaleza: la vida de plantas, animales y hombres. De lo que veía sacaba ilustraciones con las que presentaba la verdad, como se ve en sus parábolas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....c......c......",
+      "...cUc....cUc.....",
+      "..cUUUc..cUUUc....",
+      ".cUUUUUccUUUUUc...",
+      "cUUURRUUUURRUUUc..",
+      "UUUUUUUUUUUUUUUUc.",
+      "UUNNNNNNNNNNNNUUU.",
+      "UNNuNNNNuNNNNuNNUU",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNuNNNNuNNNNNuNNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La escuela de su madre",
+     "jefe": "LA TRADICIÓN VACÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una torre de rollos polvorientos con la puerta sellada.",
+      "mentira": "«La verdadera educación es repetir lo que dicen los maestros.»",
+      "comoVencerlo": "Dios enseña por su Palabra; la tradición sin Escrituras paraliza la mente (cap. 7)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué había pasado con la enseñanza religiosa en los días de Cristo?",
+       "respuestaCorrecta": "Se volvió formalista y la tradición suplantó a las Escrituras",
+       "distractores": [
+        "Se volvió tan simple que los niños ya no la necesitaban",
+        "Se concentraba en la ley y dejaba de lado el ceremonial",
+        "Era rechazada por los padres, que preferían el trabajo a la larga"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Los maestros llenaban las mentes de asuntos inútiles y los alumnos no hallaban tiempo para estar a solas con Dios.",
+       "pergamino": "Paráfrasis del capítulo 7: Aunque en Israel se cuidaba de enseñar a los jóvenes, en los días de Cristo la educación se había hecho formalista. Los maestros atendían el ceremonial y llenaban las mentes de cosas inútiles; los alumnos, absortos en lo externo, no tenían quietud para oír la voz de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 6:6-7):\n«Y las ____ á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino.»",
+       "respuestaCorrecta": "repetirás",
+       "distractores": [
+        "olvidarás",
+        "guardarás",
+        "esconderás"
+       ],
+       "referencia": "Deuteronomio 6:6-7",
+       "explicacion": "Dios mandó enseñar su Palabra a los hijos en la vida diaria; así aprendió Jesús en casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué era la «educación superior» de los rabinos el mayor obstáculo?",
+       "respuestaCorrecta": "Reprimía las facultades y los alejaba de la Fuente de sabiduría",
+       "distractores": [
+        "Exigía demasiado esfuerzo físico a los jóvenes",
+        "Enseñaba lenguas extranjeras que no servían en Israel a la larga",
+        "Los obligaba a viajar lejos de sus familias"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Su intelecto se paralizaba y estrechaba: buscaban conocimiento apartándose de Dios.",
+       "pergamino": "Paráfrasis del capítulo 7: Bajo la preparación de los rabinos, las facultades de la juventud eran reprimidas y su intelecto se paralizaba. En su búsqueda de conocimiento se apartaban de la Fuente de la sabiduría, y los grandes hechos esenciales del servicio de Dios quedaban descuidados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 7:15, ¿de qué se maravillaban los judíos?",
+       "respuestaCorrecta": "De que Jesús supiera letras sin haber aprendido",
+       "distractores": [
+        "De que Jesús hubiera estudiado con los mejores rabinos",
+        "De que Jesús sanara sin conocer la ley de Moisés",
+        "De que Jesús leyera en la sinagoga sin permiso"
+       ],
+       "referencia": "Juan 7:15",
+       "explicacion": "No dice que no supiera leer, sino que no pasó por la educación rabínica."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con la enseñanza de Israel:",
+       "secuenciaCorrecta": [
+        "La ley se enseñaba desde la más tierna infancia",
+        "La enseñanza se volvió formalista y llena de ceremonial",
+        "La tradición suplantó en gran medida a las Escrituras",
+        "Los alumnos ya no hallaban tiempo para estar a solas con Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Lo que debía acercar a Dios acabó apartando de él.",
+       "pergamino": "Paráfrasis del capítulo 7: Desde antiguo se enseñaba la grandeza de Dios a los niños con cantos, oraciones y lecciones de las Escrituras. Pero la enseñanza se hizo formalista, la tradición suplantó a las Escrituras, y los alumnos, absortos en ceremonias, no encontraban tiempo para pasar horas de quietud con Dios."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "........uu........",
+      "........uu....E...",
+      "........uu...E.E..",
+      ".......u..u...E...",
+      "......u....u......",
+      ".....u......u.....",
+      "....uEEEEEEEEu....",
+      "...uEEREEEEREEu...",
+      "..uEEEEEEEEEEEEu..",
+      "..uEEEEeeeeEEEEu..",
+      "..uEEEEEEEEEEEEu..",
+      "...uuuuuuuuuuuu...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El obrero perfecto",
+     "jefe": "EL OCIO TENTADOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una silla vacía junto a un banco de trabajo cubierto de polvo.",
+      "mentira": "«Si eres especial, no tienes por qué trabajar con las manos.»",
+      "comoVencerlo": "Jesús trabajó con esmero y alegría; el trabajo es una bendición (Jn 9:4)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue la pobreza de Jesús una salvaguardia, según el capítulo 7?",
+       "respuestaCorrecta": "No tenía horas vacías que invitasen a la tentación",
+       "distractores": [
+        "Porque nadie quería tentar a un pobre",
+        "Porque los pobres no conocen el mal",
+        "Porque sus vecinos eran todos personas piadosas ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Su vida laboriosa no dejaba ocio ni compañías corruptas; en cuanto podía, cerraba la puerta al tentador.",
+       "pergamino": "Paráfrasis del capítulo 7: Los padres de Jesús eran pobres y dependían de su trabajo diario. Jesús conoció la privación, y eso fue para él una salvaguardia: no había momentos ociosos que invitasen a la tentación ni horas vacías que prepararan el camino a las compañías corruptas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 9:4):\n«Conviéneme obrar las ____ del que me envió, entre tanto que el día dura.»",
+       "respuestaCorrecta": "obras",
+       "distractores": [
+        "palabras",
+        "señales",
+        "leyes"
+       ],
+       "referencia": "Juan 9:4",
+       "explicacion": "Jesús vivió con fervor y constancia, aprovechando el día para la obra de su Padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da que Jesús viviera sin pecar entre los perversos de Nazaret?",
+       "respuestaCorrecta": "Que nadie depende del lugar o la fortuna para vivir sin mácula",
+       "distractores": [
+        "Que Dios solo protege a quienes viven en lugares piadosos allí",
+        "Que es mejor huir de las malas compañías por completo",
+        "Que la tentación no puede alcanzar a quien es muy sabio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Es una reprensión para quienes creen que su pureza depende del ambiente; la prueba y la adversidad forman firmeza.",
+       "pergamino": "Paráfrasis del capítulo 7: Cristo fue el único ser que vivió sin pecar en la tierra, y sin embargo moró casi treinta años entre los habitantes de Nazaret, conocidos por su maldad. Esto reprende a quienes creen que el lugar, la fortuna o la prosperidad deciden si se puede vivir una vida limpia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 6:3, ¿cómo lo conocían sus vecinos de Nazaret?",
+       "respuestaCorrecta": "Como el carpintero, hijo de María",
+       "distractores": [
+        "Como el escriba, hijo de José",
+        "Como el pastor de Belén, hijo de David",
+        "Como el rabino de Nazaret, hijo de Elí"
+       ],
+       "referencia": "Marcos 6:3",
+       "explicacion": "Aprendió el oficio y trabajó con sus manos; para los vecinos era uno más."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de trabajo de Jesús en Nazaret:",
+       "secuenciaCorrecta": [
+        "Aprende el oficio de carpintero junto a José",
+        "Trabaja como obrero común sin usar su poder para aliviarse",
+        "Cuida sus facultades para ejecutar el mejor trabajo",
+        "Enseña con su ejemplo que el trabajo esmerado es honorable"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Fue perfecto como obrero, como lo fue en el carácter.",
+       "pergamino": "Paráfrasis del capítulo 7: Jesús aprendió un oficio y trabajó en la carpintería con José, vestido como un obrero común. No usó su poder divino para disminuir sus cargas. Cuidaba su salud para dar el mejor trabajo en todo ramo, y con ello enseñó que el trabajo cumplido con exactitud y esmero es honorable."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Probado en Nazaret",
+     "jefe": "EL TENTADOR DE NAZARET",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra paciente que observa desde la ventana de un taller.",
+      "mentira": "«Un niño tan puro no necesita vigilar nada: ya está a salvo.»",
+      "comoVencerlo": "Jesús fue guardado por ángeles, pero libró una larga lucha contra las tinieblas (cap. 7)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«¿De Nazaret puede haber algo de bueno?»\n¿Quién lo dijo, según Juan 1:46?",
+       "respuestaCorrecta": "Natanael",
+       "distractores": [
+        "Felipe",
+        "Pedro",
+        "Nicodemo"
+       ],
+       "referencia": "Juan 1:46",
+       "explicacion": "La pregunta muestra la poca estima en que se tenía a los habitantes de Nazaret."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 42:1):\n«He aquí mi ____, yo le sostendré; mi escogido, en quien mi alma toma contentamiento.»",
+       "respuestaCorrecta": "siervo",
+       "distractores": [
+        "hijo",
+        "profeta",
+        "rey"
+       ],
+       "referencia": "Isaías 42:1",
+       "explicacion": "El Padre declara su contentamiento en el Siervo que vivió fiel y obediente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús no sufría tentación, porque era divino». ¿Qué responde el capítulo 7?",
+       "respuestaCorrecta": "Fue probado donde estaba y debía estar siempre en guardia",
+       "distractores": [
+        "Tiene razón: su divinidad lo hacía inmune a todo en la práctica",
+        "Solo fue tentado en el desierto, no en Nazaret",
+        "Fue tentado, pero nunca sintió lucha alguna"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Estuvo sujeto a todos los conflictos que nosotros afrontamos, a fin de ser ejemplo en la niñez, la adolescencia y la edad adulta.",
+       "pergamino": "Paráfrasis del capítulo 7: Los habitantes de Nazaret eran proverbiales por su maldad. Jesús fue colocado donde su carácter iba a ser probado y debía estar constantemente en guardia para conservar su pureza. Estuvo sujeto a todos los conflictos que nosotros arrostramos, para sernos ejemplo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue Satanás incansable contra el Niño de Nazaret?",
+       "respuestaCorrecta": "Una vida limpia del mal lo ofendía y lo dejaba perplejo",
+       "distractores": [
+        "Porque no sabía quién era hasta que fue adulto",
+        "Porque Jesús rehusó cantar salmos con los vecinos en la práctica",
+        "Porque José lo había escondido de sus enemigos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "No dejó medio alguno sin probar; aunque guardado por ángeles, la vida de Jesús fue una larga lucha contra las potestades de las tinieblas.",
+       "pergamino": "Paráfrasis del capítulo 7: Que existiera en la tierra una vida libre de la contaminación del mal ofendía y dejaba perplejo al príncipe de las tinieblas. No dejó sin probar ningún medio de entrampar a Jesús. Ningún hijo de la humanidad llevará una vida santa en medio de un conflicto tan fiero como el de nuestro Salvador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 7 sobre el hogar de Nazaret:",
+       "secuenciaCorrecta": [
+        "Cantaba salmos y alegraba a sus compañeros de trabajo",
+        "Derramaba simpatía sobre ancianos, niños y animales",
+        "Rehuyó la ostentación y no mostró su poder milagroso",
+        "Todo joven fiel puede aferrarse a Isaías 42:1"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 7",
+       "explicacion": "Su vida sencilla fue un ejemplo para todos los niños y jóvenes.",
+       "pergamino": "Paráfrasis del capítulo 7: Jesús mantenía comunión con el cielo mediante el canto y alegraba a sus compañeros. Su simpatía hacía más felices a ancianos, niños y bestias. Durante todos esos años no manifestó su poder milagroso ni buscó títulos, y el capítulo cierra diciendo que el joven fiel puede aferrarse a las palabras del Padre: «mi siervo, mi escogido»."
+      }
+     ],
+     "dibujo": [
+      "....pPPPPPPPPp....",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrPrrPPp...",
+      "...pPPPPPPPPPPp...",
+      "...pPRRPPPPRRPp...",
+      "...pPPPPPPPPPPp...",
+      "SSSSSSSSSSSSSSSSSS",
+      "...pPrPrrPrPrrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrrPrPrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrPrPrrPrrPp..",
+      "....pPPPPPPPPp....",
+      ".....pPPPPPPp....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "La visita de Pascua",
+   "nombreCorto": "LA PASCUA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puerta de los Dinteles",
+   "fuente": "Capítulo 8 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "El Cordero de Dios se quedó en el templo: los negocios de su Padre eran su misión.",
+   "piezaReferencia": "Lucas 2:49",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hijo de la ley",
+     "jefe": "EL FORMALISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote de piedra que repite un rito con los ojos cerrados.",
+      "mentira": "«Basta con repetir la fiesta cada año: no tiene más sentido.»",
+      "comoVencerlo": "La Pascua señalaba a Cristo, el Cordero que libra del pecado (cap. 8)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significaba para un niño hebreo cumplir doce años?",
+       "respuestaCorrecta": "Era el límite entre niñez y adolescencia: «hijo de la ley»",
+       "distractores": [
+        "Podía ya ser sacerdote en el templo de Jerusalén",
+        "Dejaba la casa de sus padres para vivir con un rabino allí",
+        "Quedaba libre de asistir a las fiestas anuales"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "A esa edad recibía oportunidades especiales de instruirse en la religión y participaba de las fiestas y ritos.",
+       "pergamino": "Paráfrasis del capítulo 8: Entre los judíos, el año duodécimo era la línea de demarcación entre la niñez y la adolescencia. El niño hebreo era llamado hijo de la ley y también hijo de Dios; se le daban oportunidades especiales de instruirse y se esperaba que participase en las fiestas, por lo que Jesús hizo su primera visita de Pascua."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 122:1):\n«YO me alegré con los que me decían: A la casa de ____ iremos.»",
+       "respuestaCorrecta": "Jehová",
+       "distractores": [
+        "David",
+        "Israel",
+        "Jacob"
+       ],
+       "referencia": "Salmo 122:1",
+       "explicacion": "Los peregrinos subían cantando; el viaje a Jerusalén era una fiesta de fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representaban el cordero, el pan sin levadura y la gavilla de primicias?",
+       "respuestaCorrecta": "Figuras de la obra de Cristo, el Salvador",
+       "distractores": [
+        "Los tres reyes que gobernaron Israel",
+        "Las tres fiestas anuales de Jerusalén",
+        "Los alimentos de la primera cosecha en Canaán"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "La liberación de Egipto era una lección objetiva de la redención que la Pascua recordaba.",
+       "pergamino": "Paráfrasis del capítulo 8: El cordero inmolado, el pan sin levadura y la gavilla de las primicias que se presentaba el segundo día de la fiesta representaban al Salvador. La liberación de Israel del yugo egipcio era una lección objetiva de la redención que la Pascua estaba destinada a rememorar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 12:11, ¿cómo debía comerse la Pascua?",
+       "respuestaCorrecta": "Ceñidos los lomos, con zapatos y bordón, apresuradamente",
+       "distractores": [
+        "Sentados en silencio, con la mesa muy adornada",
+        "Descalzos, en el templo, con vestiduras de lino en la práctica",
+        "Al amanecer, sin sal y con gran ceremonia"
+       ],
+       "referencia": "Éxodo 12:11",
+       "explicacion": "Estaban listos para salir: la liberación era inmediata."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la primera Pascua en Egipto:",
+       "secuenciaCorrecta": [
+        "Dios advierte al faraón del juicio sobre los primogénitos",
+        "Los hebreos asperjan con sangre los dinteles de sus puertas",
+        "A la medianoche perecen los primogénitos de los egipcios",
+        "El rey ordena: «Salid de en medio de mi pueblo»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Así nació la nación hebrea; cada año habría de repetirse la historia.",
+       "pergamino": "Paráfrasis del capítulo 8: Dios indicó a los hebreos que reuniesen a sus familias, asperjasen los dinteles con la sangre del cordero y comiesen apresuradamente. A medianoche murieron los primogénitos egipcios, el rey envió a Israel el mensaje de partir, y los hebreos salieron como una nación independiente."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G......S",
+      "......GGGGG......S",
+      ".....FFFFFFF.....S",
+      ".....FRFFFRF.....S",
+      ".....FbbbbbF.....S",
+      "......bbbbb......S",
+      "...rrrrrrrrrrr..FS",
+      "..rrrrrGrrrrrrrFFS",
+      ".FrrrrrGrrrrrr...S",
+      "..rrrrrGrrrrr....S",
+      "WWW.rrrrrrrrr....S",
+      "WKW.rrrrrrrrr....S",
+      ".W..bb.....bb....S",
+      "....bb.....bb....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "En las escuelas del templo",
+     "jefe": "EL ORGULLO DE LOS SABIOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rabino de barba larga con un rollo cerrado bajo el brazo.",
+      "mentira": "«Un niño no puede enseñar nada a los doctores de la ley.»",
+      "comoVencerlo": "Dios habló a los rabinos por el único medio que podía alcanzarlos (cap. 8)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentía Jesús al ver el servicio del templo por primera vez?",
+       "respuestaCorrecta": "Veía cada día más claro su significado y su propia misión",
+       "distractores": [
+        "Se aburría, porque ya lo conocía todo",
+        "Se escandalizaba y quería irse enseguida",
+        "Solo se fijaba en la arquitectura del lugar según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Todo acto parecía ligado con su propia vida; el misterio de su misión se le estaba revelando.",
+       "pergamino": "Paráfrasis del capítulo 8: Por primera vez el niño Jesús miraba el templo: los sacerdotes de albos vestidos, la víctima sangrante sobre el altar, la nube de incienso. Día tras día veía más claro su significado. Todo acto parecía ligado a su propia vida y se le revelaba el misterio de su misión."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:46):\n«...le hallaron en el templo, sentado en medio de los ____, oyéndoles y preguntándoles.»",
+       "respuestaCorrecta": "doctores",
+       "distractores": [
+        "sacerdotes",
+        "ancianos",
+        "levitas"
+       ],
+       "referencia": "Lucas 2:46",
+       "explicacion": "Jesús se presentó como quien tiene sed del conocimiento de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo logró Jesús que los orgullosos rabinos lo escucharan?",
+       "respuestaCorrecta": "Preguntaba con modestia, y ellos creían que lo enseñaban",
+       "distractores": [
+        "Los reprendió con severidad delante del pueblo según los escribas",
+        "Les mostró un milagro en medio del templo",
+        "Les pidió que lo hicieran su alumno oficial"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Si hubiese aparentado enseñarles, lo habrían desdeñado; su modestia desarmó los prejuicios.",
+       "pergamino": "Paráfrasis del capítulo 8: Dios daba luz a los dirigentes por el único medio que podía alcanzarlos: su orgullo no habría admitido recibir instrucción de nadie, pero se lisonjeaban de estar enseñando o examinando al niño. La modestia y gracia juvenil de Jesús desarmaba sus prejuicios y abría sus mentes a la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 2:47, ¿cómo reaccionaban los que le oían?",
+       "respuestaCorrecta": "Se pasmaban de su entendimiento y de sus respuestas",
+       "distractores": [
+        "Se burlaban de sus preguntas infantiles",
+        "Lo expulsaban del templo por impertinente según los escribas",
+        "Callaban por temor al sumo sacerdote"
+       ],
+       "referencia": "Lucas 2:47",
+       "explicacion": "Sus preguntas y respuestas asombraban a los maestros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó entre Jesús y los doctores:",
+       "secuenciaCorrecta": [
+        "Jesús se sienta a los pies de los rabinos y escucha",
+        "Pregunta por las profecías del Mesías y su sufrimiento",
+        "Los doctores le interrogan y se asombran de sus respuestas",
+        "Quieren hacerlo su alumno para formarlo como maestro"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Pero no quisieron renunciar a las teorías que halagaban su ambición.",
+       "pergamino": "Paráfrasis del capítulo 8: Jesús se sentó a los pies de los sabios y les preguntó por las profecías: mientras los rabinos hablaban de la exaltación del Mesías, él presentó los textos del sufrimiento del Cordero. Los doctores lo interrogaron, se asombraron de sus respuestas y quisieron asegurárselo como alumno."
+      }
+     ],
+     "dibujo": [
+      "...V....VV...V....",
+      "..VVV..VVVV.VVV...",
+      ".VVRVV.VRRV.VRVV..",
+      ".VVVVVVVVVVVVVVV..",
+      "VVRVRVVNNNVVRVRVV.",
+      ".VVVVVNNNNNVVVVV.S",
+      "..VVNNNNNNNNNVV.S.",
+      "S.VNNNNNNNNNNNV.S.",
+      ".S.NNRNNNNNRNN.S..",
+      "..SNNNNNNNNNNNS...",
+      "...NNNNNNNNNNN....",
+      "..AANNNNNNNNNAA...",
+      "..AA.NN.NN.NN.AA..",
+      ".AAAA........AAAA."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Tres días de búsqueda",
+     "jefe": "LA DISTRACCIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una caravana de sombras que avanza sin mirar atrás.",
+      "mentira": "«No pasa nada si pierdes de vista a Jesús un día: ya lo hallarás.»",
+      "comoVencerlo": "Un día de descuido puede costar días de búsqueda (cap. 8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué José y María no notaron la ausencia de Jesús hasta la noche?",
+       "respuestaCorrecta": "Supusieron que iba con el grupo; confiaban plenamente en él",
+       "distractores": [
+        "Se fueron enojados y no quisieron mirarlo",
+        "Jesús les avisó que se quedaría con los rabinos en la práctica",
+        "Pensaron que ya era adulto y viajaba solo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "El placer de andar con amigos absorbió su atención; solo al acampar echaron de menos su mano servicial.",
+       "pergamino": "Paráfrasis del capítulo 8: El país estaba densamente poblado y había mucha confusión al salir de la ciudad. El placer de andar con amigos y conocidos absorbió la atención de José y María, y no notaron la ausencia de Jesús hasta la noche. Suponían que estaría con el grupo, porque habían confiado siempre en él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:48):\n«He aquí, tu padre y yo te hemos buscado con ____.»",
+       "respuestaCorrecta": "dolor",
+       "distractores": [
+        "alegría",
+        "prisa",
+        "enojo"
+       ],
+       "referencia": "Lucas 2:48",
+       "explicacion": "Tres días de búsqueda ansiosa: María y José descubrieron lo que habían descuidado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección ve el capítulo en la negligencia de un día de sus padres?",
+       "respuestaCorrecta": "Un día de descuido puede costar muchos de búsqueda",
+       "distractores": [
+        "Que los hijos nunca deben viajar con la familia ya",
+        "Que la Pascua no era una fiesta para niños",
+        "Que Dios los castigó por no ir a Jerusalén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Por la conversación ociosa, la maledicencia o el descuido de la oración podemos perder en un día la presencia del Salvador.",
+       "pergamino": "Paráfrasis del capítulo 8: Por la negligencia de un día perdieron de vista al Salvador; hallarlo les costó tres días de ansiosa búsqueda. Del mismo modo, la conversación ociosa, la maledicencia o el descuido de la oración pueden hacernos perder la presencia de Cristo, y recobrar la paz puede requerir muchos días."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 1:32-33, ¿qué dijo el ángel que sería el Hijo de María?",
+       "respuestaCorrecta": "Hijo del Altísimo, con el trono de David por siempre",
+       "distractores": [
+        "Un profeta mayor que Elías y Moisés",
+        "Un sacerdote del orden de Aarón",
+        "Un caudillo militar que liberaría Nazaret según los escribas"
+       ],
+       "referencia": "Lucas 1:32-33",
+       "explicacion": "María guardaba estas palabras, aunque no entendió del todo su misión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la búsqueda de Jesús:",
+       "secuenciaCorrecta": [
+        "La caravana sale de Jerusalén entre mucha confusión",
+        "Al llegar la noche, notan que Jesús no está",
+        "Lo buscan por toda la compañía y vuelven a la ciudad",
+        "Al tercer día lo hallan en la escuela de los rabinos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Aliviada su ansiedad, culparon a Jesús en vez de revisarse a sí mismos.",
+       "pergamino": "Paráfrasis del capítulo 8: Al salir de Jerusalén perdieron de vista a Jesús. Al detenerse a descansar lo echaron de menos y lo buscaron por toda la compañía sin hallarlo. Recordaron el intento de Herodes, volvieron a la ciudad y, tras tres días de angustia, oyeron su voz familiar en la escuela de los rabinos."
+      }
+     ],
+     "dibujo": [
+      "......GGGGG.......",
+      ".....UGUGUGU......",
+      "....UGUGUGUGU.....",
+      "....UFFFFFFFU.....",
+      "....UFKFFFKFU.....",
+      "....UFFFFFFFU.....",
+      "....UG.FFF.GU.....",
+      "....UG.gGg.GU.....",
+      "...WWGGGGGGGWW....",
+      "..FWWWWWWWWWWWF.B.",
+      ".F.WWWWWWWWWWW..B.",
+      "...WWWWGWWWWWW.BB.",
+      "...WWWWWWWWWWW.B..",
+      "....FF.....FF..B.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los negocios de mi Padre",
+     "jefe": "EL OLVIDO DEL SALVADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una nube gris que tapa el rostro de un niño en el templo.",
+      "mentira": "«Nada de esto es importante: ya tendrás tiempo de pensar en la cruz.»",
+      "comoVencerlo": "Jesús dirigió a sus padres a las profecías del Salvador que sufriría (cap. 8)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«¿No sabíais que en los negocios de mi Padre me conviene estar?»\n¿Quién lo dijo, según Lucas 2:49?",
+       "respuestaCorrecta": "Jesús, a los doce años, en el templo",
+       "distractores": [
+        "Un rabino, al recibir a José y a María",
+        "El sumo sacerdote, al ver a la familia",
+        "Simeón, al ver al niño en el templo"
+       ],
+       "referencia": "Lucas 2:49",
+       "explicacion": "Fue su primera declaración de que comprendía su relación con Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:5):\n«Y la luz en las tinieblas resplandece; mas las tinieblas no la ____.»",
+       "respuestaCorrecta": "comprendieron",
+       "distractores": [
+        "recibieron ya",
+        "vencieron",
+        "vieron"
+       ],
+       "referencia": "Juan 1:5",
+       "explicacion": "Los rabinos no quisieron renunciar a sus teorías, aunque la luz brillaba ante ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Jesús desobedeció al quedarse en el templo». ¿Qué responde el capítulo 8?",
+       "respuestaCorrecta": "Volvió con ellos y cumplió sus deberes de hijo",
+       "distractores": [
+        "Tiene razón: desde entonces dejó su hogar allí",
+        "Fue su única falta y luego la reparó",
+        "No obedecía a José, solo a los rabinos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Ocultó el misterio de su misión y reconoció el vínculo con la familia de Nazaret durante dieciocho años.",
+       "pergamino": "Paráfrasis del capítulo 8: Jesús no ignoraba su relación con sus padres terrenales. Desde Jerusalén volvió a casa con ellos y les ayudó en su vida de trabajo. Esperó sumiso el momento señalado, y durante dieciocho años cumplió los deberes de hijo, hermano, amigo y ciudadano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué quería Jesús volver a solas con sus padres desde Jerusalén?",
+       "respuestaCorrecta": "Para dirigirles a las profecías del Salvador que sufriría",
+       "distractores": [
+        "Para que lo presentaran a los príncipes de Judá en la práctica",
+        "Porque la caravana ya lo había rechazado",
+        "Para enseñar a los demás niños de Nazaret"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "Esperaba que María, preparada, soportara la prueba cuando la espada atravesara su alma.",
+       "pergamino": "Paráfrasis del capítulo 8: Jesús esperaba dirigir la atención de José y María a las profecías sobre un Salvador que sufriría mientras volvía con ellos. Pensaba en el Calvario y en su madre: quería que comprendiese su misión para que fuera fortalecida cuando la espada atravesara su alma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el propósito de Jesús con su madre:",
+       "secuenciaCorrecta": [
+        "Jesús revela por primera vez que entiende su relación con Dios",
+        "Desea que María comprenda su misión",
+        "Así será fortalecida cuando la espada atraviese su alma",
+        "Su pesar de tres días se volverá gozo al salir él de la tumba"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 8",
+       "explicacion": "¡Cuánto mejor habría soportado su angustia si hubiera comprendido las Escrituras!",
+       "pergamino": "Paráfrasis del capítulo 8: Así como María lo buscó tres días con pesar, cuando fuese ofrecido por los pecados del mundo lo perdería otros tres días, y al salir de la tumba su pesar se volvería gozo. Jesús deseaba que lo comprendiera a tiempo, para que la meditación y la oración la prepararan."
+      }
+     ],
+     "dibujo": [
+      ".....G.G.G........",
+      ".....GYGYG........",
+      ".....GGGGG........",
+      "....NFFFFFN.......",
+      "....NKVFKVN.......",
+      "....NFFFFFN.......",
+      "....NFFrFFN.......",
+      "....NNFFFNN.......",
+      "...rrrVVVrrr......",
+      "..FrrrrGrrrrF.PP..",
+      "...rrrrGrrrr.FPpP.",
+      "...rrrrrrrrr..PP..",
+      "..rrrrrrrrrrr.....",
+      "..rrrrrrrrrrr....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "Días de conflicto",
+   "nombreCorto": "CONFLICTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Ventana de «Escrito está»",
+   "fuente": "Capítulo 9 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Ante cada presión, Jesús respondió con la Palabra: «Escrito está».",
+   "piezaReferencia": "Salmo 119:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Así dice Jehová",
+     "jefe": "EL REGLAMENTO DE LOS RABINOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rollo larguísimo de reglas que cubre una ventana.",
+      "mentira": "«Hay una regla humana para cada detalle: obedécelas todas.»",
+      "comoVencerlo": "Jesús pedía ver toda enseñanza autorizada en la Santa Escritura (cap. 9)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pedía Jesús cuando le instaban a aceptar las máximas de los rabinos?",
+       "respuestaCorrecta": "Verlas autorizadas en la Santa Escritura",
+       "distractores": [
+        "Un tiempo para consultarlas con José",
+        "Que las escribieran en un rollo nuevo",
+        "Que las aprobaran los sacerdotes de Jerusalén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Estaba dispuesto a oír toda palabra que procede de la boca de Dios, pero no a obedecer lo inventado por los hombres.",
+       "pergamino": "Paráfrasis del capítulo 9: Los escribas y ancianos suponían que, siendo tan amable, Jesús aceptaría fácilmente sus máximas y tradiciones. Pero él pedía verlas autorizadas en la Santa Escritura. No atacaba sus prácticas, mas cuando lo reprendían presentaba la Palabra de Dios para justificar su conducta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 119:9):\n«¿Con qué limpiará el ____ su camino? Con guardar tu palabra.»",
+       "respuestaCorrecta": "joven",
+       "distractores": [
+        "pobre",
+        "justo",
+        "pueblo"
+       ],
+       "referencia": "Salmo 119:9",
+       "explicacion": "Jesús citaba este salmo ante las presiones de sus compañeros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se airaban los rabinos con Jesús, aun sabiendo que tenía razón?",
+       "respuestaCorrecta": "No hallaban apoyo bíblico, pero él no obedecía sus dictados",
+       "distractores": [
+        "Porque Jesús los acusaba públicamente en la plaza en la práctica",
+        "Porque Jesús no pagaba los impuestos del templo",
+        "Porque había desobedecido a José y a María"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Se daban cuenta de que en comprensión espiritual los superaba, y aun así exigían obediencia.",
+       "pergamino": "Paráfrasis del capítulo 9: Los rabinos se avergonzaban de ser instruidos por un niño y sostenían que a ellos tocaba explicar las Escrituras. Sabían que no podían hallar en ellas autorización para sus tradiciones y que Jesús los superaba en comprensión espiritual; pero se airaban porque no obedecía sus dictados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Job 28:28, ¿qué es la inteligencia?",
+       "respuestaCorrecta": "Apartarse del mal",
+       "distractores": [
+        "Conocer todas las tradiciones",
+        "Guardar el ceremonial al pie de la letra",
+        "Hablar con elocuencia ante los sabios"
+       ],
+       "referencia": "Job 28:28",
+       "explicacion": "Jesús respondió con este texto a quienes lo acusaban de cobardía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el choque de Jesús con los rabinos:",
+       "secuenciaCorrecta": [
+        "Los rabinos le instan a recibir las tradiciones antiguas",
+        "Jesús pide verlas autorizadas en la Escritura",
+        "No logran convencerlo y acuden a José y a María",
+        "Jesús sufre censura y responde con «Escrito está»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "La declaración «Escrito está» era su razón para todo acto que difería de la costumbre.",
+       "pergamino": "Paráfrasis del capítulo 9: Los rabinos instaban a Jesús a aceptar las máximas transmitidas por los antiguos maestros, y él pedía verlas en las Escrituras. Como no pudieron convencerlo, fueron a sus padres a presentar su actitud disidente. Jesús sufrió reprensión y censura, y respondió siempre con «Escrito está»."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....VVVV.OOOO.....",
+      "...VVVVV.OOOOO....",
+      "..VVRRVV.OORROO...",
+      "..VVVVVV.OOOOOO...",
+      "..VVKKVV.OOKKOO...",
+      "...VVVV...OOOO....",
+      "..vvvvvv.rrrrrr...",
+      ".vvvvvvv.rrrrrrr..",
+      "Fvvvvvvv.rrrrrrrF.",
+      "P.vvvvvv.rrrrrr.P.",
+      "P..vvvvv.rrrrr..P.",
+      "P..vv.vv.rr.rr..P.",
+      "P..vv.vv.rr.rr..P."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Escrito está",
+     "jefe": "LA PRESIÓN DE LOS HERMANOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un joven de brazos cruzados que señala la puerta de casa.",
+      "mentira": "«Haz como nosotros: no seas tan diferente.»",
+      "comoVencerlo": "Jesús respondía a la presión con una palabra de Dios, sin represalias (cap. 9)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se ponían sus hermanos del lado de los rabinos?",
+       "respuestaCorrecta": "Tenían los preceptos de los hombres en más estima que la Palabra",
+       "distractores": [
+        "Porque temían perder sus trabajos con los rabinos en la práctica",
+        "Porque José les había ordenado hacerlo",
+        "Porque no conocían nada de las Escrituras"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Les molestaba la clara penetración de Jesús al distinguir entre lo falso y lo verdadero, y llamaban terquedad a su obediencia.",
+       "pergamino": "Paráfrasis del capítulo 9: Los hijos de José insistían en que debían seguirse las tradiciones como requerimientos de Dios. Tenían los preceptos de los hombres en más estima que la Palabra y les molestaba la penetración de Jesús al distinguir lo falso de lo verdadero; condenaban su estricta obediencia como terquedad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 3:3-4):\n«...átalas á tu cuello, escríbelas en la ____ de tu corazón: y hallarás gracia y buena opinión.»",
+       "respuestaCorrecta": "tabla",
+       "distractores": [
+        "puerta",
+        "piedra",
+        "caja"
+       ],
+       "referencia": "Proverbios 3:3-4",
+       "explicacion": "Jesús citaba este pasaje cuando le preguntaban por qué soportaba tantos desprecios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondía Jesús cuando lo llamaban singular y estrecho de miras?",
+       "respuestaCorrecta": "Citaba la Palabra con un «Escrito está», sin discutir",
+       "distractores": [
+        "Se defendía con argumentos de los rabinos según los escribas",
+        "Se callaba y cambiaba su conducta",
+        "Los reprendía duramente delante de todos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Rara vez reprendía el mal proceder de sus hermanos, pero tenía siempre una palabra de Dios que dirigirles.",
+       "pergamino": "Paráfrasis del capítulo 9: Cuando sus jóvenes compañeros lo llamaban estrecho de miras o le preguntaban por qué insistía en ser tan diferente, Jesús respondía con textos del Salmo 119. Rara vez reprendía el mal proceder de sus hermanos, pero siempre tenía una palabra de Dios para ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 7:5, ¿qué pasaba con los hermanos de Jesús?",
+       "respuestaCorrecta": "Ni aun sus hermanos creían en él",
+       "distractores": [
+        "Eran sus primeros discípulos fieles",
+        "Lo defendían ante los rabinos",
+        "Esperaban que se hiciera rey de Israel"
+       ],
+       "referencia": "Juan 7:5",
+       "explicacion": "La incredulidad estaba en su propia casa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo respondía Jesús a la presión:",
+       "secuenciaCorrecta": [
+        "Sus compañeros lo instaban a hacer como ellos",
+        "Se le preguntaba por qué insistía en ser tan diferente",
+        "Respondía con un «Escrito está» del Salmo 119",
+        "Soportaba el desprecio sin tomar represalias"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Vivía por encima de las dificultades, como en la luz del rostro de Dios.",
+       "pergamino": "Paráfrasis del capítulo 9: Los jóvenes de Nazaret lo instaban a imitarlos y le preguntaban por qué era tan singular. Jesús respondía con textos del Salmo 119 y, cuando lo maltrataban, no ejercía represalias sino que soportaba los insultos con paciencia, sin desmayar ni desanimarse."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Una religión sin muros",
+     "jefe": "LOS MUROS DE SEPARACIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un muro alto de piedra con un letrero de «solo para santos».",
+      "mentira": "«La religión es demasiado sagrada para mezclarla con la vida diaria.»",
+      "comoVencerlo": "Jesús derribó los muros y sirvió a todos sin preguntar credo (cap. 9)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué muros derribó Jesús en su trato con la gente?",
+       "respuestaCorrecta": "Los que apartaban la religión de la vida diaria",
+       "distractores": [
+        "Los del templo, para reconstruirlo más grande ya",
+        "Los de las ciudades que se oponían a su obra",
+        "Los de la sinagoga, para tener más espacio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "No preguntaba «¿cuál es vuestro credo?»: ayudaba a todo el que lo necesitaba.",
+       "pergamino": "Paráfrasis del capítulo 9: Jesús halló el dominio de la religión rodeado de altas murallas, como si fuera demasiado sagrado para la vida diaria, y las derribó. No preguntaba a nadie por su credo ni su iglesia; ejercía su facultad de ayudar en favor de todos los necesitados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 23:23):\n«...dejasteis lo más grave de la ley: el juicio y la misericordia y la ____.»",
+       "respuestaCorrecta": "fe",
+       "distractores": [
+        "verdad",
+        "ofrenda",
+        "humildad"
+       ],
+       "referencia": "Mateo 23:23",
+       "explicacion": "Los formalistas pagaban el diezmo de la menta y el eneldo, pero omitían lo esencial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reprendía a los fariseos en el modo de ayudar de Jesús?",
+       "respuestaCorrecta": "Que la religión no consiste en egoísmo ni en interés propio",
+       "distractores": [
+        "Que él ayudaba solamente a los ricos y poderosos en la práctica",
+        "Que él se aislaba en una celda para orar",
+        "Que él cobraba por sus servicios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Su devoción mórbida al interés personal distaba mucho de la verdadera piedad.",
+       "pergamino": "Paráfrasis del capítulo 9: En vez de aislarse como un ermitaño para mostrar su carácter celestial, Jesús trabajaba fervientemente por la humanidad. Enseñaba que la religión de la Biblia no consiste en mortificar el cuerpo ni se limita a horas fijas. Con ello reprendía a los fariseos y despertaba su enemistad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Corintios 8:9, ¿para qué se hizo pobre Cristo?",
+       "respuestaCorrecta": "Para que con su pobreza fuésemos enriquecidos",
+       "distractores": [
+        "Para enseñar que la riqueza es un pecado",
+        "Para evitar las tentaciones del poder",
+        "Para ganar el favor de los pobres de Nazaret ya"
+       ],
+       "referencia": "2 Corintios 8:9",
+       "explicacion": "Sus hermanos no comprendían que lo hizo por nuestra causa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la compasión de Jesús en Nazaret:",
+       "secuenciaCorrecta": [
+        "Se privaba de alimento para aliviar a los más necesitados",
+        "Buscaba a los degradados que otros trataban con dureza",
+        "Les daba agua fría y ponía su comida en sus manos",
+        "Unía sus actos de misericordia con la verdad que enseñaba"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Así las verdades quedaban grabadas en la memoria.",
+       "pergamino": "Paráfrasis del capítulo 9: Jesús tenía poco dinero, pero con frecuencia se quedaba sin comer para aliviar a otros. Mientras sus hermanos hablaban con dureza a los degradados, él los buscaba con palabras de aliento, les daba agua fría y les ponía su comida en las manos; y con cada acto de misericordia unía una verdad que enseñaba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..BBBBBBBBBBBBBB..",
+      ".BBNNNNNNNNNNNNBB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BBBBBBBBBBBBBBBB.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El que anduvo solo",
+     "jefe": "EL LAGAR SOLITARIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una prensa de uvas vacía bajo un cielo sin estrellas.",
+      "mentira": "«Si cedes un solo momento ante la presión, no pasará nada.»",
+      "comoVencerlo": "Jesús no cedió ni una vez; anduvo solo para ser la luz de los hombres (cap. 9)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Pisado he yo solo el lagar, y de los pueblos nadie fué conmigo».\n¿Quién habla, según Isaías 63:3?",
+       "respuestaCorrecta": "El Mesías, el Salvador",
+       "distractores": [
+        "Un profeta del exilio",
+        "Un rey de Israel",
+        "Un sacerdote del templo"
+       ],
+       "referencia": "Isaías 63:3",
+       "explicacion": "El Salvador llevó solo el peso de la redención."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 119:11):\n«En mi ____ he guardado tus dichos, para no pecar contra ti.»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "casa",
+        "mente",
+        "memoria"
+       ],
+       "referencia": "Salmo 119:11",
+       "explicacion": "Jesús citaba este versículo cuando le preguntaban por qué se negaba a ciertos actos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Una palabra impaciente de Jesús no habría cambiado nada». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Habría dejado de ser ejemplo perfecto y fallado el plan",
+       "distractores": [
+        "Tiene razón: Jesús podía equivocarse sin consecuencias ya",
+        "Habría sido un pecado menor, fácil de perdonar",
+        "Solo habría importado si lo hubiera visto un rabino"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Si hubiera admitido siquiera una excusa para el pecado, Satanás habría triunfado y el mundo se habría perdido.",
+       "pergamino": "Paráfrasis del capítulo 9: Si Jesús hubiese respondido con una palabra o mirada impaciente, o complacido a sus hermanos con un solo acto malo, no habría sido un ejemplo perfecto y habría dejado sin cumplir el plan de redención. Por eso el tentador procuró hacer su vida lo más penosa posible, y Jesús respondía a cada tentación con «Escrito está»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué soledad llevó Jesús durante toda su vida hasta el ministerio?",
+       "respuestaCorrecta": "Pisó solo el lagar, con el peso de salvar a los hombres",
+       "distractores": [
+        "Vivió solo en el desierto, lejos de su familia",
+        "Nadie lo visitó nunca, ni siquiera en el templo en la práctica",
+        "Se aisló en una celda para evitar el pecado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Sabía que sin un cambio en los principios de la familia humana todos se perderían, y nadie podía apreciar esa carga.",
+       "pergamino": "Paráfrasis del capítulo 9: Durante su niñez, su juventud y su edad viril, Jesús anduvo solo. En su pureza y fidelidad pisó solo el lagar y nadie estuvo con él. Llevó el espantoso peso de la responsabilidad de salvar a los hombres, y nadie podía apreciar la carga que descansaba sobre él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 9:",
+       "secuenciaCorrecta": [
+        "Jesús anduvo solo en su pureza y fidelidad",
+        "Llevó el peso de salvar a la familia humana",
+        "Nadie podía apreciar la carga que descansaba sobre él",
+        "Cumplió su designio de ser la luz de los hombres"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 9",
+       "explicacion": "Lleno de un propósito intenso, llevó a cabo el designio de su vida.",
+       "pergamino": "Paráfrasis del capítulo 9: El capítulo termina mostrando a Jesús solo: sin que nadie del pueblo estuviera con él, llevó la responsabilidad de salvar a los hombres, sabiendo que sin un cambio definido todos se perderían. Nadie apreciaba esa carga, pero con un propósito intenso cumplió el designio de su vida: ser él mismo la luz de los hombres."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..rrrr......rrrr..",
+      ".rRWRRrr..rrRRWRr.",
+      "rRRRRRRRRRRRRRRRRr",
+      "rRRRRRRRRRRRRRRRRr",
+      "rRRRRRRRRRRRRRRRRr",
+      ".rRRRRRRRRRRRRRRr.",
+      "..rRRRRRRRRRRRRr..",
+      "...rRRRRRRRRRRr...",
+      "....rRRRRRRRRr....",
+      ".....rRRRRRRr.....",
+      "......rRRRRr......",
+      ".......rRRr.......",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

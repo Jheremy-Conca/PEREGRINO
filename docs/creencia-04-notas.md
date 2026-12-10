@@ -55,3 +55,34 @@ Textos de la declaración oficial incluidos: Jn 1:1-3; Col 1:15-19; Fil 2:5-11; 
 - Se agregaron los 4 dibujos de la serpiente (`b3_0` a `b3_3`).
 - El mapa subió los nodos 24 px: la etiqueta «NIVEL 1» se encimaba con el texto del jefe. El error ya existía en las creencias 1 a 3.
 - El archivo de contenido pasó a llamarse `contenido/creencias.json`, porque ya no son solo las creencias 1 a 3.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL FALSO MESÍAS
+1. (opcion) Miqueas 5:2 — ¿Dónde nacería el gobernante y qué se dice de sus orígenes?
+2. (opcion) Mateo 1:21-23 — ¿Qué significa «Emmanuel» y qué hará Jesús?
+3. (opcion) Zacarías 9:9 — ¿Cómo llegaría el rey a Sión?
+4. (ordenar) Isaías 53:5-6 — Ordena lo que Isaías anunció sobre el siervo (Isaías 53:5-6):
+5. (opcion) Zacarías 11:12-13 — ¿Cuánto pagaron por el salario del pastor y qué hizo con ese dinero?
+
+### NIVEL 2 · INTERMEDIO · EL SIMPLE MAESTRO
+1. (opcion) Juan 1:1-3 — ¿Qué tres cosas dice Juan del Verbo?
+2. (opcion) Juan 8:57-59 — ¿Por qué tomaron piedras para arrojárselas a Jesús?
+3. (opcion) Juan 5:17-18 — ¿Qué entendieron los judíos de «mi Padre obra, y yo obro»?
+4. (ordenar) Juan 20:24-28 — Ordena el encuentro de Tomás con Jesús resucitado (Juan 20:24-28):
+5. (opcion) Hebreos 1:8-10 — ¿Qué dos cosas dice el Padre al Hijo?
+
+### NIVEL 3 · PROFUNDO · EL FANTASMA
+1. (opcion) 1 Juan 4:2-3 — ¿Qué espíritu no es de Dios?
+2. (opcion) Lucas 2:51-52 — ¿En qué crecía Jesús?
+3. (opcion) Hebreos 4:15 — ¿Cómo fue tentado Jesús y con qué resultado?
+4. (ordenar) Filipenses 2:6-8 — Ordena el camino de humillación del Hijo (Filipenses 2:6-8):
+5. (opcion) Hebreos 2:14-15 — ¿Por qué participó Jesús de carne y sangre?
+
+### NIVEL 4 · MAESTRO · LA SERPIENTE ANTIGUA
+1. (opcion) Juan 3:14-15 — ¿Qué paralelo hace Jesús?
+2. (ordenar) Daniel 9:25-26 — «Daniel no anunció al Mesías.» Ordena lo que dice Daniel 9:25-26:
+3. (opcion) Hebreos 8:1-2 — ¿Dónde ministra hoy?
+4. (opcion) Juan 14:1-3 — ¿Qué promete después de preparar lugar?
+5. (opcion) Tito 2:13; Romanos 9:5 — ¿Cómo lo llama Pablo?
+

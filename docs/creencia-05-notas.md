@@ -53,3 +53,34 @@ Textos de la declaración oficial incluidos: Gn 1:2 (la declaración cita Gn 1:1
 - La creencia 5 aparece en el menú, y la 6 queda como «Próximamente». Los botones del menú se achicaron otra vez (26 px de alto, 32 px de separación) para que entren seis sin tocar el pie de página.
 - Se agregaron los 4 dibujos de la nube (`b4_0` a `b4_3`).
 - Con 28 creencias el menú no va a caber: más adelante conviene una pantalla de selección con desplazamiento o por páginas.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL ESPÍRITU AUSENTE
+1. (opcion) Hechos 2:1-4 — ¿Qué dos señales acompañaron la venida del Espíritu?
+2. (opcion) Joel 2:28-29 — ¿Sobre quiénes derramaría Dios su Espíritu?
+3. (opcion) Hechos 1:8 — ¿Qué recibirían los discípulos y hasta dónde serían testigos?
+4. (ordenar) Juan 7:37-39 — Ordena lo que Jesús dijo en la fiesta (Juan 7:37-39):
+5. (opcion) Lucas 24:49 — ¿Qué debían hacer hasta recibir la promesa del Padre?
+
+### NIVEL 2 · INTERMEDIO · LA FUERZA SIN ROSTRO
+1. (opcion) Hechos 13:2-4 — ¿Qué dijo el Espíritu y qué hizo la iglesia?
+2. (opcion) Efesios 4:30 — ¿Qué se puede hacerle al Espíritu y con qué estamos sellados?
+3. (opcion) Romanos 8:26-27 — ¿Qué hace el Espíritu cuando no sabemos qué pedir?
+4. (ordenar) Hechos 16:6-10 — Ordena cómo guió el Espíritu el viaje de Pablo (Hechos 16:6-10):
+5. (opcion) Hechos 15:28 — ¿Qué frase usan los apóstoles al tomar su decisión?
+
+### NIVEL 3 · PROFUNDO · EL DIOS MENOR
+1. (opcion) Hechos 5:3-4 — ¿Quién llenó el corazón de Ananías y a quién dice Pedro que mintió?
+2. (opcion) Génesis 1:2; Job 33:4 — ¿Qué obras atribuyen al Espíritu de Dios?
+3. (opcion) Romanos 8:11 — ¿Qué hará el Espíritu que levantó a Jesús?
+4. (ordenar) Lucas 1:35; 4:1, 18; Hebreos 9:14 — Ordena la vida de Jesús guiada por el Espíritu:
+5. (opcion) 1 Corintios 12:4-6 — ¿Cómo presenta Pablo al Espíritu junto al Señor y a Dios?
+
+### NIVEL 4 · MAESTRO · EL FUEGO EXTRAÑO
+1. (opcion) Juan 16:8-11 — ¿De qué convence el Espíritu al mundo?
+2. (opcion) Juan 16:13-14 — ¿Qué dice Jesús?
+3. (opcion) Levítico 10:1-2 — ¿Qué pasó con Nadab y Abiú?
+4. (ordenar) Hechos 19:1-6 — «El Espíritu es solo para los de siempre.» Ordena lo que pasó en Éfeso (Hechos 19:1-6):
+5. (opcion) 1 Corintios 2:10-12 — ¿Quién lo escudriña y nos lo revela?
+

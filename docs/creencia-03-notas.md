@@ -47,3 +47,34 @@ Se mantienen **Abraham** (con él Dios hizo pacto y lo llamó amigo; el libro lo
 
 ## Cambio de jefe (7 dic 2026)
 A pedido del autor, el jefe «El Dios Lejano» se reemplazó por el dios pagano **Bel y Nebo (Is 46:1-4)**, que muestra la misma idea con una historia bíblica. Ver el plan de dioses paganos en `docs/creencia-08-notas.md`.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · BEL Y NEBO
+1. (opcion) Apocalipsis 4:11 — ¿Qué razones da el himno para que el Señor reciba gloria y honra?
+2. (opcion) Isaías 64:8 — ¿Cómo se describe el pueblo ante Dios en esta oración?
+3. (opcion) Isaías 46:1-4 — ¿Quién carga a quién, frente a los ídolos Bel y Nebo?
+4. (ordenar) Mateo 10:29-31 — Ordena el argumento de Jesús sobre el cuidado del Padre (Mateo 10:29-31):
+5. (opcion) Salmo 27:10; Salmo 68:5 — ¿Qué papel asume Dios con quien se queda sin padre ni madre?
+
+### NIVEL 2 · INTERMEDIO · EL JUEZ SIN PIEDAD
+1. (opcion) Éxodo 34:6-7 — ¿A cuántos guarda misericordia Dios y hasta qué generación visita la maldad?
+2. (opcion) Jonás 4:2 — Jonás huyó a Tarsis. ¿Por qué, según su propia oración?
+3. (opcion) Miqueas 7:18-19 — ¿Dónde echa Dios todos nuestros pecados?
+4. (ordenar) Oseas 11:1-4 — Ordena lo que Dios recuerda de Israel (Oseas 11:1-4):
+5. (opcion) Oseas 11:8 — Tras la rebeldía de Efraín, ¿qué se pregunta Dios?
+
+### NIVEL 3 · PROFUNDO · LA IMAGEN DEFORMADA
+1. (opcion) Juan 1:18 — Si nadie ha visto jamás a Dios, ¿quién lo dio a conocer?
+2. (opcion) Juan 14:8-9 — Felipe pide ver al Padre. ¿Qué enseña la respuesta de Jesús?
+3. (opcion) Lucas 15:20-24 — Cuando el hijo aún estaba lejos, ¿qué hizo el padre?
+4. (ordenar) Mateo 7:9-11 — Ordena el razonamiento de Jesús sobre el Padre que da (Mateo 7:9-11):
+5. (opcion) Hebreos 12:6-7 — ¿Qué indica la corrección del Padre?
+
+### NIVEL 4 · MAESTRO · EL ACUSADOR
+1. (opcion) Génesis 18:25 — ¿Qué responde Abraham?
+2. (opcion) Apocalipsis 12:10 — ¿Qué anuncia la voz del cielo?
+3. (ordenar) Daniel 7:9-10 — Ordena la escena del juicio que preside el Padre (Daniel 7:9-10):
+4. (opcion) Romanos 8:32 — ¿Qué argumento usa Pablo?
+5. (opcion) 1 Corintios 15:24-28 — ¿Qué hace el Hijo al final?
+

@@ -769,68 +769,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 4:11).\n¿Por qué es digno el Señor de recibir gloria, honra y poder?",
-       "referencia": "Génesis 1:1; Apocalipsis 4:11",
-       "explicacion": "Adoramos al Padre como Creador: todo existe porque Él quiso darle vida.",
-       "pergamino": "En el principio creó Dios los cielos y la tierra (Gn 1:1). Los ancianos se postran ante el trono y dicen: Digno eres, Señor, de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen (Ap 4:11).",
-       "respuestaCorrecta": "Porque creó todas las cosas y por su voluntad existen",
+       "enunciado": "Lee el pergamino (Apocalipsis 4:11).\n¿Qué razones da el himno para que el Señor reciba gloria y honra?",
+       "respuestaCorrecta": "Creó todas las cosas, y por su voluntad existen",
        "distractores": [
-        "Porque venció a todos sus enemigos en batalla",
-        "Porque explicó sus misterios a los veinticuatro ancianos",
-        "Porque eligió a Israel entre todos los pueblos"
-       ]
+        "Venció a sus enemigos, y por su voluntad reinan los reyes",
+        "Habita en los cielos, y por su voluntad se mueven los astros",
+        "Eligió a Israel, y por su voluntad guarda a sus santos"
+       ],
+       "referencia": "Apocalipsis 4:11",
+       "explicacion": "El Padre es digno de adoración porque es el origen de todo: todo existe porque él quiso."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Malaquías 2:10).\n¿Con qué relaciona el profeta que Dios sea nuestro Padre?",
-       "referencia": "Malaquías 2:10; Deuteronomio 32:6",
-       "explicacion": "Dios es nuestro Padre por la creación, y también por la redención.",
-       "pergamino": "¿No tenemos todos un mismo Padre? ¿No nos ha creado un mismo Dios? (Mal 2:10). ¿No es Él tu Padre, que te creó? Él te hizo y te estableció (Dt 32:6).",
-       "respuestaCorrecta": "Con que un mismo Dios nos creó",
+       "enunciado": "Lee el pergamino (Isaías 64:8).\n¿Cómo se describe el pueblo ante Dios en esta oración?",
+       "respuestaCorrecta": "Lodo, y Dios el Padre que lo formó",
        "distractores": [
-        "Con que nos dio la ley en el Sinaí",
-        "Con que nos eligió por nuestras buenas obras",
-        "Con que habita en el templo de Jerusalén"
-       ]
+        "Piedra, y Dios el Padre que la talló para su templo",
+        "Barro endurecido que desobedeció a su alfarero",
+        "Siervo, y Dios el Padre que lo compró con su dinero"
+       ],
+       "referencia": "Isaías 64:8",
+       "explicacion": "Dios no es una fuerza lejana: es Padre y alfarero, y nosotros obra de sus manos."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 46:1-4).\n¿Qué contraste hace Dios con los ídolos Bel y Nebo?",
+       "enunciado": "Lee el pergamino (Isaías 46:1-4).\n¿Quién carga a quién, frente a los ídolos Bel y Nebo?",
+       "respuestaCorrecta": "Cargan a los ídolos; Dios carga a su pueblo",
+       "distractores": [
+        "Los ídolos cargan a su pueblo hasta que llega la vejez",
+        "Dios y los ídolos se reparten la carga del pueblo",
+        "El pueblo carga a Dios en el arca hasta la vejez"
+       ],
        "referencia": "Isaías 46:1-4",
-       "explicacion": "El Padre no es un ídolo lejano que hay que cargar: Él sostiene a sus hijos toda la vida.",
-       "pergamino": "Se postró Bel, se abatió Nebo; sus imágenes fueron puestas sobre bestias, como carga pesada. Oídme, casa de Jacob: hasta vuestra vejez yo mismo, y hasta las canas os soportaré; yo hice, yo llevaré, yo soportaré y guardaré.",
-       "respuestaCorrecta": "Ellos son cargados; Dios carga a su pueblo",
-       "distractores": [
-        "Ellos son fuertes; Dios es mucho más fuerte aún",
-        "Ellos castigan; Dios solo perdona siempre",
-        "Ellos hablan; Dios guarda silencio"
-       ]
+       "explicacion": "Los dioses falsos pesan y hay que llevarlos; el Padre lleva a sus hijos desde el vientre hasta las canas."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Salmo 104:27-30: ordena cómo sostiene Dios a sus criaturas:",
-       "referencia": "Salmo 104:27-30",
-       "explicacion": "El Padre no solo creó: sostiene cada día la vida que hizo.",
-       "pergamino": "Todos ellos esperan en ti, para que les des su comida a su tiempo. Tú les das, y ellos recogen; abres tu mano, y se sacian de bien. Envías tu Espíritu, son creados, y renuevas la faz de la tierra.",
+       "enunciado": "Ordena el argumento de Jesús sobre el cuidado del Padre (Mateo 10:29-31):",
        "secuenciaCorrecta": [
-        "Todos esperan en Él",
-        "Les da su comida a su tiempo",
-        "Abre su mano y se sacian de bien",
-        "Envía su Espíritu y son creados"
-       ]
+        "Dos pajarillos se venden por un cuarto",
+        "Ni uno cae a tierra sin vuestro Padre",
+        "Aun vuestros cabellos están contados",
+        "No temáis: valéis más que muchos pajarillos"
+       ],
+       "referencia": "Mateo 10:29-31",
+       "explicacion": "Si el Padre vigila al pajarillo y cuenta tus cabellos, nada de tu vida le es ajeno."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Creencia 3).\n¿Qué dice la creencia sobre las cualidades del Padre?",
-       "referencia": "Creencia 3",
-       "explicacion": "Lo que vemos en Jesús y en el Espíritu es también el carácter del Padre.",
-       "pergamino": "El Padre eterno es Creador, origen, sustentador y soberano de todo. Es justo y santo, misericordioso y clemente, lento para la ira y abundante en amor y fidelidad. Sus cualidades se manifiestan también en el Hijo y en el Espíritu Santo.",
-       "respuestaCorrecta": "Se ven también en el Hijo y en el Espíritu",
+       "enunciado": "Lee los pergaminos (Salmo 27:10 y Salmo 68:5).\n¿Qué papel asume Dios con quien se queda sin padre ni madre?",
+       "respuestaCorrecta": "Lo recoge, y es Padre de huérfanos",
        "distractores": [
-        "Son distintas de las del Hijo y del Espíritu",
-        "Solo se muestran en el Antiguo Testamento",
-        "Se revelarán recién en el día del juicio"
-       ]
+        "Lo envía con un tutor, y es Juez de huérfanos",
+        "Lo deja solo un tiempo, y es Maestro de huérfanos",
+        "Lo recoge, pero solo si ya es adulto y obediente"
+       ],
+       "referencia": "Salmo 27:10; Salmo 68:5",
+       "explicacion": "Aun cuando falla el padre humano, el Padre celestial no falla."
       }
      ],
      "dibujo": [
@@ -864,68 +859,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 34:6-7).\n¿A cuántos guarda misericordia y hasta dónde visita la maldad?",
-       "referencia": "Éxodo 34:6-7",
-       "explicacion": "Su misericordia alcanza a millares; su justicia es real, pero mucho más limitada.",
-       "pergamino": "El Señor proclamó: Dios misericordioso y clemente, lento para la ira y grande en amor y verdad; que guarda misericordia a millares y perdona la maldad, pero no tiene por inocente al culpable: visita la maldad hasta la tercera y cuarta generación.",
-       "respuestaCorrecta": "A millares; hasta la tercera y cuarta generación",
+       "enunciado": "Lee el pergamino (Éxodo 34:6-7).\n¿A cuántos guarda misericordia Dios y hasta qué generación visita la maldad?",
+       "respuestaCorrecta": "Misericordia en millares; la maldad, hasta la cuarta generación",
        "distractores": [
-        "A millares; hasta la décima generación de su casa",
-        "A cientos; hasta la tercera y cuarta generación",
-        "A todos por igual; nunca visita la maldad"
-       ]
+        "Misericordia hasta la cuarta generación; la maldad, en millares",
+        "Misericordia en millares; la maldad, para siempre",
+        "Misericordia hasta la tercera generación; la maldad, en millares"
+       ],
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "La balanza se inclina hacia la misericordia: millares frente a tres o cuatro generaciones."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 103:13-14).\n¿Por qué se compadece el Señor de los que le temen?",
-       "referencia": "Salmo 103:13-14",
-       "explicacion": "Como un padre con sus hijos: conoce nuestra fragilidad.",
-       "pergamino": "Como el padre se compadece de los hijos, se compadece el Señor de los que le temen. Porque Él conoce nuestra condición; se acuerda de que somos polvo.",
-       "respuestaCorrecta": "Porque conoce nuestra condición: somos polvo",
+       "enunciado": "Lee el pergamino (Jonás 4:2).\nJonás huyó a Tarsis. ¿Por qué, según su propia oración?",
+       "respuestaCorrecta": "Sabía que Dios es clemente y tardo para la ira",
        "distractores": [
-        "Porque le ofrecemos los sacrificios a tiempo",
-        "Porque somos mejores que los otros pueblos",
-        "Porque olvida por completo lo que hicimos"
-       ]
+        "Temía que Dios castigara a Nínive sin avisarle",
+        "Creía que Dios no tenía poder sobre el mar",
+        "Quería evitar que los de Nínive lo mataran"
+       ],
+       "referencia": "Jonás 4:2",
+       "explicacion": "Un profeta del Antiguo Testamento reconoció que Dios es demasiado misericordioso para su gusto. Esa es la imagen del Dios del AT."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Miqueas 7:18-19).\n¿Dónde echa Dios todos nuestros pecados?",
+       "respuestaCorrecta": "En lo profundo de la mar",
+       "distractores": [
+        "Detrás de sus espaldas, para no verlos",
+        "En un libro que cerrará el último día",
+        "Tan lejos como está el oriente del occidente"
+       ],
+       "referencia": "Miqueas 7:18-19",
+       "explicacion": "«¿Qué Dios como tú, que perdonas la maldad?» El perdón en el AT no es menor que en el NT."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Isaías 44:21-22: ordena lo que Dios dice a Israel infiel:",
-       "referencia": "Isaías 44:21-22",
-       "explicacion": "Primero Dios perdona y redime; luego invita a volver. Su gracia va delante.",
-       "pergamino": "Acuérdate de esto, Israel: yo te formé, siervo mío eres; Israel, no me olvides. Deshice como una nube tus rebeliones, y como niebla tus pecados. Vuélvete a mí, porque yo te redimí.",
+       "enunciado": "Ordena lo que Dios recuerda de Israel (Oseas 11:1-4):",
        "secuenciaCorrecta": [
-        "Israel, no me olvides",
-        "Deshice como nube tus rebeliones",
-        "Y como niebla tus pecados",
-        "Vuélvete a mí, porque yo te redimí"
-       ]
+        "Cuando Israel era muchacho, yo lo amé",
+        "Los llamaba y ellos se alejaban",
+        "Los guiaba tomándolos de los brazos",
+        "Los traje con cuerdas de amor"
+       ],
+       "referencia": "Oseas 11:1-4",
+       "explicacion": "Un Padre que enseña a andar, que carga al niño y que insiste con amor aunque el hijo se aleje."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 35:4).\n¿A quiénes se dirige el mensaje y para qué viene Dios?",
-       "referencia": "Isaías 35:4",
-       "explicacion": "La «venganza» de Dios en los profetas es para defender y salvar a su pueblo oprimido.",
-       "pergamino": "Digan a los de corazón temeroso: Esfuércense, no teman. Miren, su Dios viene con retribución; Dios mismo vendrá y los salvará.",
-       "respuestaCorrecta": "A los de corazón temeroso; viene a salvarlos",
+       "enunciado": "Lee el pergamino (Oseas 11:8).\nTras la rebeldía de Efraín, ¿qué se pregunta Dios?",
+       "respuestaCorrecta": "¿Cómo podría dejarte? Mi corazón se revuelve",
        "distractores": [
-        "A sus enemigos; viene a destruirlos para siempre",
-        "A los sacerdotes; viene a juzgar el templo",
-        "A los de corazón temeroso; viene a probarlos"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 41:9-10).\nAunque Israel le fue infiel, ¿qué dice Dios que no hizo con él?",
-       "referencia": "Isaías 41:9-10",
-       "explicacion": "Pese a la infidelidad de su pueblo, Dios siguió siendo fiel a su elección.",
-       "pergamino": "Tú eres mi siervo; te escogí y no te deseché. No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios. Te fortaleceré, siempre te ayudaré, te sostendré con mi diestra victoriosa.",
-       "respuestaCorrecta": "No lo desechó",
-       "distractores": [
-        "No lo corrigió",
-        "No lo escuchó",
-        "No le habló más"
-       ]
+        "¿Por qué no te destruyo ya? Mi ira se enciende",
+        "¿Cuándo volverás? Mi paciencia se acaba",
+        "¿Quién te defenderá? Mi corazón se endurece"
+       ],
+       "referencia": "Oseas 11:8",
+       "explicacion": "El Padre del AT lucha consigo mismo para no entregar a su hijo rebelde."
       }
      ],
      "dibujo": [
@@ -959,68 +949,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 1:18).\nSi nadie ha visto jamás a Dios, ¿cómo lo conocemos?",
+       "enunciado": "Lee el pergamino (Juan 1:18).\nSi nadie ha visto jamás a Dios, ¿quién lo dio a conocer?",
+       "respuestaCorrecta": "El unigénito Hijo, en el seno del Padre",
+       "distractores": [
+        "Los profetas, que hablaron con él cara a cara",
+        "Moisés, que vio su rostro en el monte",
+        "Los ángeles, que lo ven siempre en el cielo"
+       ],
        "referencia": "Juan 1:18",
-       "explicacion": "Jesús es la revelación más clara del Padre.",
-       "pergamino": "A Dios nadie lo ha visto jamás; el Hijo único, que está en el seno del Padre, Él lo ha dado a conocer.",
-       "respuestaCorrecta": "El Hijo único, junto al Padre, lo dio a conocer",
-       "distractores": [
-        "Los profetas lo vieron y nos lo describieron",
-        "Moisés vio su rostro en el monte y lo describió",
-        "Los ángeles lo muestran en sueños a los fieles"
-       ]
+       "explicacion": "Jesús es la mejor «foto» del Padre: lo que vemos en él, es el Padre."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 14:8-9).\n¿Qué pidió Felipe y qué le respondió Jesús?",
+       "enunciado": "Lee el pergamino (Juan 14:8-9).\nFelipe pide ver al Padre. ¿Qué enseña la respuesta de Jesús?",
+       "respuestaCorrecta": "Que el Padre es como Jesús: verlo a él es ver al Padre",
+       "distractores": [
+        "Que el Padre es distinto de Jesús: más severo y lejano",
+        "Que el Padre solo se muestra a los que lo buscan en ayuno",
+        "Que el Padre se verá cuando Jesús vuelva a la tierra"
+       ],
        "referencia": "Juan 14:8-9",
-       "explicacion": "Conocer a Jesús es conocer al Padre.",
-       "pergamino": "Felipe le dijo: Señor, muéstranos al Padre, y eso nos basta. Jesús le respondió: ¿Tanto tiempo hace que estoy con ustedes, y no me has conocido, Felipe? El que me ha visto a mí, ha visto al Padre.",
-       "respuestaCorrecta": "«Muéstranos al Padre»; quien me ha visto, ha visto al Padre",
-       "distractores": [
-        "«Enséñanos a orar»; cuando oren, digan: Padre nuestro",
-        "«Muéstranos al Padre»; nadie puede ver al Padre jamás",
-        "«Auméntanos la fe»; si tuvieran fe como un grano de mostaza"
-       ]
+       "explicacion": "No hay un Padre duro detrás de un Hijo amable: es uno solo el rostro de Dios."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 5:44-45).\n¿Sobre quiénes hace el Padre salir su sol y llover?",
-       "referencia": "Mateo 5:44-45",
-       "explicacion": "El Padre ama aun a sus enemigos; así deben amar sus hijos.",
-       "pergamino": "Amen a sus enemigos y oren por los que los persiguen, para que sean hijos de su Padre que está en los cielos, que hace salir su sol sobre malos y buenos, y hace llover sobre justos e injustos.",
-       "respuestaCorrecta": "Sobre malos y buenos, justos e injustos",
+       "enunciado": "Lee el pergamino (Lucas 15:20-24).\nCuando el hijo aún estaba lejos, ¿qué hizo el padre?",
+       "respuestaCorrecta": "Corrió, se echó sobre su cuello y lo besó",
        "distractores": [
-        "Solo sobre los justos que le obedecen",
-        "Sobre los buenos; a los malos les retiene la lluvia",
-        "Sobre Israel, y no sobre las demás naciones"
-       ]
+        "Esperó sentado en la casa hasta que pidiera perdón",
+        "Mandó a sus siervos a su encuentro con un vestido",
+        "Lo recibió y le puso una condición para volver"
+       ],
+       "referencia": "Lucas 15:20-24",
+       "explicacion": "El Padre no espera con los brazos cruzados: corre. Y antes de oír la confesión, ya lo abraza."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Lucas 15:4-6: ordena lo que hace el pastor en la parábola:",
-       "referencia": "Lucas 15:4-7",
-       "explicacion": "La salvación empieza por iniciativa de Dios: Él sale a buscar, y el cielo celebra.",
-       "pergamino": "¿Quién de ustedes, si tiene cien ovejas y pierde una, no deja las noventa y nueve en el campo y va tras la perdida hasta encontrarla? Al encontrarla, la pone sobre sus hombros gozoso, y al llegar a casa reúne a sus amigos: ¡Alégrense conmigo!",
+       "enunciado": "Ordena el razonamiento de Jesús sobre el Padre que da (Mateo 7:9-11):",
        "secuenciaCorrecta": [
-        "Pierde una de sus cien ovejas",
-        "Deja las noventa y nueve en el campo",
-        "Busca la perdida hasta encontrarla",
-        "La carga en hombros y celebra con amigos"
-       ]
+        "Si el hijo pide pan, ¿le darán una piedra?",
+        "Si pide un pez, ¿le darán una serpiente?",
+        "Ustedes, siendo malos, dan buenas dádivas",
+        "¿Cuánto más el Padre dará buenas cosas?"
+       ],
+       "referencia": "Mateo 7:9-11",
+       "explicacion": "Si un padre imperfecto da bien, el Padre perfecto da mucho más."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 4:4-6).\n¿A quién envía Dios a nuestros corazones y qué clama?",
-       "referencia": "Gálatas 4:4-6",
-       "explicacion": "Por Cristo somos adoptados, y el Espíritu nos enseña a llamar a Dios con confianza de hijos.",
-       "pergamino": "Cuando llegó el tiempo, Dios envió a su Hijo, nacido de mujer, para redimir a los que estaban bajo la ley, a fin de que fuéramos adoptados como hijos. Y porque son hijos, Dios envió a sus corazones el Espíritu de su Hijo, que clama: ¡Abba, Padre!",
-       "respuestaCorrecta": "Al Espíritu de su Hijo, que clama: ¡Abba, Padre!",
+       "enunciado": "Lee el pergamino (Hebreos 12:6-7).\n¿Qué indica la corrección del Padre?",
+       "respuestaCorrecta": "Que ama a quien corrige y lo trata como a hijo",
        "distractores": [
-        "A un ángel guardián, que clama: ¡Santo, santo, santo!",
-        "Al Espíritu de su Hijo, que clama: ¡Hosanna!",
-        "A su ley escrita, que clama: ¡Obedece y vivirás!"
-       ]
+        "Que ya no tiene paciencia con quien se equivoca",
+        "Que reserva su amor para quien no falla",
+        "Que castiga primero para poder perdonar después"
+       ],
+       "referencia": "Hebreos 12:6-7",
+       "explicacion": "Corregir no es lo contrario de amar: el que no corrige a su hijo, no lo educa."
       }
      ],
      "dibujo": [
@@ -1054,68 +1039,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "«El Dios del Antiguo Testamento es otro: duro y vengativo.»\nLee 1 Corintios 10:1-4. ¿Quién era la roca que seguía a Israel?",
-       "referencia": "1 Corintios 10:1-4",
-       "explicacion": "El mismo Dios actúa en ambos Testamentos: Cristo ya acompañaba a Israel en el desierto.",
-       "pergamino": "Nuestros padres pasaron todos el mar, comieron el mismo alimento espiritual y bebieron la misma bebida espiritual, porque bebían de la roca espiritual que los seguía, y la roca era Cristo.",
-       "respuestaCorrecta": "Cristo",
+       "enunciado": "«Dios es injusto: trata igual al justo y al impío.» Lee el pergamino (Génesis 18:25).\n¿Qué responde Abraham?",
+       "respuestaCorrecta": "Lejos de él: el Juez de toda la tierra hace lo justo",
        "distractores": [
-        "Moisés",
-        "Un ángel enviado",
-        "El arca del pacto"
-       ]
+        "Que Dios solo juzga a los impíos y perdona siempre al justo",
+        "Que Dios debe salvar a la ciudad entera por causa de uno",
+        "Que Dios no juzga: deja que cada uno responda por sí"
+       ],
+       "referencia": "Génesis 18:25",
+       "explicacion": "El acusador pinta a un Dios arbitrario; Abraham confía en que el Juez de toda la tierra siempre hace lo justo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "«Jesús es bueno, pero hay que convencer al Padre de que nos ame.»\nLee Juan 16:26-27. ¿Qué dice Jesús?",
-       "referencia": "Juan 16:26-27",
-       "explicacion": "Jesús no vino a cambiar al Padre, sino a mostrarlo: el Padre ya nos amaba.",
-       "pergamino": "En aquel día pedirán en mi nombre, y no les digo que yo rogaré al Padre por ustedes, porque el Padre mismo los ama, ya que ustedes me han amado y han creído que yo salí de Dios.",
-       "respuestaCorrecta": "Que el Padre mismo nos ama",
+       "enunciado": "«Nadie te defiende de la acusación.» Lee el pergamino (Apocalipsis 12:10).\n¿Qué anuncia la voz del cielo?",
+       "respuestaCorrecta": "Fue arrojado el acusador que los acusaba día y noche",
        "distractores": [
-        "Que Él rogará al Padre para que nos ame",
-        "Que el Padre ama solo a los perfectos",
-        "Que el Padre nos amará cuando Él muera"
-       ]
+        "Sigue acusando, y Dios lo escuchará hasta el último día",
+        "Fue encadenado, pero seguirá acusando por las noches",
+        "Fue vencido por los ángeles, no por la obra de Cristo"
+       ],
+       "referencia": "Apocalipsis 12:10",
+       "explicacion": "El acusador pierde su lugar delante de Dios: la salvación y el reino son de Dios y de su Cristo."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Daniel 7:9-10: ordena la escena del juicio que preside el Padre:",
-       "referencia": "Daniel 7:9-10",
-       "explicacion": "El juicio es público y con registros: revela la justicia de Dios ante todo el universo.",
-       "pergamino": "Mientras miraba, se colocaron tronos y se sentó el Anciano de días; su vestido era blanco como la nieve. Miles de millares le servían, y millones de millones estaban delante de Él. El tribunal se sentó, y los libros fueron abiertos.",
+       "enunciado": "Ordena la escena del juicio que preside el Padre (Daniel 7:9-10):",
        "secuenciaCorrecta": [
-        "Se colocan tronos",
-        "El Anciano de días se sienta",
-        "Millones le sirven delante de Él",
-        "El tribunal se sienta y se abren los libros"
-       ]
+        "Se ponen sillas",
+        "Se sienta un Anciano de grande edad",
+        "Un río de fuego sale de delante de él",
+        "El Juez se sienta y los libros se abren"
+       ],
+       "referencia": "Daniel 7:9-10",
+       "explicacion": "El Padre preside el juicio: no un tribunal arbitrario, sino uno con libros abiertos y millares de testigos."
       },
       {
        "tipo": "opcion",
-       "enunciado": "«Dios solo ama a quienes primero lo aman.»\nLee el pergamino. ¿Qué éramos cuando nos reconcilió por su Hijo?",
-       "referencia": "1 Juan 4:9; Romanos 5:10",
-       "explicacion": "El Padre dio a su Hijo cuando éramos enemigos: su amor toma la iniciativa.",
-       "pergamino": "En esto se mostró el amor de Dios: envió a su Hijo único al mundo para que vivamos por Él (1 Jn 4:9). Siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo (Ro 5:10).",
-       "respuestaCorrecta": "Enemigos",
+       "enunciado": "«Eres pecador: no hay perdón para ti.» Lee el pergamino (Romanos 8:32).\n¿Qué argumento usa Pablo?",
+       "respuestaCorrecta": "Si entregó a su Hijo por todos, ¿cómo no dará lo demás?",
        "distractores": [
-        "Amigos arrepentidos",
-        "Siervos obedientes",
-        "Justos en camino"
-       ]
+        "Entregó a su Hijo solo por los que ya eran justos",
+        "Entregó a su Hijo, pero guarda lo demás para los fieles",
+        "Ya lo dio todo, así que no vuelve a pedir nada"
+       ],
+       "referencia": "Romanos 8:32",
+       "explicacion": "Quien dio lo más caro, a su propio Hijo, no va a negar el perdón."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Objeción final: «El Padre y el Hijo compiten por el poder.»\nLee 1 Corintios 15:24-28. ¿Cómo termina la historia?",
+       "enunciado": "«El Padre no tiene parte en el final.» Lee el pergamino (1 Corintios 15:24-28).\n¿Qué hace el Hijo al final?",
+       "respuestaCorrecta": "Entrega el reino al Padre, y Dios será todo en todos",
+       "distractores": [
+        "Se queda con el reino, y el Padre queda sujeto a él",
+        "Entrega el reino a los ángeles, y Dios reposa para siempre",
+        "Reina mil años y luego deja el trono vacío"
+       ],
        "referencia": "1 Corintios 15:24-28",
-       "explicacion": "No hay rivalidad: el Hijo entrega el reino y Dios llena todo con su presencia.",
-       "pergamino": "Luego viene el fin, cuando Cristo entregue el reino a Dios el Padre, después de haber destruido todo dominio. Cuando todo le haya sido sometido, el Hijo mismo se sujetará al que le sujetó todo, para que Dios sea todo en todos.",
-       "respuestaCorrecta": "El Hijo entrega el reino al Padre y Dios es todo en todos",
-       "distractores": [
-        "El Padre aparta al Hijo para reinar él solo en todo el universo",
-        "El Hijo reina para siempre sin el Padre, que se retira",
-        "Dios se aleja y deja el universo en manos de los ángeles"
-       ]
+       "explicacion": "La historia no termina con un Hijo contra un Padre, sino con el Hijo entregando el reino al Padre."
       }
      ],
      "dibujo": [
@@ -1162,68 +1142,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 3:15).\n¿Qué haría la descendencia de la mujer a la serpiente, y qué sufriría?",
-       "referencia": "Génesis 3:15",
-       "explicacion": "Primera promesa del Salvador: vencería a Satanás, pero no sin sufrir.",
-       "pergamino": "Dios dijo a la serpiente: Pondré enemistad entre ti y la mujer, y entre tu descendencia y la descendencia de ella; Él te aplastará la cabeza, y tú le herirás el talón.",
-       "respuestaCorrecta": "Le aplastaría la cabeza; sería herido en el talón",
+       "enunciado": "Lee el pergamino (Miqueas 5:2).\n¿Dónde nacería el gobernante y qué se dice de sus orígenes?",
+       "respuestaCorrecta": "En Belén; sus orígenes son desde los días de la eternidad",
        "distractores": [
-        "Le aplastaría la cabeza; saldría sin ninguna herida",
-        "La expulsaría del Edén; sería herido en la mano",
-        "Le heriría el talón; sería aplastado en la cabeza"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Miqueas 5:2).\n¿Dónde nacería el gobernante y desde cuándo son sus orígenes?",
+        "En Belén; sus orígenes son desde el reinado de David",
+        "En Nazaret; sus orígenes son desde los días de la eternidad",
+        "En Jerusalén; sus orígenes son desde los días de Abraham"
+       ],
        "referencia": "Miqueas 5:2",
-       "explicacion": "El Mesías nacería en un lugar anunciado, pero ya existía desde siempre.",
-       "pergamino": "Pero tú, Belén Efrata, pequeña entre las familias de Judá, de ti saldrá el que será Señor en Israel; sus orígenes son desde el principio, desde los días de la eternidad.",
-       "respuestaCorrecta": "En Belén; desde los días de la eternidad",
-       "distractores": [
-        "En Nazaret; desde los días del rey David",
-        "En Belén; desde los días de Abraham",
-        "En Jerusalén; desde los días de la eternidad"
-       ]
+       "explicacion": "El nacimiento en Belén era verificable; el origen «desde los días del siglo» señala algo más que humano."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 53:5-7).\n¿Cómo reaccionó el siervo cuando lo maltrataron?",
-       "referencia": "Isaías 53:5-7",
-       "explicacion": "Siete siglos antes, Isaías describió el sufrimiento silencioso y sustituto de Jesús.",
-       "pergamino": "Fue herido por nuestras rebeliones, molido por nuestros pecados; el castigo que nos trae paz cayó sobre Él, y por sus llagas fuimos sanados. Fue oprimido y afligido, pero no abrió su boca; como oveja ante sus trasquiladores, enmudeció.",
-       "respuestaCorrecta": "Calló, como oveja ante sus trasquiladores",
+       "enunciado": "Lee el pergamino (Mateo 1:21-23).\n¿Qué significa «Emmanuel» y qué hará Jesús?",
+       "respuestaCorrecta": "«Con nosotros Dios»; salvará de los pecados",
        "distractores": [
-        "Se defendió con palabras llenas de poder y autoridad",
-        "Llamó a los ángeles para que lo libraran",
-        "Maldijo a los que lo golpeaban y herían"
-       ]
+        "«Dios salva»; librará a su pueblo de sus enemigos",
+        "«Con nosotros Dios»; restaurará el reino a Israel",
+        "«Dios fuerte»; juzgará a su pueblo por sus pecados"
+       ],
+       "referencia": "Mateo 1:21-23",
+       "explicacion": "El nombre dice a qué viene: Dios con nosotros, para salvarnos de los pecados, no solo de los romanos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Zacarías 9:9).\n¿Cómo llegaría el rey a Sión?",
+       "respuestaCorrecta": "Justo, salvador y humilde, sobre un pollino",
+       "distractores": [
+        "Poderoso y temido, sobre un caballo de guerra",
+        "Justo y vencedor, en un carro con su ejército",
+        "Humilde y desconocido, a pie, entre los pobres"
+       ],
+       "referencia": "Zacarías 9:9",
+       "explicacion": "Un falso mesías llegaría con espada; el verdadero entró montado en un asno, como el pasaje anunciaba."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que anunciaron los profetas sobre su muerte, en el orden en que ocurrió:",
-       "referencia": "Sal 41:9; Is 50:6; Sal 22:18; Zac 12:10",
-       "explicacion": "Solo Jesús cumplió estos detalles anunciados siglos antes (Jn 13:18; 19:1, 23-24, 34).",
-       "pergamino": "Los profetas anunciaron que un amigo de confianza lo traicionaría (Sal 41:9); que lo escupirían y azotarían (Is 50:6); que echarían suertes sobre su ropa (Sal 22:18); y que mirarían al que traspasaron (Zac 12:10).",
+       "enunciado": "Ordena lo que Isaías anunció sobre el siervo (Isaías 53:5-6):",
        "secuenciaCorrecta": [
-        "Un amigo lo traiciona (Sal 41:9)",
-        "Lo escupen y azotan (Is 50:6)",
-        "Echan suertes sobre su ropa (Sal 22:18)",
-        "Le traspasan el costado (Zac 12:10)"
-       ]
+        "Fue herido por nuestras rebeliones",
+        "Por su llaga fuimos curados",
+        "Todos nos descarriamos como ovejas",
+        "Jehová cargó en él el pecado de todos"
+       ],
+       "referencia": "Isaías 53:5-6",
+       "explicacion": "Siete siglos antes, Isaías ya describe una muerte en lugar de otros."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Creencia 4).\nSegún la creencia, ¿qué hace hoy Cristo después de ascender?",
-       "referencia": "Creencia 4",
-       "explicacion": "Su obra continúa: intercede ahora por nosotros y volverá en gloria.",
-       "pergamino": "El Hijo eterno se hizo hombre en Jesucristo; por Él todo fue creado. Nació de la virgen María, vivió sin pecar, murió en nuestro lugar y resucitó. Ascendió para ministrar a nuestro favor en el santuario celestial, y volverá en gloria.",
-       "respuestaCorrecta": "Ministra por nosotros en el santuario celestial",
+       "enunciado": "Lee el pergamino (Zacarías 11:12-13).\n¿Cuánto pagaron por el salario del pastor y qué hizo con ese dinero?",
+       "respuestaCorrecta": "Treinta piezas de plata, echadas en la casa de Jehová",
        "distractores": [
-        "Descansa en el cielo hasta su regreso",
-        "Reina solo sobre los ángeles del cielo",
-        "Espera que la iglesia termine la obra de salvación"
-       ]
+        "Treinta piezas de oro, guardadas en el tesoro del templo",
+        "Cincuenta piezas de plata, repartidas entre los pobres",
+        "Treinta piezas de plata, devueltas a quienes las pagaron"
+       ],
+       "referencia": "Zacarías 11:12-13",
+       "explicacion": "Cinco siglos antes, el precio y el destino del dinero ya estaban escritos: un detalle imposible de falsificar."
       }
      ],
      "dibujo": [
@@ -1257,68 +1232,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 1:1-3).\n¿Qué parte de la creación se hizo sin el Verbo?",
-       "referencia": "Juan 1:1-3",
-       "explicacion": "Si todo fue hecho por Él, Él no es parte de lo creado: es el Creador.",
-       "pergamino": "En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios. Él estaba en el principio con Dios. Todas las cosas fueron hechas por medio de Él, y sin Él nada de lo que ha sido hecho fue hecho.",
-       "respuestaCorrecta": "Ninguna: sin Él nada de lo hecho fue hecho",
+       "enunciado": "Lee el pergamino (Juan 1:1-3).\n¿Qué tres cosas dice Juan del Verbo?",
+       "respuestaCorrecta": "Era con Dios, era Dios y por él se hizo todo",
        "distractores": [
-        "Los ángeles, que fueron creados antes que Él",
-        "El primer día, cuando solo estaba el Padre",
-        "El ser humano, que hizo solo el Padre"
-       ]
+        "Era con Dios, era un dios menor y por él se hizo todo",
+        "Era con Dios, era Dios y se hizo con las demás cosas",
+        "Era Dios, no estaba con Dios y creó solo la tierra"
+       ],
+       "referencia": "Juan 1:1-3",
+       "explicacion": "El Verbo es distinto del Padre («con Dios») y a la vez Dios. Nada de lo hecho existe sin él."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Juan 8:57-59).\n¿Por qué tomaron piedras para arrojárselas a Jesús?",
-       "referencia": "Juan 8:57-59",
-       "explicacion": "Usó el nombre «Yo soy» de Éxodo 3:14: se identificó con el Dios eterno.",
-       "pergamino": "Le dijeron: Aún no tienes cincuenta años, ¿y has visto a Abraham? Jesús les dijo: De cierto les digo: antes que Abraham existiera, yo soy. Entonces tomaron piedras para arrojárselas.",
-       "respuestaCorrecta": "Porque dijo: «Antes que Abraham fuese, yo soy»",
+       "respuestaCorrecta": "Dijo «Yo soy» y existir antes de Abraham",
        "distractores": [
-        "Porque sanó a un enfermo en sábado frente a todos",
-        "Porque dijo que destruiría el templo",
-        "Porque llamó hipócritas a los fariseos"
-       ]
+        "Dijo que Abraham había sido su discípulo en Egipto",
+        "Dijo que era mayor que Abraham en sabiduría y poder",
+        "Dijo que había visto a Abraham en sueños, de noche"
+       ],
+       "referencia": "Juan 8:57-59",
+       "explicacion": "No dijo «yo era», sino «yo soy»: el nombre de Dios. Sus oyentes lo entendieron perfectamente."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 2:5-7).\n¿Qué pensaron los escribas cuando Jesús perdonó al paralítico?",
-       "referencia": "Marcos 2:5-7",
-       "explicacion": "Tenían razón en que solo Dios perdona pecados; Jesús lo hizo porque es Dios.",
-       "pergamino": "Al ver la fe de ellos, Jesús dijo al paralítico: Hijo, tus pecados te son perdonados. Algunos escribas pensaban: ¿Por qué habla así? Blasfema. ¿Quién puede perdonar pecados sino solo Dios?",
-       "respuestaCorrecta": "Que blasfemaba, porque solo Dios perdona pecados",
+       "enunciado": "Lee el pergamino (Juan 5:17-18).\n¿Qué entendieron los judíos de «mi Padre obra, y yo obro»?",
+       "respuestaCorrecta": "Que, llamando Padre a Dios, se igualaba a él",
        "distractores": [
-        "Que era un buen rabino con mucha autoridad",
-        "Que debía ofrecer antes un sacrificio en el templo",
-        "Que solo un sacerdote podía declararlo limpio"
-       ]
+        "Que quebrantaba el sábado y nada más que eso",
+        "Que se presentaba como un profeta como Moisés",
+        "Que decía ser el Mesías, pero solo un hombre"
+       ],
+       "referencia": "Juan 5:17-18",
+       "explicacion": "Sus enemigos entendieron la declaración mejor que sus críticos de hoy: se hacía igual a Dios."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Juan 20:24-28: ordena el encuentro de Tomás con Jesús resucitado:",
-       "referencia": "Juan 20:24-28",
-       "explicacion": "Jesús aceptó que lo llamaran Dios: no corrigió a Tomás.",
-       "pergamino": "Tomás no estaba con ellos cuando vino Jesús, y dijo: Si no veo en sus manos la señal de los clavos, no creeré. Ocho días después Jesús le dijo: Pon aquí tu dedo y mira mis manos; no seas incrédulo, sino creyente. Tomás respondió: ¡Señor mío y Dios mío!",
+       "enunciado": "Ordena el encuentro de Tomás con Jesús resucitado (Juan 20:24-28):",
        "secuenciaCorrecta": [
-        "Tomás no estaba con los discípulos",
-        "Dice que no creerá sin ver las heridas",
-        "Jesús le muestra sus manos",
+        "Los discípulos dicen a Tomás: Hemos visto al Señor",
+        "Tomás dice: Si no lo veo, no creeré",
+        "Ocho días después Jesús aparece y le muestra sus manos",
         "Tomás exclama: ¡Señor mío y Dios mío!"
-       ]
+       ],
+       "referencia": "Juan 20:24-28",
+       "explicacion": "Jesús no corrige a Tomás por llamarlo Dios: lo acepta y le dice que crea."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 1:16-17).\n¿Qué hace Cristo hoy con todo lo creado?",
-       "referencia": "Colosenses 1:16-17",
-       "explicacion": "Creador y Sustentador: obras que solo Dios hace.",
-       "pergamino": "En Él fueron creadas todas las cosas, en los cielos y en la tierra, visibles e invisibles; todo fue creado por medio de Él y para Él. Él es antes de todas las cosas, y todas las cosas subsisten en Él.",
-       "respuestaCorrecta": "Lo sostiene: todo subsiste en Él",
+       "enunciado": "Lee el pergamino (Hebreos 1:8-10).\n¿Qué dos cosas dice el Padre al Hijo?",
+       "respuestaCorrecta": "Lo llama Dios y dice que fundó la tierra",
        "distractores": [
-        "Lo deja funcionar por sí solo",
-        "Lo entrega al cuidado de los ángeles",
-        "Lo juzga para destruirlo pronto"
-       ]
+        "Lo llama siervo y dice que heredó la tierra",
+        "Lo llama Hijo y dice que fue creado antes de los cielos",
+        "Lo llama ángel y dice que los cielos son obra de Moisés"
+       ],
+       "referencia": "Hebreos 1:8-10",
+       "explicacion": "El Padre mismo llama Dios al Hijo y le atribuye la creación, a diferencia de los ángeles."
       }
      ],
      "dibujo": [
@@ -1352,68 +1322,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 4:2-3).\n¿Qué confiesa el espíritu que es de Dios?",
-       "referencia": "1 Juan 4:2-3",
-       "explicacion": "Negar que Jesús fue humano de verdad es un error grave, no un detalle.",
-       "pergamino": "En esto conocen el Espíritu de Dios: todo espíritu que confiesa que Jesucristo ha venido en carne es de Dios; y todo espíritu que no confiesa a Jesús no es de Dios.",
-       "respuestaCorrecta": "Que Jesucristo ha venido en carne",
+       "enunciado": "Lee el pergamino (1 Juan 4:2-3).\n¿Qué espíritu no es de Dios?",
+       "respuestaCorrecta": "El que niega que Jesucristo vino en carne",
        "distractores": [
-        "Que Jesús fue solo un espíritu de luz",
-        "Que Jesucristo vendrá algún día en carne",
-        "Que Jesús era un ángel con apariencia humana"
-       ]
+        "El que confiesa que Jesucristo vino en carne y volverá",
+        "El que dice que Jesucristo volverá a la tierra",
+        "El que niega que Jesucristo es hijo de David"
+       ],
+       "referencia": "1 Juan 4:2-3",
+       "explicacion": "Negar la humanidad real de Cristo no es una opinión: Juan lo llama el espíritu del anticristo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 2:51-52).\n¿En qué crecía Jesús de niño?",
-       "referencia": "Lucas 2:51-52",
-       "explicacion": "Jesús se desarrolló como cualquier niño: creció de verdad.",
-       "pergamino": "Descendió con ellos a Nazaret y les estaba sujeto. Y Jesús crecía en sabiduría, en estatura y en gracia para con Dios y los hombres.",
-       "respuestaCorrecta": "En sabiduría, en estatura y en gracia",
+       "enunciado": "Lee el pergamino (Lucas 2:51-52).\n¿En qué crecía Jesús?",
+       "respuestaCorrecta": "En sabiduría, edad y gracia ante Dios y los hombres",
        "distractores": [
-        "Solo en estatura: ya lo sabía todo",
-        "En poder, en fama y en riquezas",
-        "En sabiduría y en gracia, pero no en estatura"
-       ]
+        "En sabiduría, en poder y en gracia sobre los hombres",
+        "En estatura, en poder y en gloria ante los ángeles",
+        "En sabiduría, en fuerza y en autoridad ante los sacerdotes"
+       ],
+       "referencia": "Lucas 2:51-52",
+       "explicacion": "Un niño que crece en edad y sabiduría no es un fantasma: Jesús vivió la infancia humana."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Hebreos 4:15).\n¿Cómo fue tentado Jesús y con qué resultado?",
-       "referencia": "Hebreos 4:15",
-       "explicacion": "Su tentación fue real; por eso puede compadecerse de nosotros.",
-       "pergamino": "No tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado.",
-       "respuestaCorrecta": "En todo como nosotros, pero sin pecado",
+       "respuestaCorrecta": "En todo como nosotros, sin pecado",
        "distractores": [
-        "Solo una vez, en el desierto, y sin pecado",
-        "En todo como nosotros, y cayó una sola vez",
-        "En nada: como era Dios no podía ser tentado"
-       ]
+        "Solo en lo espiritual, y venció con ayuda de ángeles",
+        "En todo como nosotros, y venció usando su poder divino",
+        "Como nosotros, pero cayó una vez y se arrepintió"
+       ],
+       "referencia": "Hebreos 4:15",
+       "explicacion": "Él conoce cada debilidad humana desde dentro, y por eso puede compadecerse de ti."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Filipenses 2:6-8: ordena el camino de humillación del Hijo:",
-       "referencia": "Filipenses 2:5-11",
-       "explicacion": "El movimiento es de Dios hacia el hombre: el Hijo eterno tomó nuestra humanidad.",
-       "pergamino": "Siendo en forma de Dios, no consideró el ser igual a Dios como algo a qué aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y se humilló, haciéndose obediente hasta la muerte, y muerte de cruz.",
+       "enunciado": "Ordena el camino de humillación del Hijo (Filipenses 2:6-8):",
        "secuenciaCorrecta": [
-        "Era en forma de Dios",
-        "Se despojó a sí mismo",
-        "Tomó forma de siervo y se hizo hombre",
-        "Obedeció hasta la muerte de cruz"
-       ]
+        "Siendo en forma de Dios, no se aferró a ser igual a Dios",
+        "Se anonadó tomando forma de siervo",
+        "Fue hecho semejante a los hombres",
+        "Se humilló hasta la muerte de cruz"
+       ],
+       "referencia": "Filipenses 2:6-8",
+       "explicacion": "Un descenso paso a paso: de Dios a siervo, de siervo a hombre y de hombre a la cruz."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 2:14-18).\n¿Por qué tuvo que hacerse semejante a sus hermanos?",
-       "referencia": "Hebreos 2:9-18",
-       "explicacion": "Solo como hombre podía morir; y por haber sido tentado puede socorrer a los tentados.",
-       "pergamino": "Como los hijos son de carne y sangre, Él también lo fue, para destruir por su muerte al que tenía el poder de la muerte. Debía ser en todo semejante a sus hermanos, para ser un sumo sacerdote misericordioso; y como sufrió siendo tentado, puede ayudar a los tentados.",
-       "respuestaCorrecta": "Para morir por nosotros y ser sacerdote compasivo",
+       "enunciado": "Lee el pergamino (Hebreos 2:14-15).\n¿Por qué participó Jesús de carne y sangre?",
+       "respuestaCorrecta": "Para vencer por la muerte al que tenía su imperio",
        "distractores": [
-        "Para dejar de ser Dios durante su vida en la tierra",
-        "Para que los ángeles pudieran adorarlo",
-        "Para conocer el pecado desde adentro y juzgarlo"
-       ]
+        "Para enseñar a los hombres con su ejemplo a no tentarse",
+        "Para librar a los ángeles caídos de su condición",
+        "Para conocer el dolor y quedar exento de la muerte"
+       ],
+       "referencia": "Hebreos 2:14-15",
+       "explicacion": "Necesitaba ser humano para poder morir y, muriendo, vencer a quien tenía el poder de la muerte."
       }
      ],
      "dibujo": [
@@ -1447,68 +1412,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "«Jesús fue solo un buen ejemplo.»\nLee Juan 3:14-15. Como la serpiente de bronce, ¿qué debía pasar con el Hijo?",
-       "referencia": "Juan 3:14-15; Números 21:9",
-       "explicacion": "No basta admirarlo: hay que mirarlo con fe, como el israelita mordido miraba la serpiente.",
-       "pergamino": "Como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado, para que todo el que cree en Él tenga vida eterna (Jn 3:14-15). El que era mordido miraba la serpiente de bronce y vivía (Nm 21:9).",
-       "respuestaCorrecta": "Ser levantado, para que quien cree tenga vida",
+       "enunciado": "«Mirar una serpiente de bronce no sanaba a nadie.» Lee el pergamino (Juan 3:14-15).\n¿Qué paralelo hace Jesús?",
+       "respuestaCorrecta": "Como alzaron la serpiente, será alzado el Hijo",
        "distractores": [
-        "Ser escondido, para que nadie lo matara antes de tiempo",
-        "Ser imitado, para que todos vivan mejor",
-        "Ser destruido, como la serpiente del desierto"
-       ]
+        "Como la serpiente mordía, el Hijo castigará a los incrédulos",
+        "Como Moisés la hizo, el Hijo fundará una nueva ley",
+        "Como la serpiente murió en el poste, el Hijo morirá solo"
+       ],
+       "referencia": "Juan 3:14-15",
+       "explicacion": "El remedio no estaba en el metal, sino en mirar con fe lo que Dios había dispuesto. Así con la cruz."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Daniel 9:25: arma el cálculo de la profecía que anunció al Mesías:",
-       "referencia": "Daniel 9:24-27; Ezequiel 4:6",
-       "explicacion": "La profecía anunció cuándo aparecería el Mesías; Jesús dijo: «El tiempo se ha cumplido» (Mc 1:15).",
-       "pergamino": "Desde la orden de restaurar Jerusalén hasta el Mesías Príncipe habrá siete semanas y sesenta y dos semanas (Dn 9:25). Un día por cada año (Ez 4:6). La orden del rey Artajerjes entró en vigor en el 457 a.C. (Esd 7).",
+       "enunciado": "«Daniel no anunció al Mesías.» Ordena lo que dice Daniel 9:25-26:",
        "secuenciaCorrecta": [
-        "Un día profético equivale a un año",
-        "69 semanas son 483 años",
-        "Desde el 457 a.C. se llega al 27 d.C.",
-        "Ese año Jesús es bautizado y ungido"
-       ]
+        "Sale la palabra de restaurar y edificar Jerusalén",
+        "Pasan siete semanas y sesenta y dos semanas",
+        "Llega el Mesías Príncipe",
+        "Se le quita la vida al Mesías, y no por sí"
+       ],
+       "referencia": "Daniel 9:25-26",
+       "explicacion": "Daniel dio un reloj y un acontecimiento: un Mesías con fecha, muerto y no por sus pecados."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 8:1-2).\n¿Dónde ministra hoy nuestro sumo sacerdote?",
+       "enunciado": "«Jesús ya no hace nada por nosotros.» Lee el pergamino (Hebreos 8:1-2).\n¿Dónde ministra hoy?",
+       "respuestaCorrecta": "A la diestra de Dios, en el verdadero santuario",
+       "distractores": [
+        "En la tierra, en el templo de Jerusalén",
+        "A los pies del trono, en el atrio del santuario",
+        "En el cielo, pero como juez y no como ministro"
+       ],
        "referencia": "Hebreos 8:1-2",
-       "explicacion": "Su obra no terminó en la cruz: intercede ahora por nosotros (Heb 7:25).",
-       "pergamino": "Tenemos tal sumo sacerdote, el cual se sentó a la derecha del trono de la Majestad en los cielos, ministro del santuario y del verdadero tabernáculo que levantó el Señor, y no el hombre.",
-       "respuestaCorrecta": "En el santuario celestial, que levantó el Señor",
-       "distractores": [
-        "En el templo de Jerusalén, que fue reconstruido",
-        "En cada iglesia donde se reúnen a adorarlo",
-        "En el santuario celestial, que levantaron hombres"
-       ]
+       "explicacion": "Tenemos un sumo sacerdote sentado a la diestra de Dios, que ministra en el verdadero santuario."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 14:1-3).\n¿Qué hará Jesús después de preparar lugar?",
+       "enunciado": "«Jesús no volverá.» Lee el pergamino (Juan 14:1-3).\n¿Qué promete después de preparar lugar?",
+       "respuestaCorrecta": "Volver y tomarnos consigo",
+       "distractores": [
+        "Enviar ángeles que nos lleven donde él está",
+        "Esperarnos en la casa del Padre cuando muramos",
+        "Volver solo por los que vivan en Jerusalén"
+       ],
        "referencia": "Juan 14:1-3",
-       "explicacion": "El reino de la gracia de hoy culmina en el reino de gloria cuando Él vuelva.",
-       "pergamino": "No se turbe su corazón; crean en Dios, crean también en mí. En la casa de mi Padre hay muchas moradas; voy a preparar lugar para ustedes. Y si me voy, vendré otra vez y los tomaré conmigo, para que donde yo estoy, ustedes también estén.",
-       "respuestaCorrecta": "Vendrá otra vez y nos llevará consigo",
-       "distractores": [
-        "Enviará ángeles a buscarnos uno por uno",
-        "Nos esperará allá hasta que muramos",
-        "Vendrá otra vez, pero para reinar sin nosotros"
-       ]
+       "explicacion": "No dice «los enviaré a buscar», sino «vendré otra vez, y os tomaré a mí mismo»."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Objeción final: «Si Jesús era Dios, no murió de verdad; y si murió, no era Dios.»\n¿Qué responde mejor el pergamino?",
-       "referencia": "Colosenses 2:9; 1 Corintios 15:3-4",
-       "explicacion": "El Hijo eterno no dejó de ser Dios: tomó nuestra humanidad, y en ella murió por nosotros.",
-       "pergamino": "En Él habita corporalmente toda la plenitud de la Deidad (Col 2:9). Cristo murió por nuestros pecados, conforme a las Escrituras; fue sepultado y resucitó al tercer día (1 Co 15:3-4).",
-       "respuestaCorrecta": "Una persona, dos naturalezas: murió como hombre",
+       "enunciado": "«Ningún apóstol llamó Dios a Jesús.» Lee los pergaminos (Tito 2:13 y Romanos 9:5).\n¿Cómo lo llama Pablo?",
+       "respuestaCorrecta": "El gran Dios y Salvador, Dios sobre todas las cosas",
        "distractores": [
-        "Dejó de ser Dios por completo mientras vivió en la tierra",
-        "Solo pareció morir en la cruz; en realidad nunca murió",
-        "Fue un hombre común que llegó a ser Dios al resucitar"
-       ]
+        "El primero de los ángeles y Salvador de los hombres",
+        "El siervo de Dios y mediador entre Dios y los hombres",
+        "El mayor de los profetas y heredero de David"
+       ],
+       "referencia": "Tito 2:13; Romanos 9:5",
+       "explicacion": "Pablo no duda: «el gran Dios y Salvador nuestro Jesucristo»."
       }
      ],
      "dibujo": [
@@ -1555,68 +1515,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 2:1-4).\n¿Qué señales acompañaron la venida del Espíritu?",
+       "enunciado": "Lee el pergamino (Hechos 2:1-4).\n¿Qué dos señales acompañaron la venida del Espíritu?",
+       "respuestaCorrecta": "Viento recio y lenguas como de fuego",
+       "distractores": [
+        "Un terremoto y una luz del cielo en la casa",
+        "Un viento recio y una voz que los llamó por su nombre",
+        "Un estruendo y una nube sobre el aposento alto"
+       ],
        "referencia": "Hechos 2:1-4",
-       "explicacion": "Así se cumplió en Pentecostés la promesa del Padre que Jesús había anunciado.",
-       "pergamino": "Llegado el día de Pentecostés, estaban todos juntos. De repente vino del cielo un estruendo como de viento recio que llenó la casa, y aparecieron lenguas como de fuego sobre cada uno. Todos fueron llenos del Espíritu Santo y hablaron en otras lenguas.",
-       "respuestaCorrecta": "Un estruendo como de viento y lenguas como de fuego",
-       "distractores": [
-        "Una paloma blanca y una voz que habló desde el cielo",
-        "Un terremoto y una columna de nube sobre la casa",
-        "Un viento suave y una luz que llenó toda la ciudad"
-       ]
+       "explicacion": "Dios marcó el inicio de la iglesia con señales visibles: el Espíritu vino sobre cada uno, no solo sobre los líderes."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 2:13-17).\nAlgunos decían «están borrachos». ¿Qué respondió Pedro?",
-       "referencia": "Hechos 2:13-17",
-       "explicacion": "La hora tercera eran las 9 de la mañana: no era vino, era la promesa de Joel 2:28.",
-       "pergamino": "Otros se burlaban: Están llenos de vino. Pedro se puso en pie y dijo: Estos no están ebrios, pues es apenas la hora tercera del día. Esto es lo dicho por el profeta Joel: Derramaré de mi Espíritu sobre toda carne.",
-       "respuestaCorrecta": "Que era temprano y se cumplía lo dicho por Joel",
+       "enunciado": "Lee el pergamino (Joel 2:28-29).\n¿Sobre quiénes derramaría Dios su Espíritu?",
+       "respuestaCorrecta": "Sobre toda carne, incluso siervos y siervas",
        "distractores": [
-        "Que era temprano y se cumplía lo dicho por Isaías",
-        "Que el vino nuevo no embriaga a los que creen",
-        "Que callaran hasta que bajara fuego del cielo"
-       ]
+        "Sobre los sacerdotes y los profetas de Israel",
+        "Sobre los doce apóstoles y sus sucesores directos",
+        "Sobre los varones de Judá y nadie más"
+       ],
+       "referencia": "Joel 2:28-29",
+       "explicacion": "La promesa no es solo para unos pocos escogidos: abarca a hijos, hijas, ancianos, jóvenes y siervos."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 14:16-18).\n¿Por cuánto tiempo estaría el Consolador con los discípulos?",
-       "referencia": "Juan 14:16-18",
-       "explicacion": "La promesa no terminó con los apóstoles: el Espíritu sigue con la iglesia hoy.",
-       "pergamino": "Yo rogaré al Padre, y les dará otro Consolador, para que esté con ustedes para siempre: el Espíritu de verdad. Ustedes lo conocen, porque mora con ustedes y estará en ustedes. No los dejaré huérfanos; vendré a ustedes.",
-       "respuestaCorrecta": "Para siempre: no los dejaría huérfanos",
+       "enunciado": "Lee el pergamino (Hechos 1:8).\n¿Qué recibirían los discípulos y hasta dónde serían testigos?",
+       "respuestaCorrecta": "Poder; hasta lo último de la tierra",
        "distractores": [
-        "Hasta que se escribiera el Nuevo Testamento",
-        "Solo mientras vivieran los doce apóstoles",
-        "Hasta que Jesús subiera de nuevo al cielo"
-       ]
+        "Poder; hasta los confines de Judea",
+        "Sabiduría; hasta Samaria y Galilea",
+        "Autoridad; hasta las provincias de Asia"
+       ],
+       "referencia": "Hechos 1:8",
+       "explicacion": "El Espíritu no vino para el aposento alto, sino para llegar al mundo entero."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena cómo se cumplió la promesa del Espíritu:",
-       "referencia": "Jl 2:28; Mt 3:11; Lc 24:49; Hch 2:4",
-       "explicacion": "Pentecostés llegó 50 días después de la cruz; la promesa venía de siglos atrás.",
-       "pergamino": "Joel anunció que Dios derramaría su Espíritu sobre toda carne. Juan el Bautista dijo que Jesús bautizaría con el Espíritu. Jesús mandó a los suyos esperar en Jerusalén el poder de lo alto. En Pentecostés, todos fueron llenos del Espíritu.",
+       "enunciado": "Ordena lo que Jesús dijo en la fiesta (Juan 7:37-39):",
        "secuenciaCorrecta": [
-        "Joel: lo derramaré (Jl 2:28)",
-        "Juan: bautizará con Espíritu (Mt 3:11)",
-        "Jesús: esperen en Jerusalén (Lc 24:49)",
-        "Desciende en Pentecostés (Hch 2:4)"
-       ]
+        "El último día de la fiesta, Jesús se pone en pie",
+        "Clama: Si alguno tiene sed, venga a mí y beba",
+        "El que cree, ríos de agua viva correrán de él",
+        "Esto dijo del Espíritu que recibirían los que creyesen"
+       ],
+       "referencia": "Juan 7:37-39",
+       "explicacion": "El Espíritu es el agua viva ofrecida a cualquiera que tenga sed, no a un grupo cerrado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 1:8).\n¿Para qué recibirían poder los discípulos?",
-       "referencia": "Hechos 1:8",
-       "explicacion": "El Espíritu da poder para testificar: es parte de la misión de toda la iglesia.",
-       "pergamino": "Le preguntaron: Señor, ¿restaurarás el reino a Israel en este tiempo? Él respondió: Recibirán poder cuando venga sobre ustedes el Espíritu Santo, y me serán testigos en Jerusalén, en Judea, en Samaria y hasta lo último de la tierra.",
-       "respuestaCorrecta": "Para ser testigos de Jesús hasta lo último de la tierra",
+       "enunciado": "Lee el pergamino (Lucas 24:49).\n¿Qué debían hacer hasta recibir la promesa del Padre?",
+       "respuestaCorrecta": "Esperar en Jerusalén hasta recibir potencia",
        "distractores": [
-        "Para restaurar el reino a Israel en esos mismos días",
-        "Para hacer milagros solo dentro de la ciudad de Jerusalén",
-        "Para ser testigos de Jesús, pero solo entre los judíos"
-       ]
+        "Salir a predicar en Galilea hasta recibir potencia",
+        "Esperar en Betania hasta que Jesús los enviara",
+        "Ayunar cuarenta días en el desierto de Judea"
+       ],
+       "referencia": "Lucas 24:49",
+       "explicacion": "La promesa tiene un lugar y una espera: Jerusalén y la oración."
       }
      ],
      "dibujo": [
@@ -1650,68 +1605,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 13:2).\n¿Qué dijo el Espíritu a la iglesia de Antioquía?",
-       "referencia": "Hechos 13:2",
-       "explicacion": "Habla, elige y envía: el Espíritu actúa como Persona, no como una energía.",
-       "pergamino": "En la iglesia de Antioquía había profetas y maestros. Mientras ministraban al Señor y ayunaban, dijo el Espíritu Santo: Apártenme a Bernabé y a Saulo para la obra a la que los he llamado.",
-       "respuestaCorrecta": "Apártenme a Bernabé y a Saulo para la obra",
+       "enunciado": "Lee el pergamino (Hechos 13:2-4).\n¿Qué dijo el Espíritu y qué hizo la iglesia?",
+       "respuestaCorrecta": "Apartó a Bernabé y Saulo; los despidieron orando",
        "distractores": [
-        "Apártenme a Pablo y a Silas para la obra",
-        "Envíen a Pedro y a Juan a predicar a Samaria",
-        "Esperen en oración hasta que yo los llame"
-       ]
+        "Apartó a Bernabé y Silas; los envió en seguida a Chipre",
+        "Pidió una ofrenda para Bernabé; la iglesia ayunó tres días",
+        "Apartó a Saulo solo; los ancianos lo enviaron a Seleucia"
+       ],
+       "referencia": "Hechos 13:2-4",
+       "explicacion": "«Dijo el Espíritu Santo»: habla, escoge y envía. No hace eso una energía impersonal."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Efesios 4:30-31).\n¿Qué podemos hacerle al Espíritu, según Pablo?",
-       "referencia": "Efesios 4:30",
-       "explicacion": "Una fuerza no se entristece; una Persona que nos ama, sí.",
-       "pergamino": "Y no entristezcan al Espíritu Santo de Dios, con el cual fueron sellados para el día de la redención. Quiten de ustedes toda amargura, enojo, ira, gritería y maledicencia.",
-       "respuestaCorrecta": "Entristecerlo, aunque nos selló para la redención",
+       "enunciado": "Lee el pergamino (Efesios 4:30).\n¿Qué se puede hacerle al Espíritu y con qué estamos sellados?",
+       "respuestaCorrecta": "Contristarlo; sellados para el día de la redención",
        "distractores": [
-        "Agotarlo, si le pedimos ayuda demasiadas veces",
-        "Encenderlo y apagarlo con nuestra propia fuerza",
-        "Perderlo para siempre por un solo error que cometamos"
-       ]
+        "Apagarlo; estamos ungidos para el día del juicio",
+        "Contristarlo; estamos sellados para el día del juicio",
+        "Resistirlo; estamos sellados desde nuestro bautismo"
+       ],
+       "referencia": "Efesios 4:30",
+       "explicacion": "Solo una persona puede entristecerse. Pablo advierte contra herir al Espíritu."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Romanos 8:26-27).\n¿Qué hace el Espíritu cuando no sabemos qué pedir?",
-       "referencia": "Romanos 8:26-27",
-       "explicacion": "Interceder requiere mente y voluntad (v. 27): es obra de una Persona.",
-       "pergamino": "El Espíritu nos ayuda en nuestra debilidad; pues no sabemos qué pedir como conviene, pero el Espíritu mismo intercede por nosotros con gemidos indecibles. Y el que examina los corazones sabe cuál es la intención del Espíritu.",
-       "respuestaCorrecta": "Intercede por nosotros con gemidos indecibles",
+       "respuestaCorrecta": "Intercede con gemidos indecibles",
        "distractores": [
-        "Nos dicta las palabras exactas que hay que repetir",
-        "Espera en silencio hasta que aprendamos a orar",
-        "Lleva nuestras palabras al Padre sin añadir nada"
-       ]
+        "Nos da las palabras exactas para pedirlo nosotros",
+        "Pide por nosotros sin gemidos, conforme a su propio plan",
+        "Espera en silencio hasta que aprendamos a orar"
+       ],
+       "referencia": "Romanos 8:26-27",
+       "explicacion": "El Espíritu piensa, intercede y tiene «intento»: rasgos de una Persona divina."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena cómo guió el Espíritu el viaje de Pablo:",
-       "referencia": "Hechos 16:6-10",
-       "explicacion": "El Espíritu dirige la misión: cierra unas puertas y abre otras.",
-       "pergamino": "El Espíritu Santo les prohibió hablar la palabra en Asia. Intentaron ir a Bitinia, pero el Espíritu no se lo permitió. De noche Pablo vio a un macedonio que le rogaba: Pasa y ayúdanos. Enseguida procuraron partir a Macedonia.",
+       "enunciado": "Ordena cómo guió el Espíritu el viaje de Pablo (Hechos 16:6-10):",
        "secuenciaCorrecta": [
-        "Les impide hablar en Asia",
-        "No los deja entrar en Bitinia",
-        "Pablo ve en visión a un macedonio",
-        "Parten enseguida a Macedonia"
-       ]
+        "El Espíritu les prohíbe hablar en Asia",
+        "Intentan ir a Bitinia y el Espíritu no los deja",
+        "Pablo ve de noche a un macedonio que pide ayuda",
+        "Concluyen que Dios los llama a Macedonia"
+       ],
+       "referencia": "Hechos 16:6-10",
+       "explicacion": "El Espíritu cierra puertas y abre otras: guía con voluntad propia."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:7, 11).\n¿Según qué reparte el Espíritu los dones?",
-       "referencia": "1 Corintios 12:7, 11",
-       "explicacion": "Tiene voluntad propia: decide como Persona, para el bien de todos.",
-       "pergamino": "A cada uno se le da una manifestación del Espíritu para el bien común. Pero todas estas cosas las hace uno y el mismo Espíritu, repartiendo a cada uno en particular como Él quiere.",
-       "respuestaCorrecta": "Según Él quiere, a cada uno en particular",
+       "enunciado": "Lee el pergamino (Hechos 15:28).\n¿Qué frase usan los apóstoles al tomar su decisión?",
+       "respuestaCorrecta": "«Ha parecido bien al Espíritu Santo, y a nosotros»",
        "distractores": [
-        "Según los méritos y el estudio de cada uno",
-        "Según lo que cada creyente le pida en oración",
-        "Por igual: todos reciben exactamente el mismo don"
-       ]
+        "«Ha parecido bien a los apóstoles, guiados por el Espíritu»",
+        "«Ha parecido bien a nosotros, y lo confirmará el Espíritu»",
+        "«Ha parecido bien a Dios, y a los ancianos de Jerusalén»"
+       ],
+       "referencia": "Hechos 15:28",
+       "explicacion": "Ponen al Espíritu Santo como coautor de la decisión: es alguien con voluntad."
       }
      ],
      "dibujo": [
@@ -1745,68 +1695,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 5:3-4).\nAnanías mintió al Espíritu Santo. ¿A quién mintió, según Pedro?",
+       "enunciado": "Lee el pergamino (Hechos 5:3-4).\n¿Quién llenó el corazón de Ananías y a quién dice Pedro que mintió?",
+       "respuestaCorrecta": "Satanás; mintió al Espíritu Santo, es decir, a Dios",
+       "distractores": [
+        "Satanás lo llenó; mintió solo a los hombres, no a Dios",
+        "Su ambición lo llenó; mintió al Espíritu Santo, no a Dios",
+        "Satanás lo llenó; mintió a Pedro, no al Espíritu Santo"
+       ],
        "referencia": "Hechos 5:3-4",
-       "explicacion": "Pedro usa «Espíritu Santo» y «Dios» como la misma Persona divina.",
-       "pergamino": "Pedro dijo: Ananías, ¿por qué llenó Satanás tu corazón para que mintieras al Espíritu Santo y te quedaras con parte del precio del terreno? No has mentido a los hombres, sino a Dios.",
-       "respuestaCorrecta": "No a los hombres, sino a Dios",
-       "distractores": [
-        "A los apóstoles y a toda la iglesia",
-        "Solo a Pedro, que era el líder",
-        "A un ángel enviado por Dios"
-       ]
+       "explicacion": "Mentir al Espíritu Santo es mentir a Dios: Pedro los iguala."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 1:2; Salmo 104:30).\n¿Qué obra de Dios atribuyen al Espíritu?",
-       "referencia": "Génesis 1:2; Salmo 104:30",
-       "explicacion": "Crear y dar vida es obra exclusiva de Dios, y el Espíritu la realiza (Job 33:4).",
-       "pergamino": "La tierra estaba desordenada y vacía, y el Espíritu de Dios se movía sobre la faz de las aguas (Gn 1:2). Envías tu Espíritu, son creados, y renuevas la faz de la tierra (Sal 104:30).",
-       "respuestaCorrecta": "Dar vida y renovar la creación",
+       "enunciado": "Lee los pergaminos (Génesis 1:2 y Job 33:4).\n¿Qué obras atribuyen al Espíritu de Dios?",
+       "respuestaCorrecta": "Se movía sobre las aguas y dio vida al hombre",
        "distractores": [
-        "Guardar el registro de lo creado",
-        "Anunciar la creación a los ángeles",
-        "Ordenar el cielo, pero no la tierra"
-       ]
+        "Solo se movía sobre las aguas; Dios dio vida con su voz",
+        "Dio vida al hombre, pero no tuvo parte en la creación",
+        "Separó la luz de las tinieblas y formó los mares"
+       ],
+       "referencia": "Génesis 1:2; Job 33:4",
+       "explicacion": "El Espíritu estuvo en la creación desde el principio, no llegó después."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 8:11).\n¿Qué hará en nosotros el Espíritu que levantó a Jesús?",
+       "enunciado": "Lee el pergamino (Romanos 8:11).\n¿Qué hará el Espíritu que levantó a Jesús?",
+       "respuestaCorrecta": "Vivificará nuestros cuerpos mortales",
+       "distractores": [
+        "Nos dará un cuerpo nuevo sin pasar por la muerte",
+        "Quitará de inmediato todo pecado de nuestros cuerpos",
+        "Resucitará solo a quienes no hayan muerto en pecado"
+       ],
        "referencia": "Romanos 8:11",
-       "explicacion": "Resucitar es obra de Dios: el Espíritu la hizo en Jesús y la hará en nosotros.",
-       "pergamino": "Y si el Espíritu de aquel que levantó de los muertos a Jesús mora en ustedes, el que levantó de los muertos a Cristo Jesús también dará vida a sus cuerpos mortales por su Espíritu que mora en ustedes.",
-       "respuestaCorrecta": "Dará vida también a nuestros cuerpos mortales",
-       "distractores": [
-        "Hará que nuestra alma siga viva sin el cuerpo, en el cielo",
-        "Nos dará fuerzas solo para esta vida",
-        "Nos librará hoy de toda enfermedad"
-       ]
+       "explicacion": "El Espíritu es la garantía de nuestra resurrección: el mismo poder que levantó a Cristo."
       },
       {
        "tipo": "ordenar",
        "enunciado": "Ordena la vida de Jesús guiada por el Espíritu:",
-       "referencia": "Lc 1:35; 4:1, 18; Heb 9:14",
-       "explicacion": "Toda la vida de Jesús dependió del Espíritu (Hch 10:38).",
-       "pergamino": "El Espíritu vino sobre María y el niño fue llamado Hijo de Dios. En el bautismo, Jesús fue ungido para anunciar buenas nuevas. Lleno del Espíritu, fue llevado al desierto. Por el Espíritu eterno se ofreció a sí mismo sin mancha a Dios.",
        "secuenciaCorrecta": [
-        "Concebido por el Espíritu (Lc 1:35)",
-        "Ungido para anunciar (Lc 4:18)",
-        "Llevado al desierto (Lc 4:1)",
-        "Se ofreció en la cruz (Heb 9:14)"
-       ]
+        "Concebido por el Espíritu Santo (Lc 1:35)",
+        "Llevado por el Espíritu al desierto (Lc 4:1)",
+        "Ungido para dar buenas nuevas (Lc 4:18)",
+        "Se ofrece por el Espíritu eterno (Heb 9:14)"
+       ],
+       "referencia": "Lucas 1:35; 4:1, 18; Hebreos 9:14",
+       "explicacion": "Del pesebre a la cruz, el Espíritu acompañó a Jesús: no un dios menor, sino compañero del Hijo."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (1 Corintios 12:4-6).\n¿Cómo presenta Pablo al Espíritu junto al Señor y a Dios?",
-       "referencia": "1 Corintios 12:4-6",
-       "explicacion": "Espíritu, Señor y Dios aparecen juntos y en el mismo rango: el Espíritu es Dios.",
-       "pergamino": "Hay diversidad de dones, pero el Espíritu es el mismo. Hay diversidad de ministerios, pero el Señor es el mismo. Y hay diversidad de actividades, pero es el mismo Dios, que hace todas las cosas en todos.",
-       "respuestaCorrecta": "Al mismo nivel, obrando juntos en la iglesia",
+       "respuestaCorrecta": "Un mismo Espíritu, un mismo Señor, un mismo Dios",
        "distractores": [
-        "Como un don que el Señor y Dios reparten",
-        "Como un ángel al servicio del Señor Jesús",
-        "Como otro nombre del Padre en el Antiguo Testamento"
-       ]
+        "El Espíritu sirve al Señor y este sirve a Dios",
+        "Un Dios mayor, un Señor menor y un Espíritu inferior",
+        "Tres dones distintos de tres fuentes distintas"
+       ],
+       "referencia": "1 Corintios 12:4-6",
+       "explicacion": "Pablo une a las tres Personas sin jerarquía: dones, ministerios y operaciones vienen del mismo Dios."
       }
      ],
      "dibujo": [
@@ -1840,68 +1785,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 16:8-11).\n¿De qué tres cosas convence el Espíritu al mundo?",
-       "referencia": "Juan 16:8-11",
-       "explicacion": "Nos muestra el pecado, la justicia de Cristo y la derrota del enemigo.",
-       "pergamino": "Cuando Él venga, convencerá al mundo de pecado, de justicia y de juicio: de pecado, porque no creen en mí; de justicia, porque voy al Padre; y de juicio, porque el príncipe de este mundo ya ha sido juzgado.",
-       "respuestaCorrecta": "De pecado, de justicia y de juicio",
+       "enunciado": "«Si algo te hace sentir, viene del Espíritu.» Lee el pergamino (Juan 16:8-11).\n¿De qué convence el Espíritu al mundo?",
+       "respuestaCorrecta": "De pecado, justicia y juicio",
        "distractores": [
-        "De pecado, de culpa y de condenación",
-        "De justicia, de verdad y de vida eterna",
-        "De amor, de gozo y de paz verdadera"
-       ]
+        "De gracia, de poder y de gloria",
+        "De pecado, de fe y de victoria",
+        "De justicia, de paz y de gozo"
+       ],
+       "referencia": "Juan 16:8-11",
+       "explicacion": "El Espíritu verdadero redarguye; no solo emociona. Empieza por el pecado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Objeción: «El Espíritu me reveló algo que contradice la Biblia.»\n¿Qué responde mejor el pergamino?",
-       "referencia": "Juan 16:13-14",
-       "explicacion": "El Espíritu inspiró la Escritura; lo que hoy enseña nunca la contradice.",
-       "pergamino": "Cuando venga el Espíritu de verdad, Él los guiará a toda la verdad; porque no hablará por su propia cuenta, sino que hablará lo que oiga. Él me glorificará, porque tomará de lo mío y se lo hará saber.",
-       "respuestaCorrecta": "No habla por su cuenta; glorifica a Cristo",
+       "enunciado": "«El Espíritu viene para exaltarse a sí mismo.» Lee el pergamino (Juan 16:13-14).\n¿Qué dice Jesús?",
+       "respuestaCorrecta": "No habla de sí mismo; glorifica a Cristo",
        "distractores": [
-        "Lo nuevo del Espíritu siempre reemplaza lo antiguo",
-        "Si lo sentiste con mucha fuerza en el corazón, es de Dios",
-        "El Espíritu enseña algo distinto a cada persona"
-       ]
+        "Habla de sí mismo para que lo conozcan los hombres",
+        "Glorifica al Padre, sin mencionar al Hijo",
+        "Guía a cada uno según su propia revelación"
+       ],
+       "referencia": "Juan 16:13-14",
+       "explicacion": "Donde se exalta a una persona o experiencia en lugar de a Cristo, no es el Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios acepta cualquier adoración sincera.» Lee el pergamino (Levítico 10:1-2).\n¿Qué pasó con Nadab y Abiú?",
+       "respuestaCorrecta": "Ofrecieron fuego extraño que Dios no mandó, y murieron",
+       "distractores": [
+        "Ofrecieron incienso sin purificarse y fueron expulsados",
+        "Ofrecieron un animal defectuoso, y se les prohibió servir",
+        "Ofrecieron fuego en tiempo equivocado, pero fueron perdonados"
+       ],
+       "referencia": "Levítico 10:1-2",
+       "explicacion": "La sinceridad no basta: Dios define cómo quiere ser adorado."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó con los creyentes de Éfeso:",
-       "referencia": "Hechos 19:1-6",
-       "explicacion": "Creer no basta: Dios quiere que seamos llenos del Espíritu (Ef 5:18).",
-       "pergamino": "Pablo halló en Éfeso a unos discípulos y les preguntó: ¿Recibieron el Espíritu Santo cuando creyeron? Respondieron: Ni siquiera hemos oído que haya Espíritu. Fueron bautizados en el nombre de Jesús; Pablo les impuso las manos y vino sobre ellos el Espíritu.",
+       "enunciado": "«El Espíritu es solo para los de siempre.» Ordena lo que pasó en Éfeso (Hechos 19:1-6):",
        "secuenciaCorrecta": [
-        "Pablo: ¿recibieron el Espíritu?",
-        "No habían oído del Espíritu",
-        "Son bautizados en nombre de Jesús",
-        "Pablo impone las manos y lo reciben"
-       ]
+        "Pablo halla en Éfeso a ciertos discípulos",
+        "Les pregunta si recibieron el Espíritu Santo",
+        "Responden que ni han oído que hay Espíritu Santo",
+        "Se bautizan, Pablo les impone las manos y el Espíritu viene"
+       ],
+       "referencia": "Hechos 19:1-6",
+       "explicacion": "Creer no es suficiente sin entender: el Espíritu se recibe en el evangelio completo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Corintios 3:18).\n¿Qué nos pasa al contemplar la gloria del Señor?",
-       "referencia": "2 Corintios 3:18",
-       "explicacion": "Transformarnos a la imagen de Dios es una obra continua del Espíritu (Tit 3:5).",
-       "pergamino": "Todos nosotros, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor.",
-       "respuestaCorrecta": "Somos transformados a su imagen, poco a poco",
+       "enunciado": "«Nadie puede conocer lo profundo de Dios.» Lee el pergamino (1 Corintios 2:10-12).\n¿Quién lo escudriña y nos lo revela?",
+       "respuestaCorrecta": "El Espíritu, que escudriña lo profundo de Dios",
        "distractores": [
-        "Somos cambiados de golpe, en un solo instante de fe",
-        "Llegamos a ser dioses por nuestro esfuerzo",
-        "Solo cambia nuestra forma de pensar en Él"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Objeción final: «Habría sido mejor que Jesús se quedara en la tierra.»\n¿Qué dijo Jesús?",
-       "referencia": "Juan 16:7",
-       "explicacion": "Como hombre estaba en un lugar; por el Espíritu, Cristo está con todos (Mt 28:20).",
-       "pergamino": "Pero yo les digo la verdad: les conviene que yo me vaya; porque si no me voy, el Consolador no vendrá a ustedes; pero si me voy, se lo enviaré.",
-       "respuestaCorrecta": "Les conviene que me vaya: así vendrá el Consolador",
-       "distractores": [
-        "Me voy porque mi obra en la tierra ya fracasó",
-        "Me voy, y ustedes se quedarán solos un tiempo",
-        "Me voy, pero el Consolador vendrá recién al final de los tiempos"
-       ]
+        "Los profetas, que lo escudriñan por su estudio",
+        "Los ángeles, que lo ven en la presencia de Dios",
+        "El espíritu del hombre, que lo busca con esfuerzo"
+       ],
+       "referencia": "1 Corintios 2:10-12",
+       "explicacion": "Solo el Espíritu de Dios conoce lo de Dios: por eso es Dios, y por eso podemos conocerlo."
       }
      ],
      "dibujo": [

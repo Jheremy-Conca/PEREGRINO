@@ -49,3 +49,34 @@ Textos de la declaración oficial incluidos: 1 Ti 6:15-16 · Ec 9:5-6 · Jn 11:1
 ## 4. Cambios en el prototipo
 - La creencia 26 aparece en el menú, y la 27 queda como «Próximamente».
 - Se agregaron los dibujos de los 4 jefes y Lázaro como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL ALMA INMORTAL
+1. (opcion) Génesis 3:19 — ¿A qué volvería el hombre, según la sentencia de Dios?
+2. (opcion) Génesis 3:22-24 — ¿Por qué sacó Jehová al hombre del huerto?
+3. (ordenar) 1 Corintios 15:51-54 — Ordena cuándo se recibe la inmortalidad (1 Corintios 15:51-54):
+4. (opcion) 1 Timoteo 6:15-16 — ¿Quién «sólo tiene inmortalidad»?
+5. (opcion) 2 Timoteo 1:10 — ¿Qué sacó a luz Jesucristo por el evangelio?
+
+### NIVEL 2 · INTERMEDIO · LA DESESPERANZA
+1. (opcion) Eclesiastés 9:5-6 — ¿Qué saben los muertos?
+2. (opcion) Salmo 115:17; Salmo 6:5 — ¿Qué dicen los salmos de los muertos?
+3. (ordenar) Juan 11:11-14 — Ordena la conversación sobre Lázaro (Juan 11:11-14):
+4. (opcion) Mateo 9:23-25 — ¿Qué dijo Jesús de la muchacha, entre las flautas y el bullicio?
+5. (opcion) 1 Tesalonicenses 4:13-14 — ¿Por qué no debemos entristecernos como los que no tienen esperanza?
+
+### NIVEL 3 · PROFUNDO · LA PITONISA DE ENDOR
+1. (opcion) 1 Samuel 28:5-6 — ¿Cómo respondió Jehová cuando Saúl lo consultó?
+2. (opcion) 1 Samuel 28:8-11 — ¿Qué había hecho Saúl antes con los pythones y adivinos?
+3. (opcion) 1 Samuel 28:16-19 — ¿Qué dijo Samuel que pasaría «mañana» a Saúl y sus hijos?
+4. (ordenar) 1 Samuel 31:4 — Ordena el fin de Saúl (1 Samuel 31:4):
+5. (opcion) Levítico 19:31 — ¿Qué manda Jehová respecto a encantadores y adivinos?
+
+### NIVEL 4 · MAESTRO · EL ÚLTIMO ENEMIGO
+1. (opcion) Hechos 2:29, 34 — ¿Qué dice Pedro de David?
+2. (opcion) Apocalipsis 16:13-14 — ¿Qué son, según Juan?
+3. (opcion) Juan 5:28-29 — ¿A qué resurrección saldrán los que hicieron mal?
+4. (ordenar) Filipenses 3:20-21 — Ordena la esperanza del creyente (Filipenses 3:20-21):
+5. (opcion) Ezequiel 18:4 — ¿Qué le pasa al alma que pecare?
+

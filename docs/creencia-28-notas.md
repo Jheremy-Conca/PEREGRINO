@@ -47,3 +47,34 @@ Textos de la declaración oficial incluidos: 2 P 3:13 · Is 35 (35:5-6) · Is 65
 ## 4. Cambios en el prototipo
 - La creencia 28 aparece en el menú. Como ya están las 28, se quitó la entrada «Próximamente» (`main.js` solo la agrega si faltan creencias).
 - Se agregaron los dibujos de los 4 jefes e Isaías como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL CIELO DE NUBES
+1. (opcion) Mateo 5:5; Salmo 37:29 — ¿Dónde heredarán los mansos y los justos?
+2. (opcion) 2 Pedro 3:5-7 — ¿Para qué están guardados los cielos y la tierra actuales?
+3. (ordenar) 2 Pedro 3:10-13 — Ordena lo que Pedro dice del día del Señor (2 Pedro 3:10-13):
+4. (opcion) Apocalipsis 21:1 — ¿Qué ya no existe en el cielo nuevo y la tierra nueva?
+5. (opcion) Mateo 6:10 — ¿Dónde pide Jesús que se haga la voluntad de Dios?
+
+### NIVEL 2 · INTERMEDIO · LOS DE AFUERA
+1. (opcion) Hebreos 11:9-10 — ¿Qué esperaba Abraham mientras vivía en cabañas?
+2. (opcion) Apocalipsis 21:10-12 — ¿Qué nombres hay escritos en las doce puertas?
+3. (ordenar) Apocalipsis 22:1-2 — Ordena lo que Juan vio en la ciudad (Apocalipsis 22:1-2):
+4. (opcion) Apocalipsis 21:22-24 — ¿Por qué la ciudad no tiene templo, ni necesidad de sol ni de luna?
+5. (opcion) Apocalipsis 22:14-15 — ¿Quiénes entran por las puertas, según el versículo 14?
+
+### NIVEL 3 · PROFUNDO · EL ABURRIMIENTO
+1. (opcion) Isaías 65:21-23 — ¿Qué harán los escogidos en la nueva tierra?
+2. (opcion) Isaías 65:24-25 — ¿Qué sucederá entre el lobo y el cordero en el santo monte?
+3. (opcion) Mateo 22:29-30 — ¿Cómo serán los resucitados, respecto al matrimonio?
+4. (ordenar) Apocalipsis 22:3-5 — Ordena lo que Juan dice de los siervos de Dios (Apocalipsis 22:3-5):
+5. (opcion) Isaías 66:22-23 — ¿Qué harán «de mes en mes y de sábado en sábado»?
+
+### NIVEL 4 · MAESTRO · EL PECADO
+1. (opcion) Nahúm 1:9 — ¿Cuántas veces se levantará la tribulación?
+2. (opcion) Isaías 25:8 — ¿Qué hará el Señor con la muerte?
+3. (opcion) Isaías 35:5-6; Isaías 33:24 — ¿Qué pasará con los ciegos y cojos?
+4. (ordenar) Apocalipsis 21:3-5 — Ordena la voz que oyó Juan (Apocalipsis 21:3-5):
+5. (opcion) Apocalipsis 5:13 — ¿Quiénes alaban al del trono y al Cordero?
+

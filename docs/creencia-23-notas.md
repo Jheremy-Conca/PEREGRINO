@@ -48,3 +48,34 @@ Textos de la declaración oficial incluidos: Mt 19:3-9 (19:4-8) · Jn 2:1-11 · 
 ## 4. Cambios en el prototipo
 - La creencia 23 aparece en el menú, y la 24 queda como «Próximamente».
 - Se agregaron los dibujos de los 4 jefes y Ana como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL REPUDIO
+1. (opcion) Mateo 19:4-6 — Para hablar del matrimonio, ¿a qué remite Jesús?
+2. (ordenar) Juan 2:1-5 — Ordena el comienzo de la boda de Caná (Juan 2:1-5):
+3. (opcion) Juan 2:7-11 — ¿Qué le dijo el maestresala al esposo?
+4. (opcion) Malaquías 2:14-16 — ¿Qué dice Jehová que aborrece?
+5. (opcion) Hebreos 13:4 — ¿Qué dice el autor del matrimonio y del lecho?
+
+### NIVEL 2 · INTERMEDIO · DALILA
+1. (opcion) Amós 3:3; 2 Corintios 6:14-15 — ¿Qué dicen juntos sobre unirse en matrimonio?
+2. (opcion) Jueces 16:4-6 — ¿Qué pidieron los príncipes filisteos a Dalila?
+3. (opcion) Jueces 16:15-17 — ¿Qué le reprochó Dalila para arrancarle el secreto?
+4. (ordenar) Jueces 16:19-21 — Ordena la caída de Samsón (Jueces 16:19-21):
+5. (opcion) 1 Reyes 11:3-4 — ¿Qué hicieron las mujeres de Salomón cuando él era viejo?
+
+### NIVEL 3 · PROFUNDO · LA MUJER EXTRAÑA
+1. (opcion) Proverbios 7:6-9 — ¿Cómo y cuándo pasaba el mancebo falto de entendimiento?
+2. (ordenar) Proverbios 7:21-23 — Ordena la caída del joven (Proverbios 7:21-23):
+3. (opcion) Mateo 5:27-28 — ¿Cuándo comete adulterio quien mira a una mujer?
+4. (opcion) 1 Corintios 6:18 — ¿Contra qué peca el que fornica?
+5. (opcion) Proverbios 5:18-19 — Para resistir a la extraña, ¿qué manda este proverbio?
+
+### NIVEL 4 · MAESTRO · LOS HIJOS DE ELÍ
+1. (opcion) Mateo 19:7-9 — ¿Por qué lo permitió?
+2. (opcion) 1 Samuel 3:11-14 — ¿Por qué juzgó Jehová a la casa de Elí?
+3. (ordenar) 1 Samuel 4:10-11 — Ordena el fin de Ofni y Finees (1 Samuel 4:10-11):
+4. (opcion) Deuteronomio 6:6-7 — ¿Dónde se repetían?
+5. (opcion) Efesios 6:1-4 — ¿Qué manda Pablo a los padres?
+

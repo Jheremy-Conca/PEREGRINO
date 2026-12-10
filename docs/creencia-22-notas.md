@@ -60,3 +60,34 @@ El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrina
 - Reto 3.4 (Gn 39): el pergamino recupera el texto bíblico completo.
 - Reto 4.2: 1 Ti 2:9-10; la explicación enseña no usar joyas de adorno ni cosméticos llamativos (2 R 9:30). Sale Mt 5:13-14.
 - Las secciones 3 anteriores que hablaban de «solo principios» o «suave para niños» quedan sin efecto.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL PEREZOSO
+1. (opcion) Proverbios 6:6-8 — ¿Qué hace la hormiga sin capitán, gobernador ni señor?
+2. (opcion) Marcos 6:31 — ¿Por qué Jesús llevó aparte a los discípulos?
+3. (ordenar) Proverbios 6:9-11 — Ordena el avance de la pereza (Proverbios 6:9-11):
+4. (opcion) 1 Corintios 9:24-27 — ¿Qué hace de todo el que lucha, según Pablo?
+5. (opcion) 3 Juan 2 — ¿Qué deseaba Juan para el amado Gayo?
+
+### NIVEL 2 · INTERMEDIO · BELSASAR
+1. (opcion) Génesis 1:29 — ¿Qué dio Dios al hombre para comer al principio?
+2. (opcion) Levítico 11:9-12 — ¿Qué seres de las aguas podía comer Israel?
+3. (ordenar) Daniel 1:12-16 — Ordena la prueba de Daniel (Daniel 1:12-16):
+4. (opcion) Daniel 5:1-4 — ¿Qué mandó traer Belsasar «con el gusto del vino»?
+5. (opcion) Proverbios 20:1; Proverbios 23:29-32 — ¿Cómo acaba el vino que «entra suavemente»?
+
+### NIVEL 3 · PROFUNDO · ACÁN
+1. (opcion) Josué 7:20-21 — ¿Qué hizo Acán con el manto, la plata y el oro que codició?
+2. (opcion) Filipenses 4:8 — ¿En qué manda Pablo pensar?
+3. (opcion) 1 Juan 2:15-17 — ¿Qué tres cosas hay en el mundo, según Juan?
+4. (ordenar) Génesis 39:10-12 — Ordena cómo huyó José (Génesis 39:10-12):
+5. (opcion) 2 Corintios 10:5 — ¿Qué hace Pablo con todo intento del pensamiento?
+
+### NIVEL 4 · MAESTRO · EL CAMALEÓN
+1. (opcion) Romanos 12:1-2 — ¿Qué manda Pablo en vez de conformarse?
+2. (opcion) 1 Timoteo 2:9-10 — ¿De qué manda Pablo adornarse?
+3. (opcion) 1 Pedro 3:3-4 — ¿Qué es de grande estima delante de Dios?
+4. (ordenar) Génesis 35:1-4 — Ordena lo que hizo la familia de Jacob en Betel (Génesis 35:1-4):
+5. (opcion) Gálatas 5:13 — ¿Para qué no debemos usar la libertad?
+

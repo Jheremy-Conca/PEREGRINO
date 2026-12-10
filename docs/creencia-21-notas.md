@@ -52,3 +52,34 @@ Textos de la declaración oficial incluidos: 1 Cr 29:14 · Hag 1:3-11 (1:4-6) ·
 
 El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
 - Reto 1.5: ahora es 1 Co 9:13-14: el diezmo sostiene a los pastores y la predicación, como sostenía a los levitas. Sale Stg 1:17.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL RICO INSENSATO
+1. (opcion) Lucas 12:20-21 — ¿Qué le dijo Dios al hombre rico de la parábola?
+2. (opcion) Salmo 24:1 — ¿Qué corrige este salmo en el «mis frutos, mis bienes» del rico?
+3. (ordenar) Lucas 12:16-19 — Ordena lo que planeó el rico insensato (Lucas 12:16-19):
+4. (opcion) Deuteronomio 8:17-18 — ¿Para qué da Dios el poder de hacer riquezas?
+5. (opcion) 1 Corintios 4:1-2 — ¿Qué se requiere de los dispensadores?
+
+### NIVEL 2 · INTERMEDIO · EL DEVORADOR
+1. (opcion) Génesis 14:18-20; Génesis 28:20-22 — Abram y Jacob diezmaron antes del Sinaí. ¿Qué muestra eso?
+2. (opcion) Levítico 27:30 — ¿De quién son las décimas de la tierra y del fruto de los árboles?
+3. (ordenar) Éxodo 36:3-7 — Ordena lo que pasó con la ofrenda del tabernáculo (Éxodo 36:3-7):
+4. (opcion) Malaquías 3:8-9 — ¿De qué acusó Jehová a toda la nación?
+5. (opcion) Malaquías 3:10-11 — ¿Qué hará Jehová con el devorador si traen los diezmos al alfolí?
+
+### NIVEL 3 · PROFUNDO · EL SACO ROTO
+1. (opcion) Hageo 1:4-6 — ¿Qué descubrió Jehová en el pueblo que sembraba mucho y encerraba poco?
+2. (opcion) Hechos 4:36-37 — ¿Qué hizo José, llamado Bernabé, con su heredad?
+3. (opcion) Marcos 12:41-44 — ¿Por qué dijo Jesús que la viuda echó más que todos?
+4. (ordenar) 2 Corintios 8:1-5 — Ordena cómo dieron las iglesias de Macedonia (2 Corintios 8:1-5):
+5. (opcion) 2 Corintios 9:6-7 — ¿Cómo debe dar cada uno?
+
+### NIVEL 4 · MAESTRO · GIEZI
+1. (opcion) 1 Corintios 9:13-14 — ¿Qué ordenó el Señor?
+2. (opcion) Lucas 16:10-12 — ¿Qué relación pone Jesús entre lo poco y lo más?
+3. (ordenar) 2 Reyes 5:25-27 — Ordena el encuentro de Giezi con Eliseo (2 Reyes 5:25-27):
+4. (opcion) Mateo 23:23 — ¿Qué faltaba a los fariseos?
+5. (opcion) 1 Timoteo 6:17-19 — ¿Dónde manda Pablo poner la esperanza?
+

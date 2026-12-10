@@ -47,3 +47,34 @@ Textos de la declaración oficial incluidos: Heb 8:1-5 (8:5) · Heb 4:14-16 (4:1
 ## 4. Cambios en el prototipo
 - La creencia 24 aparece en el menú, y la 25 queda como «Próximamente».
 - Se agregaron los dibujos de los 4 jefes y Aarón como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · LA SOMBRA
+1. (opcion) Éxodo 25:8-9 — ¿Para qué mandó Dios hacer un santuario?
+2. (opcion) Hebreos 8:5 — ¿Qué eran el tabernáculo y su servicio, según el autor?
+3. (ordenar) Éxodo 40:20-21 — Ordena lo que hizo Moisés con el arca (Éxodo 40:20-21):
+4. (opcion) Hebreos 9:6-7 — ¿Quién entraba al segundo tabernáculo, y cuándo?
+5. (opcion) Hebreos 10:1, 4 — ¿Por qué los sacrificios no quitaban el pecado?
+
+### NIVEL 2 · INTERMEDIO · AZAZEL
+1. (opcion) Levítico 16:8-10 — ¿Cómo se decidía cuál macho cabrío era para Jehová y cuál para Azazel?
+2. (opcion) Levítico 16:15-17 — ¿Qué hacía el sumo sacerdote con la sangre del macho cabrío del pueblo?
+3. (ordenar) Levítico 16:20-22 — Ordena el rito del macho cabrío para Azazel (Levítico 16:20-22):
+4. (opcion) Levítico 23:27-29 — ¿Qué debía hacer el pueblo el día de las expiaciones?
+5. (opcion) Levítico 16:30; Hebreos 7:25 — ¿Qué hace Cristo que el sumo sacerdote hacía una vez al año?
+
+### NIVEL 3 · PROFUNDO · EL CUERNO QUE CRECIÓ
+1. (opcion) Daniel 8:8-9 — ¿Qué pasó con el gran cuerno del macho de cabrío?
+2. (opcion) Daniel 8:10-12 — ¿Qué hizo el cuerno pequeño contra el príncipe de la fortaleza?
+3. (ordenar) Daniel 8:13-14 — Ordena la pregunta y la respuesta de Daniel 8:13-14:
+4. (opcion) Números 14:34; Ezequiel 4:6 — ¿Qué principio de tiempo muestran?
+5. (opcion) Daniel 8:27; Daniel 9:22-23 — ¿Por qué volvió Gabriel en el capítulo 9?
+
+### NIVEL 4 · MAESTRO · EL FALSO CREYENTE
+1. (opcion) Daniel 7:13-14 — ¿Qué recibió el Hijo del Hombre?
+2. (opcion) Mateo 7:21-23 — ¿Quién entra en el reino de los cielos?
+3. (opcion) Romanos 8:34 — ¿Qué hace Cristo a la diestra de Dios?
+4. (ordenar) Apocalipsis 22:11-12 — Ordena Apocalipsis 22:11-12, cuando termina la intercesión:
+5. (opcion) Hebreos 9:24-26 — ¿Dónde entró Cristo?
+

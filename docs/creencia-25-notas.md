@@ -46,3 +46,34 @@ Textos de la declaración oficial incluidos: Heb 9:28 · Hch 1:9-11 (1:10-11) ·
 ## 4. Cambios en el prototipo
 - La creencia 25 aparece en el menú, y la 26 queda como «Próximamente».
 - Se agregaron los dibujos de los 4 jefes y Enoc como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL RAPTO SECRETO
+1. (opcion) Hechos 1:9-11 — ¿Cómo vendrá Jesús, según los dos varones de blanco?
+2. (opcion) Apocalipsis 1:7 — ¿Quiénes verán a Cristo cuando venga con las nubes?
+3. (ordenar) 1 Tesalonicenses 4:16-17 — Ordena lo que ocurre cuando el Señor descienda (1 Tesalonicenses 4:16-17):
+4. (opcion) Mateo 24:26-27 — ¿A qué compara Jesús su venida, para desmentir «está en el desierto, en las cámaras»?
+5. (opcion) Mateo 16:27 — ¿Qué hará Cristo al venir en la gloria de su Padre con sus ángeles?
+
+### NIVEL 2 · INTERMEDIO · LA LÁMPARA APAGADA
+1. (opcion) Mateo 24:36 — ¿Quién sabe el día y la hora de la venida?
+2. (opcion) Mateo 24:37-39 — ¿A qué compara Jesús su venida?
+3. (opcion) 1 Tesalonicenses 5:1-4 — ¿Por qué no sorprenderá el día como ladrón a los hermanos?
+4. (ordenar) Mateo 25:6-10 — Ordena lo que pasó con las diez vírgenes (Mateo 25:6-10):
+5. (opcion) Mateo 25:1-4 — ¿Qué diferencia había entre las vírgenes prudentes y las fatuas?
+
+### NIVEL 3 · PROFUNDO · LOS AMADORES DE SÍ
+1. (opcion) 2 Timoteo 3:1-5 — ¿Qué apariencia tendrán los hombres de los postreros días?
+2. (opcion) Mateo 24:12-13 — ¿Qué pasa al multiplicarse la maldad, y quién será salvo?
+3. (ordenar) Mateo 24:29-31 — Ordena lo que Jesús dijo que sigue a la aflicción (Mateo 24:29-31):
+4. (opcion) Apocalipsis 6:12-14 — ¿Cómo se pusieron el sol y la luna al abrir el sexto sello?
+5. (opcion) Lucas 21:25-28 — Cuando estas cosas comiencen, ¿qué manda Jesús?
+
+### NIVEL 4 · MAESTRO · LA BESTIA
+1. (opcion) 2 Tesalonicenses 2:8-9 — ¿Qué hará el Señor con él?
+2. (ordenar) Apocalipsis 6:15-17 — Ordena la reacción de los hombres ante la venida (Apocalipsis 6:15-17):
+3. (opcion) Daniel 2:44 — ¿Qué pasará con el reino de Dios?
+4. (opcion) 2 Pedro 3:3-4 — ¿Qué dirán los burladores?
+5. (opcion) Hebreos 9:28 — ¿Cómo será visto la segunda vez?
+

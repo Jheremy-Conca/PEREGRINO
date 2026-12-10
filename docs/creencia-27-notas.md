@@ -48,3 +48,34 @@ Textos de la declaración oficial incluidos: Ap 20 (20:1-3, 4-5, 6, 7-9, 12) · 
 ## 4. Cambios en el prototipo
 - La creencia 27 aparece en el menú, y la 28 queda como «Próximamente».
 - Se agregaron los dibujos de los 4 jefes y Noé como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL PRISIONERO DEL ABISMO
+1. (opcion) Apocalipsis 19:19-21 — ¿Cómo mueren los otros, los que no fueron presos como la bestia?
+2. (opcion) Jeremías 4:23-26 — ¿Cómo vio Jeremías la tierra en su visión?
+3. (ordenar) Apocalipsis 20:1-3 — Ordena la prisión de Satanás (Apocalipsis 20:1-3):
+4. (opcion) Apocalipsis 20:5-6 — ¿Qué dice Juan de los otros muertos?
+5. (opcion) Isaías 24:21-22 — ¿Qué pasará con el ejército sublime y los reyes de la tierra?
+
+### NIVEL 2 · INTERMEDIO · LOS ÁNGELES CAÍDOS
+1. (opcion) Apocalipsis 15:2-3 — ¿Qué cantan los vencedores sobre el mar de vidrio?
+2. (ordenar) Apocalipsis 20:4 — Ordena lo que vio Juan de los que reinan (Apocalipsis 20:4):
+3. (opcion) Daniel 7:27 — ¿A quién se dará el reino y la majestad de los reinos debajo del cielo?
+4. (opcion) 1 Corintios 6:2-3 — ¿A quiénes juzgarán los santos, además del mundo?
+5. (opcion) Judas 6 — ¿Dónde están los ángeles que no guardaron su dignidad?
+
+### NIVEL 3 · PROFUNDO · GOG Y MAGOG
+1. (ordenar) Apocalipsis 20:7-9 — Ordena la última rebelión (Apocalipsis 20:7-9):
+2. (opcion) Apocalipsis 20:11-13 — ¿Según qué son juzgados los muertos ante el gran trono blanco?
+3. (opcion) Apocalipsis 20:14-15 — ¿Qué es lanzado al lago de fuego, además de los no inscritos en el libro?
+4. (opcion) Romanos 14:10-11 — Ante el tribunal de Cristo, ¿qué hará toda rodilla?
+5. (opcion) Ezequiel 28:18-19 — ¿Qué sacó Dios de en medio del querubín, y cómo terminó?
+
+### NIVEL 4 · MAESTRO · EL TORMENTO SIN FIN
+1. (opcion) Malaquías 4:1-3 — ¿En qué se convierten los malos?
+2. (opcion) Judas 7 — ¿De qué fueron puestas por ejemplo Sodoma y Gomorra?
+3. (opcion) Salmo 37:10, 20 — ¿Qué será de los impíos?
+4. (ordenar) Mateo 13:40-42 — Ordena la parábola de la cizaña explicada (Mateo 13:40-42):
+5. (opcion) Lucas 12:47-48 — ¿Qué dice Jesús del que entendió y no hizo?
+

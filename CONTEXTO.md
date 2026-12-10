@@ -251,3 +251,5 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 Pegar este texto al empezar y subir los archivos:
 
 > Lee `CONTEXTO.md` y `GAME_DESIGN.md`. Seguimos con el proyecto "El Peregrino". Hoy quiero: [tarea]. Si pido contenido nuevo, sigue las reglas de la sección 5 de CONTEXTO.md y no copies párrafos de libros.
+
+- Preguntas complejas: creencias 1 y 2 rehechas; siguen la 3 a la 28.

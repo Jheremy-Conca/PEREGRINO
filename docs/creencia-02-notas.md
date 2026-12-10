@@ -52,3 +52,35 @@ Se mantienen **Juan** (su evangelio y sus cartas son los que más hablan de la r
 
 ## Cambio de jefe (7 dic 2026)
 A pedido del autor, el jefe «El Dios Limitado» se reemplazó por el dios pagano **Dagón (1 Sa 5)**, que muestra la misma idea con una historia bíblica. Ver el plan de dioses paganos en `docs/creencia-08-notas.md`.
+# Creencia 2 · La Trinidad — notas
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL DIOS NO CONOCIDO
+1. (opcion) Hechos 17:22-23 — ¿Qué hacían los atenienses con ese dios y qué hará Pablo?
+2. (opcion) Deuteronomio 6:4 — ¿Cómo declara Moisés a «Jehová nuestro Dios»?
+3. (opcion) Isaías 44:6 — ¿Cómo se presenta Jehová y qué dice de otros dioses?
+4. (ordenar) Romanos 1:19-20 — Ordena el razonamiento de Pablo (Romanos 1:19-20):
+5. (opcion) Isaías 55:8-9 — ¿Con qué compara Dios la distancia entre sus caminos y los nuestros?
+
+### NIVEL 2 · INTERMEDIO · DAGÓN
+1. (opcion) Éxodo 3:13-14 — Moisés pregunta por el nombre. ¿Qué enseña «YO SOY EL QUE SOY»?
+2. (opcion) Salmo 139:7-10; Jeremías 23:23-24 — ¿Qué atributo muestran y qué pasa con quien quiere esconderse?
+3. (opcion) 1 Samuel 5:2-4 — ¿Qué quedó de Dagón la segunda mañana?
+4. (opcion) Salmo 90:2; Salmo 102:25-27 — ¿Qué muestran al comparar a Dios con los montes y los cielos?
+5. (ordenar) Isaías 45:5-7 — Ordena la declaración de Jehová (Isaías 45:5-7):
+
+### NIVEL 3 · PROFUNDO · EL ROSTRO CAMBIANTE
+1. (opcion) Isaías 48:16 — El que habla dice «me envió». ¿Quiénes lo envían?
+2. (opcion) Juan 14:26; Juan 15:26 — ¿Qué muestra Jesús sobre el Consolador, frente a quien dice «una sola persona»?
+3. (opcion) 2 Corintios 13:14 — ¿Qué atribuye Pablo a cada Persona en su bendición?
+4. (ordenar) Mateo 3:16-17 — Ordena la escena del bautismo de Jesús (Mateo 3:16-17):
+5. (opcion) 1 Pedro 1:2 — ¿Qué obra se atribuye a cada Persona en la salvación?
+
+### NIVEL 4 · MAESTRO · LA GRAN CONFUSIÓN
+1. (opcion) Juan 10:30 — ¿Qué prueba que no lo son?
+2. (opcion) Juan 17:5 — ¿Qué dice Jesús de sí mismo?
+3. (opcion) Isaías 9:6 — ¿Qué títulos recibe el hijo dado?
+4. (opcion) Juan 17:24; 1 Juan 4:8 — ¿Qué responde Jesús?
+5. (ordenar) Romanos 11:33-36 — «Si no lo entiendo todo, no creo.» Ordena la respuesta de Pablo (Romanos 11:33-36):
+

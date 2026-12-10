@@ -36,14 +36,14 @@ export class Batalla extends Phaser.Scene{
   P.readB=btn(P,315,586,82,40,'LEER PERGAMINO',0x2d4f9c,()=>P.readP(),'8px');
   P.hearts=[0,1,2,3,4].map(i=>P.add.rectangle(22+i*18,628,12,12,0xff8a7a));
   P.coinT=T(P,276,628,'',{fontSize:'8px',color:'#f2b632'});
-  Object.assign(P,{ovl:null,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
+  Object.assign(P,{ovl:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
   P.tierSetup();P.time.delayedCall(1000,()=>P.ask())
  }
  tier(){return Math.floor(this.n/5)}
  tierSetup(){
   const P=this,t=this.TI[P.tier()];
   P.ehp=5;P.hc=t.hc;P.ename.setText(t.e+' [?]');P.enemy.setTexture(P.tex(P.tier()));
-  P.healed=false;P.abUsed=false;P.prayB.t.setAlpha(1);P.abB.t.setAlpha(1);P.abB.r.setAlpha(1);
+  P.healed=false;P.abUsed=false;P.second=false;P.guard=false;P.luzx=false;P.prayB.t.setAlpha(1);P.abB.t.setAlpha(1);P.abB.r.setAlpha(1);
   P.hintB.set('PISTA -'+P.hc);P.upd();
   const a=T(P,180,222,t.n,{fontSize:'12px',color:'#f2b632'}).setDepth(25).setAlpha(0),b=T(P,180,246,t.s,{fontSize:'8px'}).setDepth(25).setAlpha(0);
   P.tweens.add({targets:[a,b],alpha:1,duration:300,hold:1300,yoyo:true,onComplete:()=>{a.destroy();b.destroy()}})
@@ -73,8 +73,10 @@ export class Batalla extends Phaser.Scene{
    if(b.ref===q.seq[P.pos]){b.dis=true;b.color(COL.ok);P.pos++;b.set(P.pos+'. '+b.ref);
     if(P.pos<q.seq.length){P.msg('Bien, sigue...');return}
     P.lock=true;P.right()}
+   else if(P.second){P.second=false;b.color(COL.mal);P.msg('Segunda chance: sigue, ese paso no era','#7fb7ff')}
    else{P.lock=true;b.color(COL.mal);if(AJ.dalto)b.set('X '+b.ref);P.wrong()}
    return}
+  if(P.second&&b.ref!==q.ok){P.second=false;b.dis=true;b.color(COL.mal);b.t.setAlpha(.4);if(AJ.dalto)b.set('X '+b.ref);P.msg('Segunda chance: elige otra respuesta','#7fb7ff');return}
   P.lock=true;
   if(b.ref===q.ok){b.color(COL.ok);if(AJ.dalto)b.set('OK '+b.ref);P.right()}
   else{b.color(COL.mal);if(AJ.dalto)b.set('X '+b.ref);const c=P.btns.find(x=>x.ref===q.ok);if(c){c.color(COL.ok);if(AJ.dalto)c.set('OK '+c.ref)}P.wrong()}
@@ -82,12 +84,12 @@ export class Batalla extends Phaser.Scene{
  right(){
   const P=this,q=P.cur();sfx.ok();P.msg('Correcto · '+q.ex,'#3fd1b0');
   let crit=false;P.streak++;if(P.streak>=3){crit=true;P.streak=0}
-  P.coins+=(P.read?2:0);P.fails=0;
-  if(crit){P.coins+=10;if(P.hp<5){P.hp++;P.float(P.hero.x,P.hero.y-44,'+1 VIDA','#3fd1b0','10px')}P.upd()}
+  P.coins+=(P.read?2:0)+(P.luzx?3:0);P.fails=0;
+  if(crit){P.coins+=10;P.upd()}
   P.attack(crit)
  }
  wrong(){
-  const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.msg('Revisa '+q.ref+': '+q.ex,'#ff8a7a');P.enemyHit()
+  const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;if(P.guard){P.guard=false}else P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.msg('Revisa '+q.ref+': '+q.ex,'#ff8a7a');P.enemyHit()
  }
  attack(crit){
   const P=this;
@@ -172,9 +174,15 @@ export class Batalla extends Phaser.Scene{
  ability(){
   const P=this;if(P.abUsed||P.lock)return;const k=P.H.t;
   if(k==='pista'){if(!P.hint(true))return}
-  else if(k==='vida'){if(P.hp>=5){P.msg('Ya tienes todas tus vidas','#a79bd6');return}P.hp=Math.min(5,P.hp+2);P.upd();P.msg('¡Recuperas 2 vidas!','#3fd1b0');P.ring(P.hero.x,P.hero.y,0x3fd1b0)}
-  else if(k==='luz'){P.coins+=15;P.upd();P.msg('¡+15 de Luz!','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
-  else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto: +10 Luz y +1 vida','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='doble'){const q=P.cur();
+   if(q.t==='orden'){if(!P.hint(true))return}
+   else{const malas=P.btns.filter(b=>b.ref!==q.ok&&!b.dis);if(!malas.length)return;
+    Phaser.Utils.Array.Shuffle(malas).slice(0,2).forEach(t=>{t.dis=true;t.color(0x1b1630);t.t.setAlpha(.3)});P.hinted=true;P.hintsUsed=true;P.msg('Dos respuestas descartadas','#a79bd6')}}
+  else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto es crítico: +10 de Luz','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='segunda'){P.second=true;P.msg('Segunda chance: si fallas esta pregunta, vuelves a elegir','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x7fb7ff)}
+  else if(k==='estrella'){P.guard=true;P.msg('Estrella segura: tu primer error de este nivel no cuenta','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='abierto'){P.readP();if(!P.ovl)return}
+  else if(k==='luzx'){P.luzx=true;P.msg('¡Luz extra! Cada acierto da +3 de Luz en este nivel','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
   else{P.shield=true;P.msg('¡Escudo listo! Cubre tu próximo error','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x3f8fd1)}
   sfx.up();P.abUsed=true;P.abB.t.setAlpha(.3);P.abB.r.setAlpha(.5)
  }

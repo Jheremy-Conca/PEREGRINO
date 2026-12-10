@@ -1,0 +1,1159 @@
+{
+ "_nota": "El Deseado de todas las gentes: una unidad por capítulo (87 en total; se escriben por tandas). Preguntas y paráfrasis propias; pergamino = texto bíblico RV1909 o paráfrasis marcada. No se copia texto del libro. Los dibujos de jefes son provisionales (reutilizados de otros libros).",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "«Dios con nosotros»",
+   "nombreCorto": "DIOS CON NOSOTROS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Candelabro de Emmanuel",
+   "fuente": "Capítulo 1 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "El Verbo se hizo carne: Dios puso su tienda junto a la nuestra.",
+   "piezaReferencia": "Juan 1:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Quién es Jesús",
+     "jefe": "EL DIOS DISTANTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura enorme y fría detrás de un velo de nubes.",
+      "mentira": "«Dios está lejos y no se interesa por tu vida.»",
+      "comoVencerlo": "Jesús vino a ser «Dios con nosotros» y a revelar al Padre (Mt 1:23; Jn 1:14)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 1, ¿qué ley rige la vida de todo el universo?",
+       "respuestaCorrecta": "Recibir de Dios para dar: el amor que no busca lo suyo",
+       "distractores": [
+        "Recibir y acumular para uno mismo lo que Dios provee",
+        "Dar solo a quien antes ha demostrado merecerlo",
+        "Obedecer por temor para evitar el castigo del Creador ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Desde el sol hasta la hoja más pequeña, todo recibe para dar. Cristo mismo recibió todo del Padre para darlo; esa es la ley de la vida del cielo y de la tierra.",
+       "pergamino": "Paráfrasis del capítulo 1: El libro señala que, fuera del corazón humano egoísta, nada vive para sí mismo: el sol, el océano, las flores y los ángeles dan. Jesús dijo que nada hacía de sí mismo y que no buscaba su gloria. Ese es el gran principio: recibir para dar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:14):\n«Y aquel Verbo fué hecho ____, y habitó entre nosotros»",
+       "respuestaCorrecta": "carne",
+       "distractores": [
+        "luz",
+        "ángel",
+        "fuego"
+       ],
+       "referencia": "Juan 1:14",
+       "explicacion": "El Verbo eterno tomó nuestra naturaleza y vivió entre nosotros, lleno de gracia y de verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la gloria de Cristo fue «velada» cuando vino a la tierra?",
+       "respuestaCorrecta": "Para que los hombres pudieran contemplarla sin ser destruidos",
+       "distractores": [
+        "Porque había perdido parte de su gloria al hacerse hombre",
+        "Para ocultar su identidad a los ángeles hasta el Calvario",
+        "Para que los judíos no lo reconocieran antes del tiempo fijado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "La zarza ardiente y las columnas de nube y fuego ya mostraban cómo Dios suaviza su majestad para que los frágiles hombres puedan mirarla.",
+       "pergamino": "Paráfrasis del capítulo 1: Si Cristo hubiera aparecido con la gloria que tenía antes de que el mundo fuese, nadie habría soportado su luz. Por eso su divinidad se cubrió de humanidad, como Dios veló su gloria en la zarza y en las columnas de nube y fuego."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "En Mateo 1:23, ¿qué significa el nombre «Emmanuel»?",
+       "respuestaCorrecta": "Con nosotros Dios (Dios con nosotros)",
+       "distractores": [
+        "Dios fuerte y Padre eterno del pueblo",
+        "Libertador de Israel y de las naciones",
+        "Salvador de su pueblo y rey de la paz"
+       ],
+       "referencia": "Mateo 1:23",
+       "explicacion": "Emmanuel declara que Dios mismo vino a morar entre su pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el propósito de la venida de Cristo según el capítulo 1:",
+       "secuenciaCorrecta": [
+        "Satanás presenta a Dios como un tirano egoísta",
+        "El amor no puede imponerse: solo el amor lo despierta",
+        "Cristo toma un cuerpo y viene a morar entre nosotros",
+        "Su vida y muerte revelan el carácter de amor del Padre"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Dios no podía vencer la mentira por la fuerza; el amor se despierta solo por el amor. Por eso envió a su Hijo a revelar quién es el Padre.",
+       "pergamino": "Paráfrasis del capítulo 1: Satanás pintó a Dios como egoísta y exigente. Esa mentira no se vence con fuerza, porque el amor no se puede exigir: solo el amor lo despierta. Por eso vino Cristo a vivir entre los hombres y a mostrar, en su vida y su cruz, el carácter del Padre."
+      }
+     ],
+     "dibujo": [
+      ".....GG.GG.GG.....",
+      ".....GGGGGGGG.....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVRRVVVVRRVV...",
+      "O..VVV.....VVVV..O",
+      "OO........VVVVV.OO",
+      ".........VVVVV....",
+      "........VVVVV.....",
+      ".......VVVV.......",
+      ".......VVVV.......",
+      "..................",
+      ".......VVVV.......",
+      ".......VVVV......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El gran sacrificio",
+     "jefe": "LUCIFER, EL QUERUBÍN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ser alado de manto oscuro que quiso el primer lugar.",
+      "mentira": "«El cielo debe servirme; el amor de Dios es solo una máscara.»",
+      "comoVencerlo": "Cristo, siendo Dios, se anonadó y tomó forma de siervo (Fil 2:6-8)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice el capítulo 1 sobre el plan de la redención?",
+       "respuestaCorrecta": "No fue una ocurrencia tardía: Dios lo previó desde la eternidad",
+       "distractores": [
+        "Se ideó tras la caída de Adán, cuando ya no quedaba otro remedio",
+        "Dios determinó que el pecado existiera para que Cristo viniera",
+        "Cristo lo propuso a un Padre reacio a intervenir en el mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Dios no ordenó que el pecado existiese, pero lo previó y preparó el remedio. Padre e Hijo conocían la caída antes de que ocurriera.",
+       "pergamino": "Paráfrasis del capítulo 1: El plan de salvación no fue una reflexión posterior a la caída de Adán. Fue la revelación de un misterio guardado desde tiempos eternos. Dios y Cristo sabían de la rebelión de Satanás; Dios no ordenó que el pecado existiese, pero previó su existencia y proveyó el remedio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 53:5):\n«...el castigo de nuestra paz sobre él; y por su ____ fuimos nosotros curados.»",
+       "respuestaCorrecta": "llaga",
+       "distractores": [
+        "sangre",
+        "palabra",
+        "sombra"
+       ],
+       "referencia": "Isaías 53:5",
+       "explicacion": "El castigo que nos traía paz cayó sobre Cristo; por su herida somos sanados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplos usa el capítulo 1 de Dios velando su gloria en símbolos?",
+       "respuestaCorrecta": "La zarza ardiente y las columnas de nube y de fuego",
+       "distractores": [
+        "El arca de oro y el altar del incienso del templo ya",
+        "El maná del desierto y las codornices de la tarde",
+        "El arco iris de la alianza y la torre de Babel"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Una humilde zarza encerraba al Infinito, y la nube y el fuego guiaban a Israel: formas sencillas que anticipaban la encarnación.",
+       "pergamino": "Paráfrasis del capítulo 1: Cuando Dios habló a Moisés eligió como símbolo una humilde zarza sin atractivo, que encerraba al Infinito. Y en la columna de nube de día y de fuego de noche se comunicó con Israel. Su gloria se suavizaba para que la débil visión humana pudiera contemplarla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 4:15, ¿por qué puede Cristo compadecerse de nosotros?",
+       "respuestaCorrecta": "Fue tentado en todo según nuestra semejanza, pero sin pecado",
+       "distractores": [
+        "Porque conoció nuestras faltas pasadas y las perdonó",
+        "Porque cedió a las mismas pruebas y aprendió de ellas",
+        "Porque observa desde el cielo sin sufrir lo que sufrimos así"
+       ],
+       "referencia": "Hebreos 4:15",
+       "explicacion": "Pasó por toda prueba humana y la venció; por eso nuestro Sumo Sacerdote nos entiende."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descenso de Cristo (Filipenses 2:6-8):",
+       "secuenciaCorrecta": [
+        "Siendo en forma de Dios, no se aferró a ser igual a Dios",
+        "Se anonadó a sí mismo, tomando forma de siervo",
+        "Fue hecho semejante a los hombres y hallado como hombre",
+        "Se humilló, obediente hasta la muerte y muerte de cruz"
+       ],
+       "referencia": "Filipenses 2:6-8",
+       "explicacion": "De la gloria del trono a la cruz: cada paso fue voluntario."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La ley de la vida",
+     "jefe": "LA LEY DEL EGOÍSMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza torcida que solo recibe y nunca da.",
+      "mentira": "«Es imposible obedecer a Dios; su ley es una carga.»",
+      "comoVencerlo": "Cristo obedeció como hombre y da poder para obedecer (Sal 40:8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue Cristo «tentado en todo punto», según el capítulo 1?",
+       "respuestaCorrecta": "Para que Satanás no dijera que el poder de Dios no basta",
+       "distractores": [
+        "Para demostrar que la ley de Dios es imposible de cumplir",
+        "Para ganar méritos que luego repartiría a los discípulos",
+        "Para enseñar a los ángeles cómo se resiste la tentación"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Si hubiera algo que soportar y Jesús no lo hubiera soportado, el enemigo diría que el poder de Dios es insuficiente para nosotros.",
+       "pergamino": "Paráfrasis del capítulo 1: Jesús soportó toda prueba a la que estamos sujetos y no usó ningún poder que no se nos ofrezca. Así, si tuviéramos que pasar algo que él no pasó, Satanás podría afirmar que el poder de Dios es insuficiente. Como hombre venció con la fuerza que Dios le daba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 40:8):\n«El hacer tu voluntad, Dios mío, hame agradado; y tu ley está en medio de mis ____.»",
+       "respuestaCorrecta": "entrañas",
+       "distractores": [
+        "manos",
+        "ojos",
+        "caminos ya"
+       ],
+       "referencia": "Salmos 40:8",
+       "explicacion": "Jesús vivió la ley con gozo, desde adentro: así nos muestra que obedecer es posible."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 1, ¿qué hace Cristo ahora con su humanidad?",
+       "respuestaCorrecta": "La conserva para siempre y sigue unido a nosotros como hermano",
+       "distractores": [
+        "La dejó en la tumba y volvió a su gloria anterior",
+        "La mantiene velada hasta la segunda venida, y luego la abandona",
+        "La cambió por una naturaleza angelical al subir al cielo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Dios dio a su Hijo a la especie caída: Cristo retiene para siempre su naturaleza humana, garantía de que Dios cumplirá su promesa.",
+       "pergamino": "Paráfrasis del capítulo 1: Al hacerse hombre, el Salvador se vinculó con la humanidad con un lazo que nunca se romperá. Dios adoptó la naturaleza humana en la persona de su Hijo y la llevó al más alto cielo: es el Hijo del hombre quien comparte el trono del universo, nuestro hermano glorificado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es uno de los nombres que Isaías 9:6 da al Niño que nos es nacido?",
+       "respuestaCorrecta": "Dios fuerte, Padre eterno, Príncipe de paz",
+       "distractores": [
+        "Hijo de David, Rey de Israel y Señor de las naciones",
+        "Pastor de Israel, Roca de salvación y Luz del mundo",
+        "Siervo sufriente, Cordero de Dios y Sumo Sacerdote"
+       ],
+       "referencia": "Isaías 9:6",
+       "explicacion": "El Niño de Belén es también Dios fuerte y Príncipe de paz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se completa el circuito del amor (capítulo 1):",
+       "secuenciaCorrecta": [
+        "El Padre da vida a su Hijo",
+        "El Hijo la recibe para darla a todos los seres creados",
+        "Los seres creados la devuelven en alabanza y servicio",
+        "Todo regresa, como una marea de amor, a la gran Fuente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Por medio de Cristo se completa el circuito de beneficencia que muestra el carácter del gran Dador.",
+       "pergamino": "Paráfrasis del capítulo 1: En el cielo, por medio del Hijo, fluye la vida del Padre a todos los seres creados; por medio del Hijo vuelve, en alabanza y servicio gozoso, como una marea de amor, a la gran Fuente de todo. Así se completa el circuito de beneficencia, la ley de la vida."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGGG...",
+      "..GggggggggggggG..",
+      "..GgCCCCCCCCCCgG..",
+      "..GgCCCKCCCCCCgG..",
+      "..GgCRRCKCCRCCgG..",
+      "..GgCCCCCKCCRCgG..",
+      "..GgCCCCKCCCCCgG..",
+      "..GgCCKCCCCCCCgG..",
+      "..GgCKKKKKCCCCgG..",
+      "..GgCCCCCCKKKCgG..",
+      "..GgCCCCCKCCCCgG..",
+      "..GggggggggggggG..",
+      "...GGGGGGGGGGGG...",
+      "......gggggg......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El Hijo del hombre",
+     "jefe": "EL ENGAÑADOR DE MUNDOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que susurra mentiras a muchos mundos.",
+      "mentira": "«Dios no puede perdonar: sus principios hacen imposible el perdón.»",
+      "comoVencerlo": "Dios no destruyó al mundo: envió a su Hijo para salvarlo (Jn 3:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Un cuerpo me has preparado… heme aquí para que haga, oh Dios, tu voluntad.»\n¿Quién habla, según Hebreos 10:5-7?",
+       "respuestaCorrecta": "Cristo, al entrar en el mundo para encarnarse",
+       "distractores": [
+        "Isaías, al anunciar al Siervo sufriente",
+        "David, cantando en el templo de Jerusalén así",
+        "Juan el Bautista, preparando el camino"
+       ],
+       "referencia": "Hebreos 10:5-7",
+       "explicacion": "El Hijo se ofreció voluntariamente: tomó un cuerpo para hacer la voluntad del Padre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:16):\n«...que ha dado á su Hijo ____, para que todo aquel que en él cree, no se pierda»",
+       "respuestaCorrecta": "unigénito",
+       "distractores": [
+        "primogénito",
+        "escogido",
+        "amado"
+       ],
+       "referencia": "Juan 3:16",
+       "explicacion": "El don del Padre fue su único Hijo, dado a toda la humanidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Obedecer la ley es imposible». ¿Qué responde el capítulo 1?",
+       "respuestaCorrecta": "Cristo la obedeció como hombre y nos da poder para hacerlo",
+       "distractores": [
+        "Tiene razón: la ley se dio solo para mostrar nuestra culpa",
+        "Es posible, pero solo para quienes nacieron ya santos",
+        "No importa: la ley fue abolida al venir el Mesías"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Su vida prueba que es posible obedecer: como Hijo del hombre dio ejemplo; como Hijo de Dios imparte poder para obedecer.",
+       "pergamino": "Paráfrasis del capítulo 1: Satanás dice que la ley es imposible de guardar. Jesús desenmascaró ese engaño: como uno de nosotros dio ejemplo de obediencia, y su vida testifica que es posible obedecer la ley de Dios. Por su humanidad toca a la humanidad; por su divinidad se asió del trono, y nos da poder para obedecer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué será la exaltación de los redimidos, según el capítulo 1?",
+       "respuestaCorrecta": "Un testimonio eterno de la misericordia y la gracia de Dios",
+       "distractores": [
+        "La prueba de que el hombre alcanzó la santidad por sí mismo",
+        "Un premio de autoridad sobre los ángeles que no cayeron",
+        "Una recompensa para quienes superaron a los demás"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "Los redimidos mostrarán por siempre las riquezas de su gracia; con ello el gobierno de Dios queda justificado.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios dice de su pueblo que serán como piedras de una diadema que brillan en su tierra. Su exaltación será un testimonio eterno de su misericordia: en los siglos venideros se revelará la soberana riqueza de su gracia. Así queda justificado su gobierno y refutadas las acusaciones del enemigo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que anuncia el capítulo 1 sobre el fin del conflicto:",
+       "secuenciaCorrecta": [
+        "Se refutan las acusaciones de Satanás",
+        "El gobierno de Dios queda justificado",
+        "La rebelión no podrá levantarse otra vez",
+        "La tierra, exaltada, será morada de Dios con los hombres"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 1",
+       "explicacion": "La obra de Cristo vindica a Dios, y la tierra misma será exaltada como el lugar donde Dios habitará con los redimidos.",
+       "pergamino": "Paráfrasis del capítulo 1: Por la obra redentora de Cristo, el gobierno de Dios queda justificado y su carácter de amor, revelado. Las acusaciones de Satanás se refutan, la rebelión no volverá a levantarse y el pecado no entrará otra vez. Esta tierra, donde vivió y murió el Hijo, será exaltada: aquí estará el tabernáculo de Dios con los hombres."
+      }
+     ],
+     "dibujo": [
+      "........G.G.G.....",
+      "........GGGGG.....",
+      ".......EEEEEEE....",
+      ".......EREEERE....",
+      ".......EEEEEEE....",
+      ".........EEErr....",
+      ".........EEE..r...",
+      "....eEEEEEEEEe....",
+      "...eEEPEPEPEEEe...",
+      "...EEEEEEEEEEEE...",
+      "..eEEEEEEEEEEEEe..",
+      ".eEEPEPEPEPEPEEEe.",
+      ".EEEEEEEEEEEEEEEE.",
+      "..eeeeeeeeeeeeee.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "El pueblo elegido",
+   "nombreCorto": "PUEBLO ELEGIDO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Viña de Israel",
+   "fuente": "Capítulo 2 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol2",
+   "piezaTexto": "Dios llamó a Israel para ser luz y bendición a todas las familias de la tierra.",
+   "piezaReferencia": "Génesis 12:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Llamados para bendecir",
+     "jefe": "EL ORGULLO NACIONAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un coloso de piedra con la mirada altiva y los brazos cruzados.",
+      "mentira": "«Somos el pueblo elegido: el resto del mundo no nos importa.»",
+      "comoVencerlo": "Israel fue llamado para ser bendición a todas las familias de la tierra (Gn 12:3)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 2, ¿para qué eligió Dios a Israel?",
+       "respuestaCorrecta": "Para guardar su ley y las profecías y ser fuente de salvación",
+       "distractores": [
+        "Para gozar de grandeza y dominio sobre todas las naciones",
+        "Para vivir apartado de los paganos y mantener su pureza",
+        "Para recibir bendiciones que los demás pueblos no merecían ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Israel debía revelar a Dios ante los hombres, como Abrahán en Canaán, José en Egipto y Daniel en Babilonia.",
+       "pergamino": "Paráfrasis del capítulo 2: Dios llamó a Israel para conservar el conocimiento de su ley y de los símbolos y profecías que señalaban al Salvador. Debía ser como fuente de salvación para el mundo y revelar a Dios ante los hombres, tal como hicieron Abrahán, José y Daniel entre las naciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 4:6):\n«...dirán: Ciertamente pueblo sabio y entendido, gente ____ es ésta.»",
+       "respuestaCorrecta": "grande",
+       "distractores": [
+        "santa",
+        "fuerte",
+        "elegida"
+       ],
+       "referencia": "Deuteronomio 4:6",
+       "explicacion": "Las naciones debían ver en la obediencia de Israel la sabiduría de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:11, ¿cómo recibió Israel a su Mesías?",
+       "respuestaCorrecta": "Los suyos no lo recibieron, aunque vino a lo suyo",
+       "distractores": [
+        "Lo recibió con alegría, pero Roma lo rechazó",
+        "Lo recibió solo en Galilea, no en Jerusalén",
+        "Lo reconoció, pero lo entregó por temor a los romanos"
+       ],
+       "referencia": "Juan 1:11",
+       "explicacion": "El Amado del cielo no tuvo en ellos ni hermosura que lo hiciera deseable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaban los judíos del Mesías, según el capítulo 2?",
+       "respuestaCorrecta": "Un conquistador que los librara de Roma y exaltara a Israel",
+       "distractores": [
+        "Un sacerdote que perfeccionara los sacrificios del templo ya",
+        "Un maestro que explicara la ley con mayor claridad",
+        "Un profeta que anunciara el fin del cautiverio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "No buscaban redención del pecado sino liberación de los romanos, y así se iban preparando para rechazar al Salvador.",
+       "pergamino": "Paráfrasis del capítulo 2: Aunque deseaban la venida del Mesías, los judíos no entendían su misión. No buscaban redención del pecado, sino liberación de los romanos: esperaban un conquistador que quebrantara el poder del opresor y exaltara a Israel al dominio universal."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que le ocurrió a Israel, según el capítulo 2:",
+       "secuenciaCorrecta": [
+        "Dios lo llama para revelarlo entre las naciones",
+        "Se aparta de los mandamientos y sigue a los paganos",
+        "Sufre el cautiverio y se cura de la idolatría",
+        "Reduce su religión a formas y espera un libertador político"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Cada reforma era seguida de una apostasía mayor; el cautiverio lo curó de las imágenes, pero no del orgullo.",
+       "pergamino": "Paráfrasis del capítulo 2: Dios eligió a Israel, pero desde que entró en Canaán se apartó y siguió los caminos de los paganos. El cautiverio babilónico lo curó de la adoración de imágenes, pero su obediencia no nacía del amor. Terminó reduciendo la religión a formas externas y esperando un libertador político."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Formas muertas",
+     "jefe": "EL RITUAL VACÍO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un altar sin llama rodeado de actores con máscaras.",
+      "mentira": "«Cuantas más ceremonias guardes, más santo serás.»",
+      "comoVencerlo": "Los ritos eran símbolos de Cristo: sin él pierden su vida (Is 56:7)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con el ritual de los sacrificios, según el capítulo 2?",
+       "respuestaCorrecta": "Perdió su vida espiritual y confiaron en las formas mismas",
+       "distractores": [
+        "Se abandonó del todo después del regreso de Babilonia allí",
+        "Se simplificó para que el pueblo pudiera cumplirlo",
+        "Se limitó a las fiestas anuales de Jerusalén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "El ritual lo había instituido Cristo y señalaba hacia él; los judíos confiaron en los ritos y no en Aquel a quien señalaban.",
+       "pergamino": "Paráfrasis del capítulo 2: Los judíos perdieron de vista lo que enseñaba el ritual, instituido por Cristo y lleno de hermosura espiritual. Se aferraron a las formas muertas, confiando en los sacrificios mismos en lugar de confiar en Aquel a quien señalaban, y midieron su santidad por la multitud de sus ceremonias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 56:7):\n«...porque mi casa, casa de ____ será llamada de todos los pueblos.»",
+       "respuestaCorrecta": "oración",
+       "distractores": [
+        "sacrificio",
+        "justicia",
+        "alabanza"
+       ],
+       "referencia": "Isaías 56:7",
+       "explicacion": "Dios quería un templo abierto a todos los pueblos, no un muro entre Israel y el mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los sacerdotes y rabinos para suplir el vacío espiritual?",
+       "respuestaCorrecta": "Multiplicaron requisitos propios y se volvieron más rígidos",
+       "distractores": [
+        "Redujeron los requisitos para atraer al pueblo cansado",
+        "Aumentaron las ofrendas para agradar a las autoridades romanas",
+        "Cerraron las sinagogas para volver todo al templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Cuanto más rígidos se volvían, menos amor de Dios mostraban; su carga era imposible de guardar.",
+       "pergamino": "Paráfrasis del capítulo 2: Para reemplazar lo que habían perdido, sacerdotes y rabinos multiplicaron requerimientos de su invención. Cuanto más rígidos se volvían, menos del amor de Dios manifestaban. Los que querían servir a Dios luchaban bajo una carga pesada, sin descanso para su conciencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 53:2, ¿cómo describe el profeta al Mesías?",
+       "respuestaCorrecta": "Como raíz de tierra seca, sin hermosura que lo hiciera deseable",
+       "distractores": [
+        "Como un guerrero de rostro severo que impondría respeto",
+        "Como un sacerdote venerable de aspecto majestuoso",
+        "Como un rey de gran estatura que atraería a las multitudes allí"
+       ],
+       "referencia": "Isaías 53:2",
+       "explicacion": "El Mesías no vino con el esplendor que muchos esperaban."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se corrompió la enseñanza religiosa:",
+       "secuenciaCorrecta": [
+        "Muchos adoptan ideas paganas durante el cautiverio",
+        "Pierden de vista lo que simbolizaban los ritos",
+        "Los sacerdotes multiplican reglas para suplir el vacío",
+        "El pueblo carga un yugo imposible de guardar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Un símbolo sin su significado se vuelve una carga: así creció el legalismo.",
+       "pergamino": "Paráfrasis del capítulo 2: Durante el cautiverio, muchos recibieron ideas paganas que entraron en el ceremonial. Al apartarse de Dios perdieron de vista el significado de los ritos. Los sacerdotes inventaron más y más requisitos, y el pueblo terminó cargando con exigencias que era imposible guardar."
+      }
+     ],
+     "dibujo": [
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSsSSSSSSSSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..SSKKKSSSSKKKSS..",
+      "..SSKRKSSSSKRKSS..",
+      "..SSKKKSSSSKKKSS..",
+      "..SSSSSSssSSSSSS..",
+      "..SSSSSSssSSSSSS..",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSKKKKKKSSS...",
+      "...SSSSSSSSSSSS...",
+      "....SSSSSSSSSS....",
+      ".....ssssssss....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Una nación sometida",
+     "jefe": "EL YUGO DE ROMA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un centurión de rostro duro que cobra tributo con una vara.",
+      "mentira": "«Solo la fuerza política puede salvar a Israel.»",
+      "comoVencerlo": "El Mesías vendría primero humillado, como señalaban las profecías (Mi 5:7)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se alcanzaba el sumo sacerdocio al nacer Cristo, según el capítulo 2?",
+       "respuestaCorrecta": "Roma lo concedía y se obtenía con frecuencia por fraude y soborno",
+       "distractores": [
+        "Se heredaba sin intervención extranjera en la familia de Aarón ya",
+        "Lo elegía el pueblo cada año por medio de un sorteo",
+        "Lo ejercían por turno todos los levitas del templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "El cargo se compraba, y así el sacerdocio se volvía más corrompido aunque conservaba mucho poder.",
+       "pergamino": "Paráfrasis del capítulo 2: Los romanos reclamaban el derecho de nombrar o remover al sumo sacerdote, y el cargo se conseguía a menudo por fraude, cohecho y hasta homicidio. Así el sacerdocio se corrompía cada vez más, pero seguía teniendo gran poder y lo usaba para fines egoístas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Miqueas 5:7):\n«Y será el residuo de Jacob en medio de muchos pueblos, como el ____ de Jehová»",
+       "respuestaCorrecta": "rocío",
+       "distractores": [
+        "fuego",
+        "trueno",
+        "río"
+       ],
+       "referencia": "Miqueas 5:7",
+       "explicacion": "El pueblo de Dios debía llevar bendición a las naciones como el rocío al campo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué parte de las profecías pasaron por alto los judíos, según el capítulo 2?",
+       "respuestaCorrecta": "Las que anunciaban la humillación del Mesías en su primera venida",
+       "distractores": [
+        "Las que ordenaban guardar el sábado y las fiestas",
+        "Las que predecían la destrucción de Jerusalén",
+        "Las que hablaban del juicio de las naciones paganas sin excepción"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Aplicaban mal las que hablaban de la gloria de su segunda venida, porque el orgullo oscurecía su visión.",
+       "pergamino": "Paráfrasis del capítulo 2: Los judíos estudiaron las profecías sin percepción espiritual: pasaron por alto los pasajes que señalaban la humillación de Cristo en su primera venida y aplicaron mal los que describían la gloria de su segunda. Interpretaron todo según sus deseos egoístas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 21:43, ¿qué sería quitado a quienes no dieran frutos?",
+       "respuestaCorrecta": "El reino de Dios, que sería dado a gente que hiciera sus frutos",
+       "distractores": [
+        "El templo, que sería entregado a los gentiles de Roma",
+        "La ley, que sería confiada a sacerdotes de otras naciones",
+        "La tierra prometida, que sería repartida entre los samaritanos ya"
+       ],
+       "referencia": "Mateo 21:43",
+       "explicacion": "Quien no da fruto pierde el privilegio, pero el reino continúa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el estado de la nación al nacer Cristo:",
+       "secuenciaCorrecta": [
+        "Los judíos conservan un gobierno solo en apariencia",
+        "Roma nombra y destituye a los sumos sacerdotes",
+        "Impuestos y despotismo causan descontento y revueltas",
+        "Todos anhelan un Mesías que venza a sus enemigos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "La opresión política hizo más ardiente la esperanza de un libertador militar.",
+       "pergamino": "Paráfrasis del capítulo 2: Se les permitía conservar la forma de un gobierno propio, pero estaban bajo el yugo romano. Roma controlaba el sumo sacerdocio, los impuestos eran gravosos y las revueltas, frecuentes. En ese clima, el pueblo y los gobernantes anhelaban a Aquel que vencería a sus enemigos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El pueblo que rechazó",
+     "jefe": "EL ORGULLO DE LOS PIADOSOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre de manto elegante que mira con desprecio desde un trono.",
+      "mentira": "«Dios solo nos ama a nosotros; los gentiles están excluidos.»",
+      "comoVencerlo": "Dios quería exaltar a Israel si obedecía; fue Israel quien frustró el plan (Éx 19:6)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Génesis 12:2-3).\n¿Quién promete «serán benditas en ti todas las familias de la tierra»?",
+       "respuestaCorrecta": "Jehová, a Abram, al llamarlo a salir de su tierra",
+       "distractores": [
+        "Moisés, a Israel junto al monte Sinaí",
+        "Un ángel, a Isaac en Beerseba",
+        "Melquisedec, tras la victoria de Abram según los escribas"
+       ],
+       "referencia": "Génesis 12:2-3",
+       "explicacion": "La elección de Israel nació como una promesa de bendición para todos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 19:6):\n«Y vosotros seréis mi reino de sacerdotes, y gente ____.»",
+       "respuestaCorrecta": "santa",
+       "distractores": [
+        "justa",
+        "fuerte",
+        "grande"
+       ],
+       "referencia": "Éxodo 19:6",
+       "explicacion": "Israel era llamado a mediar entre Dios y las naciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Israel fue rechazado porque Dios cambió de plan». ¿Qué responde el capítulo 2?",
+       "respuestaCorrecta": "Israel frustró el plan: Dios quería exaltarlo en su obediencia",
+       "distractores": [
+        "Es cierto: Dios eligió a los gentiles desde el principio",
+        "Es cierto: el pacto se limitaba a una sola generación",
+        "Fue por culpa de los romanos, que impidieron su misión a la larga"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Si hubieran sido fieles, Dios habría logrado su propósito honrándolos; la infidelidad lo hizo posible solo mediante adversidad y humillación.",
+       "pergamino": "Paráfrasis del capítulo 2: El texto afirma que si Israel hubiera sido fiel, Dios habría podido ensalzarlo sobre todas las naciones. Pero por su infidelidad el propósito divino solo se cumplió a través de continua adversidad y humillación: no fue Dios quien cambió, sino el pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo interpretaron las profecías los judíos, según el capítulo 2?",
+       "respuestaCorrecta": "Sin percepción espiritual, de acuerdo con sus deseos egoístas",
+       "distractores": [
+        "Con cuidado, atendiendo tanto la humillación como la gloria ya",
+        "Siguiendo a los profetas del tiempo del cautiverio",
+        "Basándose en las traducciones griegas más antiguas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "El orgullo oscurecía su visión: leían la Escritura buscando lo que les convenía.",
+       "pergamino": "Paráfrasis del capítulo 2: Habían estudiado las profecías, pero sin percepción espiritual. El orgullo oscurecía su visión, y las interpretaron conforme a sus deseos egoístas: buscaban poder y liberación política, no redención del pecado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el propósito de Dios para Israel:",
+       "secuenciaCorrecta": [
+        "Conservar su ley y las profecías del Salvador",
+        "Obedecer para ser exaltado por Dios",
+        "Revelar a Dios ante los hombres como fuente de salvación",
+        "Ser bendición para todas las familias de la tierra"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 2",
+       "explicacion": "Todo comenzaba con guardar la verdad y terminaba en bendecir al mundo.",
+       "pergamino": "Paráfrasis del capítulo 2: Dios eligió a Israel para conservar el conocimiento de su ley y de las profecías. Si obedecía, sería exaltado; así revelaría a Dios ante los hombres como fuente de salvación, y se cumpliría la promesa de que en él serían benditas todas las familias de la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......aaaaa.......",
+      "....aaWWWWWaa.....",
+      "...aWAWWWWWAWa....",
+      "..aWWWWWWWWWWWa...",
+      "..aWWRRWWWWRRWWa..",
+      ".aWWWKKWWWWKKWWWa.",
+      ".aWAWWWWWWWWWWAWa.",
+      ".aWWWWWKKKKWWWWWa.",
+      "aWWWAWWWWWWWWAWWWa",
+      "aWWWWWWWWWWWWWWWWa",
+      ".aAWWWWWAWWWWWWAa.",
+      "..BBBBBBBBBBBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "El cumplimiento del tiempo",
+   "nombreCorto": "EL CUMPLIMIENTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Reloj del Tiempo",
+   "fuente": "Capítulo 3 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Cuando llegó el cumplimiento del tiempo, Dios envió a su Hijo.",
+   "piezaReferencia": "Gálatas 4:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La promesa que tardó",
+     "jefe": "LA DEMORA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena enorme con la arena casi detenida.",
+      "mentira": "«Si Dios no ha venido hasta ahora, no vendrá.»",
+      "comoVencerlo": "Los propósitos de Dios no conocen premura ni demora (Hab 2:3)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la promesa de un Salvador desde el Edén?",
+       "respuestaCorrecta": "Fue repetida por patriarcas y profetas, aunque tardó en cumplirse",
+       "distractores": [
+        "Se olvidó hasta que Daniel la recordó en Babilonia en la práctica",
+        "Se cumplió pronto con el primogénito de Adán y Eva",
+        "Se cambió por la promesa de un reino terrenal"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Adán y Eva esperaban que se cumpliera pronto; murieron sin verlo, pero la promesa se mantuvo viva generación tras generación.",
+       "pergamino": "Paráfrasis del capítulo 3: El Salvador fue prometido en el Edén. Adán y Eva dieron la bienvenida a su primogénito esperando que fuera el Libertador, pero la promesa tardó. Patriarcas y profetas la repitieron durante siglos, manteniendo viva la esperanza hasta que llegó el cumplimiento del tiempo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 4:4):\n«Mas venido el ____ del tiempo, Dios envió su Hijo, hecho de mujer, hecho súbdito á la ley»",
+       "respuestaCorrecta": "cumplimiento",
+       "distractores": [
+        "comienzo así",
+        "término",
+        "fin"
+       ],
+       "referencia": "Gálatas 4:4",
+       "explicacion": "Dios tenía fijada la hora y la cumplió con exactitud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 12:41, ¿cuándo salió Israel de Egipto?",
+       "respuestaCorrecta": "Pasados 430 años, en el mismo día señalado",
+       "distractores": [
+        "Pasados 400 años, al amanecer del primer día",
+        "Pasados 70 años, cuando cayó Babilonia",
+        "Pasados 40 años, al morir el faraón"
+       ],
+       "referencia": "Éxodo 12:41",
+       "explicacion": "Dios cumple sus promesas de tiempo con exactitud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo 3 con el ejemplo de los cuatrocientos años en Egipto?",
+       "respuestaCorrecta": "Los propósitos de Dios no conocen premura ni demora",
+       "distractores": [
+        "Dios cambia sus planes según el comportamiento humano",
+        "Las profecías de tiempo no siempre se cumplen al día",
+        "La servidumbre de su pueblo dura siempre cuatro siglos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Como las estrellas en su órbita, la hora de Cristo estaba señalada y llegó al marcar el gran reloj del tiempo.",
+       "pergamino": "Paráfrasis del capítulo 3: Dios anunció a Abrahán que su descendencia serviría 400 años y saldría con grande riqueza, y así fue, el mismo día señalado. Igual la hora de Cristo estaba fijada en el concilio celestial: cuando el gran reloj del tiempo la marcó, Jesús nació en Belén."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la espera de la promesa (capítulo 3):",
+       "secuenciaCorrecta": [
+        "Adán y Eva oyen la promesa y esperan verla pronto",
+        "Patriarcas y profetas la repiten durante siglos",
+        "Cesan las voces de los profetas y muchos dudan",
+        "Llega el cumplimiento del tiempo y nace Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "La demora hizo que muchos dijeran «fracasa toda visión», pero la hora de Dios llegó.",
+       "pergamino": "Paráfrasis del capítulo 3: Los primeros que recibieron la promesa murieron sin verla cumplida. Patriarcas y profetas la mantuvieron viva, pero luego las voces proféticas cesaron y muchos exclamaron que fracasaba toda visión. Pero al llegar la hora fijada, Jesús nació en Belén."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "....GGGGGGGGGG....",
+      "..GGWWWWWWWWWWGG..",
+      ".GWWWWWKKKKWWWWWG.",
+      ".GWWWWWKKKKWWWWWG.",
+      "GWWWWWWKKKKWWWWWWG",
+      "GWWKKKKKKKKKKKKWWG",
+      "GWWWWWWKKKKWWWWWWG",
+      ".GWWWWWWWWWWWWWWG.",
+      ".GGWWWWWWWWWWWWGG.",
+      "...GGGGGGGGGGGG...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Un mundo preparado",
+     "jefe": "LA NOCHE SIN CONSUELO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una niebla densa con ojos que miran hacia el cielo.",
+      "mentira": "«No hay respuesta para el misterio de la muerte.»",
+      "comoVencerlo": "Dios preparó el mundo y la humanidad clamaba por un Libertador (Mt 2:18)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preparó la Providencia para la llegada del Libertador?",
+       "respuestaCorrecta": "Un solo gobierno, un idioma común y judíos dispersos",
+       "distractores": [
+        "Una paz mundial sin guerras ni opresión de ningún imperio",
+        "Un solo templo reconocido por todas las naciones del mundo",
+        "La desaparición de todas las religiones paganas del mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Un gobierno único, una lengua literaria conocida y judíos que volvían de todas partes a las fiestas facilitaron difundir la noticia.",
+       "pergamino": "Paráfrasis del capítulo 3: La Providencia guió los movimientos de las naciones para que el mundo estuviera maduro: un mismo gobierno, un idioma extensamente hablado y judíos de todos los países que acudían a las fiestas y luego difundían las nuevas del Mesías por el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Habacuc 2:3):\n«Aunque la visión tardará aún por tiempo... aunque se tardare, espéralo, que sin duda vendrá; no ____.»",
+       "respuestaCorrecta": "tardará",
+       "distractores": [
+        "faltará",
+        "fallará",
+        "mentirá"
+       ],
+       "referencia": "Habacuc 2:3",
+       "explicacion": "La promesa puede demorar a nuestros ojos, pero llegará en su hora."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estaban los sistemas paganos al llegar Jesús, según el capítulo 3?",
+       "respuestaCorrecta": "Perdían su poder: la gente anhelaba una religión satisfactoria",
+       "distractores": [
+        "Estaban en su apogeo y absorbían las creencias judías a la larga",
+        "Habían sido abolidos por los gobernantes romanos",
+        "Se habían fusionado en una sola religión universal"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Los hombres estaban cansados de ceremonias y fábulas y anhelaban conocer al Dios vivo y tener seguridad de una vida más allá de la tumba.",
+       "pergamino": "Paráfrasis del capítulo 3: Los sistemas paganos iban perdiendo su poder: los hombres cansados de ceremonias y fábulas deseaban una religión que satisficiera el corazón. Había almas que buscaban la luz, llenas de perplejidad y tristeza, y anhelaban conocer al Dios vivo y tener certeza de una vida allende la tumba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "El capítulo 3 compara el clamor del mundo con el lamento de Ramá (Mateo 2:18). ¿Qué expresaba?",
+       "respuestaCorrecta": "El clamor de un mundo sin consuelo que esperaba al Libertador",
+       "distractores": [
+        "El duelo particular de las madres de Belén por Herodes a la larga",
+        "El anuncio de que el Mesías ya había nacido en Belén",
+        "La queja de Raquel por la ausencia de sus hijos"
+       ],
+       "referencia": "Mateo 2:18",
+       "explicacion": "Era el clamor del inmenso corazón de la humanidad, no solo el de las madres de Belén."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo esperaba la humanidad al Libertador:",
+       "secuenciaCorrecta": [
+        "Los paganos pierden la fe en sus sistemas",
+        "Almas sinceras buscan al Dios vivo y vida tras la tumba",
+        "Algunos filósofos y gentiles anuncian a un instructor divino",
+        "Los judíos dispersos difunden por el mundo la espera del Mesías"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "La esperanza del Mesías no era solo judía: la compartían, en parte, también los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 3: El paganismo decaía y muchos buscaban sinceramente al Dios vivo. Hubo gentiles que predijeron un instructor divino, y las Escrituras traducidas al griego y los judíos dispersos extendieron la espera del Mesías por todo el imperio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las tinieblas",
+     "jefe": "LA NOCHE DE SATANÁS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un manto negro con muchas cabezas y una mano que arrastra un carro de cautivos.",
+      "mentira": "«He logrado pervertir hasta la fe del pueblo de Dios.»",
+      "comoVencerlo": "Solo Cristo puede rehacer el carácter arruinado por el pecado (Gn 3:15)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue el mayor triunfo de Satanás, según el capítulo 3?",
+       "respuestaCorrecta": "Pervertir la fe de Israel, el pueblo que conocía a Dios",
+       "distractores": [
+        "Extender el paganismo por todas las naciones conocidas ya",
+        "Destruir el templo y dispersar al pueblo de Dios",
+        "Convencer a los gentiles de que Dios no existía"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Si el paganismo había apartado a los hombres de Dios durante siglos, su mayor victoria fue corromper la religión de los que debían ser luz.",
+       "pergamino": "Paráfrasis del capítulo 3: Mediante el paganismo Satanás apartó de Dios a los hombres durante muchos siglos, pero su mayor triunfo fue pervertir la fe de Israel. Los judíos, que debían ser columna de la verdad, terminaron representando falsamente el carácter de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:15):\n«Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente ____»",
+       "respuestaCorrecta": "suya",
+       "distractores": [
+        "mía",
+        "tuya",
+        "nuestra"
+       ],
+       "referencia": "Génesis 3:15",
+       "explicacion": "La promesa del Edén anunciaba a un Descendiente que vencería a la serpiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio pagano había pasado a la religión judía, según el capítulo 3?",
+       "respuestaCorrecta": "Que el hombre puede salvarse por sus propias obras",
+       "distractores": [
+        "Que los dioses exigen sacrificios de personas",
+        "Que la salvación es solo para el pueblo elegido ya",
+        "Que el alma es inmortal por naturaleza propia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Satanás implantó ese principio, y donde se adopta los hombres no tienen defensa contra el pecado.",
+       "pergamino": "Paráfrasis del capítulo 3: El principio de que el hombre puede salvarse por sus obras, base de toda religión pagana, ya era principio de la religión judía. Satanás lo había implantado, y doquiera se lo adopte, los hombres quedan sin defensa contra el pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hasta cuándo no sería quitado el cetro de Judá, según Génesis 49:10?",
+       "respuestaCorrecta": "Hasta que venga Shiloh, a quien se congregarán los pueblos",
+       "distractores": [
+        "Hasta que Israel regrese de Babilonia con riqueza",
+        "Hasta que Judá domine a todas las tribus de Israel en la práctica",
+        "Hasta que se edifique el templo en Jerusalén"
+       ],
+       "referencia": "Génesis 49:10",
+       "explicacion": "La profecía de Jacob señalaba la llegada del Mesías mientras Israel perdía su poder."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se corrompió el servicio del templo:",
+       "secuenciaCorrecta": [
+        "Los sacerdotes pierden de vista el significado del servicio",
+        "Presentan las ofrendas como actores de una pieza de teatro",
+        "Los ritos se convierten en medios de cegar la mente",
+        "Dios ya no puede hacer más por el pueblo mediante ese sistema"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Un rito que ya no señala a Cristo deja de servir: todo el sistema debía ser desechado.",
+       "pergamino": "Paráfrasis del capítulo 3: Los sacerdotes habían dejado de mirar más allá del símbolo. Presentaban las ofrendas como actores de una pieza de teatro; los ritos que Dios había ordenado se volvieron medios de cegar la mente y endurecer el corazón, y por medio de ellos Dios ya no podía hacer más. Todo el sistema debía ser desechado."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGG....",
+      "..G...G.G.G...G...",
+      "..G..GGGGGGG..G...",
+      "...G.FFFFFFF.G....",
+      ".....FRFFFRF......",
+      ".....FFFFFFF......",
+      ".....FFbbbFF......",
+      "......bbbbb.......",
+      "...VVVVVVVVVVVV...",
+      ".FFVVVVGVVVVVVFF..",
+      "...VVVVGVVVVVV....",
+      "...VVVVGVVVVVV....",
+      "..VVVVVGVVVVVVV...",
+      "..VVVVVVVVVVVVV..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La crisis del mundo",
+     "jefe": "EL ACUSADOR DE DIOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ser con una balanza que sostiene un rollo de acusaciones.",
+      "mentira": "«Si Dios fuera justo, destruiría esta tierra; no puede perdonar.»",
+      "comoVencerlo": "Dios no destruyó al mundo: envió a su Hijo a restaurar su imagen (Is 61:1)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Isaías 61:1).\n¿Quién dice «me ungió Jehová… á vendar á los quebrantados de corazón»?",
+       "respuestaCorrecta": "El Mesías, el Ungido que Isaías anunciaba",
+       "distractores": [
+        "Isaías, describiendo su propia misión profética",
+        "Daniel, al interpretar el sueño de Babilonia",
+        "Juan el Bautista, junto al río Jordán"
+       ],
+       "referencia": "Isaías 61:1",
+       "explicacion": "Ese era el texto que los fieles de Israel leían para fortalecer su esperanza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 2:44):\n«...levantará el Dios del cielo un reino que nunca jamás se ____»",
+       "respuestaCorrecta": "corromperá",
+       "distractores": [
+        "acabará",
+        "dividirá ya",
+        "vencerá"
+       ],
+       "referencia": "Daniel 2:44",
+       "explicacion": "El reino del Mesías no tendrá fin ni se deteriorará como los imperios humanos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios debió destruir un mundo tan corrompido». ¿Qué responde el capítulo 3?",
+       "respuestaCorrecta": "Destruirlo habría dado la razón a Satanás; Dios envió a su Hijo",
+       "distractores": [
+        "Tiene razón: Dios esperó demasiado tiempo para actuar a la larga",
+        "Dios lo hizo en parte: destruyó los sistemas paganos",
+        "No podía hacerlo porque se lo había prometido a Noé"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Si el mundo hubiera sido destruido, Satanás habría afirmado que sus acusaciones eran ciertas, que los principios divinos hacen imposible el perdón.",
+       "pergamino": "Paráfrasis del capítulo 3: Los mundos no caídos miraban para ver si Dios barría a los habitantes de la tierra, y Satanás estaba listo a sostener que sus acusaciones eran ciertas: que los principios de Dios hacen imposible el perdón. Pero en vez de destruir al mundo, Dios envió a su Hijo para salvarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vino a restaurar Cristo, según el capítulo 3?",
+       "respuestaCorrecta": "La imagen de Dios en el hombre, rehaciendo el carácter arruinado",
+       "distractores": [
+        "El templo de Jerusalén, profanado por los romanos",
+        "El trono de David, para gobernar a las naciones desde Judea",
+        "La ley ceremonial, abolida durante el cautiverio en Babilonia ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "Satanás se alegraba de haber degradado la imagen de Dios en el hombre; Jesús vino a restaurarla.",
+       "pergamino": "Paráfrasis del capítulo 3: Satanás se regocijaba de haber degradado la imagen de Dios en la humanidad. Entonces vino Jesús a restaurarla: nadie sino Cristo puede moldear de nuevo el carácter arruinado por el pecado. Vino a expulsar los demonios que dominaban la voluntad y a rehacer el carácter según el modelo divino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de Dios a la crisis del mundo (capítulo 3):",
+       "secuenciaCorrecta": [
+        "Los mundos no caídos miran si Dios barrerá la tierra",
+        "Satanás espera una destrucción que probaría sus acusaciones",
+        "Dios envía a su Hijo en el momento de la crisis",
+        "Jesús viene a rehacer el carácter según el modelo divino"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 3",
+       "explicacion": "En lugar de destruir, Dios rescató: el Hijo vino como embajador de la gracia divina.",
+       "pergamino": "Paráfrasis del capítulo 3: Con intenso interés, los mundos que no habían caído miraban para ver qué haría Dios; Satanás esperaba una destrucción que confirmara sus acusaciones. Pero Dios envió a su Hijo en el momento de la crisis, como embajador de la gracia, para rehacer en el hombre la imagen de su Hacedor."
+      }
+     ],
+     "dibujo": [
+      "........G.G.G.....",
+      "........GGGGG.....",
+      ".......EEEEEEE....",
+      ".......EREEERE....",
+      ".......EEEEEEE....",
+      ".........EEErr....",
+      ".........EEE..r...",
+      "....eEEEEEEEEe....",
+      "...eEEPEPEPEEEe...",
+      "...EEEEEEEEEEEE...",
+      "..eEEEEEEEEEEEEe..",
+      ".eEEPEPEPEPEPEEEe.",
+      ".EEEEEEEEEEEEEEEE.",
+      "..eeeeeeeeeeeeee.."
+     ]
+    }
+   ]
+  }
+ ]
+}

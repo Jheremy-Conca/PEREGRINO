@@ -304,16 +304,16 @@
        "explicacion": "Jesús dio por reales y cumplidas las tres partes de las Escrituras de su tiempo; no las trató como mitos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Los apóstoles repitieron fábulas.» Lee el pergamino (2 Pedro 1:16).\n¿Cómo describe Pedro lo que vieron?",
-       "respuestaCorrecta": "Con nuestros propios ojos vimos su majestad",
+       "tipo": "completar",
+       "enunciado": "«Los apóstoles repitieron fábulas.» Completa (2 Pedro 1:16):\n«…siguiendo ____ por arte compuestas…»",
+       "respuestaCorrecta": "fábulas",
        "distractores": [
-        "Lo supimos por relatos de testigos de otras épocas",
-        "Lo recibimos en visiones que otros no vieron",
-        "Lo tomamos de las leyendas de los antiguos"
+        "leyendas",
+        "tradiciones",
+        "visiones"
        ],
        "referencia": "2 Pedro 1:16",
-       "explicacion": "Pedro niega las «fábulas por arte compuestas»: da testimonio de lo que vio con sus propios ojos."
+       "explicacion": "Pedro descarta las fábulas: fue testigo ocular de la majestad de Cristo."
       },
       {
        "tipo": "ordenar",
@@ -677,16 +677,16 @@
        "explicacion": "El verbo está en plural: dos Personas, una misma esencia. Ni se mezclan ni se separan."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Jesús empezó a existir al nacer.» Lee el pergamino (Juan 17:5).\n¿Qué dice Jesús de sí mismo?",
-       "respuestaCorrecta": "Tuvo gloria con el Padre antes que el mundo fuese",
+       "tipo": "quien",
+       "enunciado": "«Jesús empezó a existir al nacer.» Lee Juan 17:5.\n¿Quién pide la gloria «antes que el mundo fuese»?",
+       "respuestaCorrecta": "Jesús, orando al Padre antes de la cruz",
        "distractores": [
-        "Recibió gloria al ser bautizado en el río Jordán",
-        "Dejó su gloria para siempre al hacerse carne",
-        "Tendrá su gloria solo cuando regrese en las nubes"
+        "Moisés, en la cumbre del monte Sinaí, a Josué",
+        "Juan el Bautista, a orillas del Jordán",
+        "Pablo, ciego en el camino a Damasco"
        ],
        "referencia": "Juan 17:5",
-       "explicacion": "Jesús no empezó en Belén: ya existía y compartía gloria con el Padre antes de la creación."
+       "explicacion": "Jesús ya tenía gloria con el Padre antes de la creación: no empezó a existir al nacer."
       },
       {
        "tipo": "opcion",
@@ -1074,16 +1074,16 @@
        "explicacion": "El Padre preside el juicio: no un tribunal arbitrario, sino uno con libros abiertos y millares de testigos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Eres pecador: no hay perdón para ti.» Lee el pergamino (Romanos 8:32).\n¿Qué argumento usa Pablo?",
-       "respuestaCorrecta": "Si entregó a su Hijo por todos, ¿cómo no dará lo demás?",
+       "tipo": "completar",
+       "enunciado": "«Eres pecador: no hay perdón para ti.» Completa (Romanos 8:32):\n«El que aun á su propio ____ no perdonó…»",
+       "respuestaCorrecta": "Hijo",
        "distractores": [
-        "Entregó a su Hijo solo por los que ya eran justos",
-        "Entregó a su Hijo, pero guarda lo demás para los fieles",
-        "Ya lo dio todo, así que no vuelve a pedir nada"
+        "siervo",
+        "profeta",
+        "pueblo"
        ],
        "referencia": "Romanos 8:32",
-       "explicacion": "Quien dio lo más caro, a su propio Hijo, no va a negar el perdón."
+       "explicacion": "Quien entregó a su propio Hijo por nosotros no escatimará el perdón."
       },
       {
        "tipo": "opcion",
@@ -1447,16 +1447,16 @@
        "explicacion": "Tenemos un sumo sacerdote sentado a la diestra de Dios, que ministra en el verdadero santuario."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Jesús no volverá.» Lee el pergamino (Juan 14:1-3).\n¿Qué promete después de preparar lugar?",
-       "respuestaCorrecta": "Volver y tomarnos consigo",
+       "tipo": "quien",
+       "enunciado": "«Jesús no volverá.» Lee el pergamino (Juan 14:1-3).\n¿Quién promete «vendré otra vez, y os tomaré á mí mismo»?",
+       "respuestaCorrecta": "Jesús, en el aposento alto, antes de la cruz",
        "distractores": [
-        "Enviar ángeles que nos lleven donde él está",
-        "Esperarnos en la casa del Padre cuando muramos",
-        "Volver solo por los que vivan en Jerusalén"
+        "Un ángel, junto al monte de los Olivos, al ascender",
+        "Pedro, ante el concilio de Jerusalén y los ancianos",
+        "Pablo, en su carta a los tesalonicenses"
        ],
        "referencia": "Juan 14:1-3",
-       "explicacion": "No dice «los enviaré a buscar», sino «vendré otra vez, y os tomaré a mí mismo»."
+       "explicacion": "Es promesa personal de Jesús: preparar lugar y volver por los suyos."
       },
       {
        "tipo": "opcion",
@@ -1796,16 +1796,16 @@
        "explicacion": "El Espíritu verdadero redarguye; no solo emociona. Empieza por el pecado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«El Espíritu viene para exaltarse a sí mismo.» Lee el pergamino (Juan 16:13-14).\n¿Qué dice Jesús?",
-       "respuestaCorrecta": "No habla de sí mismo; glorifica a Cristo",
+       "tipo": "completar",
+       "enunciado": "«El Espíritu viene para exaltarse a sí mismo.» Completa el versículo (Juan 16:13-14):\n«…El me ____: porque tomará de lo mío, y os lo hará saber.»",
+       "respuestaCorrecta": "glorificará",
        "distractores": [
-        "Habla de sí mismo para que lo conozcan los hombres",
-        "Glorifica al Padre, sin mencionar al Hijo",
-        "Guía a cada uno según su propia revelación"
+        "consolará",
+        "reemplazará",
+        "enviará"
        ],
        "referencia": "Juan 16:13-14",
-       "explicacion": "Donde se exalta a una persona o experiencia en lugar de a Cristo, no es el Espíritu."
+       "explicacion": "El Espíritu no se exalta a sí mismo: glorifica a Cristo."
       },
       {
        "tipo": "opcion",
@@ -2169,16 +2169,16 @@
        "explicacion": "El autor remonta el reposo a la creación: las obras estaban acabadas desde el principio del mundo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Nadie estuvo allí; no se sabe cómo fue.» Lee el pergamino (Job 38:4-7).\n¿Qué responde Dios a Job?",
-       "respuestaCorrecta": "«¿Dónde estabas al fundar la tierra?»",
+       "tipo": "quien",
+       "enunciado": "«Nadie estuvo allí; no se sabe cómo fue.» Lee Job 38:4-7.\n¿Quién pregunta «¿Dónde estabas al fundar la tierra?»",
+       "respuestaCorrecta": "Dios, que responde a Job desde el torbellino",
        "distractores": [
-        "«¿Dónde estaba tu padre cuando fundé la tierra?»",
-        "«¿Quién te enseñó a medir los cielos?»",
-        "«¿Dónde estabas cuando separé las aguas?»"
+        "Elifaz, el amigo de Job, desde Temán",
+        "Eliú, el joven que habló al final del diálogo",
+        "Job, que reclamaba una respuesta a Dios"
        ],
        "referencia": "Job 38:4-7",
-       "explicacion": "Dios no se limita a decir «lo hice»: señala que el hombre no estuvo, y que los hijos de Dios cantaron."
+       "explicacion": "Dios mismo recuerda a Job que él fue testigo y autor de la creación."
       },
       {
        "tipo": "opcion",
@@ -2542,16 +2542,16 @@
        "explicacion": "David no dice «me equivoqué»: reconoce que su naturaleza necesita ser renovada por Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Con mis buenas obras me justifico.» Lee el pergamino (Isaías 64:6).\n¿Cómo ve Dios nuestras justicias?",
-       "respuestaCorrecta": "Como trapo de inmundicia",
+       "tipo": "completar",
+       "enunciado": "«Con mis buenas obras me justifico.» Completa el versículo (Isaías 64:6):\n«…y todas nuestras justicias como trapo de ____…»",
+       "respuestaCorrecta": "inmundicia",
        "distractores": [
-        "Como ofrendas aceptables si son sinceras",
-        "Como un comienzo que Dios completa con sus obras",
-        "Como lana limpia que se mancha de a poco"
+        "vergüenza",
+        "imperfección",
+        "pobreza"
        ],
        "referencia": "Isaías 64:6",
-       "explicacion": "Aun nuestras mejores obras no alcanzan. La justicia debe venir de otro."
+       "explicacion": "Ante Dios nuestras mejores obras no nos justifican: solo la justicia de Cristo."
       },
       {
        "tipo": "opcion",
@@ -2927,16 +2927,16 @@
        "explicacion": "En la cruz se decide la batalla: el acusador es derrotado y Jesús atrae a todos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Todo lo que brilla viene de Dios.» Lee el pergamino (2 Corintios 11:14).\n¿Cómo se presenta Satanás?",
-       "respuestaCorrecta": "Se transfigura en ángel de luz",
+       "tipo": "completar",
+       "enunciado": "«Todo lo que brilla viene de Dios.» Completa el versículo (2 Corintios 11:14):\n«…el mismo Satanás se transfigura en ángel de ____.»",
+       "respuestaCorrecta": "luz",
        "distractores": [
-        "Como león rugiente, buscando a quién devorar",
-        "Como serpiente astuta en medio del huerto",
-        "Como príncipe visible que reina sobre la tierra"
+        "paz",
+        "gloria",
+        "verdad"
        ],
        "referencia": "2 Corintios 11:14",
-       "explicacion": "El engaño más peligroso se parece a lo bueno: hay que probar cada mensaje con la Palabra."
+       "explicacion": "Lo que brilla no siempre viene de Dios: el engaño se disfraza de luz."
       },
       {
        "tipo": "ordenar",
@@ -3288,16 +3288,16 @@
        "explicacion": "Sin resurrección, el evangelio es un cuento: la fe cristiana se apoya en ese hecho."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Fue un fantasma.» Lee el pergamino (Lucas 24:39-43).\n¿Qué hizo Jesús para mostrar lo contrario?",
-       "respuestaCorrecta": "Mostró manos y pies, y comió pescado",
+       "tipo": "quien",
+       "enunciado": "«Fue un fantasma.» Lee el pergamino (Lucas 24:39-43).\n¿Quién dice «un espíritu no tiene carne ni huesos»?",
+       "respuestaCorrecta": "Jesús resucitado, ante los discípulos asustados",
        "distractores": [
-        "Les dijo que lo tocaran, pero no comió delante de ellos",
-        "Les mostró un libro profético, y comió pan con ellos",
-        "Se dejó tocar y bendijo el pan en la mesa"
+        "Un ángel, junto al sepulcro vacío al amanecer",
+        "Tomás, al tocar su costado ocho días después",
+        "Pedro, al ver los lienzos en el suelo del sepulcro"
        ],
        "referencia": "Lucas 24:39-43",
-       "explicacion": "Un cuerpo real, con huesos y carne, que comió. No una visión."
+       "explicacion": "Jesús demuestra que resucitó en cuerpo: no fue un fantasma."
       },
       {
        "tipo": "opcion",
@@ -3690,16 +3690,16 @@
        "explicacion": "Hasta Pablo se veía en camino: la perfección es meta, no punto de partida."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Si peco, estoy perdido.» Lee el pergamino (1 Juan 2:1-2).\n¿Qué responde Juan?",
-       "respuestaCorrecta": "Tenemos abogado ante el Padre: Jesucristo el justo",
+       "tipo": "completar",
+       "enunciado": "«Si peco, estoy perdido.» Completa el versículo (1 Juan 2:1-2):\n«…y si alguno hubiere pecado, ____ tenemos para con el Padre, á Jesucristo el justo…»",
+       "respuestaCorrecta": "abogado",
        "distractores": [
-        "Tenemos que reparar el daño ante el Padre sin su ayuda",
-        "Tenemos abogado, pero solo si nunca hemos pecado",
-        "Tenemos un sacrificio por hacer ante el Padre"
+        "escudo",
+        "refugio",
+        "mediador"
        ],
        "referencia": "1 Juan 2:1-2",
-       "explicacion": "Juan escribe para que no pequemos, y si pecamos, tenemos quien nos defienda."
+       "explicacion": "Si pecamos, Cristo es nuestro abogado: no estamos perdidos."
       },
       {
        "tipo": "ordenar",
@@ -4056,16 +4056,16 @@
      "costoPistaLuz": 30,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "«Si pecas más, la gracia crece más.» Lee el pergamino (Romanos 6:1-2).\n¿Qué responde Pablo?",
-       "respuestaCorrecta": "En ninguna manera: los muertos al pecado no viven más en él",
+       "tipo": "completar",
+       "enunciado": "«Si pecas más, la gracia crece más.» Completa (Romanos 6:1-2):\n«…los que somos ____ al pecado, ¿cómo viviremos aún en él?»",
+       "respuestaCorrecta": "muertos",
        "distractores": [
-        "Sí, pero conviene hacerlo con moderación",
-        "En ninguna manera: aunque la gracia nos cubrirá de todos modos",
-        "Sí, siempre que se haga arrepentimiento al final"
+        "ajenos",
+        "libres",
+        "extraños"
        ],
        "referencia": "Romanos 6:1-2",
-       "explicacion": "La gracia no es licencia: quien murió al pecado no puede seguir en él."
+       "explicacion": "La gracia no es licencia para pecar: quien murió al pecado no vive en él."
       },
       {
        "tipo": "opcion",
@@ -4441,16 +4441,16 @@
        "explicacion": "Dios conoce los corazones: confiarle el juicio final evita arrancar a los buenos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Todos somos santos; nadie nos guía.» Lee el pergamino (Números 16:1-5).\n¿Qué hizo Moisés al oírlos?",
-       "respuestaCorrecta": "Se postró; Dios mostraría quién es suyo",
+       "tipo": "quien",
+       "enunciado": "«Todos somos santos; nadie nos guía.» Lee Números 16:1-5.\n¿Quién dice «toda la congregación… son santos»?",
+       "respuestaCorrecta": "Coré, Datán y Abiram, contra Moisés",
        "distractores": [
-        "Les dio la razón y se retiró a su tienda a orar",
-        "Se postró y los castigó de inmediato en el campo",
-        "Los envió a Aarón para que él decidiera"
+        "Aarón, ante el pueblo reunido en el desierto",
+        "Josué y Caleb, al volver de explorar Canaán",
+        "Miriam, junto con Aarón, contra Moisés"
        ],
        "referencia": "Números 16:1-5",
-       "explicacion": "Moisés no se defendió: dejó que Dios mostrara a quién había escogido."
+       "explicacion": "Coré rechazó el liderazgo que Dios había puesto: Dios mostró quién era suyo."
       },
       {
        "tipo": "opcion",
@@ -4850,16 +4850,16 @@
        "explicacion": "Dios llama a su pueblo a salir de la confusión antes de que caiga."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 24:14).\n¿Qué debe ocurrir antes del fin?",
-       "respuestaCorrecta": "Que el evangelio se predique en todo el mundo",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 24:14):\n«…este evangelio del ____ en todo el mundo, por testimonio á todos los Gentiles…»",
+       "respuestaCorrecta": "reino",
        "distractores": [
-        "Que todas las naciones acepten el evangelio",
-        "Que la ley de Moisés se enseñe en toda la tierra",
-        "Que la iglesia reúna a todos los judíos en Jerusalén"
+        "Mesías",
+        "cielo",
+        "templo"
        ],
        "referencia": "Mateo 24:14",
-       "explicacion": "El fin llega cuando la misión se cumple: todos deben escuchar el mensaje."
+       "explicacion": "El fin llega cuando el evangelio del reino llegue a todo el mundo."
       }
      ],
      "dibujo": [
@@ -5223,16 +5223,16 @@
        "explicacion": "Hasta Pedro se equivocó, y Pablo lo corrigió con franqueza: la verdad del evangelio importaba más que la comodidad."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Amo a Dios, aunque odie a mi hermano.» Lee el pergamino (1 Juan 4:20-21).\n¿Qué dice Juan?",
-       "respuestaCorrecta": "Es mentiroso: quien no ama al hermano que ve, no ama a Dios",
+       "tipo": "completar",
+       "enunciado": "«Amo a Dios, aunque odie a mi hermano.» Completa el versículo (1 Juan 4:20-21):\n«Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es ____…»",
+       "respuestaCorrecta": "mentiroso",
        "distractores": [
-        "Es posible: Dios entiende que algunos hermanos son difíciles",
-        "Es un error leve: basta con amar a Dios",
-        "Es cuestión de tiempo: el amor llegará con los años"
+        "extraviado",
+        "hipócrita",
+        "engañado"
        ],
        "referencia": "1 Juan 4:20-21",
-       "explicacion": "El amor a Dios se prueba en el trato con el hermano."
+       "explicacion": "No se puede amar a Dios, a quien no se ve, y odiar al hermano, a quien se ve."
       }
      ],
      "dibujo": [
@@ -5577,16 +5577,16 @@
        "explicacion": "Israel fue bautizado en el mar y aun así cayó: confiar en uno mismo es peligroso."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Esperaré a ser mejor.» Lee el pergamino (Hechos 22:16).\n¿Qué le dijo Ananías a Saulo?",
-       "respuestaCorrecta": "¿Por qué te detienes? Levántate y bautízate",
+       "tipo": "quien",
+       "enunciado": "«Esperaré a ser mejor.» Lee Hechos 22:16.\n¿Quién dice a Saulo «¿por qué te detienes? Levántate, y bautízate»?",
+       "respuestaCorrecta": "Ananías, en Damasco",
        "distractores": [
-        "Espera unos meses y estudia más antes de bautizarte",
-        "Levántate y huye de la ciudad antes de bautizarte",
-        "Quédate en casa y bautízate cuando sanes de la vista"
+        "Bernabé, en Antioquía",
+        "Felipe, en el camino de Gaza",
+        "Pedro, en casa de Cornelio"
        ],
        "referencia": "Hechos 22:16",
-       "explicacion": "El bautismo no corona un proceso terminado: es parte de la limpieza."
+       "explicacion": "Ananías urge a Saulo: no hay que esperar a ser mejor para bautizarse."
       },
       {
        "tipo": "opcion",
@@ -5938,16 +5938,16 @@
      "costoPistaLuz": 30,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "«Es solo una costumbre.» Lee el pergamino (1 Corintios 11:26).\n¿Qué hacemos cada vez que participamos?",
-       "respuestaCorrecta": "Anunciamos la muerte del Señor hasta que venga",
+       "tipo": "completar",
+       "enunciado": "«Es solo una costumbre.» Completa (1 Corintios 11:26):\n«…este pan, y bebiereis esta copa, la ____ del Señor anunciáis hasta que venga.»",
+       "respuestaCorrecta": "muerte",
        "distractores": [
-        "Recordamos a los apóstoles hasta que mueran",
-        "Anunciamos la ley del Señor hasta que se cumpla",
-        "Celebramos la vida del Señor hasta el sábado"
+        "resurrección",
+        "gloria",
+        "bondad"
        ],
        "referencia": "1 Corintios 11:26",
-       "explicacion": "La Cena mira atrás, a la cruz, y adelante, a su venida."
+       "explicacion": "La Cena anuncia la muerte del Señor y mira a su venida."
       },
       {
        "tipo": "opcion",
@@ -6323,16 +6323,16 @@
        "explicacion": "Dios da sabiduría sin avergonzar a quien pide."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Soy muy joven.» Lee el pergamino (Jeremías 1:6-8).\n¿Qué respondió Dios a Jeremías?",
-       "respuestaCorrecta": "No digas «soy niño»: irás a lo que te envíe",
+       "tipo": "quien",
+       "enunciado": "«Soy muy joven.» Lee el pergamino (Jeremías 1:6-8).\n¿Quién dice «no sé hablar, porque soy niño» al ser llamado?",
+       "respuestaCorrecta": "Jeremías, llamado profeta de las naciones",
        "distractores": [
-        "Espera a ser mayor: irás cuando estés listo",
-        "Di «soy niño»: te enviaré con un maestro",
-        "No digas «soy niño»: irás cuando yo te llame de nuevo"
+        "Gedeón, escondido en el lagar de su padre",
+        "Timoteo, joven pastor de la iglesia de Éfeso",
+        "David, ante el rey Saúl y su ejército"
        ],
        "referencia": "Jeremías 1:6-8",
-       "explicacion": "Dios no ve edad: ve a quien llama. Y promete estar con él."
+       "explicacion": "Dios no acepta la excusa de la edad: promete estar con Jeremías."
       },
       {
        "tipo": "opcion",
@@ -6732,16 +6732,16 @@
        "explicacion": "Un profeta verdadero lleva al pueblo a volverse de su mal camino."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Si se siente bien, es de Dios.» Lee el pergamino (Jeremías 23:16).\n¿Qué dice Dios de los falsos profetas?",
-       "respuestaCorrecta": "Hablan visión de su corazón, no de la boca de Jehová",
+       "tipo": "completar",
+       "enunciado": "«Si se siente bien, es de Dios.» Completa el versículo (Jeremías 23:16):\n«…hablan visión de su ____, no de la boca de Jehová.»",
+       "respuestaCorrecta": "corazón",
        "distractores": [
-        "Hablan visión de la boca de Jehová, pero sin entenderla",
-        "Hablan de su corazón, pero ayudados por Jehová",
-        "Hablan visión de los ángeles, no de Jehová"
+        "razón",
+        "sabiduría",
+        "pueblo"
        ],
        "referencia": "Jeremías 23:16",
-       "explicacion": "El criterio no es el sentimiento: es de quién viene el mensaje."
+       "explicacion": "El sentir personal no prueba que algo venga de Dios."
       }
      ],
      "dibujo": [
@@ -7081,16 +7081,16 @@
        "explicacion": "Daniel avisa que un poder intentará cambiar la ley. Intentar no es lograrlo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«La ley de Dios es una carga penosa.» Lee el pergamino (1 Juan 5:3).\n¿Qué dice Juan?",
-       "respuestaCorrecta": "Sus mandamientos no son penosos",
+       "tipo": "completar",
+       "enunciado": "«La ley de Dios es una carga penosa.» Completa el versículo (1 Juan 5:3):\n«…y sus mandamientos no son ____.»",
+       "respuestaCorrecta": "penosos",
        "distractores": [
-        "Sus mandamientos son penosos para el pecador",
-        "Sus mandamientos son penosos sin la gracia",
-        "Sus mandamientos no son necesarios"
+        "inútiles",
+        "eternos",
+        "ocultos"
        ],
        "referencia": "1 Juan 5:3",
-       "explicacion": "Guardar los mandamientos es la forma práctica de amar a Dios."
+       "explicacion": "Guardar la ley es amor a Dios, no una carga."
       },
       {
        "tipo": "ordenar",
@@ -7454,16 +7454,16 @@
        "explicacion": "Pablo pudo haber dicho «mañana»: los gentiles piden el siguiente sábado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Tras la cruz, el sábado ya no importa.» Lee el pergamino (Mateo 24:20).\n¿Qué dijo Jesús que orasen?",
-       "respuestaCorrecta": "Que su huida no fuese en invierno ni en sábado",
+       "tipo": "completar",
+       "enunciado": "«Tras la cruz, el sábado ya no importa.» Completa el versículo (Mateo 24:20):\n«Orad, pues, que vuestra huída no sea en invierno ni en ____…»",
+       "respuestaCorrecta": "sábado",
        "distractores": [
-        "Que su huida no fuese en verano ni en la noche",
-        "Que su huida fuese pronta y en sábado",
-        "Que su huida no fuese ni en sábado ni en domingo"
+        "viaje",
+        "batalla",
+        "noche"
        ],
        "referencia": "Mateo 24:20",
-       "explicacion": "Jesús habló de la destrucción de Jerusalén, décadas después de la cruz, y asumió el sábado."
+       "explicacion": "Jesús habló del sábado como vigente cuarenta años después de la cruz."
       },
       {
        "tipo": "opcion",
@@ -7839,16 +7839,16 @@
        "explicacion": "Giezi mintió a un hombre de Dios por plata y vestidos; la mentira no esconde el corazón."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Yo ya diezmo hasta la menta; con eso basta.» Lee el pergamino (Mateo 23:23).\n¿Qué faltaba a los fariseos?",
-       "respuestaCorrecta": "El juicio, la misericordia y la fe",
+       "tipo": "quien",
+       "enunciado": "«Yo ya diezmo hasta la menta; con eso basta.» Lee Mateo 23:23.\n¿Quién reprende a los fariseos que diezmaban la menta?",
+       "respuestaCorrecta": "Jesús, en el templo, antes de la cruz",
        "distractores": [
-        "El diezmo del eneldo y el comino",
-        "La ofrenda de la primera cosecha",
-        "El sacrificio por el pecado cada año"
+        "Juan el Bautista, a los fariseos en el Jordán",
+        "Pablo, ante el concilio de los fariseos",
+        "Esteban, ante el sanedrín reunido"
        ],
        "referencia": "Mateo 23:23",
-       "explicacion": "Jesús no anula el diezmo («esto era menester hacer»), pero no lo hace sustituto de la justicia."
+       "explicacion": "Jesús no anula el diezmo, pero reclama lo más grave: juicio, misericordia y fe."
       },
       {
        "tipo": "opcion",
@@ -8224,16 +8224,16 @@
        "explicacion": "Antes de subir a adorar a Dios, hubo que despojarse de lo que pertenecía al mundo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Soy libre; todo me es lícito.» Lee el pergamino (Gálatas 5:13).\n¿Para qué no debemos usar la libertad?",
-       "respuestaCorrecta": "Como ocasión a la carne",
+       "tipo": "completar",
+       "enunciado": "«Soy libre; todo me es lícito.» Completa el versículo (Gálatas 5:13):\n«…solamente que no uséis la libertad como ____ á la carne…»",
+       "respuestaCorrecta": "ocasión",
        "distractores": [
-        "Como excusa para dejar la ley de Dios",
-        "Como derecho a criticar a los hermanos",
-        "Como permiso para no servir a nadie"
+        "pretexto",
+        "permiso",
+        "excusa"
        ],
        "referencia": "Gálatas 5:13",
-       "explicacion": "La libertad cristiana es para servirse por amor, no para satisfacerse."
+       "explicacion": "La libertad cristiana es para servir por amor, no para pecar."
       }
      ],
      "dibujo": [
@@ -8585,16 +8585,16 @@
        "explicacion": "El pecado de dos sacerdotes arrastró a toda una nación."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Basta hablarles de Dios en la iglesia.» Lee el pergamino (Deuteronomio 6:6-7).\n¿Dónde se repetían?",
-       "respuestaCorrecta": "En casa, por el camino, al acostarse y al levantarse",
+       "tipo": "completar",
+       "enunciado": "«Basta hablarles de Dios en la iglesia.» Completa (Deuteronomio 6:6-7):\n«…hablarás de ellas estando en tu casa, y andando por el camino, y al ____…»",
+       "respuestaCorrecta": "acostarte",
        "distractores": [
-        "En el santuario, cada sábado y en las fiestas del año",
-        "En casa solamente, después de la cena",
-        "En el campo, junto al altar de piedras"
+        "descansar",
+        "comer",
+        "orar"
        ],
        "referencia": "Deuteronomio 6:6-7",
-       "explicacion": "La enseñanza espiritual es diaria, en la rutina, no solo en el culto."
+       "explicacion": "La enseñanza de Dios se vive en casa, a toda hora."
       },
       {
        "tipo": "opcion",
@@ -8946,16 +8946,16 @@
        "explicacion": "Los que dicen «hicimos milagros» oyen «nunca os conocí»: el nombre sin vida no salva."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Cristo me condena si fallo.» Lee el pergamino (Romanos 8:34).\n¿Qué hace Cristo a la diestra de Dios?",
-       "respuestaCorrecta": "Intercede por nosotros",
+       "tipo": "completar",
+       "enunciado": "«Cristo me condena si fallo.» Completa el versículo (Romanos 8:34):\n«…el que también ____ por nosotros.»",
+       "respuestaCorrecta": "intercede",
        "distractores": [
-        "Presenta cada pecado ante el Padre",
-        "Espera la voz del Padre para juzgar",
-        "Abre los libros para condenar a los infieles"
+        "responde",
+        "clama",
+        "se levanta"
        ],
        "referencia": "Romanos 8:34",
-       "explicacion": "Murió, resucitó e intercede: el juicio no es contra el creyente, sino por él."
+       "explicacion": "Cristo no condena: intercede por nosotros a la diestra de Dios."
       },
       {
        "tipo": "ordenar",
@@ -9331,16 +9331,16 @@
        "explicacion": "La estatua cae y la piedra llena la tierra: un reino que ya no pasa de mano."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Todo sigue igual; Dios no vendrá.» Lee el pergamino (2 Pedro 3:3-4).\n¿Qué dirán los burladores?",
-       "respuestaCorrecta": "¿Dónde está la promesa de su advenimiento?",
+       "tipo": "quien",
+       "enunciado": "«Todo sigue igual; Dios no vendrá.» Lee 2 P 3:3-4.\n¿Quién pregunta «¿Dónde está la promesa de su venida?»",
+       "respuestaCorrecta": "Los burladores de los postreros días",
        "distractores": [
-        "Que el Señor ya vino y no nos dimos cuenta",
-        "Que la promesa se cumplirá en otra generación",
-        "Que todas las cosas cambian cada día"
+        "Los discípulos, mirando al cielo tras la ascensión",
+        "Los ancianos de Israel, al pedir un rey a Samuel",
+        "Los fariseos, al pedirle una señal del cielo"
        ],
        "referencia": "2 Pedro 3:3-4",
-       "explicacion": "Burladores «según sus propias concupiscencias»: negar el regreso les conviene."
+       "explicacion": "Pedro predijo a los burladores: la tardanza no anula la promesa."
       },
       {
        "tipo": "opcion",
@@ -9716,16 +9716,16 @@
        "explicacion": "La esperanza es un cuerpo transformado, no un alma que escapa del cuerpo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«El alma no puede morir.» Lee el pergamino (Ezequiel 18:4).\n¿Qué le pasa al alma que pecare?",
-       "respuestaCorrecta": "Esa morirá",
+       "tipo": "completar",
+       "enunciado": "«El alma no puede morir.» Completa el versículo (Ezequiel 18:4):\n«…el alma que pecare, esa ____.»",
+       "respuestaCorrecta": "morirá",
        "distractores": [
-        "Esa vivirá, pero sin la presencia de Dios",
-        "Esa será purificada hasta que se arrepienta",
-        "Esa pasará a otro cuerpo, por su deuda"
+        "vivirá",
+        "huirá",
+        "callará"
        ],
        "referencia": "Ezequiel 18:4",
-       "explicacion": "Ezequiel dice «el alma que pecare, esa morirá»: el alma sí es mortal."
+       "explicacion": "El alma no es inmortal: el que peca, muere."
       }
      ],
      "dibujo": [
@@ -10053,16 +10053,16 @@
        "explicacion": "Estopa, sin raíz ni rama, y finalmente ceniza: no tormento sin fin."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«Sodoma sigue ardiendo.» Lee el pergamino (Judas 7).\n¿De qué fueron puestas por ejemplo Sodoma y Gomorra?",
-       "respuestaCorrecta": "Del juicio del fuego eterno",
+       "tipo": "completar",
+       "enunciado": "«Sodoma sigue ardiendo.» Completa el versículo (Judas 7):\n«…fueron puestas por ejemplo, sufriendo el juicio del fuego ____.»",
+       "respuestaCorrecta": "eterno",
        "distractores": [
-        "De un tormento que nunca se apaga en la llanura",
-        "De un destierro hasta el día del juicio",
-        "De una maldición que cae sobre toda la tierra"
+        "repentino",
+        "abrasador",
+        "pasajero"
        ],
        "referencia": "Judas 7",
-       "explicacion": "Sodoma no arde hoy: su fuego fue «eterno» por sus consecuencias, y sus ruinas son el ejemplo."
+       "explicacion": "Sodoma sirve de ejemplo del fuego eterno: sus efectos son definitivos, no que siga ardiendo."
       },
       {
        "tipo": "opcion",
@@ -10426,16 +10426,16 @@
        "explicacion": "Dios hará «consumación»: el pecado no tendrá una segunda oportunidad."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "«La muerte puede volver.» Lee el pergamino (Isaías 25:8).\n¿Qué hará el Señor con la muerte?",
-       "respuestaCorrecta": "La destruirá para siempre y enjugará toda lágrima",
+       "tipo": "completar",
+       "enunciado": "«La muerte puede volver.» Completa (Isaías 25:8):\n«Destruirá á la muerte para ____; y enjugará el Señor toda lágrima…»",
+       "respuestaCorrecta": "siempre",
        "distractores": [
-        "La detendrá por un tiempo hasta el último día del milenio",
-        "La enviará al abismo, atada con una cadena",
-        "La dejará vivir, pero sin dolor para el pueblo"
+        "un tiempo",
+        "el juicio",
+        "su hora"
        ],
        "referencia": "Isaías 25:8",
-       "explicacion": "«Para siempre»: la muerte desaparece, no queda en pausa."
+       "explicacion": "La muerte será destruida para siempre: no puede volver."
       },
       {
        "tipo": "opcion",

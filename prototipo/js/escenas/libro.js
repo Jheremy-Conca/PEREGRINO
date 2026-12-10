@@ -55,7 +55,7 @@ class Libro extends Phaser.Scene{
   L.slice(P.pg*9,P.pg*9+9).forEach((e,i)=>{
    const x=65+(i%3)*115,y=208+Math.floor(i/3)*112;
    const r=P.add.rectangle(x,y,104,104,e.ok?0x251d44:0x15112a).setStrokeStyle(3,e.ok?0x8d82c4:0x4a3f78).setInteractive({useHandCursor:true});
-   const im=e.tipo==='heroe'?P.add.image(x,y-14,e.h.k).setScale(.9):P.add.image(x,y-14,e.id).setScale(.7);
+   const im=e.tipo==='heroe'?P.add.image(x,y-14,e.h.k).setScale(1.1):P.add.image(x,y-14,e.id).setScale(.7);
    if(!e.ok)im.setTintFill(0x0e0a1c);
    const nm=e.tipo==='heroe'?e.h.n:e.t.e;
    const tx=T(P,x,y+32,e.ok?nm:'???',{fontSize:'7px',wordWrap:{width:96},lineSpacing:3,color:e.ok?'#f4e4bc':'#6a6c80'});
@@ -78,7 +78,7 @@ class Libro extends Phaser.Scene{
   it.push(P.add.rectangle(180,316,336,592,0xf4e4bc).setStrokeStyle(4,0x8a5a2b));
   let nm,sub,body;
   if(e.tipo==='heroe'){const h=e.h;
-   it.push(P.add.image(180,88,h.k).setScale(1.5));
+   it.push(P.add.image(180,90,h.k).setScale(1.9));
    nm=h.n;sub='HÉROE · '+h.ab.replace('\n',' ');
    body=h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BEL[h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
   else{const t=e.t;

@@ -13,7 +13,7 @@ class Select extends Phaser.Scene{
    HEROES.slice(P.hpg*3,P.hpg*3+3).forEach((h,i)=>{
     const ok=unlocked(h),x=65+i*115,sel=P.pick===h;
     const r=P.add.rectangle(x,226,104,182,sel?0x3a2f66:0x251d44).setStrokeStyle(sel?4:3,sel?0xf2b632:0x4a3f78).setInteractive({useHandCursor:true});
-    const s=P.add.image(x,186,h.k).setScale(1.1);if(!ok)s.setTintFill(0x0e0a1c);
+    const s=P.add.image(x,184,h.k).setScale(1.6);if(!ok)s.setTintFill(0x0e0a1c);
     const n=T(P,x,256,ok?h.n:'???',{fontSize:h.n.length>10&&ok?'7px':'9px',wordWrap:{width:96},lineSpacing:4});
     const d=T(P,x,292,ok?h.d:'BLOQUEADO',{fontSize:'8px',color:ok?'#3fd1b0':'#6a6c80',lineSpacing:6});
     const tw=P.tweens.add({targets:s,y:182,duration:500+i*80,yoyo:true,repeat:-1});

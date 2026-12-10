@@ -20,11 +20,12 @@ function mkBosses(sc){
   b.tiers.forEach((t,lv)=>{pix(sc,'b'+bi+'_'+lv,t.dib);if(t.dibT)pix(sc,'b'+bi+'_'+lv+'t',t.dibT)})})
 }
 function mkHeroes(sc){
+ // Cada héroe se dibuja en 16 x 20 píxeles de 3 (48 x 60), ver arte_heroes.js
  HEROES.forEach(h=>{
-  const r=[[2,1,4,3,0xf0c08a],[2,0,4,1.5,h.hair],[1.5,1,1,1.5,h.hair],[5.5,1,1,1.5,h.hair],[3,2.2,.7,.7,0x1b1630],[4.4,2.2,.7,.7,0x1b1630],[1,4,6,4,h.shirt],[0,4.5,1,2.5,0xf0c08a],[7,4.5,1,2.5,0xf0c08a],[2,8,1.7,2,0x3a2a1c],[4.3,8,1.7,2,0x3a2a1c],h.extra];
-  if(h.long)r.push([1.5,1,1,4,h.hair],[5.5,1,1,4,h.hair]);
-  if(h.beard)r.push([2.5,3,3,1.3,h.bc||0xe9e4d6]);
-  sprite(sc,h.k,6,8,10,r)
+  if(sc.textures.exists(h.k))return;
+  const G=dibujarHeroe(h),g=sc.make.graphics({x:0,y:0,add:false});
+  G.forEach((r,y)=>r.forEach((c,x)=>{if(c!=null){g.fillStyle(c,1);g.fillRect(x*3,y*3,3,3)}}));
+  g.generateTexture(h.k,HW*3,HH*3);g.destroy()
  });
  mkBosses(sc)
 }

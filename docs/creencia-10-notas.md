@@ -43,3 +43,34 @@ Los cuatro salen de la lista de antagonistas del autor o del propio pasaje, y ca
 ## 4. Cambios en el prototipo
 - Nueva mecánica: un nivel puede tener `"transformacion"` en el JSON (el generador lo escribe como `tr:`). Al ganar, el jefe cambia al dibujo `bN_Mt` en vez de romperse.
 - Dibujos `b9_0` a `b9_3` y `b9_2t` (Pablo). En el menú aparece como «SALVACIÓN».
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL REY SAÚL
+1. (opcion) 1 Samuel 15:20-23 — Saúl dice que obedeció. ¿A quién atribuye haber tomado ovejas y vacas?
+2. (opcion) Salmo 51:16-17 — ¿Qué sacrificio quiere Dios de quien ha pecado?
+3. (opcion) Proverbios 28:13 — ¿Quién alcanza misericordia?
+4. (ordenar) Salmo 32:3-5 — Ordena la experiencia de David (Salmo 32:3-5):
+5. (opcion) Romanos 2:4 — ¿Qué nos guía al arrepentimiento, según Pablo?
+
+### NIVEL 2 · INTERMEDIO · SIMÓN EL MAGO
+1. (opcion) Romanos 4:3-5 — ¿Cómo le fue contada la justicia a Abraham y qué se dice del que obra?
+2. (opcion) Tito 3:5-7 — ¿Por qué nos salvó Dios?
+3. (opcion) Efesios 2:8-9 — ¿Qué tres cosas afirma Pablo sobre la salvación?
+4. (ordenar) Zacarías 3:1-4 — Ordena la visión de Zacarías sobre Josué (Zacarías 3:1-4):
+5. (opcion) Hechos 8:18-22 — ¿Qué le ofreció Simón a los apóstoles y qué le respondió Pedro?
+
+### NIVEL 3 · PROFUNDO · SAULO DE TARSO
+1. (opcion) Santiago 2:17-22 — ¿Qué relación tuvo la fe de Abraham con sus obras?
+2. (opcion) Gálatas 5:22-23 — ¿Qué dice Pablo de la ley frente al fruto del Espíritu?
+3. (opcion) Filipenses 3:7-9 — ¿Qué hizo Pablo con sus ganancias religiosas?
+4. (ordenar) Hechos 9:3-9 — Ordena la conversión de Saulo (Hechos 9:3-9):
+5. (opcion) Gálatas 2:20 — ¿Cómo vive Pablo lo que ahora vive en la carne?
+
+### NIVEL 4 · MAESTRO · EL FARISEO
+1. (opcion) Lucas 18:10-14 — ¿Quién volvió justificado?
+2. (opcion) Filipenses 3:12-14 — ¿Qué dice Pablo de sí mismo?
+3. (opcion) 1 Juan 2:1-2 — ¿Qué responde Juan?
+4. (ordenar) 2 Pedro 1:5-6 — «Basta creer, no hay que crecer.» Ordena lo que Pedro manda añadir a la fe (2 Pedro 1:5-6):
+5. (opcion) 1 Juan 5:11-13 — ¿Para qué escribió Juan?
+

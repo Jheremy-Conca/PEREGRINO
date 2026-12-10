@@ -51,3 +51,34 @@ Textos de la declaración oficial incluidos: Jn 3:16; 1 Co 15:20-22 (15:21-22); 
 ## 4. Cambios en el prototipo
 - La creencia 9 aparece en el menú (página 2), y la 10 queda como «Próximamente».
 - Se agregaron los 4 dibujos (`b8_0` a `b8_3`).
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · LA DEUDA IMPAGABLE
+1. (opcion) Apocalipsis 5:2-5 — Nadie era digno de abrir el libro. ¿Quién lo abrió y por qué?
+2. (opcion) Apocalipsis 5:6-9 — ¿Cómo aparece quien abre el libro y por qué cantan el cántico nuevo?
+3. (opcion) Éxodo 12:12-13 — ¿Qué haría Jehová al ver la sangre en las casas?
+4. (ordenar) Génesis 22:7-8, 13-14 — Ordena la escena en el monte Moriah (Génesis 22:7-8, 13-14):
+5. (opcion) Juan 1:29 — ¿Qué dijo Juan el Bautista al ver a Jesús?
+
+### NIVEL 2 · INTERMEDIO · QUEMOS
+1. (opcion) Levítico 17:11 — ¿Por qué la sangre servía para hacer expiación?
+2. (opcion) Romanos 3:24-26 — ¿Para qué puso Dios a Cristo como propiciación?
+3. (opcion) 1 Juan 4:10 — ¿Quién dio el primer paso hacia la reconciliación?
+4. (ordenar) Levítico 4:27-31 — Ordena la ofrenda por el pecado de una persona del pueblo (Levítico 4:27-31):
+5. (opcion) Hebreos 10:10-14 — ¿En qué se diferencia Cristo de los sacerdotes que ofrecían cada día?
+
+### NIVEL 3 · PROFUNDO · EL AMO DEL PECADO
+1. (opcion) Salmo 49:7-9 — ¿Qué no puede hacer ningún hombre y por qué?
+2. (opcion) Mateo 20:28 — ¿A qué vino el Hijo del hombre?
+3. (opcion) 1 Pedro 1:18-19 — ¿Con qué no fuimos rescatados y con qué sí?
+4. (ordenar) 1 Corintios 15:21-22 — Ordena lo que dice Pablo sobre Adán y Cristo (1 Corintios 15:21-22):
+5. (opcion) 2 Corintios 5:21 — ¿Qué intercambio describe Pablo?
+
+### NIVEL 4 · MAESTRO · EL SEPULCRO SELLADO
+1. (opcion) 1 Corintios 15:14-17 — ¿Qué pasaría si no hubiera resucitado?
+2. (opcion) Lucas 24:39-43 — ¿Qué hizo Jesús para mostrar lo contrario?
+3. (opcion) 1 Corintios 15:3-8 — ¿Qué testimonio da Pablo?
+4. (ordenar) Mateo 28:1-6 — «El sepulcro se abrió por robo.» Ordena lo que pasó (Mateo 28:1-6):
+5. (opcion) Romanos 4:25 — ¿Para qué resucitó?
+

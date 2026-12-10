@@ -3007,68 +3007,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 5:2-5).\n¿Quién fue hallado digno de abrir el libro?",
+       "enunciado": "Lee el pergamino (Apocalipsis 5:2-5).\nNadie era digno de abrir el libro. ¿Quién lo abrió y por qué?",
+       "respuestaCorrecta": "El León de Judá, porque venció",
+       "distractores": [
+        "Un ángel fuerte, porque tenía la llave",
+        "Juan, porque lloró hasta ser oído",
+        "Un anciano, porque era el más sabio del cielo"
+       ],
        "referencia": "Apocalipsis 5:2-5",
-       "explicacion": "Nadie en el cielo ni en la tierra era digno; solo Cristo podía rescatarnos.",
-       "pergamino": "Vi a un ángel fuerte que pregonaba: ¿Quién es digno de abrir el libro y desatar sus sellos? Y ninguno podía. Yo lloraba mucho. Uno de los ancianos me dijo: No llores; el León de la tribu de Judá, la raíz de David, ha vencido.",
-       "respuestaCorrecta": "El León de Judá, la raíz de David",
-       "distractores": [
-        "El más anciano de los veinticuatro",
-        "Un ángel fuerte de la presencia de Dios",
-        "Juan, el apóstol que lloraba"
-       ]
+       "explicacion": "Nadie en el universo podía pagar la deuda. Solo uno venció, y nadie más."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 5:9).\n¿Con qué redimió el Cordero a gente de toda nación?",
-       "referencia": "Apocalipsis 5:9",
-       "explicacion": "El rescate no fue barato: costó la vida del Hijo de Dios.",
-       "pergamino": "Y cantaban un nuevo cántico: Digno eres de tomar el libro y de abrir sus sellos; porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje y lengua y pueblo y nación.",
-       "respuestaCorrecta": "Con su sangre",
+       "enunciado": "Lee el pergamino (Apocalipsis 5:6-9).\n¿Cómo aparece quien abre el libro y por qué cantan el cántico nuevo?",
+       "respuestaCorrecta": "Un Cordero inmolado; los redimió con su sangre",
        "distractores": [
-        "Con oro y plata del templo",
-        "Con la ley dada en el Sinaí",
-        "Con sus milagros y enseñanzas"
-       ]
+        "Un León victorioso; los libró con su espada",
+        "Un Cordero sin heridas; los libró con su poder",
+        "Un anciano en el trono; los llamó con su voz"
+       ],
+       "referencia": "Apocalipsis 5:6-9",
+       "explicacion": "El que vence es el Cordero degollado: su victoria fue su entrega."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 3:16).\n¿Qué le pasa a todo el que cree en el Hijo?",
-       "referencia": "Juan 3:16",
-       "explicacion": "La salvación nace del amor de Dios, no de que nosotros lo convenzamos.",
-       "pergamino": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
-       "respuestaCorrecta": "No se pierde y tiene vida eterna",
+       "enunciado": "Lee el pergamino (Éxodo 12:12-13).\n¿Qué haría Jehová al ver la sangre en las casas?",
+       "respuestaCorrecta": "Pasaría de largo, sin plaga de destrucción",
        "distractores": [
-        "Nunca vuelve a sufrir en esta vida",
-        "Es salvo si guarda bien la ley",
-        "Recibe riquezas y salud"
-       ]
+        "Pasaría de largo, pero heriría a los primogénitos",
+        "Entraría y heriría a los que no obedecieron",
+        "Preguntaría si eran de Israel antes de pasar"
+       ],
+       "referencia": "Éxodo 12:12-13",
+       "explicacion": "La sangre del cordero, no la bondad de las personas, protegió las casas. Una sombra de la cruz."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la escena del trono en Apocalipsis 5:",
-       "referencia": "Apocalipsis 5:2-6",
-       "explicacion": "Se anuncia un León y aparece un Cordero: Cristo venció entregándose.",
-       "pergamino": "Un ángel preguntó: ¿Quién es digno de abrir el libro? Nadie podía, y Juan lloraba. Un anciano le dijo: No llores; el León de Judá ha vencido. Y Juan miró, y vio en medio del trono un Cordero como inmolado.",
+       "enunciado": "Ordena la escena en el monte Moriah (Génesis 22:7-8, 13-14):",
        "secuenciaCorrecta": [
-        "Un ángel pregunta quién es digno",
-        "Juan llora porque nadie puede",
-        "Un anciano anuncia al León de Judá",
-        "Juan ve un Cordero como inmolado"
-       ]
+        "Isaac pregunta dónde está el cordero",
+        "Abraham responde: Dios se proveerá de cordero",
+        "Abraham ve un carnero trabado en un zarzal",
+        "Ofrece el carnero en lugar de su hijo"
+       ],
+       "referencia": "Génesis 22:7-8, 13-14",
+       "explicacion": "Dios proveyó un sustituto: una sombra anticipada del Cordero que vendría."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 6:23).\nSegún Pablo, ¿cómo se recibe la vida eterna?",
-       "referencia": "Romanos 6:23",
-       "explicacion": "Lo que ganamos es muerte; lo que Dios regala es vida.",
-       "pergamino": "Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
-       "respuestaCorrecta": "Como dádiva de Dios en Cristo",
+       "enunciado": "Lee el pergamino (Juan 1:29).\n¿Qué dijo Juan el Bautista al ver a Jesús?",
+       "respuestaCorrecta": "«El Cordero de Dios que quita el pecado del mundo»",
        "distractores": [
-        "Como paga por una vida buena",
-        "Como premio por guardar la ley",
-        "Como herencia de los padres"
-       ]
+        "«He aquí el León de Judá que juzgará al mundo entero»",
+        "«He aquí el Hijo de David que restaurará a Israel»",
+        "«He aquí el Cordero de Dios que ofrece al mundo su luz»"
+       ],
+       "referencia": "Juan 1:29",
+       "explicacion": "El Bautista ve el cumplimiento: el Cordero que no cubre el pecado, sino que lo quita."
       }
      ],
      "dibujo": [
@@ -3103,67 +3098,62 @@
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Levítico 17:11).\n¿Por qué la sangre servía para hacer expiación?",
-       "referencia": "Levítico 17:11",
-       "explicacion": "Una vida se entregaba en lugar de otra: figura de Cristo.",
-       "pergamino": "Porque la vida de la carne en la sangre está, y yo os la he dado para hacer expiación sobre el altar por vuestras almas; y la misma sangre hará expiación de la persona.",
        "respuestaCorrecta": "Porque la vida de la carne está en la sangre",
        "distractores": [
-        "Porque su color recordaba el fuego del altar",
-        "Porque calmaba la ira de los dioses",
-        "Porque el sacerdote la necesitaba para comer"
-       ]
+        "Porque la sangre purificaba el altar por sí misma",
+        "Porque Dios exigía la sangre como pago de su enojo",
+        "Porque el animal no tenía ningún pecado propio"
+       ],
+       "referencia": "Levítico 17:11",
+       "explicacion": "La sangre es vida: una vida entregada en lugar de otra. Y Dios mismo la dio para expiar."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Romanos 3:24-26).\n¿Para qué puso Dios a Cristo como propiciación?",
-       "referencia": "Romanos 3:24-26",
-       "explicacion": "La cruz muestra a la vez la justicia de Dios y su misericordia.",
-       "pergamino": "Siendo justificados gratuitamente por su gracia, mediante la redención en Cristo Jesús, a quien Dios puso como propiciación por medio de la fe en su sangre... a fin de que él sea el justo, y el que justifica al que es de la fe de Jesús.",
-       "respuestaCorrecta": "Para ser justo y justificar al que cree",
+       "respuestaCorrecta": "Para mostrar su justicia y justificar al que cree",
        "distractores": [
-        "Para calmar su enojo con un regalo",
-        "Para mostrar que el pecado no importa",
-        "Para que los hombres se justifiquen solos"
-       ]
+        "Para calmar su ira y condenar a los que fallan",
+        "Para mostrar su poder y dar vida a los muertos",
+        "Para cancelar la ley y justificar a los obedientes"
+       ],
+       "referencia": "Romanos 3:24-26",
+       "explicacion": "Dios es justo y justifica al creyente: el precio ya fue pagado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 4:10).\n¿Quién dio el primer paso, según Juan?",
-       "referencia": "1 Juan 4:10",
-       "explicacion": "No es un dios airado al que hay que aplacar: Dios mismo da el sacrificio.",
-       "pergamino": "En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados.",
-       "respuestaCorrecta": "Dios, que nos amó y envió a su Hijo",
+       "enunciado": "Lee el pergamino (1 Juan 4:10).\n¿Quién dio el primer paso hacia la reconciliación?",
+       "respuestaCorrecta": "Dios: nos amó y envió a su Hijo en propiciación",
        "distractores": [
-        "Nosotros, que amamos primero a Dios",
-        "Los sacerdotes, con sus ofrendas",
-        "Los ángeles, que rogaron por nosotros"
-       ]
+        "Nosotros: amamos a Dios y él envió a su Hijo",
+        "Los profetas: nos guiaron y Dios envió a su Hijo",
+        "Los sacerdotes: ofrecieron y Dios envió a su Hijo"
+       ],
+       "referencia": "1 Juan 4:10",
+       "explicacion": "No tuvimos que calmar a Dios: él, por amor, dio el primer paso y pagó el precio."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la ofrenda por el pecado de una persona del pueblo:",
-       "referencia": "Levítico 4:27-30",
-       "explicacion": "La mano sobre la cabeza mostraba que el pecado pasaba al sustituto.",
-       "pergamino": "Si alguna persona del pueblo pecare, traerá por su ofrenda una cabra sin defecto. Pondrá su mano sobre la cabeza de la ofrenda, y la degollará en el lugar del holocausto. El sacerdote tomará de la sangre y la pondrá sobre los cuernos del altar.",
+       "enunciado": "Ordena la ofrenda por el pecado de una persona del pueblo (Levítico 4:27-31):",
        "secuenciaCorrecta": [
+        "La persona peca por yerro",
         "Trae una cabra sin defecto",
-        "Pone su mano sobre la cabeza del animal",
-        "Lo degüella en el lugar del holocausto",
-        "El sacerdote pone la sangre en el altar"
-       ]
+        "Pone su mano sobre la cabeza y la degüella",
+        "El sacerdote hace expiación y se le perdona"
+       ],
+       "referencia": "Levítico 4:27-31",
+       "explicacion": "El pecador pone su mano en la cabeza del animal: transfiere su culpa a un sustituto."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Reyes 3:26-27).\n¿Qué hizo el rey de Moab para que su dios lo ayudara?",
-       "referencia": "2 Reyes 3:26-27",
-       "explicacion": "Los paganos daban a sus hijos para aplacar a sus dioses; Dios dio a su Hijo para salvarnos.",
-       "pergamino": "Cuando el rey de Moab vio que la batalla le era adversa, tomó a su primogénito, que había de reinar en su lugar, y lo sacrificó en holocausto sobre el muro. (Quemos era el dios de Moab: Nm 21:29.)",
-       "respuestaCorrecta": "Sacrificó a su propio hijo",
+       "enunciado": "Lee el pergamino (Hebreos 10:10-14).\n¿En qué se diferencia Cristo de los sacerdotes que ofrecían cada día?",
+       "respuestaCorrecta": "Ofreció un solo sacrificio que perfecciona para siempre",
        "distractores": [
-        "Ofreció todo el oro de su palacio",
-        "Ayunó siete días con su pueblo",
-        "Rompió las estatuas de otros dioses"
-       ]
+        "Ofreció un sacrificio cada año que perfecciona un tiempo",
+        "Ofreció muchos sacrificios, y ahora intercede en pie",
+        "Ofreció su sacrificio cada día y se sentó en la tierra"
+       ],
+       "referencia": "Hebreos 10:10-14",
+       "explicacion": "Los sacrificios se repetían porque no quitaban el pecado. El de Cristo fue único y suficiente."
       }
      ],
      "dibujo": [
@@ -3197,68 +3187,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 49:7-8).\n¿Qué no puede hacer ningún ser humano?",
-       "referencia": "Salmo 49:7-8",
-       "explicacion": "Ningún humano puede comprar la vida de otro; solo Dios puede redimir.",
-       "pergamino": "Ninguno de ellos podrá en manera alguna redimir al hermano, ni dar a Dios su rescate, porque la redención de su vida es de gran precio, y no se logrará jamás.",
-       "respuestaCorrecta": "Redimir a su hermano ni pagar su rescate",
+       "enunciado": "Lee el pergamino (Salmo 49:7-9).\n¿Qué no puede hacer ningún hombre y por qué?",
+       "respuestaCorrecta": "Redimir a su hermano; la redención es de gran precio",
        "distractores": [
-        "Perdonar a quien le ha hecho daño",
-        "Ofrecer sacrificios en el templo",
-        "Pagar sus deudas con el oro y la plata del rey"
-       ]
+        "Salvarse a sí mismo; la redención es cuestión de tiempo",
+        "Redimir a su hermano; la redención es de poco precio",
+        "Pagar su deuda; la deuda se perdona con buenas obras"
+       ],
+       "referencia": "Salmo 49:7-9",
+       "explicacion": "Ningún ser humano puede pagar la deuda de otro, ni la suya propia."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 20:28).\n¿A qué vino el Hijo del Hombre?",
-       "referencia": "Mateo 20:28",
-       "explicacion": "Rescate es el precio que libera a un esclavo: Cristo pagó con su vida.",
-       "pergamino": "Como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.",
+       "enunciado": "Lee el pergamino (Mateo 20:28).\n¿A qué vino el Hijo del hombre?",
        "respuestaCorrecta": "A servir y dar su vida en rescate",
        "distractores": [
-        "A ser servido como rey de Israel",
-        "A enseñar una nueva ley de obras",
-        "A juzgar a los que no le siguieron"
-       ]
+        "A ser servido y a recibir el reino de David",
+        "A juzgar y a dar su vida en testimonio",
+        "A enseñar y a dejar su vida como ejemplo"
+       ],
+       "referencia": "Mateo 20:28",
+       "explicacion": "El Rey vino como siervo, y su vida fue el precio del rescate."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 6:19-20).\n¿Por qué ya no somos nuestros?",
-       "referencia": "1 Corintios 6:19-20",
-       "explicacion": "Cristo nos compró del pecado; ahora vivimos para Él, también con el cuerpo.",
-       "pergamino": "¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros, y que no sois vuestros? Porque habéis sido comprados por precio; glorificad, pues, a Dios en vuestro cuerpo.",
-       "respuestaCorrecta": "Porque fuimos comprados por precio",
+       "enunciado": "Lee el pergamino (1 Pedro 1:18-19).\n¿Con qué no fuimos rescatados y con qué sí?",
+       "respuestaCorrecta": "No con oro ni plata, sino con la sangre preciosa de Cristo",
        "distractores": [
-        "Porque nacimos en una familia creyente",
-        "Porque somos esclavos de la ley",
-        "Porque así lo decidió la iglesia"
-       ]
+        "No con la ley ni los ritos, sino con las obras de Cristo",
+        "No con oro ni plata, sino con la sabiduría del evangelio",
+        "No con sangre de animales, sino con el sacrificio de los santos"
+       ],
+       "referencia": "1 Pedro 1:18-19",
+       "explicacion": "El precio fue infinitamente mayor que oro o plata: la vida del Cordero sin mancha."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que dice Pablo sobre Adán y Cristo:",
-       "referencia": "1 Corintios 15:21-22",
-       "explicacion": "Adán y Cristo representan a toda la humanidad: uno trajo muerte; el otro, vida.",
-       "pergamino": "Por cuanto la muerte entró por un hombre, también por un hombre la resurrección de los muertos. Porque así como en Adán todos mueren, también en Cristo todos serán vivificados.",
+       "enunciado": "Ordena lo que dice Pablo sobre Adán y Cristo (1 Corintios 15:21-22):",
        "secuenciaCorrecta": [
         "Por un hombre entró la muerte",
-        "Por un hombre, la resurrección",
+        "Por un hombre vino la resurrección",
         "En Adán todos mueren",
         "En Cristo todos serán vivificados"
-       ]
+       ],
+       "referencia": "1 Corintios 15:21-22",
+       "explicacion": "Dos cabezas de la humanidad: el primero nos hundió; el segundo nos levanta."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (2 Corintios 5:21).\n¿Qué intercambio describe Pablo?",
-       "referencia": "2 Corintios 5:21",
-       "explicacion": "Muerte vicaria: Cristo tomó nuestro lugar para darnos el suyo.",
-       "pergamino": "Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros fuésemos hechos justicia de Dios en él.",
-       "respuestaCorrecta": "Él fue hecho pecado; nosotros, justicia de Dios",
+       "respuestaCorrecta": "Él fue hecho pecado por nosotros; nosotros, justicia de Dios",
        "distractores": [
-        "Él recibió honra; nosotros, su poder sobre todo",
-        "Él guardó la ley; nosotros ya no debemos guardarla",
-        "Él pagó una parte; nosotros pagamos el resto"
-       ]
+        "Él fue hecho hombre por nosotros; nosotros, hijos de Dios",
+        "Él fue hecho pecado por nosotros; nosotros, siervos de Dios",
+        "Él fue hecho maldito por nosotros; nosotros, ángeles de Dios"
+       ],
+       "referencia": "2 Corintios 5:21",
+       "explicacion": "Un intercambio asombroso: nuestro pecado sobre él, su justicia sobre nosotros."
       }
      ],
      "dibujo": [
@@ -3292,68 +3277,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Basta con su muerte; la vida de Jesús no importa».\n¿Qué añade Pablo?",
-       "referencia": "Romanos 5:10",
-       "explicacion": "Necesitamos su muerte para el perdón y su vida perfecta como manto de justicia.",
-       "pergamino": "Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida.",
-       "respuestaCorrecta": "Que seremos salvos por su vida",
+       "enunciado": "«Cristo sigue muerto.» Lee el pergamino (1 Corintios 15:14-17).\n¿Qué pasaría si no hubiera resucitado?",
+       "respuestaCorrecta": "Vana la fe y la predicación; seguiríamos en pecados",
        "distractores": [
-        "Que su vida fue solo un buen ejemplo",
-        "Que su muerte no era necesaria",
-        "Que cada uno se salva por su propia vida"
-       ]
+        "Vana la ley; seguiríamos bajo la maldición del templo",
+        "Vana la predicación; pero la fe seguiría salvando",
+        "Vana la fe; pero nuestros pecados ya estarían perdonados"
+       ],
+       "referencia": "1 Corintios 15:14-17",
+       "explicacion": "Sin resurrección, el evangelio es un cuento: la fe cristiana se apoya en ese hecho."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Nos salvamos por nuestras buenas obras».\n¿Qué lugar tienen las obras?",
-       "referencia": "Efesios 2:8-10",
-       "explicacion": "Somos salvos por gracia, mediante la fe; las buenas obras vienen después, como fruto.",
-       "pergamino": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras, para que nadie se gloríe. Porque somos hechura suya, creados en Cristo Jesús para buenas obras.",
-       "respuestaCorrecta": "Son el fruto de la salvación, no su causa",
+       "enunciado": "«Fue un fantasma.» Lee el pergamino (Lucas 24:39-43).\n¿Qué hizo Jesús para mostrar lo contrario?",
+       "respuestaCorrecta": "Mostró manos y pies, y comió pescado",
        "distractores": [
-        "Son la causa de la salvación",
-        "No importan en la vida cristiana",
-        "Completan lo que le faltó a la obra de la cruz"
-       ]
+        "Les dijo que lo tocaran, pero no comió delante de ellos",
+        "Les mostró un libro profético, y comió pan con ellos",
+        "Se dejó tocar y bendijo el pan en la mesa"
+       ],
+       "referencia": "Lucas 24:39-43",
+       "explicacion": "Un cuerpo real, con huesos y carne, que comió. No una visión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Nadie lo vio vivo.» Lee el pergamino (1 Corintios 15:3-8).\n¿Qué testimonio da Pablo?",
+       "respuestaCorrecta": "Apareció a Cefas, a los doce y a quinientos",
+       "distractores": [
+        "Apareció solo a las mujeres y a Cefas en Galilea",
+        "Apareció a los doce y a los profetas de Israel",
+        "Apareció a Cefas y a más de cinco mil personas"
+       ],
+       "referencia": "1 Corintios 15:3-8",
+       "explicacion": "Pablo señala testigos que aún vivían: se podía comprobar."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la parábola del vestido de bodas:",
-       "referencia": "Mateo 22:10-13",
-       "explicacion": "No basta aceptar la invitación: necesitamos el manto de justicia de Cristo.",
-       "pergamino": "Los siervos juntaron a todos, y las bodas fueron llenas de convidados. Y entró el rey para ver a los convidados, y vio allí a un hombre que no estaba vestido de boda... Entonces dijo: Atadle y echadle en las tinieblas de afuera.",
+       "enunciado": "«El sepulcro se abrió por robo.» Ordena lo que pasó (Mateo 28:1-6):",
        "secuenciaCorrecta": [
-        "Los siervos llenan la boda de invitados",
-        "El rey entra a ver a los convidados",
-        "Ve a uno sin vestido de boda",
-        "Lo echan a las tinieblas de afuera"
-       ]
+        "Las mujeres van a ver el sepulcro",
+        "Un terremoto: el ángel remueve la piedra",
+        "Los guardas quedan como muertos",
+        "El ángel dice: Ha resucitado. Venid, ved el lugar"
+       ],
+       "referencia": "Mateo 28:1-6",
+       "explicacion": "La tumba no la abrieron ladrones: la abrió un ángel, y los guardas quedaron como muertos."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Da igual si resucitó; importa su ejemplo».\n¿Qué pasaría si Cristo no resucitó?",
-       "referencia": "1 Corintios 15:14, 17, 20",
-       "explicacion": "Sin resurrección no hay evangelio; pero Cristo resucitó.",
-       "pergamino": "Si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe... aún estáis en vuestros pecados. Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.",
-       "respuestaCorrecta": "Nuestra fe sería vana y seguiríamos en pecado",
+       "enunciado": "«Su muerte bastaba; la resurrección sobra.» Lee el pergamino (Romanos 4:25).\n¿Para qué resucitó?",
+       "respuestaCorrecta": "Para nuestra justificación",
        "distractores": [
-        "Nada cambia: su buen ejemplo basta para salvarnos",
-        "Solo los apóstoles quedarían en mal lugar",
-        "Tendríamos que esperar otro Mesías"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Alguien dice: «Jesús resucitó solo en espíritu».\n¿Qué hizo Jesús para mostrar lo contrario?",
-       "referencia": "Lucas 24:39-43",
-       "explicacion": "Resucitó con un cuerpo real: se lo podía tocar y comió delante de ellos.",
-       "pergamino": "Mirad mis manos y mis pies, que yo mismo soy; palpad, y ved; porque un espíritu no tiene carne ni huesos, como veis que yo tengo. Le dieron parte de un pez asado, y él lo tomó, y comió delante de ellos.",
-       "respuestaCorrecta": "Mostró manos y pies, y comió pescado",
-       "distractores": [
-        "Atravesó la pared sin dejar huella",
-        "Desapareció ante sus ojos al instante",
-        "Habló con ellos solo en un sueño"
-       ]
+        "Para que reinara en la tierra de inmediato",
+        "Para demostrar su fuerza ante sus enemigos",
+        "Para volver a morir por quienes no creyeron"
+       ],
+       "referencia": "Romanos 4:25",
+       "explicacion": "Murió por nuestros delitos y resucitó para declararnos justos: la obra está completa."
       }
      ],
      "dibujo": [
@@ -3400,68 +3380,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 2:37-38).\n¿Qué les dijo Pedro que hicieran?",
-       "referencia": "Hechos 2:37-38",
-       "explicacion": "El Espíritu convence de pecado; la respuesta es arrepentirse y volverse a Cristo.",
-       "pergamino": "Al oír esto, se compungieron de corazón, y dijeron: Varones hermanos, ¿qué haremos? Pedro les dijo: Arrepentíos, y bautícese cada uno en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.",
-       "respuestaCorrecta": "Arrepentirse y bautizarse en el nombre de Jesús",
+       "enunciado": "Lee el pergamino (1 Samuel 15:20-23).\nSaúl dice que obedeció. ¿A quién atribuye haber tomado ovejas y vacas?",
+       "respuestaCorrecta": "Al pueblo, que las tomó para sacrificarlas",
        "distractores": [
-        "Ofrecer un sacrificio en el templo por su pecado",
-        "Volver a sus casas y esperar una señal",
-        "Guardar la ley con más cuidado que antes"
-       ]
+        "A Samuel, que no le dio órdenes claras",
+        "A los soldados de Agag, que las escondieron",
+        "A Dios, que le pidió ofrendas en Gilgal"
+       ],
+       "referencia": "1 Samuel 15:20-23",
+       "explicacion": "Saúl se arrepentía de palabra, pero seguía repartiendo culpas. Samuel le recuerda: «Obedecer es mejor que los sacrificios»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 51:16-17).\n¿Qué sacrificio quiere Dios de quien ha pecado?",
+       "respuestaCorrecta": "El espíritu quebrantado y el corazón contrito",
+       "distractores": [
+        "Un holocausto en el altar y un corazón limpio",
+        "Un diezmo mayor y un espíritu fuerte",
+        "Un sacrificio de paz y un corazón valiente"
+       ],
+       "referencia": "Salmo 51:16-17",
+       "explicacion": "No quiere más rituales: quiere un corazón que reconozca su pecado."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Proverbios 28:13).\n¿Quién alcanza misericordia?",
+       "respuestaCorrecta": "El que confiesa sus pecados y se aparta",
+       "distractores": [
+        "El que los encubre y trata de repararlos",
+        "El que los confiesa, pero sigue en ellos",
+        "El que los olvida y no vuelve a hablar de ellos"
+       ],
        "referencia": "Proverbios 28:13",
-       "explicacion": "Arrepentirse es confesar y dejar el pecado, no solo sentir pena.",
-       "pergamino": "El que encubre sus pecados no prosperará; mas el que los confiesa y se aparta alcanzará misericordia.",
-       "respuestaCorrecta": "El que confiesa su pecado y se aparta",
-       "distractores": [
-        "El que esconde bien su pecado",
-        "El que confiesa pero sigue haciendo lo mismo",
-        "El que nunca habla de su pecado"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Samuel 15:20-21).\n¿A quién culpó Saúl por desobedecer?",
-       "referencia": "1 Samuel 15:20-24",
-       "explicacion": "Saúl se excusó y culpó a otros; el arrepentimiento verdadero no busca excusas.",
-       "pergamino": "Saúl respondió a Samuel: Antes bien he obedecido la voz del Señor... mas el pueblo tomó del botín ovejas y vacas, las primicias del anatema, para ofrecer sacrificios al Señor tu Dios.",
-       "respuestaCorrecta": "Al pueblo, que tomó del botín",
-       "distractores": [
-        "A Samuel, que llegó tarde",
-        "A los amalecitas, por haber peleado",
-        "A Dios, por darle esa orden"
-       ]
+       "explicacion": "Dos pasos juntos: confesar y apartarse. Una cosa sin la otra no alcanza."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó el día de Pentecostés:",
-       "referencia": "Hechos 2:36-41",
-       "explicacion": "La predicación de la cruz tocó los corazones y llevó a una decisión.",
-       "pergamino": "Pedro dijo: Sepa toda la casa de Israel que a este Jesús a quien vosotros crucificasteis, Dios le ha hecho Señor y Cristo. Al oír esto, se compungieron de corazón y preguntaron: ¿Qué haremos? Y se añadieron aquel día como tres mil personas.",
+       "enunciado": "Ordena la experiencia de David (Salmo 32:3-5):",
        "secuenciaCorrecta": [
-        "Pedro predica a Cristo crucificado",
-        "Se compungen de corazón",
-        "Preguntan: ¿Qué haremos?",
-        "Unos tres mil se bautizan"
-       ]
+        "Mientras calló, se envejecieron sus huesos",
+        "De día y de noche la mano de Dios pesaba sobre él",
+        "Declaró su pecado y no encubrió su iniquidad",
+        "Dios perdonó la maldad de su pecado"
+       ],
+       "referencia": "Salmo 32:3-5",
+       "explicacion": "El silencio con Dios enfermaba; la confesión trajo perdón."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Romanos 2:4).\n¿Qué nos guía al arrepentimiento, según Pablo?",
-       "referencia": "Romanos 2:4",
-       "explicacion": "Es el amor de Dios, visto en la cruz, lo que mueve el corazón a volver.",
-       "pergamino": "¿O menosprecias las riquezas de su benignidad, paciencia y longanimidad, ignorando que su benignidad te guía al arrepentimiento?",
        "respuestaCorrecta": "La benignidad de Dios",
        "distractores": [
-        "El miedo al castigo eterno",
+        "El temor al castigo de Dios",
         "La vergüenza ante los demás",
-        "El esfuerzo de cada persona"
-       ]
+        "El rigor de la ley de Dios"
+       ],
+       "referencia": "Romanos 2:4",
+       "explicacion": "Dios no empuja con miedo: guía con bondad."
       }
      ],
      "dibujo": [
@@ -3495,68 +3470,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 4:3, 9-10).\n¿Cómo le fue contada la justicia a Abraham?",
-       "referencia": "Romanos 4:3, 9-10",
-       "explicacion": "Abraham fue justificado por la fe, antes de la circuncisión y no por ella.",
-       "pergamino": "¿Qué dice la Escritura? Creyó Abraham a Dios, y le fue contado por justicia. ¿Cómo, pues, le fue contada? ¿Estando circuncidado, o no? No en la circuncisión, sino antes.",
-       "respuestaCorrecta": "Creyó a Dios, y le fue contado por justicia",
+       "enunciado": "Lee el pergamino (Romanos 4:3-5).\n¿Cómo le fue contada la justicia a Abraham y qué se dice del que obra?",
+       "respuestaCorrecta": "Por creer a Dios; al que obra se le cuenta salario por deuda",
        "distractores": [
-        "Se circuncidó, y le fue contado por justicia",
-        "Ofreció a Isaac, y por eso Dios lo salvó",
-        "Guardó toda la ley antes que existiera"
-       ]
+        "Por obedecer a Dios; al que obra se le cuenta salario por gracia",
+        "Por circuncidarse; al que obra se le cuenta salario por fe",
+        "Por creer a Dios; al que no obra se le cuenta deuda"
+       ],
+       "referencia": "Romanos 4:3-5",
+       "explicacion": "Lo que se gana con esfuerzo se cobra; la justicia de Dios se recibe como regalo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Tito 3:5).\n¿Por qué nos salvó Dios, según Pablo?",
-       "referencia": "Tito 3:5",
-       "explicacion": "La salvación no se gana: nace de la misericordia de Dios.",
-       "pergamino": "Nos salvó, no por obras de justicia que nosotros hubiéramos hecho, sino por su misericordia, por el lavamiento de la regeneración y por la renovación en el Espíritu Santo.",
-       "respuestaCorrecta": "Por su misericordia",
+       "enunciado": "Lee el pergamino (Tito 3:5-7).\n¿Por qué nos salvó Dios?",
+       "respuestaCorrecta": "Por su misericordia, no por obras de justicia",
        "distractores": [
-        "Por las obras de justicia que hicimos",
-        "Por la fe que ganamos con esfuerzo",
-        "Por la sangre de los sacrificios"
-       ]
+        "Por nuestras buenas obras, ayudadas por su misericordia",
+        "Por su ley, que nos guió hasta la regeneración",
+        "Por su justicia, al ver nuestra fe y nuestra obediencia"
+       ],
+       "referencia": "Tito 3:5-7",
+       "explicacion": "El motivo de la salvación es la misericordia de Dios, no el mérito del hombre."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 5:1).\n¿Qué tenemos al ser justificados por la fe?",
-       "referencia": "Romanos 5:1",
-       "explicacion": "Justificados, ya no somos enemigos: estamos en paz con Dios.",
-       "pergamino": "Justificados, pues, por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo.",
-       "respuestaCorrecta": "Paz para con Dios por Cristo",
+       "enunciado": "Lee el pergamino (Efesios 2:8-9).\n¿Qué tres cosas afirma Pablo sobre la salvación?",
+       "respuestaCorrecta": "Es por gracia, por medio de la fe y don de Dios",
        "distractores": [
-        "Miedo a perder la salvación",
-        "Derecho a no obedecer más la ley",
-        "Una deuda menor con Dios"
-       ]
+        "Es por obras, por medio de la fe y don de Dios",
+        "Es por gracia, por medio de la ley y don de la iglesia",
+        "Es por gracia, por medio de la fe y mérito de quien cree"
+       ],
+       "referencia": "Efesios 2:8-9",
+       "explicacion": "Don significa regalo: nadie puede presumir de haberlo conseguido."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la visión de Zacarías sobre el sumo sacerdote Josué:",
-       "referencia": "Zacarías 3:1-4",
-       "explicacion": "Así es la justificación: Dios quita nuestro pecado y nos viste con la justicia de Cristo.",
-       "pergamino": "Me mostró al sumo sacerdote Josué, y Satanás estaba a su mano derecha para acusarle. El Señor dijo: El Señor te reprenda, oh Satanás. Josué estaba vestido de vestiduras viles. Y dijo: Quitadle esas vestiduras; te he hecho vestir de ropas de gala.",
+       "enunciado": "Ordena la visión de Zacarías sobre Josué (Zacarías 3:1-4):",
        "secuenciaCorrecta": [
-        "Satanás está a su derecha para acusarlo",
-        "El Señor reprende a Satanás",
-        "Josué está vestido con ropas viles",
-        "Le quitan las ropas viles y lo visten de gala"
-       ]
+        "Satanás acusa al sumo sacerdote Josué",
+        "Jehová reprende a Satanás",
+        "Quitan a Josué sus vestimentas viles",
+        "Lo visten con ropas de gala"
+       ],
+       "referencia": "Zacarías 3:1-4",
+       "explicacion": "El acusado no tiene defensa propia; Dios mismo lo defiende y lo viste de nuevo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 8:18-22).\n¿Qué quiso hacer Simón el mago?",
-       "referencia": "Hechos 8:18-22",
-       "explicacion": "El don de Dios no se compra; Pedro le dijo que se arrepintiera.",
-       "pergamino": "Cuando vio Simón que por la imposición de las manos de los apóstoles se daba el Espíritu Santo, les ofreció dinero. Pedro le dijo: Tu dinero perezca contigo, porque has pensado que el don de Dios se obtiene con dinero. Arrepiéntete.",
-       "respuestaCorrecta": "Comprar con dinero el poder de dar el Espíritu",
+       "enunciado": "Lee el pergamino (Hechos 8:18-22).\n¿Qué le ofreció Simón a los apóstoles y qué le respondió Pedro?",
+       "respuestaCorrecta": "Dinero; que el don de Dios no se gana con dinero",
        "distractores": [
-        "Robar el poder de los apóstoles de noche",
-        "Hacer milagros más grandes que los de Pedro y Juan",
-        "Vender sus libros de magia a la iglesia"
-       ]
+        "Dinero; que el don de Dios se gana con oración",
+        "Dinero; que el don de Dios se gana con obras",
+        "Un favor; que el don de Dios es solo para apóstoles"
+       ],
+       "referencia": "Hechos 8:18-22",
+       "explicacion": "El don no se compra: se recibe con arrepentimiento."
       }
      ],
      "dibujo": [
@@ -3590,68 +3560,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 2:17, 21-22).\n¿Cómo es la fe sin obras, según Santiago?",
+       "enunciado": "Lee el pergamino (Santiago 2:17-22).\n¿Qué relación tuvo la fe de Abraham con sus obras?",
+       "respuestaCorrecta": "La fe obró con sus obras y fue perfeccionada por ellas",
+       "distractores": [
+        "Sus obras reemplazaron a su fe para justificarlo",
+        "Su fe fue perfecta antes de las obras y sin relación con ellas",
+        "Sus obras lo justificaron sin necesidad de fe"
+       ],
        "referencia": "Santiago 2:17-22",
-       "explicacion": "No nos salvan las obras, pero la fe verdadera siempre obra.",
-       "pergamino": "Así también la fe, si no tiene obras, es muerta en sí misma. ¿No fue justificado por las obras Abraham cuando ofreció a su hijo Isaac? ¿No ves que la fe actuó juntamente con sus obras, y que la fe se perfeccionó por las obras?",
-       "respuestaCorrecta": "Muerta en sí misma",
-       "distractores": [
-        "Pura y suficiente",
-        "Débil pero válida",
-        "Propia de los maestros"
-       ]
+       "explicacion": "La fe verdadera no es solo creer una doctrina (los demonios también creen): se muestra en obediencia."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 5:22-23).\n¿Cuáles son parte del fruto del Espíritu?",
+       "enunciado": "Lee el pergamino (Gálatas 5:22-23).\n¿Qué dice Pablo de la ley frente al fruto del Espíritu?",
+       "respuestaCorrecta": "Que contra tales cosas no hay ley",
+       "distractores": [
+        "Que la ley es el origen de tales cosas",
+        "Que la ley las exige para ser salvos",
+        "Que la ley las anula si son voluntarias"
+       ],
        "referencia": "Gálatas 5:22-23",
-       "explicacion": "El Espíritu cambia el carácter: ese cambio es el fruto de la salvación.",
-       "pergamino": "Mas el fruto del Espíritu es amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre, templanza; contra tales cosas no hay ley.",
-       "respuestaCorrecta": "Paciencia, benignidad y mansedumbre",
-       "distractores": [
-        "Riqueza, fama y salud abundante",
-        "Profecía, lenguas y milagros",
-        "Ayuno, diezmo y oraciones largas en público"
-       ]
+       "explicacion": "El fruto del Espíritu no sustituye a la ley: nace de un corazón cambiado, que cumple su espíritu."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Filipenses 3:7-9).\n¿Qué hizo Pablo con su propia justicia?",
-       "referencia": "Filipenses 3:7-9",
-       "explicacion": "Pablo dejó de confiar en sus méritos: su justicia ahora venía de Dios por la fe.",
-       "pergamino": "Cuantas cosas eran para mí ganancia, las he estimado como pérdida por amor de Cristo... para ganar a Cristo, y ser hallado en él, no teniendo mi propia justicia, sino la que es por la fe de Cristo.",
-       "respuestaCorrecta": "La tuvo por pérdida para ganar a Cristo",
+       "enunciado": "Lee el pergamino (Filipenses 3:7-9).\n¿Qué hizo Pablo con sus ganancias religiosas?",
+       "respuestaCorrecta": "Las estimó pérdida para ganar a Cristo",
        "distractores": [
-        "La usó para enseñar a los gentiles",
-        "La guardó como un mérito para presentar ante Dios",
-        "La sumó a la justicia de Cristo"
-       ]
+        "Las conservó, pero añadió la fe de Cristo",
+        "Las estimó útiles para ganar a Cristo y a los demás",
+        "Las abandonó para ser hallado en su propia justicia"
+       ],
+       "referencia": "Filipenses 3:7-9",
+       "explicacion": "Pablo cambió la justicia que viene de la ley por la que viene de la fe en Cristo."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la conversión de Saulo:",
-       "referencia": "Hechos 9:3-18",
-       "explicacion": "El perseguidor fue transformado: el Espíritu hace nuevas criaturas.",
-       "pergamino": "Yendo a Damasco, le rodeó un resplandor de luz del cielo; y oyó una voz: Saulo, Saulo, ¿por qué me persigues? Estuvo tres días sin ver. Ananías le impuso las manos, y le cayeron de los ojos como escamas, y recibió la vista.",
+       "enunciado": "Ordena la conversión de Saulo (Hechos 9:3-9):",
        "secuenciaCorrecta": [
-        "Una luz del cielo lo rodea en el camino",
-        "Oye: Saulo, ¿por qué me persigues?",
-        "Queda ciego tres días en Damasco",
-        "Ananías ora por él y recobra la vista"
-       ]
+        "Un resplandor del cielo lo rodea",
+        "Cae en tierra y oye la voz de Jesús",
+        "Se levanta, pero no ve a nadie",
+        "Pasa tres días sin ver ni comer"
+       ],
+       "referencia": "Hechos 9:3-9",
+       "explicacion": "El perseguidor más celoso fue detenido por Cristo mismo: la conversión es obra de Dios."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 2:20).\nSegún Pablo, ¿quién vive ahora en él?",
-       "referencia": "Gálatas 2:20",
-       "explicacion": "La vida nueva no es esforzarse más: es Cristo viviendo en nosotros.",
-       "pergamino": "Con Cristo estoy juntamente crucificado, y ya no vivo yo, mas vive Cristo en mí; y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó y se entregó a sí mismo por mí.",
-       "respuestaCorrecta": "Cristo vive en mí",
+       "enunciado": "Lee el pergamino (Gálatas 2:20).\n¿Cómo vive Pablo lo que ahora vive en la carne?",
+       "respuestaCorrecta": "En la fe del Hijo de Dios, que lo amó",
        "distractores": [
-        "Mi antiguo yo, mejorado",
-        "La ley de Moisés",
-        "Mi propia fuerza de voluntad"
-       ]
+        "Con su propio esfuerzo, ayudado por Cristo",
+        "En la ley de Moisés, que lo guía como tutor",
+        "Con la fe en sí mismo, por la que Cristo lo ama"
+       ],
+       "referencia": "Gálatas 2:20",
+       "explicacion": "Ya no vive Saulo: vive Cristo en él. La vida cristiana es unión con él, no una lista de reglas."
       }
      ],
      "transformacion": "¡Saulo no fue destruido! Jesús lo transformó en Pablo, el apóstol (Hch 9:15).",
@@ -3702,68 +3667,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Dios acepta a los que son mejores que otros».\n¿Quién volvió a su casa justificado?",
+       "enunciado": "«Dios me acepta porque soy mejor que los demás.» Lee el pergamino (Lucas 18:10-14).\n¿Quién volvió justificado?",
+       "respuestaCorrecta": "El publicano: «Sé propicio a mí pecador»",
+       "distractores": [
+        "El fariseo, que ayunaba y daba diezmos",
+        "Los dos, porque ambos oraron en el templo",
+        "Ninguno, porque ninguno ofreció sacrificio"
+       ],
        "referencia": "Lucas 18:10-14",
-       "explicacion": "Nadie es aceptado por compararse con otros, sino por la misericordia de Dios.",
-       "pergamino": "El fariseo oraba: Dios, te doy gracias porque no soy como los otros hombres; ayuno y doy diezmos. El publicano, de lejos, se golpeaba el pecho: Dios, sé propicio a mí, pecador. Os digo que este descendió a su casa justificado.",
-       "respuestaCorrecta": "El publicano, que pidió misericordia",
-       "distractores": [
-        "El fariseo, que ayunaba y daba el diezmo",
-        "Los dos, porque ambos oraron",
-        "Ninguno, porque ambos pecaron"
-       ]
+       "explicacion": "Jesús invierte el juicio: el que se humilla es el justificado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Ya soy perfecto; no tengo nada en qué crecer».\n¿Qué dijo Pablo de sí mismo?",
+       "enunciado": "«Ya llegué a la perfección.» Lee el pergamino (Filipenses 3:12-14).\n¿Qué dice Pablo de sí mismo?",
+       "respuestaCorrecta": "Que aún no es perfecto, pero prosigue a la meta",
+       "distractores": [
+        "Que ya es perfecto, pero prosigue por los demás",
+        "Que aún no es perfecto, pero ya alcanzó la meta",
+        "Que ya lo alcanzó todo, y descansa en lo hecho"
+       ],
        "referencia": "Filipenses 3:12-14",
-       "explicacion": "La santificación es obra de toda la vida; la perfección final llega cuando Cristo vuelva.",
-       "pergamino": "No que lo haya alcanzado ya, ni que ya sea perfecto; sino que prosigo... olvidando lo que queda atrás, y extendiéndome a lo que está delante, prosigo a la meta, al premio del supremo llamamiento de Dios en Cristo Jesús.",
-       "respuestaCorrecta": "Que no lo había alcanzado y seguía adelante",
-       "distractores": [
-        "Que ya era perfecto desde el día de su conversión",
-        "Que la perfección no importa para Dios",
-        "Que solo los apóstoles llegan a la meta"
-       ]
+       "explicacion": "Hasta Pablo se veía en camino: la perfección es meta, no punto de partida."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Si peco después de convertirme, ya no hay esperanza».\n¿Qué responde Juan?",
-       "referencia": "1 Juan 2:1",
-       "explicacion": "El creyente que cae no está perdido: Cristo intercede por él.",
-       "pergamino": "Hijitos míos, estas cosas os escribo para que no pequéis; y si alguno hubiere pecado, abogado tenemos para con el Padre, a Jesucristo el justo.",
-       "respuestaCorrecta": "Tenemos un abogado: Jesucristo el justo",
+       "enunciado": "«Si peco, estoy perdido.» Lee el pergamino (1 Juan 2:1-2).\n¿Qué responde Juan?",
+       "respuestaCorrecta": "Tenemos abogado ante el Padre: Jesucristo el justo",
        "distractores": [
-        "Hay que bautizarse otra vez desde el principio",
-        "Ya no hay perdón para ese pecado",
-        "Hay que pagar con buenas obras"
-       ]
+        "Tenemos que reparar el daño ante el Padre sin su ayuda",
+        "Tenemos abogado, pero solo si nunca hemos pecado",
+        "Tenemos un sacrificio por hacer ante el Padre"
+       ],
+       "referencia": "1 Juan 2:1-2",
+       "explicacion": "Juan escribe para que no pequemos, y si pecamos, tenemos quien nos defienda."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que Pedro manda añadir a la fe:",
-       "referencia": "2 Pedro 1:4-7",
-       "explicacion": "Participamos de la naturaleza divina y crecemos paso a paso en el carácter de Cristo.",
-       "pergamino": "Por medio de sus promesas llegasteis a ser participantes de la naturaleza divina. Vosotros también, poniendo toda diligencia, añadid a vuestra fe virtud; a la virtud, conocimiento; al conocimiento, dominio propio; al dominio propio, paciencia.",
+       "enunciado": "«Basta creer, no hay que crecer.» Ordena lo que Pedro manda añadir a la fe (2 Pedro 1:5-6):",
        "secuenciaCorrecta": [
-        "A la fe, virtud",
-        "A la virtud, conocimiento",
-        "Al conocimiento, dominio propio",
-        "Al dominio propio, paciencia"
-       ]
+        "En vuestra fe, virtud",
+        "En la virtud, ciencia",
+        "En la ciencia, templanza",
+        "En la templanza, paciencia"
+       ],
+       "referencia": "2 Pedro 1:5-6",
+       "explicacion": "La fe viva crece: se va añadiendo, escalón por escalón."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Nunca puedo saber si soy salvo».\n¿Qué escribió Juan para darnos seguridad?",
-       "referencia": "1 Juan 5:11-13",
-       "explicacion": "La seguridad descansa en Cristo, no en nuestros sentimientos ni en nuestros méritos.",
-       "pergamino": "Este es el testimonio: que Dios nos ha dado vida eterna; y esta vida está en su Hijo. El que tiene al Hijo, tiene la vida. Estas cosas os he escrito a vosotros que creéis, para que sepáis que tenéis vida eterna.",
-       "respuestaCorrecta": "Que el que tiene al Hijo tiene la vida",
+       "enunciado": "«Nadie puede saber si está salvo.» Lee el pergamino (1 Juan 5:11-13).\n¿Para qué escribió Juan?",
+       "respuestaCorrecta": "Para que los que creen sepan que tienen vida eterna",
        "distractores": [
-        "Que solo lo sabremos el día del juicio",
-        "Que depende de cómo me siento hoy",
-        "Que solo los pastores pueden saberlo"
-       ]
+        "Para que los que creen duden y se examinen siempre",
+        "Para que los que obran bien merezcan la vida eterna",
+        "Para que los que oyen esperen la vida eterna al final"
+       ],
+       "referencia": "1 Juan 5:11-13",
+       "explicacion": "La seguridad no viene de nuestro desempeño: viene de tener al Hijo."
       }
      ],
      "dibujo": [

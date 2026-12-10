@@ -9,7 +9,7 @@ export class Mapa extends Phaser.Scene{
  create(){
   const P=this,d=P.d,B=P.B,S=PG(P.LB)[d.b]||[0,0,0,0];stars(P);
   T(P,180,28,(ETQ[P.LB]||'unidad').toUpperCase()+' '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
-  btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Unidades',{libro:P.LB}),'8px');
+  btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Unidades',{libro:P.LB,pg:Math.floor(d.b/28)}),'8px');
   btn(P,160,58,64,26,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro',{back:{s:'Mapa',d:d}})},'8px');
   btn(P,264,58,76,26,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion',{libro:P.LB,back:{s:'Mapa',d:d}})},'8px');
   T(P,180,92,'ESTRELLAS '+S.reduce((a,b)=>a+b,0)+'/20',{fontSize:'8px',color:'#f2b632'});
@@ -28,7 +28,7 @@ export class Mapa extends Phaser.Scene{
   P.hero=P.add.image(p0[0]-52,p0[1]+10,d.hero.k).setScale(.7).setDepth(5);
   P.tweens.add({targets:P.hero,scaleY:.74,duration:500,yoyo:true,repeat:-1});
   P.info=T(P,180,566,'Toca un nivel para caminar hasta él',{fontSize:'8px',wordWrap:{width:340},lineSpacing:6,color:'#c9b98f'});
-  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true);P.scene.start('Batalla',{hero:d.hero,libro:P.LB,b:d.b,level:P.sel,studio:d.studio})},'9px');
+  P.play=btn(P,180,612,260,40,'JUGAR NIVEL',0xf2b632,()=>{if(P.sel<0)return;music(true,P.LB);P.scene.start('Batalla',{hero:d.hero,libro:P.LB,b:d.b,level:P.sel,studio:d.studio})},'9px');
   P.play.t.setColor('#1b1630');P.play.show(false);
   if(S.findIndex(v=>v===0)>=0)P.walk(Math.max(0,S.findIndex(v=>v===0)));
  }

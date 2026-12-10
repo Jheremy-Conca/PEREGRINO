@@ -23,8 +23,15 @@ export const sfx={
  win:()=>[523,659,784,1046,1318].forEach((f,i)=>beep(f,.22,'square',.08,i*.12)),
  lose:()=>[392,330,262,196].forEach((f,i)=>beep(f,.25,'triangle',.1,i*.18))
 };
-export const mel=[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0];
-export function music(on){clearInterval(mt);if(!on||muted)return;let i=0;mt=setInterval(()=>{const n=mel[i++%mel.length];if(n)beep(n,.18,'triangle',.035)},230)}
+// Una melodía por libro (notas en Hz, 0 = silencio). Cada libro suena distinto para que se sienta su ambiente.
+export const MELS={
+ creencias:[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0],
+ cc:[262,0,330,392,330,0,294,0,262,0,330,0,392,440,392,0],
+ gc:[196,0,196,233,0,196,0,175,0,175,208,0,175,0,147,0],
+ dtg:[294,0,349,0,440,0,392,349,0,294,0,330,0,349,0,0]};
+export const mel=MELS.creencias;
+let libroMusica='creencias';
+export function music(on,libro){clearInterval(mt);if(libro)libroMusica=libro;if(!on||muted)return;const m=MELS[libroMusica]||mel;let i=0;mt=setInterval(()=>{const n=m[i++%m.length];if(n)beep(n,.18,'triangle',.035)},libroMusica==='gc'?290:230)}
 
 // r = 1 si el pergamino es el texto bíblico real (Reina-Valera 1909); 0 si es paráfrasis
 export const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),oc=(a,ok,bad,ref,ex,p,r)=>({t:'completa',a,ok,bad,ref,ex,p,r}),oq=(a,ok,bad,ref,ex,p,r)=>({t:'quien',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r});

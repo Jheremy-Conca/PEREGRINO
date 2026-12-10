@@ -1,16 +1,16 @@
 // Migrado de prototipo/js/escenas/biblioteca.js (módulo ES). No cambia la lógica del juego.
 import Phaser from 'phaser'
-import {BEL,ETQ,sfx,unidades} from '../base.js'
-import {PG,T,btn,stars} from '../ui.js'
-import {EXAMEN_MIN,creenciasCompletas} from './examen.js'
+import {BEL,ETQ,silenciado,silenciar,sfx,unidades} from '../base.js'
+import {AJ,NAV,PG,T,btn,guardarAJ,stars} from '../ui.js'
+import {EXAMEN_MIN,unidadesCompletas} from './examen.js'
 // Pantallas de navegación: Inicio -> Biblioteca (libros) -> Unidades (cuadrícula del libro) -> Preparación -> Mapa.
 // CATALOGO = libros de la biblioteca. Los que no tienen contenido aún se ven apagados («próximamente»).
 // Para activar un libro nuevo basta con ponerle on:1 (su contenido ya debe estar registrado en BIBLIOTECA).
 export const CATALOGO=[
- {id:'creencias',t:'LAS 28 CREENCIAS',sub:'Lo que cree la iglesia, con la Biblia abierta',col:0xf2b632,total:28,on:1},
- {id:'cc',t:'EL CAMINO A CRISTO',sub:'Los pasos de la fe, del amor de Dios a la alegría',col:0x3fd1b0,total:13,on:1},
- {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:42,on:0},
- {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:0}];
+ {id:'creencias',t:'LAS 28 CREENCIAS',sub:'Lo que cree la iglesia, con la Biblia abierta',col:0xf2b632,total:28,on:1,tag:'DOCTRINA'},
+ {id:'cc',t:'EL CAMINO A CRISTO',sub:'Los pasos de la fe, del amor de Dios a la alegría',col:0x3fd1b0,total:13,on:1,tag:'DEVOCIONAL'},
+ {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:42,on:0,tag:'HISTORIA Y PROFECÍA'},
+ {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:0,tag:'VIDA DE JESÚS'}];
 // avance de un libro: unidades completas (nivel 4 con estrellas) y estrellas ganadas
 export function avanceLibro(id){
  const P=PG(id);let c=0,s=0;Object.keys(P).forEach(k=>{const a=P[k]||[];if(a[3]>0)c++;s+=a.reduce((x,y)=>x+y,0)});return {c,s}}
@@ -25,10 +25,45 @@ export class Inicio extends Phaser.Scene{
   const g=btn(P,180,240,260,52,'JUGAR',0xf2b632,()=>{sfx.click();P.scene.start('Biblioteca')},'12px');g.t.setColor('#1b1630');
   btn(P,180,312,260,44,'CIUDAD DE SION',0x251d44,()=>{sfx.click();P.scene.start('Sion')},'10px');
   btn(P,180,372,260,44,'LIBRO DEL PEREGRINO',0x251d44,()=>{sfx.click();P.scene.start('Libro')},'10px');
-  btn(P,180,432,260,44,'EL JUICIO',0x251d44,()=>{sfx.click();const n=creenciasCompletas().length;
-   if(n<EXAMEN_MIN){P.info.setText('EL JUICIO: examen final con las objeciones de tus creencias.\nCompleta '+EXAMEN_MIN+' creencias para abrirlo (llevas '+n+').');return}
-   P.scene.start('Preparacion',{exam:1})},'10px');
+  btn(P,180,432,260,44,'EL JUICIO',0x251d44,()=>{sfx.click();P.juicio()},'10px');
+  const E=NAV.libro&&CATALOGO.find(e=>e.id===NAV.libro&&e.on&&unidades(e.id).length>NAV.b);
+  if(E){const c=btn(P,180,486,260,36,'CONTINUAR · '+E.t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')+' '+(NAV.b+1),0x2d4f9c,()=>{sfx.click();P.scene.start('Preparacion',{libro:E.id,b:NAV.b})},E.t.length>20?'6px':'7px')}
+  btn(P,180,590,150,26,'AJUSTES',0x251d44,()=>{sfx.click();P.ajustes()},'8px');
   T(P,180,626,'Versión beta · contenido en revisión doctrinal',{fontSize:'7px',color:'#a79bd6'})
+ }
+ // Panel de ajustes: letra grande, modo daltónico y sonido
+ ajustes(){
+  const P=this,c=P.add.container(0,0).setDepth(40);
+  const bg=P.add.rectangle(180,320,360,640,0x000000,.8).setInteractive();
+  const pa=P.add.rectangle(180,300,330,340,0x251d44).setStrokeStyle(4,0xf2b632);
+  const t1=T(P,180,160,'AJUSTES',{fontSize:'12px',color:'#f2b632'});
+  const t2=T(P,180,382,'Letra grande agranda la pregunta, las respuestas y el pergamino.\nEl modo daltónico usa azul y naranja y marca OK / X en las respuestas.',{fontSize:'6px',color:'#c9b98f',wordWrap:{width:290},lineSpacing:5});
+  const f=()=>[AJ.letra?'LETRA: GRANDE':'LETRA: NORMAL',AJ.dalto?'DALTÓNICO: SÍ':'DALTÓNICO: NO',silenciado()?'SONIDO: NO':'SONIDO: SÍ'];
+  const b1=btn(P,180,208,270,40,f()[0],0x2e2552,o=>{AJ.letra=AJ.letra?0:1;guardarAJ();sfx.click();o.set(f()[0])},'9px');
+  const b2=btn(P,180,262,270,40,f()[1],0x2e2552,o=>{AJ.dalto=AJ.dalto?0:1;guardarAJ();sfx.click();o.set(f()[1])},'9px');
+  const b4=btn(P,180,316,270,40,f()[2],0x2e2552,o=>{silenciar(!silenciado());sfx.click();o.set(f()[2])},'9px');
+  const cb=btn(P,180,436,160,34,'CERRAR',0x1b1630,()=>c.destroy(),'8px');
+  c.add([bg,pa,t1,t2,b1.r,b1.t,b2.r,b2.t,b4.r,b4.t,cb.r,cb.t])
+ }
+ // Panel de «El Juicio»: un examen por libro (se abre con EXAMEN_MIN unidades completas de ese libro)
+ juicio(){
+  const P=this,c=P.add.container(0,0).setDepth(40),libros=CATALOGO.filter(e=>e.on&&unidades(e.id).length>0);
+  const bg=P.add.rectangle(180,320,360,640,0x000000,.8).setInteractive();
+  const pa=P.add.rectangle(180,320,330,70+libros.length*84+56,0x251d44).setStrokeStyle(4,0xf2b632);
+  const y0=320-(70+libros.length*84+56)/2;
+  const t1=T(P,180,y0+26,'EL JUICIO',{fontSize:'12px',color:'#f2b632'});
+  const t2=T(P,180,y0+50,'Elige el libro con el que te examinas',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:300}});
+  c.add([bg,pa,t1,t2]);
+  libros.forEach((e,k)=>{
+   const y=y0+104+k*84,n=unidadesCompletas(e.id).length,ok=n>=EXAMEN_MIN,et=ETQ[e.id]==='creencia'?'creencias':'capítulos';
+   const b=btn(P,180,y,290,70,e.t,ok?0x2e2552:0x15112a,()=>{
+    if(!ok){P.info.setText('EL JUICIO · '+e.t+': completa '+EXAMEN_MIN+' '+et+' para abrirlo (llevas '+n+').');c.destroy();return}
+    c.destroy();P.scene.start('Preparacion',{exam:1,libro:e.id})},e.t.length>24?'7px':'9px');
+   b.t.setY(y-12);
+   const s=T(P,180,y+14,ok?'LISTO · '+n+' '+et+' completos':'Faltan '+(EXAMEN_MIN-n)+' '+et+' ('+n+'/'+EXAMEN_MIN+')',{fontSize:'7px',color:ok?'#3fd1b0':'#a79bd6'});
+   c.add([b.r,b.t,s])});
+  const cb=btn(P,180,y0+70+libros.length*84+12,160,30,'CERRAR',0x1b1630,()=>c.destroy(),'8px');
+  c.add([cb.r,cb.t])
  }
 }
 
@@ -46,6 +81,8 @@ export class Biblioteca extends Phaser.Scene{
    P.add.rectangle(30,y,16,100,e.col).setAlpha(on?1:.3);
    const t=T(P,190,y-28,e.t,{fontSize:e.t.length>24?'7px':'9px',color:on?'#f4e4bc':'#8a86a0',wordWrap:{width:290},lineSpacing:4});
    const s=T(P,190,y-4,e.sub,{fontSize:'6px',color:on?'#c9b98f':'#6a6c80',wordWrap:{width:290},lineSpacing:4});
+   T(P,340,y-40,e.tag||'',{fontSize:'5px',color:on?'#a79bd6':'#4a4468'}).setOrigin(1,.5);
+   if(on&&NAV.libro===e.id)T(P,340,y-24,'ÚLTIMO: '+(ETQ[e.id]==='creencia'?'CREENCIA ':'CAP. ')+(NAV.b+1),{fontSize:'6px',color:'#f2b632'}).setOrigin(1,.5);
    if(on){
     T(P,190,y+24,av.c+'/'+e.total+' '+(ETQ[e.id]==='creencia'?'creencias':'capítulos')+' · '+av.s+' estrellas',{fontSize:'7px',color:'#3fd1b0'});
     const w=290,x0=45;P.add.rectangle(x0+w/2,y+40,w,6,0x4a3f78);if(av.c>0)P.add.rectangle(x0+(w*av.c/e.total)/2,y+40,w*av.c/e.total,6,e.col)

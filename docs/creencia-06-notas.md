@@ -51,3 +51,34 @@ Textos de la declaración oficial incluidos: Gn 1; Gn 2; Éx 20:8-11; Sal 33:6, 
 ## 4. Cambios en el prototipo
 - La creencia 6 aparece en el menú, y la 7 queda como «Próximamente». Los botones del menú se achicaron otra vez (24 px de alto, 28 px de separación) para que entren siete. **Ya no se pueden achicar más**: antes de la creencia 8 hace falta un menú por páginas o con desplazamiento.
 - Se agregaron los 4 dibujos del mundo roto (`b5_0` a `b5_3`).
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL CAOS
+1. (opcion) Génesis 1:3-5 — Después de crear la luz, ¿qué hizo Dios?
+2. (ordenar) Génesis 1:9-13 — Ordena lo que Dios hizo el tercer día (Génesis 1:9-13):
+3. (opcion) Génesis 1:14-19 — ¿Para qué hizo Dios las lumbreras del cielo?
+4. (opcion) Génesis 2:1-3 — ¿Qué hizo Dios con el séptimo día?
+5. (opcion) Salmo 33:6-9 — ¿Cómo creó Dios, según el salmista?
+
+### NIVEL 2 · INTERMEDIO · LAS EDADES SIN FIN
+1. (opcion) Éxodo 20:8-11 — ¿Qué relación establece el mandamiento entre la semana y la creación?
+2. (opcion) Hebreos 11:3 — ¿De qué fue hecho lo que se ve?
+3. (opcion) Génesis 1:20-25 — ¿Cómo debía reproducirse cada ser vivo?
+4. (ordenar) Génesis 2:8-9 — Ordena lo que Dios hizo en el huerto (Génesis 2:8-9):
+5. (opcion) Génesis 2:15-17 — ¿Qué debía hacer Adán y qué le prohibió Dios?
+
+### NIVEL 3 · PROFUNDO · EL AZAR CIEGO
+1. (opcion) Salmo 100:3 — ¿Quién nos hizo y qué somos para él?
+2. (opcion) Salmo 95:6-7 — ¿Por qué debemos arrodillarnos ante Jehová?
+3. (opcion) Isaías 45:18 — ¿Para qué creó Dios la tierra, según este versículo?
+4. (ordenar) Génesis 2:18-23 — Ordena cómo creó Dios a la mujer (Génesis 2:18-23):
+5. (opcion) Jeremías 10:10-12 — ¿Qué pasará con los dioses que no hicieron los cielos ni la tierra?
+
+### NIVEL 4 · MAESTRO · EL GRAN OLVIDO
+1. (opcion) Hebreos 4:3-4 — ¿Cómo conecta el autor el reposo con la creación?
+2. (opcion) Job 38:4-7 — ¿Qué responde Dios a Job?
+3. (opcion) Nehemías 9:6 — ¿Qué dice Nehemías?
+4. (opcion) Colosenses 1:16 — ¿Qué afirma Pablo?
+5. (ordenar) Isaías 65:17-18 — «Nada nuevo queda por esperar.» Ordena la promesa de Isaías 65:17-18:
+

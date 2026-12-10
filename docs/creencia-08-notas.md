@@ -59,3 +59,34 @@ Textos de la declaración oficial incluidos: Ap 12:4-9; Is 14:12-14; Ez 28:12-18
 | La estatua de oro | Nabucodonosor manda adorarla; tres jóvenes no se inclinan | 13 · El remanente (por confirmar) | Dn 3 |
 
 Se quitaron del plan, por débiles: Asera y Astarot, Baal-zebub, Diana de Éfeso, Tamuz y Nehustán. Pueden volver si al escribir una creencia aparece un reto que los sostenga.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · LUCIFER
+1. (opcion) Ezequiel 28:12-15 — ¿Cómo era el querubín cuando fue creado?
+2. (opcion) Ezequiel 28:16-17 — ¿A causa de qué se enalteció su corazón y qué corrompió?
+3. (opcion) Isaías 14:12-14 — ¿Qué quería llegar a ser Lucifer?
+4. (ordenar) Apocalipsis 12:7-9 — Ordena lo que pasó en el cielo (Apocalipsis 12:7-9):
+5. (opcion) 2 Pedro 2:4 — ¿Qué hizo Dios con los ángeles que pecaron?
+
+### NIVEL 2 · INTERMEDIO · MOLOC
+1. (opcion) Jeremías 32:35 — ¿Qué dice Dios del sacrificio de hijos a Moloc?
+2. (opcion) Levítico 18:21 — ¿Qué prohíbe Dios y qué se contamina con ello?
+3. (opcion) Deuteronomio 32:16-17; 1 Corintios 10:20 — ¿A quién ofrecían en realidad los sacrificios a dioses ajenos?
+4. (ordenar) Job 1:8-12 — Ordena lo que dijo y pidió Satanás sobre Job (Job 1:8-12):
+5. (opcion) Job 2:3-6 — Tras perderlo todo, ¿qué dice Jehová de Job y qué pide Satán?
+
+### NIVEL 3 · PROFUNDO · BAAL
+1. (opcion) Mateo 4:8-10 — ¿Qué ofreció Satanás a Jesús y qué respondió Jesús?
+2. (opcion) 1 Juan 3:4, 8 — ¿Cómo define Juan el pecado y para qué vino el Hijo de Dios?
+3. (opcion) 1 Reyes 18:21 — ¿Qué le reprochó Elías al pueblo?
+4. (ordenar) 1 Reyes 18:36-39 — Ordena lo que pasó en el Carmelo (1 Reyes 18:36-39):
+5. (opcion) 1 Reyes 18:26-27 — ¿Cómo se burló Elías de los profetas de Baal?
+
+### NIVEL 4 · MAESTRO · EL GRAN DRAGÓN
+1. (opcion) Mateo 13:27-28 — ¿Qué responde el padre de familia?
+2. (opcion) Juan 12:31-32 — ¿Qué dijo Jesús al hablar de la cruz?
+3. (opcion) 2 Corintios 11:14 — ¿Cómo se presenta Satanás?
+4. (ordenar) Efesios 6:14-17 — «No tengo con qué defenderme.» Ordena la armadura de Dios (Efesios 6:14-17):
+5. (opcion) 2 Reyes 6:15-17 — ¿Qué vio el criado cuando Dios le abrió los ojos?
+

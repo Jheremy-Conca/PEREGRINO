@@ -52,3 +52,34 @@ Textos de la declaración oficial incluidos: Gn 1:26-28; Gn 2:7; Sal 8:4-8 (8:4-
 - La creencia 7 aparece en el menú, y la 8 queda como «Próximamente».
 - **El menú de creencias ahora va por páginas**: 5 creencias por página, con botones `<` y `>` y el texto «PÁGINA 1 / 2». Así caben las 28.
 - Se agregaron los 4 dibujos de la vasija (`b6_0` a `b6_3`).
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL SIN ORIGEN
+1. (opcion) Génesis 1:26-28 — ¿Según qué modelo hizo Dios al hombre y sobre qué le dio dominio?
+2. (opcion) Génesis 9:6; Santiago 3:9 — ¿Por qué no se debe derramar sangre ni maldecir a otro?
+3. (opcion) Hechos 17:24-26 — ¿De qué hizo Dios a todas las naciones y qué les fijó?
+4. (ordenar) Lucas 3:36-38 — Ordena la genealogía de Lucas, de Noé hacia el principio (Lucas 3:36-38):
+5. (opcion) Salmo 8:4-6 — ¿Cómo hizo Dios al hombre respecto de los ángeles y de qué lo coronó?
+
+### NIVEL 2 · INTERMEDIO · EL ALMA FUGITIVA
+1. (opcion) Génesis 2:7 — Dios formó al hombre del polvo y alentó soplo de vida. ¿Qué fue el hombre?
+2. (opcion) Génesis 7:21-22 — ¿Qué tenían en común hombres y animales que murieron en el diluvio?
+3. (opcion) Salmo 146:3-4; Eclesiastés 9:10 — ¿Qué pasa con el que muere?
+4. (ordenar) 1 Tesalonicenses 5:23 — Ordena la oración de Pablo por los tesalonicenses (1 Tesalonicenses 5:23):
+5. (opcion) Mateo 10:28 — Según Jesús, ¿qué puede destruir Dios?
+
+### NIVEL 3 · PROFUNDO · LA PRIMERA MENTIRA
+1. (opcion) Génesis 3:1-5 — ¿Qué le dijo la serpiente a Eva sobre el fruto?
+2. (opcion) Génesis 3:6 — ¿Qué vio Eva en el árbol antes de comer?
+3. (ordenar) Génesis 3:7-8 — Ordena lo que pasó justo después de comer el fruto (Génesis 3:7-8):
+4. (opcion) Génesis 3:9-13 — Cuando Dios le preguntó, ¿qué hizo Adán?
+5. (opcion) Romanos 5:12-14 — ¿Cómo pasó la muerte a todos los hombres?
+
+### NIVEL 4 · MAESTRO · EL CORAZÓN DE PIEDRA
+1. (opcion) Salmo 51:5-10 — ¿Qué dice David?
+2. (opcion) Isaías 64:6 — ¿Cómo ve Dios nuestras justicias?
+3. (opcion) Génesis 3:15 — ¿Qué esperanza dio?
+4. (ordenar) Efesios 1:4-6 — Ordena el plan de Dios para rescatarnos (Efesios 1:4-6):
+5. (opcion) 2 Corintios 5:17-20 — ¿De dónde viene la restauración?
+

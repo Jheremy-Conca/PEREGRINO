@@ -60,3 +60,34 @@ El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrina
 - Reto 3.5: ahora es Ap 13:16-17, la marca de la bestia (honrar el domingo sabiendo que no es el día de Dios). Sale Mt 7:21.
 - Reto 4.5 y ficha de Babilonia: Babilonia son las iglesias apóstatas, Roma papal y el protestantismo que dejó la Reforma.
 - La decisión anterior «no se nombra a ninguna iglesia» queda sin efecto.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · JEZABEL
+1. (opcion) 1 Pedro 3:20; Génesis 7:1 — ¿Cuántos se salvaron en el arca y qué dijo Jehová de Noé?
+2. (opcion) Isaías 10:20-22 — ¿En quién se apoyará el resto de Israel?
+3. (opcion) 1 Reyes 19:18 — Elías creía estar solo. ¿Cuántos fieles dejó Dios en Israel?
+4. (ordenar) 1 Reyes 19:1-4 — Ordena lo que hizo Elías tras la amenaza de Jezabel (1 Reyes 19:1-4):
+5. (opcion) Apocalipsis 14:1-5 — ¿Qué distingue a los que están con el Cordero en el monte de Sión?
+
+### NIVEL 2 · INTERMEDIO · EL LOBO RAPAZ
+1. (opcion) Hechos 20:29-30 — ¿De dónde surgirían los que hablan cosas perversas?
+2. (opcion) Mateo 24:23-25 — ¿Qué harán los falsos Cristos y falsos profetas?
+3. (opcion) 2 Tesalonicenses 2:3-4 — ¿Qué vendría antes del día del Señor?
+4. (ordenar) Apocalipsis 12:13-16 — Ordena la persecución de la mujer (Apocalipsis 12:13-16):
+5. (opcion) Apocalipsis 13:3-5 — ¿Qué se le dio a la bestia?
+
+### NIVEL 3 · PROFUNDO · EL FALSO PROFETA
+1. (opcion) Apocalipsis 12:17 — ¿Cómo describe el texto al resto de la simiente de la mujer?
+2. (opcion) Apocalipsis 19:10 — Juan quiso adorar al ángel. ¿Qué le respondió?
+3. (opcion) Apocalipsis 13:11-14 — ¿Cómo era la segunda bestia y con qué engañaba?
+4. (ordenar) Daniel 6:10 — Ordena lo que hizo Daniel ante el decreto (Daniel 6:10):
+5. (opcion) Apocalipsis 13:16-17 — ¿Qué restricción se impone a los que no tienen la marca?
+
+### NIVEL 4 · MAESTRO · BABILONIA LA GRANDE
+1. (opcion) Apocalipsis 14:6-7 — ¿Qué predica el primer ángel?
+2. (opcion) Apocalipsis 14:8 — ¿Qué anuncia el segundo ángel?
+3. (opcion) Apocalipsis 14:9-12 — ¿Cómo termina la advertencia del tercer ángel?
+4. (ordenar) Apocalipsis 18:4-5 — Ordena el llamado final de Dios (Apocalipsis 18:4-5):
+5. (opcion) Mateo 24:14 — ¿Qué debe ocurrir antes del fin?
+

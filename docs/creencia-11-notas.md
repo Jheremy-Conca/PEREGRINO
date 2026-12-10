@@ -46,3 +46,34 @@ Textos de la declaración oficial incluidos: Col 1:13-14; Lc 10:17-20; Ef 6:12-1
 ## 4. Cambios en el prototipo
 - La creencia 11 aparece en el menú (página 3), y la 12 queda como «Próximamente».
 - Se agregaron los dibujos `b10_0` a `b10_3` y `b10_1t` (Nabucodonosor transformado).
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · LEGIÓN
+1. (opcion) Colosenses 1:13-14 — ¿Qué hizo Dios por nosotros respecto de la potestad de las tinieblas?
+2. (opcion) Lucas 10:17-20 — Los setenta celebran sujetar demonios. ¿De qué manda Jesús gozarse?
+3. (opcion) Marcos 5:2-9 — ¿Qué no pudo hacer nadie con el hombre y cómo se llamó a sí mismo?
+4. (ordenar) Marcos 4:26-28 — Ordena cómo crece la semilla (Marcos 4:26-28):
+5. (opcion) Marcos 5:15 — ¿Cómo encontraron al hombre que había tenido la legión?
+
+### NIVEL 2 · INTERMEDIO · NABUCODONOSOR
+1. (opcion) Juan 12:24 — ¿Qué condición pone Jesús para que el grano dé mucho fruto?
+2. (opcion) Romanos 6:3-4 — ¿A qué nos une el bautismo y para qué?
+3. (opcion) Colosenses 3:9-10 — ¿De qué nos despojamos y de qué nos vestimos?
+4. (ordenar) Daniel 4:30-33 — Ordena lo que le pasó a Nabucodonosor (Daniel 4:30-33):
+5. (opcion) Daniel 4:34-37 — ¿Qué reconoció Nabucodonosor al volverle el sentido?
+
+### NIVEL 3 · PROFUNDO · SANBALAT
+1. (opcion) Salmo 119:9-11 — ¿Cómo limpia el joven su camino y qué hizo el salmista con la Palabra?
+2. (opcion) Juan 15:4-5 — ¿Qué dice Jesús del pámpano separado de la vid?
+3. (opcion) Filipenses 1:6 — ¿Quién termina la obra que comenzó en nosotros?
+4. (ordenar) Nehemías 4:15-18 — Ordena lo que hicieron los constructores de Nehemías (Nehemías 4:15-18):
+5. (opcion) Nehemías 4:1-3 — ¿Cómo se burló Tobías del muro?
+
+### NIVEL 4 · MAESTRO · GOLIAT
+1. (opcion) Romanos 6:1-2 — ¿Qué responde Pablo?
+2. (opcion) Hebreos 10:24-25 — ¿Qué no debemos dejar y para qué?
+3. (opcion) Mateo 20:25-27 — ¿Qué dice Jesús?
+4. (ordenar) 1 Samuel 17:38-40 — «Eres pequeño; no puedes ganar.» Ordena lo que hizo David (1 Samuel 17:38-40):
+5. (opcion) 1 Samuel 17:45-47; 1 Juan 4:4 — ¿Dónde está la fuerza?
+

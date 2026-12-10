@@ -46,3 +46,34 @@ Textos de la declaración oficial incluidos: Hch 16:30-33 · Hch 22:16 · Mt 28:
 ## 4. Cambios en el prototipo
 - La creencia 15 aparece en el menú, y la 16 queda como «Próximamente».
 - Se agregaron los dibujos `b14_0` a `b14_3` (y `b14_2t`, Naamán sanado), Felipe y Naamán como personajes desbloqueables.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL ATAJO
+1. (opcion) Mateo 3:13-15 — Juan lo resistía. ¿Por qué insistió Jesús en ser bautizado?
+2. (opcion) Hechos 8:35-39 — ¿Qué hicieron Felipe y el eunuco al llegar al agua?
+3. (opcion) Juan 3:22-23 — ¿Por qué bautizaba Juan en Enón?
+4. (ordenar) Hechos 8:26-29 — Ordena cómo llegó Felipe al eunuco (Hechos 8:26-29):
+5. (opcion) Marcos 16:15-16 — ¿Qué dice Jesús del que cree y es bautizado, y del que no cree?
+
+### NIVEL 2 · INTERMEDIO · EL VIEJO HOMBRE
+1. (opcion) Colosenses 2:12 — ¿Qué dos acciones describe Pablo en el bautismo?
+2. (opcion) Romanos 6:5-6 — ¿Qué fue crucificado juntamente con Cristo?
+3. (opcion) 1 Corintios 10:1-2 — ¿En qué fueron bautizados los padres de Israel?
+4. (ordenar) Éxodo 14:21-22 — Ordena el paso del mar Rojo (Éxodo 14:21-22):
+5. (opcion) Juan 3:3-5 — ¿Qué necesita quien quiere entrar al reino de Dios?
+
+### NIVEL 3 · PROFUNDO · NAAMÁN
+1. (opcion) 2 Reyes 5:1-4 — ¿Quién habló a Naamán del profeta de Samaria?
+2. (ordenar) 2 Reyes 5:10-14 — Ordena lo que pasó con Naamán (2 Reyes 5:10-14):
+3. (opcion) Mateo 3:7-8 — ¿Qué exigió Juan a los fariseos que venían a su bautismo?
+4. (opcion) Hechos 16:30-33 — ¿Cuándo se bautizó el carcelero?
+5. (opcion) Romanos 10:14-17 — ¿Cómo viene la fe?
+
+### NIVEL 4 · MAESTRO · LA EXCUSA
+1. (opcion) 1 Corintios 10:11-12 — ¿Qué dice Pablo?
+2. (opcion) Hechos 22:16 — ¿Qué le dijo Ananías a Saulo?
+3. (opcion) Mateo 19:13-14 — ¿Qué dijo Jesús?
+4. (ordenar) Hechos 16:13-15 — «Solo hombres se bautizan.» Ordena lo que pasó con Lidia (Hechos 16:13-15):
+5. (opcion) 1 Pedro 3:21 — ¿Qué dice Pedro?
+

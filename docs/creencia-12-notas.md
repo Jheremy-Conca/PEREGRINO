@@ -51,3 +51,34 @@ Textos de la declaración oficial incluidos: Gn 12:3 · Mt 16:13-20 · Mt 28:19-
 ## 4. Cambios en el prototipo
 - La creencia 12 aparece en el menú, y la 13 queda como «Próximamente».
 - Se agregaron los dibujos `b11_0` a `b11_3` y la personaje desbloqueable Priscila.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL FARAÓN
+1. (opcion) Génesis 12:1-3 — ¿Qué prometió Dios a Abram al llamarlo?
+2. (opcion) Mateo 16:15-18 — ¿Qué confesó Pedro y qué prometió Jesús?
+3. (opcion) Éxodo 5:1-2 — ¿Qué pidió Dios por Moisés y qué respondió Faraón?
+4. (ordenar) 1 Pedro 2:9 — Ordena los títulos del pueblo de Dios (1 Pedro 2:9):
+5. (opcion) Éxodo 12:31 — ¿Qué ordenó Faraón aquella noche?
+
+### NIVEL 2 · INTERMEDIO · DIÓTREFES
+1. (opcion) 1 Corintios 12:14-21 — ¿Qué no puede decir el ojo a la mano?
+2. (opcion) 1 Pedro 2:4-5 — ¿Qué es Cristo y qué somos nosotros?
+3. (opcion) Efesios 2:19-22 — ¿Sobre qué está edificada la iglesia y quién es la piedra angular?
+4. (ordenar) Hechos 2:41-47 — Ordena lo que pasó el día de Pentecostés (Hechos 2:41-47):
+5. (opcion) 3 Juan 9-10 — ¿Qué hacía Diótrefes?
+
+### NIVEL 3 · PROFUNDO · ANÁS Y CAIFÁS
+1. (opcion) Hechos 4:18-20 — ¿Qué respondieron Pedro y Juan al ordenarles callar?
+2. (opcion) 1 Timoteo 3:15 — ¿Cómo llama Pablo a la iglesia?
+3. (opcion) Mateo 28:18-20 — ¿Qué manda Jesús después de decir que tiene toda potestad?
+4. (ordenar) Hechos 6:1-6 — Ordena cómo resolvió la iglesia el problema de las viudas (Hechos 6:1-6):
+5. (opcion) Hechos 5:27-29 — ¿Qué respondió Pedro cuando el concilio los acusó?
+
+### NIVEL 4 · MAESTRO · CORÉ
+1. (opcion) Mateo 13:29-30 — ¿Qué responde el dueño del campo?
+2. (opcion) Números 16:1-5 — ¿Qué hizo Moisés al oírlos?
+3. (opcion) 2 Corintios 2:6-8 — ¿Qué pide Pablo?
+4. (ordenar) Mateo 18:15-17 — «Si alguien falla, que lo sepa todo el mundo.» Ordena los pasos de Jesús (Mateo 18:15-17):
+5. (opcion) Efesios 5:25-27 — ¿Qué hará Cristo?
+

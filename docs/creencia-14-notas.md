@@ -45,3 +45,34 @@ Textos de la declaración oficial incluidos: Ro 12:4-5 · Sal 133:1 · Gá 3:27-
 ## 4. Cambios en el prototipo
 - La creencia 14 aparece en el menú, y la 15 queda como «Próximamente».
 - Se agregaron los dibujos `b13_0` a `b13_3` y Rut como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · LA DISCORDIA
+1. (opcion) Juan 17:20-23 — ¿Para qué ruega Jesús que sus seguidores sean uno?
+2. (opcion) Romanos 12:4-5 — ¿Qué dice Pablo de nuestros miembros?
+3. (opcion) Rut 1:14-17 — ¿Qué hizo Rut cuando Noemí le pidió volver a su pueblo?
+4. (ordenar) Salmo 133:1-3 — Ordena la imagen de David sobre la unidad (Salmo 133:1-3):
+5. (opcion) Hechos 4:32 — ¿Qué decían los creyentes de lo que poseían?
+
+### NIVEL 2 · INTERMEDIO · LA PARED INTERMEDIA
+1. (opcion) Juan 4:7-10 — ¿Qué le pidió Jesús a la samaritana y de qué se extrañó ella?
+2. (opcion) Gálatas 3:27-29 — ¿Qué dice Pablo de judíos, griegos, siervos y libres?
+3. (opcion) Hechos 10:34-35 — ¿Qué descubrió Pedro sobre Dios?
+4. (ordenar) Efesios 2:14-16 — Ordena lo que hizo Cristo (Efesios 2:14-16):
+5. (opcion) Santiago 2:2-4 — ¿Qué error describe Santiago en la congregación?
+
+### NIVEL 3 · PROFUNDO · ABSALÓN
+1. (opcion) Efesios 4:4-6 — ¿Qué enumera Pablo como único?
+2. (opcion) 1 Corintios 1:10-13 — ¿Qué pregunta Pablo ante «yo soy de Pablo, yo de Apolos»?
+3. (opcion) 2 Samuel 15:10 — ¿Qué mandó hacer Absalón?
+4. (ordenar) 2 Samuel 15:2-6 — Ordena cómo conquistó Absalón el corazón de Israel (2 Samuel 15:2-6):
+5. (opcion) Efesios 4:11-15 — ¿Para qué dio Cristo apóstoles, profetas y pastores?
+
+### NIVEL 4 · MAESTRO · LA RAÍZ DE AMARGURA
+1. (opcion) Hebreos 12:15 — ¿Qué puede hacer una raíz de amargura?
+2. (opcion) Colosenses 3:13-14 — ¿Qué manda Pablo?
+3. (opcion) Mateo 25:35-40 — ¿Qué dice Jesús?
+4. (ordenar) Gálatas 2:11-14 — «Los líderes no se corrigen.» Ordena lo que pasó en Antioquía (Gálatas 2:11-14):
+5. (opcion) 1 Juan 4:20-21 — ¿Qué dice Juan?
+

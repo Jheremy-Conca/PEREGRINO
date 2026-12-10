@@ -61,10 +61,10 @@ registrarUnidad("cc",{num:5,n:"CONSAGRACIÓN",ally:"",piece:"Altar del Sacrifici
  {n:"NIVEL 3 · PROFUNDO",
   s:"Lo que cuesta",
   e:"EL JOVEN RICO",
-  ef:"Una figura que se aleja con sacos de oro, de espaldas, cabizbajo.\n\nSu mentira: «Tengo mucho que perder si me entrego del todo.»\n\nCómo vencerlo: Cristo mira con amor y pide lo que estorba: la entrega vale más que lo perdido (Fil 3:7-8).",
+  ef:"Un joven de ropa fina, con una bolsa de monedas y la mirada triste.\n\nSu mentira: «Tengo mucho que perder si me entrego del todo.»\n\nCómo vencerlo: Cristo mira con amor y pide lo que estorba: la entrega vale más que lo perdido (Fil 3:7-8).",
   tint:0xffd9a0,
   hc:20,
-  k:"idea",
+  k:"persona",
   dib:[
    "..................",
    ".SSSSSSSSSSSSSSSS.",

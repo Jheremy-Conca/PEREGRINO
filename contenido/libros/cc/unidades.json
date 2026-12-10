@@ -660,12 +660,12 @@
     {
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Sin excusas, sin orgullo",
-     "jefe": "EL ORGULLO DEL JUSTO",
-     "tipoJefe": "idea",
+     "jefe": "EL FARISEO",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Un hombre de manto limpio que mira a otros desde arriba.",
+      "aspecto": "Un fariseo de manto largo, con filacterias y la barbilla bien alta.",
       "mentira": "«Yo no soy tan malo; no necesito un salvador.»",
-      "comoVencerlo": "La salvación es don de Dios, no obra nuestra (Ef 2:8-9); el que se humilla es justificado (Lc 18)."
+      "comoVencerlo": "El publicano salió justificado y el fariseo no: quien no siente necesidad nada recibe (Lc 18:9-14)."
      },
      "costoPistaLuz": 30,
      "nodos": [
@@ -854,12 +854,12 @@
     {
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Lo falso y lo verdadero",
-     "jefe": "LA MÁSCARA DEL ARREPENTIDO",
-     "tipoJefe": "idea",
+     "jefe": "EL REY MANASÉS",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Un rostro de lágrimas pintadas sobre una cara dura.",
-      "mentira": "«Basta con decir lo siento y que me vean triste.»",
-      "comoVencerlo": "El verdadero arrepentimiento llega al corazón, no solo a la ropa (Jl 2:13)."
+      "aspecto": "Un rey cargado de ídolos, con grilletes en las manos y la corona torcida.",
+      "mentira": "«Un rey como yo no necesita arrepentirse; mi poder me justifica.»",
+      "comoVencerlo": "Dios no lo destruyó: lo humilló, lo escuchó y lo restauró (2 Cr 33:12-13)."
      },
      "costoPistaLuz": 15,
      "nodos": [
@@ -926,6 +926,23 @@
       }
      ],
      "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ],
+     "transformacion": "¡Manasés no fue destruido! Se humilló ante el Dios de sus padres y el Señor lo restauró (2 Cr 33:12-13).",
+     "dibujoTransformado": [
       "..................",
       "..PPPPPPPPPPPPPP..",
       ".PPPPPPPPPPPPPPPP.",
@@ -1698,9 +1715,9 @@
      "nombre": "NIVEL 3 · PROFUNDO",
      "subtitulo": "Lo que cuesta",
      "jefe": "EL JOVEN RICO",
-     "tipoJefe": "idea",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Una figura que se aleja con sacos de oro, de espaldas, cabizbajo.",
+      "aspecto": "Un joven de ropa fina, con una bolsa de monedas y la mirada triste.",
       "mentira": "«Tengo mucho que perder si me entrego del todo.»",
       "comoVencerlo": "Cristo mira con amor y pide lo que estorba: la entrega vale más que lo perdido (Fil 3:7-8)."
      },
@@ -2268,12 +2285,12 @@
     {
      "nombre": "NIVEL 1 · BÁSICO",
      "subtitulo": "Nueva criatura",
-     "jefe": "EL ÁRBOL SIN FRUTO",
-     "tipoJefe": "idea",
+     "jefe": "EL CARCELERO DE FILIPOS",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Un árbol seco con un cartel de «Señor, Señor» colgado de una rama.",
-      "mentira": "«Con llamarlo Señor y asistir ya soy su discípulo.»",
-      "comoVencerlo": "El discípulo verdadero es una nueva criatura y se conoce por sus frutos (2 Co 5:17; Mt 7:20)."
+      "aspecto": "Un guardia de cárcel con la espada en alto, a punto de quitarse la vida.",
+      "mentira": "«Mi deber y mi trabajo me bastan; yo no necesito ser salvo.»",
+      "comoVencerlo": "Creyó en el Señor Jesucristo y fue renovado: lavó las heridas de los presos (Hch 16:31-34)."
      },
      "costoPistaLuz": 10,
      "nodos": [
@@ -2339,6 +2356,23 @@
       }
      ],
      "dibujo": [
+      "..................",
+      "..................",
+      "....bBBBBBBBBb....",
+      "..bBb...bb...bBb..",
+      ".bB............Bb.",
+      "bB..............Bb",
+      "B................B",
+      "B................B",
+      "bB..............Bb",
+      ".bB............Bb.",
+      "..bBb...bb...bBb..",
+      "....bBBBBBBBBb....",
+      "........RR........",
+      "........RR........"
+     ],
+     "transformacion": "¡El carcelero no fue destruido! Preguntó «¿qué debo hacer para ser salvo?» y se bautizó con toda su casa (Hch 16:30-33).",
+     "dibujoTransformado": [
       "..................",
       "..................",
       "....bBBBBBBBBb....",
@@ -3110,12 +3144,12 @@
     {
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Servir como Cristo",
-     "jefe": "LA COMODIDAD",
-     "tipoJefe": "idea",
+     "jefe": "EL SIERVO PEREZOSO",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Una butaca enorme con un cojín en forma de nube.",
+      "aspecto": "Un siervo con los brazos cruzados junto a un talento enterrado.",
       "mentira": "«Servir es tarea de unos pocos; yo ya hago bastante.»",
-      "comoVencerlo": "Cristo vino a servir y dar su vida; su ejemplo nos llama a hacer lo mismo (Mt 20:28)."
+      "comoVencerlo": "El talento escondido se pierde; el que usa lo que recibe, crece (Mt 25:14-30)."
      },
      "costoPistaLuz": 15,
      "nodos": [
@@ -3862,12 +3896,12 @@
     {
      "nombre": "NIVEL 2 · INTERMEDIO",
      "subtitulo": "Constancia",
-     "jefe": "LA PRISA",
-     "tipoJefe": "idea",
+     "jefe": "JONÁS EL FUGITIVO",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Un reloj con piernas que corre sin llegar.",
-      "mentira": "«No tengo tiempo; con una frase corta basta.»",
-      "comoVencerlo": "Orar es hábito y relación: sin cesar, a toda hora, con gratitud (1 Ts 5:16-18)."
+      "aspecto": "Un profeta embozado que huye hacia el puerto, dando la espalda a Nínive.",
+      "mentira": "«Si huyo de Dios y de mi tarea, no tendré que obedecer.»",
+      "comoVencerlo": "Desde el vientre del pez oró, y Dios lo escuchó y lo envió de nuevo (Jon 2:1-2, 10)."
      },
      "costoPistaLuz": 15,
      "nodos": [
@@ -3934,6 +3968,23 @@
       }
      ],
      "dibujo": [
+      "..................",
+      "..................",
+      "....GGGGGGGGGG....",
+      "..GGWWWWWWWWWWGG..",
+      ".GWWWWWKKKKWWWWWG.",
+      ".GWWWWWKKKKWWWWWG.",
+      "GWWWWWWKKKKWWWWWWG",
+      "GWWKKKKKKKKKKKKWWG",
+      "GWWWWWWKKKKWWWWWWG",
+      ".GWWWWWWWWWWWWWWG.",
+      ".GGWWWWWWWWWWWWGG.",
+      "...GGGGGGGGGGGG...",
+      "..................",
+      ".................."
+     ],
+     "transformacion": "¡Jonás no fue destruido! Desde el vientre del pez oró y Jehová lo escuchó (Jon 2:1-2).",
+     "dibujoTransformado": [
       "..................",
       "..................",
       "....GGGGGGGGGG....",
@@ -4420,12 +4471,12 @@
     {
      "nombre": "NIVEL 4 · MAESTRO",
      "subtitulo": "Confiar sin ver",
-     "jefe": "EL TOMÁS INCRÉDULO",
-     "tipoJefe": "idea",
+     "jefe": "TOMÁS EL INCRÉDULO",
+     "tipoJefe": "persona",
      "jefeFicha": {
-      "aspecto": "Una mano que busca una herida entre las sombras.",
+      "aspecto": "Un discípulo con los brazos cruzados que exige ver las marcas en las manos.",
       "mentira": "«Solo creeré cuando lo vea con mis propios ojos.»",
-      "comoVencerlo": "Dichosos los que no vieron y creyeron; Dios es fiel a sus promesas (Jn 20:29; He 10:23)."
+      "comoVencerlo": "Jesús no lo rechazó: le mostró sus manos y lo llevó a confesar su fe (Jn 20:27-28)."
      },
      "costoPistaLuz": 30,
      "nodos": [
@@ -4492,6 +4543,23 @@
       }
      ],
      "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ],
+     "transformacion": "¡Tomás no fue destruido! Vio las manos de Jesús y exclamó: «¡Señor mío, y Dios mío!» (Jn 20:28).",
+     "dibujoTransformado": [
       "..................",
       "..................",
       "..................",

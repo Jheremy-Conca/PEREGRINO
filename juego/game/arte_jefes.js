@@ -32,6 +32,13 @@ export const JEFEV={
  'ACÁN':{v:{sk:'media',hair:'corto',hc:0x2a1a10,head:'tela',hd:0x6b4a2b,hd2:0x4a3220,beard:'corta',bc:0x2a1a10,body:'tunica',c1:0x6b4a2b,c2:0x4a3220,c3:0x2a1a10,item:'lingote',mal:1}},
  'DALILA':{v:{sk:'clara',hair:'largo',hc:0x3a2414,head:'diadema',hd:0xf2b632,hd2:0xc8323c,body:'vestido',c1:0xc8323c,c2:0xf2b632,c3:0x6b4a2b,item:'tijeras',mal:1}},
  'LOS HIJOS DE ELÍ':{dos:[{sk:'media',hair:'corto',hc:0x4a2e1b,head:'gorro',hd:0x8a2b2b,hd2:0xf2b632,beard:'corta',bc:0x4a2e1b,body:'larga',c1:0x8a2b2b,c2:0xf2b632,c3:0x8a2b2b,item:'tenedor',mal:1},{sk:'media',hair:'rizado',hc:0x2a1a10,head:'turbante',hd:0xf4e4bc,hd2:0x8a2b2b,body:'larga',c1:0x6b4a2b,c2:0xf2b632,c3:0x6b4a2b,item:'tenedor',mal:1}]},
+ 'EL FARISEO':{v:{sk:'media',hair:'corto',hc:0x1b1630,head:'turbante',hd:0xf4e4bc,hd2:0x2d4f9c,beard:'larga',bc:0x1b1630,body:'larga',c1:0xf4e4bc,c2:0x2d4f9c,c3:0x4a3220,item:'pergamino',mal:1}},
+ 'EL JOVEN RICO':{v:{sk:'clara',hair:'rizado',hc:0x4a2e1b,head:'diadema',hd:0xf2b632,body:'larga',c1:0x9a6bd0,c2:0xf2b632,c3:0xf2b632,item:'bolsa',mal:1}},
+ 'EL REY MANASÉS':{v:{sk:'media',hair:'corto',hc:0x4a3220,head:'corona',hd:0xf2b632,hd2:0x5a3b6b,beard:'corta',bc:0x4a3220,body:'larga',c1:0x3a2a5a,c2:0xf2b632,c3:0x1b1630,item:'cadenas',mal:1},T:'man',alza:1},
+ 'EL CARCELERO DE FILIPOS':{v:{sk:'media',hair:'corto',hc:0x2a1a10,beard:'corta',bc:0x2a1a10,body:'armadura',c1:0x4a3a2a,c2:0x6a6c80,c3:0x1b1630,item:'espada',mal:1},T:'car'},
+ 'EL SIERVO PEREZOSO':{v:{sk:'clara',hair:'corto',hc:0x6b4a2b,body:'tunica',c1:0x6b5a3a,c2:0x4a3f28,c3:0x2a1a10,item:'bolsa',mal:1}},
+ 'JONÁS EL FUGITIVO':{v:{sk:'media',hair:'corto',hc:0x1b1630,head:'velo',hd:0x2a2a3a,hd2:0x4a4a5a,beard:'corta',bc:0x1b1630,body:'tunica',c1:0x2a2a3a,c2:0x4a4a5a,c3:0x1b1630,item:'caña',mal:1},T:'jon'},
+ 'TOMÁS EL INCRÉDULO':{v:{sk:'oscura',hair:'rizado',hc:0x1b1630,beard:'corta',bc:0x1b1630,body:'tunica',c1:0x3a3a4a,c2:0x6a6c80,c3:0x1b1630,mal:1},T:'tom'},
  'LA PITONISA DE ENDOR':{v:{sk:'clara',hair:'largo',hc:0x9a9aae,head:'velo',hd:0x3a2a5a,hd2:0x5a3b6b,body:'vestido',c1:0x2a2a3a,c2:0x5a3b6b,c3:0x1b1630,item:'orbe',ic:{p:0x6fd16a,w:0xe0ffd0},mal:1}}
 };
 export const OUTC=0x120d22;

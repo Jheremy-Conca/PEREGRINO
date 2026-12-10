@@ -197,9 +197,10 @@ export class Batalla extends Phaser.Scene{
   const had=HEROES.filter(unlocked);
   if(win&&P.EX){P.coins+=30;try{const v=Math.max(st,+localStorage.getItem('pgx')||0);localStorage.setItem('pgx',v)}catch(e){}}
   else if(win){P.coins+=10;const a=PG(P.LB)[P.bi]||(PG(P.LB)[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);guardarProg()}
-  const nue=HEROES.filter(h=>unlocked(h)&&!had.includes(h)).map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
+  const nueH=HEROES.filter(h=>unlocked(h)&&!had.includes(h)),nue=nueH.map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
+  const mostrar=()=>{
   P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
-  const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡'+(ETQ[P.LB]||'UNIDAD').toUpperCase()+' COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
+  const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡'+(ETQ[P.LB]||'UNIDAD').toUpperCase()+(ETQ[P.LB]==='capítulo'?' COMPLETO!':' COMPLETA!'):'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
   if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
   T(P,180,win?330:260,win?(P.EX?'Respondiste ante las 20 acusaciones\ncon la Palabra.\n\n':full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+'+(P.EX?30:10)+' Luz\nLuz: '+P.coins:'Caíste en el '+(P.EX?'juicio, ronda '+(P.tier()+1):'nivel '+(P.lv+1))+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
   const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Inicio':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
@@ -212,5 +213,36 @@ export class Batalla extends Phaser.Scene{
    P.time.addEvent({delay:full?70:140,loop:true,callback:()=>{const z=R(5,10),r=P.add.rectangle(R(0,W),-10,z,z,Phaser.Utils.Array.GetRandom(cols)).setDepth(30);
     P.tweens.add({targets:r,y:H+20,x:r.x+R(-40,40),angle:R(-360,360),duration:R(1800,3000),onComplete:()=>r.destroy()})}})
   }
+  };
+  if(win&&nueH.length)P.desbloqueo(nueH,mostrar);else mostrar()
+ }
+ // Animación de «personaje desbloqueado»: rayos giratorios, el héroe crece desde el centro y se nombra su habilidad.
+ // Se muestra uno por uno; al tocar la pantalla pasa al siguiente y, al terminar, llama a fin().
+ desbloqueo(lista,fin){
+  const P=this,h=lista[0],resto=lista.slice(1),objs=[],D=10;
+  const add=o=>{objs.push(o);return o};
+  add(P.add.rectangle(W/2,H/2,W,H,0x0d0a1c,1).setInteractive().setDepth(D));
+  const cy=250,rayos=add(P.add.container(W/2,cy).setDepth(D+1).setAlpha(0));
+  for(let i=0;i<12;i++){const r=P.add.rectangle(0,0,420,14+(i%2)*10,i%2?0xf2b632:0xfff0b0,.28);r.setAngle(i*15);rayos.add(r)}
+  P.tweens.add({targets:rayos,alpha:1,duration:500});P.tweens.add({targets:rayos,angle:360,duration:9000,repeat:-1});
+  const aro=add(P.add.circle(W/2,cy,96,0x1b1630,1).setStrokeStyle(4,0xf2b632).setDepth(D+2).setScale(0));
+  P.tweens.add({targets:aro,scale:1,duration:450,ease:'Back.easeOut',delay:200});
+  const tx=h.tr?'¡TRANSFORMADO!':'¡PERSONAJE DESBLOQUEADO!';
+  const t1=add(T(P,180,64,tx,{fontSize:'11px',color:'#f2b632',wordWrap:{width:340}}).setDepth(D+3).setAlpha(0));
+  P.tweens.add({targets:t1,alpha:1,y:72,duration:500,delay:100});P.tweens.add({targets:t1,scale:1.08,duration:500,yoyo:true,repeat:-1,delay:700});
+  const sp=add(P.add.image(W/2,cy+8,h.k).setDepth(D+4).setScale(0).setAngle(-12));
+  P.tweens.add({targets:sp,scale:3.4,angle:0,duration:700,ease:'Back.easeOut',delay:450});
+  P.time.delayedCall(450,()=>{sfx.win();P.cameras.main.flash(300,255,240,180);P.burst(W/2,cy,[0xf2b632,0xffffff,0x3fd1b0,0xff8a7a],34,120)});
+  P.time.delayedCall(1100,()=>sfx.up());
+  const nm=add(T(P,180,372,h.n,{fontSize:'14px',color:'#ffffff',wordWrap:{width:340}}).setDepth(D+3).setAlpha(0));
+  const hb=add(T(P,180,404,'HABILIDAD: '+h.d.replace('\n',' '),{fontSize:'9px',color:'#3fd1b0'}).setDepth(D+3).setAlpha(0));
+  const wy=add(T(P,180,452,h.why,{fontSize:'8px',color:'#c9b98f',wordWrap:{width:320},lineSpacing:6}).setDepth(D+3).setAlpha(0));
+  [nm,hb,wy].forEach((o,i)=>P.tweens.add({targets:o,alpha:1,duration:400,delay:1000+i*250}));
+  const cuenta='';
+  const tap=add(T(P,180,560,'TOCA PARA CONTINUAR'+cuenta,{fontSize:'8px',color:'#a79bd6'}).setDepth(D+3).setAlpha(0));
+  P.tweens.add({targets:tap,alpha:1,duration:400,delay:1900});P.tweens.add({targets:tap,alpha:.35,duration:700,yoyo:true,repeat:-1,delay:2300});
+  let listo=false;P.time.delayedCall(1900,()=>{listo=true});
+  const siguiente=()=>{if(!listo)return;listo=false;sfx.click();objs.forEach(o=>o.destroy());if(resto.length)P.desbloqueo(resto,fin);else fin()};
+  objs[0].on('pointerdown',siguiente)
  }
 }

@@ -262,3 +262,10 @@ Pegar este texto al empezar y subir los archivos:
 
 ## Migración a Nuxt 3 + Phaser 3 + PWA (hecha)
 El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado, `@vite-pwa/nuxt`). El workflow compila y publica `juego/`; el prototipo antiguo queda congelado en `/prototipo/`. Ver `juego/README.md`.
+
+## El camino a Cristo: preguntas del libro, personajes y animación de desbloqueo
+- Los títulos de las 13 unidades siguen la edición oficial del libro (PDF aportado por el autor; no se sube al repo).
+- 38 preguntas de razonamiento basadas en el libro (3 por capítulo, niveles 2–4, `referencia: "El camino a Cristo, cap. N"`, pergamino = paráfrasis propia).
+- 17 personajes nuevos en `juego/game/personajes.js` con `u.libro:'cc'`: uno al completar cada capítulo (Hijo pródigo, Jacob, Rey de Nínive, Publicano, Eliseo, Centurión, Nicodemo, Caleb, Lidia, Salomón, Ezequías, Gedeón, Habacuc) y 4 jefes que se transforman (Manasés, Carcelero de Filipos, Jonás, Tomás).
+- Jefes-persona nuevos (Fariseo, Joven rico, Siervo perezoso y los 4 transformados) definidos en `JEFEV` (`arte_jefes.js`).
+- Al desbloquear un personaje, `Batalla.desbloqueo()` muestra una animación (rayos, héroe, nombre, habilidad) antes de los resultados.

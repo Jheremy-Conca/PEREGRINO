@@ -5669,68 +5669,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 22:24-26).\n¿Sobre qué discutían los discípulos en la última cena?",
-       "referencia": "Lucas 22:24-26",
-       "explicacion": "En el reino de Jesús, el mayor es el que sirve.",
-       "pergamino": "Hubo también entre ellos una disputa sobre quién de ellos sería el mayor. Pero él les dijo: Los reyes de las naciones se enseñorean de ellas; mas no así vosotros, sino sea el mayor entre vosotros como el más joven, y el que dirige, como el que sirve.",
-       "respuestaCorrecta": "Quién de ellos sería el mayor",
+       "enunciado": "Lee el pergamino (Lucas 22:24-27).\nLos discípulos discutían. ¿Qué respondió Jesús?",
+       "respuestaCorrecta": "El mayor sea como el que sirve",
        "distractores": [
-        "Quién debía comprar el cordero",
-        "Dónde celebrarían la próxima Pascua",
-        "Quién pagaría la cena de la Pascua"
-       ]
+        "El mayor sea el que más tiempo me haya seguido",
+        "El mayor sea el que más obras haya hecho",
+        "El mayor sea como los reyes de los gentiles"
+       ],
+       "referencia": "Lucas 22:24-27",
+       "explicacion": "Mientras discutían quién era el mayor, Jesús mostró que la grandeza está en servir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 13:1-3).\n¿Qué sabía Jesús justo antes de lavar los pies de sus discípulos?",
+       "respuestaCorrecta": "Que el Padre le había dado todo y que volvía a Dios",
+       "distractores": [
+        "Que sus discípulos lo abandonarían y que moriría pronto",
+        "Que Judas lo entregaría y que el Padre lo dejaría solo",
+        "Que Pedro lo negaría y que el reino vendría pronto"
+       ],
+       "referencia": "Juan 13:1-3",
+       "explicacion": "Sabiendo que tenía todo el poder, Jesús eligió la toalla: la grandeza se muestra sirviendo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 13:6-8).\n¿Qué dijo Jesús cuando Pedro se negó a que le lavara los pies?",
+       "respuestaCorrecta": "Si no te lavo, no tendrás parte conmigo",
+       "distractores": [
+        "Si no te lavo, tendrás parte con otros",
+        "Si no me dejas, no volverás a seguirme",
+        "Si no te lavo, perderás tu lugar entre los doce"
+       ],
+       "referencia": "Juan 13:6-8",
+       "explicacion": "Dejarse servir también es humildad: Pedro tenía que recibir antes de poder dar."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que hizo Jesús en la cena:",
-       "referencia": "Juan 13:4-5",
-       "explicacion": "El Maestro hizo el trabajo del siervo que nadie quería hacer.",
-       "pergamino": "Se levantó de la cena, y se quitó su manto, y tomando una toalla, se la ciñó. Luego puso agua en un lebrillo, y comenzó a lavar los pies de los discípulos, y a enjugarlos con la toalla con que estaba ceñido.",
+       "enunciado": "Ordena lo que hizo Jesús (Juan 13:4-5):",
        "secuenciaCorrecta": [
-        "Se levanta de la cena y se quita el manto",
-        "Se ciñe una toalla",
-        "Echa agua en un lebrillo",
-        "Lava los pies de los discípulos"
-       ]
+        "Se levantó de la cena",
+        "Se quitó su ropa",
+        "Se ciñó con una toalla",
+        "Echó agua en un lebrillo y comenzó a lavar los pies"
+       ],
+       "referencia": "Juan 13:4-5",
+       "explicacion": "El Señor se vistió como siervo y se arrodilló ante los pies de sus discípulos."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 13:6-8).\n¿Qué le dijo Jesús a Pedro cuando no quería dejarse lavar?",
-       "referencia": "Juan 13:6-8",
-       "explicacion": "Para tener parte con Jesús hay que dejarse limpiar por él.",
-       "pergamino": "Entonces vino a Simón Pedro; y Pedro le dijo: Señor, ¿tú me lavas los pies? Respondió Jesús: Lo que yo hago, tú no lo comprendes ahora. Pedro le dijo: No me lavarás los pies jamás. Jesús le respondió: Si no te lavare, no tendrás parte conmigo.",
-       "respuestaCorrecta": "Si no te lavare, no tendrás parte conmigo",
+       "enunciado": "Lee el pergamino (Juan 13:12-17).\n¿Qué dijo Jesús después de lavarles los pies?",
+       "respuestaCorrecta": "Os he dado ejemplo: haced como yo hice",
        "distractores": [
-        "Lávate tú mismo antes de sentarte a la mesa",
-        "Después lavarás tú los pies de todos los demás",
-        "Eres el primero porque eres el más fiel"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 13:14-15).\n¿Qué pidió Jesús después de lavarles los pies?",
-       "referencia": "Juan 13:14-15",
-       "explicacion": "El lavamiento de los pies enseña a servir con humildad, como Jesús.",
-       "pergamino": "Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavaros los pies los unos a los otros. Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.",
-       "respuestaCorrecta": "Que se lavaran los pies unos a otros",
-       "distractores": [
-        "Que no contaran a nadie lo que había hecho",
-        "Que lavaran solo los pies de los pobres",
-        "Que lo recordaran una vez al año"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 22:15-16).\n¿Qué dijo Jesús que había deseado mucho?",
-       "referencia": "Lucas 22:15-16",
-       "explicacion": "Jesús quería pasar esa última cena con sus amigos: los amaba hasta el fin.",
-       "pergamino": "Y les dijo: ¡Cuánto he deseado comer con vosotros esta pascua antes que padezca! Porque os digo que no la comeré más, hasta que se cumpla en el reino de Dios.",
-       "respuestaCorrecta": "Comer esa Pascua con ellos antes de padecer",
-       "distractores": [
-        "Ver el templo lleno de gente en la fiesta de la Pascua",
-        "Volver a Galilea antes de la fiesta",
-        "Enseñar en Jerusalén por última vez"
-       ]
+        "Os he dado un mandato: no lo repitáis",
+        "Os he dado un rito: hacedlo cada año",
+        "Os he dado un honor: guardadlo solo vosotros"
+       ],
+       "referencia": "Juan 13:12-17",
+       "explicacion": "Jesús instituyó el lavamiento de pies como ejemplo y rito de humildad."
       }
      ],
      "dibujo": [
@@ -5764,68 +5759,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 26:26).\n¿Qué dijo Jesús al dar el pan a sus discípulos?",
-       "referencia": "Mateo 26:26",
-       "explicacion": "El pan partido representa el cuerpo de Jesús, entregado por nosotros.",
-       "pergamino": "Y mientras comían, tomó Jesús el pan, y bendijo, y lo partió, y dio a sus discípulos, y dijo: Tomad, comed; esto es mi cuerpo.",
-       "respuestaCorrecta": "Tomad, comed; esto es mi cuerpo",
+       "enunciado": "Lee el pergamino (Mateo 26:26).\n¿Qué hizo Jesús con el pan y qué dijo?",
+       "respuestaCorrecta": "Lo bendijo, lo partió y dijo: «Esto es mi cuerpo»",
        "distractores": [
-        "Comed, que mañana será un día largo",
-        "Este es el pan que comieron en Egipto",
-        "Guardad este pan para los pobres"
-       ]
+        "Lo bendijo y lo guardó para la mañana siguiente",
+        "Lo partió, lo comió primero y dijo: «Hacedlo en memoria»",
+        "Lo bendijo, lo repartió y dijo: «Esto es la ley»"
+       ],
+       "referencia": "Mateo 26:26",
+       "explicacion": "El pan sin levadura representa su cuerpo entregado por nosotros."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 26:27-28).\n¿Para qué dijo Jesús que se derramaba su sangre?",
-       "referencia": "Mateo 26:27-28",
-       "explicacion": "La copa representa la sangre de Jesús, que sella el nuevo pacto de perdón.",
-       "pergamino": "Y tomando la copa, y habiendo dado gracias, les dio, diciendo: Bebed de ella todos; porque esto es mi sangre del nuevo pacto, que por muchos es derramada para remisión de los pecados.",
-       "respuestaCorrecta": "Para remisión de los pecados",
+       "enunciado": "Lee el pergamino (Mateo 26:27-28).\n¿Qué dijo Jesús de la copa?",
+       "respuestaCorrecta": "Es su sangre del nuevo pacto, derramada para perdón",
        "distractores": [
-        "Para sanar a todos los enfermos",
-        "Para comenzar una fiesta nueva",
-        "Para mostrar su poder a los romanos"
-       ]
+        "Es su sangre del antiguo pacto, derramada para memoria",
+        "Es su sangre del nuevo pacto, derramada para poder",
+        "Es su sangre del pacto, derramada solo para Israel"
+       ],
+       "referencia": "Mateo 26:27-28",
+       "explicacion": "La copa recuerda el nuevo pacto sellado con su sangre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 12:3-8).\n¿Cómo debía ser el cordero y qué se comía con él?",
+       "respuestaCorrecta": "Sin defecto; con panes sin levadura y hierbas amargas",
+       "distractores": [
+        "Con defecto leve, de dos años; con pan con levadura y miel",
+        "Sin defecto, de un año; con pan con levadura y hierbas",
+        "Sin defecto, de un año; con pan sin levadura y vino tinto"
+       ],
+       "referencia": "Éxodo 12:3-8",
+       "explicacion": "La Pascua anunciaba el Cordero sin defecto: Cristo."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la primera Pascua en Egipto:",
-       "referencia": "Éxodo 12:3-8",
-       "explicacion": "La sangre del cordero salvó a Israel; la Santa Cena recuerda a Jesús, nuestro Cordero.",
-       "pergamino": "Tómese cada uno un cordero por familia, sin defecto. Y lo inmolará toda la congregación entre las dos tardes. Y tomarán de la sangre, y la pondrán en los dos postes y en el dintel. Y comerán la carne con panes sin levadura.",
+       "enunciado": "Ordena lo que mandó Moisés en la Pascua (Éxodo 12:21-23):",
        "secuenciaCorrecta": [
-        "Cada familia toma un cordero sin defecto",
-        "Lo sacrifican al caer la tarde",
-        "Ponen la sangre en los postes de la puerta",
-        "Comen el cordero con pan sin levadura"
-       ]
+        "Tomad corderos y sacrificad la Pascua",
+        "Mojad el hisopo en la sangre y untad el dintel y los postes",
+        "Jehová pasará hiriendo a Egipto",
+        "Al ver la sangre, pasará la puerta sin dejar entrar al destructor"
+       ],
+       "referencia": "Éxodo 12:21-23",
+       "explicacion": "Un cordero, una sangre y una puerta: la imagen del evangelio."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 5:7-8).\n¿Quién es nuestra pascua, según Pablo?",
+       "enunciado": "Lee el pergamino (1 Corintios 5:7-8).\n¿Qué dice Pablo de la levadura y de la pascua?",
+       "respuestaCorrecta": "Limpiarla; Cristo, nuestra pascua, fue sacrificado",
+       "distractores": [
+        "Guardarla; Cristo, nuestro cordero, fue sacrificado hoy",
+        "Limpiarla; la Pascua antigua ya no tiene significado",
+        "Limpiarla; Cristo, nuestra fiesta, fue sacrificado ya"
+       ],
        "referencia": "1 Corintios 5:7-8",
-       "explicacion": "La Santa Cena toma el lugar de la Pascua: Jesús es el Cordero que nos libera.",
-       "pergamino": "Limpiaos, pues, de la vieja levadura, para que seáis nueva masa, sin levadura como sois; porque nuestra pascua, que es Cristo, ya fue sacrificada por nosotros. Así que celebremos la fiesta con panes sin levadura, de sinceridad y de verdad.",
-       "respuestaCorrecta": "Cristo, que fue sacrificado por nosotros",
-       "distractores": [
-        "El cordero que se come cada año en familia",
-        "La fiesta que celebraban los judíos",
-        "El pan sin levadura de la mesa"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 6:35).\n¿Qué dijo Jesús del que viene a él?",
-       "referencia": "Juan 6:35",
-       "explicacion": "Jesús es el pan de vida: lo que el pan hace por el cuerpo, él lo hace por el alma.",
-       "pergamino": "Jesús les dijo: Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.",
-       "respuestaCorrecta": "Nunca tendrá hambre",
-       "distractores": [
-        "Será rico en esta tierra",
-        "Ya no tendrá que trabajar",
-        "No volverá a enfermarse"
-       ]
+       "explicacion": "La levadura es símbolo del pecado: quien come la Cena debe vivir sin ella."
       }
      ],
      "dibujo": [
@@ -5858,69 +5848,64 @@
      "costoPistaLuz": 20,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó con Judas en la cena:",
-       "referencia": "Juan 13:21-30",
-       "explicacion": "Jesús compartió la mesa aun con Judas, pero Judas eligió irse a la noche.",
-       "pergamino": "Jesús dijo: De cierto os digo, que uno de vosotros me va a entregar. Juan le dijo: Señor, ¿quién es? Respondió Jesús: A quien yo diere el pan mojado. Y lo dio a Judas. Cuando él tomó el bocado, luego salió; y era ya de noche.",
-       "secuenciaCorrecta": [
-        "Jesús dice: «Uno de vosotros me va a entregar»",
-        "Juan pregunta: «Señor, ¿quién es?»",
-        "Jesús da el bocado mojado a Judas",
-        "Judas sale en seguida; era de noche"
-       ]
-      },
-      {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 11:27-28).\n¿Qué debe hacer cada uno antes de comer el pan?",
-       "referencia": "1 Corintios 11:27-28",
-       "explicacion": "Antes de la Cena revisamos el corazón, confesamos y nos reconciliamos.",
-       "pergamino": "De manera que cualquiera que comiere este pan o bebiere esta copa del Señor indignamente, será culpado del cuerpo y de la sangre del Señor. Por tanto, pruébese cada uno a sí mismo, y coma así del pan, y beba de la copa.",
-       "respuestaCorrecta": "Probarse a sí mismo",
+       "enunciado": "Lee el pergamino (Juan 13:26-30).\n¿Qué dijo Jesús a Judas y qué hizo él?",
+       "respuestaCorrecta": "«Hazlo más pronto»; Judas salió",
        "distractores": [
-        "Pagar una ofrenda",
-        "Ayunar un día entero",
-        "Lavarse las manos tres veces"
-       ]
+        "«Quédate conmigo»; Judas lo besó",
+        "«Lo que haces, no lo hagas»; Judas se quedó",
+        "«Lo que haces, hazlo más pronto»; Judas oró"
+       ],
+       "referencia": "Juan 13:26-30",
+       "explicacion": "Judas compartió el pan con Jesús y salió a traicionarlo: estar en la mesa no basta."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 10:16-17).\n¿Qué muestra el único pan que se parte, según Pablo?",
+       "enunciado": "Lee el pergamino (1 Corintios 11:27-29).\n¿Qué debe hacer cada uno antes de comer el pan y beber la copa?",
+       "respuestaCorrecta": "Examinarse a sí mismo",
+       "distractores": [
+        "Confesarse con el pastor",
+        "Ayunar el día anterior",
+        "Ofrecer una ofrenda especial"
+       ],
+       "referencia": "1 Corintios 11:27-29",
+       "explicacion": "La Cena pide examen personal: no se participa a la ligera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 10:16-17).\n¿Qué representan la copa y el pan?",
+       "respuestaCorrecta": "La comunión de su sangre y su cuerpo; somos un cuerpo",
+       "distractores": [
+        "La comunión de su sangre y de su iglesia; somos un templo",
+        "La comunión de su ley y su cuerpo; somos un pueblo",
+        "La comunión de sus apóstoles y su cuerpo; somos uno"
+       ],
        "referencia": "1 Corintios 10:16-17",
-       "explicacion": "Al compartir el mismo pan mostramos que somos una sola familia en Cristo.",
-       "pergamino": "La copa de bendición que bendecimos, ¿no es la comunión de la sangre de Cristo? El pan que partimos, ¿no es la comunión del cuerpo de Cristo? Siendo uno solo el pan, nosotros, con ser muchos, somos un cuerpo.",
-       "respuestaCorrecta": "Que, siendo muchos, somos un cuerpo",
-       "distractores": [
-        "Que el pan alcanza solo para algunos",
-        "Que cada uno debe comer en su casa",
-        "Que los apóstoles eran los únicos dignos"
-       ]
+       "explicacion": "Un solo pan, un solo cuerpo: compartir la Cena nos une."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó en la mesa (Mateo 26:20-25):",
+       "secuenciaCorrecta": [
+        "Jesús se sienta a la mesa con los doce",
+        "Dice: Uno de vosotros me va a entregar",
+        "Cada uno pregunta: ¿Soy yo, Señor?",
+        "Judas pregunta: ¿Soy yo, Maestro? Jesús: Tú lo has dicho"
+       ],
+       "referencia": "Mateo 26:20-25",
+       "explicacion": "Judas hizo la misma pregunta que los demás, pero él sí conocía la respuesta."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 6:14-15).\n¿Qué pasa si no perdonamos a los demás, según Jesús?",
-       "referencia": "Mateo 6:14-15",
-       "explicacion": "Perdonar es parte de prepararse para la Cena: recibimos perdón y lo damos.",
-       "pergamino": "Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial; mas si no perdonáis a los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas.",
-       "respuestaCorrecta": "El Padre tampoco nos perdonará",
+       "enunciado": "Lee el pergamino (Mateo 5:23-24).\nSi traes tu ofrenda y recuerdas que tu hermano tiene algo contra ti, ¿qué haces?",
+       "respuestaCorrecta": "Dejas la ofrenda y te reconcilias primero",
        "distractores": [
-        "Dios nos perdona igual, sin importar",
-        "Tenemos que ofrecer un sacrificio",
-        "Perdemos el derecho de orar en el templo"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 5:23-24).\n¿Qué pide Jesús si tu hermano tiene algo contra ti?",
+        "Ofreces primero y te reconcilias al terminar",
+        "Dejas la ofrenda y esperas que él venga",
+        "Ofreces la ofrenda y oras por él en privado"
+       ],
        "referencia": "Mateo 5:23-24",
-       "explicacion": "Antes de acercarnos a Dios, buscamos la paz con el hermano.",
-       "pergamino": "Por tanto, si traes tu ofrenda al altar, y allí te acuerdas de que tu hermano tiene algo contra ti, deja allí tu ofrenda delante del altar, y anda, reconcíliate primero con tu hermano, y entonces ven y presenta tu ofrenda.",
-       "respuestaCorrecta": "Reconciliarte primero con él",
-       "distractores": [
-        "Dejar la ofrenda y no volver",
-        "Esperar a que él te busque",
-        "Contarlo a los sacerdotes"
-       ]
+       "explicacion": "Antes de la mesa del Señor, hay que arreglar la relación con el hermano."
       }
      ],
      "dibujo": [
@@ -5954,68 +5939,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «La Santa Cena solo mira al pasado».\n¿Qué anunciamos al comer el pan y beber la copa?",
+       "enunciado": "«Es solo una costumbre.» Lee el pergamino (1 Corintios 11:26).\n¿Qué hacemos cada vez que participamos?",
+       "respuestaCorrecta": "Anunciamos la muerte del Señor hasta que venga",
+       "distractores": [
+        "Recordamos a los apóstoles hasta que mueran",
+        "Anunciamos la ley del Señor hasta que se cumpla",
+        "Celebramos la vida del Señor hasta el sábado"
+       ],
        "referencia": "1 Corintios 11:26",
-       "explicacion": "La Cena une la cruz con la segunda venida: mira atrás y adelante.",
-       "pergamino": "Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que él venga.",
-       "respuestaCorrecta": "La muerte del Señor, hasta que él venga",
-       "distractores": [
-        "Que la historia de Jesús ya terminó",
-        "Que ya no hace falta esperar nada más de parte de Dios",
-        "Que somos mejores que los demás"
-       ]
+       "explicacion": "La Cena mira atrás, a la cruz, y adelante, a su venida."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Jesús nunca volverá a comer con sus discípulos».\n¿Qué prometió Jesús?",
+       "enunciado": "«La copa no tiene futuro.» Lee el pergamino (Mateo 26:29).\n¿Qué prometió Jesús?",
+       "respuestaCorrecta": "No beberla hasta beberla nueva en su reino",
+       "distractores": [
+        "No beberla hasta beberla con los ángeles en la tierra",
+        "No beberla nunca más, hasta su muerte",
+        "Beberla otra vez al resucitar con sus discípulos"
+       ],
        "referencia": "Mateo 26:29",
-       "explicacion": "Cada Santa Cena nos recuerda la gran fiesta que tendremos con Jesús en su reino.",
-       "pergamino": "Y os digo que desde ahora no beberé más de este fruto de la vid, hasta aquel día en que lo beba nuevo con vosotros en el reino de mi Padre.",
-       "respuestaCorrecta": "Beberlo nuevo con ellos en el reino del Padre",
-       "distractores": [
-        "Volver a la tierra para celebrar otra Pascua",
-        "Mandar a un ángel a comer en su lugar",
-        "Comer con ellos solo una vez más, junto al mar de Galilea"
-       ]
+       "explicacion": "La Cena es una promesa: volverá a sentarse a la mesa con nosotros."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «En el cielo Jesús solo será servido».\n¿Qué hará el Señor con los siervos que halle velando?",
-       "referencia": "Lucas 12:35-37",
-       "explicacion": "Jesús, que lavó los pies, seguirá sirviendo con amor a los suyos.",
-       "pergamino": "Estén ceñidos vuestros lomos, y vuestras lámparas encendidas. Bienaventurados aquellos siervos a los cuales su señor, cuando venga, halle velando; de cierto os digo que se ceñirá, y hará que se sienten a la mesa, y vendrá a servirles.",
-       "respuestaCorrecta": "Los sentará a la mesa y él mismo les servirá",
+       "enunciado": "«Da igual cómo estemos.» Lee el pergamino (Lucas 12:35-37).\n¿A quiénes llama bienaventurados el Señor?",
+       "respuestaCorrecta": "A los que halle velando; él los servirá",
        "distractores": [
-        "Les dará una corona y los dejará solos",
-        "Los pondrá a servir a los ángeles",
-        "Les dirá que esperen afuera hasta que termine la fiesta"
-       ]
+        "A los siervos que halle trabajando; él los pagará",
+        "A los siervos que halle dormidos; él los despertará",
+        "A los siervos que halle velando; él los despedirá"
+       ],
+       "referencia": "Lucas 12:35-37",
+       "explicacion": "El Señor volverá a servir a quienes esperan despiertos."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó en Emaús:",
-       "referencia": "Lucas 24:28-31",
-       "explicacion": "Al partir el pan, los discípulos reconocieron a Jesús resucitado.",
-       "pergamino": "Ellos le obligaron a quedarse, diciendo: Quédate con nosotros. Y aconteció que estando sentado con ellos a la mesa, tomó el pan y lo bendijo, lo partió, y les dio. Entonces les fueron abiertos los ojos, y le reconocieron.",
+       "enunciado": "«Cristo está ausente de la mesa.» Ordena lo que pasó en Emaús (Lucas 24:28-31):",
        "secuenciaCorrecta": [
-        "Los dos discípulos invitan a Jesús a quedarse",
-        "Jesús toma el pan y lo bendice",
-        "Lo parte y se lo da",
-        "Se les abren los ojos y lo reconocen"
-       ]
+        "Llegan a la aldea",
+        "Jesús hace como que sigue más lejos",
+        "Le insisten: Quédate con nosotros",
+        "Parte el pan y se les abren los ojos"
+       ],
+       "referencia": "Lucas 24:28-31",
+       "explicacion": "Lo reconocieron al partir el pan: Jesús está presente en la mesa."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Jesús solo cena con los más importantes».\n¿Qué promete Jesús al que oye su voz?",
-       "referencia": "Apocalipsis 3:20",
-       "explicacion": "Jesús llama a la puerta de cada corazón y quiere cenar con todos.",
-       "pergamino": "He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.",
-       "respuestaCorrecta": "Si abre la puerta, cenará con él",
+       "enunciado": "«Cristo no busca a nadie.» Lee el pergamino (Apocalipsis 3:20).\n¿Qué hace Jesús?",
+       "respuestaCorrecta": "Llama a la puerta; si abren, cenará con él",
        "distractores": [
-        "Si es rico, le dará la mejor mesa",
-        "Si es perfecto, lo dejará pasar",
-        "Si es sacerdote, comerá primero"
-       ]
+        "Está dentro y espera; si lo buscan, cenará con él",
+        "Está a la puerta y llama; si le abren, juzgará",
+        "Está lejos y manda a llamar; si responden, cenará"
+       ],
+       "referencia": "Apocalipsis 3:20",
+       "explicacion": "La Cena es una invitación personal del Señor, que toca a la puerta."
       }
      ],
      "dibujo": [
@@ -6061,69 +6041,64 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena la parábola de los talentos:",
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 25:14-19).\n¿Cómo repartió el señor los talentos?",
+       "respuestaCorrecta": "Según su capacidad: cinco, dos y uno",
+       "distractores": [
+        "A todos por igual: tres a cada uno",
+        "Al más fiel: cinco; a los demás, nada",
+        "Al azar: cinco, tres y uno, sin criterio"
+       ],
        "referencia": "Mateo 25:14-19",
-       "explicacion": "Cada uno recibe algo de Dios y es responsable de usarlo.",
-       "pergamino": "Un hombre, yéndose lejos, entregó sus bienes a sus siervos: a uno dio cinco talentos, a otro dos, y a otro uno. El que había recibido cinco ganó otros cinco. Pero el que había recibido uno cavó en la tierra y escondió el dinero. Después volvió su señor.",
+       "explicacion": "Dios da según la capacidad de cada uno. Nadie recibe cero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:7-11).\n¿A quién da el Espíritu sus dones y para qué?",
+       "respuestaCorrecta": "A cada uno, como quiere, para provecho",
+       "distractores": [
+        "A los líderes, como quiere, para su autoridad",
+        "A cada uno, según su mérito, para su gloria",
+        "A los que oran más, como quiere, para su fe"
+       ],
+       "referencia": "1 Corintios 12:7-11",
+       "explicacion": "Todos reciben un don. «Para provecho»: se da para servir, no para presumir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 12:22-24).\n¿Qué dice Pablo de los miembros que parecen más débiles?",
+       "respuestaCorrecta": "Son los más necesarios, y se les da más honra",
+       "distractores": [
+        "Son los menos necesarios, y se les da menos honra",
+        "Son los más fuertes, y se les da la misma honra",
+        "Son los menos visibles, y por eso no se les nombra"
+       ],
+       "referencia": "1 Corintios 12:22-24",
+       "explicacion": "Los dones menos visibles no son menos importantes. Dios los honra especialmente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo describe Moisés a Bezaleel (Éxodo 35:30-35):",
        "secuenciaCorrecta": [
-        "El señor reparte cinco, dos y un talento",
-        "El de cinco negocia y gana otros cinco",
-        "El de un talento cava y lo esconde",
-        "El señor vuelve y les pide cuentas"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Efesios 4:7-8).\n¿Qué hizo Cristo al subir a lo alto?",
-       "referencia": "Efesios 4:7-8",
-       "explicacion": "Cada creyente recibe gracia y dones de parte de Cristo.",
-       "pergamino": "Pero a cada uno de nosotros fue dada la gracia conforme a la medida del don de Cristo. Por lo cual dice: Subiendo a lo alto, llevó cautiva la cautividad, y dio dones a los hombres.",
-       "respuestaCorrecta": "Dio dones a los hombres",
-       "distractores": [
-        "Cerró las puertas del cielo",
-        "Se llevó todos los dones con él",
-        "Dio dones solo a los apóstoles"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:22).\n¿Cómo son los miembros del cuerpo que parecen más débiles?",
-       "referencia": "1 Corintios 12:22",
-       "explicacion": "Ningún don es pequeño: cada miembro es necesario para el cuerpo.",
-       "pergamino": "Antes bien los miembros del cuerpo que parecen más débiles, son los más necesarios; y aquellos del cuerpo que nos parecen menos dignos, a éstos vestimos más dignamente.",
-       "respuestaCorrecta": "Los más necesarios",
-       "distractores": [
-        "Los que sobran",
-        "Los menos importantes",
-        "Los que deben esconderse"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 35:30-31, 35).\n¿Con qué llenó Dios a Bezalel para hacer las obras del tabernáculo?",
+        "Jehová nombró a Bezaleel",
+        "Lo llenó del Espíritu de Dios en sabiduría",
+        "Para inventar diseños y trabajar metales, piedra y madera",
+        "Puso en su corazón el don de enseñar a otros"
+       ],
        "referencia": "Éxodo 35:30-35",
-       "explicacion": "Los dones también incluyen trabajar con las manos para la obra de Dios.",
-       "pergamino": "Mirad, el Señor ha nombrado a Bezalel, y lo ha llenado del Espíritu de Dios, en sabiduría, en inteligencia, en ciencia y en todo arte. Y los ha llenado de sabiduría de corazón, para que hagan toda obra de arte.",
-       "respuestaCorrecta": "Con el Espíritu de Dios, en sabiduría",
-       "distractores": [
-        "Con mucho oro traído de Egipto",
-        "Con la fuerza de cien hombres trabajando juntos",
-        "Con libros de los sabios de Egipto"
-       ]
+       "explicacion": "Un artesano fue lleno del Espíritu: los dones no son solo para predicadores."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 9:36-39).\n¿Qué le mostraban las viudas a Pedro cuando murió Dorcas?",
-       "referencia": "Hechos 9:36-39",
-       "explicacion": "Coser para los pobres también es un don: Dorcas servía con sus manos.",
-       "pergamino": "Había en Jope una discípula llamada Tabita, que traducido quiere decir, Dorcas. Esta abundaba en buenas obras y en limosnas. Cuando murió, todas las viudas rodearon a Pedro, llorando y mostrando las túnicas y los vestidos que Dorcas hacía.",
-       "respuestaCorrecta": "Las túnicas y los vestidos que ella hacía",
+       "enunciado": "Lee el pergamino (Hechos 9:36-39).\n¿Qué hacía Dorcas y cómo la recordaron?",
+       "respuestaCorrecta": "Obras buenas; las viudas mostraban sus túnicas",
        "distractores": [
-        "Las monedas que ella había ahorrado",
-        "Las cartas que ella les había escrito a cada una de ellas",
-        "Los panes que ella había horneado"
-       ]
+        "Predicaba en las sinagogas; los ancianos la recordaban",
+        "Enseñaba a los niños; las madres la recordaban",
+        "Obras buenas y limosnas; los sacerdotes la recordaban"
+       ],
+       "referencia": "Hechos 9:36-39",
+       "explicacion": "Su don era la costura y la bondad. Cuando murió, todos lloraron lo que había hecho."
       }
      ],
      "dibujo": [
@@ -6157,68 +6132,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:25-26).\n¿Qué pasa cuando un miembro del cuerpo sufre?",
-       "referencia": "1 Corintios 12:25-26",
-       "explicacion": "En la iglesia nos cuidamos unos a otros: el dolor de uno es de todos.",
-       "pergamino": "Para que no haya desavenencia en el cuerpo, sino que los miembros todos se preocupen los unos por los otros. De manera que si un miembro padece, todos los miembros se duelen con él, y si un miembro recibe honra, todos con él se gozan.",
-       "respuestaCorrecta": "Todos los miembros se duelen con él",
+       "enunciado": "Lee el pergamino (1 Corintios 12:25-26).\n¿Qué pasa si un miembro del cuerpo padece?",
+       "respuestaCorrecta": "Todos los miembros se duelen juntamente",
        "distractores": [
-        "Los demás miembros siguen como si nada",
-        "Los miembros fuertes lo dejan atrás",
-        "Solo los miembros cercanos lo notan"
-       ]
+        "Solo ese miembro sufre, y los demás lo ayudan",
+        "Los miembros más fuertes lo reemplazan",
+        "Los miembros esperan a que el miembro sane solo"
+       ],
+       "referencia": "1 Corintios 12:25-26",
+       "explicacion": "Cada miembro importa. Si uno sufre, todos lo sienten."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 12:6-8).\n¿Cómo debe hacer misericordia el que tiene ese don?",
-       "referencia": "Romanos 12:6-8",
-       "explicacion": "Cada don se usa con el espíritu correcto: el que ayuda, ayuda con alegría.",
-       "pergamino": "Teniendo diferentes dones, según la gracia que nos es dada, si el de profecía, úsese conforme a la medida de la fe; el que enseña, en la enseñanza; el que exhorta, en la exhortación; el que reparte, con liberalidad; el que hace misericordia, con alegría.",
-       "respuestaCorrecta": "Con alegría",
+       "enunciado": "Lee el pergamino (Romanos 12:6-8).\n¿Con qué actitud debe usarse cada don?",
+       "respuestaCorrecta": "Con liberalidad, solicitud y alegría, según cada don",
        "distractores": [
-        "Con prisa",
-        "Solo con su familia",
-        "Con cuidado de no gastar"
-       ]
+        "Con cuidado, con sacrificio y con seriedad, siempre igual",
+        "Con orgullo, con severidad y con firmeza, según cada don",
+        "Con prisa, con silencio y con temor, según cada don"
+       ],
+       "referencia": "Romanos 12:6-8",
+       "explicacion": "Cada don tiene su estilo: dar con liberalidad, dirigir con diligencia, ayudar con alegría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 18:19-22).\n¿Qué consejo dio Jetro a Moisés?",
+       "respuestaCorrecta": "Delegar el juicio en varones temerosos de Dios",
+       "distractores": [
+        "Reducir el número de casos que atendía él mismo",
+        "Pedir a Aarón que juzgara todos los pleitos",
+        "Dejar que el pueblo resolviera sus conflictos solo"
+       ],
+       "referencia": "Éxodo 18:19-22",
+       "explicacion": "Hasta Moisés necesitó ayuda: el liderazgo se comparte para que el pueblo no se desgaste."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que aprendió Moisés de Jetro:",
-       "referencia": "Éxodo 18:13-26",
-       "explicacion": "Nadie puede hacer toda la obra solo: Dios reparte el trabajo entre muchos.",
-       "pergamino": "Moisés se sentó a juzgar al pueblo desde la mañana hasta la tarde. Su suegro le dijo: No está bien lo que haces; el trabajo es demasiado pesado para ti. Escogió Moisés varones de virtud y los puso por jefes; y ellos juzgaban todo asunto pequeño.",
+       "enunciado": "Ordena los dones en la iglesia (1 Corintios 12:28):",
        "secuenciaCorrecta": [
-        "Moisés juzga al pueblo de la mañana a la tarde",
-        "Jetro le dice: «No está bien lo que haces»",
-        "Moisés escoge hombres capaces como jefes",
-        "Ellos juzgan los asuntos pequeños"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:28).\n¿Qué dones nombra Pablo justo después de «los que sanan»?",
+        "Primeramente apóstoles",
+        "Luego profetas",
+        "Lo tercero doctores",
+        "Luego facultades"
+       ],
        "referencia": "1 Corintios 12:28",
-       "explicacion": "Ayudar y administrar también son dones del Espíritu, igual que los más visibles.",
-       "pergamino": "Y a unos puso Dios en la iglesia, primeramente apóstoles, luego profetas, lo tercero maestros, luego los que hacen milagros, después los que sanan, los que ayudan, los que administran, los que tienen don de lenguas.",
-       "respuestaCorrecta": "Los que ayudan y los que administran",
-       "distractores": [
-        "Los que cantan y los que tocan música",
-        "Los que ayunan y los que oran de noche",
-        "Los que construyen y los que siembran"
-       ]
+       "explicacion": "Dios mismo puso a cada uno en su lugar: nadie se nombra solo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Pedro 4:11).\n¿Para qué se deben usar los dones, según Pedro?",
-       "referencia": "1 Pedro 4:11",
-       "explicacion": "Los dones no son para lucirse: son para que se vea a Dios.",
-       "pergamino": "Si alguno habla, hable conforme a las palabras de Dios; si alguno ministra, ministre conforme al poder que Dios da, para que en todo sea Dios glorificado por Jesucristo, a quien pertenecen la gloria y el imperio.",
+       "enunciado": "Lee el pergamino (1 Pedro 4:10-11).\n¿Con qué fin se administra el don?",
        "respuestaCorrecta": "Para que en todo Dios sea glorificado",
        "distractores": [
-        "Para que la gente admire al que los tiene",
-        "Para ganar un buen puesto en la iglesia",
-        "Para mostrar quién es más espiritual"
-       ]
+        "Para que el que lo recibe sea reconocido",
+        "Para que la iglesia crezca en número",
+        "Para que el don aumente con el uso"
+       ],
+       "referencia": "1 Pedro 4:10-11",
+       "explicacion": "Los dones son de Dios y para otros: el aplauso no es para quien los usa."
       }
      ],
      "dibujo": [
@@ -6251,69 +6221,64 @@
      "costoPistaLuz": 20,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó con los hijos de Esceva:",
-       "referencia": "Hechos 19:13-16",
-       "explicacion": "Los dones del Espíritu no se copian: son para los que conocen a Jesús.",
-       "pergamino": "Algunos exorcistas intentaron invocar el nombre del Señor Jesús. Eran siete hijos de un tal Esceva. Pero el espíritu malo respondió: A Jesús conozco, y sé quién es Pablo; pero vosotros, ¿quiénes sois? Y el hombre saltó sobre ellos, y huyeron heridos.",
-       "secuenciaCorrecta": [
-        "Unos exorcistas usan el nombre de Jesús",
-        "Los siete hijos de Esceva lo intentan",
-        "El espíritu malo: «¿Vosotros quiénes sois?»",
-        "El hombre los vence y huyen heridos"
-       ]
-      },
-      {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 13:1-2).\n¿Qué es el que habla lenguas sin amor, según Pablo?",
-       "referencia": "1 Corintios 13:1-2",
-       "explicacion": "Sin amor, el don más impresionante no vale nada.",
-       "pergamino": "Si yo hablase lenguas humanas y angélicas, y no tengo amor, vengo a ser como metal que resuena, o címbalo que retiñe. Y si tuviese profecía, y entendiese todos los misterios, y no tengo amor, nada soy.",
-       "respuestaCorrecta": "Como metal que resuena o címbalo que retiñe",
+       "enunciado": "Lee el pergamino (Hechos 19:13-16).\n¿Qué respondió el espíritu malo a los hijos de Esceva?",
+       "respuestaCorrecta": "«A Jesús conozco, y sé quién es Pablo; ¿vosotros quiénes sois?»",
        "distractores": [
-        "Un profeta grande, aunque no ame a nadie",
-        "Alguien que todavía puede ayudar a otros",
-        "Una voz que el cielo escucha siempre con mucho agrado"
-       ]
+        "«A Pablo conozco, y sé quién es Jesús; ¿vosotros quiénes sois?»",
+        "«A Jesús temo, y a Pablo obedezco; ¿vosotros quiénes sois?»",
+        "«A vosotros conozco, y sé quién es Jesús; salid de aquí»"
+       ],
+       "referencia": "Hechos 19:13-16",
+       "explicacion": "Usar el nombre de Jesús sin conocerlo no funciona: el poder viene de la relación."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 13:13).\n¿Cuál es el mayor de los tres que permanecen?",
-       "referencia": "1 Corintios 13:13",
-       "explicacion": "Los dones pasarán cuando Cristo vuelva; el amor permanece para siempre.",
-       "pergamino": "Y ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.",
+       "enunciado": "Lee el pergamino (1 Corintios 13:1-3).\n¿Qué soy sin amor, aunque hable lenguas y tenga fe?",
+       "respuestaCorrecta": "Metal que resuena y nada",
+       "distractores": [
+        "Un profeta limitado y poco útil",
+        "Un siervo fiel a medias",
+        "Un maestro de poca fe"
+       ],
+       "referencia": "1 Corintios 13:1-3",
+       "explicacion": "Los dones sin amor son ruido. El amor es lo que les da sentido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 13:4-7).\n¿Qué dice Pablo que no hace el amor?",
+       "respuestaCorrecta": "No tiene envidia, no se envanece, no busca lo suyo",
+       "distractores": [
+        "No tiene paciencia, no se alegra, no busca lo ajeno",
+        "No tiene límites, no se enfada, no busca fama",
+        "No tiene envidia, pero sí se jacta de lo suyo"
+       ],
+       "referencia": "1 Corintios 13:4-7",
+       "explicacion": "El amor se mide en lo que renuncia: envidia, orgullo y egoísmo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el consejo de Pedro (1 Pedro 4:7-8):",
+       "secuenciaCorrecta": [
+        "El fin de todas las cosas se acerca",
+        "Sed templados y velad en oración",
+        "Tened entre vosotros ferviente amor",
+        "El amor cubrirá multitud de pecados"
+       ],
+       "referencia": "1 Pedro 4:7-8",
+       "explicacion": "Ante el fin, lo primero: oración y amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 13:13).\n¿Cuál es la mayor de las tres que permanecen?",
        "respuestaCorrecta": "El amor",
        "distractores": [
         "La fe",
         "La esperanza",
         "La profecía"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:31; 13:4).\n¿Qué muestra Pablo después de hablar de los dones?",
-       "referencia": "1 Corintios 12:31; 13:4",
-       "explicacion": "El camino más excelente es el amor: sin él, los dones dividen.",
-       "pergamino": "Procurad, pues, los dones mejores. Mas yo os muestro un camino aun más excelente. El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece.",
-       "respuestaCorrecta": "Un camino aun más excelente",
-       "distractores": [
-        "Una lista de dones prohibidos",
-        "Un camino para tener todos los dones",
-        "Una forma de medir quién es mejor"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Pedro 4:7-8).\n¿Qué pide Pedro «ante todo», porque el fin se acerca?",
-       "referencia": "1 Pedro 4:7-8",
-       "explicacion": "Antes de hablar de los dones, Pedro pone primero el amor.",
-       "pergamino": "Mas el fin de todas las cosas se acerca; sed, pues, sobrios, y velad en oración. Y ante todo, tened entre vosotros ferviente amor; porque el amor cubrirá multitud de pecados.",
-       "respuestaCorrecta": "Tener entre vosotros ferviente amor",
-       "distractores": [
-        "Tener muchos dones para mostrar",
-        "Dejar de trabajar y esperar el fin",
-        "Separarse de los que piensan distinto"
-       ]
+       ],
+       "referencia": "1 Corintios 13:13",
+       "explicacion": "Fe, esperanza y amor permanecen; los dones pasan, pero el amor no."
       }
      ],
      "dibujo": [
@@ -6347,68 +6312,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «No sé cuál es mi don».\n¿Qué aconseja Santiago al que le falta sabiduría?",
+       "enunciado": "«No sé nada; no puedo servir.» Lee el pergamino (Santiago 1:5).\n¿Qué dice Santiago?",
+       "respuestaCorrecta": "Pídela a Dios; da abundantemente y no reprocha",
+       "distractores": [
+        "Estúdiala; da según el esfuerzo de cada uno",
+        "Pídela a los sabios; Dios la da por medio de ellos",
+        "Pídela a Dios; da poco a poco y con reproche"
+       ],
        "referencia": "Santiago 1:5",
-       "explicacion": "Orar, estudiar y escuchar a la iglesia ayuda a descubrir el propio don.",
-       "pergamino": "Y si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche, y le será dada.",
-       "respuestaCorrecta": "Pedirla a Dios, que da a todos sin reproche",
-       "distractores": [
-        "Esperar a que algún hermano se lo diga algún día",
-        "Probar todos los dones hasta acertar",
-        "Aceptar que algunos no tienen ningún don"
-       ]
+       "explicacion": "Dios da sabiduría sin avergonzar a quien pide."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «No puedo servir a Dios: soy muy joven».\n¿Qué le respondió Dios a Jeremías?",
+       "enunciado": "«Soy muy joven.» Lee el pergamino (Jeremías 1:6-8).\n¿Qué respondió Dios a Jeremías?",
+       "respuestaCorrecta": "No digas «soy niño»: irás a lo que te envíe",
+       "distractores": [
+        "Espera a ser mayor: irás cuando estés listo",
+        "Di «soy niño»: te enviaré con un maestro",
+        "No digas «soy niño»: irás cuando yo te llame de nuevo"
+       ],
        "referencia": "Jeremías 1:6-8",
-       "explicacion": "Dios usa a los jóvenes y promete estar con ellos.",
-       "pergamino": "Y yo dije: ¡Ah! ¡ah, Señor Dios! He aquí, no sé hablar, porque soy niño. Y me dijo el Señor: No digas: Soy un niño; porque a todo lo que te envíe irás tú. No temas delante de ellos, porque contigo estoy.",
-       "respuestaCorrecta": "«No digas: soy un niño; irás a donde te envíe»",
-       "distractores": [
-        "«Espera a ser mayor y entonces te llamaré»",
-        "«Busca a alguien mayor y con experiencia que hable por ti»",
-        "«Primero estudia muchos años en el templo»"
-       ]
+       "explicacion": "Dios no ve edad: ve a quien llama. Y promete estar con él."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Mi don se apagó; ya no sirvo».\n¿Qué le pidió Pablo a Timoteo?",
-       "referencia": "2 Timoteo 1:6-7",
-       "explicacion": "Un don se fortalece cuando se usa; Dios da espíritu de poder, no de cobardía.",
-       "pergamino": "Por lo cual te aconsejo que avives el fuego del don de Dios que está en ti. Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.",
-       "respuestaCorrecta": "Que avivara el fuego del don de Dios",
+       "enunciado": "«Tengo miedo de fallar.» Lee el pergamino (2 Timoteo 1:6-7).\n¿Qué espíritu nos dio Dios?",
+       "respuestaCorrecta": "No de cobardía, sino de poder y amor",
        "distractores": [
-        "Que buscara otro don más fácil de usar",
-        "Que dejara el ministerio a los mayores",
-        "Que esperara a que Dios le diera otro"
-       ]
+        "No de miedo, sino de gozo, paz y sabiduría",
+        "No de cobardía, sino de orgullo, ley y rigor",
+        "No de duda, sino de fama, honra y gloria"
+       ],
+       "referencia": "2 Timoteo 1:6-7",
+       "explicacion": "El miedo no viene de Dios: Dios da poder, amor y dominio propio."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó cuando Dios llamó a Moisés:",
-       "referencia": "Éxodo 3:10-11; 4:10-12",
-       "explicacion": "Dios no se desanima con nuestras excusas: él capacita a quien llama.",
-       "pergamino": "Ven, te enviaré a Faraón. Moisés respondió: ¿Quién soy yo para que vaya? Dijo Moisés: Nunca he sido hombre de fácil palabra; soy tardo en el habla. Y el Señor le respondió: Ahora, pues, ve, y yo estaré con tu boca.",
+       "enunciado": "«No sé hablar.» Ordena la respuesta de Dios a Moisés (Éxodo 4:10-12):",
        "secuenciaCorrecta": [
-        "Dios lo llama desde la zarza",
-        "Moisés dice: «¿Quién soy yo?»",
-        "Moisés: «Soy tardo en el habla»",
-        "Dios: «Yo estaré con tu boca»"
-       ]
+        "Moisés dice que no es hombre de palabras",
+        "Jehová pregunta quién hizo la boca del hombre",
+        "Le manda ir",
+        "Promete estar en su boca y enseñarle qué hablar"
+       ],
+       "referencia": "Éxodo 4:10-12",
+       "explicacion": "Dios no pide que tengas el don antes de llamarte: lo da en el camino."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Si no uso mi talento, no pasa nada».\n¿Qué le pasó al siervo que lo escondió?",
-       "referencia": "Mateo 25:24-29",
-       "explicacion": "Al siervo inútil se le quitó el talento y fue echado a las tinieblas (Mt 25:30): despreciar los dones pone en peligro la vida eterna.",
-       "pergamino": "Llegando también el que había recibido un talento, dijo: Tuve miedo, y fui y escondí tu talento en la tierra. Su señor le dijo: Siervo malo y negligente. Quitadle, pues, el talento, y dadlo al que tiene diez talentos.",
-       "respuestaCorrecta": "Le quitaron el talento y se lo dieron a otro",
+       "enunciado": "«Mejor escondo lo que tengo.» Lee el pergamino (Mateo 25:24-29).\n¿Por qué escondió el talento y qué le dijo el señor?",
+       "respuestaCorrecta": "Por miedo; lo llamó siervo malo y negligente",
        "distractores": [
-        "Su señor lo felicitó por cuidarlo tan bien",
-        "Recibió otro talento para intentarlo de nuevo",
-        "No le pasó nada, porque no lo había perdido"
-       ]
+        "Por prudencia; lo llamó siervo cuidadoso y fiel",
+        "Por pereza; lo llamó siervo malo y le dio otro talento",
+        "Por miedo; lo llamó siervo fiel y le quitó el talento"
+       ],
+       "referencia": "Mateo 25:24-29",
+       "explicacion": "El miedo no es excusa: el talento no usado se pierde."
       }
      ],
      "dibujo": [
@@ -6454,69 +6414,64 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena cómo Dios llamó a Samuel:",
-       "referencia": "1 Samuel 3:4-10",
-       "explicacion": "Dios llamó a un niño para ser su profeta; Samuel aprendió a escuchar.",
-       "pergamino": "El Señor llamó a Samuel; y él respondió: Heme aquí. Y corriendo a Elí, dijo: Heme aquí; ¿para qué me llamaste? Entonces entendió Elí que el Señor llamaba al joven. Y Samuel dijo: Habla, porque tu siervo oye.",
-       "secuenciaCorrecta": [
-        "El Señor llama a Samuel de noche",
-        "Samuel corre a Elí: «Heme aquí»",
-        "Elí entiende que es Dios quien llama",
-        "Samuel dice: «Habla, que tu siervo oye»"
-       ]
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Samuel 3:8-10).\nTras varios llamados, ¿qué respondió Samuel a Jehová?",
+       "respuestaCorrecta": "«Habla, que tu siervo oye»",
+       "distractores": [
+        "«Heme aquí, envíame a Elí»",
+        "«Habla, Elí, que tu siervo oye»",
+        "«Heme aquí, ¿para qué me llamas?»"
+       ],
+       "referencia": "1 Samuel 3:8-10",
+       "explicacion": "Dios habló, pero Samuel no lo reconoció hasta que Elí le enseñó cómo responder."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Amós 3:7).\n¿Qué hace el Señor antes de actuar, según Amós?",
+       "enunciado": "Lee el pergamino (Amós 3:7).\n¿Qué dice Amós que Dios no hace sin revelarlo?",
+       "respuestaCorrecta": "Nada, sin revelarlo a sus profetas",
+       "distractores": [
+        "Juicios, sin avisar a sus siervos los sacerdotes",
+        "Nada, sin consultar a sus siervos los ancianos",
+        "Milagros, sin mostrarlos a sus siervos los reyes"
+       ],
        "referencia": "Amós 3:7",
-       "explicacion": "Dios no deja a su pueblo a oscuras: les habla por medio de sus profetas.",
-       "pergamino": "Porque no hará nada el Señor Dios, sin que revele su secreto a sus siervos los profetas.",
-       "respuestaCorrecta": "Revela su secreto a sus siervos los profetas",
-       "distractores": [
-        "Consulta primero a los reyes de la tierra",
-        "Manda primero una gran señal en el cielo para todos",
-        "Avisa solo a los sacerdotes del templo"
-       ]
+       "explicacion": "Dios no actúa sin advertir: el don de profecía es parte de su trato con el pueblo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Samuel 9:9).\n¿Cómo se llamaba antes al profeta en Israel?",
-       "referencia": "1 Samuel 9:9",
-       "explicacion": "El profeta «ve» lo que Dios le muestra y lo comunica al pueblo.",
-       "pergamino": "Antiguamente en Israel cualquiera que iba a consultar a Dios, decía así: Venid y vamos al vidente; porque al que hoy se llama profeta, entonces se le llamaba vidente.",
-       "respuestaCorrecta": "Vidente",
-       "distractores": [
-        "Maestro",
-        "Escriba",
-        "Juez"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Números 12:6).\n¿Cómo se daba a conocer Dios a un profeta?",
-       "referencia": "Números 12:6",
-       "explicacion": "Las visiones y los sueños son formas en que Dios habla a sus profetas.",
-       "pergamino": "Y él les dijo: Oíd ahora mis palabras. Cuando haya entre vosotros profeta del Señor, le apareceré en visión, en sueños hablaré con él.",
+       "enunciado": "Lee el pergamino (Números 12:6).\n¿Cómo dice Dios que se revela al profeta?",
        "respuestaCorrecta": "En visión y en sueños",
        "distractores": [
-        "Con una voz desde el templo",
-        "Con fuego sobre el altar",
-        "Con suertes echadas en una urna"
-       ]
+        "En el templo y en el altar",
+        "En la ley y en la sabiduría",
+        "En el trueno y en el fuego"
+       ],
+       "referencia": "Números 12:6",
+       "explicacion": "Dios mismo explica cómo habla con sus profetas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Lucas de Ana la profetisa (Lucas 2:36-38):",
+       "secuenciaCorrecta": [
+        "Ana, profetisa, de grande edad, había enviudado joven",
+        "No se apartaba del templo, sirviendo con ayunos y oraciones",
+        "Llega en la misma hora y alaba al Señor",
+        "Habla del niño a todos los que esperaban la redención"
+       ],
+       "referencia": "Lucas 2:36-38",
+       "explicacion": "Aun en un tiempo oscuro, Dios tenía a una profetisa en el templo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 2:36-38).\n¿Qué hacía la profetisa Ana en el templo?",
-       "referencia": "Lucas 2:36-38",
-       "explicacion": "Dios también dio el don de profecía a mujeres; Ana reconoció al niño Jesús.",
-       "pergamino": "Estaba también allí Ana, profetisa, de edad muy avanzada, y no se apartaba del templo, sirviendo de noche y de día con ayunos y oraciones. Y presentándose en la misma hora, hablaba del niño a todos los que esperaban la redención.",
-       "respuestaCorrecta": "Servía noche y día con ayunos y oraciones",
+       "enunciado": "Lee el pergamino (2 Reyes 17:13).\n¿Cómo testificó Dios contra Israel y Judá?",
+       "respuestaCorrecta": "Por los profetas, llamando a volverse",
        "distractores": [
-        "Enseñaba la ley de Moisés a los niños del pueblo",
-        "Vendía palomas para los sacrificios",
-        "Cuidaba las lámparas del lugar santo"
-       ]
+        "Por los reyes y los jueces, llamando a pelear",
+        "Por los sacerdotes y los ancianos, llamando a ayunar",
+        "Por los ángeles y los profetas, llamando a huir"
+       ],
+       "referencia": "2 Reyes 17:13",
+       "explicacion": "Dios no calla: advierte con paciencia por medio de sus profetas."
       }
      ],
      "dibujo": [
@@ -6550,68 +6505,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Oseas 12:13).\n¿Por medio de quién sacó Dios a Israel de Egipto?",
-       "referencia": "Oseas 12:13",
-       "explicacion": "Dios guió a su pueblo en el éxodo por un profeta, Moisés.",
-       "pergamino": "Y por un profeta el Señor hizo subir a Israel de Egipto, y por un profeta fue guardado.",
-       "respuestaCorrecta": "Por medio de un profeta",
+       "enunciado": "Lee el pergamino (1 Corintios 14:3).\n¿Para qué habla el que profetiza?",
+       "respuestaCorrecta": "Para edificación, exhortación y consolación",
        "distractores": [
-        "Por medio de un rey",
-        "Por medio de un ejército",
-        "Por medio de un sacerdote"
-       ]
+        "Para predecir el futuro, la fama y el poder",
+        "Para corregir, juzgar y condenar al pueblo",
+        "Para dirigir, ordenar y gobernar la iglesia"
+       ],
+       "referencia": "1 Corintios 14:3",
+       "explicacion": "La profecía bíblica edifica, anima y consuela: sirve a las personas."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 14:3).\n¿Para qué habla el que profetiza, según Pablo?",
-       "referencia": "1 Corintios 14:3",
-       "explicacion": "La profecía verdadera fortalece, anima y consuela a la iglesia.",
-       "pergamino": "Pero el que profetiza habla a los hombres para edificación, exhortación y consolación.",
-       "respuestaCorrecta": "Para edificar, exhortar y consolar",
+       "enunciado": "Lee el pergamino (Hechos 21:10-14).\n¿Qué anunció Agabo con el cinto de Pablo?",
+       "respuestaCorrecta": "Que los judíos lo entregarían a los gentiles",
        "distractores": [
-        "Para asustar a los que no creen",
-        "Para mostrar que es mejor que otros",
-        "Para adivinar el futuro de cada uno"
-       ]
+        "Que los romanos lo atarían y lo matarían en Roma",
+        "Que los judíos lo liberarían y lo harían rey de ellos",
+        "Que los gentiles lo atarían y lo harían su esclavo"
+       ],
+       "referencia": "Hechos 21:10-14",
+       "explicacion": "La profecía de Agabo se cumplió tal cual: es un ejemplo de profecía verificable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 21:8-9).\n¿Qué tenía el evangelista Felipe?",
+       "respuestaCorrecta": "Cuatro hijas que profetizaban",
+       "distractores": [
+        "Cuatro hijos que predicaban en las sinagogas",
+        "Tres hijas que enseñaban a los niños",
+        "Un hijo que profetizaba en Cesarea"
+       ],
+       "referencia": "Hechos 21:8-9",
+       "explicacion": "El don de profecía no es exclusivo de ningún grupo: lo vemos en mujeres de la iglesia primitiva."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que hizo el profeta Agabo:",
-       "referencia": "Hechos 21:10-14",
-       "explicacion": "Dios avisó a Pablo por un profeta; Pablo siguió adelante con valor.",
-       "pergamino": "Descendió de Judea un profeta llamado Agabo, quien tomó el cinto de Pablo, y atándose los pies y las manos, dijo: Así atarán los judíos en Jerusalén al varón de quien es este cinto. Pablo respondió: Estoy dispuesto a morir por el nombre del Señor.",
+       "enunciado": "Ordena lo que hizo el profeta Agabo en Antioquía (Hechos 11:27-29):",
        "secuenciaCorrecta": [
-        "Agabo baja de Judea a Cesarea",
-        "Toma el cinto de Pablo y se ata",
-        "Dice: «Así atarán a su dueño en Jerusalén»",
-        "Pablo: «Estoy dispuesto a morir por Jesús»"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 21:8-9).\n¿Qué tenía Felipe el evangelista?",
-       "referencia": "Hechos 21:8-9",
-       "explicacion": "En la iglesia del Nuevo Testamento había profetas, hombres y mujeres.",
-       "pergamino": "Al otro día, saliendo Pablo y los que con él estábamos, fuimos a Cesarea; y entrando en casa de Felipe el evangelista, posamos con él. Este tenía cuatro hijas doncellas que profetizaban.",
-       "respuestaCorrecta": "Cuatro hijas doncellas que profetizaban",
-       "distractores": [
-        "Una escuela de profetas en la ciudad de Cesarea",
-        "Doce discípulos que lo seguían",
-        "Un libro con todas las profecías"
-       ]
+        "Descienden profetas de Jerusalén a Antioquía",
+        "Agabo anuncia por el Espíritu una gran hambre",
+        "El hambre llega en tiempo de Claudio",
+        "Los discípulos envían socorro a los hermanos de Judea"
+       ],
+       "referencia": "Hechos 11:27-29",
+       "explicacion": "Una profecía que se cumplió y que movió a la iglesia a ayudar."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Hechos 15:32).\n¿Qué hicieron Judas y Silas, que eran profetas?",
-       "referencia": "Hechos 15:32",
-       "explicacion": "El don de profecía une a la iglesia y la confirma en la verdad.",
-       "pergamino": "Y Judas y Silas, como ellos también eran profetas, consolaron y confirmaron a los hermanos con abundancia de palabras.",
        "respuestaCorrecta": "Consolaron y confirmaron a los hermanos",
        "distractores": [
-        "Escribieron un libro nuevo de la Biblia",
-        "Fundaron una iglesia solo para ellos",
-        "Juzgaron a los que no estaban de acuerdo"
-       ]
+        "Predijeron el futuro y reprendieron a los hermanos",
+        "Escribieron cartas y dirigieron a la iglesia",
+        "Sanaron enfermos y confirmaron a los hermanos con milagros"
+       ],
+       "referencia": "Hechos 15:32",
+       "explicacion": "El don de profecía se usaba para consolar y fortalecer a la iglesia."
       }
      ],
      "dibujo": [
@@ -6644,69 +6594,64 @@
      "costoPistaLuz": 20,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó con Hananías:",
-       "referencia": "Jeremías 28:2-17",
-       "explicacion": "Hananías hablaba lo que la gente quería oír, no lo que Dios decía.",
-       "pergamino": "Hananías habló: Dentro de dos años romperé el yugo del rey de Babilonia. Y quitó el yugo del cuello de Jeremías, y lo quebró. Dijo Jeremías: Oye, Hananías: el Señor no te envió. Y en el mismo año murió Hananías.",
-       "secuenciaCorrecta": [
-        "Hananías anuncia paz en dos años",
-        "Rompe el yugo del cuello de Jeremías",
-        "Jeremías: «El Señor no te envió»",
-        "Hananías muere ese mismo año"
-       ]
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Jeremías 28:2-4).\n¿Qué profetizó Hananías?",
+       "respuestaCorrecta": "Que en dos años caería el yugo de Babilonia",
+       "distractores": [
+        "Que en siete años Dios quebraría el yugo de Egipto",
+        "Que en dos años Babilonia destruiría el templo",
+        "Que en diez años Dios enviaría un rey a Judá"
+       ],
+       "referencia": "Jeremías 28:2-4",
+       "explicacion": "Hananías prometió paz rápida. Era agradable, pero no venía de Dios."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 18:21-22).\n¿Cómo se sabe que una palabra no viene del Señor?",
+       "enunciado": "Lee el pergamino (Deuteronomio 18:21-22).\n¿Cómo se conoce la palabra que Jehová no habló?",
+       "respuestaCorrecta": "Si lo que dice no sucede ni se cumple",
+       "distractores": [
+        "Si lo que dice el profeta resulta incómodo",
+        "Si lo que dice el profeta es dicho en voz baja",
+        "Si lo que dice el profeta es de otro pueblo"
+       ],
        "referencia": "Deuteronomio 18:21-22",
-       "explicacion": "Una prueba del profeta verdadero: lo que Dios le muestra se cumple.",
-       "pergamino": "Y si dijeres en tu corazón: ¿Cómo conoceremos la palabra que el Señor no ha hablado? Si el profeta hablare en nombre del Señor, y no se cumpliere lo que dijo, ni aconteciere, es palabra que el Señor no ha hablado.",
-       "respuestaCorrecta": "Lo que el profeta dijo no se cumple",
-       "distractores": [
-        "El profeta es muy joven todavía",
-        "El profeta no es de familia rica",
-        "Mucha gente no está de acuerdo con él"
-       ]
+       "explicacion": "La prueba incluye el cumplimiento: una profecía de Dios no falla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con el yugo de Jeremías (Jeremías 28:10-14):",
+       "secuenciaCorrecta": [
+        "Hananías quita el yugo del cuello de Jeremías",
+        "Lo quiebra y dice que así quebrará Dios el yugo de Babilonia",
+        "Jeremías se va por su camino",
+        "Dios manda decir: Yugos de madera quebraste; haré yugos de hierro"
+       ],
+       "referencia": "Jeremías 28:10-14",
+       "explicacion": "Hananías prometió libertad; Dios anunció un yugo aún más fuerte."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 7:15-16).\n¿Cómo conoceremos a los falsos profetas, según Jesús?",
-       "referencia": "Mateo 7:15-16",
-       "explicacion": "La vida del profeta y el bien que produce muestran si viene de Dios.",
-       "pergamino": "Guardaos de los falsos profetas, que vienen a vosotros con vestidos de ovejas, pero por dentro son lobos rapaces. Por sus frutos los conoceréis.",
-       "respuestaCorrecta": "Por sus frutos",
+       "enunciado": "Lee el pergamino (Jeremías 28:15-17).\n¿Qué le pasó a Hananías?",
+       "respuestaCorrecta": "Murió ese mismo año",
        "distractores": [
-        "Por su ropa",
-        "Por su voz",
-        "Por sus milagros"
-       ]
+        "Fue desterrado ese año por haber callado la verdad",
+        "Murió ese año, por haberse retractado",
+        "Fue expulsado del templo por orden de Jeremías"
+       ],
+       "referencia": "Jeremías 28:15-17",
+       "explicacion": "El falso profeta fue desenmascarado: Dios no se burla."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 4:1).\n¿Qué pide Juan antes de creer a todo espíritu?",
+       "enunciado": "Lee el pergamino (1 Juan 4:1).\n¿Qué manda Juan sobre los espíritus?",
+       "respuestaCorrecta": "No creer a todo espíritu, sino probarlos",
+       "distractores": [
+        "Creer a todo espíritu, pues Dios está en todos",
+        "No creer a ningún espíritu, pues todos engañan",
+        "Probar solo a los que hablan en público"
+       ],
        "referencia": "1 Juan 4:1",
-       "explicacion": "No todo el que dice hablar de parte de Dios es enviado por él.",
-       "pergamino": "Amados, no creáis a todo espíritu, sino probad los espíritus si son de Dios; porque muchos falsos profetas han salido por el mundo.",
-       "respuestaCorrecta": "Probar si son de Dios",
-       "distractores": [
-        "Esperar a ver un milagro",
-        "Preguntar a los ancianos",
-        "Creer si habla bonito"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 5:17).\n¿Cómo describe Santiago a Elías?",
-       "referencia": "Santiago 5:17",
-       "explicacion": "Los profetas son personas como nosotros; el poder viene de Dios.",
-       "pergamino": "Elías era hombre sujeto a pasiones semejantes a las nuestras, y oró fervientemente para que no lloviese, y no llovió sobre la tierra por tres años y seis meses.",
-       "respuestaCorrecta": "Un hombre sujeto a pasiones como nosotros",
-       "distractores": [
-        "Un ángel que vino del cielo en forma humana",
-        "Un hombre perfecto que nunca se equivocó",
-        "Un sacerdote del templo de Jerusalén"
-       ]
+       "explicacion": "Hay muchos falsos profetas: no hay que creer, hay que probar."
       }
      ],
      "dibujo": [
@@ -6740,68 +6685,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Los escritos de Elena G. de White son otra Biblia».\n¿Cómo describió ella su propia obra?",
-       "referencia": "Cap. 18 del libro",
-       "explicacion": "La Biblia es la regla suprema; los escritos de Elena G. de White llevan a ella y ayudan a entenderla.",
-       "pergamino": "Elena G. de White escribió que se hacía poco caso a la Biblia, y que el Señor había dado una luz menor para guiar a hombres y mujeres a la luz mayor. Sus escritos no reemplazan a la Escritura: se juzgan por ella.",
-       "respuestaCorrecta": "Una luz menor que lleva a la luz mayor",
+       "enunciado": "«Todo don viene del Espíritu; no hay que cuestionar.» Lee el pergamino (1 Tesalonicenses 5:19-21).\n¿Qué manda Pablo?",
+       "respuestaCorrecta": "No apagar el Espíritu; examinarlo todo",
        "distractores": [
-        "Una nueva Biblia para todo el tiempo del fin",
-        "Una revelación que corrige a la Biblia",
-        "Un mensaje solo para los pastores"
-       ]
+        "No apagar el Espíritu; creer todas las profecías",
+        "No despreciar profecías; rechazar las que no se ven",
+        "Examinar todo; retener solo lo que Pablo apruebe"
+       ],
+       "referencia": "1 Tesalonicenses 5:19-21",
+       "explicacion": "Ni credulidad ni desprecio: examinar y retener lo bueno."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Las doctrinas adventistas salieron de las visiones».\n¿Cómo las formaron los pioneros?",
-       "referencia": "Cap. 18 del libro",
-       "explicacion": "Sola Scriptura: la Biblia sola es la base de toda doctrina.",
-       "pergamino": "Los pioneros no sacaron sus doctrinas de las visiones de Elena G. de White, sino del estudio de la Biblia. El papel de ella fue guiarlos a entenderla y confirmar sus conclusiones. En 1851 recomendó la Palabra de Dios como regla de fe y práctica.",
-       "respuestaCorrecta": "Estudiando la Biblia; ella confirmó",
+       "enunciado": "«Cualquiera puede decir cualquier cosa.» Lee el pergamino (1 Corintios 14:29-32).\n¿Qué manda Pablo?",
+       "respuestaCorrecta": "Que los demás juzguen",
        "distractores": [
-        "Copiándolas de sus visiones, una por una",
-        "Tomándolas de los reformadores",
-        "Votándolas en una gran asamblea"
-       ]
+        "Que todos callen cuando habla un profeta",
+        "Que los profetas se juzguen a sí mismos",
+        "Que los ancianos aprueben antes de hablar"
+       ],
+       "referencia": "1 Corintios 14:29-32",
+       "explicacion": "La iglesia entera juzga las profecías con la Palabra."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (sus predicciones).\n¿Qué anunció Elena G. de White en 1850 sobre el espiritismo?",
-       "referencia": "Cap. 18 del libro",
-       "explicacion": "Una prueba del profeta es que lo que anuncia se cumple (Dt 18:22). También predijo el acercamiento entre protestantes y católicos.",
-       "pergamino": "En 1850 el espiritismo, que dice hablar con los muertos, acababa de nacer y era anticristiano. Elena G. de White lo señaló como engaño de los últimos días y predijo que crecería y sería aceptado entre cristianos. Hoy muchos se dicen espiritistas cristianos.",
-       "respuestaCorrecta": "Que crecería y se vestiría de cristiano",
+       "enunciado": "«Con milagros, es de Dios.» Lee el pergamino (Dt 13:1-3).\n¿Qué dice la ley del que con señales lleva a otros dioses?",
+       "respuestaCorrecta": "No lo oigas: Dios os está probando",
        "distractores": [
-        "Que desaparecería del todo en pocos años",
-        "Que lo prohibirían todos los gobiernos",
-        "Que solo existiría en Estados Unidos"
-       ]
+        "Escúchalo: las señales prueban que viene de Dios",
+        "Hónralo: Dios lo ha enviado para ayudarte",
+        "Sigue sus señales: nadie puede hacer milagros solo"
+       ],
+       "referencia": "Deuteronomio 13:1-3",
+       "explicacion": "Una señal sin fidelidad a Dios es una prueba, no una credencial."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la vida de Elena G. de White:",
-       "referencia": "Cap. 18 del libro",
-       "explicacion": "En 70 años tuvo más de 2.000 visiones y escribió más de 80 libros; siempre señaló a Cristo y a la Biblia.",
-       "pergamino": "Elena G. de White tuvo su primera visión en 1844, con 17 años. En 1851 publicó su primer libro, que recomienda la Palabra de Dios como regla. Trabajó en Estados Unidos, Europa y Australia. En 1909 alzó la Biblia y dijo: Os recomiendo este Libro. Murió en 1915.",
+       "enunciado": "«Dios habla a quien quiere, sin enviarlo.» Ordena lo que dice Dios (Jeremías 23:21-22):",
        "secuenciaCorrecta": [
-        "1844: primera visión, a los 17 años",
-        "1851: su primer libro recomienda la Biblia",
-        "Trabaja en EE. UU., Europa y Australia",
-        "1909: alza la Biblia: «Os recomiendo este Libro»"
-       ]
+        "No envié yo a aquellos profetas, y corrían",
+        "Yo no les hablé, y ellos profetizaban",
+        "Si hubieran estado en mi secreto, habrían hecho oír mis palabras",
+        "Los habrían hecho volver de su mal camino"
+       ],
+       "referencia": "Jeremías 23:21-22",
+       "explicacion": "Un profeta verdadero lleva al pueblo a volverse de su mal camino."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Hay que creer a todo el que dice que es profeta».\n¿Qué aconseja Pablo?",
-       "referencia": "1 Tesalonicenses 5:19-21",
-       "explicacion": "Ni creerlo todo ni despreciarlo todo: examinar con la Palabra.",
-       "pergamino": "No apaguéis al Espíritu. No menospreciéis las profecías. Examinadlo todo; retened lo bueno.",
-       "respuestaCorrecta": "Examinarlo todo y retener lo bueno",
+       "enunciado": "«Si se siente bien, es de Dios.» Lee el pergamino (Jeremías 23:16).\n¿Qué dice Dios de los falsos profetas?",
+       "respuestaCorrecta": "Hablan visión de su corazón, no de la boca de Jehová",
        "distractores": [
-        "Creer a los que hablan con más fuerza",
-        "Rechazar toda profecía por si acaso",
-        "Seguir al que tenga más seguidores"
-       ]
+        "Hablan visión de la boca de Jehová, pero sin entenderla",
+        "Hablan de su corazón, pero ayudados por Jehová",
+        "Hablan visión de los ángeles, no de Jehová"
+       ],
+       "referencia": "Jeremías 23:16",
+       "explicacion": "El criterio no es el sentimiento: es de quién viene el mensaje."
       }
      ],
      "dibujo": [
@@ -6847,69 +6787,64 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó al pie del Sinaí:",
-       "referencia": "Éxodo 32:1-19; 34:1",
-       "explicacion": "El pueblo rompió el pacto, pero Dios volvió a escribir su ley: su voluntad no cambia.",
-       "pergamino": "El pueblo dijo a Aarón: Haznos dioses que vayan delante de nosotros. Aarón tomó los zarcillos e hizo un becerro de fundición. Moisés vio el becerro y quebró las tablas. Y el Señor dijo: Escribiré sobre esas tablas las palabras que estaban en las primeras.",
-       "secuenciaCorrecta": [
-        "El pueblo pide a Aarón: «Haznos dioses»",
-        "Aarón funde los zarcillos en un becerro",
-        "Moisés baja y quiebra las tablas",
-        "Dios escribe otra vez las mismas palabras"
-       ]
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 32:1-4).\n¿Qué le pidió el pueblo a Aarón al ver que Moisés tardaba?",
+       "respuestaCorrecta": "Dioses que fueran delante de ellos",
+       "distractores": [
+        "Un altar donde ofrecer sacrificios a Jehová",
+        "Un nuevo caudillo que los llevara a Egipto",
+        "Un sacerdote que hablara con Jehová por ellos"
+       ],
+       "referencia": "Éxodo 32:1-4",
+       "explicacion": "El pueblo no negó a Jehová: lo reemplazó por algo visible. Ese fue el pecado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 31:18).\n¿Con qué escribió Dios las tablas del testimonio?",
+       "enunciado": "Lee el pergamino (Éxodo 31:18).\n¿Cómo recibió Moisés las dos tablas del testimonio?",
+       "respuestaCorrecta": "De piedra, escritas con el dedo de Dios",
+       "distractores": [
+        "De barro, grabadas por Moisés bajo dictado",
+        "De madera, selladas por el ángel de Jehová",
+        "De piedra, talladas por los ancianos de Israel"
+       ],
        "referencia": "Éxodo 31:18",
-       "explicacion": "Los Diez Mandamientos son las únicas palabras que Dios escribió con su propio dedo.",
-       "pergamino": "Y dio a Moisés, cuando acabó de hablar con él en el monte de Sinaí, dos tablas del testimonio, tablas de piedra escritas con el dedo de Dios.",
-       "respuestaCorrecta": "Con su dedo",
-       "distractores": [
-        "Con un cincel",
-        "Con fuego",
-        "Con la mano de Moisés"
-       ]
+       "explicacion": "La ley no fue idea humana: Dios mismo la escribió."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 20:1-2).\n¿Cómo se presenta Dios justo antes de dar los mandamientos?",
+       "enunciado": "Lee el pergamino (Éxodo 20:1-2).\n¿Con qué palabras se presenta Dios antes de dar los mandamientos?",
+       "respuestaCorrecta": "«Yo soy Jehová, que te saqué de Egipto»",
+       "distractores": [
+        "«Yo soy el Dios de tus padres, que te dará la tierra»",
+        "«Yo soy Jehová, que te traje a este monte»",
+        "«Yo soy el Dios del cielo, que te dará leyes nuevas»"
+       ],
        "referencia": "Éxodo 20:1-2",
-       "explicacion": "Primero Dios salvó a su pueblo y después le dio su ley: la obediencia responde a su amor.",
-       "pergamino": "Y habló Dios todas estas palabras, diciendo: Yo soy el Señor tu Dios, que te saqué de la tierra de Egipto, de casa de servidumbre.",
-       "respuestaCorrecta": "Como el que los sacó de la esclavitud",
-       "distractores": [
-        "Como el juez que castiga toda falta",
-        "Como el rey más fuerte de la tierra",
-        "Como el que exige sacrificios cada día"
-       ]
+       "explicacion": "Dios primero libera y luego manda: la obediencia nace de la gratitud."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió cuando Moisés bajó del monte (Éxodo 32:15-19):",
+       "secuenciaCorrecta": [
+        "Moisés desciende con las dos tablas escritas por ambos lados",
+        "Josué oye el ruido del pueblo y cree que es pelea",
+        "Moisés ve el becerro y las danzas, y se enciende su ira",
+        "Arroja las tablas y las quebranta al pie del monte"
+       ],
+       "referencia": "Éxodo 32:15-19",
+       "explicacion": "Las tablas se quebraron porque el pacto ya estaba roto por el pueblo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 20:12).\n¿Qué promesa trae el mandamiento de honrar a los padres?",
-       "referencia": "Éxodo 20:12",
-       "explicacion": "Pablo lo llama «el primer mandamiento con promesa» (Ef 6:2).",
-       "pergamino": "Honra a tu padre y a tu madre, para que tus días se alarguen en la tierra que el Señor tu Dios te da.",
-       "respuestaCorrecta": "Que tus días se alarguen en la tierra",
+       "enunciado": "Lee el pergamino (Deuteronomio 10:1-5).\n¿Dónde puso Moisés las segundas tablas?",
+       "respuestaCorrecta": "En el arca que había hecho",
        "distractores": [
-        "Que tendrás muchas riquezas y ganado",
-        "Que tus hijos te honrarán a ti también",
-        "Que nunca te faltará pan en la mesa"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 10:1-5).\n¿Dónde puso Moisés las nuevas tablas de la ley?",
+        "En el santuario, junto al altar del holocausto",
+        "En el monte, bajo una piedra grande",
+        "En el tabernáculo, sobre la mesa de los panes"
+       ],
        "referencia": "Deuteronomio 10:1-5",
-       "explicacion": "Los Diez Mandamientos se guardaban en el arca, en el centro del santuario.",
-       "pergamino": "En aquel tiempo el Señor me dijo: Lábrate dos tablas de piedra, y hazte un arca de madera. Y escribiré en aquellas tablas las palabras. Y descendí del monte, y puse las tablas en el arca que había hecho; y allí están.",
-       "respuestaCorrecta": "Dentro del arca de madera",
-       "distractores": [
-        "En una cueva en lo alto del monte",
-        "Junto al altar de bronce",
-        "En la tienda de Aarón"
-       ]
+       "explicacion": "La ley fue guardada en el arca, en el centro mismo del santuario."
       }
      ],
      "dibujo": [
@@ -6943,68 +6878,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 1:23-25).\n¿A quién se parece el que oye la palabra y no la hace?",
+       "enunciado": "Lee el pergamino (Santiago 1:23-25).\n¿Con qué compara Santiago al que oye la palabra y no la practica?",
+       "respuestaCorrecta": "Con quien se mira al espejo y se olvida",
+       "distractores": [
+        "Con quien se lava en la fuente y se seca",
+        "Con quien lee la carta y la quema",
+        "Con quien oye la trompeta y se duerme"
+       ],
        "referencia": "Santiago 1:23-25",
-       "explicacion": "La ley es como un espejo: muestra la mancha para que busquemos limpieza en Cristo.",
-       "pergamino": "Si alguno es oidor de la palabra pero no hacedor de ella, éste es semejante al hombre que considera en un espejo su rostro natural. Porque él se considera a sí mismo, y se va, y luego olvida cómo era.",
-       "respuestaCorrecta": "Al que se mira al espejo y se olvida de cómo es",
-       "distractores": [
-        "Al que construye su casa sobre la roca firme",
-        "Al que siembra en tierra buena y cosecha mucho fruto",
-        "Al que guarda su tesoro en el cielo"
-       ]
+       "explicacion": "La ley es como un espejo: muestra lo que hay, pero no limpia por sí sola."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 7:7).\n¿Cómo conoció Pablo que codiciar era pecado?",
+       "enunciado": "Lee el pergamino (Romanos 7:7).\n¿Cómo dice Pablo que conoció el pecado?",
+       "respuestaCorrecta": "Por la ley, que decía «No codiciarás»",
+       "distractores": [
+        "Por la gracia, que decía «No temerás»",
+        "Por la ley, que decía «No matarás»",
+        "Por la conciencia, sin ningún mandamiento"
+       ],
        "referencia": "Romanos 7:7",
-       "explicacion": "La ley no es mala: nos muestra lo que es el pecado.",
-       "pergamino": "¿Qué diremos, pues? ¿La ley es pecado? En ninguna manera. Pero yo no conocí el pecado sino por la ley; porque tampoco conociera la codicia, si la ley no dijera: No codiciarás.",
-       "respuestaCorrecta": "Porque la ley decía: «No codiciarás»",
-       "distractores": [
-        "Porque su conciencia se lo gritaba cada día",
-        "Porque los demás se burlaban de él",
-        "Porque lo castigaron sus maestros"
-       ]
+       "explicacion": "La ley no es pecado: es lo que lo hace visible."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 19:7-8).\n¿Qué hace la ley perfecta del Señor, según David?",
-       "referencia": "Salmo 19:7-8",
-       "explicacion": "El Espíritu usa la ley para llevarnos a Dios y alegrar el corazón.",
-       "pergamino": "La ley del Señor es perfecta, que convierte el alma; el testimonio del Señor es fiel, que hace sabio al sencillo. Los mandamientos del Señor son rectos, que alegran el corazón.",
-       "respuestaCorrecta": "Convierte el alma",
+       "enunciado": "Lee los pergaminos (Salmo 19:7-8 y Romanos 7:12).\n¿Qué nombre da Pablo a la ley y a su mandamiento?",
+       "respuestaCorrecta": "Santa, justa y buena",
        "distractores": [
-        "Asusta al pecador",
-        "Castiga sin piedad",
-        "Pesa sobre el alma"
-       ]
+        "Perfecta, fiel y pura",
+        "Dura, justa y necesaria",
+        "Santa, fiel y pasajera"
+       ],
+       "referencia": "Salmo 19:7-8",
+       "explicacion": "Dos testigos: David la llama perfecta, Pablo la llama santa. Ninguno la ve como un mal."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó en tiempos del rey Josías:",
-       "referencia": "2 Reyes 22:8-23:3",
-       "explicacion": "Al oír la ley, Josías vio su pecado y llevó al pueblo de vuelta a Dios.",
-       "pergamino": "Hilcías dijo: He hallado el libro de la ley en la casa del Señor. Safán lo leyó delante del rey. Y cuando el rey oyó las palabras del libro, rasgó sus vestidos. Y leyó a oídos de todo el pueblo, e hizo pacto delante del Señor.",
+       "enunciado": "Ordena lo que pasó cuando hallaron el libro de la ley (2 Reyes 22:8-11):",
        "secuenciaCorrecta": [
-        "Hilcías halla el libro de la ley en el templo",
-        "Safán lo lee delante del rey",
-        "Josías rasga sus vestidos",
-        "El rey lee el libro al pueblo y hacen pacto"
-       ]
+        "Hilcías dice haber hallado el libro de la ley en el templo",
+        "Entrega el libro a Safán, que lo lee",
+        "Safán lo cuenta al rey y lo lee delante de él",
+        "El rey, al oír la ley, rasga sus vestidos"
+       ],
+       "referencia": "2 Reyes 22:8-11",
+       "explicacion": "Josías no discutió la ley: la oyó, se humilló y actuó."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 3:24).\n¿Para qué fue la ley nuestro ayo, según Pablo?",
-       "referencia": "Gálatas 3:24",
-       "explicacion": "La ley muestra que necesitamos un Salvador y nos señala a Jesús.",
-       "pergamino": "De manera que la ley ha sido nuestro ayo, para llevarnos a Cristo, a fin de que fuésemos justificados por la fe.",
-       "respuestaCorrecta": "Para llevarnos a Cristo",
+       "enunciado": "Lee el pergamino (Gálatas 3:24).\n¿Qué papel tuvo la ley respecto de Cristo?",
+       "respuestaCorrecta": "Fue nuestro ayo para llevarnos a Cristo",
        "distractores": [
-        "Para salvarnos sin Cristo",
-        "Para separarnos de otros",
-        "Para castigarnos siempre"
-       ]
+        "Fue nuestro juez para condenarnos antes de Cristo",
+        "Fue nuestro rey para gobernarnos hasta Cristo",
+        "Fue nuestro escudo para protegernos de Cristo"
+       ],
+       "referencia": "Gálatas 3:24",
+       "explicacion": "El ayo llevaba al niño a la escuela: la ley nos lleva al Salvador."
       }
      ],
      "dibujo": [
@@ -7039,67 +6969,62 @@
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Romanos 3:20).\n¿Qué viene por medio de la ley, según Pablo?",
-       "referencia": "Romanos 3:20",
-       "explicacion": "La ley muestra el pecado, pero no puede salvar: para eso está Cristo.",
-       "pergamino": "Ya que por las obras de la ley ningún ser humano será justificado delante de él; porque por medio de la ley es el conocimiento del pecado.",
        "respuestaCorrecta": "El conocimiento del pecado",
        "distractores": [
-        "La salvación completa y segura",
-        "El perdón de las faltas",
-        "La vida eterna segura"
-       ]
+        "El perdón de todos los pecados cometidos",
+        "La justificación delante de Dios por las obras",
+        "La gracia necesaria para vencer el pecado"
+       ],
+       "referencia": "Romanos 3:20",
+       "explicacion": "Las obras no justifican; la ley muestra la necesidad de un Salvador."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 3:31).\n¿Qué hace la fe con la ley, según Pablo?",
-       "referencia": "Romanos 3:31",
-       "explicacion": "La gracia no elimina la ley; nos da poder para vivirla.",
-       "pergamino": "¿Luego por la fe invalidamos la ley? En ninguna manera, sino que confirmamos la ley.",
-       "respuestaCorrecta": "La confirma",
+       "enunciado": "Lee el pergamino (Romanos 3:31).\n¿Anula la fe la ley, según Pablo?",
+       "respuestaCorrecta": "No; al contrario, la establece",
        "distractores": [
-        "La anula",
-        "La reemplaza",
-        "La borra"
-       ]
+        "Sí, porque ahora basta creer sin obedecer",
+        "No; pero solo la ley ceremonial queda en pie",
+        "Sí, pero solo en cuanto a los diez mandamientos"
+       ],
+       "referencia": "Romanos 3:31",
+       "explicacion": "La fe no cancela la ley: la pone en su lugar correcto."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 27:50-51).\n¿Qué pasó con el velo del templo cuando murió Jesús?",
-       "referencia": "Mateo 27:50-51",
-       "explicacion": "Al morir Cristo terminaron los sacrificios que lo anunciaban; la ley moral sigue.",
-       "pergamino": "Mas Jesús, habiendo otra vez clamado a gran voz, entregó el espíritu. Y he aquí, el velo del templo se rasgó en dos, de arriba abajo; y la tierra tembló, y las rocas se partieron.",
+       "enunciado": "Lee el pergamino (Mateo 27:50-51).\n¿Qué sucedió con el velo del templo cuando murió Jesús?",
        "respuestaCorrecta": "Se rasgó en dos, de arriba abajo",
        "distractores": [
-        "Se quemó con un fuego del cielo",
-        "Se cayó con el viento de la tormenta",
-        "Los sacerdotes lo cortaron con miedo"
-       ]
+        "Se rasgó en tres partes, de abajo arriba",
+        "Se quemó con fuego del cielo, de arriba abajo",
+        "Se cayó entero, sin rasgarse, al lado del altar"
+       ],
+       "referencia": "Mateo 27:50-51",
+       "explicacion": "Lo que terminó fue el sistema de sacrificios del santuario, no los diez mandamientos."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena la conversación de Jesús con el joven rico:",
-       "referencia": "Mateo 19:16-22",
-       "explicacion": "La ley toca el corazón: el joven cumplía por fuera, pero amaba más sus riquezas.",
-       "pergamino": "Un joven dijo: Maestro, ¿qué bien haré para tener la vida eterna? Jesús le dijo: Si quieres entrar en la vida, guarda los mandamientos. El joven le dijo: Todo esto lo he guardado. Y se fue triste, porque tenía muchas posesiones.",
+       "enunciado": "Ordena la conversación con el joven rico (Mateo 19:16-22):",
        "secuenciaCorrecta": [
-        "El joven pregunta qué hacer para la vida eterna",
-        "Jesús: «Guarda los mandamientos»",
-        "El joven: «Todo esto lo he guardado»",
-        "Se va triste, porque tenía muchos bienes"
-       ]
+        "El joven pregunta qué bien hará para tener la vida eterna",
+        "Jesús le dice: guarda los mandamientos",
+        "El joven responde que todo eso lo ha guardado",
+        "Jesús le pide vender lo que tiene y seguirlo"
+       ],
+       "referencia": "Mateo 19:16-22",
+       "explicacion": "Jesús no quita los mandamientos: pide además un corazón entregado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 14:15).\n¿Cómo mostramos que amamos a Jesús, según él mismo?",
-       "referencia": "Juan 14:15",
-       "explicacion": "La obediencia nace del amor; no es para ganar la salvación.",
-       "pergamino": "Si me amáis, guardad mis mandamientos.",
-       "respuestaCorrecta": "Guardando sus mandamientos",
+       "enunciado": "Lee el pergamino (Juan 14:15).\n¿Qué lugar tiene la obediencia, según Jesús?",
+       "respuestaCorrecta": "Es fruto del amor a él",
        "distractores": [
-        "Diciéndolo en voz muy alta",
-        "Yendo al templo cada fiesta",
-        "Sintiendo mucha emoción"
-       ]
+        "Es el precio para ganar su amor",
+        "Es opcional para quien ya fue salvo",
+        "Es una carga que él lleva por nosotros"
+       ],
+       "referencia": "Juan 14:15",
+       "explicacion": "Obedecemos porque amamos, no para ser amados."
       }
      ],
      "dibujo": [
@@ -7133,68 +7058,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Jesús vino a quitar la ley».\n¿Qué dijo Jesús en el sermón del monte?",
+       "enunciado": "«Cristo vino a abolir la ley.» Lee el pergamino (Mateo 5:17-18).\n¿Qué dijo Jesús de su venida?",
+       "respuestaCorrecta": "No vine a abrogar, sino a cumplir",
+       "distractores": [
+        "Vine a abrogar lo antiguo y dar algo nuevo",
+        "Vine a cumplir la ley y luego quitarla",
+        "No vine a abrogar la ley, sino los profetas"
+       ],
        "referencia": "Mateo 5:17-18",
-       "explicacion": "Jesús vivió la ley y mostró su sentido más profundo.",
-       "pergamino": "No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir. Porque de cierto os digo que hasta que pasen el cielo y la tierra, ni una jota ni una tilde pasará de la ley.",
-       "respuestaCorrecta": "No vine a abolirla, sino a cumplirla",
-       "distractores": [
-        "Vine a cambiar los mandamientos viejos",
-        "Vine a dejar solo la mitad de la ley",
-        "Vine a dar una ley solo para los judíos"
-       ]
+       "explicacion": "Jesús lo dice con claridad: no vino a abolir sino a cumplir."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Nadie intentará cambiar la ley de Dios».\n¿Qué anunció Daniel del cuerno pequeño?",
+       "enunciado": "«Nadie puede cambiar la ley de Dios.» Lee el pergamino (Daniel 7:25-26).\n¿Qué pensará mudar el cuerno pequeño?",
+       "respuestaCorrecta": "Los tiempos y la ley",
+       "distractores": [
+        "Los pactos y las profecías",
+        "Los reyes y las fronteras",
+        "Los santuarios y los sacrificios"
+       ],
        "referencia": "Daniel 7:25-26",
-       "explicacion": "El libro identifica al cuerno pequeño con el papado, que pretendió cambiar el sábado al domingo. El juicio de Dios le quitará su dominio.",
-       "pergamino": "Y hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará, y pensará en cambiar los tiempos y la ley. Pero se sentará el Juez, y le quitarán su dominio para que sea destruido.",
-       "respuestaCorrecta": "Que pensaría en cambiar los tiempos y la ley",
-       "distractores": [
-        "Que defendería la ley ante todos los reyes",
-        "Que escribiría una ley mucho mejor que la de Dios",
-        "Que olvidaría la ley por falta de tiempo"
-       ]
+       "explicacion": "Daniel avisa que un poder intentará cambiar la ley. Intentar no es lograrlo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Los mandamientos son una carga pesada».\n¿Qué dice Juan de ellos?",
-       "referencia": "1 Juan 5:3",
-       "explicacion": "Para quien ama, obedecer es una alegría y no una carga.",
-       "pergamino": "Pues este es el amor a Dios, que guardemos sus mandamientos; y sus mandamientos no son gravosos.",
-       "respuestaCorrecta": "Que no son gravosos para el que ama a Dios",
+       "enunciado": "«La ley de Dios es una carga penosa.» Lee el pergamino (1 Juan 5:3).\n¿Qué dice Juan?",
+       "respuestaCorrecta": "Sus mandamientos no son penosos",
        "distractores": [
-        "Que son pesados, pero hay que soportarlos sin quejarse",
-        "Que solo los perfectos pueden guardarlos",
-        "Que ya no son necesarios desde la cruz"
-       ]
+        "Sus mandamientos son penosos para el pecador",
+        "Sus mandamientos son penosos sin la gracia",
+        "Sus mandamientos no son necesarios"
+       ],
+       "referencia": "1 Juan 5:3",
+       "explicacion": "Guardar los mandamientos es la forma práctica de amar a Dios."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó en el monte Sinaí:",
-       "referencia": "Éxodo 19:16-20:3",
-       "explicacion": "Dios mismo proclamó su ley ante todo el pueblo: son palabras de valor eterno.",
-       "pergamino": "Vinieron truenos y relámpagos, y espesa nube sobre el monte, y sonido de bocina muy fuerte. El sonido de la bocina iba aumentando en extremo. Y llamó el Señor a Moisés a la cumbre del monte. Y habló Dios todas estas palabras.",
+       "enunciado": "Ordena lo que pasó en el Sinaí (Éxodo 19:16-20):",
        "secuenciaCorrecta": [
-        "Truenos y una espesa nube sobre el monte",
-        "La bocina suena cada vez más fuerte",
-        "Moisés sube a la cumbre del monte",
-        "Dios habla los Diez Mandamientos"
-       ]
+        "Truenos, relámpagos, nube espesa y voz de bocina",
+        "Moisés saca al pueblo del campamento al encuentro de Dios",
+        "Todo el monte humea porque Jehová descendió en fuego",
+        "Jehová llama a Moisés a la cumbre del monte"
+       ],
+       "referencia": "Éxodo 19:16-20",
+       "explicacion": "La ley se dio con solemnidad: no es un detalle menor."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «La ley solo estaba en piedra, lejos de nosotros».\n¿Dónde promete Dios escribirla en el nuevo pacto?",
-       "referencia": "Hebreos 8:10",
-       "explicacion": "En el nuevo pacto, Dios pone su ley dentro de nosotros por su Espíritu.",
-       "pergamino": "Por lo cual, este es el pacto que haré con la casa de Israel después de aquellos días, dice el Señor: Pondré mis leyes en la mente de ellos, y sobre su corazón las escribiré; y seré a ellos por Dios, y ellos me serán a mí por pueblo.",
-       "respuestaCorrecta": "En la mente y en el corazón",
+       "enunciado": "«En el nuevo pacto la ley quedó atrás.» Lee el pergamino (Hebreos 8:10).\n¿Qué hará Dios con su ley?",
+       "respuestaCorrecta": "La pondrá en la mente y el corazón",
        "distractores": [
-        "En tablas de oro en el cielo",
-        "En las paredes de cada templo",
-        "En un libro solo para sabios"
-       ]
+        "La grabará en tablas nuevas de metal",
+        "La reemplazará por su Espíritu solamente",
+        "La guardará en el arca del cielo"
+       ],
+       "referencia": "Hebreos 8:10",
+       "explicacion": "El nuevo pacto no borra la ley: la escribe por dentro."
       }
      ],
      "dibujo": [
@@ -7240,69 +7160,64 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasaba con el maná cada semana:",
-       "referencia": "Éxodo 16:21-27",
-       "explicacion": "Con el maná, Dios enseñó a su pueblo seis días de trabajo y el séptimo de reposo.",
-       "pergamino": "Lo recogían cada mañana. En el sexto día recogieron doble comida. Mañana es el santo día de reposo. Y lo guardaron hasta la mañana, y no se agusanó. Y aconteció que algunos salieron en el séptimo día a recoger, y no hallaron.",
-       "secuenciaCorrecta": [
-        "Cada mañana recogen el maná del día",
-        "El sexto día recogen el doble",
-        "El maná guardado para el sábado no se daña",
-        "Algunos salen el séptimo día y no hallan nada"
-       ]
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 16:4-5).\n¿Para qué dijo Jehová que haría llover pan del cielo?",
+       "respuestaCorrecta": "Para probar si andaban en su ley",
+       "distractores": [
+        "Para castigar al pueblo por quejarse del desierto",
+        "Para enseñar a Moisés a guiar a Israel",
+        "Para que ahorraran alimento de un día para otro"
+       ],
+       "referencia": "Éxodo 16:4-5",
+       "explicacion": "El maná fue una prueba de obediencia: la ley incluía el sexto día doble."
       },
       {
        "tipo": "opcion",
        "enunciado": "Lee el pergamino (Éxodo 16:19-20).\n¿Qué pasó con el maná que algunos guardaron para el día siguiente?",
+       "respuestaCorrecta": "Crió gusanos y hedió",
+       "distractores": [
+        "Se endureció como piedra y no se pudo comer",
+        "Se derritió con el sol y desapareció",
+        "Se secó y duró hasta la semana siguiente"
+       ],
        "referencia": "Éxodo 16:19-20",
-       "explicacion": "Dios quería que confiaran en él cada día; solo el maná del sábado se conservaba.",
-       "pergamino": "Y les dijo Moisés: Ninguno deje nada de ello para mañana. Mas ellos no obedecieron, sino que algunos dejaron de ello para otro día, y crió gusanos, y hedió.",
-       "respuestaCorrecta": "Crió gusanos y olía mal",
-       "distractores": [
-        "Se volvió duro como piedra",
-        "Se lo comieron las aves",
-        "Se derritió con el sol"
-       ]
+       "explicacion": "Moisés se enojó: el maná guardado fuera de orden se pudría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó el sexto día con el maná (Éxodo 16:22-26):",
+       "secuenciaCorrecta": [
+        "El sexto día recogen doble porción de maná",
+        "Moisés dice: mañana es el reposo, el santo sábado de Jehová",
+        "Guardan lo sobrante para el día siguiente y no se pudre",
+        "Seis días lo recogerán; el séptimo, el sábado, no habrá"
+       ],
+       "referencia": "Éxodo 16:22-26",
+       "explicacion": "El sábado ya existía antes del Sinaí; el maná doble lo enseñó cada semana."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 4:16).\n¿Qué hizo Jesús en Nazaret el día de reposo?",
-       "referencia": "Lucas 4:16",
-       "explicacion": "Jesús tenía la costumbre de adorar a Dios en sábado.",
-       "pergamino": "Vino a Nazaret, donde se había criado; y en el día de reposo entró en la sinagoga, conforme a su costumbre, y se levantó a leer.",
-       "respuestaCorrecta": "Entró en la sinagoga, como solía",
+       "enunciado": "Lee el pergamino (Éxodo 16:27).\n¿Qué sucedió con los que salieron a recoger maná el séptimo día?",
+       "respuestaCorrecta": "No hallaron nada",
        "distractores": [
-        "Se quedó en casa con su madre y hermanos",
-        "Salió a pescar con sus amigos",
-        "Subió solo a orar al monte"
-       ]
+        "Hallaron la mitad que de costumbre",
+        "Hallaron maná, pero se pudrió enseguida",
+        "Hallaron solo los que no habían guardado el sábado"
+       ],
+       "referencia": "Éxodo 16:27",
+       "explicacion": "El séptimo día no caía maná: Dios mismo marcó la diferencia."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 2:27-28).\n¿Por causa de quién fue hecho el día de reposo?",
-       "referencia": "Marcos 2:27-28",
-       "explicacion": "El sábado es un regalo para toda la humanidad, y Jesús es su Señor.",
-       "pergamino": "También les dijo: El día de reposo fue hecho por causa del hombre, y no el hombre por causa del día de reposo. Por tanto, el Hijo del Hombre es Señor aun del día de reposo.",
-       "respuestaCorrecta": "Del hombre",
+       "enunciado": "Lee el pergamino (Isaías 40:28).\n¿Qué dice Isaías del Creador de los confines de la tierra?",
+       "respuestaCorrecta": "No se cansa ni se fatiga",
        "distractores": [
-        "De los sacerdotes",
-        "De los ángeles",
-        "De los fariseos"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 40:28).\n¿Qué dice Isaías del Dios que creó la tierra?",
+        "Se cansa de los hombres, pero no los abandona",
+        "Descansó al séptimo día porque se fatigó",
+        "No descansa ni un solo día de la semana"
+       ],
        "referencia": "Isaías 40:28",
-       "explicacion": "Dios no reposó por cansancio: reposó para darnos ejemplo y un día de comunión.",
-       "pergamino": "¿No has sabido, no has oído que el Dios eterno es el Señor, el cual creó los confines de la tierra? No desfallece, ni se fatiga con cansancio.",
-       "respuestaCorrecta": "Que no desfallece ni se fatiga",
-       "distractores": [
-        "Que descansa porque se agota",
-        "Que duerme cuando cae la noche",
-        "Que necesita ayuda de los ángeles"
-       ]
+       "explicacion": "Dios no descansó por cansancio: el sábado es una invitación, no una necesidad suya."
       }
      ],
      "dibujo": [
@@ -7335,69 +7250,64 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "ordenar",
-       "enunciado": "Ordena lo que hizo Nehemías en Jerusalén:",
-       "referencia": "Nehemías 13:15-21",
-       "explicacion": "Nehemías protegió el sábado del comercio para que fuera un día santo.",
-       "pergamino": "Vi en Judá a algunos que pisaban en lagares en el día de reposo. Y los de Tiro vendían pescado. Reprendí a los señores de Judá. Mandé que se cerrasen las puertas al caer la tarde. Y se quedaron fuera de Jerusalén los negociantes.",
-       "secuenciaCorrecta": [
-        "Ve gente que pisa lagares y vende en sábado",
-        "Reprende a los señores de Judá",
-        "Manda cerrar las puertas al oscurecer",
-        "Los mercaderes se quedan fuera del muro"
-       ]
-      },
-      {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Ezequiel 20:12).\n¿Para qué dio Dios sus días de reposo como señal?",
-       "referencia": "Ezequiel 20:12",
-       "explicacion": "El sábado es señal de que Dios nos hace santos, no nosotros mismos.",
-       "pergamino": "Y les di también mis días de reposo, para que fuesen por señal entre mí y ellos, para que supiesen que yo soy el Señor que los santifico.",
-       "respuestaCorrecta": "Para que supieran que él los santifica",
+       "enunciado": "Lee el pergamino (Nehemías 13:15-18).\n¿Qué veía Nehemías hacer en Judá en sábado?",
+       "respuestaCorrecta": "Pisar lagares, cargar y vender",
        "distractores": [
-        "Para que descansaran del calor del día",
-        "Para separar a los ricos de los pobres",
-        "Para contar los años de la cosecha"
-       ]
+        "Pisar lagares y orar en el templo",
+        "Cargar madera y vender solo a hermanos",
+        "Vender en Jerusalén y ofrecer holocaustos"
+       ],
+       "referencia": "Nehemías 13:15-18",
+       "explicacion": "El problema no era descansar poco: era tratar el sábado como un día de negocios."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 5:15).\n¿Qué debía recordar Israel al guardar el día de reposo?",
-       "referencia": "Deuteronomio 5:15",
-       "explicacion": "El sábado recuerda la creación y también la liberación: hoy, la libertad del pecado.",
-       "pergamino": "Acuérdate que fuiste siervo en tierra de Egipto, y que el Señor tu Dios te sacó de allá con mano fuerte y brazo extendido; por lo cual el Señor tu Dios te ha mandado que guardes el día de reposo.",
+       "enunciado": "Lee el pergamino (Ezequiel 20:12).\n¿Para qué dio Dios sus sábados a Israel?",
+       "respuestaCorrecta": "Por señal de que él los santifica",
+       "distractores": [
+        "Por señal de que ellos habían sido libres",
+        "Por señal de que ellos eran el pueblo más grande",
+        "Por señal de que él los castigaría si fallaban"
+       ],
+       "referencia": "Ezequiel 20:12",
+       "explicacion": "El sábado es una señal de la relación: Dios santifica, el pueblo descansa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Deuteronomio 5:15).\n¿Qué debía recordar Israel al guardar el sábado?",
        "respuestaCorrecta": "Que fue siervo en Egipto y Dios lo sacó",
        "distractores": [
-        "Que caminó cuarenta años por el desierto",
-        "Que conquistó la tierra de Canaán",
-        "Que construyó un templo para Dios"
-       ]
+        "Que Dios creó los cielos en seis días",
+        "Que Dios les dio el maná en el desierto",
+        "Que Dios les dio la tierra de Canaán"
+       ],
+       "referencia": "Deuteronomio 5:15",
+       "explicacion": "Creación y liberación: dos razones bíblicas para reposar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Nehemías con las puertas de Jerusalén (Nehemías 13:19-21):",
+       "secuenciaCorrecta": [
+        "Al oscurecer, antes del sábado, manda cerrar las puertas",
+        "Ordena no abrirlas hasta pasado el sábado",
+        "Los mercaderes acampan fuera de los muros",
+        "Nehemías los amenaza y no vuelven en sábado"
+       ],
+       "referencia": "Nehemías 13:19-21",
+       "explicacion": "El liderazgo cuida el sábado con acciones concretas."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 31:16-17).\n¿Qué hizo Dios el séptimo día, según este pasaje?",
+       "enunciado": "Lee el pergamino (Éxodo 31:16-17).\n¿Cómo describe Dios el sábado como pacto?",
+       "respuestaCorrecta": "Pacto perpetuo, señal para siempre",
+       "distractores": [
+        "Pacto temporal, señal hasta el Mesías",
+        "Pacto perpetuo, pero solo para Judea",
+        "Pacto de sombra, señal de lo que vendría"
+       ],
        "referencia": "Éxodo 31:16-17",
-       "explicacion": "El sábado es señal para siempre entre Dios y su pueblo, y recuerda la creación.",
-       "pergamino": "Guardarán, pues, el día de reposo los hijos de Israel por pacto perpetuo. Señal es para siempre entre mí y los hijos de Israel; porque en seis días hizo el Señor los cielos y la tierra, y en el séptimo día cesó y reposó.",
-       "respuestaCorrecta": "Cesó y reposó",
-       "distractores": [
-        "Creó al hombre",
-        "Plantó el huerto",
-        "Juzgó al mundo"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 1:21, 32).\n¿Cuándo le llevaron los enfermos a Jesús en Capernaum?",
-       "referencia": "Marcos 1:21, 32",
-       "explicacion": "Esperaron a que terminara el sábado: el día bíblico va de la puesta del sol a la puesta del sol.",
-       "pergamino": "Y entraron en Capernaum; y los días de reposo, entrando en la sinagoga, enseñaba. Cuando llegó la noche, luego que el sol se puso, le trajeron todos los que tenían enfermedades, y a los endemoniados.",
-       "respuestaCorrecta": "Al ponerse el sol, acabado el sábado",
-       "distractores": [
-        "Al amanecer del día de reposo",
-        "A mediodía, dentro de la sinagoga",
-        "Antes de que empezara el sábado santo"
-       ]
+       "explicacion": "Dios lo llamó pacto perpetuo y lo ató a la creación en seis días."
       }
      ],
      "dibujo": [
@@ -7431,68 +7341,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 12:11-12).\n¿Qué ejemplo usó Jesús para mostrar que es bueno hacer el bien en sábado?",
-       "referencia": "Mateo 12:11-12",
-       "explicacion": "Si se rescata a una oveja, ¡cuánto más se puede ayudar a una persona en sábado!",
-       "pergamino": "Él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si ésta cayere en un hoyo en día de reposo, no le eche mano, y la levante? Pues ¿cuánto más vale un hombre que una oveja?",
-       "respuestaCorrecta": "Una oveja caída en un hoyo",
+       "enunciado": "Lee el pergamino (Mateo 12:11-12).\n¿Qué concluye Jesús sobre el sábado?",
+       "respuestaCorrecta": "Es lícito hacer el bien en sábado",
        "distractores": [
-        "Un buey que tira de un arado",
-        "Un pastor que busca agua",
-        "Un niño que pide pan"
-       ]
+        "No es lícito socorrer a nadie en sábado",
+        "Es lícito trabajar si hay mucha necesidad",
+        "Es lícito hacer el bien, pero solo en la sinagoga"
+       ],
+       "referencia": "Mateo 12:11-12",
+       "explicacion": "Jesús no abolió el sábado: lo liberó de las reglas que lo volvían una carga."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 3:1-5).\n¿Qué preguntó Jesús antes de sanar la mano seca?",
+       "respuestaCorrecta": "Si era lícito hacer bien o mal en sábado",
+       "distractores": [
+        "Si era lícito sanar o dejar para el lunes",
+        "Si era lícito entrar a la sinagoga en sábado",
+        "Si era lícito sanar o predicar en sábado"
+       ],
+       "referencia": "Marcos 3:1-5",
+       "explicacion": "Los fariseos callaron: guardar el sábado no era dejar que alguien sufriera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 9:14-16).\n¿Por qué algunos fariseos decían que Jesús no era de Dios?",
+       "respuestaCorrecta": "Porque no guardaba el sábado, decían",
+       "distractores": [
+        "Porque hacía milagros sin pedir permiso",
+        "Porque curaba a un hombre sin ayuda de médicos",
+        "Porque no usaba el lodo según la ley"
+       ],
+       "referencia": "Juan 9:14-16",
+       "explicacion": "Jesús no violó el sábado: violó sus reglas añadidas. Otros fariseos dudaban."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena lo que pasó en la sinagoga un sábado:",
-       "referencia": "Lucas 13:10-17",
-       "explicacion": "Jesús mostró que el sábado es un día para liberar, no para atar.",
-       "pergamino": "Enseñaba Jesús en una sinagoga en el día de reposo; y había allí una mujer que hacía dieciocho años andaba encorvada. Y puso las manos sobre ella; y ella se enderezó. Pero el principal de la sinagoga, enojado, dijo a la gente.",
+       "enunciado": "Ordena la sanación de la mujer encorvada (Lucas 13:10-13):",
        "secuenciaCorrecta": [
-        "Jesús enseña en la sinagoga",
-        "Ve a una mujer encorvada hace dieciocho años",
-        "Pone las manos sobre ella y se endereza",
-        "El principal de la sinagoga se enoja"
-       ]
+        "Jesús enseñaba en una sinagoga en sábado",
+        "Una mujer llevaba dieciocho años encorvada",
+        "Jesús la llama y pone las manos sobre ella",
+        "Ella se endereza y glorifica a Dios"
+       ],
+       "referencia": "Lucas 13:10-13",
+       "explicacion": "Jesús sanó en sábado, en la sinagoga, como parte del día santo."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 9:14-16).\n¿Qué decían algunos fariseos de Jesús tras sanar al ciego?",
-       "referencia": "Juan 9:14-16",
-       "explicacion": "El problema no era el sábado, sino las reglas humanas que le añadieron.",
-       "pergamino": "Y era día de reposo cuando Jesús había hecho el lodo, y le había abierto los ojos. Algunos de los fariseos decían: Ese hombre no procede de Dios, porque no guarda el día de reposo. Otros decían: ¿Cómo puede un pecador hacer estas señales?",
-       "respuestaCorrecta": "Que no venía de Dios, pues no guardaba el sábado",
+       "enunciado": "Lee el pergamino (Lucas 23:54-56).\n¿Qué hicieron las mujeres que seguían a Jesús después de la cruz?",
+       "respuestaCorrecta": "Reposaron el sábado conforme al mandamiento",
        "distractores": [
-        "Que era Elías que había vuelto del cielo a sanar",
-        "Que era un mago que engañaba con lodo a la gente",
-        "Que era un profeta y había que escucharlo bien"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 23:54-56).\n¿Qué hicieron las mujeres el sábado después de la muerte de Jesús?",
+        "Ungieron el cuerpo ese mismo sábado",
+        "Reposaron el domingo en la casa de Pedro",
+        "Guardaron el sábado y el primer día de la semana"
+       ],
        "referencia": "Lucas 23:54-56",
-       "explicacion": "Aun en su dolor, los seguidores de Jesús guardaron el sábado.",
-       "pergamino": "Era día de la preparación, y estaba para comenzar el día de reposo. Y las mujeres vieron el sepulcro. Y vueltas, prepararon especias aromáticas y ungüentos; y descansaron el día de reposo, conforme al mandamiento.",
-       "respuestaCorrecta": "Reposaron, conforme al mandamiento",
-       "distractores": [
-        "Fueron al sepulcro con las especias",
-        "Prepararon más perfumes y especias",
-        "Se escondieron con los discípulos"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 2:16-17).\n¿Qué eran las fiestas, lunas nuevas y «días de reposo» que menciona Pablo?",
-       "referencia": "Colosenses 2:16-17",
-       "explicacion": "Son los sábados anuales ceremoniales (Lv 23:38), que apuntaban a Cristo; no el séptimo día del Decálogo.",
-       "pergamino": "Por tanto, nadie os juzgue en comida o en bebida, o en cuanto a días de fiesta, luna nueva o días de reposo, todo lo cual es sombra de lo que ha de venir; pero el cuerpo es de Cristo.",
-       "respuestaCorrecta": "Sombra de lo que había de venir",
-       "distractores": [
-        "Mandamientos eternos de Dios",
-        "Inventos de los fariseos",
-        "Fiestas de los pueblos paganos vecinos"
-       ]
+       "explicacion": "Después de la cruz, los discípulos aún guardaban el sábado, según Lucas."
       }
      ],
      "dibujo": [
@@ -7526,68 +7431,63 @@
      "nodos": [
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Guardar el sábado es una carga triste».\n¿Cómo invita Isaías a llamar al sábado?",
-       "referencia": "Isaías 58:13-14",
-       "explicacion": "El sábado es un día para deleitarse en Dios, no para aburrirse.",
-       "pergamino": "Si retrajeres del día de reposo tu pie, de hacer tu voluntad en mi día santo, y lo llamares delicia, santo, glorioso del Señor; y lo venerares, no andando en tus propios caminos, entonces te deleitarás en el Señor.",
-       "respuestaCorrecta": "Delicia, santo, glorioso del Señor",
+       "enunciado": "«El sábado era solo sombra.» Lee el pergamino (Colosenses 2:16-17).\n¿De qué habla Pablo?",
+       "respuestaCorrecta": "De comidas, bebidas y fiestas ceremoniales",
        "distractores": [
-        "Día de ayuno, de silencio y de lágrimas",
-        "Una carga pesada pero necesaria",
-        "Un día solo para los sacerdotes"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Alguien dice: «El domingo lo pusieron Jesús o los apóstoles».\n¿Qué dijo Pablo que ya estaba obrando en su tiempo?",
-       "referencia": "2 Tesalonicenses 2:7",
-       "explicacion": "Ningún texto bíblico cambia el día. El libro ubica el origen del domingo en ese misterio de iniquidad.",
-       "pergamino": "Porque ya está en acción el misterio de la iniquidad; solo que hay quien al presente lo detiene, hasta que él a su vez sea quitado de en medio.",
-       "respuestaCorrecta": "El misterio de la iniquidad",
-       "distractores": [
-        "El poder del Espíritu Santo",
-        "La fe de los gentiles",
-        "El reino de los cielos"
-       ]
-      },
-      {
-       "tipo": "opcion",
-       "enunciado": "Alguien dice: «Nadie dice haber cambiado el sábado».\n¿Qué responde un catecismo católico de 1977?",
-       "referencia": "Catecismo católico (1977)",
-       "explicacion": "El poder que se atribuye el cambio cumple la profecía del cuerno pequeño que pensaría «cambiar los tiempos y la ley».",
-       "pergamino": "Un catecismo católico (1977) pregunta: ¿Por qué observamos el domingo en vez del sábado? Responde: porque la Iglesia Católica transfirió la solemnidad del sábado al domingo. Juan Eck dijo a Lutero que la iglesia lo cambió por su propia autoridad.",
-       "respuestaCorrecta": "Que la Iglesia Católica lo cambió",
-       "distractores": [
-        "Que Jesús lo cambió el día que resucitó",
-        "Que los apóstoles votaron el cambio",
-        "Que el sábado nunca fue un mandamiento"
-       ]
+        "Del sábado semanal del cuarto mandamiento",
+        "De los diez mandamientos escritos por Dios",
+        "De los diezmos y ofrendas del santuario"
+       ],
+       "referencia": "Colosenses 2:16-17",
+       "explicacion": "Pablo habla de sábados ceremoniales ligados a fiestas, no del sábado del Decálogo."
       },
       {
        "tipo": "ordenar",
-       "enunciado": "Ordena cómo se impuso el domingo:",
-       "referencia": "Cap. 20 del libro",
-       "explicacion": "El cambio fue gradual y humano, con apoyo del Estado; la Biblia no lo autoriza.",
-       "pergamino": "Siglo II: cristianos de Roma empiezan a reunirse en domingo. Año 321: Constantino manda descansar el «venerable día del Sol». Hacia 364: el concilio de Laodicea ordena trabajar en sábado. Año 538: el concilio de Orleans prohíbe aun el trabajo del campo.",
+       "enunciado": "Ordena lo que sucedió en Antioquía de Pisidia (Hechos 13:42-44):",
        "secuenciaCorrecta": [
-        "Siglo II: cristianos de Roma se reúnen en domingo",
-        "321: Constantino manda reposar el «día del Sol»",
-        "Hacia 364: Laodicea ordena trabajar en sábado",
-        "538: Orleans prohíbe trabajar el campo en domingo"
-       ]
+        "Pablo y Bernabé salen de la sinagoga",
+        "Los gentiles ruegan que les hablen lo mismo el sábado siguiente",
+        "Muchos judíos y prosélitos siguen a Pablo",
+        "El sábado siguiente se junta casi toda la ciudad"
+       ],
+       "referencia": "Hechos 13:42-44",
+       "explicacion": "Pablo pudo haber dicho «mañana»: los gentiles piden el siguiente sábado."
       },
       {
        "tipo": "opcion",
-       "enunciado": "Alguien dice: «Guardar el sábado es querer salvarse por obras».\n¿Qué dice Hebreos del que entra en el reposo de Dios?",
-       "referencia": "Hebreos 4:9-10",
-       "explicacion": "El sábado es señal de que descansamos en Cristo, no en nuestras obras.",
-       "pergamino": "Por tanto, queda un reposo para el pueblo de Dios. Porque el que ha entrado en su reposo, también ha reposado de sus obras, como Dios de las suyas.",
-       "respuestaCorrecta": "Que reposó de sus obras, como Dios de las suyas",
+       "enunciado": "«Tras la cruz, el sábado ya no importa.» Lee el pergamino (Mateo 24:20).\n¿Qué dijo Jesús que orasen?",
+       "respuestaCorrecta": "Que su huida no fuese en invierno ni en sábado",
        "distractores": [
-        "Que trabaja el doble para ganarse su lugar allí",
-        "Que debe pagar por cada falta cometida",
-        "Que ya no necesita confiar en la gracia"
-       ]
+        "Que su huida no fuese en verano ni en la noche",
+        "Que su huida fuese pronta y en sábado",
+        "Que su huida no fuese ni en sábado ni en domingo"
+       ],
+       "referencia": "Mateo 24:20",
+       "explicacion": "Jesús habló de la destrucción de Jerusalén, décadas después de la cruz, y asumió el sábado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«El reposo de Hebreos 4 ya reemplazó al sábado.» Lee el pergamino (Hebreos 4:9-10).\n¿Qué dice?",
+       "respuestaCorrecta": "Queda un reposo para el pueblo de Dios",
+       "distractores": [
+        "El reposo ya cumplió el sábado y lo anuló",
+        "Queda un reposo, pero sin día señalado",
+        "Entró en reposo el que dejó sus obras sin fe"
+       ],
+       "referencia": "Hebreos 4:9-10",
+       "explicacion": "Hebreos 4 habla de un reposo que queda, no de uno cancelado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«El sábado es una carga.» Lee el pergamino (Isaías 58:13-14).\n¿Cómo llama Isaías al sábado?",
+       "respuestaCorrecta": "Delicia, santo y glorioso de Jehová",
+       "distractores": [
+        "Gozo, justicia y paz para los pobres",
+        "Delicia, refugio y consuelo del pueblo",
+        "Carga, ayuno y humillación del alma"
+       ],
+       "referencia": "Isaías 58:13-14",
+       "explicacion": "Dios lo ofrece como deleite, no como yugo."
       }
      ],
      "dibujo": [

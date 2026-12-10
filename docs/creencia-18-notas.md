@@ -58,3 +58,34 @@ El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrina
   - 4.4 *ordenar*: 1844 primera visión, 1851 primer libro, trabajo en EE. UU., Europa y Australia, 1909 «Os recomiendo este Libro».
   - 4.5 sigue 1 Ts 5:19-21.
 - Salen Ap 22:8-9, Hch 17:11, 2 Pe 1:19 y la historia de Micaías (1 R 22).
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL SILENCIO
+1. (opcion) 1 Samuel 3:8-10 — Tras varios llamados, ¿qué respondió Samuel a Jehová?
+2. (opcion) Amós 3:7 — ¿Qué dice Amós que Dios no hace sin revelarlo?
+3. (opcion) Números 12:6 — ¿Cómo dice Dios que se revela al profeta?
+4. (ordenar) Lucas 2:36-38 — Ordena lo que dice Lucas de Ana la profetisa (Lucas 2:36-38):
+5. (opcion) 2 Reyes 17:13 — ¿Cómo testificó Dios contra Israel y Judá?
+
+### NIVEL 2 · INTERMEDIO · EL BURLADOR
+1. (opcion) 1 Corintios 14:3 — ¿Para qué habla el que profetiza?
+2. (opcion) Hechos 21:10-14 — ¿Qué anunció Agabo con el cinto de Pablo?
+3. (opcion) Hechos 21:8-9 — ¿Qué tenía el evangelista Felipe?
+4. (ordenar) Hechos 11:27-29 — Ordena lo que hizo el profeta Agabo en Antioquía (Hechos 11:27-29):
+5. (opcion) Hechos 15:32 — ¿Qué hicieron Judas y Silas, que eran profetas?
+
+### NIVEL 3 · PROFUNDO · HANANÍAS
+1. (opcion) Jeremías 28:2-4 — ¿Qué profetizó Hananías?
+2. (opcion) Deuteronomio 18:21-22 — ¿Cómo se conoce la palabra que Jehová no habló?
+3. (ordenar) Jeremías 28:10-14 — Ordena lo que pasó con el yugo de Jeremías (Jeremías 28:10-14):
+4. (opcion) Jeremías 28:15-17 — ¿Qué le pasó a Hananías?
+5. (opcion) 1 Juan 4:1 — ¿Qué manda Juan sobre los espíritus?
+
+### NIVEL 4 · MAESTRO · LA VENDA EN LOS OJOS
+1. (opcion) 1 Tesalonicenses 5:19-21 — ¿Qué manda Pablo?
+2. (opcion) 1 Corintios 14:29-32 — ¿Qué manda Pablo?
+3. (opcion) Deuteronomio 13:1-3 — ¿Qué dice la ley del que con señales lleva a otros dioses?
+4. (ordenar) Jeremías 23:21-22 — «Dios habla a quien quiere, sin enviarlo.» Ordena lo que dice Dios (Jeremías 23:21-22):
+5. (opcion) Jeremías 23:16 — ¿Qué dice Dios de los falsos profetas?
+

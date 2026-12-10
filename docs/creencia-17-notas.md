@@ -51,3 +51,34 @@ Textos de la declaración oficial incluidos: Ro 12:6-8 · 1 Co 12:28 · Ef 4:7-8
 
 El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
 - Reto 4.5 (Mt 25:24-29): la explicación dice que el siervo inútil fue echado a las tinieblas: despreciar los dones pone en peligro la vida eterna.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL SIERVO NEGLIGENTE
+1. (opcion) Mateo 25:14-19 — ¿Cómo repartió el señor los talentos?
+2. (opcion) 1 Corintios 12:7-11 — ¿A quién da el Espíritu sus dones y para qué?
+3. (opcion) 1 Corintios 12:22-24 — ¿Qué dice Pablo de los miembros que parecen más débiles?
+4. (ordenar) Éxodo 35:30-35 — Ordena cómo describe Moisés a Bezaleel (Éxodo 35:30-35):
+5. (opcion) Hechos 9:36-39 — ¿Qué hacía Dorcas y cómo la recordaron?
+
+### NIVEL 2 · INTERMEDIO · EL OJO ORGULLOSO
+1. (opcion) 1 Corintios 12:25-26 — ¿Qué pasa si un miembro del cuerpo padece?
+2. (opcion) Romanos 12:6-8 — ¿Con qué actitud debe usarse cada don?
+3. (opcion) Éxodo 18:19-22 — ¿Qué consejo dio Jetro a Moisés?
+4. (ordenar) 1 Corintios 12:28 — Ordena los dones en la iglesia (1 Corintios 12:28):
+5. (opcion) 1 Pedro 4:10-11 — ¿Con qué fin se administra el don?
+
+### NIVEL 3 · PROFUNDO · LOS HIJOS DE ESCEVA
+1. (opcion) Hechos 19:13-16 — ¿Qué respondió el espíritu malo a los hijos de Esceva?
+2. (opcion) 1 Corintios 13:1-3 — ¿Qué soy sin amor, aunque hable lenguas y tenga fe?
+3. (opcion) 1 Corintios 13:4-7 — ¿Qué dice Pablo que no hace el amor?
+4. (ordenar) 1 Pedro 4:7-8 — Ordena el consejo de Pedro (1 Pedro 4:7-8):
+5. (opcion) 1 Corintios 13:13 — ¿Cuál es la mayor de las tres que permanecen?
+
+### NIVEL 4 · MAESTRO · EL MIEDO
+1. (opcion) Santiago 1:5 — ¿Qué dice Santiago?
+2. (opcion) Jeremías 1:6-8 — ¿Qué respondió Dios a Jeremías?
+3. (opcion) 2 Timoteo 1:6-7 — ¿Qué espíritu nos dio Dios?
+4. (ordenar) Éxodo 4:10-12 — «No sé hablar.» Ordena la respuesta de Dios a Moisés (Éxodo 4:10-12):
+5. (opcion) Mateo 25:24-29 — ¿Por qué escondió el talento y qué le dijo el señor?
+

@@ -45,3 +45,34 @@ Textos de la declaración oficial incluidos: 1 Co 10:16-17 · 1 Co 11:23-30 (11:
 ## 4. Cambios en el prototipo
 - La creencia 16 aparece en el menú, y la 17 queda como «Próximamente».
 - Se agregaron los dibujos `b15_0` a `b15_3` y María de Betania como personaje desbloqueable.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL MÁS GRANDE
+1. (opcion) Lucas 22:24-27 — Los discípulos discutían. ¿Qué respondió Jesús?
+2. (opcion) Juan 13:1-3 — ¿Qué sabía Jesús justo antes de lavar los pies de sus discípulos?
+3. (opcion) Juan 13:6-8 — ¿Qué dijo Jesús cuando Pedro se negó a que le lavara los pies?
+4. (ordenar) Juan 13:4-5 — Ordena lo que hizo Jesús (Juan 13:4-5):
+5. (opcion) Juan 13:12-17 — ¿Qué dijo Jesús después de lavarles los pies?
+
+### NIVEL 2 · INTERMEDIO · LA LEVADURA
+1. (opcion) Mateo 26:26 — ¿Qué hizo Jesús con el pan y qué dijo?
+2. (opcion) Mateo 26:27-28 — ¿Qué dijo Jesús de la copa?
+3. (opcion) Éxodo 12:3-8 — ¿Cómo debía ser el cordero y qué se comía con él?
+4. (ordenar) Éxodo 12:21-23 — Ordena lo que mandó Moisés en la Pascua (Éxodo 12:21-23):
+5. (opcion) 1 Corintios 5:7-8 — ¿Qué dice Pablo de la levadura y de la pascua?
+
+### NIVEL 3 · PROFUNDO · JUDAS ISCARIOTE
+1. (opcion) Juan 13:26-30 — ¿Qué dijo Jesús a Judas y qué hizo él?
+2. (opcion) 1 Corintios 11:27-29 — ¿Qué debe hacer cada uno antes de comer el pan y beber la copa?
+3. (opcion) 1 Corintios 10:16-17 — ¿Qué representan la copa y el pan?
+4. (ordenar) Mateo 26:20-25 — Ordena lo que pasó en la mesa (Mateo 26:20-25):
+5. (opcion) Mateo 5:23-24 — Si traes tu ofrenda y recuerdas que tu hermano tiene algo contra ti, ¿qué haces?
+
+### NIVEL 4 · MAESTRO · EL RITO SIN CORAZÓN
+1. (opcion) 1 Corintios 11:26 — ¿Qué hacemos cada vez que participamos?
+2. (opcion) Mateo 26:29 — ¿Qué prometió Jesús?
+3. (opcion) Lucas 12:35-37 — ¿A quiénes llama bienaventurados el Señor?
+4. (ordenar) Lucas 24:28-31 — «Cristo está ausente de la mesa.» Ordena lo que pasó en Emaús (Lucas 24:28-31):
+5. (opcion) Apocalipsis 3:20 — ¿Qué hace Jesús?
+

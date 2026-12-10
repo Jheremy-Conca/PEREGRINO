@@ -58,3 +58,34 @@ El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrina
 - Reto 4.3: el catecismo católico de 1977 y Juan Eck: la Iglesia Católica se atribuye el cambio. Sale Is 66:22-23.
 - Reto 4.4 *ordenar*: la historia del domingo (siglo II en Roma, Constantino 321, Laodicea hacia 364, Orleans 538). Sale Hch 13.
 - Ficha de El Portillo: la brecha la abrió el cambio del sábado por el domingo.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL GUSANO DEL MANÁ
+1. (opcion) Éxodo 16:4-5 — ¿Para qué dijo Jehová que haría llover pan del cielo?
+2. (opcion) Éxodo 16:19-20 — ¿Qué pasó con el maná que algunos guardaron para el día siguiente?
+3. (ordenar) Éxodo 16:22-26 — Ordena lo que pasó el sexto día con el maná (Éxodo 16:22-26):
+4. (opcion) Éxodo 16:27 — ¿Qué sucedió con los que salieron a recoger maná el séptimo día?
+5. (opcion) Isaías 40:28 — ¿Qué dice Isaías del Creador de los confines de la tierra?
+
+### NIVEL 2 · INTERMEDIO · EL MERCADER DE TIRO
+1. (opcion) Nehemías 13:15-18 — ¿Qué veía Nehemías hacer en Judá en sábado?
+2. (opcion) Ezequiel 20:12 — ¿Para qué dio Dios sus sábados a Israel?
+3. (opcion) Deuteronomio 5:15 — ¿Qué debía recordar Israel al guardar el sábado?
+4. (ordenar) Nehemías 13:19-21 — Ordena lo que hizo Nehemías con las puertas de Jerusalén (Nehemías 13:19-21):
+5. (opcion) Éxodo 31:16-17 — ¿Cómo describe Dios el sábado como pacto?
+
+### NIVEL 3 · PROFUNDO · LA CARGA DE REGLAS
+1. (opcion) Mateo 12:11-12 — ¿Qué concluye Jesús sobre el sábado?
+2. (opcion) Marcos 3:1-5 — ¿Qué preguntó Jesús antes de sanar la mano seca?
+3. (opcion) Juan 9:14-16 — ¿Por qué algunos fariseos decían que Jesús no era de Dios?
+4. (ordenar) Lucas 13:10-13 — Ordena la sanación de la mujer encorvada (Lucas 13:10-13):
+5. (opcion) Lucas 23:54-56 — ¿Qué hicieron las mujeres que seguían a Jesús después de la cruz?
+
+### NIVEL 4 · MAESTRO · EL PORTILLO
+1. (opcion) Colosenses 2:16-17 — ¿De qué habla Pablo?
+2. (ordenar) Hechos 13:42-44 — Ordena lo que sucedió en Antioquía de Pisidia (Hechos 13:42-44):
+3. (opcion) Mateo 24:20 — ¿Qué dijo Jesús que orasen?
+4. (opcion) Hebreos 4:9-10 — ¿Qué dice?
+5. (opcion) Isaías 58:13-14 — ¿Cómo llama Isaías al sábado?
+

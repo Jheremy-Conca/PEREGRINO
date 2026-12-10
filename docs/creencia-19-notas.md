@@ -50,3 +50,34 @@ Textos de la declaración oficial incluidos: Éx 20:1-17 (20:1-3, 12 y el ordena
 
 El autor pidió seguir el libro sin omitir ni suavizar nada: es la base doctrinal y el juego es para un público adulto y adventista. Cambios en esta creencia:
 - Reto 4.2 (Dn 7:25-26) y ficha del Cuerno Pequeño: se identifica con el papado, que pretendió cambiar el sábado al domingo.
+
+## Versión 2 (preguntas más complejas, texto real RV1909)
+
+### NIVEL 1 · BÁSICO · EL BECERRO DE ORO
+1. (opcion) Éxodo 32:1-4 — ¿Qué le pidió el pueblo a Aarón al ver que Moisés tardaba?
+2. (opcion) Éxodo 31:18 — ¿Cómo recibió Moisés las dos tablas del testimonio?
+3. (opcion) Éxodo 20:1-2 — ¿Con qué palabras se presenta Dios antes de dar los mandamientos?
+4. (ordenar) Éxodo 32:15-19 — Ordena lo que ocurrió cuando Moisés bajó del monte (Éxodo 32:15-19):
+5. (opcion) Deuteronomio 10:1-5 — ¿Dónde puso Moisés las segundas tablas?
+
+### NIVEL 2 · INTERMEDIO · EL ESPEJO EMPAÑADO
+1. (opcion) Santiago 1:23-25 — ¿Con qué compara Santiago al que oye la palabra y no la practica?
+2. (opcion) Romanos 7:7 — ¿Cómo dice Pablo que conoció el pecado?
+3. (opcion) Salmo 19:7-8 — ¿Qué nombre da Pablo a la ley y a su mandamiento?
+4. (ordenar) 2 Reyes 22:8-11 — Ordena lo que pasó cuando hallaron el libro de la ley (2 Reyes 22:8-11):
+5. (opcion) Gálatas 3:24 — ¿Qué papel tuvo la ley respecto de Cristo?
+
+### NIVEL 3 · PROFUNDO · LA BALANZA DE OBRAS
+1. (opcion) Romanos 3:20 — ¿Qué viene por medio de la ley, según Pablo?
+2. (opcion) Romanos 3:31 — ¿Anula la fe la ley, según Pablo?
+3. (opcion) Mateo 27:50-51 — ¿Qué sucedió con el velo del templo cuando murió Jesús?
+4. (ordenar) Mateo 19:16-22 — Ordena la conversación con el joven rico (Mateo 19:16-22):
+5. (opcion) Juan 14:15 — ¿Qué lugar tiene la obediencia, según Jesús?
+
+### NIVEL 4 · MAESTRO · EL CUERNO PEQUEÑO
+1. (opcion) Mateo 5:17-18 — ¿Qué dijo Jesús de su venida?
+2. (opcion) Daniel 7:25-26 — ¿Qué pensará mudar el cuerno pequeño?
+3. (opcion) 1 Juan 5:3 — ¿Qué dice Juan?
+4. (ordenar) Éxodo 19:16-20 — Ordena lo que pasó en el Sinaí (Éxodo 19:16-20):
+5. (opcion) Hebreos 8:10 — ¿Qué hará Dios con su ley?
+

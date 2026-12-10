@@ -7,7 +7,7 @@ class Mapa extends Phaser.Scene{
   T(P,180,28,(ETQ[P.LB]||'unidad').toUpperCase()+' '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
   btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Unidades',{libro:P.LB}),'8px');
   btn(P,160,58,64,26,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro',{back:{s:'Mapa',d:d}})},'8px');
-  btn(P,264,58,76,26,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion',{back:{s:'Mapa',d:d}})},'8px');
+  btn(P,264,58,76,26,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion',{libro:P.LB,back:{s:'Mapa',d:d}})},'8px');
   T(P,180,92,'ESTRELLAS '+S.reduce((a,b)=>a+b,0)+'/20',{fontSize:'8px',color:'#f2b632'});
   P.pos=[[110,476],[250,364],[110,252],[250,140]];
   for(let i=0;i<3;i++){const a=P.pos[i],b=P.pos[i+1];for(let k=1;k<9;k++)P.add.rectangle(a[0]+(b[0]-a[0])*k/9,a[1]+(b[1]-a[1])*k/9,5,5,S[i]>0?0xf2b632:0x4a3f78)}

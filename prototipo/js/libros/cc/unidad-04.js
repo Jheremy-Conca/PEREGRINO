@@ -1,6 +1,6 @@
 // cc · unidad 4: La confesión
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
-registrarUnidad("cc",{num:4,n:"CONFESIÓN",ally:"",piece:"Pozo de Aguas Claras",pi:"fuente",pt:"Quien confiesa y se aparta alcanza misericordia: el agua limpia corre.",pr:"Proverbios 28:13",tiers:[
+registrarUnidad("cc",{num:4,n:"CONFESIÓN",ally:"",piece:"Pozo de Aguas Claras",pi:"vasija",pt:"Quien confiesa y se aparta alcanza misericordia: el agua limpia corre.",pr:"Proverbios 28:13",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Callar o confesar",
   e:"EL SILENCIO CULPABLE",

@@ -1,6 +1,6 @@
 // cc · unidad 6: La fe y la aceptación
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
-registrarUnidad("cc",{num:6,n:"FE Y ACEPTACIÓN",ally:"",piece:"Puente de la Fe",pi:"puente",pt:"Se cruza por la fe: la gracia sostiene el puente.",pr:"Romanos 5:2",tiers:[
+registrarUnidad("cc",{num:6,n:"FE Y ACEPTACIÓN",ally:"",piece:"Puente de la Fe",pi:"rio",pt:"Se cruza por la fe: la gracia sostiene el puente.",pr:"Romanos 5:2",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Creer es confiar",
   e:"LA DUDA DE LOS SENTIMIENTOS",

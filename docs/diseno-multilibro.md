@@ -163,7 +163,7 @@ Se hace por pasos pequeños; cada uno deja el juego funcionando y publicado.
 2. **HECHO — Registro por libro.** `BIBLIOTECA = { creencias: [...] }` (base.js, `registrarUnidad`). La Batalla y el Mapa reciben `{libro, b}` (por defecto `creencias`); el Libro del Peregrino recorre todos los libros. Las texturas y ids de jefe usan `JK(libro, b, nivel)`: en `creencias` siguen siendo `b{i}_{nivel}` (así no se pierden las entradas ya leídas del Libro), y en los demás libros serán `{libro}_{i}_{nivel}`. `BEL` sigue existiendo como atajo a las 28 creencias (+ «Próximamente» si faltan).
 3. **HECHO — Progreso `pgs2`** = `{libro: {unidad: [estrellas ×4]}}` (ui.js: `PROG`, `PG(libro)`, `guardarProg()`). Si existe `pgs` y no `pgs2`, se copia dentro de `creencias`; `pgs` queda intacto por si hay que volver atrás.
 4. **Pantalla Biblioteca** y menú de unidades por libro (con partes/separadores).
-5. **Sion con barrios** (una pieza por unidad, agrupada por libro).
+5. **HECHO — Sion con barrios** (una pieza por unidad, agrupada por libro). La Ciudad abre en una vista general con un barrio por libro (`escenas/sion.js`: `ciudad()`); al tocar un barrio se ve su cuadrícula de piezas (`barrio()`). Desde el Mapa o al completar una unidad se abre directo el barrio de ese libro. Texturas de pieza: `SPK(libro,i)`; nombres de barrio en `BARRIO`.
 6. **Revisor por tipo de libro** (criterios de la sección 3; `fuenteDerechos` decide si el pergamino debe ser texto real o paráfrasis).
 7. **Primer libro de prueba: `cc` (El camino a Cristo, 13 unidades)**, para validar el sistema con poco contenido antes de empezar `gc` y `dtg`.
 8. **Juicio por libro y Gran Juicio.**

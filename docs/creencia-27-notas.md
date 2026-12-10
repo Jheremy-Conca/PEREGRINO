@@ -82,3 +82,4 @@ Textos de la declaración oficial incluidos: Ap 20 (20:1-3, 4-5, 6, 7-9, 12) · 
 
 ### Ajuste: objeciones sobre el fuego (nivel 4)
 - Se reemplazaron Sal 37:10, 20 y Lc 12:47-48 por dos objeciones: Ap 20:10 (con Ap 21:8, «muerte segunda») y Mt 25:41, 46 (castigo eterno frente a vida eterna).
+- Lc 12:47-48 pasó al nivel 3 (reemplaza a Ro 14:10-11).

@@ -46,3 +46,21 @@ Están todos los textos que cita la declaración oficial (2 Pe 1:20-21; 2 Tim 3:
 
 ## 4. Aliado y pieza de Sion
 Se mantienen **Esdras** (escriba que leyó y explicó la ley al pueblo, Neh 8:1-8) y la **Muralla de la Palabra**. Encajan con el capítulo.
+
+## Versión 2: preguntas más complejas con texto bíblico real (10 dic 2026)
+
+Rehechas las 20 preguntas con la Reina-Valera 1909 delante. Cada nivel sube de exigencia:
+
+- **Nivel 1:** un detalle del pasaje que solo se ve leyéndolo, con distractores muy parecidos.
+- **Nivel 2:** relacionar dos pasajes, ordenar un proceso o sacar una consecuencia.
+- **Nivel 3:** aplicar el pasaje al error del jefe (la tradición contra la Palabra).
+- **Nivel 4:** objeciones del jefe y distractores que son verdad en otro versículo (por ejemplo, las plagas son para quien añade y perder la parte del libro de la vida es para quien quita).
+
+| Nivel | Jefe | Retos (pasaje) |
+|---|---|---|
+| 1 | **El Libro Sellado** | Deuteronomio 29:29 · Salmo 119:130 · Juan 5:39 · *ordenar*: Nehemías 8:5-8 · Éxodo 24:4, 7 |
+| 2 | **La Pluma Humana** | 2 Pedro 1:20-21 · *ordenar*: Jeremías 36:2-4, 8 · 2 Samuel 23:2; 1 Corintios 2:13 · Habacuc 2:2 · Lucas 1:1-4 |
+| 3 | **La Tradición Humana** | Mateo 15:3, 6 · 2 Tesalonicenses 2:15 · Gálatas 1:8-9 · Lucas 16:29-31 · *ordenar*: Hechos 17:10-11 |
+| 4 | **La Gran Duda** | Lucas 24:44 · 2 Pedro 1:16 · *ordenar*: Isaías 8:20 · Apocalipsis 22:18-19 · Juan 12:48 |
+
+Pasajes nuevos: ninguno se repite con otras creencias (se comprueba con `python3 herramientas/revisar_creencia.py 1`). Los pergaminos del juego son ahora el texto real de la Reina-Valera 1909.

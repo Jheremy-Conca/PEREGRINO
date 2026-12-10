@@ -109,7 +109,7 @@ def trozos(ref):
                 vs2 = _versiculos(b, c2, 1, z2)
                 if not vs or not vs2:
                     return None
-                out.append(("%s %s" % (LIBROS[b], tok), vs + vs2)); cap = c2
+                out.append(("%s %s" % (LIBROS[b], tok), vs + vs2, [(b, c1, n) for n, _ in vs[:len(vs) - len(vs2)] if True] + [(b, c2, n) for n, _ in vs2])); cap = c2
                 continue
             if ":" in tok:
                 c, v = tok.split(":"); cap = int(c); tok = v
@@ -121,16 +121,22 @@ def trozos(ref):
             vs = _versiculos(b, cap, int(a), int(z or a))
             if not vs:
                 return None
-            out.append(("%s %d:%s" % (LIBROS[b], cap, tok), vs))
+            out.append(("%s %d:%s" % (LIBROS[b], cap, tok), vs, [(b, cap, n) for n, _ in vs]))
     return out or None
+
+
+def claves(ref):
+    """Conjunto de versículos (libro, capítulo, versículo) que cita una referencia; vacío si no es un pasaje."""
+    t = trozos(ref)
+    return {k for _, _, ks in t for k in ks} if t else set()
 
 
 def pasaje(ref):
     t = trozos(ref)
-    if not t or sum(len(x) for _, vs in t for _, x in vs) > MAXIMO:
+    if not t or sum(len(x) for _, vs, _k in t for _, x in vs) > MAXIMO:
         return None
     partes = []
-    for cita, vs in t:
+    for cita, vs, _k in t:
         txt = " ".join(("[%d] " % n if len(vs) > 1 else "") + x for n, x in vs)
         partes.append(("%s: " % cita if len(t) > 1 else "") + txt)
     return "\n\n".join(partes)

@@ -6,9 +6,10 @@ Uso:
   python3 herramientas/generar_unidades.py creencias 14    -> regenera solo la unidad 14 de ese libro
 
 Qué hace:
-  1. Escribe prototipo/js/libros/<libro>/unidad-NN.js (uno por unidad; no editar a mano).
-  2. Actualiza la lista de <script> de prototipo/index.html (entre los marcadores
-     <!-- <unidades> --> y <!-- </unidades> -->) con todos los libros del catálogo contenido/libros.json.
+  1. Escribe juego/game/libros/<libro>/unidad-NN.js (módulos ES, uno por unidad; no editar a mano).
+  2. Escribe juego/game/libros/index.js, que importa todas las unidades de todos los libros del catálogo
+     contenido/libros.json (el juego lo carga al arrancar).
+  (El prototipo antiguo, prototipo/, quedó congelado: ya no se regenera.)
 
 Para agregar una unidad: escríbela en el JSON del libro (con sus 4 dibujos de jefe) y corre este script.
 Para agregar un libro: agrégalo a contenido/libros.json y crea contenido/libros/<id>/unidades.json.
@@ -21,8 +22,8 @@ from texto_biblico import pasaje  # texto bíblico real (Reina-Valera 1909)
 
 RAIZ = Path(__file__).resolve().parent.parent
 CATALOGO = RAIZ / "contenido" / "libros.json"
-PROTO = RAIZ / "prototipo"
-INDEX = PROTO / "index.html"
+GAME = RAIZ / "juego" / "game"
+DESTINO = GAME / "libros"
 TINTES = ["0xffffff", "0xbbddff", "0xffd9a0", "0xff9a9a"]
 
 
@@ -78,22 +79,19 @@ def archivo(libro, c):
     return (
         f"// {libro} · unidad {n}: {c['nombre']}\n"
         "// Generado con herramientas/generar_unidades.py desde contenido/libros/%s/unidades.json. No editar a mano.\n"
+        "import {registrarUnidad,op,oc,oq,od} from '../../base.js'\n"
         "registrarUnidad(%s,{num:%d,n:%s,ally:%s,piece:%s,pi:%s,pt:%s,pr:%s,tiers:[\n%s]});\n"
         % (libro, js(libro), n, js(c["nombreCorto"]), js(c["aliadoQueDesbloquea"]), js(c["piezaDeSion"]), js(c.get("piezaIcono", "muralla")), js(c.get("piezaTexto", "")), js(c.get("piezaReferencia", "")), niveles)
     )
 
 
-def actualizar_index(libros):
-    html = INDEX.read_text(encoding="utf-8")
-    tags = []
+def escribir_index(libros):
+    lineas = ["// Generado con herramientas/generar_unidades.py. No editar a mano.",
+              "// Importa todas las unidades de todos los libros: cada una se registra sola en BIBLIOTECA."]
     for libro in libros:
-        for f in sorted((PROTO / "js" / "libros" / libro).glob("unidad-*.js")):
-            tags.append(f'<script src="js/libros/{libro}/{f.name}"></script>')
-    nuevo = "<!-- <unidades> (generado; no editar a mano) -->\n" + "\n".join(tags) + "\n<!-- </unidades> -->"
-    patron = re.compile(r"<!-- <(?:unidades|creencias)>.*?<!-- </(?:unidades|creencias)> -->", re.S)
-    if not patron.search(html):
-        sys.exit("No están los marcadores <!-- <unidades> --> en prototipo/index.html")
-    INDEX.write_text(patron.sub(lambda m: nuevo, html), encoding="utf-8")
+        for f in sorted((DESTINO / libro).glob("unidad-*.js")):
+            lineas.append(f"import './{libro}/{f.name}'")
+    (DESTINO / "index.js").write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
 
 def main():
@@ -107,7 +105,7 @@ def main():
         ruta_json = RAIZ / "contenido" / "libros" / libro / "unidades.json"
         if not ruta_json.exists() or (solo_libro and libro != solo_libro):
             continue
-        carpeta = PROTO / "js" / "libros" / libro
+        carpeta = DESTINO / libro
         carpeta.mkdir(parents=True, exist_ok=True)
         unidades = sorted(json.loads(ruta_json.read_text(encoding="utf-8"))["unidades"], key=lambda c: c["numero"])
         for c in unidades:
@@ -116,7 +114,7 @@ def main():
             ruta = carpeta / f"unidad-{c['numero']:02d}.js"
             ruta.write_text(archivo(libro, c), encoding="utf-8")
             print(f"{libro} {c['numero']}: {sum(len(nv['nodos']) for nv in c['niveles'])} retos -> {ruta.relative_to(RAIZ)}")
-    actualizar_index(catalogo)
+    escribir_index(catalogo)
     if SIN_TEXTO:
         print("Pasajes largos con paráfrasis (conviene acortar la cita):", "; ".join(sorted(set(SIN_TEXTO))))
 

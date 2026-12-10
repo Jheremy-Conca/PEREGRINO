@@ -1,11 +1,12 @@
-# Publica la carpeta prototipo/ en GitHub Pages cada vez que cambia.
+# Compila el juego (Nuxt 3 + Phaser 3 + PWA, carpeta juego/) y lo publica en GitHub Pages.
+# El prototipo antiguo queda disponible en /prototipo/ como respaldo.
 # Requisito (una sola vez): Settings > Pages > Source: «GitHub Actions».
 name: Publicar el juego en GitHub Pages
 
 on:
   push:
     branches: [main]
-    paths: ['prototipo/**', '.github/workflows/publicar.yml']
+    paths: ['juego/**', 'prototipo/**', 'contenido/**', '.github/workflows/publicar.yml']
   workflow_dispatch:
 
 permissions:
@@ -26,8 +27,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: juego/package-lock.json
+      - name: Compilar (nuxt generate)
+        working-directory: juego
+        env:
+          NUXT_APP_BASE_URL: /PEREGRINO/
+        run: |
+          npm ci
+          npx nuxt generate
+      - name: Añadir el prototipo antiguo
+        run: cp -r prototipo juego/.output/public/prototipo
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: prototipo
+          path: juego/.output/public
       - id: deploy
         uses: actions/deploy-pages@v4

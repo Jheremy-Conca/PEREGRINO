@@ -6,6 +6,7 @@ import {Inicio,Biblioteca,Unidades} from './escenas/biblioteca.js'
 import {Preparacion} from './escenas/preparacion.js'
 import {Mapa} from './escenas/mapa.js'
 import {Camino} from './escenas/camino.js'
+import {Defensa} from './escenas/defensa.js'
 import {Batalla} from './escenas/batalla.js'
 import {Libro} from './escenas/libro.js'
 import {Sion} from './escenas/sion.js'
@@ -16,7 +17,7 @@ export async function iniciarJuego(parent){
  try{await Promise.all([document.fonts.load('10px "Press Start 2P"'),document.fonts.load('10px "Peregrino Tildes"','ÁÉÍÓÚÜÑ')])}catch(e){/* sigue sin ellas */}
  const g=new Phaser.Game({type:Phaser.AUTO,parent,width:W,height:H,pixelArt:true,backgroundColor:'#1b1630',
   scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},
-  scene:[Inicio,Biblioteca,Unidades,Preparacion,Mapa,Camino,Batalla,Libro,Sion]})
+  scene:[Inicio,Biblioteca,Unidades,Preparacion,Mapa,Camino,Defensa,Batalla,Libro,Sion]})
  if(typeof window!=='undefined')window.__g=g // para las pruebas automáticas
  return g
 }

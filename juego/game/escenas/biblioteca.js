@@ -3,6 +3,7 @@ import Phaser from 'phaser'
 import {BEL,ETQ,silenciado,silenciar,sfx,unidades} from '../base.js'
 import {AJ,NAV,PG,T,btn,guardarAJ,stars} from '../ui.js'
 import {EXAMEN_MIN,unidadesCompletas} from './examen.js'
+import {DEF_MIN,piezasConstruidas} from './defensa.js'
 // Pantallas de navegación: Inicio -> Biblioteca (libros) -> Unidades (cuadrícula del libro) -> Preparación -> Mapa.
 // CATALOGO = libros de la biblioteca. Los que no tienen contenido aún se ven apagados («próximamente»).
 // Para activar un libro nuevo basta con ponerle on:1 (su contenido ya debe estar registrado en BIBLIOTECA).
@@ -23,11 +24,13 @@ export class Inicio extends Phaser.Scene{
   T(P,180,150,'Camina con la Palabra',{fontSize:'8px',color:'#c9b98f'});
   P.info=T(P,180,540,'',{fontSize:'8px',wordWrap:{width:300},lineSpacing:6,color:'#c9b98f'});
   const g=btn(P,180,240,260,52,'JUGAR',0xf2b632,()=>{sfx.click();P.scene.start('Biblioteca')},'12px');g.t.setColor('#1b1630');
-  btn(P,180,312,260,44,'CIUDAD DE SION',0x251d44,()=>{sfx.click();P.scene.start('Sion')},'10px');
-  btn(P,180,372,260,44,'LIBRO DEL PEREGRINO',0x251d44,()=>{sfx.click();P.scene.start('Libro')},'10px');
-  btn(P,180,432,260,44,'EL JUICIO',0x251d44,()=>{sfx.click();P.juicio()},'10px');
+  btn(P,180,298,260,40,'CIUDAD DE SION',0x251d44,()=>{sfx.click();P.scene.start('Sion')},'10px');
+  const nd=piezasConstruidas().length;
+  btn(P,180,346,260,40,'DEFENDER SION',nd>=DEF_MIN?0x7a2d2d:0x15112a,()=>{sfx.click();if(nd>=DEF_MIN)P.scene.start('Defensa');else P.info.setText('DEFENDER SION: construye al menos '+DEF_MIN+' piezas de Sion (completa '+DEF_MIN+' unidades). Llevas '+nd+'.')},'10px');
+  btn(P,180,394,260,40,'LIBRO DEL PEREGRINO',0x251d44,()=>{sfx.click();P.scene.start('Libro')},'10px');
+  btn(P,180,442,260,40,'EL JUICIO',0x251d44,()=>{sfx.click();P.juicio()},'10px');
   const E=NAV.libro&&CATALOGO.find(e=>e.id===NAV.libro&&e.on&&unidades(e.id).length>NAV.b);
-  if(E){const c=btn(P,180,486,260,36,'CONTINUAR · '+E.t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')+' '+(NAV.b+1),0x2d4f9c,()=>{sfx.click();P.scene.start('Preparacion',{libro:E.id,b:NAV.b})},E.t.length>20?'6px':'7px')}
+  if(E){const c=btn(P,180,492,260,32,'CONTINUAR · '+E.t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')+' '+(NAV.b+1),0x2d4f9c,()=>{sfx.click();P.scene.start('Preparacion',{libro:E.id,b:NAV.b})},E.t.length>20?'6px':'7px')}
   btn(P,180,590,150,26,'AJUSTES',0x251d44,()=>{sfx.click();P.ajustes()},'8px');
   T(P,180,626,'Versión beta · contenido en revisión doctrinal',{fontSize:'7px',color:'#a79bd6'})
  }

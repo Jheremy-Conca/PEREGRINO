@@ -1,0 +1,4855 @@
+{
+ "_nota": "El camino a Cristo: 13 unidades (una por capítulo). Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "El amor de Dios para el hombre",
+   "nombreCorto": "AMOR DE DIOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Fuente del Amor",
+   "fuente": "Capítulo 1 de El camino a Cristo («El amor de Dios para el hombre»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dios es amor",
+     "jefe": "LA SOMBRA DEL TIRANO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura alta y fría con una vara, de ojos sin luz.",
+      "mentira": "«Dios es un juez lejano y duro que solo espera tu error.»",
+      "comoVencerlo": "Dios es amor y lo mostró enviando a su Hijo (1 Jn 4:8-10)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 4:8-10).\n¿Cómo mostró Dios su amor hacia nosotros?",
+       "respuestaCorrecta": "Envió a su Hijo unigénito al mundo para que vivamos por él",
+       "distractores": [
+        "Nos dio una ley perfecta y esperó a que la cumpliéramos solos",
+        "Nos dejó señales en la naturaleza y se retiró a lo alto",
+        "Nos prometió bendiciones para cuando fuéramos mejores"
+       ],
+       "referencia": "1 Juan 4:8-10",
+       "explicacion": "Juan lo resume: Dios es amor, y ese amor se vio en un hecho: envió a su Hijo. No empezó con nuestro mérito, sino con su iniciativa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:16):\n«…que ha dado á su Hijo ____, para que todo aquel que en él cree, no se pierda»",
+       "respuestaCorrecta": "unigénito",
+       "distractores": [
+        "primogénito",
+        "escogido",
+        "amado"
+       ],
+       "referencia": "Juan 3:16",
+       "explicacion": "El Padre dio a su único Hijo. Nadie quedó fuera: «todo aquel que en él cree»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 5:8).\n¿Cuándo murió Cristo por nosotros?",
+       "respuestaCorrecta": "Siendo aún pecadores",
+       "distractores": [
+        "Cuando ya habíamos dejado de pecar",
+        "Después de que mejoramos lo suficiente",
+        "Cuando cumplimos toda la ley"
+       ],
+       "referencia": "Romanos 5:8",
+       "explicacion": "Dios no esperó a que fuéramos dignos. Su amor se demostró cuando todavía éramos pecadores."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo el padre del hijo pródigo (Lucas 15:20):",
+       "secuenciaCorrecta": [
+        "El hijo se levanta y va hacia su padre",
+        "El padre lo ve cuando aún estaba lejos",
+        "El padre es movido a misericordia",
+        "Corre, se echa sobre su cuello y lo besa"
+       ],
+       "referencia": "Lucas 15:20",
+       "explicacion": "El padre vio al hijo lejos y corrió él mismo: así es Dios con el que vuelve."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 5:45).\n¿Sobre quiénes hace salir su sol el Padre?",
+       "respuestaCorrecta": "Sobre malos y buenos",
+       "distractores": [
+        "Solo sobre los justos que le obedecen",
+        "Solo sobre quienes asisten a su casa",
+        "Sobre quienes lo han merecido con sus obras"
+       ],
+       "referencia": "Mateo 5:45",
+       "explicacion": "Dios cuida incluso al que lo ignora. Sol y lluvia llegan a todos: es un amor que no se reparte por méritos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Lo que Cristo revela",
+     "jefe": "EL SILENCIO DEL CIELO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube gris que se traga las estrellas.",
+      "mentira": "«Si Dios amara de verdad, no habría tanto dolor en el mundo.»",
+      "comoVencerlo": "Cristo mismo es la revelación del Padre (Jn 14:9) y su amor se ve en la cruz."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 19:1-3).\n¿Qué cuentan los cielos y qué anuncia la expansión?",
+       "respuestaCorrecta": "La gloria de Dios y la obra de sus manos",
+       "distractores": [
+        "La tristeza de Dios y el castigo de su ira",
+        "La distancia de Dios y el silencio de la noche",
+        "La fuerza de Dios y el final de los siglos"
+       ],
+       "referencia": "Salmo 19:1-3",
+       "explicacion": "La naturaleza habla de Dios día y noche, aunque sin palabras. Es un testigo, pero el rostro completo del Padre está en Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:9).\nFelipe pidió: «Muéstranos el Padre». ¿Qué le responde Jesús?",
+       "respuestaCorrecta": "El que me ha visto, ha visto al Padre",
+       "distractores": [
+        "El Padre solo se deja ver en el cielo, no en la tierra",
+        "Pronto verás al Padre cuando el templo sea restaurado",
+        "Tú aún no estás preparado para ver al Padre"
+       ],
+       "referencia": "Juan 14:9",
+       "explicacion": "Para saber cómo es Dios, hay que mirar a Jesús: su trato, sus lágrimas, su cruz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 1:3):\n«El cual siendo el ____ de su gloria, y la misma imagen de su sustancia»",
+       "respuestaCorrecta": "resplandor",
+       "distractores": [
+        "testimonio",
+        "heredero",
+        "vestido"
+       ],
+       "referencia": "Hebreos 1:3",
+       "explicacion": "Cristo es el resplandor de la gloria del Padre: vemos en él cómo es Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 1 del libro, ¿qué respuesta mayor hay al dolor y las espinas de este mundo?",
+       "respuestaCorrecta": "Cristo vino a revelar al Padre y a dar su vida por nosotros",
+       "distractores": [
+        "La naturaleza sigue siendo perfecta y no necesita explicación",
+        "Dios decidió no intervenir para respetar nuestras decisiones",
+        "El dolor es la prueba de que Dios dejó de cuidarnos"
+       ],
+       "referencia": "El camino a Cristo, cap. 1",
+       "explicacion": "La naturaleza canta el amor de Dios, pero también tiene espinas y muerte: algo dañó la obra. Frente a eso, la respuesta es Cristo: vino a mostrar al Padre y a sanar lo roto.",
+       "pergamino": "Paráfrasis del capítulo 1: las flores, las aves y el sol hablan del amor del Creador, pero también hay espinas, enfermedad y muerte. Eso muestra que un enemigo estropeó la obra. Dios no se quedó lejos: envió a Cristo para revelar su carácter y quitar la barrera del pecado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió en el huerto tras el pecado (Génesis 3:8-9):",
+       "secuenciaCorrecta": [
+        "Oyeron la voz de Jehová que se paseaba en el huerto",
+        "El hombre y su mujer se escondieron entre los árboles",
+        "Jehová Dios llamó al hombre",
+        "Le preguntó: «¿Dónde estás tú?»"
+       ],
+       "referencia": "Génesis 3:8-9",
+       "explicacion": "Adán se escondió; Dios fue a buscarlo. Desde el principio, él es quien da el primer paso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Amor que se da",
+     "jefe": "EL ESPEJO ROTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un espejo quebrado que refleja un rostro airado.",
+      "mentira": "«La cruz muestra a un Dios furioso, no a un Dios que ama.»",
+      "comoVencerlo": "En la cruz el Padre y el Hijo dan juntos: Jesús puso su vida voluntariamente (Jn 10:17-18)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 10:17-18).\n¿Quién decidió dar la vida de Jesús?",
+       "respuestaCorrecta": "Jesús mismo, con poder para darla y tomarla de nuevo",
+       "distractores": [
+        "Los sacerdotes, que lo entregaron sin que pudiera evitarlo",
+        "Pilato, que tenía autoridad para quitársela",
+        "El Padre, contra la voluntad de su Hijo"
+       ],
+       "referencia": "Juan 10:17-18",
+       "explicacion": "Nadie le quitó la vida: la puso de sí mismo. La cruz fue amor que se entrega, no una víctima arrastrada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 15:13).\n¿Qué amor se declara como el mayor?",
+       "respuestaCorrecta": "Poner la vida por los amigos",
+       "distractores": [
+        "Dar de lo que sobra a los necesitados",
+        "Cumplir cada mandamiento sin fallar",
+        "Soportar la ofensa sin decir palabra"
+       ],
+       "referencia": "Juan 15:13",
+       "explicacion": "Jesús mismo lo hizo: pone su vida por sus amigos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:1):\n«Mirad cuál ____ nos ha dado el Padre, que seamos llamados hijos de Dios»",
+       "respuestaCorrecta": "amor",
+       "distractores": [
+        "gracia",
+        "honra",
+        "poder"
+       ],
+       "referencia": "1 Juan 3:1",
+       "explicacion": "Ser llamados hijos de Dios es obra de su amor, no un premio por nuestras obras."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Job 1:9-11).\n¿Quién insinúa que Job teme a Dios solo por lo que recibe?",
+       "respuestaCorrecta": "Satanás",
+       "distractores": [
+        "Elifaz, uno de sus amigos",
+        "Un ángel enviado por Dios",
+        "El mismo Job"
+       ],
+       "referencia": "Job 1:9-11",
+       "explicacion": "El acusador siembra la duda: ¿ama Job a Dios, o a sus bendiciones? Es la misma táctica contra el amor de Dios: torcer sus motivos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se presenta Jehová ante Moisés (Éxodo 34:6):",
+       "secuenciaCorrecta": [
+        "Jehová, Jehová, fuerte",
+        "Misericordioso y piadoso",
+        "Tardo para la ira",
+        "Grande en benignidad y verdad"
+       ],
+       "referencia": "Éxodo 34:6-7",
+       "explicacion": "Así se describe Dios a sí mismo: misericordia y verdad juntas. Ese carácter es el que Cristo manifestó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "....bBBBBBBBBb....",
+      "..bBb...bb...bBb..",
+      ".bB............Bb.",
+      "bB..............Bb",
+      "B................B",
+      "B................B",
+      "bB..............Bb",
+      ".bB............Bb.",
+      "..bBb...bb...bBb..",
+      "....bBBBBBBBBb....",
+      "........RR........",
+      "........RR........"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Seguro en su amor",
+     "jefe": "EL ACUSADOR DEL AMOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra con el dedo señalando, de voz grave.",
+      "mentira": "«No mereces ser amado; tu pecado agotó su paciencia.»",
+      "comoVencerlo": "Nada puede separarte del amor de Dios en Cristo (Ro 8:38-39)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios dejó de amarme por lo que hice.» Lee el pergamino (Jeremías 31:3).\n¿Qué amor te declara Jehová?",
+       "respuestaCorrecta": "Un amor eterno que te soportó con misericordia",
+       "distractores": [
+        "Un amor que dura mientras te portes bien delante de él",
+        "Un amor que se enfría cuando el pecado se repite",
+        "Un amor que espera a que te corrijas por tu cuenta"
+       ],
+       "referencia": "Jeremías 31:3",
+       "explicacion": "El amor de Dios es eterno: no empezó con nuestro mérito ni termina con nuestro fallo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Algo puede apartarme de su amor.» Lee el pergamino (Romanos 8:38-39).\n¿Qué nos podrá apartar del amor de Dios?",
+       "respuestaCorrecta": "Nada: ni la muerte, ni la vida, ni criatura alguna",
+       "distractores": [
+        "Solo la muerte, si no hemos hecho las paces con él antes",
+        "Solo los ángeles caídos, si les damos permiso para ello",
+        "Solo el pecado, cuando se vuelve costumbre en nosotros"
+       ],
+       "referencia": "Romanos 8:38-39",
+       "explicacion": "Pablo lo enumera todo y concluye: nada. Podemos soltarnos nosotros, pero su amor no nos suelta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Dios me olvidó.» Completa el versículo (Isaías 49:15):\n«Aunque se olviden ellas, yo no me ____ de ti.»",
+       "respuestaCorrecta": "olvidaré",
+       "distractores": [
+        "apartaré",
+        "cansaré",
+        "alejaré"
+       ],
+       "referencia": "Isaías 49:15",
+       "explicacion": "Ni siquiera el amor de una madre se compara con el de Dios: él no olvida a los suyos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Su amor depende de mi estado.» Ordena lo que dice Efesios 2:4-5:",
+       "secuenciaCorrecta": [
+        "Dios es rico en misericordia",
+        "Por su mucho amor nos amó",
+        "Aun muertos en pecados, nos dio vida con Cristo",
+        "Por gracia somos salvos"
+       ],
+       "referencia": "Efesios 2:4-5",
+       "explicacion": "Dios actuó cuando estábamos muertos: la salvación comienza en su gracia, no en nuestro estado."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«A Dios no le importo.» Lee el pergamino (Sofonías 3:17).\n¿Quién se goza sobre ti y se regocija con cantos?",
+       "respuestaCorrecta": "Jehová, que está en medio de ti",
+       "distractores": [
+        "Los ángeles que cuidan tu camino",
+        "La congregación que te acompaña",
+        "Los profetas que hablaron de ti"
+       ],
+       "referencia": "Sofonías 3:17",
+       "explicacion": "Dios no solo te tolera: se alegra de ti. Puedes volver a él sin miedo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "fuente",
+   "piezaTexto": "El amor de Dios no se agota: corre hacia el que vuelve.",
+   "piezaReferencia": "Lucas 15:20"
+  },
+  {
+   "numero": 2,
+   "nombre": "El pecador necesita a Cristo",
+   "nombreCorto": "NECESITA A CRISTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Escalera de Jacob",
+   "fuente": "Capítulo 2 de El camino a Cristo («El pecador necesita a Cristo»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Creado bueno, caído",
+     "jefe": "EL ENGAÑO DE LA SERPIENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una serpiente de ojos brillantes con una manzana en la lengua.",
+      "mentira": "«Dios te oculta algo bueno: no morirás, serás como Dios.»",
+      "comoVencerlo": "El tentador falsea lo que Dios dijo (Gn 3:4-5); la verdad es la Palabra."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 1:27).\n¿A semejanza de quién creó Dios al ser humano?",
+       "respuestaCorrecta": "A su propia imagen, varón y hembra",
+       "distractores": [
+        "A la imagen de los ángeles, sin diferencia de género",
+        "A la imagen de la naturaleza, en armonía con ella",
+        "A imagen de un espíritu, sin cuerpo definido"
+       ],
+       "referencia": "Génesis 1:27",
+       "explicacion": "El ser humano nació como reflejo de su Creador. El pecado vino a estropear esa imagen, no a borrarla."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Génesis 3:4-5).\n¿Quién dice a la mujer: «No moriréis»?",
+       "respuestaCorrecta": "La serpiente",
+       "distractores": [
+        "Adán, su esposo",
+        "Un ángel de luz que fue enviado",
+        "Dios mismo, para probarla"
+       ],
+       "referencia": "Génesis 3:4-5",
+       "explicacion": "El tentador contradice la advertencia de Dios y le inventa un motivo oculto: duda y ambición."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:17):\n«…porque el día que de él comieres, ____»",
+       "respuestaCorrecta": "morirás",
+       "distractores": [
+        "caerás",
+        "huirás",
+        "sufrirás"
+       ],
+       "referencia": "Génesis 2:17",
+       "explicacion": "Dios advirtió con claridad: el fruto prohibido traía muerte. La serpiente contradijo esa advertencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió según Génesis 3:6:",
+       "secuenciaCorrecta": [
+        "La mujer vio que el árbol era bueno y agradable",
+        "Lo codició para alcanzar sabiduría",
+        "Tomó de su fruto y comió",
+        "Dio también a su marido, que comió con ella"
+       ],
+       "referencia": "Génesis 3:6",
+       "explicacion": "Cada paso pareció pequeño. El pecado entra por pasos que se justifican."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 3:23).\n¿Qué dice Pablo de todos los seres humanos?",
+       "respuestaCorrecta": "Todos pecaron y están destituidos de la gloria de Dios",
+       "distractores": [
+        "Todos nacen justos y solo algunos eligen después el mal",
+        "Solo los gentiles pecaron; los judíos quedaron fuera",
+        "Muchos pecaron, pero otros no necesitan ser perdonados"
+       ],
+       "referencia": "Romanos 3:23",
+       "explicacion": "Nadie escapa del diagnóstico. Y el primer paso para sanar es admitirlo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Sin poder para cambiar",
+     "jefe": "LA CADENA DEL YO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una cadena que da vueltas a una figura que se esfuerza sin avanzar.",
+      "mentira": "«Puedo cambiar solo si me esfuerzo más.»",
+      "comoVencerlo": "El corazón no se transforma por fuerza de voluntad, sino con la ayuda de Dios (Jer 13:23; Jn 3:3)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Jeremías 13:23).\n¿Con qué compara Jeremías la dificultad de dejar el mal?",
+       "respuestaCorrecta": "Con cambiar la piel o las manchas del leopardo",
+       "distractores": [
+        "Con cruzar un río grande durante la estación seca",
+        "Con borrar un camino hecho en la arena del desierto",
+        "Con apagar una llama con las manos descubiertas"
+       ],
+       "referencia": "Jeremías 13:23",
+       "explicacion": "Quien lleva años en el mal no se transforma por decreto propio. Hace falta una intervención desde fuera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 64:6):\n«…todas nuestras justicias como ____ de inmundicia»",
+       "respuestaCorrecta": "trapo",
+       "distractores": [
+        "manto",
+        "velo",
+        "hilo"
+       ],
+       "referencia": "Isaías 64:6",
+       "explicacion": "Incluso nuestras mejores obras, usadas para presentarnos ante Dios, quedan cortas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 8:34).\n¿Qué es todo aquel que hace pecado?",
+       "respuestaCorrecta": "Siervo del pecado",
+       "distractores": [
+        "Hijo pródigo de la casa",
+        "Enemigo declarado de Dios",
+        "Esclavo que aún no conoce al amo"
+       ],
+       "referencia": "Juan 8:34",
+       "explicacion": "Pecar no es solo un acto: es una esclavitud que nos domina. Hace falta un libertador."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Romanos 7:24-25).\n¿Quién clama: «¡Miserable hombre de mí!» y da gracias a Dios por Jesucristo?",
+       "respuestaCorrecta": "Pablo",
+       "distractores": [
+        "David, perseguido por Saúl",
+        "Job, al perder todo",
+        "Pedro, tras negar a su Maestro"
+       ],
+       "referencia": "Romanos 7:24-25",
+       "explicacion": "Pablo conocía su lucha. Su salida no fue esforzarse más, sino mirar a Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Jesús a Nicodemo (Juan 3:3):",
+       "secuenciaCorrecta": [
+        "Jesús responde con una afirmación solemne",
+        "«De cierto, de cierto te digo»",
+        "El que no naciere otra vez",
+        "No puede ver el reino de Dios"
+       ],
+       "referencia": "Juan 3:3",
+       "explicacion": "Nacer de nuevo no es arreglarse: es empezar desde Dios. La transformación es un nuevo origen."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Un solo camino",
+     "jefe": "EL CAMINO FALSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta ancha y brillante que se abre a un precipicio.",
+      "mentira": "«Hay muchos caminos y todos llevan a Dios.»",
+      "comoVencerlo": "Hay camino que parece recto y termina mal; Cristo es el camino (Pr 14:12; Jn 14:6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Proverbios 14:12).\n¿En qué termina el camino que parece derecho al hombre?",
+       "respuestaCorrecta": "En caminos de muerte",
+       "distractores": [
+        "En una vida tranquila pero sin sentido",
+        "En una puerta estrecha hacia el cielo",
+        "En una encrucijada donde se elige de nuevo"
+       ],
+       "referencia": "Proverbios 14:12",
+       "explicacion": "No todo lo que parece recto lo es. El juicio de Dios sobre el destino vale más que nuestra impresión."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 14:6):\n«Yo soy el camino, y la verdad, y la vida: nadie viene al ____, sino por mí»",
+       "respuestaCorrecta": "Padre",
+       "distractores": [
+        "cielo",
+        "trono",
+        "templo"
+       ],
+       "referencia": "Juan 14:6",
+       "explicacion": "Jesús no dice «un camino»: dice «el camino». Solo por él se llega a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 4:12).\n¿Qué dice Pedro sobre el nombre en que podemos ser salvos?",
+       "respuestaCorrecta": "No hay otro nombre debajo del cielo",
+       "distractores": [
+        "Hay varios nombres, según la fe de cada pueblo",
+        "El nombre importa menos que la sinceridad",
+        "Solo ese nombre se pronuncia en el templo"
+       ],
+       "referencia": "Hechos 4:12",
+       "explicacion": "La salvación no está en un sistema ni en una persona común: está en Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Timoteo 2:5).\n¿Cuántos mediadores hay entre Dios y los hombres?",
+       "respuestaCorrecta": "Uno: Jesucristo hombre",
+       "distractores": [
+        "Dos: el sacerdote y Cristo",
+        "Varios: los santos y los ángeles",
+        "Ninguno: cada uno acude directo por sus obras"
+       ],
+       "referencia": "1 Timoteo 2:5",
+       "explicacion": "Un solo mediador, que es Dios y a la vez hombre, une las dos partes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Jesús a Natanael (Juan 1:51):",
+       "secuenciaCorrecta": [
+        "De aquí adelante veréis el cielo abierto",
+        "Y a los ángeles de Dios",
+        "Subir y descender",
+        "Sobre el Hijo del hombre"
+       ],
+       "referencia": "Juan 1:51",
+       "explicacion": "Jesús es la escalera de Jacob: la unión entre la tierra y el cielo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..BBBBBBBBBBBBBB..",
+      ".BBNNNNNNNNNNNNBB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BBBBBBBBBBBBBBBB.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sin excusas, sin orgullo",
+     "jefe": "EL ORGULLO DEL JUSTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre de manto limpio que mira a otros desde arriba.",
+      "mentira": "«Yo no soy tan malo; no necesito un salvador.»",
+      "comoVencerlo": "La salvación es don de Dios, no obra nuestra (Ef 2:8-9); el que se humilla es justificado (Lc 18)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«No soy tan malo como otros.» Lee Lucas 18:11-14.\n¿Quién descendió justificado a su casa?",
+       "respuestaCorrecta": "El publicano que dijo: «Dios, sé propicio a mí pecador»",
+       "distractores": [
+        "El fariseo, por sus ayunos y sus diezmos fieles al templo",
+        "Ninguno, porque ambos oraron en el templo con palabras",
+        "Los dos, porque cada uno oró con sinceridad delante de Dios"
+       ],
+       "referencia": "Lucas 18:11-14",
+       "explicacion": "El fariseo se miraba a sí mismo; el publicano miró su necesidad. Solo este pidió misericordia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Puedo salvarme por mis obras.» Completa el versículo (Efesios 2:9):\n«No por ____, para que nadie se gloríe»",
+       "respuestaCorrecta": "obras",
+       "distractores": [
+        "méritos",
+        "ritos",
+        "palabras"
+       ],
+       "referencia": "Efesios 2:8-9",
+       "explicacion": "Si fuera por obras, habría de qué gloriarse. Pero la salvación es un regalo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mi pecado es pequeño.» Lee el pergamino (Romanos 6:23).\n¿Qué es la paga del pecado y qué es la dádiva de Dios?",
+       "respuestaCorrecta": "Muerte; vida eterna en Cristo Jesús",
+       "distractores": [
+        "Castigo temporal; una segunda oportunidad",
+        "Tristeza; un nuevo comienzo",
+        "Juicio; una larga prueba"
+       ],
+       "referencia": "Romanos 6:23",
+       "explicacion": "La paga del pecado es muerte; Dios responde con un don: vida eterna en Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Cada uno carga solo con lo suyo.» Lee Isaías 53:6.\n¿Sobre quién cargó Jehová el pecado de todos?",
+       "respuestaCorrecta": "Sobre él, el Siervo",
+       "distractores": [
+        "Sobre el cordero del templo",
+        "Sobre los sacerdotes de turno",
+        "Sobre cada uno de nosotros"
+       ],
+       "referencia": "Isaías 53:6",
+       "explicacion": "Todos nos descarriamos; Dios puso nuestro pecado sobre otro: el Siervo sufriente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Yo no tengo culpa.» Ordena lo que dice 2 Corintios 5:21:",
+       "secuenciaCorrecta": [
+        "Al que no conoció pecado",
+        "Dios lo hizo pecado por nosotros",
+        "Para que nosotros fuésemos hechos",
+        "Justicia de Dios en él"
+       ],
+       "referencia": "2 Corintios 5:21",
+       "explicacion": "El intercambio: nuestro pecado sobre Cristo; su justicia sobre nosotros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "puerta",
+   "piezaTexto": "Cristo es la escalera: une la tierra con el cielo.",
+   "piezaReferencia": "Juan 1:51"
+  },
+  {
+   "numero": 3,
+   "nombre": "El arrepentimiento",
+   "nombreCorto": "ARREPENTIMIENTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puerta de la Misericordia",
+   "fuente": "Capítulo 3 de El camino a Cristo («El arrepentimiento»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Qué es y de dónde viene",
+     "jefe": "EL REMORDIMIENTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra encorvada que se golpea el pecho sin levantar la vista.",
+      "mentira": "«Sentirme mal ya es arrepentirme.»",
+      "comoVencerlo": "El dolor que Dios produce lleva al cambio; el dolor del mundo solo a la muerte (2 Co 7:10)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 2:4).\n¿Qué es lo que guía al ser humano al arrepentimiento?",
+       "respuestaCorrecta": "Su benignidad, con su paciencia y longanimidad",
+       "distractores": [
+        "El miedo al castigo que Dios prepara a los culpables",
+        "La presión del grupo cuando la falta se hace pública",
+        "El cansancio de cargar con la culpa durante años"
+       ],
+       "referencia": "Romanos 2:4",
+       "explicacion": "No nos acercamos a Dios porque nos empuje su ira, sino porque su bondad nos atrae."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 7:10):\n«el dolor que es según Dios, obra ____ saludable»",
+       "respuestaCorrecta": "arrepentimiento",
+       "distractores": [
+        "tranquilidad interior",
+        "descanso profundo",
+        "humildad plena"
+       ],
+       "referencia": "2 Corintios 7:10",
+       "explicacion": "Hay un dolor que lleva a cambiar y otro que solo hunde. El primero viene de ver a Dios, no de ver el castigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 5:31).\n¿Qué le ha dado Dios a Israel por medio de su Príncipe y Salvador?",
+       "respuestaCorrecta": "Arrepentimiento y remisión de pecados",
+       "distractores": [
+        "Una nueva ley y un nuevo templo mayor",
+        "Poder político y una tierra renovada",
+        "Un tiempo más de prueba y de espera"
+       ],
+       "referencia": "Hechos 5:31",
+       "explicacion": "El arrepentimiento también es un don de Cristo, no una hazaña nuestra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el regreso del hijo pródigo (Lucas 15:18-19):",
+       "secuenciaCorrecta": [
+        "Me levantaré e iré a mi padre",
+        "Le diré: Padre, he pecado contra el cielo y contra ti",
+        "Ya no soy digno de ser llamado tu hijo",
+        "Hazme como a uno de tus jornaleros"
+       ],
+       "referencia": "Lucas 15:18-19",
+       "explicacion": "El hijo reconoce su culpa, se levanta y vuelve. El arrepentimiento es movimiento hacia el padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 1:15).\nJesús dice: «Arrepentíos»... ¿y qué más?",
+       "respuestaCorrecta": "Y creed al evangelio",
+       "distractores": [
+        "Y bautizaos en secreto",
+        "Y guardad silencio",
+        "Y esperad en el templo"
+       ],
+       "referencia": "Marcos 1:15",
+       "explicacion": "El arrepentimiento y la fe van de la mano: volverse del mal y confiar en la buena noticia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Lo falso y lo verdadero",
+     "jefe": "LA MÁSCARA DEL ARREPENTIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rostro de lágrimas pintadas sobre una cara dura.",
+      "mentira": "«Basta con decir lo siento y que me vean triste.»",
+      "comoVencerlo": "El verdadero arrepentimiento llega al corazón, no solo a la ropa (Jl 2:13)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Joel 2:13):\n«Y lacerad vuestro corazón, y no vuestros ____»",
+       "respuestaCorrecta": "vestidos",
+       "distractores": [
+        "lamentos",
+        "rostros",
+        "gritos"
+       ],
+       "referencia": "Joel 2:13",
+       "explicacion": "Rasgar la ropa era la señal externa de dolor. Dios pide un duelo interior, no teatral."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 12:16-17).\n¿Qué le pasó a Esaú, aunque buscó la bendición con lágrimas?",
+       "respuestaCorrecta": "No halló lugar de arrepentimiento",
+       "distractores": [
+        "Su padre le dio una bendición menor",
+        "Su hermano le devolvió la primogenitura",
+        "Dios le concedió la bendición tras una espera"
+       ],
+       "referencia": "Hebreos 12:16-17",
+       "explicacion": "Esaú lloró por lo que perdió, no por cómo había despreciado lo santo. Lloró por las consecuencias, no por el pecado."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Mateo 27:3-5).\n¿Quién devolvió las treinta piezas de plata diciendo: «Yo he pecado»?",
+       "respuestaCorrecta": "Judas",
+       "distractores": [
+        "Pilato, ante la multitud",
+        "Pedro, tras la negación",
+        "Un sacerdote del templo"
+       ],
+       "referencia": "Mateo 27:3-5",
+       "explicacion": "Judas sintió remordimiento, pero no volvió a Jesús: se encerró en su culpa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 9:27).\nFaraón admite: «He pecado esta vez». ¿Qué falta en su arrepentimiento?",
+       "respuestaCorrecta": "Falta el cambio: lo dice por miedo al castigo",
+       "distractores": [
+        "Reconoció a Jehová como justo, no hizo falta más",
+        "Dijo la verdad y Dios se lo aceptó de inmediato",
+        "Su pueblo también se arrepintió con él"
+       ],
+       "referencia": "Éxodo 9:27",
+       "explicacion": "Faraón reconoció su culpa durante la plaga y, pasada la plaga, volvió a endurecerse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Nínive ante la predicación de Jonás (Jonás 3:5-9):",
+       "secuenciaCorrecta": [
+        "Los hombres de Nínive creyeron a Dios",
+        "Pregonaron ayuno y se vistieron de sacos",
+        "El rey se cubrió de saco y se sentó sobre ceniza",
+        "Mandó clamar a Dios y apartarse del mal camino"
+       ],
+       "referencia": "Jonás 3:5-9",
+       "explicacion": "Nínive creyó, se humilló y se apartó de su mal camino. El cambio fue de conducta, no solo de emociones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El corazón nuevo",
+     "jefe": "EL CORAZÓN DE PIEDRA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un peñasco con forma de corazón, agrietado.",
+      "mentira": "«Mi corazón es de piedra; yo no puedo cambiar.»",
+      "comoVencerlo": "Dios mismo promete quitar el corazón de piedra y dar uno nuevo (Ez 36:26)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 36:26):\n«…y quitaré de vuestra carne el corazón de ____, y os daré corazón de carne»",
+       "respuestaCorrecta": "piedra",
+       "distractores": [
+        "bronce",
+        "hierro",
+        "cera"
+       ],
+       "referencia": "Ezequiel 36:26",
+       "explicacion": "La promesa: un corazón nuevo, sensible, que Dios mismo da."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 51:10).\n¿Qué le pide David a Dios?",
+       "respuestaCorrecta": "Un corazón limpio y un espíritu recto",
+       "distractores": [
+        "Que no mire sus faltas y que siga adelante",
+        "Que le devuelva su trono y su antigua honra",
+        "Que le enseñe a esconder su pecado"
+       ],
+       "referencia": "Salmo 51:10",
+       "explicacion": "David no pide solo perdón: pide un nuevo corazón. Es obra de Dios, no suya."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 51:17).\n¿Qué sacrificios acepta Dios?",
+       "respuestaCorrecta": "El espíritu quebrantado y el corazón humillado",
+       "distractores": [
+        "Los más costosos y de mayor cantidad en el altar",
+        "Los de quienes cumplen toda la ley a tiempo",
+        "Los de quienes lloran en público largas horas"
+       ],
+       "referencia": "Salmo 51:17",
+       "explicacion": "Lo que Dios acepta no es un sacrificio caro, sino un corazón humillado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las palabras de David en el Salmo 51:1-4:",
+       "secuenciaCorrecta": [
+        "Ten piedad de mí, oh Dios",
+        "Borra mis rebeliones y lávame de mi maldad",
+        "Yo reconozco mis rebeliones",
+        "A ti solo he pecado"
+       ],
+       "referencia": "Salmo 51:1-4",
+       "explicacion": "David habla con Dios, no con excusas: reconoce, pide limpieza y acepta su culpa."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Génesis 4:13).\n¿Quién dice: «Grande es mi iniquidad para ser perdonada»?",
+       "respuestaCorrecta": "Caín",
+       "distractores": [
+        "Adán, al ser expulsado",
+        "Esaú, tras perder la bendición",
+        "Faraón, tras la última plaga"
+       ],
+       "referencia": "Génesis 4:13",
+       "explicacion": "Caín sintió el peso de su pecado pero no creyó que hubiera perdón. Es una forma de desesperanza que Dios no aprueba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "......SSSSSS......",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSSsSSSSSSsSSS..",
+      ".SSSSSsSSSSsSSSSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "SSSsSSSSSSSSSSsSSS",
+      "SSSSSSSsSSsSSSSSSS",
+      "ssssssssSSssssssss",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Hoy, no mañana",
+     "jefe": "EL APLAZADOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena con el cuello casi vacío.",
+      "mentira": "«Me arrepentiré después, cuando sea el momento.»",
+      "comoVencerlo": "Hoy es el día de salvación; la voz de Dios no se debe endurecer (He 3:15; 2 Co 6:2)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mañana me arrepiento.» Lee el pergamino (Hebreos 3:15).\n¿Qué se pide cuando oímos su voz?",
+       "respuestaCorrecta": "No endurecer el corazón",
+       "distractores": [
+        "Esperar un tiempo antes de responder",
+        "Pedir señales para estar seguros",
+        "Consultar a otros antes de decidir"
+       ],
+       "referencia": "Hebreos 3:15",
+       "explicacion": "Cada vez que posponemos, el corazón se endurece un poco más. Hoy es el momento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Todavía hay tiempo.» Lee el pergamino (2 Corintios 6:2).\n¿Qué dice Pablo de este momento?",
+       "respuestaCorrecta": "Es el tiempo aceptable, el día de salvación",
+       "distractores": [
+        "Es un tiempo de prueba que pronto pasará",
+        "Es una espera necesaria antes de la salvación",
+        "Es un día más entre muchos que vendrán"
+       ],
+       "referencia": "2 Corintios 6:2",
+       "explicacion": "«Ahora» es la palabra de Dios. La oferta de salvación está abierta hoy."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Dios no tiene prisa.» Completa el versículo (2 Pedro 3:9):\n«…no queriendo que ninguno perezca, sino que todos procedan al ____»",
+       "respuestaCorrecta": "arrepentimiento",
+       "distractores": [
+        "conocimiento pleno",
+        "descanso eterno",
+        "bautismo previo"
+       ],
+       "referencia": "2 Pedro 3:9",
+       "explicacion": "La paciencia de Dios no es indiferencia: es una invitación para que todos vuelvan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Puedo cambiar cuando quiera.» Ordena el mensaje de Hechos 2:38:",
+       "secuenciaCorrecta": [
+        "Pedro les dice: Arrepentíos",
+        "Bautícese cada uno en el nombre de Jesucristo",
+        "Para perdón de los pecados",
+        "Y recibiréis el don del Espíritu Santo"
+       ],
+       "referencia": "Hechos 2:38",
+       "explicacion": "El camino: arrepentirse, bautizarse y recibir al Espíritu. Todo comienza con el cambio de dirección."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«Nadie me llama a volver.» Lee el pergamino (Proverbios 1:24-26).\n¿Quién dice: «Llamé, y no quisisteis»?",
+       "respuestaCorrecta": "La Sabiduría de Dios",
+       "distractores": [
+        "Un profeta ya cansado",
+        "Un juez de Israel ya viejo",
+        "Un rey muy desengañado"
+       ],
+       "referencia": "Proverbios 1:24-26",
+       "explicacion": "Dios llama y extiende la mano; quien no escucha se queda sin escudo. Aplazar es una forma de rechazar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "....GGGGGGGGGG....",
+      "..GGWWWWWWWWWWGG..",
+      ".GWWWWWKKKKWWWWWG.",
+      ".GWWWWWKKKKWWWWWG.",
+      "GWWWWWWKKKKWWWWWWG",
+      "GWWKKKKKKKKKKKKWWG",
+      "GWWWWWWKKKKWWWWWWG",
+      ".GWWWWWWWWWWWWWWG.",
+      ".GGWWWWWWWWWWWWGG.",
+      "...GGGGGGGGGGGG...",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "puerta",
+   "piezaTexto": "La bondad de Dios nos lleva al arrepentimiento: la puerta está abierta.",
+   "piezaReferencia": "Romanos 2:4"
+  },
+  {
+   "numero": 4,
+   "nombre": "La confesión",
+   "nombreCorto": "CONFESIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Pozo de Aguas Claras",
+   "fuente": "Capítulo 4 de El camino a Cristo («La confesión»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Callar o confesar",
+     "jefe": "EL SILENCIO CULPABLE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una boca cosida con hilo rojo y un candado en la garganta.",
+      "mentira": "«Si lo callo, Dios no lo verá y nadie se enterará.»",
+      "comoVencerlo": "El que encubre no prospera; el que confiesa y se aparta alcanza misericordia (Pr 28:13)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Proverbios 28:13).\n¿Qué pasa con el que encubre sus pecados?",
+       "respuestaCorrecta": "No prosperará",
+       "distractores": [
+        "Dios lo pasa por alto mientras nadie lo sepa",
+        "Prospera siempre que sea discreto con ellos",
+        "Alcanza misericordia aunque no los confiese"
+       ],
+       "referencia": "Proverbios 28:13",
+       "explicacion": "Esconder el pecado no lo borra. La puerta de la misericordia se abre al confesar y apartarse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 1:9):\n«Si confesamos nuestros pecados, él es fiel y justo para que nos ____ nuestros pecados»",
+       "respuestaCorrecta": "perdone",
+       "distractores": [
+        "recuerde",
+        "condene",
+        "exponga"
+       ],
+       "referencia": "1 Juan 1:9",
+       "explicacion": "Dios es fiel: cumple su palabra de perdonar al que confiesa. Y es justo: Cristo ya pagó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 32:3-4).\n¿Qué le pasó a David mientras callaba su pecado?",
+       "respuestaCorrecta": "Sus huesos envejecían de tanto gemir todo el día",
+       "distractores": [
+        "Disfrutó paz mientras nadie lo descubría",
+        "Se olvidó del asunto con el paso de los años y la distancia",
+        "Perdió solo su prosperidad, pero no su paz"
+       ],
+       "referencia": "Salmo 32:3-4",
+       "explicacion": "Callar pesa: David sintió la mano de Dios sobre él, de día y de noche."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice David al confesar (Salmo 32:5):",
+       "secuenciaCorrecta": [
+        "Mi pecado te declaré",
+        "No encubrí mi iniquidad",
+        "Confesaré mis rebeliones a Jehová",
+        "Y tú perdonaste la maldad de mi pecado"
+       ],
+       "referencia": "Salmo 32:5",
+       "explicacion": "Confesó y de inmediato recibió perdón. La respuesta de Dios llega con la confesión."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (2 Samuel 12:13).\n¿Quién dice: «Pequé contra Jehová» y oye que su pecado fue remitido?",
+       "respuestaCorrecta": "David",
+       "distractores": [
+        "Acab, rey de Israel",
+        "Salomón, hijo de David",
+        "Joab, jefe del ejército"
+       ],
+       "referencia": "2 Samuel 12:13",
+       "explicacion": "David confesó con pocas palabras y el profeta le aseguró el perdón. Pero las consecuencias del pecado siguieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Sin excusas",
+     "jefe": "LA EXCUSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un escudo de papel con la frase «no fue mi culpa».",
+      "mentira": "«No fue mi culpa: fue otro, fueron las circunstancias.»",
+      "comoVencerlo": "Confesar es llamar pecado al pecado, sin acusar a nadie más (1 Jn 1:8)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Génesis 3:12).\n¿Quién culpa a su compañera por haber comido del árbol?",
+       "respuestaCorrecta": "Adán",
+       "distractores": [
+        "Caín, por la muerte de su hermano",
+        "Noé, tras el diluvio",
+        "Abraham, ante Abimelec"
+       ],
+       "referencia": "Génesis 3:12",
+       "explicacion": "Adán culpó a la mujer y, de paso, a Dios que se la dio. Es el modelo de toda excusa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 1:8).\n¿Qué pasa si decimos que no tenemos pecado?",
+       "respuestaCorrecta": "Nos engañamos a nosotros mismos y no hay verdad en nosotros",
+       "distractores": [
+        "Dios nos acepta por nuestra sinceridad aparente",
+        "Seguimos siendo justos mientras no lo hagamos público ante otros",
+        "Estamos listos para ayudar a los demás con sus faltas"
+       ],
+       "referencia": "1 Juan 1:8",
+       "explicacion": "Negar el pecado es mentirse a uno mismo. Y la verdad es lo único que puede sanar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 4:6):\n«Dios resiste á los ____, y da gracia á los humildes»",
+       "respuestaCorrecta": "soberbios",
+       "distractores": [
+        "pecadores",
+        "impíos",
+        "ignorantes"
+       ],
+       "referencia": "Santiago 4:6",
+       "explicacion": "El que se justifica se enfrenta a Dios; el que se humilla recibe gracia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 59:2).\n¿Qué han hecho nuestras iniquidades?",
+       "respuestaCorrecta": "Dividir entre nosotros y Dios, y esconder su rostro",
+       "distractores": [
+        "Cerrar los cielos para siempre sin remedio",
+        "Quitarnos la memoria de lo que Dios nos dio",
+        "Hacer que Dios se olvide por completo de nuestros nombres"
+       ],
+       "referencia": "Isaías 59:2",
+       "explicacion": "El pecado crea una división; la confesión la derriba, porque Cristo ya vino a abrir el camino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la oración de Daniel (Daniel 9:4-5):",
+       "secuenciaCorrecta": [
+        "Oré a Jehová mi Dios y confesé",
+        "Tú guardas el pacto y la misericordia con los que te aman",
+        "Hemos pecado, hemos hecho iniquidad",
+        "Nos hemos apartado de tus mandamientos"
+       ],
+       "referencia": "Daniel 9:4-5",
+       "explicacion": "Daniel comienza por el carácter de Dios y se incluye en la culpa: «hemos pecado». Sin excusas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SGGGGGGGGGGGGGGS.",
+      ".SGGGGGGGGGGGGGGS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      "..SSSSSGGGGSSSSS..",
+      "...SSSSGGGGSSSS...",
+      "....SSSGGGGSSS....",
+      ".....SSSGGSSS.....",
+      "......SSGGSS......",
+      ".......SSSS......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Reparar y reconciliar",
+     "jefe": "EL MURO DE LA VERGÜENZA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un muro de ladrillos con rostros que miran hacia otro lado.",
+      "mentira": "«Confesar ante otro me humillará; prefiero quedarme con mi orgullo.»",
+      "comoVencerlo": "Confesar a Dios y, cuando hay daño, al hermano; reparar con hechos (Mt 5:23-24; Lc 19:8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 5:16).\n¿Para qué se confiesan las faltas unos a otros?",
+       "respuestaCorrecta": "Para que seáis sanos",
+       "distractores": [
+        "Para que todos sepan cómo está cada uno",
+        "Para que el pecado quede registrado en la iglesia",
+        "Para que el culpable pague su deuda con vergüenza"
+       ],
+       "referencia": "Santiago 5:16",
+       "explicacion": "La confesión mutua trae sanidad. No es humillación pública, es un puente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 5:23-24).\n¿Qué debe hacer quien recuerda que su hermano tiene algo contra él?",
+       "respuestaCorrecta": "Dejar su ofrenda, reconciliarse y luego ofrecerla",
+       "distractores": [
+        "Terminar su ofrenda y luego buscar al hermano",
+        "Orar en silencio y esperar a que el hermano venga a buscarlo",
+        "Pedir al sacerdote que hable con el hermano"
+       ],
+       "referencia": "Mateo 5:23-24",
+       "explicacion": "La reconciliación va antes del culto. Dios no recibe una ofrenda con un conflicto sin resolver."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 19:8):\n«…y si en algo he defraudado á alguno, lo vuelvo con el ____ tanto»",
+       "respuestaCorrecta": "cuatro",
+       "distractores": [
+        "doble",
+        "triple",
+        "quinto"
+       ],
+       "referencia": "Lucas 19:8",
+       "explicacion": "Zaqueo no solo se arrepintió: devolvió cuatro veces. El arrepentimiento verdadero repara."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que mandaba la ley a quien pecaba contra otro (Números 5:6-7):",
+       "secuenciaCorrecta": [
+        "Quien peca contra otro delinque contra Jehová",
+        "Confesará su pecado",
+        "Compensará su ofensa enteramente",
+        "Añadirá su quinto y lo dará al ofendido"
+       ],
+       "referencia": "Números 5:6-7",
+       "explicacion": "Confesar y compensar iban juntos: reconocer y reparar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Nehemías 1:6-7).\n¿Qué hace Nehemías además de confesar los pecados de Israel?",
+       "respuestaCorrecta": "Se incluye con su familia entre los que pecaron",
+       "distractores": [
+        "Culpa a las generaciones anteriores por todo el daño",
+        "Se considera libre de la culpa por haber sido fiel",
+        "Pide que se castigue a los culpables más recientes"
+       ],
+       "referencia": "Nehemías 1:6-7",
+       "explicacion": "Nehemías no habla de «ellos»: dice «yo y la casa de mi padre hemos pecado». Confesar es solidarizarse con el que falla."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..BBBBBBBBBBBBBB..",
+      ".BBNNNNNNNNNNNNBB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BNNNNNNYYNNNNNNB.",
+      ".BBBBBBBBBBBBBBBB.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Confesión completa",
+     "jefe": "EL FALSO RESTAURADOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza con una pesa dorada que no pesa nada.",
+      "mentira": "«Con una oración rápida basta; no necesito cambiar nada.»",
+      "comoVencerlo": "Confesar de corazón incluye abandonar y reparar; Dios pide un corazón humillado (Sal 66:18; Lv 26:40-42)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios ya lo sabe; confesar sobra.» Lee el pergamino (Levítico 26:40-42).\n¿Qué se pide para que Dios recuerde su pacto?",
+       "respuestaCorrecta": "Que confiesen su iniquidad y humillen su corazón",
+       "distractores": [
+        "Que ofrezcan más sacrificios en el templo",
+        "Que esperen en silencio el tiempo del castigo",
+        "Que se reúnan en el desierto con ropas de luto y ceniza"
+       ],
+       "referencia": "Levítico 26:40-42",
+       "explicacion": "Dios sabe, pero nos invita a decirlo: la confesión nos pone de su lado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mi pecado es mío y no afecta a nadie.» Lee el pergamino (Salmo 66:18).\n¿Qué pasa si miro a la iniquidad en mi corazón?",
+       "respuestaCorrecta": "El Señor no me oye",
+       "distractores": [
+        "El Señor me corrige con ternura al instante",
+        "El Señor me da más tiempo y más ayuda",
+        "El Señor se acuerda solo de lo bueno que hago"
+       ],
+       "referencia": "Salmo 66:18",
+       "explicacion": "Cuando guardamos el pecado en el corazón, la comunión se enfría. Hay que sacarlo a la luz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Yo no tengo que perdonar.» Completa el versículo (Efesios 4:32):\n«…perdonándoos los unos á los otros, como también Dios os ____ en Cristo»",
+       "respuestaCorrecta": "perdonó",
+       "distractores": [
+        "restauró",
+        "recibió",
+        "bendijo"
+       ],
+       "referencia": "Efesios 4:32",
+       "explicacion": "El que ha recibido perdón perdona. Confesar y perdonar van en el mismo camino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Pedir perdón y ya.» Ordena lo que hizo Esdras (Esdras 9:5-6):",
+       "secuenciaCorrecta": [
+        "Se levantó de su aflicción al sacrificio de la tarde",
+        "Rasgó su vestido y su manto, y se postró de rodillas",
+        "Extendió sus palmas a Jehová su Dios",
+        "Dijo: «Confuso y avergonzado estoy»"
+       ],
+       "referencia": "Esdras 9:5-6",
+       "explicacion": "Esdras confesó con todo su ser: cuerpo, vestido y palabra. La confesión llega al corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Yo no tengo nada que confesar.» Lee el pergamino (Lucas 18:9).\n¿A quiénes dirigió Jesús esta parábola?",
+       "respuestaCorrecta": "A los que se creían justos y despreciaban a otros",
+       "distractores": [
+        "A los que vivían como publicanos y lo sabían",
+        "A los que dudaban de la misericordia por sus errores pasados",
+        "A los que se negaban a ayunar con regularidad"
+       ],
+       "referencia": "Lucas 18:9",
+       "explicacion": "Quien se cree justo no ve su necesidad. Jesús contó la parábola para quienes pensaban así."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      ".GGGGGGGGGGGGGGGG.",
+      ".s......GG......s.",
+      ".s......GG......s.",
+      "SSSSS...GG...SSSSS",
+      ".SSS....GG....SSS.",
+      "........GG........",
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GGGGGGGG.....",
+      "...GGGGGGGGGGGG...",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "fuente",
+   "piezaTexto": "Quien confiesa y se aparta alcanza misericordia: el agua limpia corre.",
+   "piezaReferencia": "Proverbios 28:13"
+  },
+  {
+   "numero": 5,
+   "nombre": "La consagración",
+   "nombreCorto": "CONSAGRACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Altar del Sacrificio Vivo",
+   "fuente": "Capítulo 5 de El camino a Cristo («La consagración»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Qué es entregarse",
+     "jefe": "EL TRATO A MEDIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mercader con dos balanzas, una para Dios y otra para sí.",
+      "mentira": "«Puedo darle a Dios una parte y quedarme con el resto.»",
+      "comoVencerlo": "Dios pide el corazón entero: presentarnos como sacrificio vivo (Ro 12:1)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 12:1).\n¿Qué pide Pablo que presentemos a Dios?",
+       "respuestaCorrecta": "Nuestros cuerpos en sacrificio vivo, santo y agradable",
+       "distractores": [
+        "Nuestros bienes materiales en ofrenda abundante y constante",
+        "Nuestras palabras más bellas en oración diaria y pública",
+        "Nuestros animales mejores en el altar del templo mayor"
+       ],
+       "referencia": "Romanos 12:1",
+       "explicacion": "El culto verdadero es la vida entera ofrecida a Dios, no solo un acto ceremonial."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 23:26):\n«Dame, hijo mío, tu ____, y miren tus ojos por mis caminos»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "descanso",
+        "fortuna",
+        "ofrenda"
+       ],
+       "referencia": "Proverbios 23:26",
+       "explicacion": "Dios pide lo que más nos cuesta dar y lo que más nos define: el corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 16:24).\n¿Qué debe hacer quien quiere seguir a Jesús?",
+       "respuestaCorrecta": "Negarse a sí mismo, tomar su cruz y seguirlo",
+       "distractores": [
+        "Cumplir con todas las ceremonias del templo antiguo",
+        "Aprender de memoria lo que Jesús ya enseñó en público",
+        "Buscar primero la aprobación de los líderes religiosos"
+       ],
+       "referencia": "Mateo 16:24",
+       "explicacion": "Seguir a Cristo no es un añadido: es poner a Jesús en el centro y llevar su cruz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del tesoro escondido (Mateo 13:44):",
+       "secuenciaCorrecta": [
+        "El hombre halla un tesoro escondido en el campo",
+        "Lo encubre",
+        "De gozo va y vende todo lo que tiene",
+        "Compra aquel campo"
+       ],
+       "referencia": "Mateo 13:44",
+       "explicacion": "Vendió todo con gozo, no a regañadientes: el tesoro vale más que todo lo demás."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Isaías 6:8).\n¿Quién responde al llamado de Dios: «Heme aquí, envíame a mí»?",
+       "respuestaCorrecta": "Isaías",
+       "distractores": [
+        "Jeremías, joven aún",
+        "Samuel, en el templo",
+        "Ezequiel, junto al río"
+       ],
+       "referencia": "Isaías 6:8",
+       "explicacion": "Isaías respondió con disponibilidad total. Antes había visto su indignidad y la gloria de Dios."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      ".GGGGGGGGGGGGGGGG.",
+      ".s......GG......s.",
+      ".s......GG......s.",
+      "SSSSS...GG...SSSSS",
+      ".SSS....GG....SSS.",
+      "........GG........",
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GGGGGGGG.....",
+      "...GGGGGGGGGGGG...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El corazón dividido",
+     "jefe": "EL AMO DEL ORO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un monarca de oro y sombra que sostiene dos coronas.",
+      "mentira": "«Primero mis planes; a Dios le daré lo que sobre.»",
+      "comoVencerlo": "No se puede servir a dos señores: o se sirve a Dios o a Mammón (Mt 6:24)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:24).\n¿A cuántos señores se puede servir a la vez?",
+       "respuestaCorrecta": "A uno solo: no se sirve a Dios y a Mammón",
+       "distractores": [
+        "A dos, si se reparte bien el tiempo y las fuerzas",
+        "A varios, mientras uno sea siempre el principal",
+        "A los que cada día parezcan más convenientes"
+       ],
+       "referencia": "Mateo 6:24",
+       "explicacion": "El corazón no se parte en dos. Quien sirve al dinero, sirve a otro dueño."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 9:62):\n«Ninguno que poniendo su mano al ____ mira atrás, es apto para el reino de Dios»",
+       "respuestaCorrecta": "arado",
+       "distractores": [
+        "azadón",
+        "carruaje",
+        "cayado"
+       ],
+       "referencia": "Lucas 9:62",
+       "explicacion": "Mirar atrás desvía el surco: quien se consagra no deja una puerta trasera abierta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Reyes 18:21).\n¿Qué reprocha Elías al pueblo?",
+       "respuestaCorrecta": "Claudicar entre dos pensamientos",
+       "distractores": [
+        "Haber construido altares sin permiso",
+        "Rechazar al profeta de forma abierta",
+        "Cambiar el día de reposo por conveniencia"
+       ],
+       "referencia": "1 Reyes 18:21",
+       "explicacion": "Israel no había dejado a Jehová del todo, pero tampoco se entregaba del todo. Elías pide que elijan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la decisión de Josué (Josué 24:15):",
+       "secuenciaCorrecta": [
+        "Si mal os parece servir a Jehová",
+        "Escogeos hoy a quién sirváis",
+        "Yo y mi casa",
+        "Serviremos a Jehová"
+       ],
+       "referencia": "Josué 24:15",
+       "explicacion": "Josué no impone: invita a elegir. Y declara su propia elección, con su familia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 14:33).\n¿Qué dice Jesús del que no renuncia a todo lo que posee?",
+       "respuestaCorrecta": "Que no puede ser su discípulo",
+       "distractores": [
+        "Que será un discípulo de segunda categoría",
+        "Que tendrá una parte menor en el reino",
+        "Que necesitará una segunda oportunidad"
+       ],
+       "referencia": "Lucas 14:33",
+       "explicacion": "Jesús habla claro: el discipulado cuesta todo, y vale todo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Lo que cuesta",
+     "jefe": "EL JOVEN RICO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura que se aleja con sacos de oro, de espaldas, cabizbajo.",
+      "mentira": "«Tengo mucho que perder si me entrego del todo.»",
+      "comoVencerlo": "Cristo mira con amor y pide lo que estorba: la entrega vale más que lo perdido (Fil 3:7-8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 10:21-22).\n¿Por qué se fue triste el joven que había preguntado a Jesús?",
+       "respuestaCorrecta": "Tenía muchas posesiones y no quiso dejarlas",
+       "distractores": [
+        "Jesús lo rechazó por ser demasiado joven para seguirlo",
+        "No entendió lo que Jesús le pidió hacer",
+        "Tuvo miedo a lo que dirían sus amigos"
+       ],
+       "referencia": "Marcos 10:21-22",
+       "explicacion": "Jesús lo miró con amor. La entrega no es un castigo: es una invitación. Él eligió su oro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filipenses 3:7):\n«Pero las cosas que para mí eran ____, helas reputado pérdidas por amor de Cristo»",
+       "respuestaCorrecta": "ganancias",
+       "distractores": [
+        "riquezas",
+        "honores",
+        "propiedades"
+       ],
+       "referencia": "Filipenses 3:7-8",
+       "explicacion": "Pablo cambió su balance: lo que valía mucho quedó pequeño ante conocer a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Génesis 22:2).\n¿Qué le pidió Dios a Abraham?",
+       "respuestaCorrecta": "Ofrecer a Isaac, su hijo único, en un monte",
+       "distractores": [
+        "Dejar su tierra y marchar a Egipto sin saber",
+        "Construir un altar y reunir a todo su pueblo",
+        "Entregar la mitad de sus bienes a los extranjeros"
+       ],
+       "referencia": "Génesis 22:2",
+       "explicacion": "Dios probó lo que Abraham más amaba. Su entrega mostró que ponía a Dios por encima de todo, incluido el regalo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Pablo en 2 Corintios 5:15:",
+       "secuenciaCorrecta": [
+        "Cristo murió por todos",
+        "Para que los que viven",
+        "Ya no vivan para sí",
+        "Sino para aquel que murió y resucitó por ellos"
+       ],
+       "referencia": "2 Corintios 5:15",
+       "explicacion": "Vivir para Cristo es la respuesta natural a su muerte por nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Gálatas 2:20).\n¿Qué dice Pablo de su vida vieja?",
+       "respuestaCorrecta": "Está crucificada con Cristo, y ahora Cristo vive en él",
+       "distractores": [
+        "Quedó atrás y ahora vive más tranquilo que antes de conocerlo",
+        "Se mejoró con la ley y la disciplina",
+        "Se mantiene igual, aunque ahora con otros motivos distintos"
+       ],
+       "referencia": "Gálatas 2:20",
+       "explicacion": "La consagración no es mejorar el yo, sino morir al yo y dejar que Cristo viva en nosotros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SGGGGGGGGGGGGGGS.",
+      ".SGGGGGGGGGGGGGGS.",
+      ".SSSSSSGGGGSSSSSS.",
+      ".SSSSSSGGGGSSSSSS.",
+      "..SSSSSGGGGSSSSS..",
+      "...SSSSGGGGSSSS...",
+      "....SSSGGGGSSS....",
+      ".....SSSGGSSS.....",
+      "......SSGGSS......",
+      ".......SSSS......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sin reservas",
+     "jefe": "EL YO REINANTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un trono pequeño con un rey de cartón.",
+      "mentira": "«Si me entrego, pierdo mi libertad y mi identidad.»",
+      "comoVencerlo": "Presentarse a Dios como vivos de los muertos es verdadera libertad (Ro 6:13)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Si me entrego, pierdo mi libertad.» Lee Romanos 6:13.\n¿Qué presentamos a Dios como instrumentos de justicia?",
+       "respuestaCorrecta": "Nuestros miembros, como vivos de entre los muertos",
+       "distractores": [
+        "Nuestras buenas obras de cada día, bien registradas",
+        "Nuestras intenciones más nobles, aún sin cumplir",
+        "Nuestro tiempo libre, una vez que termine el trabajo"
+       ],
+       "referencia": "Romanos 6:13",
+       "explicacion": "Quien se entrega a Dios no pierde su vida: la recibe de nuevo, como quien ha pasado de muerte a vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Puedo amar al mundo y también a Dios.» Completa el versículo (Santiago 4:4):\n«…la amistad del mundo es ____ con Dios»",
+       "respuestaCorrecta": "enemistad",
+       "distractores": [
+        "concordia",
+        "alianza",
+        "armonía"
+       ],
+       "referencia": "Santiago 4:4",
+       "explicacion": "Amar al mundo es una forma de oponerse al Creador. Hay que elegir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«No quiero cambiar mi forma de pensar.» Lee el pergamino (Romanos 12:2).\n¿Cómo se transforma la persona según Pablo?",
+       "respuestaCorrecta": "Con la renovación del entendimiento, sin conformarse al siglo",
+       "distractores": [
+        "Con esfuerzos de voluntad y propósitos de cada Año Nuevo siempre",
+        "Con el aislamiento del mundo y de sus tentaciones",
+        "Con la imitación constante de los líderes de la iglesia local"
+       ],
+       "referencia": "Romanos 12:2",
+       "explicacion": "La entrega comienza en la mente: renovar el pensar para discernir la voluntad de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Dios no me pide tanto.» Ordena la entrega de David (Salmo 40:8):",
+       "secuenciaCorrecta": [
+        "El hacer tu voluntad",
+        "Dios mío, me ha agradado",
+        "Y tu ley",
+        "Está en medio de mis entrañas"
+       ],
+       "referencia": "Salmo 40:8",
+       "explicacion": "La consagración verdadera no es una carga: es un deleite. La ley está en lo más hondo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dejarlo todo es exagerar.» Lee el pergamino (Lucas 5:11).\n¿Qué hicieron los discípulos al llegar a tierra?",
+       "respuestaCorrecta": "Dejándolo todo, le siguieron",
+       "distractores": [
+        "Volvieron a sus casas y pensaron en lo ocurrido",
+        "Pidieron una señal antes de dejar sus barcas",
+        "Siguieron con su trabajo y vieron al Maestro de noche"
+       ],
+       "referencia": "Lucas 5:11",
+       "explicacion": "Pedro, Santiago y Juan dejaron barcas y redes porque habían visto algo más grande."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..rrrr......rrrr..",
+      ".rRWRRrr..rrRRWRr.",
+      "rRRRRRRRRRRRRRRRRr",
+      "rRRRRRRRRRRRRRRRRr",
+      "rRRRRRRRRRRRRRRRRr",
+      ".rRRRRRRRRRRRRRRr.",
+      "..rRRRRRRRRRRRRr..",
+      "...rRRRRRRRRRRr...",
+      "....rRRRRRRRRr....",
+      ".....rRRRRRRr.....",
+      "......rRRRRr......",
+      ".......rRRr.......",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "altar",
+   "piezaTexto": "Entregarse a Dios por completo: el altar donde ardemos sin consumirnos.",
+   "piezaReferencia": "Romanos 12:1"
+  },
+  {
+   "numero": 6,
+   "nombre": "La fe y la aceptación",
+   "nombreCorto": "FE Y ACEPTACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puente de la Fe",
+   "fuente": "Capítulo 6 de El camino a Cristo («La fe y la aceptación»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Creer es confiar",
+     "jefe": "LA DUDA DE LOS SENTIMIENTOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube de niebla que sube del suelo y oculta el camino.",
+      "mentira": "«Si no lo siento, no estoy perdonado.»",
+      "comoVencerlo": "La fe se apoya en la Palabra de Dios, no en lo que sentimos (Ro 10:17)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hebreos 11:1).\n¿Cómo describe la carta a los Hebreos la fe?",
+       "respuestaCorrecta": "Sustancia de lo que se espera y prueba de lo que no se ve",
+       "distractores": [
+        "Seguridad de que todo saldrá bien según lo que sentimos",
+        "Esfuerzo constante por merecer las promesas que Dios hizo",
+        "Certeza de que Dios nos ve, sin esperar su respuesta"
+       ],
+       "referencia": "Hebreos 11:1",
+       "explicacion": "La fe se aferra a lo que Dios prometió aunque no se vea todavía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 10:17):\n«Luego la fe es por el ____; y el oir por la palabra de Dios»",
+       "respuestaCorrecta": "oir",
+       "distractores": [
+        "pensar",
+        "sentir",
+        "mirar"
+       ],
+       "referencia": "Romanos 10:17",
+       "explicacion": "La fe no nace de emociones, sino de escuchar la Palabra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 1:12).\n¿Qué potestad da Dios a los que reciben a Cristo?",
+       "respuestaCorrecta": "Ser hechos hijos de Dios",
+       "distractores": [
+        "Entrar en el templo sin sacrificar nada",
+        "Ser dueños de los dones del Espíritu al instante",
+        "Ser libres de toda prueba en esta tierra"
+       ],
+       "referencia": "Juan 1:12",
+       "explicacion": "Recibir a Cristo y creer en su nombre es entrar en la familia de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Jesús en Juan 3:14-15:",
+       "secuenciaCorrecta": [
+        "Como Moisés levantó la serpiente en el desierto",
+        "Así es necesario que el Hijo del hombre sea levantado",
+        "Para que todo aquel que en él creyere no se pierda",
+        "Sino que tenga vida eterna"
+       ],
+       "referencia": "Juan 3:14-15",
+       "explicacion": "Como los mordidos miraban la serpiente y vivían, quien mira a Cristo con fe vive."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 6:37).\n¿Qué hace Jesús con el que viene a él?",
+       "respuestaCorrecta": "No lo echa fuera",
+       "distractores": [
+        "Lo examina antes de recibirlo con calma",
+        "Lo recibe después de un tiempo de prueba",
+        "Lo acepta si lo trae uno de sus discípulos"
+       ],
+       "referencia": "Juan 6:37",
+       "explicacion": "No hay requisitos de entrada: quien viene a Cristo es recibido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Aceptar el perdón",
+     "jefe": "EL PESO DE LA CULPA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una piedra enorme atada a la espalda de una figura.",
+      "mentira": "«Mis pecados son demasiado grandes para ser perdonados.»",
+      "comoVencerlo": "Dios perdona y quita el pecado lejos de nosotros (Sal 103:12)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 5:1).\n¿Qué tenemos al ser justificados por la fe?",
+       "respuestaCorrecta": "Paz para con Dios por medio de Jesucristo",
+       "distractores": [
+        "Una lista de obras que nos recomiendan ante Dios",
+        "Un tiempo para reparar el daño que hicimos",
+        "Un lugar entre quienes ya cumplieron su deber"
+       ],
+       "referencia": "Romanos 5:1",
+       "explicacion": "La justificación por fe trae paz: ya no hay guerra entre Dios y nosotros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 9:2):\n«Confía, hijo; tus pecados te son ____»",
+       "respuestaCorrecta": "perdonados",
+       "distractores": [
+        "levantados",
+        "cubiertos",
+        "olvidados"
+       ],
+       "referencia": "Mateo 9:2",
+       "explicacion": "Jesús vio la fe de aquellos hombres y declaró el perdón antes de sanar el cuerpo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 9:24).\n¿Qué pide a Jesús el padre del muchacho?",
+       "respuestaCorrecta": "Que le ayude en su incredulidad",
+       "distractores": [
+        "Que le dé una señal antes de creer",
+        "Que sane a su hijo sin pedirle más fe",
+        "Que le explique por qué sufre su hijo"
+       ],
+       "referencia": "Marcos 9:24",
+       "explicacion": "Su oración es sincera: «Creo; ayuda mi incredulidad». Dios recibe una fe pequeña y la fortalece."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió en la cárcel de Filipos (Hechos 16:30-31):",
+       "secuenciaCorrecta": [
+        "El carcelero pregunta qué debe hacer para ser salvo",
+        "Pablo y Silas responden",
+        "«Cree en el Señor Jesucristo»",
+        "«Y serás salvo tú, y tu casa»"
+       ],
+       "referencia": "Hechos 16:30-31",
+       "explicacion": "La respuesta es simple: creer. Y el evangelio llega a toda la casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 103:12).\n¿Cuánto aleja Dios de nosotros nuestras rebeliones?",
+       "respuestaCorrecta": "Cuanto el oriente está lejos del occidente",
+       "distractores": [
+        "Tanto como el cielo está sobre la tierra firme",
+        "Tanto como un hombre puede imaginar",
+        "Tanto como dura la vida del pecador"
+       ],
+       "referencia": "Salmo 103:12",
+       "explicacion": "Oriente y occidente nunca se encuentran: así Dios aleja nuestro pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "......SSSSSS......",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSSsSSSSSSsSSS..",
+      ".SSSSSsSSSSsSSSSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "SSSsSSSSSSSSSSsSSS",
+      "SSSSSSSsSSsSSSSSSS",
+      "ssssssssSSssssssss",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La fe que obra",
+     "jefe": "EL FRÍO RAZONAMIENTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un ojo de cristal que mira todo sin parpadear.",
+      "mentira": "«Necesito entenderlo todo antes de creer.»",
+      "comoVencerlo": "Abraham creyó a Dios y se le contó por justicia; la fe confía antes de ver (Ro 4:3)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 4:3).\n¿Qué le fue atribuido a Abraham al creer a Dios?",
+       "respuestaCorrecta": "Justicia",
+       "distractores": [
+        "Una larga descendencia",
+        "Una tierra para siempre",
+        "Un nombre grande entre los pueblos"
+       ],
+       "referencia": "Romanos 4:3",
+       "explicacion": "Abraham no fue justo por sus obras sino por creer lo que Dios prometió."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Habacuc 2:4):\n«mas el justo en su ____ vivirá»",
+       "respuestaCorrecta": "fe",
+       "distractores": [
+        "oración",
+        "obediencia",
+        "sabiduría"
+       ],
+       "referencia": "Habacuc 2:4",
+       "explicacion": "La vida del justo se sostiene por confiar en Dios, no por sí mismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 10:9-10).\n¿Qué se cree con el corazón y qué se hace con la boca?",
+       "respuestaCorrecta": "Se cree para justicia y se confiesa para salvación",
+       "distractores": [
+        "Se cree para tener paz y se confiesa para recibir honra",
+        "Se cree para entender y se confiesa para ser maestro",
+        "Se cree para ser bautizado y se confiesa para ser aceptado"
+       ],
+       "referencia": "Romanos 10:9-10",
+       "explicacion": "La fe se vive por dentro y se declara por fuera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Moisés sobre la serpiente de metal (Números 21:8-9):",
+       "secuenciaCorrecta": [
+        "Jehová manda a Moisés hacer una serpiente ardiente",
+        "La pone sobre una bandera",
+        "El que era mordido y la miraba",
+        "Vivía"
+       ],
+       "referencia": "Números 21:8-9",
+       "explicacion": "Bastaba mirar con fe. Los mordidos no tenían que hacer nada más que confiar y mirar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 8:13).\n¿Qué le dice Jesús al centurión?",
+       "respuestaCorrecta": "Ve, y como creíste te sea hecho",
+       "distractores": [
+        "Ve, y cuando pase el tiempo se verá si fue cierto",
+        "Ve, y trae a tu criado para que yo lo vea",
+        "Ve, y espera la respuesta del cielo con paciencia"
+       ],
+       "referencia": "Mateo 8:13",
+       "explicacion": "El centurión confió en la palabra de Jesús sin necesidad de ver. Jesús honró esa fe."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Seguro en Cristo",
+     "jefe": "EL LEGALISTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un contador con una vara de medir y un libro de cuentas gigante.",
+      "mentira": "«Primero debo ganar mi justificación; luego me aceptará.»",
+      "comoVencerlo": "La paz viene por la fe en Cristo; en él no hay condenación (Ro 8:1)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Primero debo sentirme digno.» Lee el pergamino (Romanos 8:1).\n¿Qué dice Pablo de los que están en Cristo?",
+       "respuestaCorrecta": "Que ninguna condenación hay para ellos",
+       "distractores": [
+        "Que aún deben cuidar de no volver a caer",
+        "Que se quitará su condenación si perseveran",
+        "Que su condenación se redujo, pero no se acabó"
+       ],
+       "referencia": "Romanos 8:1",
+       "explicacion": "En Cristo no hay condenación: ni a medias ni por tiempo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Mi pecado es demasiado grande.» Completa el versículo (Isaías 1:18):\n«si vuestros pecados fueren como la grana, como la ____ serán emblanquecidos»",
+       "respuestaCorrecta": "nieve",
+       "distractores": [
+        "espuma",
+        "nube",
+        "sal"
+       ],
+       "referencia": "Isaías 1:18",
+       "explicacion": "La grana era un tinte imposible de lavar. Dios promete lo imposible: blanquear lo que parecía manchado para siempre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Dios aún me recuerda mis pecados.» Lee el pergamino (Miqueas 7:19).\n¿Dónde echa Dios nuestros pecados?",
+       "respuestaCorrecta": "En los profundos de la mar",
+       "distractores": [
+        "En un lugar apartado donde algún día volverá",
+        "En las manos de quienes los cometieron",
+        "En el fuego que consumirá a los malvados"
+       ],
+       "referencia": "Miqueas 7:19",
+       "explicacion": "Dios no solo perdona: sepulta el pecado donde no se pueda sacar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Puedo ganarme la paz con Dios.» Ordena Romanos 5:2:",
+       "secuenciaCorrecta": [
+        "Por Cristo tenemos entrada",
+        "Por la fe a esta gracia",
+        "En la cual estamos firmes",
+        "Y nos gloriamos en la esperanza de la gloria de Dios"
+       ],
+       "referencia": "Romanos 5:2",
+       "explicacion": "El acceso a Dios es un regalo que se recibe por fe, no un premio que se gana."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Nadie puede estar seguro de su salvación.» Lee el pergamino (1 Juan 5:13).\n¿Para qué escribe Juan estas cosas?",
+       "respuestaCorrecta": "Para que sepan que tienen vida eterna",
+       "distractores": [
+        "Para que sigan escudriñando hasta alcanzarla",
+        "Para que no se confíen ni se relajen del todo",
+        "Para que esperen la respuesta de Dios en silencio"
+       ],
+       "referencia": "1 Juan 5:13",
+       "explicacion": "Dios quiere que tengamos certeza: «para que sepáis». La seguridad se basa en la Palabra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "puente",
+   "piezaTexto": "Se cruza por la fe: la gracia sostiene el puente.",
+   "piezaReferencia": "Romanos 5:2"
+  },
+  {
+   "numero": 7,
+   "nombre": "La prueba del discipulado",
+   "nombreCorto": "DISCIPULADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Viña de los Frutos",
+   "fuente": "Capítulo 7 de El camino a Cristo («La prueba del discipulado»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Nueva criatura",
+     "jefe": "EL ÁRBOL SIN FRUTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un árbol seco con un cartel de «Señor, Señor» colgado de una rama.",
+      "mentira": "«Con llamarlo Señor y asistir ya soy su discípulo.»",
+      "comoVencerlo": "El discípulo verdadero es una nueva criatura y se conoce por sus frutos (2 Co 5:17; Mt 7:20)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 5:17).\n¿Qué es el que está en Cristo?",
+       "respuestaCorrecta": "Una nueva criatura: las cosas viejas pasaron",
+       "distractores": [
+        "Un hombre mejorado que sigue sus mismos caminos",
+        "Un alumno que ha comenzado a aprender la ley",
+        "Un siervo que espera su recompensa lejana"
+       ],
+       "referencia": "2 Corintios 5:17",
+       "explicacion": "Estar en Cristo no es un retoque: es un nuevo comienzo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 8:10):\n«Daré mis leyes en el alma de ellos, y sobre el ____ de ellos las escribiré»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "umbral",
+        "templo",
+        "entendimiento"
+       ],
+       "referencia": "Hebreos 8:10",
+       "explicacion": "En el nuevo pacto, Dios escribe su ley en el corazón: de adentro hacia afuera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 7:20).\n¿Cómo se reconoce a las personas, según Jesús?",
+       "respuestaCorrecta": "Por sus frutos",
+       "distractores": [
+        "Por sus palabras en público",
+        "Por la ropa que visten en el templo",
+        "Por la cantidad de años en la iglesia"
+       ],
+       "referencia": "Mateo 7:20",
+       "explicacion": "Jesús mira los frutos, no las apariencias."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Pablo del bautismo (Romanos 6:4):",
+       "secuenciaCorrecta": [
+        "Somos sepultados juntamente con él a muerte",
+        "Por el bautismo",
+        "Como Cristo resucitó por la gloria del Padre",
+        "Así también andemos en novedad de vida"
+       ],
+       "referencia": "Romanos 6:4",
+       "explicacion": "El bautismo expresa morir a la vida vieja y resucitar a una nueva con Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Gálatas 5:22-23).\nContra el fruto del Espíritu, ¿qué no hay?",
+       "respuestaCorrecta": "Ley",
+       "distractores": [
+        "Condenación del mundo",
+        "Tentación del enemigo",
+        "Oposición de los hombres"
+       ],
+       "referencia": "Gálatas 5:22-23",
+       "explicacion": "Amor, gozo, paz... no son enemigos de la ley: son su cumplimiento vivo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "....bBBBBBBBBb....",
+      "..bBb...bb...bBb..",
+      ".bB............Bb.",
+      "bB..............Bb",
+      "B................B",
+      "B................B",
+      "bB..............Bb",
+      ".bB............Bb.",
+      "..bBb...bb...bBb..",
+      "....bBBBBBBBBb....",
+      "........RR........",
+      "........RR........"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Permanecer en Cristo",
+     "jefe": "EL PÁMPANO SECO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una rama arrancada que intenta dar uvas por sí sola.",
+      "mentira": "«Puedo dar fruto por mí mismo, sin Cristo.»",
+      "comoVencerlo": "Sin Cristo nada podemos hacer; el fruto viene de permanecer unidos a él (Jn 15:4-5)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 15:4-5).\n¿Qué no puede hacer el pámpano sin la vid?",
+       "respuestaCorrecta": "Llevar fruto de sí mismo",
+       "distractores": [
+        "Crecer más rápido que los otros",
+        "Resistir la poda del viñador",
+        "Cambiar de lugar dentro de la viña"
+       ],
+       "referencia": "Juan 15:4-5",
+       "explicacion": "Un pámpano separado de la vid se seca. Todo fruto viene de estar unidos a Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 15:8):\n«En esto es glorificado mi Padre, en que llevéis mucho ____, y seáis así mis discípulos»",
+       "respuestaCorrecta": "fruto",
+       "distractores": [
+        "tiempo",
+        "trabajo",
+        "bien"
+       ],
+       "referencia": "Juan 15:8",
+       "explicacion": "El fruto glorifica al Padre y señala quién es discípulo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Filipenses 2:13).\n¿Quién obra en nosotros el querer y el hacer?",
+       "respuestaCorrecta": "Dios, por su buena voluntad",
+       "distractores": [
+        "Nuestra propia fuerza de voluntad",
+        "La disciplina de la iglesia local",
+        "El consejo de los hermanos mayores"
+       ],
+       "referencia": "Filipenses 2:13",
+       "explicacion": "Hasta el deseo de obedecer lo pone Dios. Nos toca dejarlo obrar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Pablo en Efesios 2:10:",
+       "secuenciaCorrecta": [
+        "Somos hechura suya",
+        "Criados en Cristo Jesús",
+        "Para buenas obras",
+        "Las cuales Dios preparó para que anduviésemos en ellas"
+       ],
+       "referencia": "Efesios 2:10",
+       "explicacion": "Las buenas obras no nos salvan: son el fruto de haber sido salvados y renovados."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Juan 14:21).\n¿Quién dice: «El que tiene mis mandamientos y los guarda, ese es el que me ama»?",
+       "respuestaCorrecta": "Jesús",
+       "distractores": [
+        "Juan, el discípulo amado",
+        "Pablo, el apóstol",
+        "Moisés, el legislador"
+       ],
+       "referencia": "Juan 14:21",
+       "explicacion": "Para Jesús, el amor y la obediencia van juntos: amamos obedeciendo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Fe que obra",
+     "jefe": "LA FE DE PALABRAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una lengua larga que sostiene una espada sin filo.",
+      "mentira": "«Tengo fe; mis obras no importan.»",
+      "comoVencerlo": "La fe verdadera obra por amor (Gl 5:6; Stg 2:17)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 2:17).\n¿Cómo es la fe que no tiene obras?",
+       "respuestaCorrecta": "Muerta en sí misma",
+       "distractores": [
+        "Débil pero todavía suficiente",
+        "Joven pero con tiempo de crecer",
+        "Secreta pero conocida por Dios"
+       ],
+       "referencia": "Santiago 2:17",
+       "explicacion": "La fe viva se nota; la que no hace nada no es fe, es palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 14:15):\n«Si me amáis, guardad mis ____»",
+       "respuestaCorrecta": "mandamientos",
+       "distractores": [
+        "instrucciones",
+        "enseñanzas",
+        "consejos"
+       ],
+       "referencia": "Juan 14:15",
+       "explicacion": "La obediencia no es para ganar el amor de Cristo: es la respuesta al amor que ya recibimos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 5:3).\n¿Cómo son sus mandamientos, según Juan?",
+       "respuestaCorrecta": "No son penosos",
+       "distractores": [
+        "Son difíciles de cumplir para todos",
+        "Son solo para los más preparados",
+        "Son tan numerosos como las leyes de Moisés"
+       ],
+       "referencia": "1 Juan 5:3",
+       "explicacion": "Para quien ama, obedecer no es una carga: es la expresión natural de ese amor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Jesús en Mateo 7:16-17:",
+       "secuenciaCorrecta": [
+        "Por sus frutos los conoceréis",
+        "¿Se cogen uvas de los espinos?",
+        "Todo buen árbol lleva buenos frutos",
+        "El árbol malo lleva malos frutos"
+       ],
+       "referencia": "Mateo 7:16-17",
+       "explicacion": "El árbol se prueba por lo que produce. El corazón nuevo da frutos nuevos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Gálatas 5:6).\n¿Qué vale en Cristo Jesús?",
+       "respuestaCorrecta": "La fe que obra por el amor",
+       "distractores": [
+        "La circuncisión si se mantiene constante",
+        "La ley bien guardada ante los hombres",
+        "La tradición de los padres sin cambios"
+       ],
+       "referencia": "Gálatas 5:6",
+       "explicacion": "Ni los ritos ni el estatus: solo la fe que se muestra en amor."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      ".GGGGGGGGGGGGGGGG.",
+      ".s......GG......s.",
+      ".s......GG......s.",
+      "SSSSS...GG...SSSSS",
+      ".SSS....GG....SSS.",
+      "........GG........",
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GGGGGGGG.....",
+      "...GGGGGGGGGGGG...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Gracia y obediencia",
+     "jefe": "LA MÁSCARA DEL SEÑOR, SEÑOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rostro devoto sobre un corazón vacío.",
+      "mentira": "«Estoy bajo la gracia: puedo vivir como quiera.»",
+      "comoVencerlo": "La gracia no anula la obediencia; nos da el poder para vivirla (Ro 6:14; Mt 7:21)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Basta con llamarlo Señor.» Lee el pergamino (Mateo 7:21).\n¿Quién entrará en el reino de los cielos?",
+       "respuestaCorrecta": "El que hace la voluntad del Padre",
+       "distractores": [
+        "El que lo invoca con más fervor",
+        "El que profetiza en el nombre de Jesús",
+        "El que dice «Señor, Señor» con constancia"
+       ],
+       "referencia": "Mateo 7:21",
+       "explicacion": "Las palabras no bastan; Jesús busca obediencia sincera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Bajo la gracia puedo pecar.» Completa (Romanos 6:14):\n«…pues no estáis bajo la ____, sino bajo la gracia»",
+       "respuestaCorrecta": "ley",
+       "distractores": [
+        "culpa",
+        "ira",
+        "muerte"
+       ],
+       "referencia": "Romanos 6:14",
+       "explicacion": "Estar bajo la gracia significa que el pecado ya no manda en nosotros, no que podamos hacer lo que queramos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Soy libre de la ley, vivo como quiera.» Lee el pergamino (Romanos 7:6).\n¿Para qué estamos libres de la ley?",
+       "respuestaCorrecta": "Para servir en novedad de espíritu y no de letra",
+       "distractores": [
+        "Para vivir sin normas y por nuestro propio criterio",
+        "Para olvidar lo que Dios dio en el monte Sinaí",
+        "Para tener más tiempo libre y menos deberes"
+       ],
+       "referencia": "Romanos 7:6",
+       "explicacion": "Libres del yugo del cumplimiento externo, para obedecer desde un corazón renovado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Obedezco para ganarme su amor.» Ordena Juan 15:10:",
+       "secuenciaCorrecta": [
+        "Si guardareis mis mandamientos",
+        "Estaréis en mi amor",
+        "Como yo he guardado los mandamientos de mi Padre",
+        "Y estoy en su amor"
+       ],
+       "referencia": "Juan 15:10",
+       "explicacion": "Jesús obedeció al Padre desde el amor; así permanecemos en su amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«El amor es un sentimiento y ya.» Lee el pergamino (1 Juan 3:18).\n¿Cómo debemos amar?",
+       "respuestaCorrecta": "De obra y en verdad, no solo de palabra",
+       "distractores": [
+        "Con sentimientos profundos y palabras bellas",
+        "Con ceremonias frecuentes y cantos de gratitud",
+        "Con atención solo a los de nuestra congregación"
+       ],
+       "referencia": "1 Juan 3:18",
+       "explicacion": "El amor se hace visible en lo que hacemos por los demás."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "arbol",
+   "piezaTexto": "El que permanece en la vid lleva mucho fruto.",
+   "piezaReferencia": "Juan 15:5"
+  },
+  {
+   "numero": 8,
+   "nombre": "Crecer en Cristo",
+   "nombreCorto": "CRECER EN CRISTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Jardín del Crecimiento",
+   "fuente": "Capítulo 8 de El camino a Cristo («Crecer en Cristo»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Un crecimiento natural",
+     "jefe": "LA SEMILLA ESTANCADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una semilla seca en un suelo duro, con una piedra encima.",
+      "mentira": "«Ya crecí lo suficiente; con lo que sé me basta.»",
+      "comoVencerlo": "La vida espiritual crece de a poco, por la gracia y el conocimiento de Cristo (2 P 3:18)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 4:28).\n¿Cómo fructifica la tierra?",
+       "respuestaCorrecta": "Primero hierba, luego espiga, después grano lleno",
+       "distractores": [
+        "Primero grano, luego espiga y por último la hierba verde",
+        "De golpe, en una sola noche y sin ayuda",
+        "Solo cuando el labrador la riega cada día"
+       ],
+       "referencia": "Marcos 4:28",
+       "explicacion": "El crecimiento tiene etapas. No se puede saltar la hierba para llegar al grano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 3:18):\n«Mas creced en la ____ y conocimiento de nuestro Señor y Salvador Jesucristo»",
+       "respuestaCorrecta": "gracia",
+       "distractores": [
+        "sabiduría",
+        "paciencia",
+        "humildad"
+       ],
+       "referencia": "2 Pedro 3:18",
+       "explicacion": "Crecer es avanzar en recibir su gracia y en conocerlo mejor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Corintios 3:6-7).\n¿Quién da el crecimiento?",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "El que planta con más esmero y paciencia",
+        "Apolos, que regó con constancia a los creyentes",
+        "Pablo, que plantó la iglesia en aquel lugar"
+       ],
+       "referencia": "1 Corintios 3:6-7",
+       "explicacion": "Plantamos y regamos, pero el crecimiento viene de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Proverbios 4:18:",
+       "secuenciaCorrecta": [
+        "La senda de los justos",
+        "Es como la luz de la aurora",
+        "Que va en aumento",
+        "Hasta que el día es perfecto"
+       ],
+       "referencia": "Proverbios 4:18",
+       "explicacion": "La luz va creciendo de la aurora al día pleno: así el camino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 2:52).\n¿En qué crecía Jesús?",
+       "respuestaCorrecta": "En sabiduría, edad y gracia ante Dios y los hombres",
+       "distractores": [
+        "Solo en sabiduría y en conocimiento de la ley de Moisés",
+        "En fuerza física y en destreza como carpintero de Nazaret",
+        "En fama entre los doctores y en honra del templo antiguo"
+       ],
+       "referencia": "Lucas 2:52",
+       "explicacion": "Jesús mismo creció: en lo mental, lo físico, lo espiritual y lo social."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "......SSSSSS......",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSSsSSSSSSsSSS..",
+      ".SSSSSsSSSSsSSSSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "SSSsSSSSSSSSSSsSSS",
+      "SSSSSSSsSSsSSSSSSS",
+      "ssssssssSSssssssss",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Caer y levantarse",
+     "jefe": "LA CAÍDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura de rodillas entre rayos, con la mano extendida.",
+      "mentira": "«Si caigo otra vez, ya no hay remedio para mí.»",
+      "comoVencerlo": "El justo cae y se levanta; la humildad abre la mano de Dios (Pr 24:16; Stg 4:10)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Proverbios 24:16).\n¿Qué hace el justo que cae siete veces?",
+       "respuestaCorrecta": "Se vuelve a levantar",
+       "distractores": [
+        "Se queda donde cayó, esperando ayuda externa",
+        "Espera a que otros lo levanten sin esfuerzo",
+        "Se retira del camino por vergüenza y miedo"
+       ],
+       "referencia": "Proverbios 24:16",
+       "explicacion": "Lo que distingue al justo no es que no caiga, sino que se levanta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:30):\n«A él conviene ____, mas á mí menguar»",
+       "respuestaCorrecta": "crecer",
+       "distractores": [
+        "reinar",
+        "hablar",
+        "venir"
+       ],
+       "referencia": "Juan 3:30",
+       "explicacion": "Juan el Bautista lo resumió: más de Cristo, menos de mí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 4:10).\n¿Qué promete Dios al que se humilla delante de él?",
+       "respuestaCorrecta": "Que él lo ensalzará",
+       "distractores": [
+        "Que lo hará perfecto de inmediato y sin esfuerzo",
+        "Que lo librará de toda tentación futura para siempre",
+        "Que lo hará maestro de los demás en su iglesia"
+       ],
+       "referencia": "Santiago 4:10",
+       "explicacion": "La humildad no nos rebaja: abre la puerta a que Dios nos levante."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la promesa de Isaías 40:31:",
+       "secuenciaCorrecta": [
+        "Los que esperan a Jehová",
+        "Tendrán nuevas fuerzas",
+        "Levantarán las alas como águilas",
+        "Correrán y no se cansarán"
+       ],
+       "referencia": "Isaías 40:31",
+       "explicacion": "Quien espera en Dios recibe fuerzas renovadas, aun después de caer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 18:4).\n¿Quién es el mayor en el reino de los cielos?",
+       "respuestaCorrecta": "El que se humilla como un niño",
+       "distractores": [
+        "El que más conocimiento de la Biblia tiene",
+        "El que más tiempo lleva sirviendo en la iglesia",
+        "El que más dones espirituales ha recibido"
+       ],
+       "referencia": "Mateo 18:4",
+       "explicacion": "La grandeza del reino se mide por la humildad, no por el rango."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......YYYYYY......",
+      ".....YYY..YYY.....",
+      "....YYY....YYY....",
+      "...YYYYYYYYYYYY...",
+      "....YYYYYYYYYY....",
+      ".....YYY..YYY.....",
+      "....YYY....YYY....",
+      "...YYY......YYY...",
+      "...YY........YY...",
+      "..Y............Y..",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Alimento y poder",
+     "jefe": "LA CARNE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura de barro que levanta una espada de papel.",
+      "mentira": "«Con esfuerzo propio venceré mis debilidades.»",
+      "comoVencerlo": "El poder viene del Espíritu de Dios, no del esfuerzo humano (Zac 4:6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Zacarías 4:6).\n¿Con qué se logra la obra de Dios?",
+       "respuestaCorrecta": "No con ejército ni fuerza, sino con su Espíritu",
+       "distractores": [
+        "Con ejércitos preparados y fuerza bien organizada",
+        "Con el esfuerzo de los hombres justos y fieles",
+        "Con el dinero ofrecido por el pueblo de Dios"
+       ],
+       "referencia": "Zacarías 4:6",
+       "explicacion": "Dios actúa con su Espíritu. Nuestro esfuerzo sin él es inútil."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 2:2):\n«Desead, como niños recién nacidos, la ____ espiritual»",
+       "respuestaCorrecta": "leche",
+       "distractores": [
+        "fuerza",
+        "gracia",
+        "luz"
+       ],
+       "referencia": "1 Pedro 2:2",
+       "explicacion": "La Palabra alimenta la vida nueva: hay que desearla con hambre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Corintios 3:18).\n¿Qué nos transforma de gloria en gloria?",
+       "respuestaCorrecta": "Mirar la gloria del Señor como en un espejo",
+       "distractores": [
+        "Cumplir con perfección todos los deberes del cristiano",
+        "Aprender de memoria lo que dicen las Escrituras",
+        "Rodearse de personas más maduras en la fe"
+       ],
+       "referencia": "2 Corintios 3:18",
+       "explicacion": "Somos transformados mirando a Cristo: nos parecemos a lo que contemplamos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Hebreos 12:1-2:",
+       "secuenciaCorrecta": [
+        "Una gran nube de testigos nos rodea",
+        "Dejemos todo peso y el pecado que nos asedia",
+        "Corramos con paciencia la carrera",
+        "Puestos los ojos en Jesús"
+       ],
+       "referencia": "Hebreos 12:1-2",
+       "explicacion": "La carrera se corre con los ojos en Jesús, no en nuestro esfuerzo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (2 Pedro 1:5-7).\n¿Qué pide Pedro añadir primero a nuestra fe?",
+       "respuestaCorrecta": "Virtud",
+       "distractores": [
+        "Ciencia, antes que cualquier otra cosa más",
+        "Paciencia, antes de ser probados en la fe",
+        "Amor fraternal, antes que todo lo demás"
+       ],
+       "referencia": "2 Pedro 1:5-7",
+       "explicacion": "Una cadena de virtudes crece a partir de la fe, paso a paso."
+      }
+     ],
+     "dibujo": [
+      "........SS........",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".......sSSs.......",
+      ".GGGGGGGGGGGGGGGG.",
+      ".......bBBb.......",
+      ".......bBBb.......",
+      "......GGGGGG......",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Firmes hasta el final",
+     "jefe": "EL ENEMIGO DEL ALMA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra que rodea un campamento por la espalda.",
+      "mentira": "«Ya estoy firme; nada me hará caer.»",
+      "comoVencerlo": "Quien cree estar firme, mire no caiga; la armadura de Dios y el poder de Cristo nos sostienen (1 Co 10:12)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Ya estoy firme; no puedo caer.» Lee el pergamino (1 Corintios 10:12).\n¿Qué advierte Pablo?",
+       "respuestaCorrecta": "El que piensa estar firme, mire no caiga",
+       "distractores": [
+        "Que quien está firme no necesita más cuidado",
+        "Que los que caen no podrán levantarse más",
+        "Que la firmeza depende solo de la fuerza propia"
+       ],
+       "referencia": "1 Corintios 10:12",
+       "explicacion": "La seguridad propia es el primer paso de la caída. La firmeza viene de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Puedo vencer solo.» Completa el versículo (Gálatas 5:16):\n«Andad en el ____, y no satisfagáis la concupiscencia de la carne»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "camino",
+        "temor",
+        "silencio"
+       ],
+       "referencia": "Gálatas 5:16",
+       "explicacion": "El secreto no es luchar contra la carne con la carne, sino andar en el Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Ya aprendí todo.» Lee el pergamino (Filipenses 3:13-14).\n¿Qué hace Pablo, aunque no se considera ya perfecto?",
+       "respuestaCorrecta": "Olvida lo que queda atrás y prosigue al blanco",
+       "distractores": [
+        "Descansa en lo alcanzado y comparte lo aprendido",
+        "Mira atrás para medir cuánto ha avanzado en la vida",
+        "Espera que Dios lo lleve sin esfuerzo propio"
+       ],
+       "referencia": "Filipenses 3:13-14",
+       "explicacion": "Pablo siguió corriendo hasta el final: siempre hay más de Cristo para conocer."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«El enemigo no me alcanzará.» Ordena Efesios 6:11:",
+       "secuenciaCorrecta": [
+        "Vestíos",
+        "De toda la armadura de Dios",
+        "Para que podáis estar firmes",
+        "Contra las asechanzas del diablo"
+       ],
+       "referencia": "Efesios 6:11",
+       "explicacion": "La armadura es la de Dios, no la nuestra; y las asechanzas del diablo son reales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Venceré con mis propias fuerzas.» Lee el pergamino (Romanos 8:37).\n¿Por medio de quién hacemos más que vencer?",
+       "respuestaCorrecta": "De aquel que nos amó",
+       "distractores": [
+        "De nuestra firmeza constante cada día",
+        "De los consejos de otros creyentes maduros",
+        "De la ley que nos guía en todo momento"
+       ],
+       "referencia": "Romanos 8:37",
+       "explicacion": "La victoria es nuestra, pero por medio de Cristo, no por nuestra capacidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "arbol2",
+   "piezaTexto": "Dios da el crecimiento: sembramos, regamos y esperamos.",
+   "piezaReferencia": "1 Corintios 3:6-7"
+  },
+  {
+   "numero": 9,
+   "nombre": "La obra y la vida",
+   "nombreCorto": "OBRA Y VIDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Taller de los Siervos",
+   "fuente": "Capítulo 9 de El camino a Cristo («La obra y la vida»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Testigos de Cristo",
+     "jefe": "EL TESTIGO SILENCIOSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una lámpara apagada bajo un cajón.",
+      "mentira": "«Mi fe es privada; no tengo que compartirla con nadie.»",
+      "comoVencerlo": "Jesús nos envía como testigos con el poder del Espíritu (Hch 1:8; Mr 16:15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Hechos 1:8).\n¿Qué recibirán los discípulos y de qué serán testigos?",
+       "respuestaCorrecta": "El poder del Espíritu; testigos hasta el fin del mundo",
+       "distractores": [
+        "Una nueva ley; maestros en todo el templo",
+        "Una señal del cielo; jueces de las naciones",
+        "Una espada de fuego; defensores de Jerusalén y del templo"
+       ],
+       "referencia": "Hechos 1:8",
+       "explicacion": "Primero el poder, después el testimonio. Cristo nos envía acompañados por su Espíritu."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 4:19):\n«Venid en pos de mí, y os haré ____ de hombres»",
+       "respuestaCorrecta": "pescadores",
+       "distractores": [
+        "mensajeros",
+        "guardianes",
+        "pastores"
+       ],
+       "referencia": "Mateo 4:19",
+       "explicacion": "Jesús no solo llama a seguirlo: llama a participar de su misión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 16:15).\n¿A dónde manda Jesús ir a sus discípulos?",
+       "respuestaCorrecta": "Por todo el mundo, a predicar el evangelio a toda criatura",
+       "distractores": [
+        "A las ciudades vecinas de Galilea, a hablar solo con judíos",
+        "Al templo de Jerusalén, para esperar nuevas órdenes",
+        "A las sinagogas de cada pueblo, para dar lecciones"
+       ],
+       "referencia": "Marcos 16:15",
+       "explicacion": "La misión es global: toda criatura, en todo el mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dijo Jesús al hombre liberado (Lucas 8:39):",
+       "secuenciaCorrecta": [
+        "Vuélvete a tu casa",
+        "Cuenta cuán grandes cosas ha hecho Dios contigo",
+        "Él se fue",
+        "Publicando por toda la ciudad lo que Jesús había hecho"
+       ],
+       "referencia": "Lucas 8:39",
+       "explicacion": "El primer testigo puede ser cualquiera: contar lo que Dios hizo contigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 1:41-42).\n¿Qué hizo el que halló primero a su hermano Simón?",
+       "respuestaCorrecta": "Dijo «Hemos hallado al Mesías» y lo llevó a Jesús",
+       "distractores": [
+        "Lo mandó a estudiar con un maestro de la ley",
+        "Le contó una parábola y lo dejó pensar",
+        "Lo invitó a una cena para presentarle a sus amigos"
+       ],
+       "referencia": "Juan 1:41-42",
+       "explicacion": "El mejor testimonio es sencillo: encontrar a Cristo y traer a otros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Servir como Cristo",
+     "jefe": "LA COMODIDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una butaca enorme con un cojín en forma de nube.",
+      "mentira": "«Servir es tarea de unos pocos; yo ya hago bastante.»",
+      "comoVencerlo": "Cristo vino a servir y dar su vida; su ejemplo nos llama a hacer lo mismo (Mt 20:28)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 20:28).\n¿Para qué vino el Hijo del hombre?",
+       "respuestaCorrecta": "No para ser servido, sino para servir y dar su vida",
+       "distractores": [
+        "Para ser reconocido como Rey y recibir homenaje",
+        "Para juzgar a los que no cumplían con la ley",
+        "Para fundar un reino terrenal con poder político y militar"
+       ],
+       "referencia": "Mateo 20:28",
+       "explicacion": "El Rey vino como siervo. El discípulo también sirve."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 10:38):\n«…anduvo haciendo ____, y sanando á todos los oprimidos del diablo»",
+       "respuestaCorrecta": "bienes",
+       "distractores": [
+        "milagros",
+        "discursos",
+        "señales"
+       ],
+       "referencia": "Hechos 10:38",
+       "explicacion": "El ministerio de Jesús fue una vida de hacer bien, no de buscar atención."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 13:14-15).\n¿Qué ejemplo dejó Jesús a sus discípulos?",
+       "respuestaCorrecta": "Lavar los pies los unos a los otros",
+       "distractores": [
+        "Ayunar juntos antes de cada fiesta",
+        "Leer la ley cada mañana en el templo",
+        "Repartir el pan después de cada reunión"
+       ],
+       "referencia": "Juan 13:14-15",
+       "explicacion": "El Maestro tomó el lugar del siervo. Los discípulos deben hacer lo mismo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo el samaritano (Lucas 10:33-34):",
+       "secuenciaCorrecta": [
+        "Viendo al herido, fue movido a misericordia",
+        "Se llegó y vendó sus heridas",
+        "Echó aceite y vino en ellas",
+        "Lo llevó al mesón y cuidó de él"
+       ],
+       "referencia": "Lucas 10:33-34",
+       "explicacion": "La compasión se hizo hechos: atención inmediata y cuidado continuo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 25:40).\n¿Qué dice el Rey de lo que se hizo a uno de sus hermanos pequeñitos?",
+       "respuestaCorrecta": "Que se lo hicieron a él",
+       "distractores": [
+        "Que cumplieron con su deber de ciudadanos",
+        "Que merecen un lugar entre los grandes",
+        "Que deben seguir haciéndolo con más empeño"
+       ],
+       "referencia": "Mateo 25:40",
+       "explicacion": "Servir al necesitado es servir a Cristo mismo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Compasión en acción",
+     "jefe": "EL EGOÍSMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura que se abraza a sus bolsas de oro y gira la cabeza.",
+      "mentira": "«Primero me ocupo de lo mío; los demás ya verán.»",
+      "comoVencerlo": "La religión pura incluye cuidar de los necesitados y llevar las cargas ajenas (Stg 1:27; Gl 6:2)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 25:35-36).\n¿Qué hicieron los justos por el Rey?",
+       "respuestaCorrecta": "Dar de comer, beber, hospedar, vestir y visitar",
+       "distractores": [
+        "Orar por él y ofrecer sacrificios en su honor",
+        "Escribir sobre él y enseñar a otros su historia",
+        "Construir un templo y reunir a los fieles"
+       ],
+       "referencia": "Mateo 25:35-36",
+       "explicacion": "Servicios sencillos, hechos al necesitado, que Cristo toma como hechos a él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 6:2):\n«Sobrellevad los unos las ____ de los otros; y cumplid así la ley de Cristo»",
+       "respuestaCorrecta": "cargas",
+       "distractores": [
+        "penas",
+        "luchas",
+        "obras"
+       ],
+       "referencia": "Gálatas 6:2",
+       "explicacion": "Cumplir la ley de Cristo es compartir el peso de los demás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 1:27).\n¿Cuál es la religión pura y sin mácula, según Santiago?",
+       "respuestaCorrecta": "Visitar huérfanos y viudas y guardarse del mundo",
+       "distractores": [
+        "Cumplir los ritos y asistir al templo a diario",
+        "Estudiar la ley y enseñar a todos sus preceptos",
+        "Ayunar con frecuencia y dar el diezmo con mucha exactitud"
+       ],
+       "referencia": "Santiago 1:27",
+       "explicacion": "Compasión práctica y pureza personal van juntas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Isaías 58:6-7:",
+       "secuenciaCorrecta": [
+        "Desatar las ligaduras de impiedad",
+        "Dejar ir libres a los quebrantados",
+        "Partir tu pan con el hambriento",
+        "Cubrir al desnudo y no esconderte de tu carne"
+       ],
+       "referencia": "Isaías 58:6-7",
+       "explicacion": "El ayuno que Dios escoge es el servicio a los que sufren."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Colosenses 3:23).\n¿Cómo debemos hacer todo lo que hagamos?",
+       "respuestaCorrecta": "De ánimo, como al Señor y no a los hombres",
+       "distractores": [
+        "Con rapidez, para tener tiempo libre después",
+        "Con esmero, para recibir el reconocimiento ajeno",
+        "Con cuidado, para no cometer errores graves"
+       ],
+       "referencia": "Colosenses 3:23",
+       "explicacion": "Todo trabajo se hace «como al Señor»: la vida diaria es servicio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Luz sin miedo",
+     "jefe": "EL MIEDO A HABLAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una máscara con la boca cosida y la mirada hacia el suelo.",
+      "mentira": "«No tengo dones ni palabras; mi luz no importa.»",
+      "comoVencerlo": "Dios obra con nosotros: la luz se ve en las buenas obras y glorifica al Padre (Mt 5:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mi trabajo no sirve de nada.» Lee el pergamino (1 Corintios 15:58).\n¿Qué sabemos de nuestro trabajo en el Señor?",
+       "respuestaCorrecta": "Que no es vano",
+       "distractores": [
+        "Que se perderá si no se reconoce",
+        "Que importa solo para los más maduros",
+        "Que se olvida cuando se termina la obra"
+       ],
+       "referencia": "1 Corintios 15:58",
+       "explicacion": "Nada hecho por el Señor se pierde. Hay que estar firmes y constantes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Que lo hagan otros.» Completa el versículo (Lucas 10:2):\n«La mies á la verdad es mucha, mas los ____ pocos»",
+       "respuestaCorrecta": "obreros",
+       "distractores": [
+        "pastores",
+        "líderes",
+        "segadores"
+       ],
+       "referencia": "Lucas 10:2",
+       "explicacion": "Jesús pide que ofrezcamos nuestras manos y que oremos por más obreros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«No sé explicar mi fe.» Lee el pergamino (1 Pedro 3:15).\n¿Cómo debemos responder a quien pregunte por nuestra esperanza?",
+       "respuestaCorrecta": "Con mansedumbre y reverencia",
+       "distractores": [
+        "Con argumentos duros y rápidos de recordar",
+        "Con silencio, para evitar toda discusión",
+        "Con una larga explicación de nuestra historia"
+       ],
+       "referencia": "1 Pedro 3:15",
+       "explicacion": "Estar preparados no significa discutir, sino responder con humildad y respeto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Me da vergüenza el evangelio.» Ordena Romanos 1:16:",
+       "secuenciaCorrecta": [
+        "No me avergüenzo del evangelio",
+        "Es potencia de Dios para salud",
+        "A todo aquel que cree",
+        "Al judío primeramente y también al griego"
+       ],
+       "referencia": "Romanos 1:16",
+       "explicacion": "El evangelio es poder de Dios, no una idea de la que haya que avergonzarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mi luz es pequeña.» Lee el pergamino (Mateo 5:16).\n¿Para qué debe alumbrar nuestra luz?",
+       "respuestaCorrecta": "Para que vean las buenas obras y glorifiquen al Padre",
+       "distractores": [
+        "Para que nos admiren y nos sigan con atención",
+        "Para demostrar que somos mejores que otros",
+        "Para que se corrijan los que todavía están en las tinieblas"
+       ],
+       "referencia": "Mateo 5:16",
+       "explicacion": "La luz no es para nuestra gloria, sino para que otros vean al Padre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "taller",
+   "piezaTexto": "Servir es dejar que la luz de Cristo alumbre a otros.",
+   "piezaReferencia": "Mateo 5:16"
+  },
+  {
+   "numero": 10,
+   "nombre": "Conocimiento de Dios",
+   "nombreCorto": "CONOCER A DIOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Observatorio de la Palabra",
+   "fuente": "Capítulo 10 de El camino a Cristo («Conocimiento de Dios»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dios se da a conocer",
+     "jefe": "EL DIOS LEJANO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una silueta de manto negro detrás de una cortina de estrellas.",
+      "mentira": "«A Dios nadie lo puede conocer; está demasiado lejos.»",
+      "comoVencerlo": "Dios se revela en lo creado, en su Palabra y en Cristo; la vida eterna es conocerlo (Ro 1:20; Jn 17:3)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 1:20).\n¿Cómo se echan de ver las cosas invisibles de Dios?",
+       "respuestaCorrecta": "Por la creación del mundo, entendidas por las cosas hechas",
+       "distractores": [
+        "Por las visiones que solo reciben los profetas y los videntes",
+        "Por los ritos que se practican en el templo",
+        "Por los milagros que ocurren cada día"
+       ],
+       "referencia": "Romanos 1:20",
+       "explicacion": "La creación es un testimonio abierto de su poder y de su divinidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 40:26):\n«Levantad en alto vuestros ojos, y mirad quién ____ estas cosas»",
+       "respuestaCorrecta": "crió",
+       "distractores": [
+        "formó",
+        "guardó",
+        "pensó"
+       ],
+       "referencia": "Isaías 40:26",
+       "explicacion": "El cielo estrellado invita a pensar en el Creador que llama a cada estrella por su nombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 17:3).\n¿En qué consiste la vida eterna?",
+       "respuestaCorrecta": "En conocer al solo Dios verdadero y a Jesucristo",
+       "distractores": [
+        "En cumplir con todo lo que pide la ley sin fallar",
+        "En esperar el regreso de Cristo con paciencia",
+        "En entender todos los misterios de las Escrituras"
+       ],
+       "referencia": "Juan 17:3",
+       "explicacion": "La vida eterna es una relación: conocer a Dios por medio de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice David en el Salmo 8:3-4:",
+       "secuenciaCorrecta": [
+        "Cuando veo tus cielos, obra de tus dedos",
+        "La luna y las estrellas que tú formaste",
+        "¿Qué es el hombre para que tengas de él memoria?",
+        "¿Y el hijo del hombre, para que lo visites?"
+       ],
+       "referencia": "Salmo 8:3-4",
+       "explicacion": "Ante el cielo, David se siente pequeño; y se maravilla de que Dios lo recuerde."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:28-29).\n¿Qué enseña Jesús al mirar los lirios?",
+       "respuestaCorrecta": "Que ni Salomón se vistió con tanta gloria como ellos",
+       "distractores": [
+        "Que los lirios trabajan y por eso crecen tanto en el campo",
+        "Que hay que pensar mucho en la ropa que usamos",
+        "Que Salomón fue un hombre de gran sabiduría"
+       ],
+       "referencia": "Mateo 6:28-29",
+       "explicacion": "Dios cuida los detalles de su creación; cuánto más a nosotros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Conocer es relacionarse",
+     "jefe": "EL ESTUDIO FRÍO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un libro cerrado con un candado dentro de una vitrina.",
+      "mentira": "«Conocer a Dios es acumular información sobre él.»",
+      "comoVencerlo": "Conocer a Dios es una relación: él se da a conocer a quien lo busca (Jer 9:23-24)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Jeremías 9:23-24).\n¿En qué debe gloriarse el que se gloríe?",
+       "respuestaCorrecta": "En entender y conocer a Jehová",
+       "distractores": [
+        "En la sabiduría que ha alcanzado a lo largo de su vida",
+        "En la valentía que lo hace superar los obstáculos",
+        "En las riquezas que Dios le dio y que usa con cuidado"
+       ],
+       "referencia": "Jeremías 9:23-24",
+       "explicacion": "Lo único digno de alabanza es conocer a Dios, que hace misericordia, juicio y justicia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Oseas 6:3):\n«Y conoceremos, y proseguiremos en conocer á ____»",
+       "respuestaCorrecta": "Jehová",
+       "distractores": [
+        "su pueblo",
+        "su gloria",
+        "su ley"
+       ],
+       "referencia": "Oseas 6:3",
+       "explicacion": "Conocer a Dios es un camino que se recorre: proseguir en conocerlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 14:7).\n¿Qué dice Jesús: si me conocieseis…?",
+       "respuestaCorrecta": "También conoceríais a mi Padre",
+       "distractores": [
+        "Entenderíais todo lo que enseñé a los apóstoles",
+        "Sabríais ya cuándo viene el reino de Dios",
+        "Podríais hacer los milagros que hice yo"
+       ],
+       "referencia": "Juan 14:7",
+       "explicacion": "Conocer a Cristo es conocer al Padre: él es su imagen."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que desea Pablo (Filipenses 3:10):",
+       "secuenciaCorrecta": [
+        "A fin de conocerle",
+        "Y la virtud de su resurrección",
+        "Y la participación de sus padecimientos",
+        "En conformidad a su muerte"
+       ],
+       "referencia": "Filipenses 3:10",
+       "explicacion": "Conocer a Cristo incluye su poder y también su sufrimiento: una comunión total."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 34:8).\n¿Qué invita el salmista a hacer con Jehová?",
+       "respuestaCorrecta": "Gustar y ver que es bueno",
+       "distractores": [
+        "Estudiar sus leyes hasta entenderlas",
+        "Alabarlo con instrumentos y con canto",
+        "Temerlo con reverencia delante de todos"
+       ],
+       "referencia": "Salmo 34:8",
+       "explicacion": "Una invitación a la experiencia: probar y ver, no solo oír."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "...BBBBBBBBBBBB...",
+      "..BPPPPPPPPPPPPB..",
+      ".BPrrrPPPPPPrrrPB.",
+      ".BPPPPPPPPPPPPPPB.",
+      ".BPrrrPPPPPPrrrPB.",
+      ".BPPPPPPPPPPPPPPB.",
+      ".BPrrrPPPPPPrrrPB.",
+      "..BbbbbbBBbbbbbB..",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Misterio y revelación",
+     "jefe": "LOS PENSAMIENTOS ALTOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un cielo con escalones que suben hasta perderse en la niebla.",
+      "mentira": "«Si no entiendo sus caminos, no puedo confiar en él.»",
+      "comoVencerlo": "Sus pensamientos son más altos que los nuestros; lo revelado basta para confiar (Is 55:8-9)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 11:33).\n¿Cómo llama Pablo a los caminos de Dios?",
+       "respuestaCorrecta": "Inescrutables, de una profundidad inmensa",
+       "distractores": [
+        "Sencillos, fáciles de seguir para el que obedece",
+        "Cambiantes, según las necesidades de cada pueblo",
+        "Ocultos, y solo para los más preparados"
+       ],
+       "referencia": "Romanos 11:33",
+       "explicacion": "Aun lo que sabemos de Dios es una gota de lo que él es. Confiamos más allá de entender."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 55:9):\n«Como son más altos los ____ que la tierra, así son mis caminos más altos que vuestros caminos»",
+       "respuestaCorrecta": "cielos",
+       "distractores": [
+        "montes",
+        "mares",
+        "valles"
+       ],
+       "referencia": "Isaías 55:9",
+       "explicacion": "Dios es más grande que nuestro razonamiento; por eso se revela en su Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 33:18-19).\n¿Qué pide Moisés y qué le promete Dios?",
+       "respuestaCorrecta": "Ver su gloria; Dios hará pasar su bien delante de él",
+       "distractores": [
+        "Entrar en su casa; Dios lo recibirá con honores",
+        "Conocer su nombre; Dios se lo ocultará por un tiempo",
+        "Ver su rostro; Dios se lo mostrará de inmediato"
+       ],
+       "referencia": "Éxodo 33:18-19",
+       "explicacion": "Moisés pidió ver la gloria de Dios. Dios mostró su bondad y proclamó su nombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Isaías 55:8:",
+       "secuenciaCorrecta": [
+        "Porque mis pensamientos",
+        "No son vuestros pensamientos",
+        "Ni vuestros caminos mis caminos",
+        "Dijo Jehová"
+       ],
+       "referencia": "Isaías 55:8",
+       "explicacion": "La distancia entre los cielos y la tierra es la distancia entre Dios y nosotros, pero él se acerca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 11:27).\n¿Quién puede revelar al Padre?",
+       "respuestaCorrecta": "El Hijo, a quien él quisiere",
+       "distractores": [
+        "Cualquier persona que estudie lo suficiente",
+        "Los ángeles, enviados desde el cielo",
+        "Los sacerdotes, que han sido ungidos por Dios"
+       ],
+       "referencia": "Mateo 11:27",
+       "explicacion": "Conocemos al Padre porque el Hijo lo revela."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Conocer y vivir",
+     "jefe": "LA SOBERBIA DEL SABIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un birrete gigante que cubre una cabeza hueca.",
+      "mentira": "«Mi sabiduría me basta; no necesito buscar a Dios.»",
+      "comoVencerlo": "Quien busca a Dios de todo corazón lo halla; el conocimiento verdadero se nota al obedecer (Jer 29:13; 1 Jn 2:3)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Conocer a Dios es imposible.» Lee el pergamino (2 Pedro 1:2-3).\n¿Dónde se multiplican la gracia y la paz?",
+       "respuestaCorrecta": "En el conocimiento de Dios y de Jesús nuestro Señor",
+       "distractores": [
+        "En el cumplimiento de las ordenanzas y de la ley de Moisés",
+        "En la ayuda que damos a los necesitados del mundo",
+        "En la unión con los hermanos de nuestra iglesia"
+       ],
+       "referencia": "2 Pedro 1:2-3",
+       "explicacion": "Dios quiere ser conocido: ese conocimiento multiplica gracia y paz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Basta con ser buena persona.» Completa el versículo (1 Juan 4:7):\n«Cualquiera que ama, es nacido de Dios, y ____ á Dios»",
+       "respuestaCorrecta": "conoce",
+       "distractores": [
+        "recibe",
+        "honra",
+        "teme"
+       ],
+       "referencia": "1 Juan 4:7",
+       "explicacion": "El amor verdadero tiene su fuente en Dios; quien ama de verdad lo conoce."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Conocer es solo teoría.» Lee el pergamino (1 Juan 2:3).\n¿Cómo sabemos que le hemos conocido?",
+       "respuestaCorrecta": "Si guardamos sus mandamientos",
+       "distractores": [
+        "Si podemos explicar sus doctrinas",
+        "Si hemos leído todos los libros de la Biblia",
+        "Si hemos asistido a sus fiestas con constancia"
+       ],
+       "referencia": "1 Juan 2:3",
+       "explicacion": "El conocimiento de Dios se prueba en la obediencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Soy sabio; no necesito a Dios.» Ordena Daniel 11:32:",
+       "secuenciaCorrecta": [
+        "Con lisonjas hará pecar a los violadores del pacto",
+        "Mas el pueblo que conoce a su Dios",
+        "Se esforzará",
+        "Y hará"
+       ],
+       "referencia": "Daniel 11:32",
+       "explicacion": "Los que conocen a su Dios no se dejan engañar: se esfuerzan y actúan."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Lo busqué y no lo hallé.» Lee el pergamino (Jeremías 29:13).\n¿Cuándo lo hallaremos?",
+       "respuestaCorrecta": "Cuando lo busquemos de todo corazón",
+       "distractores": [
+        "Cuando hayamos cumplido todos los preceptos",
+        "Cuando hayamos esperado el tiempo señalado",
+        "Cuando se nos conceda una señal especial"
+       ],
+       "referencia": "Jeremías 29:13",
+       "explicacion": "La búsqueda sincera y total tiene respuesta: Dios se deja encontrar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "torre",
+   "piezaTexto": "Dios se da a conocer en su creación, en su Palabra y en Cristo.",
+   "piezaReferencia": "Juan 17:3"
+  },
+  {
+   "numero": 11,
+   "nombre": "El privilegio de la oración",
+   "nombreCorto": "LA ORACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cámara de Oración",
+   "fuente": "Capítulo 11 de El camino a Cristo («El privilegio de la oración»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hablar con el Padre",
+     "jefe": "EL CIELO DE BRONCE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una cúpula de metal sin grietas sobre una figura de rodillas.",
+      "mentira": "«Dios no me escucha; orar es perder el tiempo.»",
+      "comoVencerlo": "Dios está cerca de los que le invocan de veras y premia la oración secreta (Sal 145:18; Mt 6:6)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 6:6).\n¿Cómo aconseja Jesús orar a solas?",
+       "respuestaCorrecta": "Entrar en la cámara, cerrar la puerta y orar en secreto",
+       "distractores": [
+        "Orar en la plaza para que los demás aprendan a orar bien",
+        "Orar en voz alta para no distraerse con otros pensamientos",
+        "Orar solo en el templo y en las horas fijadas"
+       ],
+       "referencia": "Mateo 6:6",
+       "explicacion": "La oración secreta es una conversación íntima con el Padre, que ve lo que nadie más ve."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 11:9):\n«Pedid, y se os ____; buscad, y hallaréis; llamad, y os será abierto»",
+       "respuestaCorrecta": "dará",
+       "distractores": [
+        "dirá",
+        "hará",
+        "enviará"
+       ],
+       "referencia": "Lucas 11:9-10",
+       "explicacion": "Tres verbos y tres promesas: pedir, buscar y llamar. Dios responde a quien se acerca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 1:35).\n¿Qué hizo Jesús muy de mañana, aun de noche?",
+       "respuestaCorrecta": "Salió a un lugar desierto y allí oraba",
+       "distractores": [
+        "Se reunió con sus discípulos a enseñarles",
+        "Subió al templo a leer la ley en voz alta",
+        "Se dedicó a sanar a los enfermos que esperaban"
+       ],
+       "referencia": "Marcos 1:35",
+       "explicacion": "Incluso Jesús buscaba al Padre en soledad antes de comenzar el día."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo del Padre nuestro (Mateo 6:9-10):",
+       "secuenciaCorrecta": [
+        "Padre nuestro que estás en los cielos",
+        "Santificado sea tu nombre",
+        "Venga tu reino",
+        "Sea hecha tu voluntad, como en el cielo así en la tierra"
+       ],
+       "referencia": "Mateo 6:9-10",
+       "explicacion": "La oración que Jesús enseñó comienza por Dios y su reino, no por nuestras necesidades."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 145:18).\n¿Cómo está Jehová de los que le invocan de veras?",
+       "respuestaCorrecta": "Cercano",
+       "distractores": [
+        "Atento, aunque a distancia",
+        "Silencioso, pero presente",
+        "Dispuesto, pero ocupado en otros asuntos"
+       ],
+       "referencia": "Salmo 145:18",
+       "explicacion": "Invocar de veras es hablar con sinceridad. Dios no está lejos de quien lo busca así."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Constancia",
+     "jefe": "LA PRISA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj con piernas que corre sin llegar.",
+      "mentira": "«No tengo tiempo; con una frase corta basta.»",
+      "comoVencerlo": "Orar es hábito y relación: sin cesar, a toda hora, con gratitud (1 Ts 5:16-18)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 5:16-18):\n«Estad siempre gozosos. Orad ____. Dad gracias en todo»",
+       "respuestaCorrecta": "sin cesar",
+       "distractores": [
+        "en silencio",
+        "de rodillas",
+        "a solas"
+       ],
+       "referencia": "1 Tesalonicenses 5:16-18",
+       "explicacion": "Orar sin cesar no es repetir palabras todo el día, sino vivir en comunión con Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 55:17).\n¿Cuándo oraba el salmista?",
+       "respuestaCorrecta": "Tarde, mañana y a mediodía",
+       "distractores": [
+        "Solo al amanecer, antes de comenzar su labor",
+        "En las ocasiones especiales de la vida de la fe",
+        "Solo cuando se sentía muy angustiado o solo"
+       ],
+       "referencia": "Salmo 55:17",
+       "explicacion": "Un ritmo constante: mañana, mediodía y tarde. La oración marca el día."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 18:1).\n¿Qué dice Jesús que es necesario?",
+       "respuestaCorrecta": "Orar siempre y no desmayar",
+       "distractores": [
+        "Orar solo cuando se tiene tiempo libre",
+        "Orar con palabras elegidas de memoria",
+        "Orar solo cuando hay una necesidad urgente"
+       ],
+       "referencia": "Lucas 18:1",
+       "explicacion": "Jesús enseñó la perseverancia: no rendirse cuando la respuesta tarda."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que hizo Daniel (Daniel 6:10):",
+       "secuenciaCorrecta": [
+        "Supo que la escritura estaba firmada",
+        "Entró en su casa y abrió las ventanas hacia Jerusalén",
+        "Se hincaba de rodillas tres veces al día",
+        "Oraba y confesaba delante de su Dios, como solía"
+       ],
+       "referencia": "Daniel 6:10",
+       "explicacion": "Daniel no cambió su costumbre ante la amenaza: su oración era un hábito firme."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Lucas 11:1).\n¿Quién pide: «Señor, enséñanos a orar»?",
+       "respuestaCorrecta": "Uno de sus discípulos",
+       "distractores": [
+        "Un fariseo que lo observaba",
+        "Pedro, tras negarlo tres veces",
+        "Una multitud reunida junto al monte"
+       ],
+       "referencia": "Lucas 11:1",
+       "explicacion": "Los discípulos vieron a Jesús orar y quisieron aprender. Se aprende a orar orando."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "....GGGGGGGGGG....",
+      "..GGWWWWWWWWWWGG..",
+      ".GWWWWWKKKKWWWWWG.",
+      ".GWWWWWKKKKWWWWWG.",
+      "GWWWWWWKKKKWWWWWWG",
+      "GWWKKKKKKKKKKKKWWG",
+      "GWWWWWWKKKKWWWWWWG",
+      ".GWWWWWWWWWWWWWWG.",
+      ".GGWWWWWWWWWWWWGG.",
+      "...GGGGGGGGGGGG...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Pedir bien",
+     "jefe": "EL PEDIR EGOÍSTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mano abierta que no suelta nada, con la boca llena.",
+      "mentira": "«Dios debe darme todo lo que le pido.»",
+      "comoVencerlo": "Pedir conforme a su voluntad, con fe, y para glorificar a Dios (1 Jn 5:14-15; Stg 4:3)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Juan 5:14-15).\n¿Cuándo nos oye Dios, según Juan?",
+       "respuestaCorrecta": "Si pedimos conforme a su voluntad",
+       "distractores": [
+        "Si hemos orado con las palabras correctas",
+        "Si hemos cumplido primero con nuestras tareas",
+        "Si lo hacemos en un lugar sagrado y a la hora fijada"
+       ],
+       "referencia": "1 Juan 5:14-15",
+       "explicacion": "La confianza en la oración se apoya en pedir lo que él quiere."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 1:5):\n«demándela á Dios, el cual da á todos ____, y no zahiere»",
+       "respuestaCorrecta": "abundantemente",
+       "distractores": [
+        "libremente",
+        "pacientemente",
+        "misericordiosamente"
+       ],
+       "referencia": "Santiago 1:5-6",
+       "explicacion": "Dios da con generosidad y sin reproche: no echa en cara nuestra falta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Marcos 11:24).\n¿Qué debemos hacer al pedir?",
+       "respuestaCorrecta": "Creer que lo recibiremos",
+       "distractores": [
+        "Insistir con más fuerza que otros",
+        "Poner de nuestra parte primero",
+        "Esperar una señal antes de pedir"
+       ],
+       "referencia": "Marcos 11:24",
+       "explicacion": "Orar con fe es confiar en que Dios escuchará y responderá a su manera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la oración de Jesús en Getsemaní (Mateo 26:39):",
+       "secuenciaCorrecta": [
+        "Se postró sobre su rostro",
+        "Dijo: Padre mío, si es posible",
+        "Pase de mí este vaso",
+        "Empero no como yo quiero, sino como tú"
+       ],
+       "referencia": "Mateo 26:39",
+       "explicacion": "El modelo: expresar el deseo y rendirse a la voluntad del Padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 4:3).\n¿Por qué no reciben algunos lo que piden?",
+       "respuestaCorrecta": "Porque piden mal, para gastar en sus deleites",
+       "distractores": [
+        "Porque piden muy poco y sin constancia",
+        "Porque piden sin haber orado antes por los demás hermanos",
+        "Porque piden a una hora poco apropiada"
+       ],
+       "referencia": "Santiago 4:3",
+       "explicacion": "Pedir para satisfacer el yo no armoniza con el propósito de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Confiar en el silencio",
+     "jefe": "EL SILENCIO ENEMIGO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta cerrada con un candado que dice «no hay respuesta».",
+      "mentira": "«Mi oración no tiene respuesta; no vale la pena seguir.»",
+      "comoVencerlo": "Dios oye, responde y cuida de nosotros; la oración es acceso seguro (Jer 33:3; Heb 4:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Orar es repetir muchas palabras.» Lee el pergamino (Mateo 6:7-8).\n¿Qué advierte Jesús?",
+       "respuestaCorrecta": "No ser prolijos: el Padre sabe lo que necesitamos",
+       "distractores": [
+        "Que repitamos las palabras hasta que Dios responda",
+        "Que usemos frases largas y bien preparadas de antemano",
+        "Que oremos solo en voz alta y en grupo"
+       ],
+       "referencia": "Mateo 6:7-8",
+       "explicacion": "Dios no se mueve por cantidad de palabras sino por sinceridad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Nadie me escucha.» Completa el versículo (Jeremías 33:3):\n«Clama á mí, y te ____, y te enseñaré cosas grandes y dificultosas»",
+       "respuestaCorrecta": "responderé",
+       "distractores": [
+        "escucharé",
+        "contestaré",
+        "perdonaré"
+       ],
+       "referencia": "Jeremías 33:3",
+       "explicacion": "Dios promete responder y revelar. Clamar a él nunca es en vano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Mi pecado me cierra la puerta.» Lee el pergamino (Hebreos 4:16).\n¿Cómo debemos acercarnos al trono de la gracia?",
+       "respuestaCorrecta": "Confiadamente, para alcanzar misericordia",
+       "distractores": [
+        "Con temor, esperando ser juzgados primero",
+        "Con silencio, hasta que se nos dé permiso",
+        "Con méritos, apoyados en nuestras obras pasadas"
+       ],
+       "referencia": "Hebreos 4:16",
+       "explicacion": "Un trono de gracia, no de juicio: allí se encuentra misericordia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Mis problemas son pequeños.» Ordena 1 Pedro 5:7:",
+       "secuenciaCorrecta": [
+        "Echando",
+        "Toda vuestra solicitud en él",
+        "Porque él tiene cuidado",
+        "De vosotros"
+       ],
+       "referencia": "1 Pedro 5:7",
+       "explicacion": "Toda preocupación cabe en el cuidado de Dios, grande o pequeña."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Orar es solo cosa mía.» Lee el pergamino (Hechos 12:5).\n¿Qué hacía la iglesia mientras Pedro estaba en la cárcel?",
+       "respuestaCorrecta": "Orar sin cesar por él",
+       "distractores": [
+        "Reunir dinero para su liberación",
+        "Enviar mensajes a las autoridades de Roma",
+        "Planear una huida por la noche"
+       ],
+       "referencia": "Hechos 12:5",
+       "explicacion": "La oración intercesora une a la iglesia. Dios respondió a la oración de todos por Pedro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "incienso",
+   "piezaTexto": "La oración es abrir el corazón a un amigo que escucha.",
+   "piezaReferencia": "Mateo 6:6"
+  },
+  {
+   "numero": 12,
+   "nombre": "Qué hacer con la duda",
+   "nombreCorto": "LA DUDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Faro de la Esperanza",
+   "fuente": "Capítulo 12 de El camino a Cristo («Qué hacer con la duda»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dudar y volver",
+     "jefe": "LA NIEBLA DE LA DUDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube densa que se arrastra por el suelo y borra el camino.",
+      "mentira": "«Dudar prueba que no tengo fe; Dios me rechaza.»",
+      "comoVencerlo": "Dios no rechaza al que duda y vuelve: consuela y fortalece (Sal 94:19; Is 41:10)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 24:38).\n¿Qué pregunta Jesús a los discípulos turbados?",
+       "respuestaCorrecta": "Por qué están turbados y dudan en su corazón",
+       "distractores": [
+        "Por qué no habían leído lo que decían las Escrituras",
+        "Por qué habían huido cuando lo prendieron en el huerto",
+        "Por qué no creyeron las palabras de las mujeres"
+       ],
+       "referencia": "Lucas 24:38",
+       "explicacion": "Jesús no los regaña: les pregunta. Entiende la turbación y la atiende."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 42:5):\n«Espera á Dios; porque aun le tengo de ____ por las saludes de su presencia»",
+       "respuestaCorrecta": "alabar",
+       "distractores": [
+        "servir",
+        "buscar",
+        "pedir"
+       ],
+       "referencia": "Salmo 42:5",
+       "explicacion": "El salmista se habla a sí mismo: espera, que volverá a alabar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 94:19).\n¿Qué alegraba el alma del salmista entre tantos pensamientos?",
+       "respuestaCorrecta": "Las consolaciones de Dios",
+       "distractores": [
+        "La compañía de sus amigos más fieles",
+        "El recuerdo de las victorias pasadas",
+        "El silencio de la noche en el templo"
+       ],
+       "referencia": "Salmo 94:19",
+       "explicacion": "En la multitud de preocupaciones, la consolación de Dios sostiene."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las preguntas de duda del Salmo 77:7-9:",
+       "secuenciaCorrecta": [
+        "¿Desechará el Señor para siempre?",
+        "¿No volverá más a amar?",
+        "¿Se ha acabado para siempre su misericordia?",
+        "¿Ha olvidado Dios el tener misericordia?"
+       ],
+       "referencia": "Salmo 77:7-9",
+       "explicacion": "El salmista se atreve a preguntar. Dios no se ofende con la duda honesta que busca respuesta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Isaías 41:10).\n¿Qué promete Dios al que teme?",
+       "respuestaCorrecta": "Que está con él: lo ayudará y lo sustentará",
+       "distractores": [
+        "Que le quitará todas las pruebas de su camino",
+        "Que lo llevará ante los poderosos de la tierra",
+        "Que le dará una señal que disipará su duda"
+       ],
+       "referencia": "Isaías 41:10",
+       "explicacion": "«No temas, yo soy contigo»: la respuesta de Dios al miedo es su presencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "En la tormenta",
+     "jefe": "LA TORMENTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mar oscuro con olas que sostienen una barca pequeña.",
+      "mentira": "«Si las circunstancias son malas, Dios me abandonó.»",
+      "comoVencerlo": "Cuando miramos a Jesús no nos hundimos; cuando clamamos, él extiende la mano (Mt 14:30-31)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 14:30-31).\n¿Qué hizo Pedro cuando comenzó a hundirse?",
+       "respuestaCorrecta": "Dio voces: «Señor, sálvame»",
+       "distractores": [
+        "Se soltó y nadó hacia la barca por su cuenta",
+        "Se quedó callado, esperando que Jesús lo viera",
+        "Pidió a sus compañeros que lo ayudaran"
+       ],
+       "referencia": "Mateo 14:30-31",
+       "explicacion": "Pedro dudó, pero clamó. Jesús extendió la mano de inmediato."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 27:1):\n«…es mi luz y mi ____: ¿de quién temeré?»",
+       "respuestaCorrecta": "salvación",
+       "distractores": [
+        "esperanza",
+        "refugio",
+        "guía"
+       ],
+       "referencia": "Salmo 27:1",
+       "explicacion": "David confiaba en Dios como luz en la oscuridad y salvación en el peligro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 11:2-6).\n¿Qué responde Jesús a los discípulos de Juan, que estaba en la cárcel?",
+       "respuestaCorrecta": "Que cuenten lo que oyen y ven: ciegos ven",
+       "distractores": [
+        "Que no se preocupen: pronto Juan estará libre",
+        "Que Juan debe esperar con paciencia en prisión",
+        "Que vayan al templo a pedir una señal"
+       ],
+       "referencia": "Mateo 11:2-6",
+       "explicacion": "Juan dudó en la cárcel. Jesús le respondió con evidencia, no con reproche."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió con Pedro (Mateo 14:28-29):",
+       "secuenciaCorrecta": [
+        "Pedro dijo: «Señor, si tú eres, manda que yo vaya a ti»",
+        "Jesús dijo: «Ven»",
+        "Pedro descendió del barco",
+        "Andaba sobre las aguas para ir a Jesús"
+       ],
+       "referencia": "Mateo 14:28-29",
+       "explicacion": "Pedro caminó mientras miró a Jesús. La fe se apoya en la palabra de Cristo: «Ven»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Éxodo 14:13).\n¿Qué dice Moisés al pueblo ante el mar Rojo?",
+       "respuestaCorrecta": "No temáis; estad quietos y ved la salvación",
+       "distractores": [
+        "Corred hacia el desierto antes de que lleguen",
+        "Preparad las armas y esperad al enemigo",
+        "Orad en silencio y volvamos a Egipto"
+       ],
+       "referencia": "Éxodo 14:13",
+       "explicacion": "A veces la mejor respuesta es confiar y observar cómo Dios obra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......YYYYYY......",
+      ".....YYY..YYY.....",
+      "....YYY....YYY....",
+      "...YYYYYYYYYYYY...",
+      "....YYYYYYYYYY....",
+      ".....YYY..YYY.....",
+      "....YYY....YYY....",
+      "...YYY......YYY...",
+      "...YY........YY...",
+      "..Y............Y..",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sentido de la prueba",
+     "jefe": "EL PRÓSPERO IMPÍO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre con joyas que ríe, y a su lado una balanza torcida.",
+      "mentira": "«Los malos prosperan; no vale la pena servir a Dios.»",
+      "comoVencerlo": "En el santuario de Dios se entiende el final de los impíos; la prueba purifica la fe (Sal 73:16-17; 1 P 1:6-7)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 73:2-3).\n¿Por qué casi resbalaron los pies del salmista?",
+       "respuestaCorrecta": "Envidió a los insensatos que prosperaban",
+       "distractores": [
+        "Perdió su empleo y se sintió abandonado",
+        "Su familia lo rechazó por servir a Dios",
+        "Dejó de leer las Escrituras por mucho tiempo"
+       ],
+       "referencia": "Salmo 73:2-3",
+       "explicacion": "Mirar la prosperidad ajena sin mirar el final nos hace tambalear."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 73:17):\n«Hasta que venido al ____ de Dios, entenderé la postrimería de ellos»",
+       "respuestaCorrecta": "santuario",
+       "distractores": [
+        "tabernáculo",
+        "palacio",
+        "desierto"
+       ],
+       "referencia": "Salmo 73:16-17",
+       "explicacion": "Al entrar en la presencia de Dios, el salmista vio el final de los impíos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Romanos 8:28).\n¿Qué les ayuda a bien a los que aman a Dios?",
+       "respuestaCorrecta": "Todas las cosas",
+       "distractores": [
+        "Solo las cosas buenas que les pasan",
+        "Las pruebas que superan por su esfuerzo",
+        "Las decisiones que toman con sabiduría"
+       ],
+       "referencia": "Romanos 8:28",
+       "explicacion": "Dios hace obrar para bien aun lo que parece malo, para los que lo aman."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Pedro sobre la prueba (1 Pedro 1:6-7):",
+       "secuenciaCorrecta": [
+        "Os alegráis, aunque estéis afligidos un poco de tiempo",
+        "Para que la prueba de vuestra fe",
+        "Mucho más preciosa que el oro que perece",
+        "Sea hallada en alabanza, gloria y honra"
+       ],
+       "referencia": "1 Pedro 1:6-7",
+       "explicacion": "La fe probada vale más que el oro: el fuego la purifica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Santiago 1:2-4).\n¿Qué obra la prueba de nuestra fe?",
+       "respuestaCorrecta": "Paciencia",
+       "distractores": [
+        "Resentimiento hacia quienes nos hacen daño",
+        "Tristeza prolongada ante los problemas",
+        "Fuerza propia para vencer sin ayuda de Dios"
+       ],
+       "referencia": "Santiago 1:2-4",
+       "explicacion": "La paciencia perfecta nos hace íntegros y cabales."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      ".GGGGGGGGGGGGGGGG.",
+      ".s......GG......s.",
+      ".s......GG......s.",
+      "SSSSS...GG...SSSSS",
+      ".SSS....GG....SSS.",
+      "........GG........",
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GGGGGGGG.....",
+      "...GGGGGGGGGGGG...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Confiar sin ver",
+     "jefe": "EL TOMÁS INCRÉDULO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mano que busca una herida entre las sombras.",
+      "mentira": "«Solo creeré cuando lo vea con mis propios ojos.»",
+      "comoVencerlo": "Dichosos los que no vieron y creyeron; Dios es fiel a sus promesas (Jn 20:29; He 10:23)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Solo creeré si lo veo.» Lee el pergamino (Juan 20:27-29).\n¿Qué dice Jesús a Tomás tras mostrarle sus manos?",
+       "respuestaCorrecta": "Bienaventurados los que no vieron y creyeron",
+       "distractores": [
+        "Has hecho bien en pedir una prueba antes de creer",
+        "Tu fe es mayor que la de los otros discípulos",
+        "Debes enseñar a otros lo que has visto"
+       ],
+       "referencia": "Juan 20:27-29",
+       "explicacion": "Jesús concedió la prueba, pero llamó dichosos a los que creen sin ver."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«Dios me dejó solo.» Completa el versículo (Deuteronomio 31:6):\n«Jehová tu Dios es el que va contigo: no te ____ ni te desamparará»",
+       "respuestaCorrecta": "dejará",
+       "distractores": [
+        "soltará",
+        "juzgará",
+        "negará"
+       ],
+       "referencia": "Deuteronomio 31:6",
+       "explicacion": "Dios promete su compañía: no abandona al que se esfuerza por seguirlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«Prefiero rendirme.» Lee el pergamino (Hebreos 10:35).\n¿Qué no debemos perder?",
+       "respuestaCorrecta": "Nuestra confianza",
+       "distractores": [
+        "Nuestra riqueza espiritual en medio de la prueba",
+        "Nuestra paz, aun en las circunstancias difíciles",
+        "Nuestra fuerza, pues vendrán tiempos más duros"
+       ],
+       "referencia": "Hebreos 10:35",
+       "explicacion": "La confianza en Dios tiene una gran recompensa. Soltarla es perderla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Dios ha cambiado.» Ordena la fe de Habacuc (Habacuc 3:17-18):",
+       "secuenciaCorrecta": [
+        "Aunque la higuera no florezca ni haya frutos en las vides",
+        "Aunque falten el alimento y las ovejas del corral",
+        "Con todo, yo me alegraré en Jehová",
+        "Me gozaré en el Dios de mi salud"
+       ],
+       "referencia": "Habacuc 3:17-18",
+       "explicacion": "Habacuc se alegra en Dios aunque lo perdiera todo: su gozo no depende de las circunstancias."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«No hay nada seguro.» Lee el pergamino (Hebreos 10:23).\n¿Por qué mantenemos firme nuestra fe?",
+       "respuestaCorrecta": "Porque fiel es el que prometió",
+       "distractores": [
+        "Porque la fe es lo único que nos queda",
+        "Porque otros han creído antes que nosotros",
+        "Porque las pruebas no durarán para siempre"
+       ],
+       "referencia": "Hebreos 10:23",
+       "explicacion": "La firmeza de la fe se apoya en la fidelidad de Dios, no en la nuestra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "....KKKKKKKKKK....",
+      "..KKWWWWWWWWWWKK..",
+      ".KWWWWCCCCCCWWWWK.",
+      "KWWWWCCKKKKCCWWWWK",
+      "KWWWWCCKKKKCCWWWWK",
+      ".KWWWWCCCCCCWWWWK.",
+      "..KKWWWWWWWWWWKK..",
+      "....KKKKKKKKKK....",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Cuando todo se oscurece, la luz de la promesa sigue encendida.",
+   "piezaReferencia": "Isaías 41:10"
+  },
+  {
+   "numero": 13,
+   "nombre": "Regocijaos en el Señor",
+   "nombreCorto": "REGOCIJO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Jardín de la Alegría",
+   "fuente": "Capítulo 13 de El camino a Cristo («Regocijaos en el Señor»). Preguntas propias sobre pasajes bíblicos; el resumen del capítulo está parafraseado, no copiado.",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Gozo en el Señor",
+     "jefe": "EL ROSTRO TRISTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una máscara de hielo con una grieta que no deja pasar la luz.",
+      "mentira": "«Un cristiano debe vivir serio y triste; la alegría es pecado.»",
+      "comoVencerlo": "Pablo manda gozarse en el Señor siempre; en su presencia hay plenitud de alegría (Fil 4:4; Sal 16:11)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Filipenses 4:4).\n¿Qué manda Pablo?",
+       "respuestaCorrecta": "Gozarse en el Señor siempre",
+       "distractores": [
+        "Estar serios ante las pruebas siempre",
+        "Callar nuestra alegría ante los demás",
+        "Alegrarnos solo cuando todo va bien"
+       ],
+       "referencia": "Filipenses 4:4",
+       "explicacion": "El gozo cristiano no depende de las circunstancias, sino del Señor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Nehemías 8:10):\n«…no os entristezcáis, porque el gozo de Jehová es vuestra ____»",
+       "respuestaCorrecta": "fortaleza",
+       "distractores": [
+        "esperanza",
+        "salvación",
+        "recompensa"
+       ],
+       "referencia": "Nehemías 8:10",
+       "explicacion": "El gozo en Dios sostiene: da fuerza para seguir cuando las cosas se ponen difíciles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 16:11).\n¿Qué hay con el rostro de Dios?",
+       "respuestaCorrecta": "Hartura de alegrías",
+       "distractores": [
+        "Un silencio de paz sin palabra",
+        "Un temor reverente sin consuelo",
+        "Una espera paciente sin recompensa"
+       ],
+       "referencia": "Salmo 16:11",
+       "explicacion": "En la presencia de Dios la alegría desborda: no hay lugar mejor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado del Salmo 100:1-2:",
+       "secuenciaCorrecta": [
+        "Cantad alegres a Dios, habitantes de toda la tierra",
+        "Servid a Jehová con alegría",
+        "Venid ante su acatamiento",
+        "Con regocijo"
+       ],
+       "referencia": "Salmo 100:1-2",
+       "explicacion": "La adoración y el servicio se hacen con alegría, no con obligación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Lucas 2:10).\n¿Qué noticia da el ángel a los pastores?",
+       "respuestaCorrecta": "Nuevas de gran gozo para todo el pueblo",
+       "distractores": [
+        "Un mensaje de juicio para los pecadores de Israel",
+        "Una orden de reunirse en el templo de inmediato",
+        "Una advertencia sobre el peligro de los romanos"
+       ],
+       "referencia": "Lucas 2:10",
+       "explicacion": "El evangelio nace como buena noticia de gran gozo para todos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPKKKPPPPPPPPKKKPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPKKKKKKKKKKKKPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..PPPPPPPPPPPPPP..",
+      "...pppppppppppp...",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Alegría en la prueba",
+     "jefe": "LA LÁGRIMA ETERNA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una gota gigante que cae sobre un rostro sin luz.",
+      "mentira": "«Mi dolor nunca terminará; no hay motivo para alegrarme.»",
+      "comoVencerlo": "El llanto dura una noche y la alegría llega por la mañana; la esperanza sostiene el gozo (Sal 30:5; 1 P 1:8)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Salmo 30:5).\n¿Qué viene a la mañana, después del lloro de la tarde?",
+       "respuestaCorrecta": "La alegría",
+       "distractores": [
+        "Un nuevo castigo, aún más duro",
+        "Un silencio de varios días en el alma",
+        "Una nueva ley que cumplir con esfuerzo"
+       ],
+       "referencia": "Salmo 30:5",
+       "explicacion": "La tristeza tiene su hora y pasa; la alegría de Dios la sustituye."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 126:5):\n«Los que sembraron con lágrimas, con ____ segarán»",
+       "respuestaCorrecta": "regocijo",
+       "distractores": [
+        "paciencia",
+        "trabajo",
+        "provecho"
+       ],
+       "referencia": "Salmo 126:5",
+       "explicacion": "Las lágrimas del sembrador no son en vano: la cosecha trae gozo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (1 Pedro 1:8).\n¿Cómo se alegran los que aman a Cristo sin haberlo visto?",
+       "respuestaCorrecta": "Con gozo inefable y glorificado",
+       "distractores": [
+        "Con tristeza serena y respetuosa",
+        "Con alegría a medias y poca seguridad",
+        "Con un gozo pasajero que ocurre en el culto"
+       ],
+       "referencia": "1 Pedro 1:8",
+       "explicacion": "El gozo de creer sin ver es tan grande que no se puede expresar con palabras."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que dice Isaías 12:2-3:",
+       "secuenciaCorrecta": [
+        "Dios es salud mía; me aseguraré y no temeré",
+        "Jehová es mi fortaleza y mi canción",
+        "Ha sido salud para mí",
+        "Sacaréis aguas con gozo de las fuentes de la salud"
+       ],
+       "referencia": "Isaías 12:2-3",
+       "explicacion": "La salvación es una fuente abierta: de ella se bebe con gozo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Mateo 5:12).\n¿Por qué se pide gozarse al ser perseguidos?",
+       "respuestaCorrecta": "Porque la merced es grande en los cielos",
+       "distractores": [
+        "Porque así se prueba que somos mejores que otros",
+        "Porque la persecución durará poco tiempo",
+        "Porque nuestros enemigos pronto cambiarán"
+       ],
+       "referencia": "Mateo 5:12",
+       "explicacion": "El que sufre por Cristo no pierde: tiene una recompensa mayor que lo perdido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Paz y gratitud",
+     "jefe": "EL AFÁN DEL MUNDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mercader que suma monedas con ojos de vidrio.",
+      "mentira": "«La alegría está en tener más; la paz se compra.»",
+      "comoVencerlo": "El gozo cumplido viene de Cristo; la paz de Dios guarda el corazón (Jn 15:11; Fil 4:7)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Juan 15:11).\n¿Para qué habló Jesús estas cosas a sus discípulos?",
+       "respuestaCorrecta": "Para que su gozo esté en ellos y el suyo sea cumplido",
+       "distractores": [
+        "Para que se esforzaran en cumplir cada mandamiento",
+        "Para que se prepararan ante el juicio de los hombres y reyes",
+        "Para que enseñaran estas palabras a los demás"
+       ],
+       "referencia": "Juan 15:11",
+       "explicacion": "Jesús desea compartir con nosotros su propio gozo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 15:13):\n«Y el Dios de esperanza os llene de todo gozo y ____ creyendo»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "amor",
+        "poder",
+        "luz"
+       ],
+       "referencia": "Romanos 15:13",
+       "explicacion": "Creer abre el paso: Dios nos llena de gozo y paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Filipenses 4:7).\n¿Qué hace la paz de Dios, que sobrepuja todo entendimiento?",
+       "respuestaCorrecta": "Guarda nuestro corazón y mente en Cristo Jesús",
+       "distractores": [
+        "Nos libra de todo problema y de toda pena",
+        "Nos hace entender por qué suceden las cosas",
+        "Nos da fuerza para vencer a nuestros enemigos del camino"
+       ],
+       "referencia": "Filipenses 4:7",
+       "explicacion": "La paz de Dios cuida nuestro interior: lo guarda en Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena Efesios 5:19-20:",
+       "secuenciaCorrecta": [
+        "Hablando entre vosotros con salmos y canciones espirituales",
+        "Cantando y alabando al Señor en vuestros corazones",
+        "Dando gracias siempre de todo",
+        "Al Dios y Padre en el nombre de Jesucristo"
+       ],
+       "referencia": "Efesios 5:19-20",
+       "explicacion": "El canto y la gratitud alimentan el gozo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Lee el pergamino (Colosenses 3:16).\n¿Cómo debe habitar en nosotros la palabra de Cristo?",
+       "respuestaCorrecta": "En abundancia, con toda sabiduría",
+       "distractores": [
+        "En secreto, para no ser juzgados",
+        "Con rigor, para evitar toda falta",
+        "En silencio, para no distraer a otros"
+       ],
+       "referencia": "Colosenses 3:16",
+       "explicacion": "Una vida llena de la Palabra desborda en enseñanza, canto y gratitud."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GRGGGGRGGRGGGGRG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Alegría que no se apaga",
+     "jefe": "LA NOCHE SIN ALBA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un cielo negro sin horizonte, con una sola vela que tiembla.",
+      "mentira": "«No hay motivo de gozo mientras exista el mal en el mundo.»",
+      "comoVencerlo": "Dios limpiará toda lágrima y nos da su paz; hasta ese día, el gozo de Jehová nos sostiene (Ap 21:4; Jn 14:27)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "«Un cristiano debe estar serio.» Lee el pergamino (Salmo 32:11).\n¿A quiénes llama a alegrarse en Jehová?",
+       "respuestaCorrecta": "A los justos y a los rectos de corazón",
+       "distractores": [
+        "A los que han cumplido todo con fidelidad",
+        "A los que no han pasado por ninguna prueba",
+        "A los que han sido recompensados ya en esta vida"
+       ],
+       "referencia": "Salmo 32:11",
+       "explicacion": "El gozo del Señor es para los que confían y andan en su camino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "«No tengo por qué cantar.» Completa el versículo (Isaías 61:10):\n«En gran manera me gozaré en Jehová, mi alma se alegrará en mi ____»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "pueblo",
+        "casa",
+        "tierra"
+       ],
+       "referencia": "Isaías 61:10",
+       "explicacion": "El motivo del gozo es Dios mismo: la salvación y la justicia con que nos viste."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«El mundo me quitó la paz.» Lee el pergamino (Juan 14:27).\n¿Qué dice Jesús de la paz que él da?",
+       "respuestaCorrecta": "No es como la que da el mundo",
+       "distractores": [
+        "Es igual a la del mundo, pero más duradera",
+        "Es una paz que solo se da a los fuertes",
+        "Es una paz que llegará solo al final"
+       ],
+       "referencia": "Juan 14:27",
+       "explicacion": "La paz de Cristo no depende de las circunstancias; el mundo no puede dar ni quitar esa paz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "«Alegrarse es egoísmo.» Ordena Salmo 5:11:",
+       "secuenciaCorrecta": [
+        "Alegrarse han todos los que en ti confían",
+        "Para siempre darán voces de júbilo",
+        "Porque tú los defiendes",
+        "Y en ti se regocijarán los que aman tu nombre"
+       ],
+       "referencia": "Salmo 5:11",
+       "explicacion": "El gozo viene de confiar en un Dios que defiende y protege."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "«No hay esperanza final.» Lee el pergamino (Apocalipsis 21:4).\n¿Qué hará Dios con toda lágrima?",
+       "respuestaCorrecta": "La limpiará; no habrá más llanto ni dolor",
+       "distractores": [
+        "La guardará hasta que termine la prueba",
+        "La contará en el día del juicio",
+        "La secará solo de los que supieron esperar"
+       ],
+       "referencia": "Apocalipsis 21:4",
+       "explicacion": "La alegría tiene un final seguro: Dios enjugará toda lágrima y la muerte no será más."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "........OO........",
+      ".......OOOO.......",
+      "......OOOOOO......",
+      ".....OOOYYOOO.....",
+      ".....OOYYYYOO.....",
+      "....OOYYYYYYOO....",
+      "....OOYYWWYYOO....",
+      "....OYYWWWWYYO....",
+      "....OYYWWWWYYO....",
+      "....OOYYYYYYOO....",
+      ".....OOYYYYOO.....",
+      "......rrrrrr......",
+      ".................."
+     ]
+    }
+   ],
+   "piezaIcono": "manantial",
+   "piezaTexto": "El gozo de Jehová es nuestra fortaleza.",
+   "piezaReferencia": "Nehemías 8:10"
+  }
+ ]
+}

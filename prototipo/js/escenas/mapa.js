@@ -4,7 +4,7 @@ class Mapa extends Phaser.Scene{
  init(d){this.d=d;this.LB=d.libro||'creencias';this.B=BIBLIOTECA[this.LB][d.b]}
  create(){
   const P=this,d=P.d,B=P.B,S=PG(P.LB)[d.b]||[0,0,0,0];stars(P);
-  T(P,180,28,'CREENCIA '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
+  T(P,180,28,(ETQ[P.LB]||'unidad').toUpperCase()+' '+(d.b+1)+' · '+B.n,{fontSize:'9px',color:'#f2b632'});
   btn(P,52,58,86,26,'CAMBIAR',0x251d44,()=>P.scene.start('Select'),'8px');
   btn(P,160,58,64,26,'LIBRO',0x251d44,()=>{sfx.click();P.scene.start('Libro',{back:{s:'Mapa',d:d}})},'8px');
   btn(P,264,58,76,26,'CIUDAD',0x251d44,()=>{sfx.click();P.scene.start('Sion',{back:{s:'Mapa',d:d}})},'8px');

@@ -10,7 +10,7 @@ class Batalla extends Phaser.Scene{
   P.enemy=P.add.image(180,132,P.tex(0)).setScale(0);
   P.tweens.add({targets:P.hero,y:292,duration:600,yoyo:true,repeat:-1});
   P.tweens.add({targets:P.enemy,scale:1,duration:600,ease:'Back.easeOut',onComplete:()=>P.tweens.add({targets:P.enemy,y:126,duration:800,yoyo:true,repeat:-1})});
-  T(P,6,12,P.EX?'EL JUICIO FINAL':'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'7px'}).setOrigin(0,.5);
+  T(P,6,12,P.EX?'EL JUICIO FINAL':(ETQ[P.LB]||'unidad').toUpperCase()+' '+(P.bi+1)+' · '+P.B.n,{fontSize:'7px'}).setOrigin(0,.5);
   btn(P,310,12,80,20,muted?'SON: NO':'SON: SI',0x251d44,o=>{muted=!muted;o.set(muted?'SON: NO':'SON: SI');music(!muted)},'8px');
   P.tierT=T(P,180,30,'',{fontSize:'8px',color:'#f2b632'});
   P.ename=T(P,180,45,'',{fontSize:'8px',color:'#ff8a7a'});
@@ -193,7 +193,7 @@ class Batalla extends Phaser.Scene{
   else if(win){P.coins+=10;const a=PG(P.LB)[P.bi]||(PG(P.LB)[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);guardarProg()}
   const nue=HEROES.filter(h=>unlocked(h)&&!had.includes(h)).map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
   P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
-  const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
+  const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡'+(ETQ[P.LB]||'UNIDAD').toUpperCase()+' COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
   if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
   T(P,180,win?330:260,win?(P.EX?'Respondiste ante las 20 acusaciones\ncon la Palabra.\n\n':full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+'+(P.EX?30:10)+' Luz\nLuz: '+P.coins:'Caíste en el '+(P.EX?'juicio, ronda '+(P.tier()+1):'nivel '+(P.lv+1))+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
   const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Select':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);

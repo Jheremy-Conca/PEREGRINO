@@ -2,7 +2,7 @@
 
 Pedido del autor (10 dic 2026): las 28 creencias son **solo un apartado**. Después vienen *El Deseado de todas las gentes*, *El conflicto de los siglos* y otros libros. Este documento fija cómo se organiza el juego para que cada libro nuevo entre sin rehacer el motor.
 
-Estado (10 dic 2026): **pasos 1 a 3 de la sección 9 hechos** (datos por libro, registro por libro y progreso `pgs2`). Falta la pantalla Biblioteca (paso 4) y lo que sigue. Hoy hay un solo libro, `creencias`, y el jugador no nota ningún cambio.
+Estado (10 dic 2026): **pasos 1 a 3 de la sección 9 hechos** (datos por libro, registro por libro y progreso `pgs2`) y **primer libro nuevo jugable: `cc` (El camino a Cristo, 13 unidades, 260 retos)**. En la pantalla de selección hay una estantería de 4 botones: Creencias y Camino a Cristo activos; Conflicto de los siglos y Deseado de todas las gentes apagados («próximamente»). La Biblioteca completa (paso 4) sigue pendiente.
 
 ---
 

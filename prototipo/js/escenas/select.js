@@ -36,19 +36,26 @@ class Select extends Phaser.Scene{
   btn(P,180,405,250,28,'MODO: NORMAL',0x251d44,o=>{P.studio=!P.studio;o.set(P.studio?'MODO ESTUDIO (SIN VIDAS)':'MODO: NORMAL')},'8px');
   // Menú de creencias por páginas (5 por página) para que entren las 28
   // Estantería: libros de la biblioteca. Los que no tienen contenido aún se ven apagados (próximamente).
-  const ESTANTE=[{id:'creencias',t:'CREENCIAS',on:1,i:'LAS 28 CREENCIAS: tu libro activo. Elige una creencia abajo.'},
-   {id:'cc',t:'CAMINO A CRISTO',on:0,i:'EL CAMINO A CRISTO · próximamente. 13 capítulos, uno por unidad.'},
+  const ESTANTE=[{id:'creencias',t:'CREENCIAS',on:1},
+   {id:'cc',t:'CAMINO A CRISTO',on:1},
    {id:'gc',t:'CONFLICTO DE LOS SIGLOS',on:0,i:'EL CONFLICTO DE LOS SIGLOS · próximamente.'},
    {id:'dtg',t:'DESEADO DE TODAS LAS GENTES',on:0,i:'EL DESEADO DE TODAS LAS GENTES · próximamente.'}];
-  ESTANTE.forEach((e,k)=>{const g=btn(P,52+k*85,437,80,30,e.t,e.on?0xf2b632:0x251d44,()=>{sfx.click();if(!e.on)P.info.setText(e.i)},'6px');
-   if(e.on)g.t.setColor('#1b1630');else{g.t.setAlpha(.45);g.r.setAlpha(.55);g.r.setStrokeStyle(3,0x4a3f78)}});
-  const PER=4,NP=Math.ceil(BEL.length/PER);P.pg=0;P.bb=[];
+  P.libro='creencias';P.pg=0;P.bb=[];P.shelf=[];
+  const lista=()=>P.libro==='creencias'?BEL:unidades(P.libro);
+  const PER=4,NP=()=>Math.max(1,Math.ceil(lista().length/PER));
   const draw=()=>{P.bb.forEach(g=>{g.r.destroy();g.t.destroy()});P.bb=[];
-   BEL.slice(P.pg*PER,P.pg*PER+PER).forEach((b,k)=>{const i=P.pg*PER+k;const g=btn(P,180,478+k*28,300,24,'CREENCIA '+(i+1)+': '+(b.ok?b.n:'PRÓXIMAMENTE'),b.ok?0xf2b632:0x251d44,()=>{if(!P.pick||!b.ok)return;music(true);P.scene.start('Mapa',{hero:P.pick,libro:'creencias',b:i,studio:P.studio})},'8px');if(b.ok)g.t.setColor('#1b1630');else g.t.setAlpha(.5);P.bb.push(g)});
-   P.pl.setText('PÁGINA '+(P.pg+1)+' / '+NP);P.prev.r.setAlpha(P.pg>0?1:.35);P.next.r.setAlpha(P.pg<NP-1?1:.35)};
+   const L=lista(),et=(ETQ[P.libro]||'unidad').toUpperCase();
+   L.slice(P.pg*PER,P.pg*PER+PER).forEach((b,k)=>{const i=P.pg*PER+k;const g=btn(P,180,478+k*28,300,24,et+' '+(i+1)+': '+(b.ok?b.n:'PRÓXIMAMENTE'),b.ok?0xf2b632:0x251d44,()=>{if(!P.pick||!b.ok)return;music(true);P.scene.start('Mapa',{hero:P.pick,libro:P.libro,b:i,studio:P.studio})},'8px');if(b.ok)g.t.setColor('#1b1630');else g.t.setAlpha(.5);P.bb.push(g)});
+   P.pl.setText('PÁGINA '+(P.pg+1)+' / '+NP());P.prev.r.setAlpha(P.pg>0?1:.35);P.next.r.setAlpha(P.pg<NP()-1?1:.35)};
+  const pintaEstante=()=>P.shelf.forEach((g,k)=>{const e=ESTANTE[k],sel=e.id===P.libro;
+   g.r.setFillStyle(sel?0xf2b632:0x251d44).setAlpha(e.on?1:.55);g.r.setStrokeStyle(3,e.on?(sel?0xfff1b8:0x8d82c4):0x4a3f78);g.t.setColor(sel?'#1b1630':'#f4e4bc').setAlpha(e.on?1:.45)});
+  ESTANTE.forEach((e,k)=>{P.shelf.push(btn(P,52+k*85,437,80,30,e.t,0x251d44,()=>{sfx.click();
+   if(!e.on){P.info.setText(e.i);return}
+   if(P.libro!==e.id){P.libro=e.id;P.pg=0;pintaEstante();draw();P.info.setText(e.id==='cc'?'EL CAMINO A CRISTO: 13 capítulos. Elige uno abajo.':'LAS 28 CREENCIAS: elige una creencia abajo.')}},'6px'))});
   P.pl=T(P,180,592,'',{fontSize:'8px',color:'#c9b98f'});
   P.prev=btn(P,62,592,64,24,'<',0x251d44,()=>{if(P.pg>0){sfx.click();P.pg--;draw()}},'10px');
-  P.next=btn(P,298,592,64,24,'>',0x251d44,()=>{if(P.pg<NP-1){sfx.click();P.pg++;draw()}},'10px');
+  P.next=btn(P,298,592,64,24,'>',0x251d44,()=>{if(P.pg<NP()-1){sfx.click();P.pg++;draw()}},'10px');
+  pintaEstante();
   draw();
   T(P,180,626,'Versión beta · contenido en revisión doctrinal',{fontSize:'7px',color:'#a79bd6'})
  }

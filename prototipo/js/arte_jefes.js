@@ -10,7 +10,7 @@ const JEFEV={
  'SAULO DE TARSO':{v:{sk:'media',hair:'corto',hc:0x1b1630,head:'tela',hd:0xf4e4bc,hd2:0x2d4f9c,beard:'corta',bc:0x1b1630,body:'larga',c1:0xf4e4bc,c2:0x2d4f9c,c3:0x4a3220,item:'cadenas',mal:1},T:'pab'},
  'NABUCODONOSOR':{v:{sk:'media',hair:'rizado',hc:0x1b1630,head:'coronaAlta',hd:0xf2b632,hd2:0xc8323c,beard:'rizada',bc:0x1b1630,bc2:0x4a3220,body:'larga',c1:0x5a3b6b,c2:0xf2b632,c3:0xf2b632,item:'cetro',mal:1},T:'nab',alza:1},
  'SANBALAT':{v:{sk:'media',hair:'corto',hc:0x2a1a10,head:'turbante',hd:0x2f4a34,hd2:0x6f9a4a,beard:'corta',bc:0x2a1a10,body:'larga',c1:0x2f4a34,c2:0x6f9a4a,c3:0x4a3220,item:'pergamino',mal:1}},
- 'GOLIAT':{v:{sk:'oscura',hair:'corto',hc:0x1b1630,head:'casco',hd:0xb07a52,hd2:0x6b4a2b,beard:'corta',bc:0x1b1630,body:'armadura',c1:0x8a5a2b,c2:0xb07a52,c3:0x4a3220,item:'lanza',mal:1}},
+ 'GOLIAT':{v:{sk:'oscura',hair:'corto',hc:0x1b1630,head:'casco',hd:0xb07a52,hd2:0x6b4a2b,beard:'corta',bc:0x1b1630,body:'armadura',c1:0x8a5a2b,c2:0xb07a52,c3:0x4a3220,item:'lanzaC',mal:1},p:6}, // gigante: píxeles más grandes
  'EL FARAÓN':{v:{sk:'media',hair:'calvo',hc:0x1b1630,head:'tela',hd:0xf2b632,hd2:0x2d4f9c,beard:'corta',bc:0x2d4f9c,body:'larga',c1:0xf4e4bc,c2:0xf2b632,c3:0xf2b632,item:'cetro',mal:1}},
  'DIÓTREFES':{v:{sk:'media',hair:'corto',hc:0x6a6c80,head:'gorro',hd:0x5a3b6b,hd2:0xf2b632,beard:'corta',bc:0x6a6c80,body:'larga',c1:0x5a3b6b,c2:0xf2b632,c3:0xf2b632,alza:1,mal:1}},
  'ANÁS Y CAIFÁS':{dos:[{sk:'media',hair:'corto',hc:0xe8e8e8,head:'mitra',beard:'larga',bc:0xe8e8e8,body:'sacerdote',c1:0x2d4f9c,c2:0xf2b632,c3:0x2d4f9c,mal:1},{sk:'media',hair:'corto',hc:0x1b1630,head:'mitra',beard:'corta',bc:0x1b1630,body:'sacerdote',c1:0x8a2b2b,c2:0xf2b632,c3:0x8a2b2b,mal:1}]},
@@ -75,7 +75,7 @@ function jefePersona(sc,key,e,heroeT){
   a.forEach((r,y)=>r.forEach((c,x)=>{if(c!=null)G[y][x]=c}));
   b.forEach((r,y)=>r.forEach((c,x)=>{if(c!=null)G[y][x+HW+2]=c}));
   pintar(sc,key,recortar(contorno(G)),4);return}
- pintar(sc,key,recortar(contorno(dibujarHeroe({v:e.v}))),5)
+ pintar(sc,key,recortar(contorno(dibujarHeroe({v:e.v}))),e.p||5)
 }
 function mkBosses(sc){
  BEL.forEach((b,bi)=>{if(!b.ok)return;

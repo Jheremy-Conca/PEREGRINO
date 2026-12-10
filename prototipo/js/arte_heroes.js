@@ -34,6 +34,7 @@ const OBJ={
  copa:[12,9,["yyyy","yYYy",".yy.",".yy.","yyyy"]],
  espada:[13,4,["s","s","s","s","s","s","s","s","y","yk","b"]],
  lanza:[13,0,["S","s",...Array(18).fill("b")]],
+ lanzaC:[13,4,["S","s",...Array(14).fill("b")]],
  orbe:[12,8,[".pp.","pwpp","pppp",".pp."]],
  cadenas:[12,10,["s.s.",".s.s","s.s.",".s.s"]],
  yugo:[11,8,["bbbbbb","b....b"]],

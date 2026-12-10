@@ -142,12 +142,21 @@ class Batalla extends Phaser.Scene{
   if(q.p)P.read=true;
   const c=P.ovl=P.add.container(0,0).setDepth(40);
   const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
-  const pa=P.add.rectangle(180,270,320,340,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
-  const t1=T(P,180,128,'PERGAMINO · '+q.ref,{fontSize:'9px',color:'#6b4a2b',wordWrap:{width:290}});
-  const t2=T(P,180,250,q.p||'Este nodo no tiene pergamino. Razona con lo que ya investigaste.',{fontSize:'9px',color:'#1b1630',wordWrap:{width:290},lineSpacing:8});
-  const t3=T(P,180,356,'Paráfrasis de prueba. En el juego real se lee el texto bíblico completo. Leer antes de responder da +2 Luz.',{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:290},lineSpacing:4});
-  const cb=btn(P,180,420,160,40,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
-  c.add([bg,pa,t1,t2,t3,cb.r,cb.t]);sfx.click()
+  const pa=P.add.rectangle(180,296,330,452,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
+  const t1=T(P,180,92,'PERGAMINO · '+q.ref,{fontSize:'8px',color:'#6b4a2b',wordWrap:{width:296},lineSpacing:4});
+  // El texto se reparte en páginas de unos 520 caracteres (corta en palabras)
+  const txt=q.p||'Este reto no tiene pergamino. Razona con lo que ya investigaste.',pg=[];
+  let cur='';txt.split(/(\s+)/).forEach(w=>{if((cur+w).length>520&&cur.trim()){pg.push(cur.trim());cur=w.trim()?w:''}else cur+=w});if(cur.trim())pg.push(cur.trim());
+  P.pgi=0;
+  const t2=T(P,180,118,'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:296},lineSpacing:6,align:'left'}).setOrigin(.5,0);
+  const lab=T(P,180,462,'',{fontSize:'7px',color:'#6b4a2b'});
+  const t3=T(P,180,430,q.r?'Reina-Valera 1909 (dominio público). Leer antes de responder da +2 Luz.':'Paráfrasis de prueba. Leer antes de responder da +2 Luz.',{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:296},lineSpacing:4});
+  const show=()=>{t2.setText(pg[P.pgi]||'');lab.setText(pg.length>1?'PÁGINA '+(P.pgi+1)+' / '+pg.length:'');
+   pv.show(pg.length>1);nx.show(pg.length>1);pv.r.setAlpha(P.pgi>0?1:.35);nx.r.setAlpha(P.pgi<pg.length-1?1:.35)};
+  const pv=btn(P,60,462,56,22,'<',0x251d44,()=>{if(P.pgi>0){P.pgi--;sfx.click();show()}},'9px');
+  const nx=btn(P,300,462,56,22,'>',0x251d44,()=>{if(P.pgi<pg.length-1){P.pgi++;sfx.click();show()}},'9px');
+  const cb=btn(P,180,496,160,34,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
+  c.add([bg,pa,t1,t2,t3,lab,pv.r,pv.t,nx.r,nx.t,cb.r,cb.t]);show();sfx.click()
  }
  ability(){
   const P=this;if(P.abUsed||P.lock)return;const k=P.H.t;

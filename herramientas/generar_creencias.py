@@ -14,6 +14,9 @@ Para agregar una creencia: escríbela en el JSON (con sus 4 dibujos de jefe) y c
 import json, re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from texto_biblico import pasaje  # texto bíblico real (Reina-Valera 1909)
+
 RAIZ = Path(__file__).resolve().parent.parent
 JSON = RAIZ / "contenido" / "creencias.json"
 PROTO = RAIZ / "prototipo"
@@ -26,11 +29,21 @@ def js(v):
     return json.dumps(v, ensure_ascii=False)
 
 
+SIN_TEXTO = []  # citas que no se pudieron resolver (se usa la paráfrasis del JSON)
+
+
 def reto(x):
+    # El pergamino es el texto bíblico real de la referencia; si la cita no es un pasaje
+    # (p. ej. «Cap. 24 del libro») o es demasiado larga, se usa el campo "pergamino" del JSON.
+    real = pasaje(x["referencia"])
+    if real is None and x.get("pergamino") and re.search(r"\d+:\d+", x["referencia"]):
+        SIN_TEXTO.append(x["referencia"])
+    perg = real or x.get("pergamino")
+    r = 1 if real else 0
     if x["tipo"] == "opcion":
-        args = [x["enunciado"], x["respuestaCorrecta"], x["distractores"], x["referencia"], x["explicacion"], x.get("pergamino")]
+        args = [x["enunciado"], x["respuestaCorrecta"], x["distractores"], x["referencia"], x["explicacion"], perg, r]
         return "  op(" + ",".join(js(a) for a in args) + ")"
-    args = [x["enunciado"], x["secuenciaCorrecta"], x["referencia"], x["explicacion"], x.get("pergamino")]
+    args = [x["enunciado"], x["secuenciaCorrecta"], x["referencia"], x["explicacion"], perg, r]
     return "  od(" + ",".join(js(a) for a in args) + ")"
 
 
@@ -91,6 +104,8 @@ def main():
         ruta.write_text(archivo(c), encoding="utf-8")
         print(f"Creencia {c['numero']}: {sum(len(nv['nodos']) for nv in c['niveles'])} retos -> {ruta.relative_to(RAIZ)}")
     actualizar_index([c["numero"] for c in creencias])
+    if SIN_TEXTO:
+        print("Pasajes largos con paráfrasis (conviene acortar la cita):", "; ".join(sorted(set(SIN_TEXTO))))
 
 
 if __name__ == "__main__":

@@ -1154,6 +1154,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 4,
+   "nombre": "«Un salvador os es nacido»",
+   "nombreCorto": "UN SALVADOR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Antorcha de los Pastores",
+   "fuente": "Capítulo 4 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "En la noche de Belén, la claridad de Dios rodeó a los humildes que velaban.",
+   "piezaReferencia": "Lucas 2:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La noche de Belén",
+     "jefe": "LA POSADA LLENA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta de madera cerrada con un letrero de «sin lugar».",
+      "mentira": "«No hay sitio para ti: el mundo ya está ocupado con lo suyo.»",
+      "comoVencerlo": "Cristo nació en lo humilde y atrae por la belleza de la verdad, no por el brillo (Lc 2:7)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Cristo rehuyó toda ostentación externa?",
+       "respuestaCorrecta": "Para que solo la verdad celestial atrajera a sus seguidores",
+       "distractores": [
+        "Porque los romanos lo habrían tomado por un rival político",
+        "Porque todavía no conocía por completo su misión en la tierra",
+        "Para evitar que los ángeles intervinieran durante su niñez"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Ni las riquezas ni la honra del mundo pueden librar a un alma de la muerte; por eso nada terrenal debía atraer a la gente hacia Jesús.",
+       "pergamino": "Paráfrasis del capítulo 4: El Rey de gloria veló su majestad para que su persona no fuese objeto de atracción. Rehuyó la ostentación porque ninguna riqueza, honra ni grandeza humana salva a nadie de la muerte; solo la verdad celestial debía atraer a sus seguidores, y quería ser aceptado por el testimonio de la Palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:11):\n«Que os ha nacido hoy, en la ciudad de David, un ____, que es CRISTO el Señor.»",
+       "respuestaCorrecta": "Salvador",
+       "distractores": [
+        "Profeta",
+        "Libertador",
+        "Rey"
+       ],
+       "referencia": "Lucas 2:11",
+       "explicacion": "El ángel anunció a los pastores el título esencial del Niño: Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste señala el capítulo 4 entre el cielo y Jerusalén esa noche?",
+       "respuestaCorrecta": "Los ángeles se asombraban; Jerusalén no se preparaba",
+       "distractores": [
+        "Los ángeles dudaban del plan y Jerusalén lo celebraba",
+        "Ambos esperaban al Mesías con la misma alegría",
+        "Los ángeles lo ignoraban y los sacerdotes lo anunciaban"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "El pueblo con la ley y los profetas, el culto diario y el cordero cada mañana, no sabía que estaba por ocurrir el mayor suceso de los siglos.",
+       "pergamino": "Paráfrasis del capítulo 4: Los ángeles fueron a la tierra del pueblo elegido, donde había brillado la luz de la profecía, y vieron con asombro la indiferencia de la nación. Los sacerdotes repetían ritos sin sentido, ocupados en riquezas y honra, y solo unos pocos anhelaban ver al Invisible: a ellos fue enviada la embajada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Miqueas 5:2, ¿cómo describe el profeta a Aquel que saldría de Belén?",
+       "respuestaCorrecta": "Sus salidas son desde el principio, desde los días del siglo",
+       "distractores": [
+        "Será pequeño y desconocido para siempre en Israel en la práctica",
+        "Nacerá en Jerusalén entre los príncipes de Judá",
+        "Gobernará solamente a Belén y a la tribu de Judá"
+       ],
+       "referencia": "Miqueas 5:2",
+       "explicacion": "El Niño de Belén es también el eterno: su origen está en los días de la eternidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los hechos de la noche de Belén:",
+       "secuenciaCorrecta": [
+        "José y María no hallan lugar en la atestada posada",
+        "Nace el Redentor en un tosco edificio para bestias",
+        "Los ángeles anuncian las nuevas a pastores que velaban",
+        "Los pastores van, hallan al niño y cuentan lo visto"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Nadie en la ciudad real los honró; la noticia fue primero para los que velaban en el campo.",
+       "pergamino": "Paráfrasis del capítulo 4: Cansados y sin hogar, José y María recorrieron la calle estrecha sin hallar sitio y se refugiaron donde se guardaban las bestias. Allí nació el Redentor. Sin que los hombres lo supieran, el cielo se llenó de regocijo y la noticia fue dada a unos pastores."
+      }
+     ],
+     "dibujo": [
+      ".......AA.........",
+      "......A..A........",
+      ".......AA.........",
+      "...aaaaaaaaaaaa...",
+      "...aAAAAAAAAAAa...",
+      "....AAAAAAAAAA....",
+      "....ARRAAAARRA....",
+      "....AAAAAAAAAA....",
+      "....APKPKPKPKA....",
+      "....APPPPPPPPA....",
+      "....AAAAAAAAAA....",
+      "...aaaaaaaaaaaa...",
+      "..aaaaaaaaaaaaaa..",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje para los humildes",
+     "jefe": "EL RUMOR DE LA RUTINA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una rueda de molino que gira sin parar sobre un rollo cerrado.",
+      "mentira": "«Hoy es un día más: no hay nada que merezca tu atención.»",
+      "comoVencerlo": "Dios envía su luz a quienes la buscan con sencillez (Lc 2:8-11)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué dio el ángel a los pastores la señal del pesebre?",
+       "respuestaCorrecta": "Para prepararlos a reconocerlo humilde y pobre",
+       "distractores": [
+        "Para que lo buscaran solamente en palacios y templos",
+        "Para anunciar que sería un rey sin poder alguno",
+        "Para pedirles que guardaran silencio hasta su juventud"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Con el anuncio venían visiones de poder y triunfo; la señal los preparó para hallarlo humilde.",
+       "pergamino": "Paráfrasis del capítulo 4: Al oír que había nacido el Libertador, los pastores pensaron en poder, exaltación y triunfo. Por eso el ángel les dio una señal sencilla: un niño envuelto en pañales y acostado en un pesebre. Así los preparó para reconocer a su Salvador en la pobreza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:14):\n«Gloria en las alturas á Dios, y en la tierra ____, buena voluntad para con los hombres.»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "justicia",
+        "poder",
+        "luz"
+       ],
+       "referencia": "Lucas 2:14",
+       "explicacion": "El canto de los ángeles une la gloria de Dios con la paz para los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el ángel por consideración a la debilidad de los pastores?",
+       "respuestaCorrecta": "Los calmó y les dio tiempo para habituarse a la luz",
+       "distractores": [
+        "Los durmió para que recibieran el mensaje en sueños",
+        "Los llevó de inmediato a Belén sin darles explicación",
+        "Los envió a avisar al sumo sacerdote del templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "El mensajero celestial primero los tranquilizó y les dijo cómo hallar a Jesús; recién después apareció el coro.",
+       "pergamino": "Paráfrasis del capítulo 4: Con tierna consideración por la debilidad humana, el ángel calmó los temores de los pastores, les indicó cómo hallar a Jesús y les dio tiempo para acostumbrarse a la luz divina. Entonces el gozo y la gloria ya no pudieron ocultarse: toda la llanura quedó iluminada por las huestes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 2:10, ¿para quién eran las «nuevas de gran gozo»?",
+       "respuestaCorrecta": "Para todo el pueblo",
+       "distractores": [
+        "Solo para los pastores de Belén",
+        "Solo para la tribu de Judá",
+        "Para los sacerdotes del templo"
+       ],
+       "referencia": "Lucas 2:10",
+       "explicacion": "El mensaje de Belén no se limita a una clase ni a una tribu: es para todo el pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena en los campos de Belén:",
+       "secuenciaCorrecta": [
+        "Los pastores hablan del Salvador prometido durante la noche",
+        "Aparece el ángel y la claridad de Dios los rodea",
+        "La llanura se ilumina con el canto de las huestes divinas",
+        "Los ángeles se van y los pastores deciden ir a Belén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Eran hombres comunes con ocupaciones ordinarias; el cielo no está más lejos hoy.",
+       "pergamino": "Paráfrasis del capítulo 4: Los pastores velaban donde David apacentó sus rebaños y hablaban del Salvador prometido. De pronto el ángel los cercó de resplandor y el coro llenó la llanura. Cuando la luz se disipó, quedó en su memoria el cuadro más resplandeciente, y fueron aprisa a Belén."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El que se humilló",
+     "jefe": "EL ORGULLO HUMANO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una torre de piedra que se alza para mirar por encima de todos.",
+      "mentira": "«Dios no se rebajaría tanto: la humildad es debilidad.»",
+      "comoVencerlo": "Cristo cambió el trono del cielo por el pesebre y aceptó nuestra humanidad (Fil 2:7)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué humanidad aceptó Jesús, según el capítulo 4?",
+       "respuestaCorrecta": "La de una raza debilitada por cuatro mil años de pecado",
+       "distractores": [
+        "La de Adán antes de la caída, en el Edén",
+        "Una humanidad especial, libre de toda debilidad en la práctica",
+        "La de un ángel con apariencia humana"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Sería una humillación casi infinita hacerse hombre aun en el Edén; Jesús vino cuando la especie estaba debilitada.",
+       "pergamino": "Paráfrasis del capítulo 4: Habría sido casi infinita humillación para el Hijo de Dios tomar la naturaleza humana aun cuando Adán era inocente. Pero Jesús aceptó la humanidad cuando la especie estaba debilitada por cuatro mil años de pecado, y como cualquier hijo de Adán aceptó los efectos de la ley de la herencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 2:14):\n«...por cuanto los hijos participaron de carne y sangre, él también ____ de lo mismo»",
+       "respuestaCorrecta": "participó",
+       "distractores": [
+        "huyó",
+        "prescindió",
+        "se apartó"
+       ],
+       "referencia": "Hebreos 2:14",
+       "explicacion": "Cristo compartió nuestra condición para vencer por la muerte al que tenía su imperio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué aceptó Cristo los efectos de la herencia humana?",
+       "respuestaCorrecta": "Para compartir nuestras tentaciones y darnos ejemplo",
+       "distractores": [
+        "Para quedar libre de ellos por su origen divino",
+        "Para heredar el trono de David por derecho de sangre",
+        "Para probar que la ley de la herencia es injusta"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "La historia de sus antepasados terrenales muestra qué efectos traía esa herencia; él la asumió para acompañarnos.",
+       "pergamino": "Paráfrasis del capítulo 4: Como cualquier hijo de Adán, Jesús aceptó los efectos de la gran ley de la herencia. La historia de sus antepasados demuestra cuáles eran. Vino con tal herencia para compartir nuestras penas y tentaciones y darnos el ejemplo de una vida sin pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 4:5, ¿para qué envió Dios a su Hijo bajo la ley?",
+       "respuestaCorrecta": "Para redimir a los que estaban bajo la ley",
+       "distractores": [
+        "Para anular la ley y librarnos de toda obediencia",
+        "Para fundar un nuevo templo en Jerusalén",
+        "Para dar a Israel un reino terrenal sobre los gentiles"
+       ],
+       "referencia": "Gálatas 4:5",
+       "explicacion": "El Hijo se hizo súbdito de la ley para rescatarnos y darnos la adopción de hijos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descenso del Hijo según el capítulo 4:",
+       "secuenciaCorrecta": [
+        "Cambia el trono del cielo por el pesebre de un establo",
+        "Acepta la humanidad debilitada por cuatro mil años de pecado",
+        "Afronta la batalla de cada hijo de Adán, con riesgo de perderse",
+        "Abre la senda de la vida segura para nuestros pequeñuelos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Dios corrió el riesgo, por amor, para que la senda de la vida quedara asegurada.",
+       "pergamino": "Paráfrasis del capítulo 4: El Hijo cambió el trono por el pesebre y la compañía de los ángeles por la de las bestias. Aceptó la humanidad debilitada y afrontó los peligros de la vida común, aun a riesgo de la pérdida eterna, para que la senda de la vida quedase asegurada para nuestros hijos."
+      }
+     ],
+     "dibujo": [
+      "...G.......G......",
+      "..GGG.....GGG.....",
+      "..GRG.....GRG.....",
+      "..GGG.....GGG.....",
+      ".GGGGG...GGGGG....",
+      "..G.G.....G.G.....",
+      ".SSSSSSSSSSSSSS...",
+      "..BBBBBBBBBBBBB.BB",
+      ".BBBBBBBBBBBBBBBBK",
+      ".BBBBBBBBBBBBBB.BB",
+      "..B..B.....B..B...",
+      "..B..B.....B..B...",
+      "..b..b.....b..b...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El corazón del Padre",
+     "jefe": "SATANÁS, EL DESTRONADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra con corona rota que mira al niño con odio.",
+      "mentira": "«Un pesebre no es digno de Dios: nadie se humillaría tanto.»",
+      "comoVencerlo": "El sacrificio de Belén es solo el comienzo de la condescendencia del amor (cap. 4)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Pasemos pues hasta Bethlehem, y veamos esto que ha sucedido».\n¿Quién lo dijo, según Lucas 2:15?",
+       "respuestaCorrecta": "Los pastores, cuando se fueron los ángeles",
+       "distractores": [
+        "José y María, al llegar a la posada según los escribas",
+        "Los magos, al ver la estrella",
+        "Los sacerdotes del templo"
+       ],
+       "referencia": "Lucas 2:15",
+       "explicacion": "Los pastores respondieron con fe y fueron aprisa a ver lo que el Señor les había manifestado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 19:6):\n«...Aleluya: porque reinó el Señor nuestro Dios ____.»",
+       "respuestaCorrecta": "Todopoderoso",
+       "distractores": [
+        "Altísimo",
+        "Eterno",
+        "Santísimo ya"
+       ],
+       "referencia": "Apocalipsis 19:6",
+       "explicacion": "El himno de Belén se repetirá multiplicado cuando el Sol de justicia aparezca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Un niño en un pesebre no es digno de Dios». ¿Qué responde el capítulo 4?",
+       "respuestaCorrecta": "Es solo el comienzo de un amor que se rebajó por nosotros",
+       "distractores": [
+        "Tiene razón: Dios nunca debió humillarse tanto",
+        "Fue un accidente: los hombres no le dieron lugar a propósito",
+        "Es solo un símbolo: Jesús no necesitó nacer como niño"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "El pesebre asombra, pero fue solo el comienzo de su maravillosa condescendencia: aceptó nuestra naturaleza caída.",
+       "pergamino": "Paráfrasis del capítulo 4: El sacrificio de cambiar el trono por el pesebre asombra, y la presunción y el orgullo humanos quedan reprendidos. Sin embargo, eso fue solo el principio de su condescendencia: se revistió de una humanidad debilitada para compartir nuestras tentaciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué odió Satanás a Cristo, según el capítulo 4?",
+       "respuestaCorrecta": "Por su posición en el cielo, y más al verse destronado",
+       "distractores": [
+        "Porque Cristo lo había traicionado antes de la caída",
+        "Porque Cristo rechazó ser el rey del cielo",
+        "Por envidia del amor de los ángeles hacia los hombres ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Satanás odió a Aquel que se comprometió a redimir a una raza de pecadores, y a quien vio bajar a un mundo que pretendía dominar.",
+       "pergamino": "Paráfrasis del capítulo 4: En el cielo, Satanás odiaba a Cristo por su posición, y lo odió más cuando se vio destronado. Odiaba a quien se había comprometido a redimir a una raza de pecadores. Aun así, Dios permitió que su Hijo bajara como niño impotente al mundo que Satanás pretendía dominar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 4 sobre el corazón de un padre:",
+       "secuenciaCorrecta": [
+        "El padre humano tiembla por el futuro de su hijito",
+        "Anhela escudarlo de Satanás y de las tentaciones",
+        "Dios entrega a su Hijo a un conflicto más acerbo",
+        "Así la senda de la vida queda segura para los pequeños"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 4",
+       "explicacion": "Si un padre humano teme por su hijo, ¡cuánto más costó al Padre entregar al suyo!",
+       "pergamino": "Paráfrasis del capítulo 4: El padre mira el rostro de su hijito y tiembla por los peligros de la vida; quisiera protegerlo del poder de Satanás. Pero Dios entregó a su Hijo unigénito a un conflicto más severo y a un riesgo más espantoso, a fin de que la senda de la vida quedase asegurada para nuestros pequeñuelos."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGG....",
+      "..G...G.G.G...G...",
+      "..G..GGGGGGG..G...",
+      "...G.FFFFFFF.G....",
+      ".....FRFFFRF......",
+      ".....FFFFFFF......",
+      ".....FFbbbFF......",
+      "......bbbbb.......",
+      "...VVVVVVVVVVVV...",
+      ".FFVVVVGVVVVVVFF..",
+      "...VVVVGVVVVVV....",
+      "...VVVVGVVVVVV....",
+      "..VVVVVGVVVVVVV...",
+      "..VVVVVVVVVVVVV..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "La dedicación",
+   "nombreCorto": "LA DEDICACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Altar de los Primogénitos",
+   "fuente": "Capítulo 5 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "El Primogénito del cielo fue presentado en el templo para redimirnos.",
+   "piezaReferencia": "Lucas 2:32",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Presentado al Señor",
+     "jefe": "LA RUTINA SIN VISIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote de piedra con los ojos vendados que firma un rollo.",
+      "mentira": "«Es una ceremonia más de todos los días: nada especial.»",
+      "comoVencerlo": "Dios obra aun cuando los dirigentes no lo ven (Lc 2:22)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofrenda presentaron José y María por Jesús?",
+       "respuestaCorrecta": "Un par de tórtolas o pichones: la ofrenda de los pobres",
+       "distractores": [
+        "Un cordero de un año y un pichón, como los ricos",
+        "Un becerro sin defecto y oro para el templo",
+        "Doce panes de la proposición y una vasija de aceite así"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "La ley permitía a los pobres traer tórtolas o pichones en lugar del cordero; por eso el sacerdote no vio nada especial.",
+       "pergamino": "Paráfrasis del capítulo 5: La ley exigía un cordero de un año y un pichón, pero admitía un par de tórtolas o pichones si los padres eran pobres. José y María, vestidos como humildes galileos, trajeron la ofrenda de las clases más pobres, y nada en su aspecto llamó la atención del sacerdote."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 13:2):\n«Santifícame todo primogénito... así de los hombres como de los animales: ____ es.»",
+       "respuestaCorrecta": "mío",
+       "distractores": [
+        "tuyo",
+        "suyo",
+        "nuestro"
+       ],
+       "referencia": "Éxodo 13:2",
+       "explicacion": "Dios reclama al primogénito como suyo, señal del Primogénito del cielo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo 5 sobre el cuerpo de Jesús, a partir de las ofrendas sin mácula?",
+       "respuestaCorrecta": "Estaba libre de toda deformidad: sano y fuerte",
+       "distractores": [
+        "Nació débil y enfermizo para compartir nuestros males",
+        "Era distinto al nuestro por ser Dios, aunque aparentaba salud",
+        "Su salud dependía de milagros constantes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Las ofrendas representaban a Cristo y debían ser sin mácula; por eso su organismo no tuvo defecto alguno.",
+       "pergamino": "Paráfrasis del capítulo 5: Las ofrendas debían ser sin mácula porque representaban a Cristo. De ello se deduce que Jesús estaba exento de toda deformidad física: su cuerpo era sano y fuerte, y vivió en armonía con las leyes de la naturaleza, ejemplo de lo que Dios quiere para toda la humanidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 12:13, ¿qué haría Dios al ver la sangre en las casas?",
+       "respuestaCorrecta": "Pasaría de largo y no habría plaga de mortandad",
+       "distractores": [
+        "Enviaría un ángel a escoltarlos en el viaje",
+        "Esperaría a que salieran de Egipto para castigar",
+        "Heriría solo a los animales de cada casa"
+       ],
+       "referencia": "Éxodo 12:13",
+       "explicacion": "La sangre del cordero fue la señal de protección: el ángel pasó de largo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la presentación de Jesús en el templo:",
+       "secuenciaCorrecta": [
+        "La familia llega al templo con la ofrenda de los pobres",
+        "El sacerdote toma al niño y lo sostiene ante el altar",
+        "Inscribe el nombre «Jesús» en el rollo de los primogénitos",
+        "Devuelve el niño a su madre sin sospechar quién era"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Al registrar ese nombre, el sacerdote registró al fundamento de toda la economía judaica.",
+       "pergamino": "Paráfrasis del capítulo 5: Cumplida la ceremonia oficial, el sacerdote tomó al niño en sus brazos, lo sostuvo ante el altar y lo devolvió a su madre; luego inscribió «Jesús» en el rollo de los primogénitos. No sospechó que sostenía a la Majestad del cielo, el Rey de gloria."
+      }
+     ],
+     "dibujo": [
+      "........A.........",
+      ".......A.A........",
+      "........A.........",
+      ".......A..........",
+      "........K.........",
+      ".....ggggggg......",
+      "...ggggggggggg....",
+      "..gggRRgggRRggg...",
+      "..ggggggggggggggg.",
+      "..ggggKKKKggggg.gg",
+      "...ggggggggggg..g.",
+      "....gggggggggggg..",
+      "......bbbbb.......",
+      ".....bbbbbbb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El nombre inscrito",
+     "jefe": "EL VELO DEL SACERDOTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una cortina gris que cubre un altar encendido.",
+      "mentira": "«No hay nada que ver: es un niño pobre como tantos.»",
+      "comoVencerlo": "Las cosas espirituales se disciernen espiritualmente (cap. 5)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no reconoció el sacerdote a Jesús?",
+       "respuestaCorrecta": "Vio solo a una pareja pobre y no leyó el misterio",
+       "distractores": [
+        "Porque Jesús aún no había sido circuncidado según los escribas",
+        "Porque José y María no dijeron su nombre",
+        "Porque otro sacerdote atendió a la familia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "La presentación de niños era escena común; el sacerdote solo se fijaba en señales de riqueza o posición.",
+       "pergamino": "Paráfrasis del capítulo 5: Día tras día el sacerdote cumplía la rutina casi sin atender a padres ni niños, salvo que notara riqueza o alta posición. José y María eran pobres: no vio sino a un hombre y a una mujer con ropas humildes. No leyó el misterio que el velo ocultaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:30-31):\n«Porque han visto mis ojos tu ____, la cual has aparejado en presencia de todos los pueblos»",
+       "respuestaCorrecta": "salvación",
+       "distractores": [
+        "gloria",
+        "promesa ya",
+        "luz"
+       ],
+       "referencia": "Lucas 2:30-31",
+       "explicacion": "Simeón vio en brazos al Salvador preparado para todos los pueblos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué títulos da el capítulo 5 al niño cuyo nombre se inscribió?",
+       "respuestaCorrecta": "El Deseado de todas las gentes y la Estrella de la Mañana",
+       "distractores": [
+        "Profeta de Nazaret, maestro de la ley e hijo de José allí",
+        "Sumo sacerdote de Leví y heredero de Aarón",
+        "Libertador de Roma y juez de los gentiles"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Era la Simiente prometida, Shiloh, el YO SOY que guió a Israel en la columna de nube y fuego.",
+       "pergamino": "Paráfrasis del capítulo 5: El niño de brazos era la Simiente prometida, Shiloh el pacificador, el YO SOY que guió a Israel en la nube y el fuego, el Deseado de todas las gentes, la Raíz y la Estrella de la Mañana. Su nombre, inscrito como Hermano nuestro, era la esperanza de la humanidad caída."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 7:24, ¿por qué tiene Cristo un sacerdocio inmutable?",
+       "respuestaCorrecta": "Porque permanece para siempre",
+       "distractores": [
+        "Porque descendió de la tribu de Leví",
+        "Porque fue consagrado por Aarón",
+        "Porque ofreció un sacrificio cada año"
+       ],
+       "referencia": "Hebreos 7:24",
+       "explicacion": "Su sacerdocio no pasa a nadie porque él vive para siempre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo el nombre de Jesús se une a la redención:",
+       "secuenciaCorrecta": [
+        "La sangre del cordero salvó a los primogénitos en Egipto",
+        "La ley de presentarlos recordaba aquel libramiento",
+        "Señalaba una liberación mayor del unigénito Hijo de Dios",
+        "La sangre de Cristo tiene poder para salvar al mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "El rito apuntaba más allá de sí mismo: el tipo llegaba a su prototipo.",
+       "pergamino": "Paráfrasis del capítulo 5: La dedicación de los primogénitos recordaba el libramiento de Egipto y, a la vez, prefiguraba una liberación mayor. Como la sangre en los dinteles salvó a los primogénitos, la sangre de Cristo tiene poder para salvar al mundo; el sistema de ofrendas envejecía y la sombra llegaba a su substancia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Simeón y Ana",
+     "jefe": "EL ORGULLO DE LOS DIRIGENTES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un trono vacío adornado de joyas con un letrero de «sabemos más».",
+      "mentira": "«Quienes ocupan los puestos más altos son los que mejor ven la luz.»",
+      "comoVencerlo": "Los humildes que estudiaron las profecías reconocieron al Salvador (Lc 2:25-38)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué había recibido Simeón del Espíritu Santo?",
+       "respuestaCorrecta": "No vería la muerte antes de ver al Cristo del Señor",
+       "distractores": [
+        "La orden de ir a Egipto a recibir al Mesías",
+        "La señal de una estrella para reconocer al niño así",
+        "La visión de un templo restaurado en su vejez"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Simeón comprendió la advertencia del Espíritu y supo que el niño de aquella familia pobre era la Consolación de Israel.",
+       "pergamino": "Paráfrasis del capítulo 5: Simeón era justo y pío y esperaba la consolación de Israel. Había recibido respuesta del Espíritu: no vería la muerte antes de ver al Cristo del Señor. Al entrar en el templo vio a una familia pobre y comprendió que ese niño era Aquel a quien tanto había deseado ver."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:34):\n«He aquí, éste es puesto para caída y para ____ de muchos en Israel»",
+       "respuestaCorrecta": "levantamiento",
+       "distractores": [
+        "salvación así",
+        "juicio",
+        "bendición"
+       ],
+       "referencia": "Lucas 2:34",
+       "explicacion": "Cristo divide: unos caen al rechazarlo; otros se levantan al recibirlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué distinguió a Simeón y a Ana de los dirigentes de Israel?",
+       "respuestaCorrecta": "Habían estudiado las profecías y veían la Luz",
+       "distractores": [
+        "Tenían un alto cargo y entrada al lugar santísimo",
+        "Recibieron la visita de un ángel en el templo",
+        "Eran los sacerdotes de turno aquella semana"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Los dirigentes tenían delante los oráculos, pero no andaban en el camino del Señor.",
+       "pergamino": "Paráfrasis del capítulo 5: Estos humildes adoradores no habían estudiado las profecías en vano. En cambio, gobernantes y sacerdotes, aunque tenían delante los preciosos oráculos, no andaban en el camino del Señor y sus ojos no estaban abiertos para contemplar la Luz de la vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 2:32, ¿qué sería el niño, además de gloria de Israel?",
+       "respuestaCorrecta": "Luz para ser revelada a los gentiles",
+       "distractores": [
+        "Un rey que los conquistaría según los escribas",
+        "Un juez que los condenaría",
+        "Un maestro solo para Israel"
+       ],
+       "referencia": "Lucas 2:32",
+       "explicacion": "La misión de Cristo abarca al mundo: luz para los gentiles y gloria de Israel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro de Simeón con Jesús:",
+       "secuenciaCorrecta": [
+        "Simeón entra al templo guiado por el Espíritu",
+        "Reconoce al niño pobre como la Consolación de Israel",
+        "Lo toma en sus brazos y alaba a Dios",
+        "Anuncia a María que una espada traspasará su alma"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "María recibió una profecía de luz y de dolor al mismo tiempo.",
+       "pergamino": "Paráfrasis del capítulo 5: Mientras José y María se admiraban, Simeón tomó al niño, lo presentó a Dios y declaró que sus ojos habían visto la salvación. Luego los bendijo y dijo a María que el niño sería señal de contradicción y que una espada traspasaría su alma. Ana confirmó el testimonio."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      ".GGGGGGGGGGGGGGGG.",
+      ".s......GG......s.",
+      ".s......GG......s.",
+      "SSSSS...GG...SSSSS",
+      ".SSS....GG....SSS.",
+      "........GG........",
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....GGGGGGGG.....",
+      "...GGGGGGGGGGGG...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La cruz y el corazón de Dios",
+     "jefe": "EL ENGAÑO DEL EGOÍSMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura que sostiene una bolsa vacía y señala al cielo.",
+      "mentira": "«Dios lo pide todo y no da nada: es egoísta y opresor.»",
+      "comoVencerlo": "El don de Cristo revela el corazón del Padre (Jer 29:11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Una espada traspasará tu alma de ti misma».\n¿Quién lo dijo a María, según Lucas 2:35?",
+       "respuestaCorrecta": "Simeón, el hombre justo y pío",
+       "distractores": [
+        "El ángel Gabriel, en Nazaret",
+        "Ana la profetisa, en el templo",
+        "El sacerdote que inscribió el nombre"
+       ],
+       "referencia": "Lucas 2:35",
+       "explicacion": "Dios, en su misericordia, anticipó a María la angustia que ya había empezado a sufrir por su Hijo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 29:11):\n«...pensamientos de paz, y no de ____, para daros el fin que esperáis.»",
+       "respuestaCorrecta": "mal",
+       "distractores": [
+        "guerra",
+        "castigo",
+        "juicio"
+       ],
+       "referencia": "Jeremías 29:11",
+       "explicacion": "Los pensamientos de Dios hacia nosotros son de paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios lo exige todo y nada da». ¿Qué responde el capítulo 5?",
+       "respuestaCorrecta": "Cristo revela un amor más fuerte que la muerte",
+       "distractores": [
+        "Tiene razón, pero Dios lo exige por justicia",
+        "Dios exige primero y después devuelve con ventaja",
+        "Solo es cierto para quienes rechazan la ley"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Satanás presentó a Dios como un ser que lo pide todo y no da nada; la entrega de su Hijo refuta esa mentira.",
+       "pergamino": "Paráfrasis del capítulo 5: Satanás pintaba a Dios como egoísta y opresor. Pero el don de Cristo revela el corazón del Padre: su odio al pecado es fuerte como la muerte, pero su amor al pecador es más fuerte que la muerte. Habiendo emprendido nuestra redención, no escatimará nada de lo necesario."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se manifestó en el Calvario, según el capítulo 5?",
+       "respuestaCorrecta": "El amor y el egoísmo cara a cara, y el odio de Satanás",
+       "distractores": [
+        "El triunfo de Satanás sobre el plan de Dios",
+        "La derrota de Dios ante la ira de los judíos según los escribas",
+        "El fin de la ley para los que creen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Cristo vivió solo para consolar y bendecir; al matarlo, Satanás reveló que su rebelión buscaba destronar a Dios.",
+       "pergamino": "Paráfrasis del capítulo 5: En la cruz del Calvario se encontraron frente a frente el amor y el egoísmo. Cristo había vivido para consolar y bendecir, y al darle muerte Satanás manifestó la perversidad de su odio contra Dios: su propósito verdadero era destronarlo y destruir a Aquel por quien se manifestaba su amor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrirá en el juicio final (capítulo 5):",
+       "secuenciaCorrecta": [
+        "Se presenta la cruz ante toda mente",
+        "Toda excusa mentirosa queda anulada",
+        "Dios queda libre de toda culpa por el mal",
+        "Leales y rebeldes declaran: «Justos y verdaderos son tus caminos»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 5",
+       "explicacion": "Ante el Calvario, los perdidos comprenderán su propio rechazo y el universo verá la justicia de Dios.",
+       "pergamino": "Paráfrasis del capítulo 5: En el juicio final cada alma perdida comprenderá la naturaleza de su rechazo cuando se presente la cruz. Toda excusa mentirosa será anulada y la apostasía aparecerá en su carácter odioso. Dios quedará libre de toda culpa, y leales y rebeldes proclamarán: justos y verdaderos son tus caminos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....c......c......",
+      "...cUc....cUc.....",
+      "..cUUUc..cUUUc....",
+      ".cUUUUUccUUUUUc...",
+      "cUUURRUUUURRUUUc..",
+      "UUUUUUUUUUUUUUUUc.",
+      "UUNNNNNNNNNNNNUUU.",
+      "UNNuNNNNuNNNNuNNUU",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNuNNNNuNNNNNuNNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "nombre": "«Su estrella hemos visto»",
+   "nombreCorto": "SU ESTRELLA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Estrella de Oriente",
+   "fuente": "Capítulo 6 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "perla",
+   "piezaTexto": "Sabios de Oriente siguieron una estrella para adorar al Rey recién nacido.",
+   "piezaReferencia": "Mateo 2:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Sabios de Oriente",
+     "jefe": "LA SABIDURÍA SIN FE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un anciano de barba larga que mide el cielo con un compás de hierro.",
+      "mentira": "«Estudiar el cielo basta; no necesitas ir a adorar a nadie.»",
+      "comoVencerlo": "Los magos estudiaron los cielos y las Escrituras, y buscaron a Cristo (Mt 2:2)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes eran los magos de Oriente, según el capítulo 6?",
+       "respuestaCorrecta": "Filósofos de una clase influyente; algunos eran hombres rectos",
+       "distractores": [
+        "Reyes de tres naciones aliadas con Roma",
+        "Sacerdotes israelitas exiliados en Persia como pensaban muchos",
+        "Astrólogos que adoraban a las estrellas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Entre los magos había quienes explotaban la credulidad del pueblo, pero otros eran honrados por su integridad y estudiaban la Providencia en la naturaleza.",
+       "pergamino": "Paráfrasis del capítulo 6: Los magos formaban una clase numerosa e influyente, con gran parte de las riquezas y del saber de su nación. Algunos engañaban a la gente, pero otros eran hombres rectos que estudiaban a Dios en la naturaleza. De ese carácter eran los que vinieron a Jesús."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 2:2):\n«...porque su ____ hemos visto en el oriente, y venimos á adorarle.»",
+       "respuestaCorrecta": "estrella",
+       "distractores": [
+        "señal",
+        "luz",
+        "gloria ya"
+       ],
+       "referencia": "Mateo 2:2",
+       "explicacion": "La estrella fue la señal externa que los puso en camino hacia el Rey."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué era realmente la estrella, según el capítulo 6?",
+       "respuestaCorrecta": "Un distante grupo de ángeles resplandecientes",
+       "distractores": [
+        "Un planeta que se acercó a la tierra",
+        "Un cometa conocido por los astrónomos",
+        "Una conjunción natural de dos planetas según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "No era una estrella fija ni un planeta; los sabios ignoraban su naturaleza, pero sentían que era importante para ellos.",
+       "pergamino": "Paráfrasis del capítulo 6: Tras ver una luz misteriosa, los magos vieron aparecer una estrella luminosa que permaneció en el cielo. No era una estrella fija ni un planeta. Era un distante grupo de ángeles resplandecientes, aunque los sabios lo ignoraban; sin embargo sentían que tenía especial importancia para ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Números 24:17, ¿qué saldría de Jacob?",
+       "respuestaCorrecta": "Una estrella, y se levantaría un cetro de Israel",
+       "distractores": [
+        "Una vara, y un trono de oro en Sión según los escribas",
+        "Un león, y la corona de David",
+        "Un profeta, y un nuevo templo"
+       ],
+       "referencia": "Números 24:17",
+       "explicacion": "La profecía de Balaam, conservada por tradición en Oriente, anunciaba la estrella de Jacob."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se pusieron en camino los magos:",
+       "secuenciaCorrecta": [
+        "Ven una luz misteriosa y luego una estrella luminosa",
+        "Estudian los antiguos rollos y la profecía de Balaam",
+        "Reciben en sueños la indicación de buscar al Príncipe",
+        "Viajan de noche guiados por la estrella y el Espíritu"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Por la fe salieron sin saber con exactitud adónde iban, como Abrahán.",
+       "pergamino": "Paráfrasis del capítulo 6: Al ver la luz y la estrella, los magos consultaron sacerdotes y rollos antiguos y recordaron la profecía de Balaam sobre la estrella de Jacob. En sueños recibieron la indicación de buscar al Príncipe recién nacido, y salieron por fe, viajando de noche para ver la estrella."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "........uu........",
+      "........uu....E...",
+      "........uu...E.E..",
+      ".......u..u...E...",
+      "......u....u......",
+      ".....u......u.....",
+      "....uEEEEEEEEu....",
+      "...uEEREEEEREEu...",
+      "..uEEEEEEEEEEEEu..",
+      "..uEEEEeeeeEEEEu..",
+      "..uEEEEEEEEEEEEu..",
+      "...uuuuuuuuuuuu...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Herodes y los rabinos",
+     "jefe": "EL TIRANO TEMEROSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey con manto manchado que oculta un puñal tras un abanico.",
+      "mentira": "«Si finjo adorarlo, nadie sospechará que quiero matarlo.»",
+      "comoVencerlo": "Dios guarda a su Hijo y desbarata las astucias del tirano (Mt 2:12-13)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se turbó Herodes con la noticia de los magos?",
+       "respuestaCorrecta": "Temió un rival: este príncipe tenía un derecho superior al trono",
+       "distractores": [
+        "Porque los magos exigieron un tributo especial según los escribas",
+        "Porque Roma había anunciado su destitución",
+        "Porque creía que los magos eran espías persas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Herodes era extranjero, odiado por su pueblo, y su única seguridad era el favor de Roma.",
+       "pergamino": "Paráfrasis del capítulo 6: El astuto idumeo se turbó ante la insinuación de un rival. Su camino al trono estaba manchado de crímenes; por ser de sangre extranjera el pueblo lo odiaba y solo Roma lo sostenía. Este nuevo príncipe tenía un derecho superior, pues había nacido para el reino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 2:6):\n«...porque de ti saldrá un ____, que apacentará á mi pueblo Israel.»",
+       "respuestaCorrecta": "guiador",
+       "distractores": [
+        "profeta",
+        "juez",
+        "sacerdote"
+       ],
+       "referencia": "Mateo 2:6",
+       "explicacion": "Los escribas hallaron en Miqueas el lugar del nacimiento: Belén de Judá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionaron los sacerdotes ante el informe de los magos?",
+       "respuestaCorrecta": "Lo desdeñaron y ni siquiera fueron a Belén a comprobarlo",
+       "distractores": [
+        "Fueron a Belén a adorar y volvieron a avisar a Herodes ya",
+        "Enviaron escribas con regalos para el niño",
+        "Ordenaron a los magos regresar a su país"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Aceptar el informe habría desmentido su pretensión de ser los exponentes de la verdad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 6: Los rabinos habían despreciado el informe de los pastores y desdeñaron también el de los magos. Aceptarlo los colocaba en posición poco envidiable. No quisieron aprender de paganos ni de pastores, y ni siquiera fueron a Belén; indujeron al pueblo a ver ese interés como excitación fanática."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 60:3, ¿qué harían las gentes y los reyes?",
+       "respuestaCorrecta": "Andarían a su luz y al resplandor de su nacimiento",
+       "distractores": [
+        "Combatirían a Jerusalén y destruirían sus ciudades",
+        "Traerían tributo a Roma y a sus emperadores",
+        "Callarían ante el poder de la luz"
+       ],
+       "referencia": "Isaías 60:3",
+       "explicacion": "La luz de Dios atrae a naciones y reyes, no solo a Israel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reacción en Jerusalén ante los magos:",
+       "secuenciaCorrecta": [
+        "Los magos preguntan en el templo por el Rey que ha nacido",
+        "La noticia cunde y turba a Herodes",
+        "Herodes pregunta a los escribas dónde debía nacer el Mesías",
+        "Los envía a Belén fingiendo querer adorarlo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "El astuto rey disimuló su ira para hacer abortar el plan con una astucia mayor.",
+       "pergamino": "Paráfrasis del capítulo 6: Los magos preguntaron en vano por el Rey y la noticia cundió por Jerusalén hasta el palacio. Herodes, perturbado, reunió a los sacerdotes y escribas y los interrogó sobre el lugar del nacimiento. Luego recibió en privado a los magos y los envió a Belén, fingiendo que quería adorar al niño."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los dones del corazón",
+     "jefe": "EL ORGULLO DE LOS RABINOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una gran túnica vacía con filacterias que se cierra sobre sí misma.",
+      "mentira": "«Dios no se comunicaría con paganos ni con pastores ignorantes.»",
+      "comoVencerlo": "Dios se deleita en la ofrenda del corazón que ama (cap. 6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo 6 sobre la fe de los magos?",
+       "respuestaCorrecta": "Vieron la divinidad bajo el disfraz y le dieron su corazón",
+       "distractores": [
+        "Creyeron al ver milagros en el establo de Belén",
+        "Adoraron porque los ángeles les mostraron su gloria sin excepción",
+        "Dudaron al ver la pobreza, pero cumplieron el viaje"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "En un establo, sin guardia real, adoraron: una fe comparable a la que Jesús elogiaría después en el centurión.",
+       "pergamino": "Paráfrasis del capítulo 6: Tras el largo viaje y la indiferencia de Jerusalén, los magos hallaron a un niño con unos campesinos sin educación. Bajo ese humilde disfraz reconocieron la divinidad, le dieron sus corazones como a su Salvador y luego sacaron sus presentes. Fue una fe notable."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 2:11):\n«...abriendo sus tesoros, le ofrecieron dones, oro é incienso y ____.»",
+       "respuestaCorrecta": "mirra",
+       "distractores": [
+        "perfumes",
+        "bálsamo",
+        "especias"
+       ],
+       "referencia": "Mateo 2:11",
+       "explicacion": "Los magos trajeron lo mejor de su tierra para honrar al Rey."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo usó Dios los regalos de los magos?",
+       "respuestaCorrecta": "Proveyeron los medios para el viaje a Egipto y la estada allí",
+       "distractores": [
+        "Se entregaron al templo para el rescate del niño",
+        "María los guardó como reliquia familiar",
+        "Sirvieron para sobornar a los soldados de Herodes en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "El Señor proveyó, mediante regalos de un país pagano, un refugio para María y el niño.",
+       "pergamino": "Paráfrasis del capítulo 6: Quien dio maná a Israel y alimentó a Elías proveyó en tierra pagana un refugio para María y Jesús. Mediante los regalos de los magos, Dios suministró los medios para el viaje a Egipto y la estada en esa tierra extraña. El presente de los magos fue el primero depositado a sus pies."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 2:15, ¿qué dicho profético se cumplió con la estada en Egipto?",
+       "respuestaCorrecta": "«De Egipto llamé a mi Hijo»",
+       "distractores": [
+        "«Saldrá una vara del tronco de Isaí»",
+        "«Una virgen concebirá y dará a luz»",
+        "«Será llamado hijo de David»"
+       ],
+       "referencia": "Mateo 2:15",
+       "explicacion": "Como Israel, el Hijo de Dios fue llamado fuera de Egipto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cuidado de Dios sobre el niño Jesús:",
+       "secuenciaCorrecta": [
+        "Los magos reciben aviso en sueños de no volver a Herodes",
+        "José es advertido de huir a Egipto con María y el niño",
+        "Herodes manda matar a los niños menores de dos años",
+        "Un ángel ordena volver y la familia se establece en Nazaret"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Dios comisionó a los ángeles para proteger a Jesús hasta que cumpliera su misión.",
+       "pergamino": "Paráfrasis del capítulo 6: Los magos evitaron Jerusalén y volvieron por otro camino. José, avisado, huyó de noche a Egipto. Herodes mandó matar a los niños menores de dos años y murió poco después. Al regresar, José temió a Arquelao y por indicación divina se estableció en Nazaret, donde vivió Jesús casi treinta años."
+      }
+     ],
+     "dibujo": [
+      "....pPPPPPPPPp....",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrPrrPPp...",
+      "...pPPPPPPPPPPp...",
+      "...pPRRPPPPRRPp...",
+      "...pPPPPPPPPPPp...",
+      "SSSSSSSSSSSSSSSSSS",
+      "...pPrPrrPrPrrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrrPrPrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrPrPrrPrrPp..",
+      "....pPPPPPPPPp....",
+      ".....pPPPPPPp....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El primer don",
+     "jefe": "SATANÁS, EL DESTRUCTOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura alada y oscura que levanta una espada sobre una cuna.",
+      "mentira": "«Con astucia y fuerza puedo destruir al Salvador antes de que crezca.»",
+      "comoVencerlo": "Aquel que nunca dormita ni duerme velaba sobre su amado Hijo (cap. 6)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Andad allá, y preguntad con diligencia por el niño... para que yo también vaya y le adore».\n¿Quién lo dijo?",
+       "respuestaCorrecta": "Herodes, con la intención de matar al niño",
+       "distractores": [
+        "Los sacerdotes de Jerusalén, con sinceridad",
+        "Un ángel enviado a los magos",
+        "José, al llegar a Belén"
+       ],
+       "referencia": "Mateo 2:8",
+       "explicacion": "La falsa adoración de Herodes ocultaba su plan de destruir al Rey recién nacido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 49:6):\n«...también te dí por luz de las gentes, para que seas mi ____ hasta lo postrero de la tierra.»",
+       "respuestaCorrecta": "salud",
+       "distractores": [
+        "gloria",
+        "palabra",
+        "ley"
+       ],
+       "referencia": "Isaías 49:6",
+       "explicacion": "El Mesías no es solo libertador de Israel: su salvación alcanza al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios debió impedir la matanza de los niños de Belén». ¿Qué señala el capítulo 6?",
+       "respuestaCorrecta": "Los judíos habían rechazado al Espíritu Santo, su único escudo",
+       "distractores": [
+        "Dios no puede intervenir en las decisiones de los gobernantes ya",
+        "Dios no vio el peligro hasta que ya era tarde",
+        "Los niños pagaron un pecado cometido por Herodes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Si hubieran andado con fidelidad y humildad, Dios habría hecho inofensiva para ellos la ira del rey.",
+       "pergamino": "Paráfrasis del capítulo 6: Los judíos habían traído esa calamidad sobre sí. De haber andado con fidelidad, Dios habría neutralizado la ira del rey, pero se habían separado de él y rechazado al Espíritu Santo, su único escudo. Habían buscado profecías que los exaltaran y despreciaran a las demás naciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se estableció José en Nazaret y no en Belén?",
+       "respuestaCorrecta": "Temió a Arquelao, hijo de Herodes, y Dios lo guió",
+       "distractores": [
+        "Porque Nazaret era la ciudad de David",
+        "Porque María deseaba volver con sus padres según los escribas",
+        "Porque ya no había casas en Belén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Galilea tenía más habitantes extranjeros y menos interés en lo judío, de modo que los derechos reales de Jesús excitarían menos celos.",
+       "pergamino": "Paráfrasis del capítulo 6: José deseaba establecerse en Belén, pero supo que Arquelao reinaba en Judea y que se parecía a su padre; temió que repitiera sus designios. Dirigido de nuevo por Dios, volvió a Nazaret. Galilea tenía más extranjeros y menos celos por lo judío; allí vivió Jesús casi treinta años."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visita de los magos al niño y su regreso:",
+       "secuenciaCorrecta": [
+        "La estrella los guía de nuevo hacia Belén",
+        "Postrados, adoran al niño y abren sus tesoros",
+        "Dios les advierte en sueños que no vuelvan a Herodes",
+        "Regresan a su país por otro camino"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 6",
+       "explicacion": "Los magos fueron de los primeros en dar la bienvenida al Redentor.",
+       "pergamino": "Paráfrasis del capítulo 6: Los magos salieron solos de Jerusalén; al caer la noche volvieron a ver la estrella, que los llevó a Belén. Entraron en la casa, adoraron al niño y le ofrecieron oro, incienso y mirra. Advertidos en sueños de no comunicarse con Herodes, evitaron Jerusalén y volvieron por otro camino."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G......S",
+      "......GGGGG......S",
+      ".....FFFFFFF.....S",
+      ".....FRFFFRF.....S",
+      ".....FbbbbbF.....S",
+      "......bbbbb......S",
+      "...rrrrrrrrrrr..FS",
+      "..rrrrrGrrrrrrrFFS",
+      ".FrrrrrGrrrrrr...S",
+      "..rrrrrGrrrrr....S",
+      "WWW.rrrrrrrrr....S",
+      "WKW.rrrrrrrrr....S",
+      ".W..bb.....bb....S",
+      "....bb.....bb....."
+     ]
+    }
+   ]
   }
  ]
 }

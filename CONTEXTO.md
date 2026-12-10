@@ -289,9 +289,9 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - **cc:** 26 preguntas más basadas en el libro (2 por capítulo, niveles 2 y 4, paráfrasis propia, `referencia` con capítulo). Total en cc: 78 de 260 tras la ronda 2, 104 tras la ronda 3 y 129 tras la ronda 4. Builders en el scratchpad (no están en el repo); las preguntas viven en `contenido/libros/cc/unidades.json`.
 
 ## El Deseado de todas las gentes (dtg) — en marcha (10 dic 2026)
-- Libro activo en la Biblioteca (`on:1`, `total:87`): el autor aportó el PDF (no se sube al repo; `*.pdf` está ignorado). El libro tiene 87 capítulos; se escriben por tandas. **Hechas: capítulos 1 a 3** (`contenido/libros/dtg/unidades.json`, 20 retos cada una). Los capítulos sin escribir salen bloqueados en la cuadrícula.
+- Libro activo en la Biblioteca (`on:1`, `total:87`): el autor aportó el PDF (no se sube al repo; `*.pdf` está ignorado). El libro tiene 87 capítulos; se escriben por tandas. **Hechas: capítulos 1 a 6** (`contenido/libros/dtg/unidades.json`, 20 retos cada una). Los capítulos sin escribir salen bloqueados en la cuadrícula.
 - Estructura por unidad = igual que cc: 4 niveles × 5 retos; por nivel 1 ordenar, 1 completar o quien, y el resto opciones, la mayoría basadas en el libro (`referencia: "El Deseado de todas las gentes, cap. N"`, pergamino = paráfrasis propia) y algunas bíblicas (RV1909, sin repetir versículos).
-- Personajes nuevos (54 en total): María (cap. 1), Ezequiel (cap. 2), Simeón (cap. 3), con `u:{libro:'dtg',b,lv:3}`.
+- Personajes nuevos (57 en total): María (cap. 1), Ezequiel (cap. 2, clave `ezq`), Simeón (cap. 3), Pastor de Belén (cap. 4), Ana la Profetisa (cap. 5), Mago de Oriente (cap. 6), con `u:{libro:'dtg',b,lv:3}`.
 - Los dibujos de jefes de dtg son **provisionales**: se reutilizan los de otros libros (`dibujo` copiado); conviene dibujar jefes propios más adelante.
 - Los builders de preguntas están en el scratchpad de la sesión (no en el repo); para seguir con el cap. 4 en adelante se lee el capítulo del PDF y se agrega la unidad al JSON, luego `generar_unidades.py dtg`.
 - El Juicio de un libro requiere 4 unidades completas (`EXAMEN_MIN`), así que el de dtg se abre al completar 4.

@@ -116,7 +116,7 @@ export class Defensa extends Phaser.Scene{
   const P=this,q=P.pozo.pop()||null;
   if(!q){P.siguiente();return}
   const c=P.ovl=P.add.container(0,0).setDepth(40),it=[];
-  it.push(P.add.rectangle(180,320,360,640,0x000000,.8).setInteractive());
+  it.push(P.add.rectangle(180,320,360,640,0x0d0a1c,.96).setInteractive());
   it.push(P.add.rectangle(180,320,340,520,0x251d44).setStrokeStyle(4,0xf2b632));
   it.push(T(P,180,88,'OLEADA '+(P.wave+1)+' SUPERADA',{fontSize:'10px',color:'#f2b632'}));
   it.push(T(P,180,112,'Responde para reforzar el muro (+25 LUZ y +1 de muro)',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:310}}));

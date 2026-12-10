@@ -27,8 +27,8 @@ export class Batalla extends Phaser.Scene{
   P.ebar=P.add.rectangle(60,60,240,10,0xff8a7a).setOrigin(0,.5);
   P.trail=[];for(let i=0;i<5;i++)P.trail.push(P.add.rectangle(120+i*30,78,22,12,0x4a3f78));
   P.speech=T(P,180,214,'',{fontSize:fz(8),color:'#ff8a7a',wordWrap:{width:330},lineSpacing:5});
-  P.msgT=T(P,180,354,'',{fontSize:'8px',wordWrap:{width:340},lineSpacing:4});
-  P.streakT=T(P,310,330,'',{fontSize:'8px',color:'#f2b632'});
+  P.msgT=T(P,180,356,'',{fontSize:'8px',wordWrap:{width:340},lineSpacing:4});
+  P.streakT=T(P,322,78,'',{fontSize:'8px',color:'#f2b632'});
   P.btns=[0,1,2,3].map(i=>btn(P,180,392+i*46,314,40,'',0x2e2552,o=>P.answer(o),fz(8)));
   P.hintB=btn(P,45,586,82,40,'',0x251d44,()=>P.hint(false),'8px');
   P.prayB=btn(P,135,586,82,40,'ORAR +1',0x251d44,()=>P.pray(),'8px');
@@ -36,7 +36,7 @@ export class Batalla extends Phaser.Scene{
   P.readB=btn(P,315,586,82,40,'LEER PERGAMINO',0x2d4f9c,()=>P.readP(),'8px');
   P.hearts=[0,1,2,3,4].map(i=>P.add.rectangle(22+i*18,628,12,12,0xff8a7a));
   P.coinT=T(P,276,628,'',{fontSize:'8px',color:'#f2b632'});
-  Object.assign(P,{ovl:null,cq:null,cqn:-1,dodN:-1,ttw:null,tbar:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
+  Object.assign(P,{ovl:null,exArr:null,salta:null,cq:null,cqn:-1,dodN:-1,ttw:null,tbar:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
   const bo=d0.bono;
   if(bo){P.coins+=bo.luz||0;P.hp=Math.max(1,P.hp+(bo.hp||0));if(bo.escudo)P.shield=true;if(bo.golpe)P.streak=2;
    if(bo.txt)P.time.delayedCall(300,()=>P.float(180,300,bo.txt,'#f2b632','10px'))}
@@ -93,7 +93,7 @@ export class Batalla extends Phaser.Scene{
  // Cuenta atrás de los retos relámpago
  startT(ms){
   const P=this;P.stopT();
-  P.tbar=P.add.rectangle(30,372,300,6,0xf2b632).setOrigin(0,.5);
+  P.tbar=P.add.rectangle(30,368,300,3,0xf2b632).setOrigin(0,.5);
   P.ttw=P.tweens.add({targets:P.tbar,scaleX:0,duration:ms,onComplete:()=>P.tiempo()})}
  stopT(){const P=this;if(P.ttw){P.ttw.remove();P.ttw=null}if(P.tbar){P.tbar.destroy();P.tbar=null}}
  tiempo(){
@@ -114,7 +114,7 @@ export class Batalla extends Phaser.Scene{
   const P=this;
   if(P.embiste()&&P.dodN!==P.n){P.esquiva(()=>P.ask());return}
   const q=P.cur();
-  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='vf'?'RELÁMPAGO: ¿sí o no? ¡Rápido!':q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
+  P.cierraExpl();P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='vf'?'RELÁMPAGO: ¿sí o no? ¡Rápido!':q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
   const o=q.t==='vf'?['SÍ','NO']:Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
   P.btns.forEach((b,i)=>{const v=i<o.length;b.show(v);b.dis=!v;b.ref=v?o[i]:null;if(v){b.set(o[i]);b.color(0x2e2552);b.t.setAlpha(1)}});
   if(q.t==='vf')P.startT(9000);else P.stopT();
@@ -135,14 +135,14 @@ export class Batalla extends Phaser.Scene{
   else{b.color(COL.mal);if(AJ.dalto)b.set('X '+b.ref);const c=P.btns.find(x=>x.ref===q.ok);if(c){c.color(COL.ok);if(AJ.dalto)c.set('OK '+c.ref)}P.wrong()}
  }
  right(){
-  const P=this,q=P.cur();sfx.ok();P.msg('Correcto · '+q.ex,'#3fd1b0');
+  const P=this,q=P.cur();sfx.ok();P.expl(true,q);
   let crit=false;P.streak++;if(P.streak>=3){crit=true;P.streak=0}
   P.coins+=(P.read?2:0)+(P.luzx?3:0);P.fails=0;
   if(crit){P.coins+=10;P.upd()}
   P.attack(crit)
  }
  wrong(){
-  const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;if(P.guard){P.guard=false}else P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.msg('Revisa '+q.ref+': '+q.ex,'#ff8a7a');P.enemyHit()
+  const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;if(P.guard){P.guard=false}else P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.expl(false,q);P.enemyHit()
  }
  attack(crit){
   const P=this;
@@ -154,16 +154,37 @@ export class Batalla extends Phaser.Scene{
    if(crit){sfx.crit();P.cameras.main.flash(160,255,220,120);P.ring(P.enemy.x,P.enemy.y,0xf2b632);P.float(P.enemy.x,P.enemy.y-60,'¡CRÍTICO! +10 LUZ','#ffffff','10px')}
    P.float(P.enemy.x,P.enemy.y-34,'-1','#f2b632');
    P.n++;P.ehp=P.n%5===0?0:5-(P.n%5);P.upd();
-   P.time.delayedCall(2000,()=>{if(P.n%5===0){if(P.EX?P.n>=20:P.lv===3)P.bossDown();else if(P.EX)P.tierUp();else P.levelDone()}else P.ask()})
+   P.espera(2000,()=>{if(P.n%5===0){if(P.EX?P.n>=20:P.lv===3)P.bossDown();else if(P.EX)P.tierUp();else P.levelDone()}else P.ask()})
   }})
+ }
+ // Explicación tras responder: una tarjeta cubre las respuestas (ahí cabe el texto completo)
+ expl(ok,q){
+  const P=this;P.cierraExpl();const col=ok?0x3fd1b0:0xff8a7a,css=ok?'#3fd1b0':'#ff8a7a';
+  const r=P.add.rectangle(180,466,336,190,0x161029,.98).setStrokeStyle(3,col).setDepth(12).setInteractive();
+  const h=T(P,180,388,ok?'¡CORRECTO!':'REVISA ESTO',{fontSize:'9px',color:css}).setDepth(13);
+  const rf=T(P,180,402,q.ref||'',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:316}}).setOrigin(.5,0).setDepth(13);
+  const by=402+(rf.height-rf.padding.top)+8;
+  const cor=ok||q.t==='orden'?'':'\n\nRespuesta correcta:\n'+q.ok;
+  const bd=T(P,180,by,(q.ex||'')+cor,{fontSize:fz(8),color:'#f4e4bc',wordWrap:{width:316},lineSpacing:5}).setOrigin(.5,0).setDepth(13);
+  let fs=AJ.letra?10:8;while(by+bd.height-bd.padding.top>538&&fs>6){fs--;bd.setFontSize(fs+'px')}
+  const tp=T(P,180,550,'TOCA PARA SEGUIR',{fontSize:'6px',color:'#a79bd6'}).setDepth(13);
+  r.on('pointerdown',()=>{if(P.salta)P.salta()});P.exArr=[r,h,rf,bd,tp]
+ }
+ cierraExpl(){const P=this;if(P.exArr){P.exArr.forEach(o=>o.destroy());P.exArr=null}P.salta=null}
+ // Espera tras responder: lo bastante para leer la explicación (hasta 7 s); tocar la tarjeta la salta
+ espera(base,fn){
+  const P=this,q=P.cur(),t0=Date.now();let hecho=false;
+  const go=()=>{if(hecho)return;hecho=true;P.cierraExpl();fn()};
+  P.time.delayedCall(Math.max(base,Math.min(7000,1800+((q&&q.ex)||'').length*20)),go);
+  P.salta=()=>{if(Date.now()-t0>900)go()}
  }
  enemyHit(){
   const P=this;
   P.tweens.add({targets:P.enemy,y:P.enemy.y+40,duration:140,yoyo:true,onComplete:()=>{
-   if(P.shield){P.shield=false;sfx.heal();P.flash(P.hero,0x3f8fd1);P.ring(P.hero.x,P.hero.y,0x3f8fd1);P.float(P.hero.x,P.hero.y-44,'¡BLOQUEO!','#7fb7ff','10px');P.time.delayedCall(2600,()=>P.ask());return}
+   if(P.shield){P.shield=false;sfx.heal();P.flash(P.hero,0x3f8fd1);P.ring(P.hero.x,P.hero.y,0x3f8fd1);P.float(P.hero.x,P.hero.y-44,'¡BLOQUEO!','#7fb7ff','10px');P.espera(2600,()=>P.ask());return}
    sfx.hit();P.cameras.main.shake(160,.015);P.flash(P.hero,0xff8a7a);if(!P.studio)P.hp--;P.upd();
    P.float(P.hero.x,P.hero.y-44,'-1','#ff8a7a');
-   if(P.hp<=0)P.time.delayedCall(900,()=>P.end(false));else P.time.delayedCall(2600,()=>P.ask())
+   if(P.hp<=0)P.time.delayedCall(900,()=>P.end(false));else P.espera(2600,()=>P.ask())
   }})
  }
  tierUp(){
@@ -194,11 +215,11 @@ export class Batalla extends Phaser.Scene{
  bossInfo(){
   const P=this,t=P.TI[P.tier()];if(P.ovl||P.ehp<=0)return;
   const c=P.ovl=P.add.container(0,0).setDepth(40);
-  const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
+  const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.93).setInteractive();
   const pa=P.add.rectangle(180,280,320,380,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
   const im=P.add.image(180,140,P.tex(P.tier())).setScale(.8);
   const t1=T(P,180,196,'JEFE · '+t.e,{fontSize:'9px',color:'#8a2b2b',wordWrap:{width:290}});
-  const t2=T(P,180,300,t.ef||'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:290},lineSpacing:7});
+  const t2=T(P,180,214,t.ef||'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:290},lineSpacing:6}).setOrigin(.5,0);
   const cb=btn(P,180,436,160,40,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
   c.add([bg,pa,im,t1,t2,cb.r,cb.t]);sfx.click()
  }
@@ -207,7 +228,7 @@ export class Batalla extends Phaser.Scene{
   if(q.p)P.read=true;
   if(P.ttw)P.ttw.pause();
   const c=P.ovl=P.add.container(0,0).setDepth(40);
-  const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
+  const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.93).setInteractive();
   const pa=P.add.rectangle(180,296,330,452,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
   const t1=T(P,180,92,'PERGAMINO · '+q.ref,{fontSize:'8px',color:'#6b4a2b',wordWrap:{width:296},lineSpacing:4});
   // El texto se reparte en páginas de unos 520 caracteres (380 con letra grande); corta en palabras
@@ -258,7 +279,7 @@ export class Batalla extends Phaser.Scene{
   P.time.delayedCall(1200,()=>P.end(true))
  }
  end(win){
-  const P=this,full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1,libro:P.LB}:{hero:P.H,libro:P.LB,b:P.bi,studio:P.studio,level:P.lv};
+  const P=this;P.cierraExpl();const full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1,libro:P.LB}:{hero:P.H,libro:P.LB,b:P.bi,studio:P.studio,level:P.lv};
   P.lock=true;music(false);win?sfx.win():sfx.lose();
   const had=HEROES.filter(unlocked),pAntes=((PG(P.LB)[P.bi]||[])[3]||0)>0;
   if(win&&P.EX){P.coins+=30;try{const k='pgx'+(P.LB==='creencias'?'':'_'+P.LB),v=Math.max(st,+localStorage.getItem(k)||0);localStorage.setItem(k,v)}catch(e){}}

@@ -37,23 +37,22 @@ export class Inicio extends Phaser.Scene{
  // Panel de ajustes: letra grande, modo daltónico y sonido
  ajustes(){
   const P=this,c=P.add.container(0,0).setDepth(40);
-  const bg=P.add.rectangle(180,320,360,640,0x000000,.8).setInteractive();
-  const pa=P.add.rectangle(180,340,330,436,0x251d44).setStrokeStyle(4,0xf2b632);
-  const t1=T(P,180,160,'AJUSTES',{fontSize:'12px',color:'#f2b632'});
-  const t2=T(P,180,470,'Letra grande agranda la pregunta, las respuestas y el pergamino.\nEl modo daltónico usa azul y naranja y marca OK / X.\nEsquivar al jefe: en las embestidas esquivas proyectiles; desactívalo si prefieres solo preguntas.\nCamino: un tramo corto con un suceso antes de cada batalla.',{fontSize:'6px',color:'#c9b98f',wordWrap:{width:290},lineSpacing:5});
+  const bg=P.add.rectangle(180,320,360,640,0x0d0a1c,.97).setInteractive();
+  const pa=P.add.rectangle(180,310,330,372,0x251d44).setStrokeStyle(4,0xf2b632);
+  const t1=T(P,180,150,'AJUSTES',{fontSize:'12px',color:'#f2b632'});
+  const t2=T(P,180,432,'Toca un ajuste para cambiarlo.',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:290}});
   const f=()=>[AJ.letra?'LETRA: GRANDE':'LETRA: NORMAL',AJ.dalto?'DALTÓNICO: SÍ':'DALTÓNICO: NO',silenciado()?'SONIDO: NO':'SONIDO: SÍ',AJ.noesq?'ESQUIVAR AL JEFE: NO':'ESQUIVAR AL JEFE: SÍ',AJ.nocamino?'CAMINO ENTRE NIVELES: NO':'CAMINO ENTRE NIVELES: SÍ'];
-  const b1=btn(P,180,208,270,40,f()[0],0x2e2552,o=>{AJ.letra=AJ.letra?0:1;guardarAJ();sfx.click();o.set(f()[0])},'9px');
-  const b2=btn(P,180,262,270,40,f()[1],0x2e2552,o=>{AJ.dalto=AJ.dalto?0:1;guardarAJ();sfx.click();o.set(f()[1])},'9px');
-  const b4=btn(P,180,316,270,40,f()[2],0x2e2552,o=>{silenciar(!silenciado());sfx.click();o.set(f()[2])},'9px');
-  const b5=btn(P,180,370,270,40,f()[3],0x2e2552,o=>{AJ.noesq=AJ.noesq?0:1;guardarAJ();sfx.click();o.set(f()[3])},'9px');
-  const b6=btn(P,180,418,270,40,f()[4],0x2e2552,o=>{AJ.nocamino=AJ.nocamino?0:1;guardarAJ();sfx.click();o.set(f()[4])},'9px');
-  const cb=btn(P,180,520,160,34,'CERRAR',0x1b1630,()=>c.destroy(),'8px');
+  const mk=(y,k,fn)=>btn(P,180,y,270,38,f()[k],0x2e2552,o=>{fn();guardarAJ();sfx.click();o.set(f()[k])},'9px');
+  const b1=mk(194,0,()=>{AJ.letra=AJ.letra?0:1}),b2=mk(240,1,()=>{AJ.dalto=AJ.dalto?0:1});
+  const b4=btn(P,180,286,270,38,f()[2],0x2e2552,o=>{silenciar(!silenciado());sfx.click();o.set(f()[2])},'9px');
+  const b5=mk(332,3,()=>{AJ.noesq=AJ.noesq?0:1}),b6=mk(378,4,()=>{AJ.nocamino=AJ.nocamino?0:1});
+  const cb=btn(P,180,462,160,34,'CERRAR',0x1b1630,()=>c.destroy(),'8px');
   c.add([bg,pa,t1,t2,b1.r,b1.t,b2.r,b2.t,b4.r,b4.t,b5.r,b5.t,b6.r,b6.t,cb.r,cb.t])
  }
  // Panel de «El Juicio»: un examen por libro (se abre con EXAMEN_MIN unidades completas de ese libro)
  juicio(){
   const P=this,c=P.add.container(0,0).setDepth(40),libros=CATALOGO.filter(e=>e.on&&unidades(e.id).length>0);
-  const bg=P.add.rectangle(180,320,360,640,0x000000,.8).setInteractive();
+  const bg=P.add.rectangle(180,320,360,640,0x0d0a1c,.97).setInteractive();
   const pa=P.add.rectangle(180,320,330,70+libros.length*84+56,0x251d44).setStrokeStyle(4,0xf2b632);
   const y0=320-(70+libros.length*84+56)/2;
   const t1=T(P,180,y0+26,'EL JUICIO',{fontSize:'12px',color:'#f2b632'});

@@ -37,7 +37,7 @@ jobs:
         env:
           NUXT_APP_BASE_URL: /PEREGRINO/
         run: |
-          npm install --no-audit --no-fund
+          npm ci --no-audit --no-fund
           npx nuxt generate
       - name: Añadir el prototipo antiguo
         run: cp -r prototipo juego/.output/public/prototipo

@@ -59,6 +59,7 @@ export default defineNuxtConfig({
     workbox: {
       navigateFallback: base,
       globPatterns: ['**/*.{js,css,html,png,woff2,woff,ico,svg}'],
+      globIgnores: ['**/200.html', '**/404.html'],
       cleanupOutdatedCaches: true,
       maximumFileSizeToCacheInBytes: 6 * 1024 * 1024
     },

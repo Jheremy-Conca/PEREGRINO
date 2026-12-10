@@ -269,7 +269,7 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - 17 personajes nuevos en `juego/game/personajes.js` con `u.libro:'cc'`: uno al completar cada capítulo (Hijo pródigo, Jacob, Rey de Nínive, Publicano, Eliseo, Centurión, Nicodemo, Caleb, Lidia, Salomón, Ezequías, Gedeón, Habacuc) y 4 jefes que se transforman (Manasés, Carcelero de Filipos, Jonás, Tomás).
 - Jefes-persona nuevos (Fariseo, Joven rico, Siervo perezoso y los 4 transformados) definidos en `JEFEV` (`arte_jefes.js`).
 - Al desbloquear un personaje, `Batalla.celebrar()` (antes `desbloqueo`) muestra una animación (rayos, héroe, nombre, habilidad) antes de los resultados.
-- Ahora hay 77 preguntas del libro en cc (ver más abajo la ronda de habilidades y preguntas).
+- Ahora hay 104 preguntas del libro en cc (ver más abajo la ronda de habilidades y preguntas).
 
 ## Ronda de mejoras (10 dic 2026)
 - **PWA arreglada de verdad:** faltaba `<NuxtPwaAssets />` en `app.vue` (sin él no hay `<link rel=manifest>`) y el service worker fallaba al instalarse porque precacheaba `200.html`/`404.html` (en `nuxt.config.js` ahora `globIgnores`). Se registra desde `juego/plugins/sw.client.js`. Verificado en local con Playwright: SW activo, controla la página y el juego abre sin conexión.
@@ -286,4 +286,4 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 ## Habilidades de personajes y más preguntas del libro (10 dic 2026)
 - **8 habilidades** (`AB`/`ABD` en `personajes.js`, lógica en `Batalla.ability()`): `pista` (descarta 1 respuesta mala), `doble` (descarta 2), `golpe` (el próximo acierto es crítico: +10 Luz), `escudo` (cubre el próximo error), `segunda` (si fallas, eliges otra vez y no cuenta como error), `estrella` (el primer error del nivel no quita estrella), `abierto` (abre el pergamino gratis, +2 Luz) y `luzx` (+3 Luz por acierto). Se quitaron «+2 vidas» y «+15 Luz»; el crítico ya no da vida. Los 21 héroes que tenían vida o luz fueron reasignados.
 - **Corregido:** `errors`, `fails`, `hintsUsed` y los estados de habilidad se arrastraban de una batalla a otra (la escena se reutiliza); ahora se reinician en `create`.
-- **cc:** 26 preguntas más basadas en el libro (2 por capítulo, niveles 2 y 4, paráfrasis propia, `referencia` con capítulo). Total en cc: 77 de 260. Builders en el scratchpad (no están en el repo); las preguntas viven en `contenido/libros/cc/unidades.json`.
+- **cc:** 26 preguntas más basadas en el libro (2 por capítulo, niveles 2 y 4, paráfrasis propia, `referencia` con capítulo). Total en cc: 78 de 260 tras la ronda 2 y 104 tras la ronda 3. Builders en el scratchpad (no están en el repo); las preguntas viven en `contenido/libros/cc/unidades.json`.

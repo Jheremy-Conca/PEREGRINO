@@ -82,7 +82,9 @@ export class Batalla extends Phaser.Scene{
  right(){
   const P=this,q=P.cur();sfx.ok();P.msg('Correcto · '+q.ex,'#3fd1b0');
   let crit=false;P.streak++;if(P.streak>=3){crit=true;P.streak=0}
-  P.coins+=(P.read?2:0);P.fails=0;P.attack(crit)
+  P.coins+=(P.read?2:0);P.fails=0;
+  if(crit){P.coins+=10;if(P.hp<5){P.hp++;P.float(P.hero.x,P.hero.y-44,'+1 VIDA','#3fd1b0','10px')}P.upd()}
+  P.attack(crit)
  }
  wrong(){
   const P=this,q=P.cur();sfx.bad();P.streak=0;P.fails=(P.fails||0)+1;P.errors=(P.errors||0)+1;if(P.fails>=2)P.hintB.set('PISTA GRATIS');P.upd();P.msg('Revisa '+q.ref+': '+q.ex,'#ff8a7a');P.enemyHit()
@@ -94,7 +96,7 @@ export class Batalla extends Phaser.Scene{
   P.tweens.add({targets:pr,x:P.enemy.x,y:P.enemy.y,duration:260,onComplete:()=>{
    pr.destroy();sfx.hit();P.flash(P.enemy);P.cameras.main.shake(120,.01);
    P.burst(P.enemy.x,P.enemy.y,[0xf2b632,0xffffff,0x3fd1b0],crit?24:10,crit?110:60);
-   if(crit){sfx.crit();P.cameras.main.flash(160,255,220,120);P.ring(P.enemy.x,P.enemy.y,0xf2b632);P.float(P.enemy.x,P.enemy.y-60,'¡CRÍTICO! +10','#ffffff','10px')}
+   if(crit){sfx.crit();P.cameras.main.flash(160,255,220,120);P.ring(P.enemy.x,P.enemy.y,0xf2b632);P.float(P.enemy.x,P.enemy.y-60,'¡CRÍTICO! +10 LUZ','#ffffff','10px')}
    P.float(P.enemy.x,P.enemy.y-34,'-1','#f2b632');
    P.n++;P.ehp=P.n%5===0?0:5-(P.n%5);P.upd();
    P.time.delayedCall(2000,()=>{if(P.n%5===0){if(P.EX?P.n>=20:P.lv===3)P.bossDown();else if(P.EX)P.tierUp();else P.levelDone()}else P.ask()})
@@ -172,7 +174,7 @@ export class Batalla extends Phaser.Scene{
   if(k==='pista'){if(!P.hint(true))return}
   else if(k==='vida'){if(P.hp>=5){P.msg('Ya tienes todas tus vidas','#a79bd6');return}P.hp=Math.min(5,P.hp+2);P.upd();P.msg('¡Recuperas 2 vidas!','#3fd1b0');P.ring(P.hero.x,P.hero.y,0x3fd1b0)}
   else if(k==='luz'){P.coins+=15;P.upd();P.msg('¡+15 de Luz!','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
-  else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto será crítico','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto: +10 Luz y +1 vida','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
   else{P.shield=true;P.msg('¡Escudo listo! Cubre tu próximo error','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x3f8fd1)}
   sfx.up();P.abUsed=true;P.abB.t.setAlpha(.3);P.abB.r.setAlpha(.5)
  }

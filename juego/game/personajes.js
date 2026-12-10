@@ -6,7 +6,7 @@ import {PG} from './ui.js'
 // u = cómo se desbloquea: {b: creencia (índice), lv: nivel (índice)}; sin u, disponible desde el inicio.
 // tr = se desbloquea al transformarse un jefe (no al completar la creencia).
 export const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',vida:'+2 VIDAS',luz:'+15 LUZ'};
-export const ABD={pista:'una pista gratis',golpe:'tu próximo acierto será crítico',escudo:'te cubre del próximo error',vida:'recuperas 2 vidas',luz:'ganas 15 de Luz'};
+export const ABD={pista:'una pista gratis',golpe:'tu próximo acierto es crítico: +10 de Luz y +1 vida',escudo:'te cubre del próximo error',vida:'recuperas 2 vidas',luz:'ganas 15 de Luz'};
 export const HEROES=[
  {k:'moi',n:'MOISÉS',t:'pista',why:'Habló con Dios cara a cara (Éx 33:11).',v:{sk:'media',hair:'corto',hc:0xe9e4d6,head:'tela',hd:0xe8d9a8,hd2:0x8a5a2b,beard:'larga',bc:0xe9e4d6,body:'larga',c1:0x8a5a2b,c2:0x6b4a2b,c3:0x4a3220,item:'baculo'}},
  {k:'dav',n:'DAVID',t:'golpe',why:'Venció a Goliat en el nombre del Señor.',v:{sk:'clara',hair:'rizado',hc:0xa8451f,head:'diadema',hd:0xf2b632,body:'tunica',c1:0x8a5a2b,c2:0x6b4a2b,c3:0xc8323c,item:'arpa'}},

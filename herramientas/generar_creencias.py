@@ -40,9 +40,9 @@ def reto(x):
         SIN_TEXTO.append(x["referencia"])
     perg = real or x.get("pergamino")
     r = 1 if real else 0
-    if x["tipo"] == "opcion":
+    if x["tipo"] != "ordenar":  # opcion, completar (completa el versículo) o quien (¿quién habla?)
         args = [x["enunciado"], x["respuestaCorrecta"], x["distractores"], x["referencia"], x["explicacion"], perg, r]
-        return "  op(" + ",".join(js(a) for a in args) + ")"
+        return "  " + {"opcion": "op", "completar": "oc", "quien": "oq"}[x["tipo"]] + "(" + ",".join(js(a) for a in args) + ")"
     args = [x["enunciado"], x["secuenciaCorrecta"], x["referencia"], x["explicacion"], perg, r]
     return "  od(" + ",".join(js(a) for a in args) + ")"
 

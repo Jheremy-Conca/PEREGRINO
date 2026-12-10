@@ -34,16 +34,16 @@
        "explicacion": "Lo secreto es de Dios; lo revelado es para todos y se da para obedecer. El libro no está sellado: Dios habló para ser entendido."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 119:130).\nSegún el salmista, ¿a quiénes hace entender la palabra de Dios?",
-       "respuestaCorrecta": "A los simples",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 119:130):\n«El principio de tus palabras ____; hace entender á los simples.»",
+       "respuestaCorrecta": "alumbra",
        "distractores": [
-        "A los sabios y a los doctores de la ley",
-        "A los sacerdotes que sirven en el templo",
-        "A los reyes y a los jueces del pueblo"
+        "fortalece",
+        "consuela",
+        "sustenta"
        ],
        "referencia": "Salmo 119:130",
-       "explicacion": "No hace falta ser erudito: la Palabra alumbra al sencillo que la recibe. Para él, el libro tampoco está cerrado."
+       "explicacion": "La Palabra alumbra: su entrada da luz y hace sabios a los sencillos (Sal 119:130)."
       },
       {
        "tipo": "opcion",
@@ -407,16 +407,16 @@
        "explicacion": "Aun sin la Biblia, los pueblos intuyen que Dios existe. Pablo no lo inventa: les anuncia al que ya buscaban a ciegas."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 6:4).\n¿Cómo declara Moisés a «Jehová nuestro Dios»?",
-       "respuestaCorrecta": "Jehová uno es",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 6:4):\n«Oye, Israel: Jehová nuestro Dios, Jehová ____»",
+       "respuestaCorrecta": "uno es",
        "distractores": [
-        "Jehová el primero y el postrero",
-        "Jehová de los ejércitos, Rey de Israel",
-        "Jehová, el mayor entre todos los dioses"
+        "es eterno",
+        "es santo",
+        "es fuerte"
        ],
        "referencia": "Deuteronomio 6:4",
-       "explicacion": "Es el Shemá, la confesión central de Israel. El Dios de la Biblia es uno, no uno entre muchos."
+       "explicacion": "El Shemá afirma la unidad de Dios; el Nuevo Testamento la revela como Padre, Hijo y Espíritu Santo."
       },
       {
        "tipo": "opcion",
@@ -780,16 +780,16 @@
        "explicacion": "El Padre es digno de adoración porque es el origen de todo: todo existe porque él quiso."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 64:8).\n¿Cómo se describe el pueblo ante Dios en esta oración?",
-       "respuestaCorrecta": "Lodo, y Dios el Padre que lo formó",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 64:8):\n«Ahora pues, Jehová, tú eres nuestro ____; nosotros lodo, y tú el que nos formaste.»",
+       "respuestaCorrecta": "padre",
        "distractores": [
-        "Piedra, y Dios el Padre que la talló para su templo",
-        "Barro endurecido que desobedeció a su alfarero",
-        "Siervo, y Dios el Padre que lo compró con su dinero"
+        "pastor",
+        "rey",
+        "juez"
        ],
        "referencia": "Isaías 64:8",
-       "explicacion": "Dios no es una fuerza lejana: es Padre y alfarero, y nosotros obra de sus manos."
+       "explicacion": "Dios es Padre y Creador: formó a su pueblo como el alfarero al barro."
       },
       {
        "tipo": "opcion",
@@ -906,16 +906,16 @@
        "explicacion": "Un Padre que enseña a andar, que carga al niño y que insiste con amor aunque el hijo se aleje."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Oseas 11:8).\nTras la rebeldía de Efraín, ¿qué se pregunta Dios?",
-       "respuestaCorrecta": "¿Cómo podría dejarte? Mi corazón se revuelve",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Oseas 11:8).\n¿Quién dice «¿Cómo tengo de dejarte, oh Efraín?»",
+       "respuestaCorrecta": "Dios mismo, conmovido por su pueblo",
        "distractores": [
-        "¿Por qué no te destruyo ya? Mi ira se enciende",
-        "¿Cuándo volverás? Mi paciencia se acaba",
-        "¿Quién te defenderá? Mi corazón se endurece"
+        "El profeta Oseas, que llora por su esposa",
+        "Efraín, arrepentido de su pecado",
+        "Un ángel que intercede por Israel"
        ],
        "referencia": "Oseas 11:8",
-       "explicacion": "El Padre del AT lucha consigo mismo para no entregar a su hijo rebelde."
+       "explicacion": "Es el corazón del Padre: su amor se revuelve antes que entregar a su pueblo."
       }
      ],
      "dibujo": [
@@ -1165,16 +1165,16 @@
        "explicacion": "El nombre dice a qué viene: Dios con nosotros, para salvarnos de los pecados, no solo de los romanos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Zacarías 9:9).\n¿Cómo llegaría el rey a Sión?",
-       "respuestaCorrecta": "Justo, salvador y humilde, sobre un pollino",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Zacarías 9:9):\n«…tu rey vendrá á ti, justo y ____, humilde, y cabalgando sobre un asno…»",
+       "respuestaCorrecta": "salvador",
        "distractores": [
-        "Poderoso y temido, sobre un caballo de guerra",
-        "Justo y vencedor, en un carro con su ejército",
-        "Humilde y desconocido, a pie, entre los pobres"
+        "poderoso",
+        "vengador",
+        "guerrero"
        ],
        "referencia": "Zacarías 9:9",
-       "explicacion": "Un falso mesías llegaría con espada; el verdadero entró montado en un asno, como el pasaje anunciaba."
+       "explicacion": "El Rey profetizado entra humilde y trae salvación, no conquista: se cumplió con Jesús."
       },
       {
        "tipo": "ordenar",
@@ -1616,16 +1616,16 @@
        "explicacion": "«Dijo el Espíritu Santo»: habla, escoge y envía. No hace eso una energía impersonal."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Efesios 4:30).\n¿Qué se puede hacerle al Espíritu y con qué estamos sellados?",
-       "respuestaCorrecta": "Contristarlo; sellados para el día de la redención",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 4:30):\n«Y no contristéis al Espíritu Santo de Dios, con el cual estáis ____ para el día de la redención.»",
+       "respuestaCorrecta": "sellados",
        "distractores": [
-        "Apagarlo; estamos ungidos para el día del juicio",
-        "Contristarlo; estamos sellados para el día del juicio",
-        "Resistirlo; estamos sellados desde nuestro bautismo"
+        "ungidos",
+        "guardados",
+        "llenos"
        ],
        "referencia": "Efesios 4:30",
-       "explicacion": "Solo una persona puede entristecerse. Pablo advierte contra herir al Espíritu."
+       "explicacion": "El Espíritu es el sello que nos marca como de Dios hasta la redención final; puede contristarse."
       },
       {
        "tipo": "opcion",
@@ -1652,16 +1652,16 @@
        "explicacion": "El Espíritu cierra puertas y abre otras: guía con voluntad propia."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 15:28).\n¿Qué frase usan los apóstoles al tomar su decisión?",
-       "respuestaCorrecta": "«Ha parecido bien al Espíritu Santo, y a nosotros»",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Hechos 15:28).\n¿Quién escribe «ha parecido bien al Espíritu Santo, y á nosotros»?",
+       "respuestaCorrecta": "Los apóstoles y ancianos reunidos en Jerusalén",
        "distractores": [
-        "«Ha parecido bien a los apóstoles, guiados por el Espíritu»",
-        "«Ha parecido bien a nosotros, y lo confirmará el Espíritu»",
-        "«Ha parecido bien a Dios, y a los ancianos de Jerusalén»"
+        "Pedro solo, al volver de casa de Cornelio",
+        "Los hermanos de Antioquía, tras su viaje",
+        "Los creyentes fariseos que exigían la circuncisión"
        ],
        "referencia": "Hechos 15:28",
-       "explicacion": "Ponen al Espíritu Santo como coautor de la decisión: es alguien con voluntad."
+       "explicacion": "El concilio decidió guiado por el Espíritu: la iglesia discierne bajo su dirección."
       }
      ],
      "dibujo": [
@@ -1989,16 +1989,16 @@
        "explicacion": "Dios mismo ata la semana a la creación: seis días y uno de reposo. Quien dice «eras sin fin» tiene que explicar el cuarto mandamiento."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 11:3).\n¿De qué fue hecho lo que se ve?",
-       "respuestaCorrecta": "De lo invisible, por la palabra de Dios",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 11:3):\n«Por la fe entendemos haber sido compuestos los siglos por la ____ de Dios.»",
+       "respuestaCorrecta": "palabra",
        "distractores": [
-        "De materia eterna que Dios solo ordenó",
-        "De una luz anterior que luego se apagó",
-        "De la tierra, por la palabra de los ángeles"
+        "sabiduría",
+        "voluntad",
+        "mano"
        ],
        "referencia": "Hebreos 11:3",
-       "explicacion": "Dios no modeló algo preexistente: llamó a la existencia lo que no era visible."
+       "explicacion": "Dios creó hablando: lo visible vino de la palabra de Dios."
       },
       {
        "tipo": "opcion",
@@ -2350,16 +2350,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 2:7).\nDios formó al hombre del polvo y alentó soplo de vida. ¿Qué fue el hombre?",
-       "respuestaCorrecta": "Un alma viviente",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:7):\n«…y alentó en su nariz soplo de vida; y fué el hombre en ____ viviente.»",
+       "respuestaCorrecta": "alma",
        "distractores": [
-        "Un cuerpo con un alma inmortal dentro",
-        "Un espíritu atrapado en el polvo",
-        "Un ser a medias hasta recibir el alma"
+        "espíritu",
+        "cuerpo",
+        "carne"
        ],
        "referencia": "Génesis 2:7",
-       "explicacion": "El hombre no recibió un alma: fue alma viviente. Polvo más aliento de Dios es igual a persona completa."
+       "explicacion": "El ser humano no «tiene» un alma separable: es un alma viviente, polvo más soplo de vida."
       },
       {
        "tipo": "opcion",
@@ -2681,16 +2681,16 @@
        "explicacion": "El cielo no toleró la rebelión: el dragón fue echado, con quienes lo siguieron."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Pedro 2:4).\n¿Qué hizo Dios con los ángeles que pecaron?",
-       "respuestaCorrecta": "No los perdonó: los despeñó para el juicio",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 2:4):\n«Porque si Dios no perdonó á los ángeles que habían pecado, sino que… los entregó para ser reservados al ____»",
+       "respuestaCorrecta": "juicio",
        "distractores": [
-        "Los perdonó y los dejó en el cielo hasta el juicio",
-        "Los envió a la tierra para probar a los hombres",
-        "Los encerró en el cielo con cadenas de luz hasta el juicio"
+        "destierro",
+        "castigo",
+        "olvido"
        ],
        "referencia": "2 Pedro 2:4",
-       "explicacion": "Dios no ignoró la rebelión: los ángeles caídos están reservados para el juicio."
+       "explicacion": "Los ángeles caídos esperan el juicio; el conflicto tiene un final de justicia."
       }
      ],
      "dibujo": [
@@ -3054,16 +3054,16 @@
        "explicacion": "Dios proveyó un sustituto: una sombra anticipada del Cordero que vendría."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 1:29).\n¿Qué dijo Juan el Bautista al ver a Jesús?",
-       "respuestaCorrecta": "«El Cordero de Dios que quita el pecado del mundo»",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Juan 1:29).\n¿Quién señala a Jesús y dice «He aquí el Cordero de Dios»?",
+       "respuestaCorrecta": "Juan el Bautista, al verlo venir",
        "distractores": [
-        "«He aquí el León de Judá que juzgará al mundo entero»",
-        "«He aquí el Hijo de David que restaurará a Israel»",
-        "«He aquí el Cordero de Dios que ofrece al mundo su luz»"
+        "Pedro, tras su confesión en Cesarea",
+        "Andrés, a su hermano Simón",
+        "Natanael, bajo la higuera"
        ],
        "referencia": "Juan 1:29",
-       "explicacion": "El Bautista ve el cumplimiento: el Cordero que no cubre el pecado, sino que lo quita."
+       "explicacion": "Juan el Bautista anuncia al Cordero que quita el pecado del mundo."
       }
      ],
      "dibujo": [
@@ -3096,16 +3096,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Levítico 17:11).\n¿Por qué la sangre servía para hacer expiación?",
-       "respuestaCorrecta": "Porque la vida de la carne está en la sangre",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 17:11):\n«Porque la vida de la carne en la ____ está: y yo os la he dado para expiar vuestras personas sobre el altar.»",
+       "respuestaCorrecta": "sangre",
        "distractores": [
-        "Porque la sangre purificaba el altar por sí misma",
-        "Porque Dios exigía la sangre como pago de su enojo",
-        "Porque el animal no tenía ningún pecado propio"
+        "ofrenda",
+        "grasa",
+        "respiración"
        ],
        "referencia": "Levítico 17:11",
-       "explicacion": "La sangre es vida: una vida entregada en lugar de otra. Y Dios mismo la dio para expiar."
+       "explicacion": "Sin derramamiento de sangre no hay perdón: apunta al sacrificio de Cristo."
       },
       {
        "tipo": "opcion",
@@ -3403,16 +3403,16 @@
        "explicacion": "No quiere más rituales: quiere un corazón que reconozca su pecado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Proverbios 28:13).\n¿Quién alcanza misericordia?",
-       "respuestaCorrecta": "El que confiesa sus pecados y se aparta",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 28:13):\n«El que encubre sus pecados, no prosperará: mas el que los ____ y se aparta, alcanzará misericordia.»",
+       "respuestaCorrecta": "confiesa",
        "distractores": [
-        "El que los encubre y trata de repararlos",
-        "El que los confiesa, pero sigue en ellos",
-        "El que los olvida y no vuelve a hablar de ellos"
+        "disimula",
+        "lamenta",
+        "olvida"
        ],
        "referencia": "Proverbios 28:13",
-       "explicacion": "Dos pasos juntos: confesar y apartarse. Una cosa sin la otra no alcanza."
+       "explicacion": "No basta lamentar ni esconder: confesar y apartarse abre la puerta a la misericordia."
       },
       {
        "tipo": "ordenar",
@@ -3769,16 +3769,16 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 1:13-14).\n¿Qué hizo Dios por nosotros respecto de la potestad de las tinieblas?",
-       "respuestaCorrecta": "Nos libró y nos trasladó al reino de su Hijo",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 1:13-14):\n«…que nos ha librado de la potestad de las ____, y trasladado al reino de su amado Hijo.»",
+       "respuestaCorrecta": "tinieblas",
        "distractores": [
-        "Nos protegió de ella, pero nos dejó en su territorio",
-        "Nos libró de ella y nos trasladó al reino de los ángeles",
-        "Nos dio armas para luchar contra ella cada día"
+        "naciones",
+        "ciudades",
+        "persecuciones"
        ],
        "referencia": "Colosenses 1:13-14",
-       "explicacion": "No es una guerra por sobrevivir: ya fuimos trasladados a otro reino, con redención y perdón."
+       "explicacion": "El nuevo nacimiento es un traslado de reino: de las tinieblas al reino del Hijo."
       },
       {
        "tipo": "opcion",
@@ -3859,16 +3859,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 12:24).\n¿Qué condición pone Jesús para que el grano dé mucho fruto?",
-       "respuestaCorrecta": "Que caiga en la tierra y muera",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Juan 12:24).\n¿Quién compara su muerte con un grano de trigo?",
+       "respuestaCorrecta": "Jesús, cuando unos griegos quisieron verle",
        "distractores": [
-        "Que se guarde en el granero hasta la siembra",
-        "Que se riegue cada día hasta germinar",
-        "Que se cuide del sol y de las aves"
+        "Pablo, en su carta sobre la resurrección",
+        "Juan el Bautista, al bautizar en el río Jordán",
+        "Esteban, ante el concilio de los judíos"
        ],
        "referencia": "Juan 12:24",
-       "explicacion": "No hay fruto sin muerte: el yo que gobierna tiene que caer para que algo nuevo nazca."
+       "explicacion": "Jesús anuncia su muerte como siembra que dará mucho fruto."
       },
       {
        "tipo": "opcion",
@@ -4207,16 +4207,16 @@
        "explicacion": "Cuatro títulos del Antiguo Testamento, ahora para la iglesia: todos somos escogidos y sacerdotes."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 12:31).\n¿Qué ordenó Faraón aquella noche?",
-       "respuestaCorrecta": "Que salieran y fueran a servir a Jehová",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Éxodo 12:31).\n¿Quién ordena «Salid de en medio de mi pueblo» a Moisés y Aarón?",
+       "respuestaCorrecta": "El Faraón, la noche de los primogénitos",
        "distractores": [
-        "Que se quedaran un año más y sirvieran a Jehová",
-        "Que salieran de Egipto sin ovejas ni bueyes",
-        "Que salieran con Moisés pero dejaran a sus hijos"
+        "Jetro, al verlos llegar con el pueblo",
+        "Los ancianos de Israel, al temer a Dios",
+        "Aarón, ante el pueblo en el desierto"
        ],
        "referencia": "Éxodo 12:31",
-       "explicacion": "El mismo Faraón que se negaba terminó rogando que se fueran."
+       "explicacion": "El mismo Faraón que dijo «no conozco a Jehová» manda salir al pueblo de Dios."
       }
      ],
      "dibujo": [
@@ -4261,16 +4261,16 @@
        "explicacion": "Un solo miembro no es la iglesia; nadie se basta solo, y nadie sobra."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Pedro 2:4-5).\n¿Qué es Cristo y qué somos nosotros?",
-       "respuestaCorrecta": "Piedra viva; nosotros, piedras de su casa",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 2:4-5):\n«…como piedras vivas, sed edificados una casa ____, y un sacerdocio santo.»",
+       "respuestaCorrecta": "espiritual",
        "distractores": [
-        "Piedra angular; nosotros, sacerdotes que cuidan el templo",
-        "Piedra viva; nosotros, albañiles que levantan su casa",
-        "Fundamento humano; nosotros, la cubierta de la casa"
+        "monumental",
+        "terrenal",
+        "levítica"
        ],
        "referencia": "1 Pedro 2:4-5",
-       "explicacion": "La iglesia no es un edificio ni una persona: es un edificio de personas unidas a Cristo."
+       "explicacion": "La iglesia es un edificio de piedras vivas y un sacerdocio santo, no un templo de piedra."
       },
       {
        "tipo": "opcion",
@@ -4556,16 +4556,16 @@
        "explicacion": "El resto no se apoya en quien lo hirió, sino en Jehová con verdad."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Reyes 19:18).\nElías creía estar solo. ¿Cuántos fieles dejó Dios en Israel?",
-       "respuestaCorrecta": "Siete mil que no doblaron rodilla a Baal",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (1 Reyes 19:18).\n¿Quién promete dejar siete mil que no doblaron rodilla a Baal, y a quién?",
+       "respuestaCorrecta": "Jehová, a Elías desanimado en el monte",
        "distractores": [
-        "Setenta que no doblaron rodilla a Baal",
-        "Setecientos que no besaron la imagen de Baal",
-        "Siete mil que no besaron a Baal, pero sí se doblaron"
+        "Acab, a Elías ante los profetas de Baal",
+        "Eliseo, a los hijos de los profetas",
+        "Abdías, a los profetas escondidos"
        ],
        "referencia": "1 Reyes 19:18",
-       "explicacion": "Elías no estaba solo: Dios tenía un resto escondido que él no veía."
+       "explicacion": "Dios responde al «quedé yo solo» de Elías: siempre se reserva un remanente fiel."
       },
       {
        "tipo": "ordenar",
@@ -4622,16 +4622,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 20:29-30).\n¿De dónde surgirían los que hablan cosas perversas?",
-       "respuestaCorrecta": "De entre los mismos hermanos, para arrastrar discípulos",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 20:29-30):\n«…entrarán en medio de vosotros lobos ____, que no perdonarán al ganado.»",
+       "respuestaCorrecta": "rapaces",
        "distractores": [
-        "De fuera de la iglesia, para destruir la fe",
-        "De los romanos, para impedir la misión",
-        "De entre los ancianos de Jerusalén, para dividir al pueblo"
+        "hambrientos",
+        "salvajes",
+        "ocultos"
        ],
        "referencia": "Hechos 20:29-30",
-       "explicacion": "El peligro no solo viene de afuera: algunos «de entre vosotros mismos» enseñarán cosas perversas."
+       "explicacion": "Pablo advierte de un peligro doble: lobos de afuera y hombres que se levantan de adentro."
       },
       {
        "tipo": "opcion",
@@ -4953,16 +4953,16 @@
        "explicacion": "La unión es como el óleo de la consagración: baja de la cabeza a todo el cuerpo y trae bendición."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 4:32).\n¿Qué decían los creyentes de lo que poseían?",
-       "respuestaCorrecta": "Que nada era suyo; todo lo tenían en común",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:32):\n«…la multitud de los que habían creído era de un corazón y un ____…»",
+       "respuestaCorrecta": "alma",
        "distractores": [
-        "Que todo era del apóstol que lo guardaba",
-        "Que nada era suyo, pero lo vendían cada año",
-        "Que todo era suyo, pero lo compartían a veces"
+        "sentir",
+        "camino",
+        "propósito"
        ],
        "referencia": "Hechos 4:32",
-       "explicacion": "Un solo corazón y una sola alma: la unidad se nota hasta en el bolsillo."
+       "explicacion": "La unidad de los primeros creyentes llegó hasta compartir todas las cosas."
       }
      ],
      "dibujo": [
@@ -5019,16 +5019,16 @@
        "explicacion": "En Cristo se borran las líneas de nación, rango y género como base de valor."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hechos 10:34-35).\n¿Qué descubrió Pedro sobre Dios?",
-       "respuestaCorrecta": "Que no hace acepción de personas",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Hechos 10:34-35).\n¿Quién dice que Dios no hace acepción de personas?",
+       "respuestaCorrecta": "Pedro, en casa del gentil Cornelio",
        "distractores": [
-        "Que prefiere a los judíos sobre los gentiles",
-        "Que acepta solo a quien conoce la ley",
-        "Que hace acepción de personas, aunque con misericordia"
+        "Pablo, ante los judíos de Antioquía",
+        "Jacobo, en el concilio de Jerusalén",
+        "Jesús, en el monte de las bienaventuranzas"
        ],
        "referencia": "Hechos 10:34-35",
-       "explicacion": "Pedro tuvo que desaprender un prejuicio: Dios acepta a todo el que le teme y obra justicia."
+       "explicacion": "Pedro lo descubrió al entrar a casa de un gentil: Dios acepta a toda nación que le teme."
       },
       {
        "tipo": "ordenar",
@@ -5368,16 +5368,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 2:12).\n¿Qué dos acciones describe Pablo en el bautismo?",
-       "respuestaCorrecta": "Sepultados y resucitados con Cristo, por fe",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 2:12):\n«Sepultados juntamente con él en el ____, en el cual también resucitasteis con él.»",
+       "respuestaCorrecta": "bautismo",
        "distractores": [
-        "Sepultados con Cristo y lavados con agua, por la ley",
-        "Perdonados con Cristo y resucitados, por las obras",
-        "Sepultados con Cristo y premiados por la iglesia"
+        "sepulcro",
+        "desierto",
+        "templo"
        ],
        "referencia": "Colosenses 2:12",
-       "explicacion": "El bautismo no es un lavado simbólico solo: es sepultar la vida anterior y resucitar a otra."
+       "explicacion": "El bautismo por inmersión representa la muerte, sepultura y resurrección con Cristo."
       },
       {
        "tipo": "opcion",
@@ -5770,16 +5770,16 @@
        "explicacion": "El pan sin levadura representa su cuerpo entregado por nosotros."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 26:27-28).\n¿Qué dijo Jesús de la copa?",
-       "respuestaCorrecta": "Es su sangre del nuevo pacto, derramada para perdón",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 26:28):\n«…porque esto es mi sangre del nuevo ____, la cual es derramada por muchos para remisión de los pecados.»",
+       "respuestaCorrecta": "pacto",
        "distractores": [
-        "Es su sangre del antiguo pacto, derramada para memoria",
-        "Es su sangre del nuevo pacto, derramada para poder",
-        "Es su sangre del pacto, derramada solo para Israel"
+        "templo",
+        "reino",
+        "altar"
        ],
        "referencia": "Mateo 26:27-28",
-       "explicacion": "La copa recuerda el nuevo pacto sellado con su sangre."
+       "explicacion": "La Cena recuerda el nuevo pacto sellado con la sangre de Cristo."
       },
       {
        "tipo": "opcion",
@@ -6131,16 +6131,16 @@
      "costoPistaLuz": 15,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 12:25-26).\n¿Qué pasa si un miembro del cuerpo padece?",
-       "respuestaCorrecta": "Todos los miembros se duelen juntamente",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 12:26):\n«…si un miembro padece, todos los miembros á una se ____; y si un miembro es honrado, todos se gozan.»",
+       "respuestaCorrecta": "duelen",
        "distractores": [
-        "Solo ese miembro sufre, y los demás lo ayudan",
-        "Los miembros más fuertes lo reemplazan",
-        "Los miembros esperan a que el miembro sane solo"
+        "alejan",
+        "callan",
+        "cansan"
        ],
        "referencia": "1 Corintios 12:25-26",
-       "explicacion": "Cada miembro importa. Si uno sufre, todos lo sienten."
+       "explicacion": "Los dones se ejercen en un solo cuerpo: lo que le pasa a uno le pasa a todos."
       },
       {
        "tipo": "opcion",
@@ -6426,28 +6426,28 @@
        "explicacion": "Dios habló, pero Samuel no lo reconoció hasta que Elí le enseñó cómo responder."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Amós 3:7).\n¿Qué dice Amós que Dios no hace sin revelarlo?",
-       "respuestaCorrecta": "Nada, sin revelarlo a sus profetas",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Amós 3:7):\n«…no hará nada el Señor Jehová, sin que revele su ____ á sus siervos los profetas.»",
+       "respuestaCorrecta": "secreto",
        "distractores": [
-        "Juicios, sin avisar a sus siervos los sacerdotes",
-        "Nada, sin consultar a sus siervos los ancianos",
-        "Milagros, sin mostrarlos a sus siervos los reyes"
+        "voluntad",
+        "sentencia",
+        "ira"
        ],
        "referencia": "Amós 3:7",
-       "explicacion": "Dios no actúa sin advertir: el don de profecía es parte de su trato con el pueblo."
+       "explicacion": "Dios no actúa sin avisar: el don de profecía es parte de su trato con su pueblo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Números 12:6).\n¿Cómo dice Dios que se revela al profeta?",
-       "respuestaCorrecta": "En visión y en sueños",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Números 12:6).\n¿Quién dice «en visión y en sueños hablaré con él», y a quiénes?",
+       "respuestaCorrecta": "Jehová, a Aarón y a María que murmuraban",
        "distractores": [
-        "En el templo y en el altar",
-        "En la ley y en la sabiduría",
-        "En el trueno y en el fuego"
+        "Moisés, a los setenta ancianos del campamento",
+        "Samuel, a Elí en el santuario de Silo",
+        "Balaam, al rey de Moab y a sus príncipes"
        ],
        "referencia": "Números 12:6",
-       "explicacion": "Dios mismo explica cómo habla con sus profetas."
+       "explicacion": "Dios mismo define cómo habla a sus profetas: por visión y sueño."
       },
       {
        "tipo": "ordenar",
@@ -6799,16 +6799,16 @@
        "explicacion": "El pueblo no negó a Jehová: lo reemplazó por algo visible. Ese fue el pecado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Éxodo 31:18).\n¿Cómo recibió Moisés las dos tablas del testimonio?",
-       "respuestaCorrecta": "De piedra, escritas con el dedo de Dios",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 31:18):\n«…dos tablas del testimonio, tablas de piedra escritas con el ____ de Dios.»",
+       "respuestaCorrecta": "dedo",
        "distractores": [
-        "De barro, grabadas por Moisés bajo dictado",
-        "De madera, selladas por el ángel de Jehová",
-        "De piedra, talladas por los ancianos de Israel"
+        "poder",
+        "aliento",
+        "fuego"
        ],
        "referencia": "Éxodo 31:18",
-       "explicacion": "La ley no fue idea humana: Dios mismo la escribió."
+       "explicacion": "El Decálogo fue escrito por Dios mismo, no por Moisés."
       },
       {
        "tipo": "opcion",
@@ -6889,16 +6889,16 @@
        "explicacion": "La ley es como un espejo: muestra lo que hay, pero no limpia por sí sola."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 7:7).\n¿Cómo dice Pablo que conoció el pecado?",
-       "respuestaCorrecta": "Por la ley, que decía «No codiciarás»",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Romanos 7:7).\n¿Quién pregunta «¿La ley es pecado?» y responde «En ninguna manera»?",
+       "respuestaCorrecta": "Pablo, que conoció el pecado por la ley",
        "distractores": [
-        "Por la gracia, que decía «No temerás»",
-        "Por la ley, que decía «No matarás»",
-        "Por la conciencia, sin ningún mandamiento"
+        "Santiago, que habla de la fe sin obras",
+        "Moisés, que recibió las tablas del Sinaí",
+        "Jesús, al responder a los fariseos"
        ],
        "referencia": "Romanos 7:7",
-       "explicacion": "La ley no es pecado: es lo que lo hace visible."
+       "explicacion": "Pablo defiende la ley: ella no es pecado, sino el espejo que lo muestra."
       },
       {
        "tipo": "opcion",
@@ -7262,16 +7262,16 @@
        "explicacion": "El problema no era descansar poco: era tratar el sábado como un día de negocios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Ezequiel 20:12).\n¿Para qué dio Dios sus sábados a Israel?",
-       "respuestaCorrecta": "Por señal de que él los santifica",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 20:12):\n«Y díles también mis sábados, que fuesen por ____ entre mí y ellos…»",
+       "respuestaCorrecta": "señal",
        "distractores": [
-        "Por señal de que ellos habían sido libres",
-        "Por señal de que ellos eran el pueblo más grande",
-        "Por señal de que él los castigaría si fallaban"
+        "recuerdo",
+        "herencia",
+        "mandato"
        ],
        "referencia": "Ezequiel 20:12",
-       "explicacion": "El sábado es una señal de la relación: Dios santifica, el pueblo descansa."
+       "explicacion": "El sábado es la señal de que Dios santifica a su pueblo."
       },
       {
        "tipo": "opcion",
@@ -7533,28 +7533,28 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 12:20-21).\n¿Qué le dijo Dios al hombre rico de la parábola?",
-       "respuestaCorrecta": "Necio, esta noche te piden el alma",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Lucas 12:20-21).\n¿Quién llama «Necio» al rico y le pide el alma?",
+       "respuestaCorrecta": "Dios mismo, en la parábola de Jesús",
        "distractores": [
-        "Sabio, tus graneros no alcanzarán para el invierno",
-        "Fiel, repósate y come de lo que guardaste",
-        "Necio, mañana perderás toda la cosecha"
+        "El mayordomo de la casa, al verlo arruinado",
+        "Los pobres a quienes nunca ayudó en vida",
+        "Un ángel enviado a cobrarle la cuenta"
        ],
        "referencia": "Lucas 12:20-21",
-       "explicacion": "El rico no fue condenado por tener, sino por hacerse tesoro para sí y no ser rico en Dios."
+       "explicacion": "Es Dios quien llama necio al que hace tesoro para sí y no es rico en Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Salmo 24:1).\n¿Qué corrige este salmo en el «mis frutos, mis bienes» del rico?",
-       "respuestaCorrecta": "Que la tierra y su plenitud son de Jehová",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmo 24:1):\n«De Jehová es la tierra y su ____; el mundo, y los que en él habitan.»",
+       "respuestaCorrecta": "plenitud",
        "distractores": [
-        "Que la tierra es de todos los hombres por igual",
-        "Que Jehová solo es dueño de lo que se le dedica",
-        "Que lo ganado con trabajo es del que trabaja"
+        "grandeza",
+        "riqueza",
+        "hermosura"
        ],
        "referencia": "Salmo 24:1",
-       "explicacion": "Mayordomía parte de una verdad: el dueño es Dios; el hombre administra."
+       "explicacion": "Todo es de Dios: somos mayordomos, no dueños."
       },
       {
        "tipo": "ordenar",
@@ -7906,28 +7906,28 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Proverbios 6:6-8).\n¿Qué hace la hormiga sin capitán, gobernador ni señor?",
-       "respuestaCorrecta": "Prepara en el verano su comida",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 6:6-8):\n«Ve á la hormiga, oh perezoso, mira sus caminos, y sé ____.»",
+       "respuestaCorrecta": "sabio",
        "distractores": [
-        "Espera la orden del capitán para recoger",
-        "Guarda comida solo para el tiempo de la siega",
-        "Reparte su comida con las hormigas más débiles"
+        "diligente",
+        "paciente",
+        "humilde"
        ],
        "referencia": "Proverbios 6:6-8",
-       "explicacion": "La hormiga trabaja sin que nadie la vigile: lo que el perezoso necesita aprender."
+       "explicacion": "La hormiga enseña previsión y esfuerzo sin que nadie la mande."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 6:31).\n¿Por qué Jesús llevó aparte a los discípulos?",
-       "respuestaCorrecta": "Para reposar, pues ni lugar de comer tenían",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Marcos 6:31).\n¿Quién invita «Venid aparte… y reposad un poco», y a quiénes?",
+       "respuestaCorrecta": "Jesús, a sus discípulos agotados",
        "distractores": [
-        "Para enseñarles en secreto lo que le esperaba en Jerusalén",
-        "Para huir de los fariseos que los seguían",
-        "Para orar toda la noche sin interrupción"
+        "Moisés, a los ancianos de Israel",
+        "Elías, a su siervo bajo el enebro",
+        "Pablo, a los obreros de Éfeso"
        ],
        "referencia": "Marcos 6:31",
-       "explicacion": "El descanso que Jesús enseña no es pereza: es cuidado de los que trabajan mucho."
+       "explicacion": "Jesús mismo cuida el descanso de sus discípulos: la salud y el reposo también son de Dios."
       },
       {
        "tipo": "ordenar",
@@ -8327,16 +8327,16 @@
        "explicacion": "Dios llama «compañera» y «mujer de tu pacto» a la esposa: la deslealtad es contra ese pacto."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 13:4).\n¿Qué dice el autor del matrimonio y del lecho?",
-       "respuestaCorrecta": "Honroso es el matrimonio y el lecho sin mancilla",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 13:4):\n«Honroso es en todos el ____, y el lecho sin mancilla; mas á los fornicarios y á los adúlteros juzgará Dios.»",
+       "respuestaCorrecta": "matrimonio",
        "distractores": [
-        "Honroso es el celibato, pero también el matrimonio",
-        "Honroso es el matrimonio, aunque el lecho es secreto",
-        "El matrimonio es honroso solo con la bendición de la iglesia"
+        "compromiso",
+        "noviazgo",
+        "parentesco"
        ],
        "referencia": "Hebreos 13:4",
-       "explicacion": "La relación marital no es sucia: la mancha es la fornicación y el adulterio."
+       "explicacion": "Dios honra el matrimonio y juzgará lo que lo deshonra."
       }
      ],
      "dibujo": [
@@ -8664,16 +8664,16 @@
        "explicacion": "El santuario no fue idea de Moisés: Dios mostró el diseño y quiso habitar en medio de su pueblo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 8:5).\n¿Qué eran el tabernáculo y su servicio, según el autor?",
-       "respuestaCorrecta": "Bosquejo y sombra de las cosas celestiales",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 8:5):\n«…los cuales sirven de bosquejo y ____ de las cosas celestiales…»",
+       "respuestaCorrecta": "sombra",
        "distractores": [
-        "Una figura vacía, sin relación con el cielo",
-        "La imagen misma de las cosas del cielo",
-        "Un recuerdo de lo que había en el Edén"
+        "figura",
+        "imagen",
+        "ejemplo"
        ],
        "referencia": "Hebreos 8:5",
-       "explicacion": "El modelo terrenal apuntaba a otro, celestial: Moisés lo hizo «conforme al dechado»."
+       "explicacion": "El santuario terrenal era copia y sombra del santuario celestial."
       },
       {
        "tipo": "ordenar",
@@ -9037,16 +9037,16 @@
        "explicacion": "Se fue visiblemente, con nube; así vendrá. No hay en el pasaje nada secreto."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 1:7).\n¿Quiénes verán a Cristo cuando venga con las nubes?",
-       "respuestaCorrecta": "Todo ojo, aun los que le traspasaron",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 1:7):\n«He aquí que viene con las ____, y todo ojo le verá, y los que le traspasaron.»",
+       "respuestaCorrecta": "nubes",
        "distractores": [
-        "Solo los que le esperan y creen en su venida",
-        "Solo los que murieron en Cristo y resucitan",
-        "Los discípulos y los que le vieron en Galilea"
+        "estrellas",
+        "trompetas",
+        "legiones"
        ],
        "referencia": "Apocalipsis 1:7",
-       "explicacion": "Hasta los que lo traspasaron lo verán: el rapto «en secreto» choca con «todo ojo»."
+       "explicacion": "La venida de Cristo será visible para todos, no secreta."
       },
       {
        "tipo": "ordenar",
@@ -9073,16 +9073,16 @@
        "explicacion": "Si estuviera en un lugar escondido, no sería como el relámpago: se ve en todo el cielo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 16:27).\n¿Qué hará Cristo al venir en la gloria de su Padre con sus ángeles?",
-       "respuestaCorrecta": "Pagará a cada uno conforme a sus obras",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Mateo 16:27).\n¿Quién promete venir «en la gloria de su Padre» y pagar a cada uno?",
+       "respuestaCorrecta": "Jesús, después de la confesión de Pedro",
        "distractores": [
-        "Dejará a los justos y llevará a todos los pecadores",
-        "Reunirá a los suyos sin juzgar a nadie",
-        "Sellará solo a los que fueron bautizados"
+        "Pablo, al escribir a los tesalonicenses",
+        "Juan, desde la isla de Patmos",
+        "El ángel del monte de los Olivos"
        ],
        "referencia": "Mateo 16:27",
-       "explicacion": "La venida no es un escape: es el día de dar a cada uno según lo que hizo."
+       "explicacion": "Es promesa del propio Jesús: vendrá y pagará a cada uno conforme a sus obras."
       }
      ],
      "dibujo": [
@@ -9398,16 +9398,16 @@
      "costoPistaLuz": 10,
      "nodos": [
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 3:19).\n¿A qué volvería el hombre, según la sentencia de Dios?",
-       "respuestaCorrecta": "Al polvo del que fue tomado",
+       "tipo": "quien",
+       "enunciado": "Lee el pergamino (Génesis 3:19).\n¿Quién dice «polvo eres, y al polvo serás tornado», y a quién?",
+       "respuestaCorrecta": "Dios, a Adán, al sentenciar su pecado",
        "distractores": [
-        "Al Edén, de donde había sido sacado",
-        "A Dios que lo creó, con el soplo de vida",
-        "Al lugar de los muertos, sin dejar de existir"
+        "La serpiente, a Eva, junto al árbol prohibido",
+        "Adán, a Eva, al ser expulsados",
+        "Dios, a Caín, tras matar a Abel"
        ],
        "referencia": "Génesis 3:19",
-       "explicacion": "La sentencia no menciona un alma que se escape: «polvo eres, y al polvo serás tornado»."
+       "explicacion": "La muerte entró como sentencia por el pecado: volver al polvo, no pasar a otro lugar."
       },
       {
        "tipo": "opcion",
@@ -9446,16 +9446,16 @@
        "explicacion": "Si solo Dios la tiene, el hombre no la posee por naturaleza."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Timoteo 1:10).\n¿Qué sacó a luz Jesucristo por el evangelio?",
-       "respuestaCorrecta": "La vida y la inmortalidad, quitando la muerte",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 1:10):\n«…el cual quitó la ____, y sacó á la luz la vida y la inmortalidad por el evangelio.»",
+       "respuestaCorrecta": "muerte",
        "distractores": [
-        "La inmortalidad que el alma de todo hombre ya poseía desde Adán",
-        "El camino del alma hacia el seno de Abraham",
-        "La vida de los que mueren sin conocerlo"
+        "tristeza",
+        "maldición",
+        "condena"
        ],
        "referencia": "2 Timoteo 1:10",
-       "explicacion": "La inmortalidad es un regalo del evangelio: «sacó a luz» lo que se había perdido."
+       "explicacion": "La inmortalidad se saca a luz por el evangelio: es un don de Cristo."
       }
      ],
      "dibujo": [
@@ -9885,16 +9885,16 @@
        "explicacion": "El milenio es un tiempo de juicio, dado a los fieles."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Daniel 7:27).\n¿A quién se dará el reino y la majestad de los reinos debajo del cielo?",
-       "respuestaCorrecta": "Al pueblo de los santos del Altísimo",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 7:27):\n«…sea dado al pueblo de los santos del ____; cuyo reino es reino eterno.»",
+       "respuestaCorrecta": "Altísimo",
        "distractores": [
-        "A los reyes de la tierra, que servirán a Dios",
-        "A Israel, como en tiempos de David",
-        "Al Hijo del hombre, sin su pueblo"
+        "Omnipotente",
+        "Salvador",
+        "Todopoderoso"
        ],
        "referencia": "Daniel 7:27",
-       "explicacion": "El reino eterno se comparte con los santos."
+       "explicacion": "El reino eterno no se da a imperios humanos sino a los santos del Altísimo."
       },
       {
        "tipo": "opcion",
@@ -10180,16 +10180,16 @@
        "explicacion": "La tierra actual se purifica con fuego; de ella nace una nueva donde mora la justicia."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 21:1).\n¿Qué ya no existe en el cielo nuevo y la tierra nueva?",
-       "respuestaCorrecta": "El primer cielo, la primera tierra y el mar",
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 21:1):\n«…el primer cielo y la primera tierra se fueron, y el ____ ya no es.»",
+       "respuestaCorrecta": "mar",
        "distractores": [
-        "La primera tierra y el cielo de las nubes",
-        "El mar y los montes que lo rodeaban",
-        "El primer cielo y el paraíso de los muertos"
+        "sol",
+        "mundo",
+        "dolor"
        ],
        "referencia": "Apocalipsis 21:1",
-       "explicacion": "Juan ve el cambio total: lo viejo se fue; lo que viene es nuevo, no una evacuación."
+       "explicacion": "Dios crea cielos nuevos y tierra nueva: el orden antiguo desaparece."
       },
       {
        "tipo": "opcion",

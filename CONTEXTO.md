@@ -166,6 +166,8 @@ Ficha del jefe: en la batalla, al tocar al jefe o su nombre (lleva «[?]») se a
 ```
 Tipo `ordenar` usa `secuenciaCorrecta` (4 pasos) en lugar de respuesta y distractores.
 
+Tipos `completar` (completa el versículo: el enunciado trae la cita con «____») y `quien` (¿quién habla?) usan los mismos campos que `opcion` (respuestaCorrecta y 3 distractores). Reemplazan un reto de nivel 1 o 2 sobre el mismo versículo, así no se repite ninguno. El generador los convierte en `oc(...)` y `oq(...)` (base.js) y la Batalla ya sabe mostrarlos; en `completar` el enunciado puede llegar a 150 caracteres.
+
 **Reglas para redactar:**
 - Todas las opciones deben sonar correctas en general; solo una es lo que dice *ese* pasaje.
 - La respuesta correcta **no debe ser sistemáticamente la más larga ni la más matizada.**
@@ -253,3 +255,5 @@ Pegar este texto al empezar y subir los archivos:
 > Lee `CONTEXTO.md` y `GAME_DESIGN.md`. Seguimos con el proyecto "El Peregrino". Hoy quiero: [tarea]. Si pido contenido nuevo, sigue las reglas de la sección 5 de CONTEXTO.md y no copies párrafos de libros.
 
 - Preguntas complejas: las 28 creencias rehechas (preguntas más complejas, texto bíblico real RV1909).
+- Retos nuevos (10 dic 2026): `completar` en las 28 creencias (1 por creencia) y `quien` en 13 (¿quién habla?). Ver sección de tipos de reto.
+- **El Juicio (examen final):** botón JUICIO en la pantalla de inicio. Se desbloquea al completar 4 creencias (nivel 4 con estrella). Son 20 preguntas del nivel 4 (objeciones) de las creencias completadas, repartidas parejo entre ellas, en 4 rondas contra La duda, El engañador, El acusador y El adversario. Usa el motor de la Batalla (`exam` en `escenas/examen.js`); guarda la mejor puntuación en `localStorage` clave `pgx`. Da +30 de Luz.

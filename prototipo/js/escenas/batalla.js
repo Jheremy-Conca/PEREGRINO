@@ -1,15 +1,16 @@
 // Escena Batalla: los 5 retos de un nivel contra su jefe.
 class Batalla extends Phaser.Scene{
  constructor(){super('Batalla')}
- init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.B=BEL[this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio}
+ init(d){this.H=d.hero;this.st=d.level||0;this.lv=this.st;this.bi=d.b||0;this.B=BEL[this.bi];this.TI=this.B.tiers;this.Q=this.B.Q;this.studio=!!d.studio;this.EX=d.exam||null;if(this.EX){this.B=this.EX;this.TI=this.B.tiers;this.Q=this.B.Q}}
+ tex(t){return this.EX?this.TI[t].tex:'b'+this.bi+'_'+t}
  create(){
   const P=this;stars(P);
   P.add.rectangle(W/2,348,W,2,0x4a3f78);
   P.hero=P.add.image(180,296,P.H.k);
-  P.enemy=P.add.image(180,132,'b'+P.bi+'_0').setScale(0);
+  P.enemy=P.add.image(180,132,P.tex(0)).setScale(0);
   P.tweens.add({targets:P.hero,y:292,duration:600,yoyo:true,repeat:-1});
   P.tweens.add({targets:P.enemy,scale:1,duration:600,ease:'Back.easeOut',onComplete:()=>P.tweens.add({targets:P.enemy,y:126,duration:800,yoyo:true,repeat:-1})});
-  T(P,6,12,'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'7px'}).setOrigin(0,.5);
+  T(P,6,12,P.EX?'EL JUICIO FINAL':'CREENCIA '+(P.bi+1)+' · '+P.B.n,{fontSize:'7px'}).setOrigin(0,.5);
   btn(P,310,12,80,20,muted?'SON: NO':'SON: SI',0x251d44,o=>{muted=!muted;o.set(muted?'SON: NO':'SON: SI');music(!muted)},'8px');
   P.tierT=T(P,180,30,'',{fontSize:'8px',color:'#f2b632'});
   P.ename=T(P,180,45,'',{fontSize:'8px',color:'#ff8a7a'});
@@ -34,7 +35,7 @@ class Batalla extends Phaser.Scene{
  tier(){return Math.floor(this.n/5)}
  tierSetup(){
   const P=this,t=this.TI[P.tier()];
-  P.ehp=5;P.hc=t.hc;P.ename.setText(t.e+' [?]');P.enemy.setTexture('b'+P.bi+'_'+P.tier());
+  P.ehp=5;P.hc=t.hc;P.ename.setText(t.e+' [?]');P.enemy.setTexture(P.tex(P.tier()));
   P.healed=false;P.abUsed=false;P.prayB.t.setAlpha(1);P.abB.t.setAlpha(1);P.abB.r.setAlpha(1);
   P.hintB.set('PISTA -'+P.hc);P.upd();
   const a=T(P,180,222,t.n,{fontSize:'12px',color:'#f2b632'}).setDepth(25).setAlpha(0),b=T(P,180,246,t.s,{fontSize:'8px'}).setDepth(25).setAlpha(0);
@@ -42,8 +43,8 @@ class Batalla extends Phaser.Scene{
  }
  cur(){return this.Q[this.n]}
  upd(){const P=this,t=P.tier();P.ebar.width=240*(P.ehp/5);P.hearts.forEach((h,i)=>h.setAlpha(i<P.hp?1:.15));P.coinT.setText('LUZ '+P.coins);P.streakT.setText(P.streak>0?'RACHA x'+P.streak:'');
-  P.tierT.setText(this.TI[Math.min(t,3)].n+'  '+Math.min(P.n%5+1,5)+'/5');
-  P.trail.forEach((s,i)=>{const m=P.n-P.lv*5;s.setFillStyle(i<m?0x3fd1b0:(i===m?0xf2b632:0x4a3f78))})}
+  P.tierT.setText(this.TI[Math.min(t,3)].n+'  '+Math.min(P.n%5+1,5)+'/5'+(P.EX&&P.Q[Math.min(P.n,19)]?' · CREENCIA '+P.Q[Math.min(P.n,19)].cn:''));
+  P.trail.forEach((s,i)=>{const m=P.EX?P.n%5:P.n-P.lv*5;s.setFillStyle(i<m?0x3fd1b0:(i===m?0xf2b632:0x4a3f78))})}
  msg(t,c){this.msgT.setText(t).setColor(c||'#f4e4bc')}
  flash(o,c){o.setTintFill(c||0xffffff);this.time.delayedCall(90,()=>o.clearTint())}
  float(x,y,s,c,sz){const f=T(this,x,y,s,{fontSize:sz||'14px',color:c}).setDepth(20);this.tweens.add({targets:f,y:y-40,alpha:0,duration:800,onComplete:()=>f.destroy()})}
@@ -54,7 +55,7 @@ class Batalla extends Phaser.Scene{
  ring(x,y,c){const r=this.add.circle(x,y,10).setStrokeStyle(4,c).setFillStyle(c,0).setDepth(15);this.tweens.add({targets:r,scale:11,alpha:0,duration:700,onComplete:()=>r.destroy()})}
  ask(){
   const P=this,q=P.cur();
-  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='orden'?'Toca los pasos en el orden correcto':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
+  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
   const o=Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
   P.btns.forEach((b,i)=>{b.ref=o[i];b.set(o[i]);b.color(0x2e2552);b.dis=false;b.t.setAlpha(1)});
   P.tweens.add({targets:P.enemy,scale:P.enemy.scale*1.1,duration:140,yoyo:true})
@@ -89,7 +90,7 @@ class Batalla extends Phaser.Scene{
    if(crit){sfx.crit();P.cameras.main.flash(160,255,220,120);P.ring(P.enemy.x,P.enemy.y,0xf2b632);P.float(P.enemy.x,P.enemy.y-60,'¡CRÍTICO! +10','#ffffff','10px')}
    P.float(P.enemy.x,P.enemy.y-34,'-1','#f2b632');
    P.n++;P.ehp=P.n%5===0?0:5-(P.n%5);P.upd();
-   P.time.delayedCall(2000,()=>{if(P.n%5===0){if(P.lv===3)P.bossDown();else P.levelDone()}else P.ask()})
+   P.time.delayedCall(2000,()=>{if(P.n%5===0){if(P.EX?P.n>=20:P.lv===3)P.bossDown();else if(P.EX)P.tierUp();else P.levelDone()}else P.ask()})
   }})
  }
  enemyHit(){
@@ -131,7 +132,7 @@ class Batalla extends Phaser.Scene{
   const c=P.ovl=P.add.container(0,0).setDepth(40);
   const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
   const pa=P.add.rectangle(180,280,320,380,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
-  const im=P.add.image(180,140,'b'+P.bi+'_'+P.tier()).setScale(.8);
+  const im=P.add.image(180,140,P.tex(P.tier())).setScale(.8);
   const t1=T(P,180,196,'JEFE · '+t.e,{fontSize:'9px',color:'#8a2b2b',wordWrap:{width:290}});
   const t2=T(P,180,300,t.ef||'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:290},lineSpacing:7});
   const cb=btn(P,180,436,160,40,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
@@ -185,19 +186,20 @@ class Batalla extends Phaser.Scene{
   P.time.delayedCall(1200,()=>P.end(true))
  }
  end(win){
-  const P=this,full=P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm={hero:P.H,b:P.bi,studio:P.studio,level:P.lv};
+  const P=this,full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1}:{hero:P.H,b:P.bi,studio:P.studio,level:P.lv};
   P.lock=true;music(false);win?sfx.win():sfx.lose();
   const had=HEROES.filter(unlocked);
-  if(win){P.coins+=10;const a=SAVE[P.bi]||(SAVE[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);try{localStorage.setItem('pgs',JSON.stringify(SAVE))}catch(e){}}
+  if(win&&P.EX){P.coins+=30;try{const v=Math.max(st,+localStorage.getItem('pgx')||0);localStorage.setItem('pgx',v)}catch(e){}}
+  else if(win){P.coins+=10;const a=SAVE[P.bi]||(SAVE[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);try{localStorage.setItem('pgs',JSON.stringify(SAVE))}catch(e){}}
   const nue=HEROES.filter(h=>unlocked(h)&&!had.includes(h)).map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
   P.add.rectangle(W/2,H/2,W,H,0x1b1630,.9).setInteractive().setDepth(5);
-  const ti=T(P,180,150,win?(full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
+  const ti=T(P,180,150,win?(P.EX?'¡EL JUICIO SUPERADO!':full?'¡CREENCIA COMPLETA!':'¡NIVEL SUPERADO!'):'DERROTA',{fontSize:'14px',color:win?'#f2b632':'#ff8a7a',wordWrap:{width:330}}).setDepth(6);
   if(win)for(let k=0;k<5;k++)P.add.rectangle(100+k*40,210,28,14,k<st?0xf2b632:0x4a3f78).setDepth(6);
-  T(P,180,win?330:260,win?(full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+10 Luz\nLuz: '+P.coins:'Caíste en el nivel '+(P.lv+1)+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
-  const b=btn(P,180,500,280,48,win?'VOLVER AL MAPA':'REINTENTAR NIVEL',0xf2b632,()=>win?P.scene.start('Mapa',prm):P.scene.start('Batalla',prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
-  if(win&&full){const c=btn(P,180,604,280,32,'VER MI CIUDAD DE SION',0x251d44,()=>P.scene.start('Sion',{open:P.bi,back:{s:'Mapa',d:prm}}),'8px');c.r.setDepth(6);c.t.setDepth(7)}
-  if(win){const c=btn(P,180,556,280,40,'VER EN EL LIBRO',0x251d44,()=>P.scene.start('Libro',{open:'b'+P.bi+'_'+P.lv,back:{s:'Mapa',d:prm}}));c.r.setDepth(6);c.t.setDepth(7)}
-  if(!win){const c=btn(P,180,556,280,40,'IR AL MAPA',0x251d44,()=>P.scene.start('Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
+  T(P,180,win?330:260,win?(P.EX?'Respondiste ante las 20 acusaciones\ncon la Palabra.\n\n':full?'Pieza de Sion:\n'+P.B.piece+'\n\n':'Nivel '+(P.lv+1)+' completado\n\n')+nt+'Estrellas: '+st+'/5\n+'+(P.EX?30:10)+' Luz\nLuz: '+P.coins:'Caíste en el '+(P.EX?'juicio, ronda '+(P.tier()+1):'nivel '+(P.lv+1))+'.\nRevisa las explicaciones\ny vuelve a intentarlo.',{fontSize:'9px',lineSpacing:8}).setDepth(6);
+  const b=btn(P,180,500,280,48,win?(P.EX?'VOLVER AL INICIO':'VOLVER AL MAPA'):(P.EX?'NUEVO JUICIO':'REINTENTAR NIVEL'),0xf2b632,()=>win?P.scene.start(P.EX?'Select':'Mapa',prm):P.scene.start('Batalla',P.EX?{hero:P.H,studio:P.studio,exam:crearExamen()}:prm));b.t.setColor('#1b1630');b.r.setDepth(6);b.t.setDepth(7);
+  if(win&&full&&!P.EX){const c=btn(P,180,604,280,32,'VER MI CIUDAD DE SION',0x251d44,()=>P.scene.start('Sion',{open:P.bi,back:{s:'Mapa',d:prm}}),'8px');c.r.setDepth(6);c.t.setDepth(7)}
+  if(win&&!P.EX){const c=btn(P,180,556,280,40,'VER EN EL LIBRO',0x251d44,()=>P.scene.start('Libro',{open:'b'+P.bi+'_'+P.lv,back:{s:'Mapa',d:prm}}));c.r.setDepth(6);c.t.setDepth(7)}
+  if(!win){const c=btn(P,180,556,280,40,P.EX?'IR AL INICIO':'IR AL MAPA',0x251d44,()=>P.scene.start(P.EX?'Select':'Mapa',prm));c.r.setDepth(6);c.t.setDepth(7);P.cameras.main.shake(400,.02);P.tweens.add({targets:P.hero,angle:90,y:P.hero.y+20,duration:500})}
   else{
    P.tweens.add({targets:ti,scale:1.1,duration:500,yoyo:true,repeat:-1});
    const cols=[0xf2b632,0x3fd1b0,0xff8a7a,0xffffff,0x7fb7ff];

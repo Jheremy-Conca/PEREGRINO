@@ -23,7 +23,7 @@ const mel=[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0];
 function music(on){clearInterval(mt);if(!on||muted)return;let i=0;mt=setInterval(()=>{const n=mel[i++%mel.length];if(n)beep(n,.18,'triangle',.035)},230)}
 
 // r = 1 si el pergamino es el texto bíblico real (Reina-Valera 1909); 0 si es paráfrasis
-const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r});
+const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),oc=(a,ok,bad,ref,ex,p,r)=>({t:'completa',a,ok,bad,ref,ex,p,r}),oq=(a,ok,bad,ref,ex,p,r)=>({t:'quien',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r});
 
 // Registro de creencias. Cada archivo de js/creencias/ llama a registrarCreencia(...).
 // Esos archivos se generan con herramientas/generar_creencias.py a partir de contenido/creencias.json.

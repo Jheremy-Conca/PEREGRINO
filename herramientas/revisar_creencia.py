@@ -5,7 +5,8 @@ Uso:  python3 herramientas/revisar_creencia.py 5      (una creencia)
 
 Reglas que comprueba:
   - 4 niveles de 5 retos; un solo «ordenar» por nivel.
-  - Enunciado de hasta 120 caracteres; cada opción de hasta 65; 3 distractores.
+  - Tipos: opcion, ordenar (uno por nivel), completar (completa el versículo) y quien (¿quién habla?).
+  - Enunciado de hasta 120 caracteres (150 en «completar»); cada opción de hasta 65; 3 distractores.
   - La respuesta correcta nunca es la única opción más larga.
   - «Alguien dice» solo en el nivel 4.
   - Costos de pista 10, 15, 20 y 30.
@@ -36,12 +37,12 @@ for c in datos:
         if nv["costoPistaLuz"] != [10, 15, 20, 30][i]: errs.append(L + ": costo de pista %s" % nv["costoPistaLuz"])
         nodos = nv["nodos"]
         if len(nodos) != 5: errs.append(L + ": %d retos" % len(nodos))
-        if sum(x["tipo"] != "opcion" for x in nodos) != 1: errs.append(L + ": debe haber un solo ordenar")
+        if sum(x["tipo"] == "ordenar" for x in nodos) != 1: errs.append(L + ": debe haber un solo ordenar")
         for j, x in enumerate(nodos):
             R = "%s R%d" % (L, j + 1)
-            if len(x["enunciado"]) > 120: errs.append(R + ": enunciado de %d caracteres" % len(x["enunciado"]))
+            if len(x["enunciado"]) > (150 if x["tipo"] == "completar" else 120): errs.append(R + ": enunciado de %d caracteres" % len(x["enunciado"]))
             if "Alguien dice" in x["enunciado"] and i != 3: errs.append(R + ": «Alguien dice» fuera del nivel 4")
-            if x["tipo"] == "opcion":
+            if x["tipo"] != "ordenar":
                 ops = [x["respuestaCorrecta"]] + x["distractores"]
                 if len(x["distractores"]) != 3: errs.append(R + ": %d distractores" % len(x["distractores"]))
                 for o in ops:

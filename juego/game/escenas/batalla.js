@@ -36,7 +36,7 @@ export class Batalla extends Phaser.Scene{
   P.readB=btn(P,315,586,82,40,'LEER PERGAMINO',0x2d4f9c,()=>P.readP(),'8px');
   P.hearts=[0,1,2,3,4].map(i=>P.add.rectangle(22+i*18,628,12,12,0xff8a7a));
   P.coinT=T(P,276,628,'',{fontSize:'8px',color:'#f2b632'});
-  Object.assign(P,{ovl:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
+  Object.assign(P,{ovl:null,cq:null,cqn:-1,dodN:-1,ttw:null,tbar:null,errors:0,fails:0,hintsUsed:false,second:false,guard:false,luzx:false,hp:5,coins:20,n:P.st*5,streak:0,hinted:false,healed:false,abUsed:false,power:false,shield:false,lock:true});
   P.tierSetup();P.time.delayedCall(1000,()=>P.ask())
  }
  tier(){return Math.floor(this.n/5)}
@@ -48,7 +48,54 @@ export class Batalla extends Phaser.Scene{
   const a=T(P,180,222,t.n,{fontSize:'12px',color:'#f2b632'}).setDepth(25).setAlpha(0),b=T(P,180,246,t.s,{fontSize:'8px'}).setDepth(25).setAlpha(0);
   P.tweens.add({targets:[a,b],alpha:1,duration:300,hold:1300,yoyo:true,onComplete:()=>{a.destroy();b.destroy()}})
  }
- cur(){return this.Q[this.n]}
+ // Reto actual. Algunas preguntas de opción se juegan como «relámpago» (verdadero o falso con tiempo):
+ // se muestra la pregunta con UNA respuesta propuesta (la buena o una mala) y se decide SÍ o NO.
+ cur(){
+  const P=this;if(P.cq&&P.cqn===P.n)return P.cq;
+  const q=P.Q[P.n];P.cqn=P.n;P.cq=q;
+  if(q&&q.bad&&q.t!=='orden'&&q.t!=='completa'&&q.t!=='quien'&&P.esRelampago()){
+   const buena=Math.random()<.5,o=buena?q.ok:Phaser.Utils.Array.GetRandom(q.bad);
+   P.cq=Object.assign({},q,{t:'vf',a:q.a+'\n\n«'+o+'»\n¿Es la respuesta correcta?',ok:buena?'SÍ':'NO',bad:[buena?'NO':'SÍ']})}
+  return P.cq}
+ esRelampago(){const i=this.n%5;return this.tier()<2?i===2:(i===1||i===3)}
+ // Embestida: antes de algunos retos el jefe lanza proyectiles por 3 carriles y hay que esquivarlos
+ embiste(){const i=this.n%5,t=this.tier();return !AJ.noesq&&((t>=1&&i===4)||(t===3&&i===2))}
+ esquiva(fin){
+  const P=this,X=[70,180,290],ob=[];let lane=1,hits=0;P.lock=true;P.dodN=P.n;P.speech.setText('');
+  P.btns.forEach(b=>{b.show(false);b.dis=true});P.stopT();
+  P.msg('¡EMBESTIDA! Toca izquierda, centro o derecha para esquivar','#ff8a7a');sfx.boom();P.cameras.main.shake(200,.01);
+  const mover=l=>{lane=Phaser.Math.Clamp(l,0,2);P.tweens.add({targets:P.hero,x:X[lane],duration:90})};
+  X.forEach((x,i)=>{const z=P.add.rectangle(x,470,116,260,0xffffff,.05).setStrokeStyle(2,0x4a3f78).setDepth(30).setInteractive();z.on('pointerdown',()=>mover(i));ob.push(z);
+   ob.push(T(P,x,470,['<','·','>'][i],{fontSize:'20px',color:'#4a3f78'}).setDepth(31))});
+  const kl=()=>mover(lane-1),kr=()=>mover(lane+1);
+  if(P.input.keyboard){P.input.keyboard.on('keydown-LEFT',kl);P.input.keyboard.on('keydown-RIGHT',kr)}
+  const W4=4,PASO=850,INI=700;
+  for(let w=0;w<W4;w++)P.time.delayedCall(INI+w*PASO,()=>{
+   const safe=Phaser.Math.Between(0,2);
+   [0,1,2].filter(l=>l!==safe).forEach(l=>{
+    const p=P.add.rectangle(X[l],150,22,22,0xff8a7a).setDepth(12).setAngle(45);ob.push(p);
+    P.tweens.add({targets:p,y:P.hero.y-6,duration:650,onComplete:()=>{
+     if(lane===l){hits++;P.flash(P.hero,0xff8a7a);P.cameras.main.shake(140,.012);
+      if(P.shield){P.shield=false;sfx.heal();P.float(P.hero.x,P.hero.y-44,'¡BLOQUEO!','#7fb7ff','10px')}
+      else{sfx.hit();if(!P.studio)P.hp--;P.float(P.hero.x,P.hero.y-44,'-1','#ff8a7a');P.upd()}}
+     p.destroy()}})})});
+  P.time.delayedCall(INI+(W4-1)*PASO+900,()=>{
+   ob.forEach(o=>o.destroy());if(P.input.keyboard){P.input.keyboard.off('keydown-LEFT',kl);P.input.keyboard.off('keydown-RIGHT',kr)}
+   P.tweens.add({targets:P.hero,x:180,duration:150});
+   if(P.hp<=0){P.end(false);return}
+   if(!hits){P.streak=Math.max(P.streak,2);sfx.up();P.ring(180,296,0xf2b632);P.msg('¡Esquivaste todo! Tu próximo acierto es crítico','#f2b632')}
+   else P.msg('Te alcanzaron '+hits+' vez'+(hits>1?'es':''),'#ff8a7a');
+   P.upd();P.time.delayedCall(1300,fin)})
+ }
+ // Cuenta atrás de los retos relámpago
+ startT(ms){
+  const P=this;P.stopT();
+  P.tbar=P.add.rectangle(30,372,300,6,0xf2b632).setOrigin(0,.5);
+  P.ttw=P.tweens.add({targets:P.tbar,scaleX:0,duration:ms,onComplete:()=>P.tiempo()})}
+ stopT(){const P=this;if(P.ttw){P.ttw.remove();P.ttw=null}if(P.tbar){P.tbar.destroy();P.tbar=null}}
+ tiempo(){
+  const P=this,q=P.cur();P.ttw=null;if(P.lock)return;
+  P.lock=true;const c=P.btns.find(x=>x.ref===q.ok);if(c)c.color(COL.ok);P.msg('¡Se acabó el tiempo!','#ff8a7a');P.wrong()}
  upd(){const P=this,t=P.tier();P.ebar.width=240*(P.ehp/5);P.hearts.forEach((h,i)=>h.setAlpha(i<P.hp?1:.15));P.coinT.setText('LUZ '+P.coins);P.streakT.setText(P.streak>0?'RACHA x'+P.streak:'');
   P.tierT.setText(this.TI[Math.min(t,3)].n+'  '+Math.min(P.n%5+1,5)+'/5'+(P.EX&&P.Q[Math.min(P.n,19)]?' · '+(ETQ[P.LB]||'unidad').toUpperCase()+' '+P.Q[Math.min(P.n,19)].cn:''));
   P.trail.forEach((s,i)=>{const m=P.EX?P.n%5:P.n-P.lv*5;s.setFillStyle(i<m?0x3fd1b0:(i===m?0xf2b632:0x4a3f78))})}
@@ -61,14 +108,17 @@ export class Batalla extends Phaser.Scene{
   P.tweens.add({targets:r,x:r.x+R(-170,170),y:r.y+R(-120,200),angle:R(-360,360),alpha:0,duration:R(600,1100),ease:'Quad.easeOut',onComplete:()=>r.destroy()})}}
  ring(x,y,c){const r=this.add.circle(x,y,10).setStrokeStyle(4,c).setFillStyle(c,0).setDepth(15);this.tweens.add({targets:r,scale:11,alpha:0,duration:700,onComplete:()=>r.destroy()})}
  ask(){
-  const P=this,q=P.cur();
-  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
-  const o=Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
-  P.btns.forEach((b,i)=>{b.ref=o[i];b.set(o[i]);b.color(0x2e2552);b.dis=false;b.t.setAlpha(1)});
+  const P=this;
+  if(P.embiste()&&P.dodN!==P.n){P.esquiva(()=>P.ask());return}
+  const q=P.cur();
+  P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='vf'?'RELÁMPAGO: ¿sí o no? ¡Rápido!':q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
+  const o=q.t==='vf'?['SÍ','NO']:Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
+  P.btns.forEach((b,i)=>{const v=i<o.length;b.show(v);b.dis=!v;b.ref=v?o[i]:null;if(v){b.set(o[i]);b.color(0x2e2552);b.t.setAlpha(1)}});
+  if(q.t==='vf')P.startT(9000);else P.stopT();
   P.tweens.add({targets:P.enemy,scale:P.enemy.scale*1.1,duration:140,yoyo:true})
  }
  answer(b){
-  const P=this,q=P.cur();if(P.lock||b.dis)return;sfx.click();
+  const P=this,q=P.cur();if(P.lock||b.dis)return;sfx.click();P.stopT();
   if(q.t==='orden'){
    if(b.ref===q.seq[P.pos]){b.dis=true;b.color(COL.ok);P.pos++;b.set(P.pos+'. '+b.ref);
     if(P.pos<q.seq.length){P.msg('Bien, sigue...');return}
@@ -152,6 +202,7 @@ export class Batalla extends Phaser.Scene{
  readP(){
   const P=this,q=P.cur();if(P.lock||P.ovl)return;
   if(q.p)P.read=true;
+  if(P.ttw)P.ttw.pause();
   const c=P.ovl=P.add.container(0,0).setDepth(40);
   const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.65).setInteractive();
   const pa=P.add.rectangle(180,296,330,452,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
@@ -168,7 +219,7 @@ export class Batalla extends Phaser.Scene{
    pv.show(pg.length>1);nx.show(pg.length>1);pv.r.setAlpha(P.pgi>0?1:.35);nx.r.setAlpha(P.pgi<pg.length-1?1:.35)};
   const pv=btn(P,60,462,56,22,'<',0x251d44,()=>{if(P.pgi>0){P.pgi--;sfx.click();show()}},'9px');
   const nx=btn(P,300,462,56,22,'>',0x251d44,()=>{if(P.pgi<pg.length-1){P.pgi++;sfx.click();show()}},'9px');
-  const cb=btn(P,180,496,160,34,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
+  const cb=btn(P,180,496,160,34,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null;if(P.ttw)P.ttw.resume()});
   c.add([bg,pa,t1,t2,t3,lab,pv.r,pv.t,nx.r,nx.t,cb.r,cb.t]);show();sfx.click()
  }
  ability(){

@@ -19838,6 +19838,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 52,
+      "nombre": "El divino pastor",
+      "nombreCorto": "EL DIVINO PASTOR",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Cayado",
+      "fuente": "Capítulo 52 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "puerta",
+      "piezaTexto": "Yo soy el buen pastor: el buen pastor su vida da por las ovejas.",
+      "piezaReferencia": "Juan 10:11",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La puerta del redil",
+          "jefe": "EL LADRÓN DEL REDIL",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un intruso encapuchado que trepa un muro de piedra con un saco al hombro.",
+            "mentira": "«No entres por la puerta: salta por otro lado y llévate lo que quieras.»",
+            "comoVencerlo": "Cristo es la única puerta; quien entra por otro camino es ladrón y robador (cap. 52)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Con qué figura se presentó Jesús ante quienes acababan de excomulgar al ciego?",
+              "respuestaCorrecta": "Con la del buen pastor y la puerta del redil",
+              "distractores": [
+                "Con la de un sembrador y su campo según los escribas",
+                "Con la de un rey y su trono",
+                "Con la de un viñador y su viña"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Usó un cuadro que su pueblo conocía muy bien.",
+              "pergamino": "Paráfrasis del capítulo 52: Después de que los fariseos expulsaron a un hombre que había testificado del poder de Cristo, Jesús les mostró el contraste entre ellos y el verdadero pastor. Habló con una imagen pastoril que sus oyentes conocían desde niños y que nunca olvidarían."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 10:9):\n«Yo soy la puerta: el que por mí entrare, será ____.»",
+              "respuestaCorrecta": "salvo",
+              "distractores": [
+                "libre",
+                "rico",
+                "sabio"
+              ],
+              "referencia": "Juan 10:9",
+              "explicacion": "Entrará, saldrá y hallará pastos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién es «ladrón y robador» según la figura de Jesús?",
+              "respuestaCorrecta": "El que entra al redil por otro camino",
+              "distractores": [
+                "El que cuida las ovejas de noche y de día",
+                "El que llama a las ovejas por nombre",
+                "El que vive junto al redil"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Los fariseos no habían entrado por la puerta.",
+              "pergamino": "Paráfrasis del capítulo 52: Cristo es la única puerta por la que los hijos de Dios han entrado en todos los tiempos. Quien pone otra cosa en su lugar, sean ceremonias, sistemas o maestros, intenta subir por otra parte; los fariseos destruían los pastos y contaminaban el agua de vida."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 10:10, ¿para qué vino Jesús?",
+              "respuestaCorrecta": "Para que tengan vida en abundancia",
+              "distractores": [
+                "Para juzgar a los ladrones",
+                "Para fundar una nueva nación según los escribas",
+                "Para cambiar el templo"
+              ],
+              "referencia": "Juan 10:10",
+              "explicacion": "El ladrón viene a hurtar, matar y destruir."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la figura:",
+              "secuenciaCorrecta": [
+                "Los fariseos echan a un hombre del redil",
+                "Jesús habla del que entra por la puerta",
+                "Declara: «Yo soy la puerta de las ovejas»",
+                "Promete hallar pastos a quien entre por él"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Una sola puerta para todos los tiempos.",
+              "pergamino": "Paráfrasis del capítulo 52: Los pastores falsos no corroboraron a las flacas, ni curaron a las enfermas, ni buscaron a la perdida, sino que dominaron con dureza. Los maestros falsos del mundo alejan a los hombres del rostro del Padre; solo el Evangelio puede elevar el alma."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "...KKSSSSSSSSKK...",
+            "...KKSKSKKSKSKK...",
+            "....KSSSSSSSSK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKGGGGKKKKKK.",
+            ".KKKKKGGGGGGKKKKK.",
+            "KKKKKKGGGGGGKKKKKK",
+            ".KK.KKKKKKKKKK.KK.",
+            ".KK..KKKKKKKK..KK.",
+            "KKK..KKKKKKKK..KKK"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La voz del pastor",
+          "jefe": "EL ENGAÑADOR DE LAS OVEJAS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra con forma de lobo cubierta con una piel de oveja, de ojos encendidos.",
+            "mentira": "«Imita la voz del pastor y llévate a las ovejas lejos, una por una.»",
+            "comoVencerlo": "Las ovejas conocen la voz de su pastor y lo siguen; él las llama por su nombre (cap. 52)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo conduce el pastor oriental a sus ovejas?",
+              "respuestaCorrecta": "Va delante y las llama, sin usar la fuerza ni el miedo",
+              "distractores": [
+                "Las arrea con un látigo desde atrás según los escribas",
+                "Las ata con cuerdas unas a otras",
+                "Las deja ir donde quieran"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Ellas reconocen su voz y obedecen el llamado.",
+              "pergamino": "Paráfrasis del capítulo 52: En Oriente el pastor no empuja a su rebaño: va adelante y lo llama. Así hace Jesús con los suyos; no los obliga con temor al castigo, sino que los atrae con cuerdas de amor al contemplar su vida desde el pesebre hasta la cruz."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 10:27):\n«Mis ovejas oyen mi voz, y yo las ____, y me siguen.»",
+              "respuestaCorrecta": "conozco",
+              "distractores": [
+                "cuido",
+                "llamo",
+                "cuento ya"
+              ],
+              "referencia": "Juan 10:27",
+              "explicacion": "Cada oveja es conocida por su nombre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué significa que Jesús conoce a cada oveja por nombre?",
+              "respuestaCorrecta": "Conoce a cada persona como si fuera la única por quien murió",
+              "distractores": [
+                "Que solo conoce a los líderes",
+                "Que conoce únicamente a los judíos",
+                "Que recuerda los nombres de los muertos como pensaban muchos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Nos conoce individualmente y se conmueve por nuestras flaquezas.",
+              "pergamino": "Paráfrasis del capítulo 52: Un pastor, por grande que sea su rebaño, conoce a cada oveja. Así el divino Pastor conoce la casa, la calle y el nombre de cada uno, y cada alma le es tan preciosa como si fuera la única. El clamor de cada necesitado penetra en su oído."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Jeremías 31:3, ¿cómo ha amado Dios a su pueblo?",
+              "respuestaCorrecta": "Con amor eterno",
+              "distractores": [
+                "Con amor pasajero",
+                "Con amor condicionado",
+                "Con amor dividido"
+              ],
+              "referencia": "Jeremías 31:3",
+              "explicacion": "Dios nos llama por nombre y nos reclama como suyos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la relación con el pastor:",
+              "secuenciaCorrecta": [
+                "El pastor llama a cada oveja por nombre",
+                "Las ovejas reconocen su voz",
+                "Él va delante y las saca del corral",
+                "Ellas lo siguen por el camino que él ya recorrió"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "El camino al cielo está consagrado por las huellas del Salvador.",
+              "pergamino": "Paráfrasis del capítulo 52: El Pastor hizo frente primero a los peligros del camino: sus pies pisaron las espinas para hacérnoslo más fácil. Aunque está ahora en el trono, su corazón compasivo sigue abierto a todo pesar, y sus manos horadadas se extienden para bendecir."
+            }
+          ],
+          "dibujo": [
+            "....K........K....",
+            "...KKK......KKK...",
+            "..KKKKK.KK.KKKKK..",
+            ".WWWWWWKKKKWWWWWW.",
+            "WWWWWWWWKKWWWWWWWW",
+            "WWKKWWWWKKWWWWKKWW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWWWRRRWWWWRRRWWWW",
+            "WWWWWWWWWWWWWWWWWW",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".KKWWKKWWWWKKWWKK.",
+            ".KK.WKK.WW.KKW.KK.",
+            ".KK..KK....KK..KK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El amor del pastor",
+          "jefe": "EL PASTOR ASALARIADO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un guardián de rostro duro que huye con su bastón al ver un lobo en el horizonte.",
+            "mentira": "«Cuida el rebaño mientras convenga; si hay peligro, sálvate tú.»",
+            "comoVencerlo": "El buen Pastor da su vida por las ovejas; nadie se la quita, él la pone de sí mismo (cap. 52)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hace el buen pastor ante el peligro, a diferencia del asalariado?",
+              "respuestaCorrecta": "Vela por el rebaño aun a riesgo de su propia vida",
+              "distractores": [
+                "Abandona el rebaño y huye",
+                "Esconde las ovejas más grandes según los escribas",
+                "Pide ayuda a los vecinos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "David arrebató un cordero de entre los colmillos del león y del oso.",
+              "pergamino": "Paráfrasis del capítulo 52: En Oriente había poca seguridad fuera de las ciudades: tribus errantes y fieras acechaban. El pastor velaba sabiendo que arriesgaba su vida; Jacob contó que de día lo consumía el calor y de noche la helada, y el sueño huía de sus ojos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Salmos 23:1):\n«Jehová es mi pastor; nada me ____.»",
+              "respuestaCorrecta": "faltará",
+              "distractores": [
+                "dañará ya",
+                "dejará",
+                "pesará"
+              ],
+              "referencia": "Salmos 23:1",
+              "explicacion": "David cantó lo que había vivido como pastor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué dijo Jesús que el Padre lo ama?",
+              "respuestaCorrecta": "Porque pone su vida para volver a tomarla",
+              "distractores": [
+                "Porque obedeció a los sacerdotes según los escribas",
+                "Porque fundó una gran iglesia",
+                "Porque derrotó a Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Nadie le quitaba la vida: la entregó por voluntad propia.",
+              "pergamino": "Paráfrasis del capítulo 52: Al hacerse fiador del hombre, tomando sus transgresiones, se encarece el amor del Padre hacia él. Como Dios, Jesús era fuente de vida y pudo resistir a la muerte; pero voluntariamente puso su vida para sacar a luz la vida y la inmortalidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Isaías 53:4, ¿qué llevó él por nosotros?",
+              "respuestaCorrecta": "Nuestros dolores",
+              "distractores": [
+                "Solo nuestros bienes",
+                "Solo nuestras deudas",
+                "Nuestros tributos"
+              ],
+              "referencia": "Isaías 53:4",
+              "explicacion": "Todos nos descarriamos como ovejas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el sacrificio del Pastor:",
+              "secuenciaCorrecta": [
+                "Las ovejas se descarrían, cada cual por su camino",
+                "El Pastor toma su lugar y se hace fiador",
+                "Pone su vida por voluntad propia",
+                "Tiene poder para volverla a tomar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Nadie le quitó la vida: la dio por amor.",
+              "pergamino": "Paráfrasis del capítulo 52: Jesús cargó con el pecado del mundo, soportó su maldición y entregó su vida en sacrificio para que los hombres no muriesen eternamente. Por eso nunca abandona a un alma por quien murió, a menos que ella escoja dejarlo."
+            }
+          ],
+          "dibujo": [
+            "..BBBBBB..BBBBBB..",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBSSSSSSSSSSSSBB.",
+            ".BBSKSSKSSKSSKSBB.",
+            ".BBSSSSSSSSSSSSBB.",
+            "..BBBSSSSSSSSBBB..",
+            ".bbbbbbbbbbbbbbbb.",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbSbbbbbbbbbbSbbb",
+            "bbb..bbbbbbbb..bbb",
+            ".bb..bbbbbbbb..bb.",
+            "..bb..bbbbbb..bb..",
+            "...bb..bbbb..bb...",
+            "...bb..bbbb..bb..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Otras ovejas",
+          "jefe": "EL REDIL CERRADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un muro de piedras sin puerta que rodea a pocas ovejas y deja fuera a muchas.",
+            "mentira": "«El rebaño es solo de los nuestros: que nadie más entre.»",
+            "comoVencerlo": "Jesús tiene otras ovejas que no son de este redil; habrá un rebaño y un pastor (cap. 52)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús de «otras ovejas»?",
+              "respuestaCorrecta": "Que las traería, y habría un rebaño",
+              "distractores": [
+                "Que serían rechazadas por su pecado",
+                "Que ya no habría más ovejas que traer",
+                "Que solo los judíos serían salvos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Pensaba en todos los engañados por falsos pastores.",
+              "pergamino": "Paráfrasis del capítulo 52: Jesús pensó en las almas esparcidas entre lobos, engañadas por falsos pastores, a quienes anhelaba reunir. Su amor no tenía fronteras de nación o de iglesia: quería un solo rebaño bajo un solo Pastor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Isaías 40:11):\n«Como pastor apacentará su rebaño; en su brazo cogerá los ____.»",
+              "respuestaCorrecta": "corderos",
+              "distractores": [
+                "leones",
+                "cántaros",
+                "frutos"
+              ],
+              "referencia": "Isaías 40:11",
+              "explicacion": "Los llevará en su seno."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué lugar ocupa cada creyente para Jesús?",
+              "respuestaCorrecta": "Es don de su Padre y recompensa de su trabajo",
+              "distractores": [
+                "Es un siervo sin importancia",
+                "Es solo parte de una multitud según los escribas",
+                "Es un invitado temporal"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Jesús nos ama como a hijos suyos.",
+              "pergamino": "Paráfrasis del capítulo 52: Jesús nos ama porque somos el don de su Padre y la recompensa de su trabajo. Por mucho que un pastor ame a sus ovejas, él ama aún más a sus hijos e hijas; no es solo nuestro pastor, sino nuestro Padre eterno."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 10:28, ¿qué prometió Jesús a sus ovejas?",
+              "respuestaCorrecta": "Que nadie las arrebatará de su mano",
+              "distractores": [
+                "Que nunca tendrán pruebas",
+                "Que serán ricas en la tierra según los escribas",
+                "Que no tendrán que obedecer"
+              ],
+              "referencia": "Juan 10:28",
+              "explicacion": "El alma entregada a Cristo es más preciosa que el mundo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la certeza del creyente:",
+              "secuenciaCorrecta": [
+                "Jesús dice: «Conozco mis ovejas»",
+                "Las ovejas lo siguen por su voz",
+                "Él les da vida eterna",
+                "Nadie las puede arrebatar de su mano"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 52",
+              "explicacion": "Nunca abandona a un alma por la cual murió.",
+              "pergamino": "Paráfrasis del capítulo 52: En todas las pruebas tenemos un Ayudador que no falla. Él ha soportado nuestras tristezas, conoce nuestras lágrimas y los pesares demasiado hondos para decirse a un oído humano; y nos dice: «No temas; yo estoy contigo»."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "..................",
+            "GGGGGGGGGGGGGGGGGG",
+            "gGGGGGGGggGGGGGGGg",
+            "GGGGGGGGGGGGGGGGGG",
+            "gGGGGGGGggGGGGGGGg",
+            "GGGGGGGGGGGGGGGGGG",
+            "gGGGGGGGggGGGGGGGg",
+            "GGGGGGGGGGGGGGGGGG",
+            "GgGGGGGgGGgGGGGGgG",
+            "GGGGGGGGGGGGGGGGGG",
+            "gGGGGGGGggGGGGGGGg",
+            "GGGGGGGGGGGGGGGGGG"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 53,
+      "nombre": "El último viaje desde Galilea",
+      "nombreCorto": "EL ÚLTIMO VIAJE DESDE GALILEA",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Rostro Firme",
+      "fuente": "Capítulo 53 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "trompeta",
+      "piezaTexto": "Mas no os gocéis de esto, que los espíritus se os sujetan; antes gozaos de que vuestros nombres están escritos en los cielos.",
+      "piezaReferencia": "Lucas 10:20",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Rostro afirmado",
+          "jefe": "LA TENTACIÓN DE HUIR",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura de humo con alas de murciélago que susurra junto a un camino que sube a una ciudad.",
+            "mentira": "«¿Por qué ir a morir a Jerusalén? Hay tanto por hacer lejos de allí.»",
+            "comoVencerlo": "Jesús afirmó su rostro hacia Jerusalén: la voluntad del Padre era su única ley (cap. 53)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿En qué se distinguió este último viaje a Jerusalén de los anteriores?",
+              "respuestaCorrecta": "Lo hizo público y anunciado",
+              "distractores": [
+                "Lo hizo en secreto y de noche, a escondidas",
+                "Lo hizo con un ejército de seguidores",
+                "Lo hizo sin discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Su sacrificio debía atraer la atención del pueblo.",
+              "pergamino": "Paráfrasis del capítulo 53: Antes había rehuido la publicidad; en la fiesta de las cabañas viajó en secreto y de prisa. Ahora, con la hora cercana, iba al lugar de su gran sacrificio de la manera más pública, para que los ojos se dirigieran a él como Israel a la serpiente levantada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 9:51):\n«Afirmó su rostro para ir á ____.»",
+              "respuestaCorrecta": "Jerusalem",
+              "distractores": [
+                "Capernaúm",
+                "Jericó",
+                "Betania"
+              ],
+              "referencia": "Lucas 9:51",
+              "explicacion": "Se acercaba el tiempo en que había de ser recibido arriba."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué tentación presentó Satanás a Jesús en este camino?",
+              "respuestaCorrecta": "Evitar la muerte y trabajar en campos más amplios",
+              "distractores": [
+                "Pedir un trono en Roma",
+                "Convertir las piedras en pan como pensaban muchos",
+                "Saltar desde el templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Si cedía un momento, el mundo se habría perdido.",
+              "pergamino": "Paráfrasis del capítulo 53: El enemigo del desierto lo asaltó con preguntas sutiles: por qué dejar a multitudes hambrientas, por qué confiar la siega a discípulos lentos, por qué ir a una muerte segura. Pero la única ley de su vida era la voluntad del Padre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:32, ¿qué haría Jesús al ser levantado de la tierra?",
+              "respuestaCorrecta": "Atraer a todos a sí mismo",
+              "distractores": [
+                "Juzgar a todos de inmediato",
+                "Alejarse de todos ellos",
+                "Callar ante sus jueces"
+              ],
+              "referencia": "Juan 12:32",
+              "explicacion": "Los ojos debían dirigirse al sacrificio que traería salvación."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la decisión de Jesús:",
+              "secuenciaCorrecta": [
+                "Los discípulos intentan disuadirlo de ir a Jerusalén",
+                "Satanás lo tienta a abandonar su misión",
+                "Jesús recuerda que su hora fue señalada por el Padre",
+                "Afirma su rostro y marcha hacia Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "No quiso faltar ni vacilar.",
+              "pergamino": "Paráfrasis del capítulo 53: Era una prueba amarga avanzar contra los temores y la incredulidad de sus amados discípulos, llevándolos a la angustia que les esperaba. Aun así su rumbo se dirigió hacia la persecución, la negación, el rechazo y la muerte."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "....P........P....",
+            "...PPP......PPP...",
+            "..PPPPP....PPPPP..",
+            "..PPpPP....PPpPP..",
+            ".PPPPPPP..PPPPPPP.",
+            ".PPPpPPPPPPPPpPPP.",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP",
+            ".PPPPPPPPPPPPPPPP.",
+            "..PPPPPPPPPPPPPP..",
+            "...PPPPPPPPPPPP...",
+            "....PPPPPPPPPP....",
+            ".....PPPPPPPP....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La aldea samaritana",
+          "jefe": "EL PREJUICIO SAMARITANO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una puerta de aldea cerrada con cerrojo, tras la cual se ve el monte Gerizim.",
+            "mentira": "«Que pase de largo: va a Jerusalén y no es de los nuestros.»",
+            "comoVencerlo": "Perdieron la mejor bendición del cielo por su prejuicio; Cristo no obliga, solo invita (cap. 53)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué los samaritanos no quisieron recibir a Jesús?",
+              "respuestaCorrecta": "Porque iba camino a Jerusalén",
+              "distractores": [
+                "Porque estaba enfermo",
+                "Porque venía con soldados así",
+                "Porque no tenía dinero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Pensaron que prefería a los judíos, a quienes odiaban.",
+              "pergamino": "Paráfrasis del capítulo 53: Si hubiera ido a restaurar el culto en el monte Gerizim, lo habrían recibido con alegría. Cerraron sus puertas al mejor don del cielo; Jesús pedía favores para poder otorgar bendiciones mayores, pero ellos lo perdieron todo por su prejuicio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 9:56):\n«Porque el Hijo del hombre no ha venido para perder las almas de los hombres, sino para ____las.»",
+              "respuestaCorrecta": "salvar",
+              "distractores": [
+                "juzgar",
+                "cuidar",
+                "contar"
+              ],
+              "referencia": "Lucas 9:56",
+              "explicacion": "Reprendió a Santiago y Juan."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué propusieron Santiago y Juan?",
+              "respuestaCorrecta": "Pedir fuego del cielo",
+              "distractores": [
+                "Marchar a otra provincia lejana",
+                "Pagar por el albergue de esa noche",
+                "Predicar en la plaza del pueblo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Pensaban en el fuego de Elías sobre el Carmelo.",
+              "pergamino": "Paráfrasis del capítulo 53: Se sintieron vejados por el insulto a su Señor y recordaban la gloria del monte de la transfiguración. Pero Jesús se apenó por sus palabras: no sabían de qué espíritu eran. Quienes violentan las conciencias obran con el espíritu de Satanás."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 9:55, ¿qué les dijo Jesús?",
+              "respuestaCorrecta": "«No sabéis de qué espíritu sois»",
+              "distractores": [
+                "«Haced lo que os parezca» según los escribas",
+                "«Tenéis razón, es justo»",
+                "«Esperemos otra noche»"
+              ],
+              "referencia": "Lucas 9:55",
+              "explicacion": "No quiso castigar a los que lo rechazaron."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el rechazo:",
+              "secuenciaCorrecta": [
+                "Jesús envía mensajeros a una aldea samaritana",
+                "Los habitantes se niegan a recibirlo",
+                "Santiago y Juan piden fuego del cielo",
+                "Jesús los reprende y sigue su camino"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Su misión es salvar, no destruir.",
+              "pergamino": "Paráfrasis del capítulo 53: Cristo no obliga a nadie a recibirlo; desea un servicio voluntario, la entrega del corazón bajo la compulsión del amor. Más tarde, los samaritanos que habían oído de su bondad recibieron con alegría a los mensajeros del Evangelio."
+            }
+          ],
+          "dibujo": [
+            ".....NNNNNNNN.....",
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            "..NNNKKKKKKKKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            "..NNNKNNYYNNKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            "..NNNKNNNNNNKNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNNNNNNNNNNNNN"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Los setenta",
+          "jefe": "LAS CIUDADES IMPENITENTES",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Tres ciudades de piedra con ventanas cerradas y humo de cilicio sobre los techos.",
+            "mentira": "«Ya conocéis el mensaje: ¿para qué cambiar si nada os falta?»",
+            "comoVencerlo": "Los que reciben la luz y no obran según ella tienen mayor responsabilidad (cap. 53)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuántos discípulos envió Jesús de dos en dos delante de él?",
+              "respuestaCorrecta": "Setenta",
+              "distractores": [
+                "Doce",
+                "Cien",
+                "Siete ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Fueron primero a las ciudades de Samaria.",
+              "pergamino": "Paráfrasis del capítulo 53: Estos discípulos habían estado con Jesús y recibido instrucción directa. A diferencia de los doce, no se les prohibió entrar a ciudades samaritanas: aunque había sido rechazado, su amor por ellos era inalterable, y su obra luego dio fruto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:2):\n«La mies es mucha, mas los obreros pocos; rogad al Señor que ____ obreros.»",
+              "respuestaCorrecta": "envíe",
+              "distractores": [
+                "pague",
+                "guarde",
+                "cuente"
+              ],
+              "referencia": "Lucas 10:2",
+              "explicacion": "Los envió con una instrucción clara."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué Jesús dijo «¡Ay de ti, Corazín!»?",
+              "respuestaCorrecta": "Habían visto sus maravillas y no se arrepintieron",
+              "distractores": [
+                "Porque no tenían templo",
+                "Porque lo expulsaron a pedradas según los escribas",
+                "Porque no pagaban impuestos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Tiro y Sidón se habrían arrepentido en cilicio y ceniza.",
+              "pergamino": "Paráfrasis del capítulo 53: Las mejores bendiciones del cielo se habían ofrecido a esos pueblos junto al mar de Galilea, pero creyeron más a los rabinos que a la Palabra. Cada llamado desoído debilita la inclinación a abrir; el juicio no será por el error, sino por descuidar la oportunidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 10:16, ¿quién rechaza a Jesús?",
+              "respuestaCorrecta": "El que rechaza a sus mensajeros",
+              "distractores": [
+                "Solo el que lo ve",
+                "El que no va al templo según los escribas",
+                "El que no pagó diezmo"
+              ],
+              "referencia": "Lucas 10:16",
+              "explicacion": "Rechazar a los siervos es rechazar al Señor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la misión de los setenta:",
+              "secuenciaCorrecta": [
+                "Jesús designa a setenta discípulos",
+                "Los envía de dos en dos delante de él",
+                "Predican, sanan y hallan a muchos listos",
+                "Vuelven con gozo: «aun los demonios se nos sujetan»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Su gozo debía estar en otra parte.",
+              "pergamino": "Paráfrasis del capítulo 53: Como los doce, recibieron dones sobrenaturales como sello de su misión. A quien no los recibiera debían advertirle con gravedad, no por resentimiento, sino para mostrar lo serio que es rechazar el mensaje del Señor."
+            }
+          ],
+          "dibujo": [
+            ".....L......L.....",
+            "....LL......LL....",
+            "...LLLL.LL.LLLL...",
+            "...LLLLLLLLLLLL...",
+            "..LLLLLLLLLLLLLL..",
+            "LLLLLLKLLLLKLLLLLL",
+            "LLKLLLLLLLLLLLLKLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLKLLLLLLLLKLLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LKLLLLKLLLLKLLLLKL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLLLLLLLLLLLLLLL"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Nombres en los cielos",
+          "jefe": "LA SOBERBIA DEL ÉXITO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura coronada de fuego que se mira en un espejo y señala hacia sí misma.",
+            "mentira": "«El poder es tuyo: tú lo hiciste, no lo compartas con nadie.»",
+            "comoVencerlo": "Mejor que el poder es que tu nombre esté escrito en los cielos; sin Cristo, nada podemos (cap. 53)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué contestó Jesús cuando los setenta dijeron que los demonios se les sujetaban?",
+              "respuestaCorrecta": "«Yo veía a Satanás caer del cielo como un rayo»",
+              "distractores": [
+                "«Ya no necesitáis mi ayuda» como pensaban muchos",
+                "«Dejad ya de predicar»",
+                "«Pedid el primer lugar»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Vio escenas pasadas y futuras de la caída del enemigo.",
+              "pergamino": "Paráfrasis del capítulo 53: Jesús vio a Lucifer arrojado de los lugares celestiales y contempló la cruz, donde el engañador sería expuesto ante todos los mundos. Más allá del Calvario miró el día final en que la obra del mal terminará para siempre."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:19):\n«He aquí os doy potestad de hollar sobre las serpientes y sobre los escorpiones, y sobre toda fuerza del ____.»",
+              "respuestaCorrecta": "enemigo",
+              "distractores": [
+                "desierto",
+                "camino",
+                "pueblo"
+              ],
+              "referencia": "Lucas 10:19",
+              "explicacion": "Y nada os dañará."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué debían gozarse más los setenta que del poder recibido?",
+              "respuestaCorrecta": "De que sus nombres estaban escritos en los cielos",
+              "distractores": [
+                "De que Satanás huyó para siempre",
+                "De que serían famosos",
+                "De haber convertido a los samaritanos según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "El yo siempre está listo para atribuirse el mérito.",
+              "pergamino": "Paráfrasis del capítulo 53: El gozo no debía estar en poseer poder, para no olvidar su dependencia de Dios. Cuanto menos apreciemos el yo, más clara será nuestra visión del Salvador; cuando somos débiles, entonces somos fuertes, porque no confiamos en un poder propio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 2 Corintios 12:10, ¿cuándo es poderoso Pablo?",
+              "respuestaCorrecta": "Cuando es débil",
+              "distractores": [
+                "Cuando tiene riquezas",
+                "Cuando está solo",
+                "Cuando lo aplauden"
+              ],
+              "referencia": "2 Corintios 12:10",
+              "explicacion": "Quien reconoce su flaqueza depende de Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección del gozo:",
+              "secuenciaCorrecta": [
+                "Los setenta vuelven llenos de éxito",
+                "Jesús les recuerda que Satanás ya cayó",
+                "Les advierte que no se gocen del poder",
+                "Los invita a gozarse por sus nombres en el cielo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 53",
+              "explicacion": "Gozaos porque sois uno con Dios y con Cristo.",
+              "pergamino": "Paráfrasis del capítulo 53: Hay cristianos que hablan demasiado del poder de Satanás y lo agrandan en su imaginación. Es mejor magnificar a Jesús: él arrojó del cielo al maligno. Y el arco iris del trono es testimonio de que Dios no abandona a su pueblo en la lucha."
+            }
+          ],
+          "dibujo": [
+            "Y...Y.Y.YY.Y.Y...Y",
+            "YY..YYY.YY.YYY..YY",
+            ".YYYYYYYYYYYYYYYY.",
+            "..YYYYYYYYYYYYYY..",
+            "..OOOOOOOOOOOOOO..",
+            "..OOKOOKOOKOOKOO..",
+            "..OOOOOOOOOOOOOO..",
+            "...OOORRRRRROOO...",
+            "...OOOOOOOOOOOO...",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRR.RRRRRRRR.RRR.",
+            ".RR...RRRRRR...RR."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 54,
+      "nombre": "El buen Samaritano",
+      "nombreCorto": "EL BUEN SAMARITANO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Aceite y Vino",
+      "fuente": "Capítulo 54 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "mesa",
+      "piezaTexto": "Y Jesús le dijo: Ve, y haz tú lo mismo.",
+      "piezaReferencia": "Lucas 10:37",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La pregunta del doctor",
+          "jefe": "LA TRAMPA DEL LEGISTA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de pergamino alto y gesto astuto que sostiene un rollo con una lista de reglas.",
+            "mentira": "«Pregúntale algo que lo enrede, y que el pueblo vea que es un maestro más.»",
+            "comoVencerlo": "Jesús devolvió la pregunta a quien la hizo: la ley se resume en amor a Dios y al prójimo (cap. 54)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué preguntó el doctor de la ley a Jesús?",
+              "respuestaCorrecta": "Qué debía hacer para poseer la vida eterna",
+              "distractores": [
+                "Cuántos mandamientos había",
+                "Cuándo vendría el reino",
+                "Quién era el sumo sacerdote según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Jesús le pidió que respondiera con la ley.",
+              "pergamino": "Paráfrasis del capítulo 54: Los sacerdotes y rabinos esperaban enredar a Jesús, pero él no entró en controversia: exigió la respuesta al mismo interrogador. Así encauzó el problema de la salvación hacia la observancia de los mandamientos de Dios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:27):\n«Amarás al Señor tu Dios de todo tu corazón, y a tu ____ como a ti mismo.»",
+              "respuestaCorrecta": "prójimo",
+              "distractores": [
+                "amigo",
+                "hermano",
+                "vecino"
+              ],
+              "referencia": "Lucas 10:27",
+              "explicacion": "Los dos grandes principios de la ley y los profetas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo el legista al verse culpable?",
+              "respuestaCorrecta": "Trató de justificarse",
+              "distractores": [
+                "Se postró en oración ante todos",
+                "Se marchó llorando del lugar",
+                "Dejó su oficio de maestro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Su pregunta ya estaba contestada por él mismo.",
+              "pergamino": "Paráfrasis del capítulo 54: Bajo las palabras escrutadoras de Cristo se vio culpable: no practicaba la justicia de la ley que decía conocer. En lugar de reconocerlo, intentó mostrar cuán difícil es la observancia y preguntó: «¿Quién es mi prójimo?»"
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 10:28, ¿qué le dijo Jesús tras su respuesta?",
+              "respuestaCorrecta": "«Haz esto, y vivirás»",
+              "distractores": [
+                "«Aún te falta mucho»",
+                "«Vende todo lo que tienes»",
+                "«Vuelve mañana»"
+              ],
+              "referencia": "Lucas 10:28",
+              "explicacion": "La ley es una unidad: no se guarda un precepto y se quebranta otro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "El doctor pregunta cómo poseer la vida eterna",
+                "Jesús le pregunta qué dice la ley",
+                "El doctor resume la ley en amor a Dios y al prójimo",
+                "Jesús: «Haz esto, y vivirás»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "La mejor forma de tratar con el error es presentar la verdad.",
+              "pergamino": "Paráfrasis del capítulo 54: El amor supremo a Dios y el amor imparcial al hombre son los principios que deben practicarse en la vida. Con una historia sencilla Jesús sacó del doctor una confesión de la verdad: el modo de disipar las tinieblas es dar entrada a la luz."
+            }
+          ],
+          "dibujo": [
+            "...EEEEEEEEEEEE...",
+            "..EEEEEEEEEEEEEE..",
+            "..EESSSSSSSSSSEE..",
+            "..EESKSSKKSSKSEE..",
+            "..EESSSSSSSSSSEE..",
+            "...EESSSSSSSSEE...",
+            ".EEEEEEEEEEEEEEEE.",
+            "EEEEEEEEEEEEEEEEEE",
+            "EEEEWWWWWWWWWWEEEE",
+            "EEEEWWKWWWWKWWEEEE",
+            "EEEEWWWWWWWWWWEEEE",
+            "EEEEWWKWWWWKWWEEEE",
+            ".EEEWWWWWWWWWWEEE.",
+            "..EEEEEEEEEEEEEE.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El camino de Jericó",
+          "jefe": "LOS LADRONES DEL CAMINO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos figuras encapuchadas con garrotes tras una roca del desierto, sobre un viajero caído.",
+            "mentira": "«Despójalo de todo y déjalo medio muerto: nadie sabrá nada.»",
+            "comoVencerlo": "El camino de Jerusalén a Jericó era peligroso; así el enemigo hiere y abandona al hombre (cap. 54)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le ocurrió al viajero que bajaba de Jerusalén a Jericó?",
+              "respuestaCorrecta": "Lo hirieron ladrones y lo dejaron medio muerto",
+              "distractores": [
+                "Se perdió en el desierto de Judea",
+                "Fue arrestado por soldados romanos",
+                "Cayó enfermo de fiebre en el camino según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "No era una escena imaginaria, sino un suceso conocido.",
+              "pergamino": "Paráfrasis del capítulo 54: El camino atravesaba una hondonada despoblada y peñascosa, infestada de ladrones y a menudo escenario de violencias. El viajero fue despojado de todo lo valioso, herido y magullado, y quedó medio muerto junto al camino."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:30):\n«Un hombre descendía de Jerusalem á ____, y cayó en manos de ladrones.»",
+              "respuestaCorrecta": "Jericó",
+              "distractores": [
+                "Betania",
+                "Nazaret",
+                "Belén"
+              ],
+              "referencia": "Lucas 10:30",
+              "explicacion": "Comenzó así la historia."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué pasaron de largo el sacerdote y el levita?",
+              "respuestaCorrecta": "El fanatismo los volvió egoístas",
+              "distractores": [
+                "No vieron al herido",
+                "Temían a los ladrones y a la noche",
+                "Iban demasiado rápido"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Conocían la ley de ayudar aun al animal del enemigo.",
+              "pergamino": "Paráfrasis del capítulo 54: Pertenecían al oficio sagrado y debían compadecerse de los ignorantes y extraviados. Dios los había guiado hasta el herido para ver si sus corazones se moverían a piedad, pero pensaron que podía ser samaritano y se alejaron."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Éxodo 23:4, ¿qué debía hacerse con el buey extraviado del enemigo?",
+              "respuestaCorrecta": "Devolvérselo",
+              "distractores": [
+                "Quedárselo",
+                "Dejarlo libre",
+                "Venderlo"
+              ],
+              "referencia": "Éxodo 23:4",
+              "explicacion": "La ley extendía misericordia aun a los animales."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena del camino:",
+              "secuenciaCorrecta": [
+                "Un viajero baja de Jerusalén a Jericó",
+                "Los ladrones lo hieren y se van",
+                "El sacerdote lo ve y se pasa de lado",
+                "El levita mira y también se aleja"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Los ángeles observaban si habría compasión.",
+              "pergamino": "Paráfrasis del capítulo 54: El levita sintió curiosidad, se detuvo y miró; estaba convencido de lo que debía hacer, pero no era un deber agradable y se persuadió de que el caso no le concernía. Todo el cielo observaba al herido y a quienes pasaban."
+            }
+          ],
+          "dibujo": [
+            "....KK......KK....",
+            "...KKKK....KKKK...",
+            "...KSSK....KSSK...",
+            "...KKKK.KK.KKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKLLKKKKKKK.",
+            "KKKKKKKKLLKKKKKKKK",
+            "KKKKKKKKLLKKKKKKKK",
+            "KKKKKKKKLLKKKKKKKK",
+            "KKKKKKKKLLKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KK.KKKKKKKKKK.KK.",
+            ".KK..KKKKKKKK..KK.",
+            ".KK..KKKKKKKK..KK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El samaritano",
+          "jefe": "EL DESPRECIO ENTRE NACIONES",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Dos manos que se rechazan sobre una muralla, una con túnica blanca y otra con manto oscuro.",
+            "mentira": "«Es de otra nación: déjalo ahí, ellos nunca habrían hecho lo mismo por ti.»",
+            "comoVencerlo": "El samaritano se compadeció sin preguntar origen alguno; el prójimo es quien necesita ayuda (cap. 54)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo el samaritano al ver al herido?",
+              "respuestaCorrecta": "Se compadeció sin preguntar quién era",
+              "distractores": [
+                "Siguió su camino con mucha prisa",
+                "Le pidió dinero a cambio de ayuda así",
+                "Llamó a los soldados"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Sabía que un judío probablemente lo habría despreciado.",
+              "pergamino": "Paráfrasis del capítulo 54: No preguntó si el extraño era judío o gentil, ni consideró el peligro de detenerse. Le bastó que hubiera delante de él un ser humano en necesidad. Usó sus propias vestiduras, aceite y vino, y lo llevó sobre su bestia a paso lento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:33):\n«Pero un samaritano que iba camino, vino cerca de él, y viéndole, fué movido á ____.»",
+              "respuestaCorrecta": "misericordia",
+              "distractores": [
+                "ira",
+                "temor",
+                "pereza según los escribas"
+              ],
+              "referencia": "Lucas 10:33",
+              "explicacion": "No vaciló."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo completó su ayuda el samaritano en el mesón?",
+              "respuestaCorrecta": "Pagó y prometió cubrir lo que faltara",
+              "distractores": [
+                "Dejó al herido sin pagar nada",
+                "Pidió a otros que lo cuidaran gratis ya",
+                "Cobró por haberlo llevado al mesón"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Dijo al mesonero: «Cuídamele».",
+              "pergamino": "Paráfrasis del capítulo 54: Lo cuidó toda la noche y por la mañana lo encomendó al huésped, dejó un depósito y prometió pagar lo que de más gastara cuando volviera. Su ayuda no fue parcial sino completa, sin esperar nada a cambio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 10:36-37, ¿quién fue el prójimo del herido?",
+              "respuestaCorrecta": "El que usó con él de misericordia",
+              "distractores": [
+                "El sacerdote como pensaban muchos",
+                "El levita",
+                "El mesonero"
+              ],
+              "referencia": "Lucas 10:36",
+              "explicacion": "El legista no quiso decir «el samaritano»."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la ayuda del samaritano:",
+              "secuenciaCorrecta": [
+                "Ve al herido y se compadece",
+                "Cura sus heridas con aceite y vino",
+                "Lo lleva en su bestia al mesón",
+                "Paga y promete cubrir lo que falte"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Nuestro prójimo es toda persona que necesita ayuda.",
+              "pergamino": "Paráfrasis del capítulo 54: Cristo mostró que el prójimo no es solo quien pertenece a nuestra iglesia o fe, y que no hay distinción de raza, color o clase. Es toda alma herida y magullada por el adversario, y todo aquel que pertenece a Dios."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "..................",
+            "..R...R....R...R..",
+            ".RR...RR..RR...RR.",
+            ".RRR.RRR..RRR.RRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "..RRRRRRRRRRRRRR..",
+            "..RR..RRRRRR..RR..",
+            "..RR...RRRR...RR..",
+            "..RR...RRRR...RR..",
+            ".RRR...RRRR...RRR.",
+            ".RRR...RRRR...RRR."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Ve y haz tú lo mismo",
+          "jefe": "LA FRÍA FORMALIDAD",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre de piedra con manos cruzadas que sostiene un rollo y un corazón enfriado en el pecho.",
+            "mentira": "«Cumple los ritos y los credos; no te ensucies las manos con los demás.»",
+            "comoVencerlo": "La religión verdadera son actos de amor; el que no ama a su hermano no puede amar a Dios (cap. 54)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿En qué consiste la verdadera religión, según el capítulo?",
+              "respuestaCorrecta": "En actos de amor y bondad genuina hacia otros",
+              "distractores": [
+                "En credos y sistemas complejos según los escribas",
+                "En ceremonias frecuentes",
+                "En conocer muchas leyes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "No son los ritos, sino hacer el mayor bien a otros.",
+              "pergamino": "Paráfrasis del capítulo 54: Con la historia del samaritano, Cristo ilustró la naturaleza de la verdadera religión: no consiste en sistemas, credos o ritos, sino en hacer el bien. Se espera que los hijos de Dios hagan, y no solamente digan."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Gálatas 6:1):\n«Vosotros que sois espirituales, restaurad al tal con el espíritu de ____.»",
+              "respuestaCorrecta": "mansedumbre",
+              "distractores": [
+                "severidad ya",
+                "rapidez",
+                "autoridad"
+              ],
+              "referencia": "Gálatas 6:1",
+              "explicacion": "Hay que levantar al caído."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De quién es retrato el buen samaritano?",
+              "respuestaCorrecta": "De Cristo, que nos redimió",
+              "distractores": [
+                "De un rico mercader de Jericó",
+                "De un sacerdote muy devoto",
+                "De un profeta de otros tiempos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Dejó su gloria para redimirnos.",
+              "pergamino": "Paráfrasis del capítulo 54: El hombre había sido engañado, robado y arruinado por Satanás y abandonado para perecer; pero el Salvador se compadeció, sanó nuestras heridas, nos cubrió con su manto de justicia, nos dio un refugio y proveyó a sus expensas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Juan 4:20, ¿cómo es el que dice amar a Dios y aborrece a su hermano?",
+              "respuestaCorrecta": "Mentiroso",
+              "distractores": [
+                "Sincero ya",
+                "Tibio",
+                "Dudoso"
+              ],
+              "referencia": "1 Juan 4:20",
+              "explicacion": "Nuestro trato a los hermanos declara nuestro sentir hacia Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el mandato final:",
+              "secuenciaCorrecta": [
+                "Jesús pregunta quién fue el prójimo del herido",
+                "El doctor responde: «El que usó de misericordia»",
+                "Jesús le ordena: «Ve, y haz tú lo mismo»",
+                "El amor a Dios se vuelve fuente del amor al prójimo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 54",
+              "explicacion": "Nunca diremos: «Esto no me incumbe».",
+              "pergamino": "Paráfrasis del capítulo 54: No pasaremos de largo ante quienes más necesitan ayuda. Una palabra de bondadoso estímulo ha fortalecido a muchos desanimados en la gran lucha de la vida; nunca debemos pasar junto a un alma que sufre sin impartirle el consuelo con el que Dios nos consuela."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "...CCCCCCCCCCCC...",
+            "..CCCCCCCCCCCCCC..",
+            ".CCCCCCCCCCCCCCCC.",
+            ".CCCWWCCCCCCWWCCC.",
+            "CCCWWWWCCCCWWWWCCC",
+            "CCCWWWWCCCCWWWWCCC",
+            "CCCCWWCCCCCCWWCCCC",
+            "CCCCCCCCCCCCCCCCCC",
+            ".CCCCCCCCCCCCCCCC.",
+            "..CCCCCCCCCCCCCC..",
+            "...CCCCCCCCCCCC...",
+            "....CCCCCCCCCC....",
+            ".....CCCCCCCC....."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

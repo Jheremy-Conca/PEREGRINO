@@ -8084,6 +8084,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 22,
+   "nombre": "Encarcelamiento y muerte de Juan",
+   "nombreCorto": "MUERTE DE JUAN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Mazmorra del Testigo",
+   "fuente": "Capítulo 22 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "muralla",
+   "piezaTexto": "Juan fue fiel hasta la mazmorra: la comunión con Cristo en sus sufrimientos es el más alto honor.",
+   "piezaReferencia": "Filipenses 1:29",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Del desierto a la mazmorra",
+     "jefe": "LA DUDA DEL CAUTIVO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una celda oscura con una pequeña ventana y una sombra que susurra al oído de un hombre encadenado.",
+      "mentira": "«Si ese es el Mesías, ¿por qué no te libra de la cárcel?»",
+      "comoVencerlo": "Juan no abandonó su fe: pidió a Jesús una palabra directa y recordó el cielo abierto sobre él (cap. 22)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sembró la duda en Juan durante los meses de cárcel?",
+       "respuestaCorrecta": "Las dudas de sus discípulos sobre la inacción de Jesús",
+       "distractores": [
+        "Una orden directa de Herodes para que se retractara ante todos",
+        "Las visiones de un falso profeta que lo visitó en la prisión",
+        "La voz de Jesús reprendiéndolo en su celda por su impaciencia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Quienes se creen amigos de un hombre bueno pueden desalentarlo con sus palabras.",
+       "pergamino": "Paráfrasis del capítulo 22: Sus discípulos le traían noticias de Jesús y se preguntaban por qué el nuevo maestro no hacía nada por liberar a su heraldo. Esas preguntas sugirieron dudas que Juan no habría tenido de otro modo, y Satanás se alegró de que lastimaran el alma del mensajero. A veces los amigos mejor intencionados son los enemigos más peligrosos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 11:6):\n«Y bienaventurado es el que no fuere ____ en mí.»",
+       "respuestaCorrecta": "escandalizado",
+       "distractores": [
+        "olvidado allí",
+        "probado",
+        "engañado"
+       ],
+       "referencia": "Mateo 11:6",
+       "explicacion": "Jesús dio a Juan una suave reprensión sin dejar de afirmarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Juan estaba perplejo ante la conducta de Jesús?",
+       "respuestaCorrecta": "Esperaba un Mesías que asumiera el trono y derribara al opresor",
+       "distractores": [
+        "Creía que Jesús no era descendiente de David según los escribas",
+        "Dudaba de que Jesús hubiera sido bautizado",
+        "Pensaba que Jesús enseñaba doctrinas falsas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Como los discípulos, no comprendía la naturaleza del reino de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 22: Juan esperaba que el Mesías ocupara el trono de David y derribara el orgullo del opresor, como el aventador que limpia la era. Pero Jesús sanaba, enseñaba y comía con publicanos mientras el yugo romano pesaba más cada día. Eso le parecía un misterio insondable al profeta del desierto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 11:3, ¿qué mandó preguntar Juan a Jesús?",
+       "respuestaCorrecta": "«¿Eres tú aquél que había de venir, o esperaremos a otro?»",
+       "distractores": [
+        "«¿Cuándo vendrás a librarme de la cárcel?»",
+        "«¿Por qué no has castigado a Herodes todavía?» según los escribas",
+        "«¿Recuerdas que yo te bauticé en el Jordán?»"
+       ],
+       "referencia": "Mateo 11:3",
+       "explicacion": "Su pregunta no era negación sino anhelo de una palabra directa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que llevó a Juan a la cárcel:",
+       "secuenciaCorrecta": [
+        "Herodes oye a Juan y tiembla ante su llamado",
+        "Juan denuncia la unión de Herodes con Herodías",
+        "Herodías, con sus redes, lo induce a encarcelar a Juan",
+        "Juan queda encerrado en la fortaleza de Antipas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Herodes trató débilmente de romper la cadena que lo ligaba.",
+       "pergamino": "Paráfrasis del capítulo 22: Herodes escuchaba a Juan de buena gana y temblaba ante su llamado. Pero cuando Juan denunció su unión inicua con Herodías, Herodías lo sujetó más en sus redes y logró que el rey echara al Bautista en la cárcel. La vida activa de Juan quedó encerrada entre los muros de la mazmorra."
+      }
+     ],
+     "dibujo": [
+      ".....G.G.G........",
+      ".....GYGYG........",
+      ".....GGGGG........",
+      "....NFFFFFN.......",
+      "....NKVFKVN.......",
+      "....NFFFFFN.......",
+      "....NFFrFFN.......",
+      "....NNFFFNN.......",
+      "...rrrVVVrrr......",
+      "..FrrrrGrrrrF.PP..",
+      "...rrrrGrrrr.FPpP.",
+      "...rrrrrrrrr..PP..",
+      "..rrrrrrrrrrr.....",
+      "..rrrrrrrrrrr....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje al Salvador",
+     "jefe": "EL SILENCIO APARENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una celda con una pequeña luz que no se apaga y dos mensajeros que esperan una respuesta.",
+      "mentira": "«Dios calla; tu sacrificio fue en vano.»",
+      "comoVencerlo": "Cristo respondió con obras de misericordia: así se establece su reino, no con fragor de armas (cap. 22)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Jesús al mensaje de los discípulos de Juan?",
+       "respuestaCorrecta": "Sanó ante ellos a muchos y les dijo que contaran lo que vieron",
+       "distractores": [
+        "Con una carta escrita de su propia mano",
+        "Prometiendo liberar a Juan en tres días",
+        "Reprendiendo públicamente a Juan por dudar como pensaban muchos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "La evidencia de su divinidad se veía en su adaptación a las necesidades de la humanidad doliente.",
+       "pergamino": "Paráfrasis del capítulo 22: Jesús no respondió de inmediato. Mientras los mensajeros miraban, sanó a ciegos, sordos y endemoniados y enseñó a los pobres. Al final los invitó a contar a Juan lo que habían presenciado. La gloria de Cristo se revelaba en su condescendencia con nuestro bajo estado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:18):\n«...me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos ____...»",
+       "respuestaCorrecta": "libertad",
+       "distractores": [
+        "justicia",
+        "consuelo",
+        "perdón"
+       ],
+       "referencia": "Lucas 4:18",
+       "explicacion": "Juan recordó esta profecía de Isaías al oír el mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección aprendió Juan al recordar a Elías en el desierto?",
+       "respuestaCorrecta": "Que Dios obra con voz queda y no con fuego ni terremoto",
+       "distractores": [
+        "Que Dios derribaría tronos con fuego del cielo sobre Herodes",
+        "Que el Mesías vendría con ejércitos armados a liberarlo ya",
+        "Que un ángel lo libraría de la cárcel antes de la fiesta"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "El reino se establece hablando a los corazones por una vida de misericordia y sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 22: Las palabras de Cristo no solo lo declaraban Mesías, sino que mostraban cómo se establecería su reino. Como a Elías, a Juan se le reveló que Dios no estaba en el viento, ni en el terremoto, ni en el fuego, sino en la queda vocecita. Así haría Jesús su obra: hablando a los corazones por una vida de misericordia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Reyes 19:12, ¿cómo habló Dios a Elías después del fuego?",
+       "respuestaCorrecta": "Con un silbo apacible y delicado",
+       "distractores": [
+        "Con un trueno que sacudió el monte",
+        "Con una columna de nube sobre la cueva",
+        "Con la voz de un ángel en sueños"
+       ],
+       "referencia": "1 Reyes 19:12",
+       "explicacion": "Dios no estaba en el fuego: su método es la voz que llega al corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta que recibió Juan:",
+       "secuenciaCorrecta": [
+        "Los mensajeros preguntan a Jesús si es el que había de venir",
+        "Jesús sana a muchos y enseña a los pobres mientras ellos miran",
+        "Los invita a contar a Juan lo que han visto",
+        "Juan recuerda la profecía de Isaías y se entrega a Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Para el Bautista bastó: se entregó a Dios para la vida o la muerte.",
+       "pergamino": "Paráfrasis del capítulo 22: Los discípulos de Juan llegaron con la pregunta y Jesús los dejó observar un día entero de misericordia. Luego los envió de vuelta con el testimonio de lo visto y la frase sobre el que no se escandaliza. Juan recordó la profecía de Isaías, comprendió la misión de Cristo y se entregó a Dios para la vida o la muerte."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....VVVV.OOOO.....",
+      "...VVVVV.OOOOO....",
+      "..VVRRVV.OORROO...",
+      "..VVVVVV.OOOOOO...",
+      "..VVKKVV.OOKKOO...",
+      "...VVVV...OOOO....",
+      "..vvvvvv.rrrrrr...",
+      ".vvvvvvv.rrrrrrr..",
+      "Fvvvvvvv.rrrrrrrF.",
+      "P.vvvvvv.rrrrrr.P.",
+      "P..vvvvv.rrrrr..P.",
+      "P..vv.vv.rr.rr..P.",
+      "P..vv.vv.rr.rr..P."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Más que profeta",
+     "jefe": "LA CAÑA AGITADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una caña delgada que se dobla a todos los vientos junto a un río.",
+      "mentira": "«Sigue la opinión del momento: elogia a Juan o critícalo según te convenga.»",
+      "comoVencerlo": "Juan fue firme como roca; la grandeza ante Dios es valor moral, amor y pureza (cap. 22)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representaban las cañas agitadas por el viento en el discurso de Jesús?",
+       "respuestaCorrecta": "A los rabinos movidos por la opinión popular",
+       "distractores": [
+        "A los discípulos de Juan que dudaban de su maestro",
+        "A los soldados romanos que vigilaban la frontera",
+        "A los ricos que vestían ropas delicadas en palacios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "No querían humillarse ante Juan, pero por temor a la gente no osaban oponérsele.",
+       "pergamino": "Paráfrasis del capítulo 22: Los altos juncos del Jordán, que se inclinan al soplo de la brisa, eran un símbolo de los rabinos que criticaban a Juan. Cambiaban según los vientos de la opinión popular: no querían humillarse para recibir su mensaje, pero por miedo a la gente tampoco se atrevían a oponérsele abiertamente. Juan, en cambio, era firme como una roca."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 11:11):\n«...no se levantó entre los que nacen de mujeres otro mayor que Juan el ____...»",
+       "respuestaCorrecta": "Bautista",
+       "distractores": [
+        "Profeta ya",
+        "Heraldo",
+        "Justo"
+       ],
+       "referencia": "Mateo 11:11",
+       "explicacion": "Jesús honró públicamente a su siervo encarcelado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué constituye la verdadera grandeza ante el cielo?",
+       "respuestaCorrecta": "El valor moral: el amor y la pureza, no la riqueza ni el linaje",
+       "distractores": [
+        "La capacidad intelectual puesta al servicio del yo en la práctica",
+        "El rango social y el prestigio religioso",
+        "El número de milagros realizados"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Si la grandeza intelectual bastara, deberíamos rendir homenaje a Satanás.",
+       "pergamino": "Paráfrasis del capítulo 22: No es la riqueza, la jerarquía, el linaje noble o las dotes intelectuales por sí solas. Si el intelecto sin más fuera digno de honor, habría que honrar a Satanás, cuyo poder intelectual nadie ha igualado. Dios aprecia el valor moral: el amor y la pureza son los atributos que más estima."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«Ninguna señal hizo Juan; mas todo lo que dijo de éste, era verdad».\n¿Quiénes lo dijeron, según el capítulo?",
+       "respuestaCorrecta": "Los que lo habían oído testificar acerca de Jesús",
+       "distractores": [
+        "Los sacerdotes del Sanedrín",
+        "Los discípulos que seguían a Herodes según los escribas",
+        "Los soldados que lo vigilaban"
+       ],
+       "referencia": "Juan 10:41",
+       "explicacion": "Su testimonio fue tan fiel que se cumplió al pie de la letra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la razón por la que Juan fue «más que profeta»:",
+       "secuenciaCorrecta": [
+        "Los profetas veían de lejos la venida de Cristo",
+        "Juan lo contempló y oyó el testimonio del cielo sobre él",
+        "Presentó a Cristo a Israel como el Enviado de Dios",
+        "Pero el menor discípulo que vio sus obras gozó de más privilegio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Fue el eslabón entre las dos dispensaciones: la luz menor que precede a la mayor.",
+       "pergamino": "Paráfrasis del capítulo 22: Los profetas anteriores vieron el advenimiento de Cristo desde lejos. Juan lo contempló, oyó el testimonio del cielo y lo presentó a Israel. Aun así, el discípulo más pequeño, que vio las obras de Cristo y oyó sus palabras, era más privilegiado que Juan, quien no vio los ciegos sanados ni los muertos resucitados."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......BBBBBBBBBBB.",
+      "....BBLLLLLLLLLLB.",
+      "...BLLRRLLLLRRLLB.",
+      "....BBLLLKKKLLLLB.",
+      "......BBBBBBBBBBB.",
+      "........bB........",
+      "........bB........",
+      ".PPPPPPPbBPP......",
+      "PLLLLLLLbBLLP.....",
+      ".PPPPPPPbBPP......",
+      "........bB........",
+      "......EEbBEE......",
+      ".....EEEEEEEEE...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El banquete y la corona del sacrificio",
+     "jefe": "LA COPA QUE EMBOTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mesa de banquete con copas y velas, y una balanza de justicia rota en el suelo.",
+      "mentira": "«Nadie se atreve a hablar: mejor guardar silencio y no estropear la fiesta.»",
+      "comoVencerlo": "La intemperancia incapacitó a los jueces; pero Juan, fiel hasta la muerte, participó del sufrimiento de Cristo (cap. 22)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo obtuvo Herodías la cabeza de Juan?",
+       "respuestaCorrecta": "Con una estratagema en el banquete, con Herodes ebrio",
+       "distractores": [
+        "Con una orden firmada por el gobernador romano de Siria",
+        "Sobornando a los carceleros de la fortaleza de Antipas",
+        "Con un juicio formal del Sanedrín contra Juan en la noche"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Por las medidas directas nunca lo habría logrado.",
+       "pergamino": "Paráfrasis del capítulo 22: Herodías sabía que no podía lograrlo por medidas directas. En el cumpleaños del rey envió a su hija a bailar ante los invitados. Herodes, embotado por el vino y con la razón destronada, prometió con juramentos darle cualquier cosa. Instruida por su madre, la joven pidió la cabeza de Juan el Bautista en un trinchero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 6:20):\n«...Herodes temía á Juan, sabiendo que era varón ____ y santo...»",
+       "respuestaCorrecta": "justo",
+       "distractores": [
+        "sabio",
+        "fuerte",
+        "noble"
+       ],
+       "referencia": "Marcos 6:20",
+       "explicacion": "El rey sabía quién era Juan y aun así lo dejó morir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo que ningún invitado protestara cuando Herodes ofreció su juramento?",
+       "respuestaCorrecta": "Estaban embotados por la bebida y su conciencia dormía",
+       "distractores": [
+        "Todos estaban de acuerdo con el plan de venganza de Herodías",
+        "Los guardias les habían amenazado de muerte si hablaban",
+        "Ignoraban quién era Juan el Bautista y lo que enseñaba"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Con su silencio pronunciaron la sentencia de muerte sobre el profeta de Dios.",
+       "pergamino": "Paráfrasis del capítulo 22: Habían recorrido largas distancias para oír a Juan y sabían que era un siervo de Dios sin culpa. Pero estaban demasiado entontecidos para protestar. Con la cabeza mareada por la música y la bebida, y su conciencia dormida, pronunciaron con su silencio la sentencia sobre el profeta. Por eso quien tiene autoridad sobre otros debe ser sobrio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Filipenses 1:29, ¿qué se nos concede por Cristo además de creer en él?",
+       "respuestaCorrecta": "Padecer por él",
+       "distractores": [
+        "Triunfar sobre todos los reinos",
+        "Escapar de toda prueba",
+        "Gozar de riquezas en esta vida"
+       ],
+       "referencia": "Filipenses 1:29",
+       "explicacion": "La comunión con Cristo en sus sufrimientos es el más alto honor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la muerte de Juan:",
+       "secuenciaCorrecta": [
+        "Herodías planea la estratagema del banquete",
+        "Salomé baila y Herodes jura darle lo que pida",
+        "Por consejo de su madre, ella pide la cabeza de Juan",
+        "Herodes, atormentado, ordena la ejecución a regañadientes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 22",
+       "explicacion": "Herodes quedó más atormentado por el remordimiento que antes por las amonestaciones del profeta.",
+       "pergamino": "Paráfrasis del capítulo 22: El plan de Herodías se cumplió paso a paso: banquete, baile, juramento y petición. El rey quedó horrorizado pero no quiso parecer voluble y mandó ejecutar a Juan. Después, la orgía de una noche pesó sobre su conciencia: cuando oyó de las obras de Cristo, pensó que Juan había resucitado para condenarlo."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "......FFFFF.......",
+      "......FRFRF.......",
+      "......FFFFF.......",
+      ".......FKF........",
+      "....VVVVVVVVV.....",
+      "...FVVVVGVVVVF....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VV.....VV.....",
+      "..GGGGGGGGGGGGG...",
+      "..gGgGgGgGgGgGg...",
+      "..ggggggggggggg..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "nombre": "«El reino de Dios está cerca»",
+   "nombreCorto": "REINO CERCA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Llave del Reino",
+   "fuente": "Capítulo 23 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "El tiempo es cumplido y el reino de Dios está cerca: arrepentíos y creed al evangelio.",
+   "piezaReferencia": "Marcos 1:15",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Jesús se va a Galilea",
+     "jefe": "EL TIEMPO DESPERDICIADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena con un bolso lleno de monedas detrás de un hombre que no mira el tiempo.",
+      "mentira": "«Aún hay tiempo; las profecías pueden esperar.»",
+      "comoVencerlo": "Cristo predicó que el tiempo se había cumplido; no hay excusa para desconocer el tiempo de la visitación (cap. 23)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús se apartó de Jerusalén y se dirigió a Galilea?",
+       "respuestaCorrecta": "Porque el Sanedrín lo rechazaba y buscaba matarlo",
+       "distractores": [
+        "Porque temía a los soldados romanos de la ciudad santa",
+        "Porque Galilea tenía más sinagogas que Judea entera",
+        "Porque Juan el Bautista le pidió que predicara allí"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Se dirigió a otra clase para proclamar su mensaje y reunir a los que lo anunciarían a todas las naciones.",
+       "pergamino": "Paráfrasis del capítulo 23: Judea había visto el nacimiento del precursor, la purificación del templo y las sanidades. Pero los celos de los dirigentes maduraron en odio. El Sanedrín rechazó el mensaje y procuraba su muerte, así que Jesús se apartó de los sacerdotes y del templo y fue a la clase que lo recibiría: los galileos, más sinceros y mejor dispuestos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:15):\n«El tiempo es cumplido, y el reino de Dios está ____: arrepentíos, y creed al evangelio.»",
+       "respuestaCorrecta": "cerca",
+       "distractores": [
+        "lejos",
+        "oculto",
+        "cerrado"
+       ],
+       "referencia": "Marcos 1:15",
+       "explicacion": "Era el mensaje dominante de la predicación de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los galileos ofrecían un campo más favorable que Jerusalén?",
+       "respuestaCorrecta": "Eran más sinceros y menos dominados por el fanatismo",
+       "distractores": [
+        "Eran más ricos y poderosos que los judíos de Jerusalén",
+        "Conocían mejor los rollos de la ley que los escribas",
+        "Eran todos descendientes de los sacerdotes del templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Los rabinos de Jerusalén los despreciaban como rudos e ignorantes.",
+       "pergamino": "Paráfrasis del capítulo 23: Aunque los rabinos los despreciaban, los galileos eran más sinceros, menos dominados por el fanatismo y de mente mejor dispuesta a la verdad. La provincia tenía una población numerosa y mezclada, y de ella y de Judea acudían multitudes a Jesús, tanto que a veces debía ocultarse para no alarmar a Roma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 21:36, ¿qué debemos hacer para estar en pie ante el Hijo del hombre?",
+       "respuestaCorrecta": "Velar orando en todo tiempo",
+       "distractores": [
+        "Estudiar solo las genealogías",
+        "Guardar silencio ante los profanos",
+        "Esperar sin hacer ningún esfuerzo"
+       ],
+       "referencia": "Lucas 21:36",
+       "explicacion": "La vigilancia y la oración sostienen a quienes esperan su venida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rechazo de Cristo en las autoridades:",
+       "secuenciaCorrecta": [
+        "Cristo manifiesta su divinidad en Judea con sus obras",
+        "Los dirigentes responden con celos y desconfianza",
+        "Esos celos maduran en abierto odio",
+        "Jesús se aparta de Jerusalén y se dirige a Galilea"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Así como fue rechazada la luz entonces, lo ha sido en cada generación.",
+       "pergamino": "Paráfrasis del capítulo 23: Los milagros, la purificación del templo y las lecciones del Maestro proclamaban su filiación con el Eterno. Los dirigentes respondieron con celos y desconfianza que maduraron en abierto odio. Jesús se apartó de Jerusalén y de los líderes, y fue a Galilea a congregar a los que anunciarían el Evangelio a todas las naciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....bbbbb........",
+      "....bbbbbbb.......",
+      "....bFFFFFb.......",
+      "....FRFFRFF.......",
+      "....FFFFFFF....S..",
+      ".....FKKKF.....S..",
+      "...LLLLLLLLL...S..",
+      "..LLLLLLLLLLLF.S..",
+      "..FLLLLLLLLL..SSS.",
+      "....LLLLLLL...SSS.",
+      "....bb...bb.......",
+      "..BBBBBBBBBGBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La profecía de las setenta semanas",
+     "jefe": "LA PROFECÍA IGNORADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rollo de Daniel sellado con polvo, olvidado en el estante de la sinagoga.",
+      "mentira": "«Las profecías son para los eruditos, no para el pueblo.»",
+      "comoVencerlo": "Dios reveló el tiempo de la venida del Mesías y quiso que su pueblo lo comprendiera (cap. 23)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué «tiempo» declaró cumplido Jesús al comenzar su ministerio?",
+       "respuestaCorrecta": "El período profético de las setenta semanas revelado a Daniel",
+       "distractores": [
+        "El plazo de cuarenta años de Moisés en el desierto en la práctica",
+        "Los setenta años del cautiverio de Babilonia",
+        "Los mil años del reino mesiánico"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "El mensaje del Evangelio, tal como lo daba el Salvador, se basaba en las profecías.",
+       "pergamino": "Paráfrasis del capítulo 23: El «tiempo» declarado cumplido era el período dado a Daniel por el ángel Gabriel: setenta semanas determinadas sobre su pueblo. La profecía contaba un día por año, así que eran cuatrocientos noventa años, con un punto de partida definido: la orden de restaurar y edificar Jerusalén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 9:25):\n«...desde la salida de la palabra para restaurar y edificar á Jerusalem hasta el ____ Príncipe...»",
+       "respuestaCorrecta": "Mesías",
+       "distractores": [
+        "Rey",
+        "Salvador",
+        "Libertador"
+       ],
+       "referencia": "Daniel 9:25",
+       "explicacion": "El punto de partida fue el decreto del año 457 a. C."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿en qué año se cumplieron las sesenta y nueve semanas?",
+       "respuestaCorrecta": "En el otoño del 27 d. C., con la unción del bautismo",
+       "distractores": [
+        "En la primavera del 31 d. C., cuando murió en el Calvario",
+        "En el año 34 d. C., con la muerte de Esteban en Jerusalén",
+        "En el año 457 a. C., con el decreto de Artajerjes el rey"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Cuatrocientos ochenta y tres años desde el otoño del 457 a. C. llegan hasta el otoño del 27 d. C.",
+       "pergamino": "Paráfrasis del capítulo 23: La orden de restaurar Jerusalén, completada por Artajerjes, entró en vigor en el otoño del año 457 a. C. Desde allí, sesenta y nueve semanas, cuatrocientos ochenta y tres años, llegan al otoño del 27 d. C., cuando Jesús recibió la unción del Espíritu Santo en su bautismo y poco después empezó a predicar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 9:24, ¿cuántas semanas están determinadas sobre el pueblo de Daniel?",
+       "respuestaCorrecta": "Setenta",
+       "distractores": [
+        "Cuarenta",
+        "Setenta veces siete",
+        "Siete"
+       ],
+       "referencia": "Daniel 9:24",
+       "explicacion": "Las setenta semanas se extienden hasta el cumplimiento de la misión del Mesías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los acontecimientos clave de la última semana profética:",
+       "secuenciaCorrecta": [
+        "Jesús es ungido en su bautismo y empieza su ministerio (año 27)",
+        "Cristo es ofrecido en el Calvario y el velo se rasga (año 31)",
+        "Año 34: apedrean a Esteban y los judíos sellan su rechazo",
+        "Los dispersos anuncian la palabra y se convierte Pablo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Los tiempos de la venida, la muerte y la proclamación a los gentiles estaban definidos.",
+       "pergamino": "Paráfrasis del capítulo 23: El ministerio de Cristo, tres años y medio, fue seguido por el de los apóstoles hasta completar los siete años. En la mitad de la semana, en la primavera del año 31, Cristo murió y el velo del templo se rasgó. La semana terminó en el 34 con la muerte de Esteban, y el Evangelio pasó a los gentiles con Pablo."
+      }
+     ],
+     "dibujo": [
+      "....aaaaaaaaaa....",
+      "...aAAAAAAAAAAa...",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKKAAAAKKAAa..",
+      "..aAAKRAAAAKRAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAAAAaaAAAAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "..aAAAKKKKKKAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "...aAAAAAAAAAAa...",
+      "....aaaaaaaaaa....",
+      ".......aaaa......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El estudio de la profecía",
+     "jefe": "EL PROFETA SIN LECTORES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un libro profético cubierto de telarañas y un hombre que mira por la ventana.",
+      "mentira": "«No hace falta estudiar la profecía; basta con vivir tranquilo.»",
+      "comoVencerlo": "Cristo mandó entender las profecías y Dios nada hace sin revelar su secreto a sus siervos (cap. 23)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el capítulo afirma que Dios bendecirá el estudio de las profecías?",
+       "respuestaCorrecta": "Porque lo revelado es para nosotros y nuestros hijos",
+       "distractores": [
+        "Porque solo los sacerdotes pueden comprenderlas del todo",
+        "Porque son secretos que ningún mortal puede conocer",
+        "Porque sustituyen el estudio del resto de la Biblia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Dios no hace nada sin revelar su secreto a sus siervos los profetas.",
+       "pergamino": "Paráfrasis del capítulo 23: El Señor nada hace sin revelar su secreto a sus siervos los profetas, y las cosas reveladas son para nosotros y para nuestros hijos. Cristo mismo instó a sus discípulos a reconocer la importancia de la profecía, y la bendición de Dios acompaña el estudio reverente y orante de las Escrituras proféticas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Amós 3:7):\n«Porque no hará nada el Señor Jehová, sin que revele su ____ á sus siervos los profetas.»",
+       "respuestaCorrecta": "secreto",
+       "distractores": [
+        "consejo",
+        "mandato",
+        "propósito"
+       ],
+       "referencia": "Amós 3:7",
+       "explicacion": "Dios no deja a su pueblo a oscuras sobre lo que ha de venir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué se parecen el primer y el segundo mensaje del advenimiento?",
+       "respuestaCorrecta": "Ambos se basan en profecías: gracia primero, gloria luego",
+       "distractores": [
+        "Ambos fueron dados solo a los sacerdotes y levitas del templo",
+        "Ambos fueron proclamados sin ninguna base escrita en la ley",
+        "Ambos anuncian el mismo reino terrenal de poder y de gloria"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "El primero anunciaba el reino de su gracia, el segundo anuncia el reino de su gloria.",
+       "pergamino": "Paráfrasis del capítulo 23: Así como el mensaje del primer advenimiento proclamaba el reino de su gracia, el mensaje de su segundo advenimiento anuncia el reino de su gloria. Ambos están basados en las profecías. Las palabras del ángel a Daniel sobre los últimos días serán comprendidas en el tiempo del fin."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«El que lee, entienda». ¿Quién recomendó estudiar la profecía de Daniel con estas palabras?",
+       "respuestaCorrecta": "Jesús, hablando de la profecía dada a Daniel",
+       "distractores": [
+        "El apóstol Pablo en Corinto",
+        "El profeta Isaías en el exilio según los escribas",
+        "El ángel Gabriel a Daniel"
+       ],
+       "referencia": "Mateo 24:15",
+       "explicacion": "Cristo no dejó a sus discípulos sin guía para el estudio profético."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se revela el mensaje profético:",
+       "secuenciaCorrecta": [
+        "El Espíritu de Cristo habla por todos los profetas",
+        "Gabriel trae a Daniel el mensaje divino sobre el tiempo",
+        "Tras su resurrección Jesús explica lo que decían los profetas",
+        "Las profecías del tiempo del fin se desellan hasta hoy"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Se pronuncia bendición sobre los que leen y oyen las palabras de la profecía.",
+       "pergamino": "Paráfrasis del capítulo 23: Cristo habló por todos los profetas. Gabriel, quien sigue en jerarquía al Hijo de Dios, llevó el mensaje a Daniel y fue enviado a Juan en Patmos. Tras su resurrección, Jesús explicó a los discípulos lo que decían de él los profetas. Hoy las visiones están deseladas y sus amonestaciones indican que su venida está cercana."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..G...............",
+      "..GG..GGGGGGGGG...",
+      ".GGGGGGGGGGGGGGG..",
+      ".GRGGGGGGGGGGGGGG.",
+      ".GGGGGgGGGGGGGGgG.",
+      "..GKGGGGGGGGGGGG..",
+      "....GG.GG..GG.GG..",
+      "....GG.GG..GG.GG..",
+      "....gg.gg..gg.gg..",
+      "..SSSSSSSSSSSSSS..",
+      "..SsSsSsSsSsSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..ssssssssssssss.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "No durmamos como los demás",
+     "jefe": "EL SUEÑO DE LOS DESPREVENIDOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre dormido con un reloj que marca la medianoche y una puerta que se abre sola.",
+      "mentira": "«Todo seguirá igual: la venida de Cristo no está cerca.»",
+      "comoVencerlo": "Quien conoce las señales no puede dormir: el día vendrá como ladrón sobre los que no velan (cap. 23)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los judíos no reconocieron el tiempo de su visitación?",
+       "respuestaCorrecta": "Las ambiciones terrenales los absorbieron y los cegaron",
+       "distractores": [
+        "Porque nunca habían oído las profecías de Daniel ni de Isaías",
+        "Porque Dios les ocultó a propósito el mensaje de la salvación",
+        "Porque los romanos les prohibieron estudiar las profecías"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Los años de gracia del ministerio de Cristo y los apóstoles fueron usados para tramar su destrucción.",
+       "pergamino": "Paráfrasis del capítulo 23: Interpretaron mal la palabra de Dios y malgastaron los preciosos últimos años de gracia concedidos al pueblo escogido, planeando la destrucción de los mensajeros del Señor. Absorbidos por las ambiciones terrenales, el ofrecimiento del reino espiritual les fue hecho en vano. Hoy el reino de este mundo absorbe de la misma manera a los hombres."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 5:6):\n«Por tanto, no durmamos como los demás; antes ____ y seamos sobrios.»",
+       "respuestaCorrecta": "velemos",
+       "distractores": [
+        "oremos",
+        "cantemos",
+        "esperemos"
+       ],
+       "referencia": "1 Tesalonicenses 5:6",
+       "explicacion": "El creyente es hijo de luz y no debe ser sorprendido como por un ladrón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué sabemos sobre la hora de la venida de Cristo?",
+       "respuestaCorrecta": "Que no sabemos la hora, pero podemos saber que está cerca",
+       "distractores": [
+        "Que ocurrirá en una fecha exacta fijada por los profetas ya",
+        "Que ya ocurrió en forma espiritual",
+        "Que no puede conocerse en ningún sentido"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "Hemos llegado al período predicho: el tiempo del fin ha llegado.",
+       "pergamino": "Paráfrasis del capítulo 23: Aunque no sabemos la hora en que volverá nuestro Señor, podemos saber que está cerca. Las visiones están deseladas y las señales indican que su venida en gloria es inminente. Los hijos de luz no deben durmir como los demás, sino velar y ser sobrios para que ese día no los sorprenda como ladrón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 21:31, ¿qué debemos entender cuando veamos hacerse estas cosas?",
+       "respuestaCorrecta": "Que está cerca el reino de Dios",
+       "distractores": [
+        "Que la profecía ha sido anulada",
+        "Que todavía queda mucho tiempo",
+        "Que ya ha pasado la gracia"
+       ],
+       "referencia": "Lucas 21:31",
+       "explicacion": "Las señales de su venida deben despertar a quienes velan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado a la vigilancia:",
+       "secuenciaCorrecta": [
+        "El «tiempo» del primer advenimiento se anunció con base profética",
+        "Los judíos, absortos en ambiciones terrenales, no lo reconocieron",
+        "Hoy el mundo, absorto en su reino, tampoco nota las señales",
+        "Los hijos de luz velan y son sobrios porque el día se acerca"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 23",
+       "explicacion": "No estamos en tinieblas para que ese día nos sobrecoja como ladrón.",
+       "pergamino": "Paráfrasis del capítulo 23: La lección se repite: Israel no conoció el tiempo de su visitación porque estaba absorto en sus ambiciones. Hoy el reino de este mundo ocupa los pensamientos humanos, sin notar las profecías que se cumplen. Pero los hijos de luz, que no están en tinieblas, velan y son sobrios porque su venida está cerca."
+      }
+     ],
+     "dibujo": [
+      "..........EEEE....",
+      ".........EEEEEE...",
+      ".........EKEEKE...",
+      ".........EEEEEE...",
+      "..........ErrE....",
+      "...EEEE...EEEE....",
+      "..EeEEeE..EeEE....",
+      "..EEeeEEEEEEeE....",
+      "...EEEEeEEEEE.....",
+      "..AWWAWWAWWAWWA...",
+      "..LLLLLLLLLLLLLL..",
+      "..LlLlLlLlLlLlLL..",
+      "...LLLLLLLLLLLL...",
+      "....llllllllll...."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "«¿No es éste el hijo del carpintero?»",
+   "nombreCorto": "HIJO DEL CARPINTERO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Mesa del Carpintero",
+   "fuente": "Capítulo 24 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Jesús leyó Isaías en la sinagoga de Nazaret: «Hoy se ha cumplido esta Escritura en vuestros oídos».",
+   "piezaReferencia": "Lucas 4:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La sinagoga de Nazaret",
+     "jefe": "LA FAMILIARIDAD QUE ENCIERRA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un vecino de brazos cruzados que mira a Jesús y señala la herramienta de carpintero.",
+      "mentira": "«Lo conocemos desde niño: no puede ser el Mesías.»",
+      "comoVencerlo": "Se detuvieron en su origen humilde y no vieron al Prometido: la incredulidad se nutre de lo conocido (cap. 24)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lectura hizo Jesús en la sinagoga de Nazaret?",
+       "respuestaCorrecta": "El pasaje de Isaías sobre el Ungido y los pobres",
+       "distractores": [
+        "La genealogía de David que aparece en las Crónicas",
+        "El salmo de la liberación de Egipto cantado en la Pascua",
+        "El rollo de la ley de Moisés sobre los sacrificios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Según se lo comprendía, ese pasaje se refería al Mesías.",
+       "pergamino": "Paráfrasis del capítulo 24: Se le pidió tomar parte en el culto y le fue dado el rollo de Isaías. Leyó el pasaje del Espíritu del Señor sobre él, ungido para dar buenas nuevas a los pobres, sanar a los quebrantados, pregonar libertad a los cautivos y vista a los ciegos. Todos los ojos estaban fijos en él y maravillados de sus palabras de gracia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:21):\n«Y comenzó á decirles: ____ se ha cumplido esta Escritura en vuestros oídos.»",
+       "respuestaCorrecta": "Hoy",
+       "distractores": [
+        "Ayer",
+        "Pronto",
+        "Mañana"
+       ],
+       "referencia": "Lucas 4:21",
+       "explicacion": "Jesús se presentó como exponente vivo de la profecía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el pueblo pasó de la admiración al recelo?",
+       "respuestaCorrecta": "Se sintieron presos y en tinieblas, y su orgullo se ofendió",
+       "distractores": [
+        "Porque Jesús criticó a Herodes",
+        "Porque Jesús dijo que Roma sería destruida según los escribas",
+        "Porque Jesús se negó a leer"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Se preguntaron: ¿no es éste el hijo del carpintero?",
+       "pergamino": "Paráfrasis del capítulo 24: Cuando Jesús dijo que la Escritura se cumplía hoy, pensaron en sí mismos y en los asertos de quien hablaba: ellos, israelitas, habían sido descritos como presos en tinieblas. Su orgullo se ofendió y se preguntaron quién era este Jesús, hijo de un carpintero, a quien habían visto trabajar en su oficio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 4:22, ¿qué preguntaron los nazarenos tras maravillarse?",
+       "respuestaCorrecta": "«¿No es éste el hijo de José?»",
+       "distractores": [
+        "«¿No es éste el hijo de Isaías?»",
+        "«¿No es éste el rabino de Cafarnaúm?»",
+        "«¿No es éste el sacerdote del templo?»"
+       ],
+       "referencia": "Lucas 4:22",
+       "explicacion": "Su familiaridad les cerró los ojos a la divinidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió en la sinagoga:",
+       "secuenciaCorrecta": [
+        "Jesús se levanta a leer el rollo de Isaías",
+        "Todos le dan testimonio y se maravillan de sus palabras",
+        "Declara: «Hoy se ha cumplido esta Escritura»",
+        "Su orgullo se ofende y empieza la duda sobre su origen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Satanás obró con intensa energía para aferrarlos en la incredulidad.",
+       "pergamino": "Paráfrasis del capítulo 24: Jesús leyó el pasaje de Isaías ante la congregación. Al principio todos lo oyeron con fervientes amenes. Pero cuando anunció que esa Escritura se cumplía hoy, se sintieron aludidos: se les hablaba como a presos y ciegos. Su orgullo se ofendió y empezaron a dudar de que el hijo del carpintero fuera el Mesías."
+      }
+     ],
+     "dibujo": [
+      "....GGGGGG........",
+      "...GVVVVVVG.......",
+      "...VVVVVVVV.......",
+      "...FFFFFFFF.......",
+      "...FKFFFFKF.......",
+      "...FFFrrFFF.......",
+      "....FFFFFF..LLL...",
+      "..VVVGGGGVVV.LgL..",
+      ".VVVVVGGVVVVLLLLL.",
+      ".VVVVVVVVVVVLgLgL.",
+      "FFVVVVVVVVVFLLLLL.",
+      ".VVVVVVVVVVLLLLLLL",
+      "..VVVVVVVV.LlLlLlL",
+      "..bb....bb.lllllll"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Viudas y leprosos",
+     "jefe": "EL ORGULLO NACIONAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con una corona de papel que mira por encima del hombro a los extranjeros.",
+      "mentira": "«Somos el pueblo escogido: la gracia es solo para nosotros.»",
+      "comoVencerlo": "Dios favoreció a quienes siguieron la luz que tenían: la viuda de Sarepta y Naamán (cap. 24)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús mencionó a la viuda de Sarepta y a Naamán?",
+       "respuestaCorrecta": "Para mostrar que Dios favorece a quienes siguen la luz",
+       "distractores": [
+        "Para ofender a sus oyentes y provocar un tumulto en Nazaret",
+        "Para predecir la destrucción de Nazaret y de la sinagoga",
+        "Para reprochar a los gentiles su incredulidad ante Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Los que sienten su necesidad y creen se ven especialmente favorecidos.",
+       "pergamino": "Paráfrasis del capítulo 24: En los días de Elías había muchas viudas en Israel, pero fue enviado a una viuda pagana de Sarepta. Entre muchos leprosos del tiempo de Eliseo, solo se limpió Naamán, el siro. Ellos siguieron la luz que tenían y abrieron su corazón a más luz, mientras Israel, aferrado a sus pecados, se apartó de la bendición."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:24):\n«Y dijo: De cierto os digo, que ningún profeta es ____ en su tierra.»",
+       "respuestaCorrecta": "acepto",
+       "distractores": [
+        "conocido",
+        "escuchado",
+        "reconocido"
+       ],
+       "referencia": "Lucas 4:24",
+       "explicacion": "Jesús citó un refrán para describir su rechazo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿de qué depende nuestra situación ante Dios?",
+       "respuestaCorrecta": "Del uso que damos a la luz que tenemos",
+       "distractores": [
+        "De la cantidad de conocimiento bíblico que poseemos",
+        "De la pertenencia a la nación escogida de Israel",
+        "De los méritos de nuestros antepasados fieles"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Los paganos fieles a su conciencia están en mejor situación que quienes desprecian gran luz.",
+       "pergamino": "Paráfrasis del capítulo 24: La situación del hombre ante Dios depende de lo que hace con la luz que tiene. Aun los paganos que eligen lo recto en la medida en que lo distinguen están en mejor condición que quienes, con gran luz y profesando servir a Dios, la desprecian y la contradicen con su vida diaria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 4:27, ¿qué leproso fue limpio en tiempo de Eliseo?",
+       "respuestaCorrecta": "Naamán el Siro",
+       "distractores": [
+        "Giezi el siervo de Eliseo",
+        "Uzías el rey de Judá",
+        "Miriam la hermana de Moisés"
+       ],
+       "referencia": "Lucas 4:27",
+       "explicacion": "Su fe de extranjero contrastó con la dureza de Israel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace del tumulto en Nazaret:",
+       "secuenciaCorrecta": [
+        "Jesús recuerda a la viuda de Sarepta y a Naamán",
+        "El orgullo nacional de los oyentes se enciende",
+        "Lo echan de la sinagoga y de la ciudad",
+        "Intentan despeñarlo, pero los ángeles lo protegen y se retira"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Cada palabra cortaba como un cuchillo la justicia propia de los oyentes.",
+       "pergamino": "Paráfrasis del capítulo 24: Al mencionar las bendiciones dadas a los gentiles, el orgullo nacional de sus oyentes despertó. Se levantó un tumulto, lo echaron fuera y lo llevaron al borde del precipicio. Pero Jesús pasó por en medio de ellos y se fue, resguardado por los ángeles que lo acompañaban."
+      }
+     ],
+     "dibujo": [
+      "...........KKK....",
+      "............K.....",
+      "...........KKK.KK.",
+      "................K.",
+      "...............KK.",
+      "..bbb.............",
+      ".bFFFb............",
+      ".FKFKF.UUUUUUUUUU.",
+      ".FFrFFUUUUUUUUUUUU",
+      ".WWWWWUUUUUUUUUUUU",
+      "LLLLLLLLLLLLLLLLLL",
+      "LlllllllllllllllLL",
+      "L................L",
+      "l................l"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La protección invisible",
+     "jefe": "LA CONFEDERACIÓN DEL MAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un precipicio con figuras sombrías en el borde y una luz que se interpone.",
+      "mentira": "«Estás solo; nadie te protege de los que te odian.»",
+      "comoVencerlo": "Los ángeles rodean a los que aman a Dios; sus caminos se verán al fin a la luz de la eternidad (cap. 24)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando la multitud intentó despeñar a Jesús?",
+       "respuestaCorrecta": "Desapareció de entre ellos protegido por los ángeles",
+       "distractores": [
+        "Los soldados romanos lo rescataron",
+        "Sus discípulos lo defendieron con espadas según los escribas",
+        "Un milagro hizo caer el precipicio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Los mensajeros celestiales que estaban con él en la sinagoga lo condujeron a un lugar seguro.",
+       "pergamino": "Paráfrasis del capítulo 24: Le llevaron hasta la orilla de un precipicio con la intención de despeñarlo, entre gritos, maldiciones y piedras. Pero repentinamente desapareció de entre ellos: los ángeles que habían estado a su lado lo resguardaron y lo condujeron a un lugar seguro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 34:7):\n«El ángel de Jehová acampa en derredor de los que le ____, y los defiende.»",
+       "respuestaCorrecta": "temen",
+       "distractores": [
+        "buscan",
+        "aman",
+        "siguen"
+       ],
+       "referencia": "Salmos 34:7",
+       "explicacion": "Es la promesa que cumplieron los ángeles en Nazaret."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué otros casos de protección angélica evoca el capítulo?",
+       "respuestaCorrecta": "Lot sacado de Sodoma y Eliseo rodeado de carros de fuego",
+       "distractores": [
+        "Daniel en el foso y Jonás en el pez",
+        "Pedro en la cárcel y Pablo en el naufragio según los escribas",
+        "Moisés en el Nilo y David ante Goliat"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Los ángeles han estado cerca de los fieles en todas las edades.",
+       "pergamino": "Paráfrasis del capítulo 24: Los ángeles condujeron a Lot a salvo de Sodoma y protegieron a Eliseo cuando los ejércitos de Siria rodeaban la ciudad: él vio las laderas cubiertas de caballos y carros de fuego. Así, en todas las edades, ejércitos celestiales han acampado alrededor de los que aman a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Reyes 6:17, ¿qué vio el mozo de Eliseo cuando Dios abrió sus ojos?",
+       "respuestaCorrecta": "El monte lleno de caballos y carros de fuego",
+       "distractores": [
+        "Una columna de nube sobre la ciudad según los escribas",
+        "Una multitud de ángeles cantando",
+        "El río Jordán partido en dos"
+       ],
+       "referencia": "2 Reyes 6:17",
+       "explicacion": "La realidad invisible protege a quienes parecen indefensos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo respondieron los nazarenos a la verdad:",
+       "secuenciaCorrecta": [
+        "Aceptan al principio con fervientes amenes",
+        "Dejan que su orgullo ofendido los endurezca",
+        "Se enfurecen y quieren matar a Jesús",
+        "Jesús vuelve, pero otra vez lo rechazan y se aparta para siempre"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "La incredulidad, una vez albergada, continuó dominando a los hombres de Nazaret.",
+       "pergamino": "Paráfrasis del capítulo 24: Primero los movió el Espíritu y respondieron con amenes. Luego su orgullo ofendido endureció sus corazones y quisieron matarlo. Cuando él volvió a visitarlos al final de su ministerio, otra vez no quisieron recibirlo, y por su incredulidad no pudo hacer allí muchos milagros. Se apartó para no volver."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".gGGGGGGg.gGGGGGg.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWWA.AKKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWA.AWKKKWA.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWA..AWKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWWA.AWrrWA.",
+      ".AWWWWWWA..ArrrrA.",
+      ".AWWWWWA..AWWrrWA.",
+      ".gGGGGGg..gGGGGGg.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Rechazar la luz",
+     "jefe": "EL CREDO QUE ENCIERRA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre abrazado a un cofre de tradiciones mientras la luz brilla fuera de la ventana.",
+      "mentira": "«Mis teorías son más valiosas que la Palabra; no necesito comprobarlas.»",
+      "comoVencerlo": "La verdad era impopular entonces y lo es hoy: exige sacrificar la honra de los hombres (cap. 24)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la pureza de Jesús les resultó insoportable a sus oyentes?",
+       "respuestaCorrecta": "Su vida sin culpa revelaba la falta de sinceridad de ellos",
+       "distractores": [
+        "Porque Jesús los acusaba abiertamente de robar en el templo",
+        "Porque lo creían un impostor que engañaba a los pobres y niños",
+        "Porque aborrecían a los pobres y a los enfermos de la región"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Esa luz no era bienvenida para ellos.",
+       "pergamino": "Paráfrasis del capítulo 24: Jesús era la personificación de la pureza, y ellos eran impuros. Su integridad hacía fulgurar la luz sobre sus corazones, ponía de manifiesto lo huero de su piedad presuntuosa y les mostraba su iniquidad en toda su odiosidad. Habrían soportado mejor la defraudación de sus esperanzas que la reprensión de sus pecados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:28):\n«Entonces todos en la sinagoga fueron llenos de ____, oyendo estas cosas;»",
+       "respuestaCorrecta": "ira",
+       "distractores": [
+        "gozo",
+        "temor",
+        "asombro"
+       ],
+       "referencia": "Lucas 4:28",
+       "explicacion": "El orgullo ofendido terminó en odio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué habría evitado la ruina de Israel?",
+       "respuestaCorrecta": "Escudriñar con honradez las Escrituras y probar sus teorías",
+       "distractores": [
+        "Rebelarse con las armas contra el yugo de Roma y de Herodes",
+        "Aferrarse con más fuerza a sus tradiciones y a sus ceremonias",
+        "Esperar a un Mesías diferente que los exaltara sobre el mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "Las Escrituras presentaban claramente todo detalle del ministerio de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 24: Si hubieran estudiado con honradez las Escrituras, probando sus teorías con la Palabra de Dios, habrían reconocido las evidencias de su carácter de Mesías y la calamidad que arruinó su ciudad podría haberse evitado. Pero se aferraron a su credo y a sus ceremonias inútiles, gastando su dinero en tamo y hojarasca cuando el pan de vida estaba a su alcance."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 24:27, ¿qué hizo Jesús después de su resurrección con los discípulos?",
+       "respuestaCorrecta": "Les declaró en todas las Escrituras lo que de él decían",
+       "distractores": [
+        "Les mostró un mapa de nuevos reinos como pensaban muchos",
+        "Les entregó el rollo de la ley",
+        "Les prohibió leer a los profetas"
+       ],
+       "referencia": "Lucas 24:27",
+       "explicacion": "Las Escrituras testifican de él de principio a fin."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena por qué los judíos rechazaron a Cristo:",
+       "secuenciaCorrecta": [
+        "Esperaban un Mesías que los exaltara sobre las naciones",
+        "La humildad y la pureza de Jesús contradecían su esperanza",
+        "Su enseñanza exigía arrepentirse y sacrificar la honra humana",
+        "Eligieron sus tradiciones y rechazaron la verdad impopular"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 24",
+       "explicacion": "La verdad era impopular en el tiempo de Cristo y es impopular en el nuestro.",
+       "pergamino": "Paráfrasis del capítulo 24: Esperaban un Mesías que exaltara a Israel sobre todas las naciones. La humildad y pureza de Jesús contradecían esa esperanza, y su enseñanza exigía cambiar prácticas y sacrificar la honra de los hombres. Prefirieron sus tradiciones y su credo antes que aceptar una verdad impopular, igual que hoy muchos se aferran a teorías sin fundamento bíblico."
+      }
+     ],
+     "dibujo": [
+      "......vv..vv......",
+      ".....v..vv..v.....",
+      "......vv..vv......",
+      ".......v..v.......",
+      "..V..V......V..V..",
+      "..VVVVVVVVVVVVVV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvRRvvvvvvRRvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvvvKKKKKKvvvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VVVVVVVVVVVVVV..",
+      ".vvvvvvvvvvvvvvvv.",
+      "vvvvvvvvvvvvvvvvvv"
+     ]
+    }
+   ]
   }
  ]
 }

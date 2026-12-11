@@ -22172,6 +22172,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 58,
+      "nombre": "«Lázaro, ven fuera»",
+      "nombreCorto": "LÁZARO, VEN FUERA",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Llave de la Muerte",
+      "fuente": "Capítulo 58 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "tumba",
+      "piezaTexto": "Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.",
+      "piezaReferencia": "Juan 11:25",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El hogar de Betania",
+          "jefe": "EL AFÁN DE LAS MUCHAS COSAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una mujer rodeada de ollas y platos que nunca se acaban, con el rostro tenso.",
+            "mentira": "«Sirve, corre, preocúpate: no hay tiempo para sentarse a escuchar.»",
+            "comoVencerlo": "Una cosa es necesaria: sentarse con María a los pies de Jesús antes de servir (cap. 58)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hallaba Jesús en el hogar de Betania?",
+              "respuestaCorrecta": "Descanso y amistad sincera",
+              "distractores": [
+                "Un trono y honores",
+                "Una multitud que lo aclamaba",
+                "Dinero para su obra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "No tenía hogar propio y dependía de la hospitalidad de sus amigos.",
+              "pergamino": "Paráfrasis del capítulo 58: Cansado y sediento de compañía humana, Jesús se refugiaba en ese hogar apacible. Allí podía hablar con sencillez y libertad, seguro de que sus palabras serían comprendidas y atesoradas, y revelaba lo que no decía a la multitud."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 10:42):\n«Empero una cosa es necesaria; y María escogió la buena ____.»",
+              "respuestaCorrecta": "parte",
+              "distractores": [
+                "casa ya",
+                "hora",
+                "mesa"
+              ],
+              "referencia": "Lucas 10:42",
+              "explicacion": "Y no le será quitada."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué necesitaba Marta, según la respuesta de Jesús?",
+              "respuestaCorrecta": "Calma y más interés por lo eterno",
+              "distractores": [
+                "Más ayudantes en la cocina según los escribas",
+                "Una casa más grande",
+                "Menos visitas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Su afán la hizo olvidar la cortesía debida a su huésped.",
+              "pergamino": "Paráfrasis del capítulo 58: Marta necesitaba menos preocupación por lo pasajero y más ansiedad por el conocimiento de la vida futura. Hay un amplio campo para las Martas de celo activo, pero deben sentarse primero con María a los pies de Jesús."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 10:39, ¿qué hacía María mientras Jesús enseñaba?",
+              "respuestaCorrecta": "Sentarse a sus pies a oír su palabra",
+              "distractores": [
+                "Servir la mesa",
+                "Preparar la cena como pensaban muchos",
+                "Ir a buscar agua"
+              ],
+              "referencia": "Lucas 10:39",
+              "explicacion": "Atesoraba sus palabras más que las joyas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la visita:",
+              "secuenciaCorrecta": [
+                "Jesús y sus discípulos llegan cansados de Jericó",
+                "Marta se afana en preparar la comida",
+                "María se sienta a escuchar al Maestro",
+                "Jesús dice: «Una cosa es necesaria»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "La diligencia debe estar santificada por la gracia de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 58: Entonces la vida será un poder irresistible para el bien: el celo activo, la presteza y la energía son valiosos cuando brotan de haber estado primero con el Maestro, escuchando su voz."
+            }
+          ],
+          "dibujo": [
+            "..G.G.G....G.G.G..",
+            ".GGGGGGG..GGGGGGG.",
+            ".GGSSSGG..GGSSSGG.",
+            "..SKSKS....SKSKS..",
+            "..SSSSS....SSSSS..",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRR..RRRRRRR.",
+            "R.RRRRR.RR.RRRRR.R",
+            "RRRRRRRRRRRRRRRRRR",
+            "R.RRRRR.RR.RRRRR.R",
+            "..RR.RR....RR.RR..",
+            "..RR.RR....RR.RR..",
+            ".RRR.RRR..RRR.RRR."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La tardanza",
+          "jefe": "LA TARDANZA APARENTE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un reloj de arena vacío al borde de un camino polvoriento que se pierde a lo lejos.",
+            "mentira": "«Si de veras te importara, ya habrías llegado.»",
+            "comoVencerlo": "Jesús esperó dos días con un propósito de misericordia para sus discípulos y su pueblo (cap. 58)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué mensaje enviaron las hermanas a Jesús?",
+              "respuestaCorrecta": "«El que amas está enfermo»",
+              "distractores": [
+                "«Ven de inmediato o morirá»",
+                "«Envía a tus discípulos»",
+                "«No vengas, es peligroso»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "No exigieron su presencia; confiaban en su amor.",
+              "pergamino": "Paráfrasis del capítulo 58: Se dieron cuenta de la violencia de la enfermedad, pero sabían que Cristo podía sanar toda dolencia, y no urgieron su venida. Esperaron noticias y oraron mientras quedaba una chispa de vida en su hermano."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:4):\n«Esta enfermedad no es para muerte, mas por gloria de ____.»",
+              "respuestaCorrecta": "Dios",
+              "distractores": [
+                "Moisés",
+                "Israel",
+                "Betania"
+              ],
+              "referencia": "Juan 11:4",
+              "explicacion": "Para que el Hijo de Dios sea glorificado por ella."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué esperó Jesús dos días antes de ir?",
+              "respuestaCorrecta": "Para afirmar la fe de todos",
+              "distractores": [
+                "Porque no quería ir a Judea",
+                "Porque estaba enfermo",
+                "Porque no amaba a Lázaro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Su tardanza no indicaba que amase menos a la familia.",
+              "pergamino": "Paráfrasis del capítulo 58: Si hubiera sanado a Lázaro enfermo, no se habría realizado el milagro que sería la evidencia máxima de su divinidad. Permitió que la muerte actuara para luego hacerla retroceder como enemigo vencido."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 11:15, ¿por qué se alegró Jesús de no haber estado allí?",
+              "respuestaCorrecta": "Para que sus discípulos creyeran",
+              "distractores": [
+                "Para evitar a los fariseos según los escribas",
+                "Para descansar un poco",
+                "Para encontrarse con Marta"
+              ],
+              "referencia": "Juan 11:15",
+              "explicacion": "El milagro iba a fortalecer la fe de ellos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena los hechos:",
+              "secuenciaCorrecta": [
+                "Las hermanas envían un mensaje a Jesús",
+                "Jesús espera dos días donde estaba",
+                "Dice a los discípulos: «Vamos a Judea otra vez»",
+                "Declara: «Lázaro nuestro amigo duerme»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "A veces el momento de mayor desaliento es cuando está más cerca la ayuda divina.",
+              "pergamino": "Paráfrasis del capítulo 58: Los discípulos pensaban en Juan el Bautista, quien murió en la cárcel sin que Jesús lo librara. Algunos dudaban de su misión, pero el Maestro tenía un propósito que ellos aún no veían."
+            }
+          ],
+          "dibujo": [
+            "...CCCCCCCCCCCC...",
+            "...CCCCCCCCCCCC...",
+            "....CCCCCCCCCC....",
+            ".....CCCCCCCC.....",
+            "......CCCCCC......",
+            ".....CCCCCCCC.....",
+            "....CCCCCCCCCC....",
+            "...CCCCCCCCCCCC...",
+            "..CCCCCCCCCCCCCC..",
+            ".CCCCCCCCCCCCCCCC.",
+            "CCCCCCCCCCCCCCCCCC",
+            "..................",
+            "BBBBBBBBBBBBBBBBBB",
+            "bbbbbbbbbbbbbbbbbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "En la tumba",
+          "jefe": "LA DUDA ANTE LA TUMBA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una silueta de niebla frente a una gran roca, susurrando en tono apagado.",
+            "mentira": "«Cuatro días: el cuerpo ya se corrompe. ¿Para qué quitar la piedra?»",
+            "comoVencerlo": "Quien cree verá la gloria de Dios; las imposibilidades naturales no detienen su poder (cap. 58)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué respondió Marta cuando Jesús dijo «Resucitará tu hermano»?",
+              "respuestaCorrecta": "Que resucitaría en el día postrero",
+              "distractores": [
+                "Que ya había resucitado",
+                "Que era imposible",
+                "Que lo viera ahora mismo según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Pensaba solo en la resurrección final.",
+              "pergamino": "Paráfrasis del capítulo 58: Jesús quiso que Marta viera en la resurrección de Lázaro una garantía de la resurrección de todos los justos. Declaró que él mismo es la resurrección y la vida, y que quien cree en él no morirá eternamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:35):\n«Y ____ Jesús.»",
+              "respuestaCorrecta": "lloró",
+              "distractores": [
+                "calló",
+                "oró",
+                "partió"
+              ],
+              "referencia": "Juan 11:35",
+              "explicacion": "El versículo más corto de la Biblia."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué lloró Jesús ante la tumba?",
+              "respuestaCorrecta": "Muchos de ellos lo matarían pronto",
+              "distractores": [
+                "Porque no podía resucitarlo según los escribas",
+                "Porque se sentía culpable",
+                "Porque Marta lo regañó"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "No lloraba por Lázaro, a quien iba a sacar de la tumba.",
+              "pergamino": "Paráfrasis del capítulo 58: En sus lágrimas había un dolor que superaba al humano, como el cielo supera a la tierra. Lloraba también con los que lloran y se compadecía de los dolientes, y veía la dureza de los que pronto maquinarían su muerte."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 11:40, ¿qué dijo Jesús que verían los que creyeren?",
+              "respuestaCorrecta": "La gloria de Dios",
+              "distractores": [
+                "Un gran ejército ya",
+                "La caída de Roma",
+                "Un nuevo templo"
+              ],
+              "referencia": "Juan 11:40",
+              "explicacion": "Con tono amable reprendió la duda de Marta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la fe de Marta:",
+              "secuenciaCorrecta": [
+                "Marta sale al encuentro de Jesús",
+                "Dice: «Si hubieses estado aquí»",
+                "Jesús declara que él es la resurrección y la vida",
+                "Marta confiesa que él es el Cristo, el Hijo de Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Aún no entendía todo, pero confesó su fe.",
+              "pergamino": "Paráfrasis del capítulo 58: La creencia implícita en la palabra de Cristo es verdadera humildad: el escepticismo no lo es. Su palabra es suficiente: si queréis creer, veréis la gloria de Dios aunque la naturaleza parezca imponer límites."
+            }
+          ],
+          "dibujo": [
+            "...LLLLLLLLLLLL...",
+            "..LLLLLLLLLLLLLL..",
+            ".LLLLLLLLLLLLLLLL.",
+            ".LLLLLLLLLLLLLLLL.",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLKKKKKKKKKKLLLL",
+            "LLLKKKKKKKKKKKKLLL",
+            "LLLKKKKKKKKKKKKLLL",
+            "LLLKKKKKKKKKKKKLLL",
+            "LLLKKKKKKKKKKKKLLL",
+            "LLLKKKKKKKKKKKKLLL",
+            "LLLLKKKKKKKKKKLLLL",
+            ".LLLLLLLLLLLLLLLL.",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "«Lázaro, ven fuera»",
+          "jefe": "LA MUERTE ENEMIGA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un esqueleto encapuchado que sostiene una llave oxidada junto a una tumba abierta.",
+            "mentira": "«Todo hombre vuelve al polvo: nadie sale de aquí.»",
+            "comoVencerlo": "Cristo es el Autor de la vida: con una voz hizo retroceder a la muerte (cap. 58)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes quitaron la piedra de la tumba?",
+              "respuestaCorrecta": "Manos humanas, por orden de Jesús",
+              "distractores": [
+                "Los ángeles",
+                "Jesús con una palabra según los escribas",
+                "Un terremoto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Dios no hace lo que el poder humano puede hacer.",
+              "pergamino": "Paráfrasis del capítulo 58: Cristo habría podido mandar a la piedra o a los ángeles que la quitaran, pero quiso que manos humanas lo hicieran. Así mostró que la humanidad coopera con la divinidad: Dios no deja a un lado la ayuda del hombre."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:43):\n«Y habiendo dicho estas cosas, clamó á gran voz: Lázaro, ven ____.»",
+              "respuestaCorrecta": "fuera",
+              "distractores": [
+                "aquí",
+                "pronto",
+                "luego"
+              ],
+              "referencia": "Juan 11:43",
+              "explicacion": "Su voz clara y penetrante entró en los oídos del muerto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ordenó Jesús tras el milagro?",
+              "respuestaCorrecta": "«Desatadle, y dejadle ir»",
+              "distractores": [
+                "«Llevadlo a Jerusalén» ya",
+                "«No lo toquéis»",
+                "«Que descanse»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "La humanidad ha de trabajar por la humanidad.",
+              "pergamino": "Paráfrasis del capítulo 58: Lázaro no apareció débil ni demacrado, sino como un hombre en la flor de la vida. Se arrojó a los pies de Jesús para adorarlo; los presentes, mudos de asombro, pasaron a un regocijo inefable mientras Jesús se retiraba."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Tesalonicenses 4:16, ¿qué sonará cuando Cristo descienda?",
+              "respuestaCorrecta": "La trompeta de Dios",
+              "distractores": [
+                "Los tambores de guerra",
+                "Una campana de plata",
+                "El shofar del templo"
+              ],
+              "referencia": "1 Tesalonicenses 4:16",
+              "explicacion": "Los muertos en Cristo resucitarán primero."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el milagro:",
+              "secuenciaCorrecta": [
+                "Jesús ora al Padre antes de actuar",
+                "Quitan la piedra de la tumba",
+                "Jesús clama: «Lázaro, ven fuera»",
+                "Lázaro sale y le desatan el sudario"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 58",
+              "explicacion": "Prueba de que Jesús era el Hijo de Dios.",
+              "pergamino": "Paráfrasis del capítulo 58: Jesús oró para que los presentes creyeran que el Padre lo había enviado. Este milagro culminante puso el sello de Dios sobre su pretensión de divinidad y prefiguró la resurrección de todos los justos."
+            }
+          ],
+          "dibujo": [
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "...WKWWKWWKWWKW...",
+            "...WWWWWWWWWWWW...",
+            "....WKKKWWKKKW....",
+            "....WWWWWWWWWW....",
+            "..WWWWWWWWWWWWWW..",
+            ".W.WWWWWWWWWWWW.W.",
+            "W..WYYYWWWWYYYW..W",
+            "...WWWWWWWWWWWW...",
+            "...WWWWWWWWWWWW...",
+            "...WW.WWWWWW.WW...",
+            "...WW..WWWW..WW...",
+            "..WWW..WWWW..WWW.."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 59,
+      "nombre": "Conspiraciones sacerdotales",
+      "nombreCorto": "CONSPIRACIONES SACERDOTALES",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Hijos Reunidos",
+      "fuente": "Capítulo 59 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "torre2",
+      "piezaTexto": "Y no solamente por aquella nación, mas también para que juntase en uno los hijos de Dios que estaban derramados.",
+      "piezaReferencia": "Juan 11:52",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El Sanedrín se alarma",
+          "jefe": "EL ODIO ANTE LA EVIDENCIA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una mano que cubre los ojos ante una luz brillante, con garras en la otra.",
+            "mentira": "«Ya viste el milagro: por eso mismo hay que acabar con él.»",
+            "comoVencerlo": "El milagro no los convenció: enfureció a los sacerdotes y endureció su enemistad (cap. 59)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo reaccionaron los dirigentes ante la resurrección de Lázaro?",
+              "respuestaCorrecta": "Convocaron al Sanedrín",
+              "distractores": [
+                "Se arrepintieron",
+                "Pidieron perdón a Jesús",
+                "Se retiraron al desierto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "El milagro ocurrió en plena luz y ante muchos testigos.",
+              "pergamino": "Paráfrasis del capítulo 59: Habían rechazado las pruebas menores de su divinidad y este nuevo milagro no hizo sino enfurecerlos. Ningún sofisma podía destruir tal evidencia, y por eso mismo su enemistad se volvió más mortífera."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:47):\n«¿Qué hacemos? Porque este hombre hace muchas ____.»",
+              "respuestaCorrecta": "señales",
+              "distractores": [
+                "leyes",
+                "dudas",
+                "guerras"
+              ],
+              "referencia": "Juan 11:47",
+              "explicacion": "Lo dijeron en el concilio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se alarmaron especialmente los saduceos?",
+              "respuestaCorrecta": "Su teoría contra la resurrección cayó",
+              "distractores": [
+                "Porque Jesús los acusó públicamente ya",
+                "Porque perdieron sus tierras",
+                "Porque temían a Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Basados en lo que llamaban ciencia, la creían imposible.",
+              "pergamino": "Paráfrasis del capítulo 59: Los saduceos habían razonado que un cuerpo muerto no podía volver a la vida. Con unas pocas palabras de Cristo su teoría se vino abajo, y se evidenció su ignorancia de las Escrituras y del poder de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:10, ¿qué resolvieron además los principales sacerdotes?",
+              "respuestaCorrecta": "Matar también a Lázaro",
+              "distractores": [
+                "Exiliar a Marta",
+                "Quemar la casa de Betania",
+                "Pagar a un testigo"
+              ],
+              "referencia": "Juan 12:10",
+              "explicacion": "La evidencia viva les resultaba intolerable."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la reacción:",
+              "secuenciaCorrecta": [
+                "Se produce el milagro en Betania",
+                "Los espías informan en Jerusalén",
+                "Convocan al Sanedrín",
+                "Planean cómo detener a Jesús"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Los sacerdotes se encerraron en tinieblas impenetrables.",
+              "pergamino": "Paráfrasis del capítulo 59: Al rechazar la prueba de la divinidad de Jesús se pusieron bajo el dominio de Satanás. Estaban tan engañados que se consideraban patriotas que procuraban la salvación de la nación."
+            }
+          ],
+          "dibujo": [
+            ".YYYYYYYYYYYYYYYY.",
+            "YYYYYYYYYYYYYYYYYY",
+            ".rrrrrrrrrrrrrrrr.",
+            "..rrrrrrrrrrrrrr..",
+            "...rrrrrrrrrrrr...",
+            ".RRRRRRRRRRRRRRRR.",
+            "RRRRRKKKKKKKKRRRRR",
+            "RRRRKKRRRRRRKKRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RR.RRRRRRRRRR.RR.",
+            ".RR..RRRRRRRR..RR.",
+            ".RR...RRRRRR...RR.",
+            "RRR...RRRRRR...RRR"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Fariseos y saduceos",
+          "jefe": "LA UNIÓN CONTRA CRISTO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos hombres de mantos distintos, de espaldas, con un mismo cuchillo oculto entre ambos.",
+            "mentira": "«Aunque nos odiamos, unámonos contra el enemigo común.»",
+            "comoVencerlo": "Divididos hasta entonces, fariseos y saduceos se unieron para destruir al Señor (cap. 59)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué odiaban los fariseos a Jesús desde el principio?",
+              "respuestaCorrecta": "Porque desenmascaró su hipocresía",
+              "distractores": [
+                "Porque pagaba impuestos",
+                "Porque viajaba demasiado",
+                "Porque no tenía discípulos según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Les había quitado el manto de ritos con que ocultaban su deformidad moral.",
+              "pergamino": "Paráfrasis del capítulo 59: Sus reproches condenaron la vacía profesión de piedad. Intentaron apedrearlo, acusarlo de violar el sábado y excitar a herodianos y romanos contra él, pero siempre fracasaron ante las multitudes que veían sus obras de misericordia."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 10:23):\n«Mas cuando os persiguieren en esta ciudad, ____ á la otra.»",
+              "respuestaCorrecta": "huid",
+              "distractores": [
+                "volved",
+                "esperad",
+                "hablad"
+              ],
+              "referencia": "Mateo 10:23",
+              "explicacion": "Jesús dio el ejemplo retirándose."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué decretaron los judíos contra quienes creyeran en Jesús?",
+              "respuestaCorrecta": "Que fueran expulsados de la sinagoga",
+              "distractores": [
+                "Que pagaran una multa",
+                "Que fueran encarcelados",
+                "Que salieran de la ciudad según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Era un recurso de desesperación.",
+              "pergamino": "Paráfrasis del capítulo 59: Los sacerdotes, gobernantes y ancianos se reunieron firmes en su determinación de acallar al que obraba tales maravillas. Nicodemo y José, que antes habían impedido su condenación, no fueron convocados esta vez."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 9:22, ¿qué amenaza pesaba sobre quien confesara que Jesús era el Cristo?",
+              "respuestaCorrecta": "Ser expulsado de la sinagoga",
+              "distractores": [
+                "Perder su herencia",
+                "Ser azotado en público según los escribas",
+                "Ser desterrado a Roma"
+              ],
+              "referencia": "Juan 9:22",
+              "explicacion": "Los padres del ciego tuvieron miedo por eso."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el concilio:",
+              "secuenciaCorrecta": [
+                "Los fariseos y los saduceos están divididos",
+                "El milagro de Lázaro los alarma a todos",
+                "Se unen contra Jesús",
+                "Excluyen a Nicodemo y a José del concilio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Había creyentes influyentes, pero nada pudo su voz.",
+              "pergamino": "Paráfrasis del capítulo 59: Algunos miembros dudaban de la conveniencia de dar muerte a Cristo por temor a una insurrección y a perder los favores de Roma. El Sanedrín no era un cuerpo legal sino un organismo tolerado."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".PP...BB..BB...PP.",
+            "PPPP.BBBBBBBB.PPPP",
+            "PPSS.SSBBBBSS.SSPP",
+            "PPSK.KSBBBBSK.KSPP",
+            "PPSS.SSBBBBSS.SSPP",
+            "PPPP.BBBBBBBB.PPPP",
+            "PPPPLBBBBBBBBLPPPP",
+            "PPPPLBBBBBBBBLPPPP",
+            "PPPPLBBBBBBBBLPPPP",
+            ".PPPLBBB..BBBLPPP.",
+            ".PPP.BBB..BBB.PPP.",
+            ".PPP.BBB..BBB.PPP.",
+            ".PPP.BBB..BBB.PPP."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La palabra de Caifás",
+          "jefe": "CAIFÁS EL SUMO SACERDOTE",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un anciano de túnica bordada y mitra torcida, con la boca abierta y la mano alzada.",
+            "mentira": "«Conviene que un hombre muera por el pueblo y no que toda la nación se pierda.»",
+            "comoVencerlo": "Caifás dijo una verdad sin comprenderla, convirtiéndola en pretexto para el crimen (cap. 59)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué propuso Caifás al concilio?",
+              "respuestaCorrecta": "Que Jesús muriera por la nación",
+              "distractores": [
+                "Que dejaran en paz a Jesús allí",
+                "Que lo expulsaran del país",
+                "Que lo coronaran rey"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Aunque fuera inocente, debía ser quitado del camino.",
+              "pergamino": "Paráfrasis del capítulo 59: Orgulloso, cruel y despótico, Caifás sostuvo que Jesús molestaba porque atraía al pueblo y debilitaba la autoridad de los gobernantes. Argumentó que sus seguidores podrían rebelarse y que los romanos destruirían a la nación."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:50):\n«Nos conviene que un hombre muera por el pueblo, y no que toda la nación se ____.»",
+              "respuestaCorrecta": "pierda",
+              "distractores": [
+                "rinda ya",
+                "aleje",
+                "enoje"
+              ],
+              "referencia": "Juan 11:50",
+              "explicacion": "Dijo más de lo que sabía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué principio pagano partía el razonamiento de Caifás?",
+              "respuestaCorrecta": "De sacrificar a un hombre por todos",
+              "distractores": [
+                "De la ley de Moisés",
+                "De los salmos de David",
+                "De los profetas menores según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Pretendía salvar a la nación en su pecado, no de él.",
+              "pergamino": "Paráfrasis del capítulo 59: Entre los paganos, el confuso conocimiento de que uno debía morir por la raza humana los llevaba a los sacrificios humanos. Caifás proponía el sacrificio de Cristo para que la nación continuara en la transgresión."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 11:51, ¿cómo habló Caifás?",
+              "respuestaCorrecta": "Profetizó sin saberlo, por ser sumo sacerdote",
+              "distractores": [
+                "Mintió deliberadamente",
+                "Con las palabras del Espíritu consciente allí",
+                "Por consejo de Pilato"
+              ],
+              "referencia": "Juan 11:51",
+              "explicacion": "Sus labios dijeron una verdad que no entendía."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el consejo de Caifás:",
+              "secuenciaCorrecta": [
+                "Los gobernantes preguntan: «¿Qué hacemos?»",
+                "Caifás se pone de pie con aplomo",
+                "Propone que muera uno por la nación",
+                "El concilio acepta sus palabras como de Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Sin saberlo, anunció el sacrificio de Cristo por todos.",
+              "pergamino": "Paráfrasis del capítulo 59: Juan expone el sentido amplio de la profecía: Cristo moriría no solo por aquella nación, sino para reunir en uno a los hijos de Dios dispersos. En labios de Caifás la verdad se volvió mentira."
+            }
+          ],
+          "dibujo": [
+            "..YYYYYYYYYYYYYY..",
+            ".YYYYYYYYYYYYYYYY.",
+            "YYYYYYYYYYYYYYYYYY",
+            "..SSSSSSSSSSSSSS..",
+            "..SKSSKSSSSKSSKS..",
+            "..SSSSSSSSSSSSSS..",
+            ".SSSSKSSSSSSKSSSS.",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWYWWWYWWWWYWWWYWW",
+            "WWYWWWYWWWWYWWWYWW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWWWWWWWWWWWWWWWWW"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La decisión",
+          "jefe": "LA FALSA RAZÓN DE ESTADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una balanza con una corona de un lado y una cruz del otro, torcida por una mano oculta.",
+            "mentira": "«Defender nuestro poder justifica cualquier crimen: es por el bien común.»",
+            "comoVencerlo": "Satanás los empujó a elegir su poder antes que la verdad; Jesús se retiró hasta su hora (cap. 59)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Satanás en el concilio?",
+              "respuestaCorrecta": "Les recordó lo que Jesús les había quitado",
+              "distractores": [
+                "Les pidió detener el plan",
+                "Los aconsejó dejar a Jesús según los escribas",
+                "Les hizo orar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Les insinuó que, para conservar su autoridad, debían matarlo.",
+              "pergamino": "Paráfrasis del capítulo 59: Jesús había ignorado sus formas, enseñado una justicia mayor, desenmascarado sus prácticas y dañado su influencia. Satanás les hizo ver el peligro de perder su posición, y ellos siguieron el consejo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:53):\n«Así que, desde aquel día consultaron de ____ para matarle.»",
+              "respuestaCorrecta": "consuno",
+              "distractores": [
+                "noche ya",
+                "lejos",
+                "nuevo"
+              ],
+              "referencia": "Juan 11:53",
+              "explicacion": "El Sanedrín quedó unificado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se retiró Jesús de aquella región?",
+              "respuestaCorrecta": "No le correspondía precipitar la crisis",
+              "distractores": [
+                "Porque tenía miedo",
+                "Porque no tenía discípulos según los escribas",
+                "Porque terminó su obra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Siguió su propio consejo de huir a otra ciudad.",
+              "pergamino": "Paráfrasis del capítulo 59: Jesús comprendía las conspiraciones, pero no le incumbía a él apresurar la crisis. Se retiró con sus discípulos recalcando con el ejemplo que sus siervos no deben poner su vida en peligro, a menos que la lealtad a él lo requiera."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 11:54, ¿adónde se retiró Jesús?",
+              "respuestaCorrecta": "A Efraín",
+              "distractores": [
+                "A Roma",
+                "A Egipto",
+                "A Nazaret"
+              ],
+              "referencia": "Juan 11:54",
+              "explicacion": "Allí estuvo con sus discípulos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la decisión final:",
+              "secuenciaCorrecta": [
+                "Satanás insinúa que perderán su poder",
+                "El concilio acepta el plan de Caifás",
+                "Deciden matar a Jesús en la primera ocasión",
+                "Jesús se retira con sus discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 59",
+              "explicacion": "Tres años de labor pública y el mundo apenas la soportó.",
+              "pergamino": "Paráfrasis del capítulo 59: Arrojado de Belén, rechazado en Nazaret y condenado sin causa en Jerusalén, el que sanaba y consolaba fue expulsado por el mismo pueblo al que quiso salvar, cegado por el prejuicio y el odio."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            ".......YYYY.......",
+            "......YYYYYY......",
+            "..LLLLLLLLLLLLLL..",
+            "..................",
+            "LL..............LL",
+            "LL..............LL",
+            ".LLLLLLLLLLLLLLLL.",
+            "...LLLLLLLLLLLL...",
+            "...LL........LL...",
+            "..LLL........LLL..",
+            "..LLL........LLL..",
+            ".LLLLL......LLLLL.",
+            "LLLLLLLLLLLLLLLLLL"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 60,
+      "nombre": "La ley del nuevo reino",
+      "nombreCorto": "LA LEY DEL NUEVO REINO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Copa de Servicio",
+      "fuente": "Capítulo 60 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "vasija",
+      "piezaTexto": "Porque el Hijo del hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.",
+      "piezaReferencia": "Marcos 10:45",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Rumbo a Jerusalén",
+          "jefe": "EL MIEDO EN EL CAMINO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra alargada que persigue a un grupo de caminantes con las cabezas bajas.",
+            "mentira": "«Él va delante hacia la muerte: no entiendes nada, sigue con miedo.»",
+            "comoVencerlo": "Jesús avanzaba en paz hacia el sacrificio mientras los discípulos lo seguían con miedo y confusión (cap. 60)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo avanzaba Jesús hacia Jerusalén?",
+              "respuestaCorrecta": "Con paz, unido al Padre",
+              "distractores": [
+                "Con temor y dudas",
+                "Escondiéndose de la gente",
+                "Sin saber qué ocurriría"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Iba delante de ellos, y los discípulos lo seguían con miedo.",
+              "pergamino": "Paráfrasis del capítulo 60: El tiempo de la Pascua se acercaba y Jesús marchaba con paso decidido hacia el lugar del sacrificio. A los discípulos los sobrecogía un sentimiento de misterio, de duda y temor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 18:33):\n«Y después que le hubieren azotado, le matarán: mas al tercer día ____.»",
+              "respuestaCorrecta": "resucitará",
+              "distractores": [
+                "volverá ya",
+                "hablará",
+                "llegará"
+              ],
+              "referencia": "Lucas 18:33",
+              "explicacion": "Pero no entendían lo que se decía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué los discípulos no entendían su anuncio de sufrimiento?",
+              "respuestaCorrecta": "Porque esperaban un reino glorioso inmediato",
+              "distractores": [
+                "Porque no oían bien",
+                "Porque estaban distraídos",
+                "Porque Jesús hablaba en parábolas según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Recordaban las promesas de reino y tronos.",
+              "pergamino": "Paráfrasis del capítulo 60: Habían proclamado que el reino se había acercado y Jesús les había prometido tronos para juzgar a las doce tribus. Frente a esos pensamientos, sus palabras sobre entrega y muerte les parecían vagas y confusas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 18:34, ¿qué ocurría con las palabras de Jesús sobre su muerte?",
+              "respuestaCorrecta": "Les estaban encubiertas",
+              "distractores": [
+                "Las aceptaban con gozo",
+                "Las discutían en voz alta",
+                "Las escribían"
+              ],
+              "referencia": "Lucas 18:34",
+              "explicacion": "No entendían lo que se decía."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la subida:",
+              "secuenciaCorrecta": [
+                "Se acerca la Pascua",
+                "Jesús va delante hacia Jerusalén",
+                "Los discípulos lo siguen con miedo",
+                "Les anuncia por tercera vez su pasión"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Con mayor claridad que nunca explicó su entrega.",
+              "pergamino": "Paráfrasis del capítulo 60: Los discípulos creían que, a pesar de las dificultades, el reino se establecería pronto. Esa esperanza les impedía ver la cruz que se acercaba."
+            }
+          ],
+          "dibujo": [
+            "KK..............KK",
+            "KKK............KKK",
+            ".KKK..........KKK.",
+            "..KKK.KK..KK.KKK..",
+            "...KKKKKKKKKKKK...",
+            "...KKKKKKKKKKKK...",
+            "..KKRRRKKKKRRRKK..",
+            "..KKRRRKKKKRRRKK..",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKK.KKKKKKKK.KKKK",
+            "KKK...KKKKKK...KKK",
+            "KK.....KKKK.....KK",
+            "K.......KK.......K"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La petición de la madre",
+          "jefe": "LA AMBICIÓN DE LOS HERMANOS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos hermanos con coronas de papel de pie sobre un banquillo, mirándose con rivalidad.",
+            "mentira": "«Pide los lugares más altos: tú estuviste desde el principio.»",
+            "comoVencerlo": "El puesto en el reino no se da por favoritismo; es el resultado del carácter (cap. 60)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidieron Santiago y Juan junto con su madre?",
+              "respuestaCorrecta": "Sentarse junto a Jesús en su reino",
+              "distractores": [
+                "Más tiempo con Jesús",
+                "Un viaje a Roma",
+                "Ser librados de la cruz según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "El amor de ellos era sincero, pero estaba mezclado de ambición.",
+              "pergamino": "Paráfrasis del capítulo 60: Habían dejado todo por servirle y anhelaban estar más cerca que nadie. La madre, discípula generosa, codiciaba para ellos el lugar más honrado. Jesús los trató con ternura y no censuró su egoísmo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 20:22):\n«¿Podéis beber el vaso que yo he de ____?»",
+              "respuestaCorrecta": "beber",
+              "distractores": [
+                "llenar",
+                "buscar",
+                "dar"
+              ],
+              "referencia": "Mateo 20:22",
+              "explicacion": "Ellos respondieron: Podemos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué les dijo Jesús sobre los lugares de honor?",
+              "respuestaCorrecta": "Se alcanzan por carácter, no por favor",
+              "distractores": [
+                "Que ya estaban reservados para ellos ya",
+                "Que no existían",
+                "Que los decidiría Pedro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Son el resultado del carácter.",
+              "pergamino": "Paráfrasis del capítulo 60: La corona y el trono son las prendas de una condición alcanzada: las arras de la victoria sobre sí mismo por medio de Cristo. En el reino de los cielos no se gana la posición como un regalo arbitrario."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Apocalipsis 3:21, ¿qué promete Jesús al que venciere?",
+              "respuestaCorrecta": "Que se siente con él en su trono",
+              "distractores": [
+                "Que reine solo",
+                "Que no tenga pruebas",
+                "Que sea sumo sacerdote según los escribas"
+              ],
+              "referencia": "Apocalipsis 3:21",
+              "explicacion": "Así como él venció y se sentó con su Padre."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "La madre pide los mejores lugares para sus hijos",
+                "Jesús pregunta si pueden beber su copa",
+                "Los hermanos responden que sí",
+                "Jesús anuncia que beberán su copa, pero no reparte tronos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Uno murió a espada; el otro soportó una larga vida de persecución.",
+              "pergamino": "Paráfrasis del capítulo 60: Delante de Jesús había una cruz en lugar de trono y, a ambos lados, dos malhechores. Juan y Santiago participaron de sus sufrimientos: uno fue el primer apóstol martirizado, el otro soportó trabajos y vituperio por más tiempo."
+            }
+          ],
+          "dibujo": [
+            "Y.Y............Y.Y",
+            "YYY...Y.YY.Y...YYY",
+            ".Y.Y..YYYYYY..Y.Y.",
+            "..S.S..S..S..S.S..",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SKSSSKSSSSKSSSKS.",
+            ".SSSSSSSSSSSSSSSS.",
+            ".OOOOOOOOOOOOOOOO.",
+            "OOOOOOOOOOOOOOOOOO",
+            "OOOO.OOOOOOOO.OOOO",
+            "OOOO.OOOOOOOO.OOOO",
+            ".OOO.OOOOOOOO.OOO.",
+            ".OOO.OOOOOOOO.OOO.",
+            "OOOO.OOOOOOOO.OOOO"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La indignación de los diez",
+          "jefe": "EL ORGULLO DE LOS DIEZ",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Diez siluetas enojadas con los puños cerrados, cada una intentando ser más alta que las demás.",
+            "mentira": "«Ellos nos ganaron el lugar: ahora yo debo ser el mayor.»",
+            "comoVencerlo": "Todos buscaban el primer lugar; Jesús les enseñó que el mayor es el que sirve (cap. 60)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se enojaron los diez discípulos?",
+              "respuestaCorrecta": "Cada uno quería el puesto más alto",
+              "distractores": [
+                "Porque querían ir a Roma",
+                "Porque Jesús los reprendió según los escribas",
+                "Porque faltaba dinero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Pareció renovarse la contienda sobre quién sería el mayor.",
+              "pergamino": "Paráfrasis del capítulo 60: El puesto más alto era precisamente lo que cada uno buscaba y se enojaron porque los dos hermanos parecían haber obtenido ventaja. Jesús los llamó a sí con paciencia para enseñarles una nueva ley."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 10:43):\n«Cualquiera que quisiere hacerse grande entre vosotros, será vuestro ____.»",
+              "respuestaCorrecta": "servidor",
+              "distractores": [
+                "juez así",
+                "jefe",
+                "guía"
+              ],
+              "referencia": "Marcos 10:43",
+              "explicacion": "El que quiera ser el primero será siervo de todos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo funcionaban los reinos del mundo, según el capítulo?",
+              "respuestaCorrecta": "Los de arriba mandaban y los otros servían",
+              "distractores": [
+                "Todos decidían por igual según los escribas",
+                "Los pobres mandaban",
+                "No había autoridades"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "El pueblo existía para beneficio de los gobernantes.",
+              "pergamino": "Paráfrasis del capítulo 60: La influencia, la riqueza y la educación eran medios de dominar al vulgo para que sirviera a los dirigentes. La religión misma era asunto de autoridad y se desconocía el derecho del hombre de pensar y obrar por sí mismo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 10:44, ¿qué debe ser el que quiera ser el primero?",
+              "respuestaCorrecta": "Siervo de todos",
+              "distractores": [
+                "Juez de todos",
+                "Maestro de todos",
+                "Señor de todos"
+              ],
+              "referencia": "Marcos 10:44",
+              "explicacion": "Así lo enseñó Jesús a los doce."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección:",
+              "secuenciaCorrecta": [
+                "Los diez se indignan contra los hermanos",
+                "Jesús los llama a sí",
+                "Les explica cómo gobiernan los poderosos del mundo",
+                "Declara: «Mas no será así entre vosotros»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "El poder y el talento obligan a servir más.",
+              "pergamino": "Paráfrasis del capítulo 60: El poder, la posición, el talento y la educación colocan a su poseedor bajo una obligación mayor de servir a sus semejantes. En el reino de Cristo los mayores son los que siguen su ejemplo y actúan como pastores."
+            }
+          ],
+          "dibujo": [
+            "...A..........A...",
+            "..AAA..A..A..AAA..",
+            ".AAAAAAAAAAAAAAAA.",
+            "AAAaAAAaAAaAAAaAAA",
+            "AAAAAAAAAAAAAAAAAA",
+            "AAaAAAaAAAAaAAAaAA",
+            "AAAAAAAAAAAAAAAAAA",
+            "AAAAAAAAAAAAAAAAAA",
+            ".AAAaAAAAAAAAaAAA.",
+            ".AAAAAAAAAAAAAAAA.",
+            ".AAA.AAAAAAAA.AAA.",
+            ".AAA..AAAAAA..AAA.",
+            ".AAA..AAAAAA..AAA.",
+            "AAAA..AAAAAA..AAAA"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "El amor que sirve",
+          "jefe": "EL SEÑORÍO TIRÁNICO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de capa larga con un cetro que domina a figuras diminutas postradas.",
+            "mentira": "«Gobierna las conciencias: decide por los demás qué deben creer.»",
+            "comoVencerlo": "En el reino de Cristo no hay opresión señorial; el alma queda libre y el amor es la ley (cap. 60)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Para qué vino el Hijo del hombre?",
+              "respuestaCorrecta": "Para servir y dar su vida en rescate por muchos",
+              "distractores": [
+                "Para ser servido y honrado",
+                "Para ser rey terrenal",
+                "Para juzgar a los pecadores como pensaban muchos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Cristo fue guardián y portador de cargas de sus discípulos.",
+              "pergamino": "Paráfrasis del capítulo 60: Compartía su pobreza, practicaba la abnegación por ellos, iba delante allanando los lugares difíciles y pronto consumaría su obra entregando su vida. El principio de su vida debe regir a la iglesia, su cuerpo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (1 Juan 3:16):\n«En esto hemos conocido el amor, porque él puso su ____ por nosotros.»",
+              "respuestaCorrecta": "vida",
+              "distractores": [
+                "nombre",
+                "tiempo",
+                "fuerza"
+              ],
+              "referencia": "1 Juan 3:16",
+              "explicacion": "También debemos poner nuestras vidas por los hermanos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se dice de la libertad de conciencia en el reino de Cristo?",
+              "respuestaCorrecta": "Que cada uno quede libre de conciencia",
+              "distractores": [
+                "Que el líder decide por todos",
+                "Que se impone una sola costumbre según los escribas",
+                "Que nadie debe pensar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Ninguno debe dominar otra mente ni prescribirle su deber.",
+              "pergamino": "Paráfrasis del capítulo 60: Dios da a cada alma libertad para pensar y seguir sus convicciones. Ninguno tiene derecho de fundir su individualidad en la de otro, y en los asuntos de principio cada uno esté plenamente convencido en su propia mente."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Corintios 9:19, ¿qué se hizo Pablo siendo libre para con todos?",
+              "respuestaCorrecta": "Siervo de todos",
+              "distractores": [
+                "Señor de todos ya",
+                "Juez de todos",
+                "Rey de todos"
+              ],
+              "referencia": "1 Corintios 9:19",
+              "explicacion": "Para ganar a los más posibles."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la ley del reino:",
+              "secuenciaCorrecta": [
+                "El amor es el plan y fundamento de la salvación",
+                "Los mayores actúan como pastores del rebaño",
+                "Se respeta la libertad de conciencia",
+                "La iglesia vive en un solo corazón y un alma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 60",
+              "explicacion": "Tal era el espíritu de la iglesia primitiva.",
+              "pergamino": "Paráfrasis del capítulo 60: Después del derramamiento del Espíritu, los creyentes tenían un corazón y un alma, y ningún necesitado había entre ellos. Juan, en su vejez, repetía como centro de su mensaje: que nos amemos unos a otros."
+            }
+          ],
+          "dibujo": [
+            "YYY...YYYYYY...YYY",
+            "YYYY.YYYYYYYY.YYYY",
+            ".YYYYYYY..YYYYYYY.",
+            "..SSSSSSSSSSSSSS..",
+            "..SKSSSKSSKSSSKS..",
+            "..SSSSSSSSSSSSSS..",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRrRRRrRRRRrRRRrRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

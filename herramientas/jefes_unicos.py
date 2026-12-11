@@ -12,6 +12,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from siluetas import SIL, CLAVES
 import monstruos as M
+import dibujos_jefes as DJ
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'contenido', 'libros')
 JUEGO = os.path.join(RAIZ, '..', '..', 'juego', 'game', 'arte_jefes.js')
@@ -39,18 +40,27 @@ def main():
     libros = sys.argv[1:] or ORDEN
     libros = [l for l in ORDEN if l in libros] + [l for l in libros if l not in ORDEN]
     pers = personas()
-    usados, sils = [], set()
+    manos = DJ.cargar()
+    usados, sils = [M.mascara(f) for f in manos.values()], set()  # los dibujos a mano reservan su silueta
+    mano_usados, sin_mano = set(), []
     total = {}
     for L in libros:
         ruta = f'{RAIZ}/{L}/unidades.json'
         texto = open(ruta, encoding='utf-8').read()
         d = json.loads(texto); us = d['unidades'] if isinstance(d, dict) else d
-        nuevos, cambios = [], 0
+        nuevos, cambios, veces = [], 0, {}
         for u in us:
             for n in u['niveles']:
                 f = n['dibujo']
                 if n['jefe'] in pers:
                     nuevos.append(f); continue
+                k = veces.get(n['jefe'], 0); veces[n['jefe']] = k + 1
+                h = DJ.buscar(manos, L, n['jefe'], k)
+                if h:  # dibujo hecho a mano para este jefe (herramientas/dibujos/)
+                    if n['dibujo'] != h: cambios += 1
+                    n['dibujo'] = list(h); n['_gen'] = True; mano_usados.add((L, n['jefe'], k))
+                    for kk in ('_orig', '_variado', '_silueta'): n.pop(kk, None)
+                    nuevos.append(n['dibujo']); continue
                 m = M.mascara(f)
                 conservar = (L not in FORZAR or n.get('_gen')) and min((M.distancia(m, x) for x in usados), default=999) >= MIN_KEEP
                 if not conservar:
@@ -60,7 +70,7 @@ def main():
                         if min((M.distancia(M.mascara(g), x) for x in usados), default=999) < MIN_NUEVO: sil = None
                     if sil: sils.add(sil); f = list(SIL[sil])
                     else: f, _ = M.crear(n['jefe'], '%s%s' % (L, u['numero']), usados, MIN_NUEVO)
-                    n['dibujo'] = f; n['_gen'] = True; cambios += 1
+                    n['dibujo'] = f; n['_gen'] = True; cambios += 1; sin_mano.append((L, n['jefe']))
                     m = M.mascara(f)
                 for k in ('_orig', '_variado', '_silueta'): n.pop(k, None)
                 usados.append(m); nuevos.append(n['dibujo'])
@@ -81,6 +91,9 @@ def main():
                 open(ruta, 'w', encoding='utf-8').write(nt)
         total[L] = cambios
     print('jefes con diseño nuevo:', total)
+    sobran = [k for k in manos if (k.split('/')[0] in libros) and not any(k == f'{l}/{j}' + (f' #{v + 1}' if v else '') for l, j, v in mano_usados)]
+    if sobran: print('dibujos a mano sin jefe que los use:', sobran)
+    if sin_mano: print('jefes aún sin dibujo a mano (%d):' % len(sin_mano), '; '.join(f'{l}:{j}' for l, j in sin_mano))
 
 
 if __name__ == '__main__':

@@ -17504,6 +17504,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 46,
+      "nombre": "La transfiguración",
+      "nombreCorto": "LA TRANSFIGURACIÓN",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Luz del Monte",
+      "fuente": "Capítulo 46 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "candelabro",
+      "piezaTexto": "Estaba aún hablando, he aquí una nube de luz que los cubrió; y he aquí una voz de la nube, que decía: Este es mi Hijo amado, en el cual tomo contentamiento: á él oid.",
+      "piezaReferencia": "Mateo 17:5",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La noche de oración",
+          "jefe": "EL CANSANCIO DEL CAMINO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una senda pedregosa al anochecer, con tres viajeros que se doblan bajo el peso del sueño.",
+            "mentira": "«Estás agotado: descansa ahora y ora otro día.»",
+            "comoVencerlo": "Jesús oró toda la noche por sus discípulos; velar con él trae la bendición que el sueño pierde (cap. 46)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quiénes llevó Jesús a la montaña solitaria?",
+              "respuestaCorrecta": "A Pedro, Santiago y Juan",
+              "distractores": [
+                "A Pedro, Andrés y Felipe",
+                "A los doce discípulos",
+                "A Juan, Mateo y Tomás"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Eran los mismos que presenciarían su angustia en Getsemaní.",
+              "pergamino": "Paráfrasis del capítulo 46: Al caer la noche llamó a tres discípulos y los condujo por campos y una senda escarpada hasta una montaña solitaria. Habían pasado el día viajando y enseñando, y la subida aumentó su cansancio; el sol se hundió y quedaron envueltos en la oscuridad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 9:29):\n«Y entre tanto que oraba, la apariencia de su rostro se hizo otra, y su vestido ____ y resplandeciente.»",
+              "respuestaCorrecta": "blanco",
+              "distractores": [
+                "rojo",
+                "azul",
+                "dorado"
+              ],
+              "referencia": "Lucas 9:29",
+              "explicacion": "La oración precedió a la gloria."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió Jesús ante todo en su oración de esa noche?",
+              "respuestaCorrecta": "Que su gloria se mostrara para fortalecerlos",
+              "distractores": [
+                "Un reino terrenal para Israel",
+                "La destrucción de los escribas",
+                "Que cesara el cansancio del viaje según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Quería que su fe resistiera la hora de las tinieblas.",
+              "pergamino": "Paráfrasis del capítulo 46: Derramó sus súplicas con fuerte clamor y lágrimas, buscando fuerzas para la prueba que tomaría en favor de la humanidad. Pidió que se le diera la gloria que tuvo con el Padre, para que los discípulos supieran que su muerte ignominiosa era parte del plan de redención."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 9:32, ¿cómo estaban Pedro y sus compañeros?",
+              "respuestaCorrecta": "Cargados de sueño",
+              "distractores": [
+                "Absortos en oración",
+                "Muertos de miedo",
+                "Discutiendo en voz alta"
+              ],
+              "referencia": "Lucas 9:32",
+              "explicacion": "Se durmieron mientras Jesús oraba."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el comienzo de la noche:",
+              "secuenciaCorrecta": [
+                "Jesús llama a Pedro, Santiago y Juan",
+                "Suben por un sendero escarpado al caer la tarde",
+                "Jesús se aparta a orar con lágrimas",
+                "Los discípulos vencidos por el cansancio se duermen"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Perdieron parte de lo que el cielo quería darles.",
+              "pergamino": "Paráfrasis del capítulo 46: Al principio los discípulos unieron sus oraciones a las de Jesús con sincera devoción, pero después los venció el sueño. Por haber dejado de velar y orar, no recibieron todo lo que Dios quería darles: el conocimiento de los sufrimientos de Cristo y de la gloria que les seguiría."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            ".....LL....LL.....",
+            "....LLLL..LLLL....",
+            "...LLLLLLLLLLLL...",
+            "...LLLLLLLLLLLL...",
+            "..LLLLLLLLLLLLLL..",
+            "..LLbLLLLLLLLbLL..",
+            ".LLbbLLLLLLLLbbLL.",
+            ".LbbbbLLLLLLbbbbL.",
+            "LLbbbbbLLLLbbbbbLL",
+            "LbbbbbbbLLbbbbbbbL",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbbbbbbbbbbbbbbbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Moisés y Elías",
+          "jefe": "EL PODER DE LA MUERTE",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra con guadaña junto a una tumba abierta en el desierto, vacía.",
+            "mentira": "«Lo que cayó en la tumba ya no vuelve: la muerte siempre gana.»",
+            "comoVencerlo": "Moisés y Elías aparecieron como pruebas de que Cristo vence la muerte (cap. 46)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes aparecieron junto a Jesús en el monte?",
+              "respuestaCorrecta": "Moisés y Elías",
+              "distractores": [
+                "Abraham y David",
+                "Isaías y Jeremías",
+                "Josué y Samuel"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Uno murió y fue resucitado; el otro fue llevado sin ver la muerte.",
+              "pergamino": "Paráfrasis del capítulo 46: Al ser habilitados para soportar la luz, los discípulos vieron a Jesús conversando con dos seres celestiales. Moisés había hablado con Dios en el Sinaí; a Elías se le concedió el privilegio, dado a muy pocos, de no pasar bajo el poder de la muerte."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 17:3):\n«Y he aquí les aparecieron Moisés y ____, hablando con él.»",
+              "respuestaCorrecta": "Elías",
+              "distractores": [
+                "Eliseo",
+                "Isaías",
+                "Samuel"
+              ],
+              "referencia": "Mateo 17:3",
+              "explicacion": "Dos testigos del cielo acompañaban al Salvador."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quiénes representaban Moisés y Elías en la escena?",
+              "respuestaCorrecta": "A los resucitados y a los trasladados vivos",
+              "distractores": [
+                "A la ley y a los profetas nada más según los escribas",
+                "A los reyes y sacerdotes de Israel",
+                "A los ángeles caídos y los fieles"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "El monte mostraba el reino de gloria en miniatura.",
+              "pergamino": "Paráfrasis del capítulo 46: Moisés fue sacado del sepulcro por Cristo, y su presencia atestiguaba la victoria sobre el pecado y la muerte: representaba a quienes saldrán en la resurrección de los justos. Elías, llevado al cielo, representaba a los que vivirán cuando Cristo venga y serán transformados en un abrir de ojo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Judas 9, ¿quién disputó con el arcángel Miguel sobre el cuerpo de Moisés?",
+              "respuestaCorrecta": "El diablo",
+              "distractores": [
+                "Los sacerdotes de Egipto",
+                "El rey de Moab",
+                "Un ángel enviado por Dios"
+              ],
+              "referencia": "Judas 9",
+              "explicacion": "Satanás pretendía el cuerpo por causa del pecado de Moisés."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el destino de Moisés:",
+              "secuenciaCorrecta": [
+                "Moisés no puede entrar en la tierra prometida",
+                "Muere en el desierto y es sepultado",
+                "Satanás pretende su cuerpo",
+                "Cristo lo resucita y aparece con él en el monte"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Dios respondió su oración de una manera mayor.",
+              "pergamino": "Paráfrasis del capítulo 46: Quince siglos antes, Moisés vio desde el Pisga la tierra que no pudo pisar. Pero Dios, poderoso para hacer más abundantemente de lo que pedimos, contestó a su siervo de otro modo: lo sacó de la tumba y lo llevó ante Cristo en la gloria."
+            }
+          ],
+          "dibujo": [
+            "..N.....NN.....N..",
+            ".NNN...NNNN...NNN.",
+            ".NNNN.NNNNNN.NNNN.",
+            ".NNKKNKKNNKKNKKNN.",
+            ".NNKKNKKNNKKNKKNN.",
+            ".NNNNNNNNNNNNNNNN.",
+            "..NNWWWW..WWWWNN..",
+            "..NNWKKW..WKKWNN..",
+            "...NWWWW..WWWWN...",
+            "..NNNNNN..NNNNNN..",
+            ".NNN.NNN..NNN.NNN.",
+            "NNN...NNNNNN...NNN",
+            "NN.....NNNN.....NN",
+            "N.......NN.......N"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Lo que dijeron en el monte",
+          "jefe": "EL REINO SIN CRUZ",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un trono dorado al borde de un monte, con la cruz oculta detrás de una nube.",
+            "mentira": "«Quédate en la gloria: esta cumbre es tu reino.»",
+            "comoVencerlo": "Antes de la corona venía la cruz: el tema de aquella conversación era su muerte en Jerusalén (cap. 46)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué hablaban Moisés y Elías con Jesús?",
+              "respuestaCorrecta": "De su muerte, que iba a cumplirse en Jerusalén",
+              "distractores": [
+                "De la coronación de Jesús como rey según los escribas",
+                "De la ruina de los romanos",
+                "De las ciudades de refugio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "El tema era su fallecimiento, no su inauguración como rey.",
+              "pergamino": "Paráfrasis del capítulo 46: Los discípulos pensaron que los visitantes venían para proteger a Jesús y establecer su autoridad real. Pero antes de la corona debía venir la cruz, y la conversación giraba en torno a la salvación de todos los seres humanos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 9:33):\n«Maestro, bien será que nos quedemos aquí; y hagamos tres ____: una para ti, y una para Moisés, y una para Elías.»",
+              "respuestaCorrecta": "pabellones",
+              "distractores": [
+                "altares ya",
+                "muros",
+                "trofeos"
+              ],
+              "referencia": "Lucas 9:33",
+              "explicacion": "Pedro quería prolongar la gloria sin pasar por la cruz."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué envió el cielo a hombres y no a ángeles para consolar a Jesús?",
+              "respuestaCorrecta": "Habían sufrido y podían simpatizar con su prueba",
+              "distractores": [
+                "Porque los ángeles no podían subir al monte allí",
+                "Porque Moisés y Elías eran sus familiares",
+                "Porque los ángeles estaban ocupados"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Fueron colaboradores suyos en el anhelo de salvar.",
+              "pergamino": "Paráfrasis del capítulo 46: Jesús caminó solo entre los hombres, incomprendido aun por sus amados discípulos. Ahora el cielo enviaba a quienes habían soportado tristezas: Moisés, que rogó por Israel, y Elías, que conoció la soledad del Carmelo y del desierto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Éxodo 32:32, ¿qué rogó Moisés por Israel?",
+              "respuestaCorrecta": "Que Dios perdonara su pecado o lo borrara de su libro",
+              "distractores": [
+                "Que Dios destruyera a los idólatras según los escribas",
+                "Que Israel volviera a Egipto",
+                "Que Dios le diera a él el mando"
+              ],
+              "referencia": "Éxodo 32:32",
+              "explicacion": "Compartía el anhelo de salvar a los hombres."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena lo ocurrido en la cumbre:",
+              "secuenciaCorrecta": [
+                "Cristo se levanta y su rostro brilla como el sol",
+                "Aparecen Moisés y Elías conversando con él",
+                "Pedro propone levantar tres pabellones",
+                "Los visitantes hablan de la muerte que Jesús sufrirá"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Los discípulos, vencidos por el sueño, oyeron poco.",
+              "pergamino": "Paráfrasis del capítulo 46: Los discípulos perdieron gran parte de la conversación por no haber velado, pero recibieron luz suficiente: se les aseguró que todo el cielo conocía el pecado de la nación al rechazar a Cristo, y comprendieron más claramente la obra del Redentor."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            "....GYYYGGYYYG....",
+            "....GGGGGGGGGG....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            "..................",
+            ".WWWWWWWWWWWWWWWW.",
+            "..................",
+            "...BBBBBBBBBBBB...",
+            "..BBBBBBBBBBBBBB.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "«A él oíd»",
+          "jefe": "EL RETIRO SIN SERVICIO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una cabaña cerrada en la cumbre de un monte, lejos de la llanura donde alguien sufre.",
+            "mentira": "«Quédate aquí con la luz: la gente de abajo puede esperar.»",
+            "comoVencerlo": "La gloria del monte prepara para el trabajo de la llanura; la voz del Padre dice: «A él oíd» (cap. 46)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo la voz que salió de la nube de luz?",
+              "respuestaCorrecta": "Que Jesús es su Hijo amado y que lo oigan",
+              "distractores": [
+                "Que debían construir un templo allí según los escribas",
+                "Que bajaran de inmediato al valle",
+                "Que Elías sería el nuevo rey"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "La nube era más resplandeciente que la del desierto.",
+              "pergamino": "Paráfrasis del capítulo 46: Mientras contemplaban la escena, una nube de luz los cubrió y la voz de Dios, con una majestad que hizo temblar la montaña, proclamó a Jesús como su Hijo. Los discípulos cayeron abrumados al suelo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 17:5):\n«...Este es mi Hijo amado, en el cual tomo contentamiento: á él ____.»",
+              "respuestaCorrecta": "oíd",
+              "distractores": [
+                "seguid",
+                "honrad",
+                "temed"
+              ],
+              "referencia": "Mateo 17:5",
+              "explicacion": "El Padre mismo confirmó su misión."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo disipó Jesús el temor de los discípulos?",
+              "respuestaCorrecta": "Tocándolos y diciendo: «Levantaos, y no temáis»",
+              "distractores": [
+                "Con un nuevo milagro de luz",
+                "Haciéndolos descender corriendo",
+                "Llamando a Moisés y Elías de vuelta según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Su voz bien conocida los calmó.",
+              "pergamino": "Paráfrasis del capítulo 46: Permanecieron postrados con el rostro oculto hasta que Jesús se acercó, los tocó y habló con su voz de siempre. Cuando se atrevieron a alzar los ojos, la gloria se había desvanecido y estaban solos con él."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 2 Pedro 1:16 (VM), ¿qué fueron los discípulos de su majestad?",
+              "respuestaCorrecta": "Testigos oculares",
+              "distractores": [
+                "Heraldos por encargo",
+                "Oyentes de oídas",
+                "Guardianes del monte"
+              ],
+              "referencia": "2 Pedro 1:16",
+              "explicacion": "Vieron con sus ojos lo que superaba la comprensión humana."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el final de la escena:",
+              "secuenciaCorrecta": [
+                "Una nube de luz cubre a los presentes",
+                "Una voz proclama: «Este es mi Hijo amado»",
+                "Los discípulos caen abrumados con el rostro en tierra",
+                "Jesús los toca y dice: «No temáis»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 46",
+              "explicacion": "Moisés y Elías habían desaparecido: quedó Jesús solo.",
+              "pergamino": "Paráfrasis del capítulo 46: El monte fue un descanso breve; la gloria preparó a los discípulos para la agonía futura, y la voz del Padre les dejó una orden: escuchar a su Hijo. Después de la luz había trabajo esperando en la llanura."
+            }
+          ],
+          "dibujo": [
+            ".......L..L.......",
+            "......LLLLLL......",
+            ".....LLLLLLLL.....",
+            "....LLLLLLLLLL....",
+            "...LLLLLLLLLLLL...",
+            "..LLLLLLLLLLLLLL..",
+            ".LLBBBBBBBBBBBBLL.",
+            ".LLBBBBBBBBBBBBLL.",
+            ".LLBBKKKKKKKKBBLL.",
+            ".LLBBKKKKKKKKBBLL.",
+            ".LLBBBBBBBBBBBBLL.",
+            ".llllllllllllllll.",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 47,
+      "nombre": "«Nada os será imposible»",
+      "nombreCorto": "NADA OS SERÁ IMPOSIBLE",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Grano de Mostaza",
+      "fuente": "Capítulo 47 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol",
+      "piezaTexto": "Si tuviereis fe como un grano de mostaza, diréis á este monte: Pásate de aquí allá, y se pasará; y nada os será imposible.",
+      "piezaReferencia": "Mateo 17:20",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "De la cumbre a la llanura",
+          "jefe": "LA ADMIRACIÓN OCIOSA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una muchedumbre con la boca abierta ante una luz lejana, sin mover un dedo.",
+            "mentira": "«Cuéntalo a todos: que la gente se asombre y te aplauda.»",
+            "comoVencerlo": "La visión era para guardarse y meditarse; la fe se prueba en el trabajo de la llanura (cap. 47)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué encargó Jesús a los tres al bajar del monte?",
+              "respuestaCorrecta": "Que no contaran la visión hasta su resurrección",
+              "distractores": [
+                "Que la anunciaran en toda Galilea",
+                "Que escribieran lo visto en un rollo según los escribas",
+                "Que la contaran solo a los nueve"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Contarla habría provocado burla o admiración ociosa.",
+              "pergamino": "Paráfrasis del capítulo 47: La revelación debía ser meditada en el corazón y no divulgada. Relatarla a las multitudes no habría hecho sino excitar el ridículo o la ociosa admiración. Ni siquiera los nueve apóstoles iban a comprender la escena hasta después de la resurrección."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 17:9):\n«No digáis á nadie la visión, hasta que el Hijo del hombre resucite de los ____.»",
+              "respuestaCorrecta": "muertos",
+              "distractores": [
+                "sueños ya",
+                "montes",
+                "justos"
+              ],
+              "referencia": "Mateo 17:9",
+              "explicacion": "La visión cobraría sentido tras la cruz."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué debían los discípulos bajar al valle en vez de quedarse allá?",
+              "respuestaCorrecta": "Había trabajo que hacer para el pueblo",
+              "distractores": [
+                "Porque se acababa el agua",
+                "Porque la nube volvería",
+                "Porque Jesús temía a Elías según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "La vida del siervo no se pasa solo en la cumbre.",
+              "pergamino": "Paráfrasis del capítulo 47: Gustosamente se habrían quedado en aquel santo lugar tocado por la luz del cielo, pero el pueblo ya buscaba a Jesús de lejos y de cerca. Las almas esclavizadas por Satanás esperaban la palabra de fe y oración que las liberara."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 9:10, ¿qué se preguntaban entre sí los tres?",
+              "respuestaCorrecta": "Qué sería aquello de resucitar de entre los muertos",
+              "distractores": [
+                "Quién sería el mayor del reino como pensaban muchos",
+                "Cuándo caería Jerusalén",
+                "Dónde estaban Moisés y Elías"
+              ],
+              "referencia": "Marcos 9:10",
+              "explicacion": "Aún no entendían sus palabras sobre la muerte."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el descenso:",
+              "secuenciaCorrecta": [
+                "Pasan toda la noche en el monte",
+                "Al salir el sol descienden a la llanura",
+                "Jesús ordena callar lo que vieron",
+                "Ven al pie del monte una gran multitud agitada"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Caminaban asombrados y en silencio.",
+              "pergamino": "Paráfrasis del capítulo 47: Absortos en sus pensamientos, los discípulos bajaban en silencio; Pedro mismo no tenía palabra que decir. Al pie del monte los esperaba una gran compañía reunida por los discípulos que habían quedado atrás."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".Y..............Y.",
+            ".YY..Y......Y..YY.",
+            "..Y.YYY....YYY.Y..",
+            "....YYY....YYY....",
+            ".F..FFF....FFF..F.",
+            "FFF.FFFFFFFFFF.FFF",
+            "FKF.FKFKFFKFKF.FKF",
+            "FFF.FFFFFFFFFF.FFF",
+            ".F..FFFFFFFFFF..F.",
+            "FFF.FFFFFFFFFF.FFF",
+            "FFF.FFFFFFFFFF.FFF",
+            "bbb.bbbbbbbbbb.bbb",
+            "bbb.bbbbbbbbbb.bbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La derrota de los nueve",
+          "jefe": "LA BURLA DE LOS ESCRIBAS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un grupo de escribas con rollos que señalan con dedos acusadores a discípulos con la cabeza baja.",
+            "mentira": "«Ni ellos ni su Maestro pueden contra este espíritu: son impostores.»",
+            "comoVencerlo": "Cuando llegó Jesús con la luz del monte en el rostro, los escribas callaron y se retiraron (cap. 47)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué había pasado mientras Jesús estaba en el monte?",
+              "respuestaCorrecta": "Los nueve no lograron expulsar un espíritu mudo de un muchacho",
+              "distractores": [
+                "Los fariseos habían apresado a un discípulo según los escribas",
+                "La multitud se había dispersado",
+                "Un discípulo había negado a Jesús"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Habían perdido la fe que antes los hacía vencer.",
+              "pergamino": "Paráfrasis del capítulo 47: Un padre había traído a su hijo, atormentado por un espíritu mudo. Los nueve ordenaron en nombre de Cristo que saliera, pero el demonio solo se burló con nuevas demostraciones de su poder, y los discípulos quedaron humillados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 9:17):\n«Maestro, traje á ti mi hijo, que tiene un espíritu ____.»",
+              "respuestaCorrecta": "mudo",
+              "distractores": [
+                "inmundo",
+                "terco",
+                "rebelde"
+              ],
+              "referencia": "Marcos 9:17",
+              "explicacion": "El padre contó su angustia al Maestro."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué aprovecharon los escribas de la derrota?",
+              "respuestaCorrecta": "Acosar a los discípulos para mostrar que eran impostores",
+              "distractores": [
+                "Pedir ayuda a los romanos",
+                "Ofrecer sacrificios por el joven",
+                "Llevar al muchacho al sumo sacerdote como pensaban muchos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Declararon con triunfo que ese espíritu no se podía vencer.",
+              "pergamino": "Paráfrasis del capítulo 47: Se agolparon en derredor de los discípulos, los acosaban con preguntas tratando de demostrar que ellos y su Maestro eran impostores. La gente se inclinaba a darles la razón y dominaba un sentimiento de desprecio y burla, hasta que apareció Jesús."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 9:16, ¿qué preguntó Jesús al llegar?",
+              "respuestaCorrecta": "«¿Qué disputáis con ellos?»",
+              "distractores": [
+                "«¿Dónde está mi Padre?»",
+                "«¿Quién me ha tocado?»",
+                "«¿Quién es el mayor aquí?» ya"
+              ],
+              "referencia": "Marcos 9:16",
+              "explicacion": "Las voces antes atrevidas callaron."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el conflicto en la llanura:",
+              "secuenciaCorrecta": [
+                "Un padre trae a su hijo a los discípulos",
+                "Ellos ordenan al espíritu salir y fracasan",
+                "Los escribas los acosan con preguntas",
+                "Jesús llega y pregunta qué disputan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Los escribas se retiraron temerosos ante la luz de sus rostros.",
+              "pergamino": "Paráfrasis del capítulo 47: La noche de comunión con la gloria celestial había dejado su rastro en el Salvador y sus compañeros: en sus rostros había una luz que infundía reverencia, y las acusaciones cesaron de repente."
+            }
+          ],
+          "dibujo": [
+            "...WWWWWWWWWWWW...",
+            "..WKKKKKKKKKKKKW..",
+            "..WKWWWWWWWWWWKW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "FFFFFFFFFFFFFFFFFF",
+            "FKFFFKFFFFFFKFFFKF",
+            "FFFFFFFFFFFFFFFFFF",
+            ".FFFFFFFFFFFFFFFF.",
+            ".FFFFWWWWWWWWFFFF.",
+            "..FFFWKKKKKKWFFF..",
+            "..bbFWWWWWWWWFbb..",
+            ".bbbbbbbbbbbbbbbb.",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbbbbbbbbbbbbbbbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "«Creo, ayuda mi incredulidad»",
+          "jefe": "EL SI PUEDES",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una puerta entreabierta con una duda escrita en el dintel, y una mano que duda en empujarla.",
+            "mentira": "«Si puedes algo… quizá no puedes: guárdate tu esperanza.»",
+            "comoVencerlo": "La fe de un padre débil que clama por ayuda basta: Cristo responde al corazón que se entrega (cap. 47)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué dependía la curación del muchacho, según Jesús?",
+              "respuestaCorrecta": "De la fe del padre",
+              "distractores": [
+                "De la fuerza de los discípulos",
+                "De la hora del día",
+                "De que la multitud callara"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "No faltaba poder a Cristo.",
+              "pergamino": "Paráfrasis del capítulo 47: El padre había rogado: si puedes algo, ayúdanos. Hasta él dudaba ya del poder de Cristo. Jesús respondió que al que cree todo es posible: no faltaba poder en él, y la curación dependía de la fe del padre."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 9:23):\n«Si puedes creer, al que cree todo es ____.»",
+              "respuestaCorrecta": "posible",
+              "distractores": [
+                "fácil ya",
+                "justo",
+                "dado"
+              ],
+              "referencia": "Marcos 9:23",
+              "explicacion": "La fe nos une con el cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué exclamó el padre, llorando y consciente de su debilidad?",
+              "respuestaCorrecta": "«Creo, ayuda mi incredulidad»",
+              "distractores": [
+                "«Ya no creo en nada, Señor»",
+                "«Sana a mi hijo y lo seguiremos»",
+                "«Llévame en su lugar»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Se confió por completo a la misericordia de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 47: Estallando en lágrimas, entendió su propia flaqueza y se entregó a la misericordia de Cristo. Esa es la oración de todo el que se sabe cargado de pecado: no mirarse a sí mismo, sino al Salvador, el mismo Redentor poderoso de hoy."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 9:25, ¿qué ordenó Jesús al espíritu?",
+              "respuestaCorrecta": "Que saliera del muchacho y no entrara más",
+              "distractores": [
+                "Que se fuera a un lugar desierto según los escribas",
+                "Que se pusiera a sus pies",
+                "Que hablara por el joven"
+              ],
+              "referencia": "Marcos 9:25",
+              "explicacion": "Habló con autoridad al espíritu mudo y sordo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la liberación:",
+              "secuenciaCorrecta": [
+                "Jesús ordena: «Trae tu hijo acá»",
+                "El espíritu lo arroja al suelo en convulsiones",
+                "El padre clama: «Creo, ayuda mi incredulidad»",
+                "Jesús manda salir al espíritu y toma al joven de la mano"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "El joven fue devuelto sano de cuerpo y mente.",
+              "pergamino": "Paráfrasis del capítulo 47: Tras un clamor y una lucha intensa, el muchacho quedó como muerto y la multitud murmuró que había fallecido. Pero Jesús lo tomó de la mano y lo levantó; padre e hijo alabaron a su libertador."
+            }
+          ],
+          "dibujo": [
+            "...rrrrrrrrrrrr...",
+            "..rRRRRRRRRRRRRr..",
+            ".rRRRRRRRRRRRRRRr.",
+            ".rRRKKKKKKKKKKRRr.",
+            ".rRRKRRRRRRRRKRRr.",
+            ".rRRRRRRRRRRRRRRr.",
+            "..rrRRRRRRRRRRrr..",
+            "...rrRRRRRRRRrr...",
+            ".....RRRRRRRR.....",
+            ".....RRRRRRRR.....",
+            ".....RRRRRRRR.....",
+            ".....RRRRRRRR.....",
+            "......RRRRRR......",
+            "...RRRRRRRRRRRR..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Fe como un grano de mostaza",
+          "jefe": "LA INCREDULIDAD DE LOS NUEVE",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Nueve figuras en círculo, de brazos cruzados, con la mirada fija en sus propios agravios.",
+            "mentira": "«Fracasaste porque no te eligieron: rumia tu queja en vez de orar.»",
+            "comoVencerlo": "El poder viene de la oración ferviente y la humillación del corazón, no del yo (cap. 47)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué no pudieron los nueve echar fuera el demonio?",
+              "respuestaCorrecta": "Por su incredulidad y por espaciarse en sus agravios",
+              "distractores": [
+                "Porque Jesús les quitó la autoridad",
+                "Porque el demonio era demasiado fuerte para cualquiera",
+                "Porque el padre no los había llamado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Los celos por los tres elegidos les habían enfriado la fe.",
+              "pergamino": "Paráfrasis del capítulo 47: Las palabras de Jesús sobre su muerte les habían dado tristeza y duda, y la elección de los tres para el monte excitó los celos de los otros nueve. En lugar de fortalecer su fe orando y meditando, se detuvieron en sus desalientos personales."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 17:20):\n«Si tuviereis fe como un grano de ____, diréis á este monte: Pásate de aquí allá.»",
+              "respuestaCorrecta": "mostaza",
+              "distractores": [
+                "trigo",
+                "cebada ya",
+                "sal"
+              ],
+              "referencia": "Mateo 17:20",
+              "explicacion": "Aunque pequeña, la fe tiene vida."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué enseña la semilla de mostaza sobre la fe?",
+              "respuestaCorrecta": "Contiene el principio de vida que produce el árbol más grande",
+              "distractores": [
+                "Que la fe debe ser muy grande desde el inicio según los escribas",
+                "Que la fe crece sola sin la Palabra",
+                "Que basta tener fe una sola vez"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "La fe se apropia de la Palabra y de los medios de Dios.",
+              "pergamino": "Paráfrasis del capítulo 47: El germen diminuto se apropia de cada elemento que Dios ha provisto y crece con ímpetu. Del mismo modo, la fe que toma la Palabra de Dios y sus agentes se fortalece y trae el poder del cielo, y los obstáculos, aunque altos como montañas, ceden al mandato de la fe."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 17:21, ¿cómo sale este género de demonios?",
+              "respuestaCorrecta": "Por oración y ayuno",
+              "distractores": [
+                "Por el nombre de Moisés",
+                "Solo por mano de los doce",
+                "Con el agua del Jordán"
+              ],
+              "referencia": "Mateo 17:21",
+              "explicacion": "Pide fe, humildad y consagración sin reservas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la enseñanza a los nueve:",
+              "secuenciaCorrecta": [
+                "Los nueve preguntan por qué no pudieron",
+                "Jesús responde: «Por vuestra incredulidad»",
+                "Habla de la fe como un grano de mostaza",
+                "Añade que este linaje solo sale por oración y ayuno"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 47",
+              "explicacion": "Nada es imposible para quien confía por completo.",
+              "pergamino": "Paráfrasis del capítulo 47: Jesús les mostró que debían encarar la obra con otro espíritu: despojarse del yo y llenarse del Espíritu de Dios, con súplica ferviente y perseverante y una consagración sin reservas."
+            }
+          ],
+          "dibujo": [
+            "Y.Y.Y.Y.YY.Y.Y.Y.Y",
+            "YYYYYYYYYYYYYYYYYY",
+            ".PPP.PPP..PPP.PPP.",
+            ".PKP.PKP..PKP.PKP.",
+            ".PPP.PPP..PPP.PPP.",
+            "bbbbbbbbbbbbbbbbbb",
+            "bBbBbBbBbbBbBbBbBb",
+            "bBbBbBbBbbBbBbBbBb",
+            "bBbBbBbBbbBbBbBbBb",
+            ".b.b.b.b..b.b.b.b.",
+            ".b.b.b.b..b.b.b.b.",
+            ".b.b.b.b..b.b.b.b.",
+            ".b.b.b.b..b.b.b.b.",
+            ".b.b.b.b..b.b.b.b."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 48,
+      "nombre": "¿Quién es el mayor?",
+      "nombreCorto": "¿QUIÉN ES EL MAYOR?",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Corazón de Niño",
+      "fuente": "Capítulo 48 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "fuente",
+      "piezaTexto": "De cierto os digo, que si no os volviereis, y fuereis como niños, no entraréis en el reino de los cielos.",
+      "piezaReferencia": "Mateo 18:3",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El tributo del templo",
+          "jefe": "LA TRAMPA DEL TRIBUTO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una bolsa de monedas atada a un anzuelo que cuelga sobre una balanza torcida.",
+            "mentira": "«Si no paga, es desleal al templo; si paga, no es profeta.»",
+            "comoVencerlo": "Jesús pagó sin renunciar a su condición de Hijo y evitó disputar con los judíos (cap. 48)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué preguntó el cobrador del impuesto a Pedro?",
+              "respuestaCorrecta": "Si su Maestro no pagaba las dos dracmas",
+              "distractores": [
+                "Si Jesús era de Capernaúm",
+                "Si Pedro era discípulo de Juan",
+                "Si había hecho milagros ese día según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Era una contribución religiosa anual para el templo.",
+              "pergamino": "Paráfrasis del capítulo 48: Era un tributo que cada judío pagaba para el sostén del templo, no un impuesto civil. Negarse se habría visto como deslealtad, un pecado muy grave a ojos de los rabinos, y los enemigos de Jesús buscaban acusarlo de destruir el servicio del templo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 17:27):\n«...echa el anzuelo, y el primer pez que viniere, tómalo, y abierta su boca, hallarás un ____.»",
+              "respuestaCorrecta": "estatero",
+              "distractores": [
+                "denario ya",
+                "talento",
+                "siclo"
+              ],
+              "referencia": "Mateo 17:27",
+              "explicacion": "Jesús proveyó la moneda con un milagro."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué no estaba Jesús obligado a pagar ese tributo?",
+              "respuestaCorrecta": "Era Hijo de Dios y el templo, casa de su Padre",
+              "distractores": [
+                "Porque era un sacerdote levita de Capernaúm",
+                "Porque Roma lo había eximido de todo impuesto",
+                "Porque era demasiado pobre y no tenía con qué pagar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Los hijos del rey son francos del tributo.",
+              "pergamino": "Paráfrasis del capítulo 48: Si los sacerdotes y levitas estaban exentos por su relación con el templo, con más razón Aquel para quien era la casa de su Padre. Aun así pagó, para no ofender, y con el milagro del estatero reveló su gloria divina."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 17:26, ¿qué dijo Jesús de los hijos del rey?",
+              "respuestaCorrecta": "Que los hijos son francos",
+              "distractores": [
+                "Que pagan doble tributo",
+                "Que no tienen herencia",
+                "Que pagan por los extraños"
+              ],
+              "referencia": "Mateo 17:26",
+              "explicacion": "Mostró que él era Hijo y no súbdito."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el episodio del tributo:",
+              "secuenciaCorrecta": [
+                "El cobrador pregunta si el Maestro paga",
+                "Pedro responde apresurado que sí",
+                "Jesús le pregunta de quién cobran los reyes",
+                "Manda pescar un pez que traerá el estatero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Enseñó a evitar antagonismos innecesarios sin ceder la verdad.",
+              "pergamino": "Paráfrasis del capítulo 48: Jesús no entró en controversia con los judíos, que habrían malinterpretado sus palabras. Antes que ofenderlos, hizo algo que no se le podía exigir con justicia, una lección valiosa para sus discípulos ante los cambios que vendrían."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".......B..B.......",
+            "......B....B......",
+            ".....B......B.....",
+            "....B........B....",
+            "...B..........B...",
+            "..B..GGG..GGG..B..",
+            "..B.GYYYGGYYYG.B..",
+            "..B.GYYYGGYYYG.B..",
+            "..B.GGGGGGGGGG.B..",
+            "...BBBBBBBBBBBB...",
+            "....BBBBBBBBBB....",
+            ".....BBBBBBBB.....",
+            ".....B......B....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La disputa por el primer lugar",
+          "jefe": "LA AMBICIÓN DEL PRIMER PUESTO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una escalera de coronas donde cada peldaño pisa la mano de quien está abajo.",
+            "mentira": "«Sube, aunque sea sobre tus hermanos: el reino es de los fuertes.»",
+            "comoVencerlo": "El reino de los cielos se rige por el servicio abnegado, no por la lucha por el puesto (cap. 48)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué disputaban los discípulos en el camino?",
+              "respuestaCorrecta": "Quién sería el mayor en el reino",
+              "distractores": [
+                "Quién pagaría el tributo",
+                "Quién guardaría la bolsa",
+                "Quién había hecho más milagros ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Querían ocultárselo a Jesús, pero él leía sus pensamientos.",
+              "pergamino": "Paráfrasis del capítulo 48: Aunque la sombra de un gran pesar había caído sobre ellos, subsistía la rivalidad. Se rezagaron para que Jesús no los oyera, pero él esperó una hora tranquila para aconsejarlos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 9:35):\n«Si alguno quiere ser el primero, será el postrero de todos, y el ____ de todos.»",
+              "respuestaCorrecta": "servidor",
+              "distractores": [
+                "señor ya",
+                "juez",
+                "dueño"
+              ],
+              "referencia": "Marcos 9:35",
+              "explicacion": "Esa es la grandeza según el cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuál era la raíz del problema, según la lección?",
+              "respuestaCorrecta": "El espíritu que originó la rebelión de Lucifer",
+              "distractores": [
+                "Un malentendido sobre el calendario del templo",
+                "La falta de un jefe elegido entre los doce",
+                "La envidia hacia Juan el Bautista y sus discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Lucifer quiso el poder de Dios, no su carácter.",
+              "pergamino": "Paráfrasis del capítulo 48: Lucifer deseaba el lugar más alto; el espíritu del Altísimo, en cambio, se manifiesta sirviendo abnegadamente. El reino de Satanás es un reino de fuerza donde cada uno mira al otro como un escalón. Cristo, en cambio, se anonadó tomando forma de siervo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Isaías 14:14, ¿qué dijo Lucifer en su corazón?",
+              "respuestaCorrecta": "«Seré semejante al Altísimo»",
+              "distractores": [
+                "«Serviré al Altísimo»",
+                "«Guardaré su trono»",
+                "«Callaré ante el Altísimo» ya"
+              ],
+              "referencia": "Isaías 14:14",
+              "explicacion": "Su deseo de exaltación trajo la lucha a los atrios celestiales."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección:",
+              "secuenciaCorrecta": [
+                "Los discípulos disputan quién sería el mayor",
+                "Jesús los interroga en la casa",
+                "Enseña que el primero será el servidor de todos",
+                "Muestra el contraste entre Lucifer y su propia humildad"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Antes de la honra viene la humildad.",
+              "pergamino": "Paráfrasis del capítulo 48: Explicar la naturaleza del reino no habría llegado a la raíz: aun con más conocimiento, cualquier pregunta de preferencia renovaría la dificultad. Hacía falta un cambio de corazón que los pusiera en armonía con los principios del reino."
+            }
+          ],
+          "dibujo": [
+            ".......GGGG.......",
+            "......GYYYYG......",
+            ".....GGYYYYGG.....",
+            "....GGGGGGGGGG....",
+            "...GYYYYGGYYYYG...",
+            "...GGGGGGGGGGGG...",
+            "..GYYYYYGGYYYYYG..",
+            "..GGGGGGGGGGGGGG..",
+            ".GYYYYYYGGYYYYYYG.",
+            ".GGGGGGGGGGGGGGGG.",
+            "GYYYYYYYGGYYYYYYYG",
+            "GGGGGGGGGGGGGGGGGG",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbbbbbbbbbbbbbbbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Como niños",
+          "jefe": "LA GRANDEZA SIN SERVICIO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una torre de pedestales cada vez más altos con un niño pequeño al pie que la mira sin envidia.",
+            "mentira": "«La grandeza se mide por la posición, el saber y la riqueza.»",
+            "comoVencerlo": "El cielo aprecia sencillez, olvido de sí y amor confiado: así es la verdadera grandeza (cap. 48)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién puso Jesús en medio de los discípulos?",
+              "respuestaCorrecta": "A un niñito",
+              "distractores": [
+                "A un publicano",
+                "A un anciano ciego",
+                "A un siervo del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Lo rodeó tiernamente con sus brazos.",
+              "pergamino": "Paráfrasis del capítulo 48: Jesús llamó a un niñito, lo puso en medio de ellos y lo abrazó. No bastaba instruirlos sobre la naturaleza del reino: necesitaban un cambio de corazón. La sencillez, el olvido de sí y el amor confiado del niño son rasgos de verdadera grandeza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 18:4):\n«Así que, cualquiera que se humillare como este niño, este es el ____ en el reino de los cielos.»",
+              "respuestaCorrecta": "mayor",
+              "distractores": [
+                "menor",
+                "último",
+                "siervo"
+              ],
+              "referencia": "Mateo 18:4",
+              "explicacion": "El humilde es el grande en el reino."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué señal pone Dios sobre las personas, según el capítulo?",
+              "respuestaCorrecta": "Su unión con Cristo, no su rango ni su riqueza",
+              "distractores": [
+                "Su inteligencia y su educación según los escribas",
+                "Su linaje y su cargo",
+                "Su éxito entre las multitudes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "A los pies de Jesús se olvidan las distinciones.",
+              "pergamino": "Paráfrasis del capítulo 48: Allí se ve a ricos y pobres, sabios e ignorantes, sin pensar en casta ni en preeminencia. Todos son almas compradas por la sangre de Jesús y dependen del mismo Redentor. El Señor se agrada de los mansos y humildes de corazón."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 18:5, ¿a quién recibe el que recibe a un niño en nombre de Jesús?",
+              "respuestaCorrecta": "A Jesús mismo",
+              "distractores": [
+                "A un ángel",
+                "Al sumo sacerdote",
+                "A Moisés"
+              ],
+              "referencia": "Mateo 18:5",
+              "explicacion": "Servir al pequeño es servir a Cristo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el gesto de Jesús:",
+              "secuenciaCorrecta": [
+                "Jesús llama a un niñito",
+                "Lo pone en medio de ellos",
+                "Lo rodea con sus brazos",
+                "Declara que sin volverse como niños no entrarán al reino"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Mostró en un niño lo que el cielo estima.",
+              "pergamino": "Paráfrasis del capítulo 48: Mientras Lucifer vio como presa el ser igual a Dios, Cristo se humilló hasta la muerte de cruz. Sus discípulos, llenos del mismo egoísmo que rige el reino de Satanás, aún no podían sentir simpatía por él."
+            }
+          ],
+          "dibujo": [
+            ".......PPPP.......",
+            ".......PPPP.......",
+            "......PPPPPP......",
+            "......PpPPpP......",
+            ".....PPPPPPPP.....",
+            ".....PppPPppP.....",
+            "....PPPPPPPPPP....",
+            "....PpppPPpppP....",
+            "...PPPPPPPPPPPP...",
+            "...PpppPPPPpppP...",
+            "..PPPPPPPPPPPPPP..",
+            "..PppppPPPPppppP..",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Perdón y restauración",
+          "jefe": "LA CRÍTICA AL QUE ERRA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un grupo que murmura en círculo mientras una oveja herida tiembla fuera del redil.",
+            "mentira": "«Cuéntalo a todos: así escarmentará y quedará claro quién tiene razón.»",
+            "comoVencerlo": "Restaurar al hermano con tacto y amor, sin exponerlo ni juzgarlo, es la senda del Maestro (cap. 48)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuál es el primer paso con el hermano que yerra?",
+              "respuestaCorrecta": "Ir a solas y mostrarle su falta con mansedumbre",
+              "distractores": [
+                "Contarlo primero a toda la iglesia reunida",
+                "Comentarlo con los amigos más cercanos del hermano",
+                "Esperar a que él mismo venga a pedir perdón primero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "No se debe avergonzarlo ni hacer público su error.",
+              "pergamino": "Paráfrasis del capítulo 48: Con ternura y sin juzgarlo ni condenarlo, hay que reprenderlo entre ti y él solo, procurando su restauración. No esperemos que él dé el primer paso de reconciliación: tenemos tanta responsabilidad del mal que podríamos haber detenido como si lo hubiéramos hecho nosotros."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 18:15):\n«Si tu hermano pecare contra ti, ve, y redargúyele entre ti y él ____.»",
+              "respuestaCorrecta": "solo",
+              "distractores": [
+                "luego",
+                "primero",
+                "mismo"
+              ],
+              "referencia": "Mateo 18:15",
+              "explicacion": "El trato debe ser privado y amoroso."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hacer si el hermano no escucha a solas?",
+              "respuestaCorrecta": "Llevar a uno o dos más, y solo después a la iglesia",
+              "distractores": [
+                "Excluirlo de inmediato de la comunión de toda la iglesia",
+                "Perdonarlo sin decir nada y esperar un cambio",
+                "Denunciarlo a las autoridades civiles de la ciudad"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Aun el apartado no se debe despreciar: sigue siendo una oveja perdida.",
+              "pergamino": "Paráfrasis del capítulo 48: Si no quiere escuchar a los testigos imparciales, entonces, no antes, se presenta a toda la iglesia, que debe orar y suplicar por su restauración. Aun quien rechaza todos los esfuerzos debe ser tratado con ternura, como una de las ovejas que Cristo procura traer al redil."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 18:20, ¿qué prometió Jesús donde dos o tres se reúnen en su nombre?",
+              "respuestaCorrecta": "Estar en medio de ellos",
+              "distractores": [
+                "Enviar un ángel a presidir",
+                "Responder en una sola noche",
+                "Cambiar sus corazones sin oración"
+              ],
+              "referencia": "Mateo 18:20",
+              "explicacion": "La responsabilidad no se lleva a solas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena los pasos con el que yerra:",
+              "secuenciaCorrecta": [
+                "Ir a solas con él con espíritu manso",
+                "Llevar a uno o dos testigos imparciales",
+                "Presentar el asunto a la iglesia en oración",
+                "Seguir tratándolo con ternura como oveja perdida"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 48",
+              "explicacion": "Lo que ligáis en la tierra tiene peso para la eternidad.",
+              "pergamino": "Paráfrasis del capítulo 48: Somos embajadores del cielo y lo que resulte de nuestro trabajo es para la eternidad, pero no llevamos esa responsabilidad solos: Cristo mora dondequiera que dos o tres se reúnan en su nombre, y todo el poder del cielo se combina con la capacidad humana para atraer almas."
+            }
+          ],
+          "dibujo": [
+            "...FFFFFFFFFFFF...",
+            "..FFFFFFFFFFFFFF..",
+            "..FKFFFKFFKFFFKF..",
+            "..FFFFFFFFFFFFFF..",
+            "...FFFKKKKKKFFF...",
+            ".FF.FFFFFFFFFF.FF.",
+            "FFFF.FFFFFFFF.FFFF",
+            ".FFFFFFFFFFFFFFFF.",
+            ".....FFFFFFFF.....",
+            "...FFFFFFFFFFFF...",
+            "..FFFFFFFFFFFFFF..",
+            ".FFFFFFFFFFFFFFFF.",
+            "FFFFFFFFFFFFFFFFFF",
+            "FFFFFFFFFFFFFFFFFF"
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

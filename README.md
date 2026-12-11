@@ -125,7 +125,7 @@ Para buscar el texto de un versículo: `python3 herramientas/texto_biblico.py "J
 - Probar en un móvil real: saltos, esquivar, tamaños de letra.
 - Capítulos 43 en adelante de *El Deseado de todas las gentes*.
 - *El conflicto de los siglos*.
-- Más siluetas de jefes (hoy hay 33 diseños propios en `herramientas/siluetas.py`; cada jefe es único por espejo, paleta y emblema).
+- Más diseños de jefes: cada jefe tiene un diseño propio (silueta distinta, no solo otro color). `herramientas/jefes_unicos.py` rehace cualquier jefe repetido con una silueta a mano (`siluetas.py`, 33 diseños) o un monstruo armado con piezas (`monstruos.py`); se puede dibujar a mano cualquiera que se quiera mejorar.
 - Cuentas y progreso en la nube (Supabase) y app nativa (Capacitor).
 
 Detalle completo en [`CONTEXTO.md`](CONTEXTO.md).

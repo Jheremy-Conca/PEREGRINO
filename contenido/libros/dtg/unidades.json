@@ -21005,6 +21005,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 55,
+      "nombre": "Sin manifestación exterior",
+      "nombreCorto": "SIN MANIFESTACIÓN EXTERIOR",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Reino Interior",
+      "fuente": "Capítulo 55 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "trono",
+      "piezaTexto": "Ni dirán: Helo aquí, o helo allí: porque he aquí el reino de Dios entre vosotros está.",
+      "piezaReferencia": "Lucas 17:21",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "¿Cuándo vendrá el reino?",
+          "jefe": "LA MISIÓN FRACASADA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un trono vacío cubierto de telarañas bajo un cielo gris.",
+            "mentira": "«Tres años y no hay reino: tu misión fracasó, Maestro.»",
+            "comoVencerlo": "El reino de Dios principia en el corazón y no viene con pompa exterior (cap. 55)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué insinuaban los fariseos al preguntar cuándo vendría el reino?",
+              "respuestaCorrecta": "Que la misión de Jesús había fracasado",
+              "distractores": [
+                "Que querían unirse a su causa según los escribas",
+                "Que ya lo habían reconocido",
+                "Que el reino ya había llegado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Habían pasado más de tres años desde el mensaje de Juan.",
+              "pergamino": "Paráfrasis del capítulo 55: Muchos que habían rechazado a Juan y se habían opuesto a Jesús decían que no se veía señal alguna del reino anunciado. Esperaban pompa, ejércitos y poder terrenal, y no discernían lo que ya estaba entre ellos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 17:21):\n«Porque he aquí el reino de Dios entre ____ está.»",
+              "respuestaCorrecta": "vosotros",
+              "distractores": [
+                "nosotros",
+                "ellos",
+                "los montes"
+              ],
+              "referencia": "Lucas 17:21",
+              "explicacion": "El reino comienza en el corazón."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Dónde principia el reino de Dios?",
+              "respuestaCorrecta": "En el corazón de las personas",
+              "distractores": [
+                "En el palacio de un rey",
+                "En el templo de Jerusalén así",
+                "En las montañas de Judea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "No busquéis aquí o allí manifestaciones de poder terrenal.",
+              "pergamino": "Paráfrasis del capítulo 55: Jesús dijo que el reino no vendría con manifestación exterior, ni se diría: «helo aquí» o «helo allí». Su reino se establece cuando la naturaleza de Cristo es implantada en el ser humano por obra del Espíritu Santo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 3:2, ¿qué anunciaba Juan el Bautista?",
+              "respuestaCorrecta": "Que el reino de los cielos se había acercado",
+              "distractores": [
+                "Que Roma caería pronto",
+                "Que el templo sería destruido según los escribas",
+                "Que llegaría un rey guerrero"
+              ],
+              "referencia": "Mateo 3:2",
+              "explicacion": "Su mensaje resonó como un toque de trompeta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el planteamiento:",
+              "secuenciaCorrecta": [
+                "Juan anuncia que el reino se ha acercado",
+                "Pasan más de tres años sin pompa visible",
+                "Los fariseos preguntan cuándo vendrá el reino",
+                "Jesús responde: el reino está entre vosotros"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "El reino se había hecho presente en la persona de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 55: Los discípulos no comprendían entonces la gloria espiritual que Jesús procuraba revelarles. Años después, recordando sus palabras, entenderían cuán grande privilegio habían tenido al andar y hablar con el Hijo de Dios."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "...LLLLLLLLLLLL...",
+            "..LLLLLLLLLLLLLL..",
+            ".LLKKKKKKKKKKKKLL.",
+            ".LLKLLLLLLLLLLKLL.",
+            ".LLKLLLLLLLLLLKLL.",
+            ".LLKKKKKKKKKKKKLL.",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LL.LL.LLLLLL.LL.LL",
+            "L..LL..LLLL..LL..L",
+            "...LL..LLLL..LL...",
+            "..LLL..LLLL..LLL..",
+            ".LLLL.LLLLLL.LLLL."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Los días que se añorarán",
+          "jefe": "LA GLORIA NO RECONOCIDA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un resplandor tapado por una cortina gruesa, con ojos vendados a su alrededor.",
+            "mentira": "«Está entre vosotros, pero ¿quién va a notarlo sin un gran espectáculo?»",
+            "comoVencerlo": "Jesús advirtió que vendrían días de añorar su presencia; solo el Espíritu abre los ojos (cap. 55)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué anunció Jesús a sus discípulos sobre el futuro?",
+              "respuestaCorrecta": "Que desearían ver uno de los días del Hijo del hombre",
+              "distractores": [
+                "Que no tendrían que sufrir",
+                "Que pronto se sentarían en tronos como pensaban muchos",
+                "Que todos creerían de inmediato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Y no lo verían.",
+              "pergamino": "Paráfrasis del capítulo 55: Por la falta de pompa mundanal corrían el peligro de no discernir la gloria de su misión. Vendrían días en que mirarían atrás con ansia las oportunidades que ahora tenían de andar con Jesús."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Hechos 5:41):\n«Gozosos de que fuesen tenidos por dignos de padecer afrenta por el ____.»",
+              "respuestaCorrecta": "Nombre",
+              "distractores": [
+                "Evangelio",
+                "Maestro",
+                "Reino"
+              ],
+              "referencia": "Hechos 5:41",
+              "explicacion": "Querían seguirle aun perdiendo todo lo demás."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuándo apreciaron plenamente los discípulos el carácter de Cristo?",
+              "respuestaCorrecta": "Tras su ascensión y el derramamiento del Espíritu",
+              "distractores": [
+                "Cuando lo vieron caminar sobre el agua según los escribas",
+                "Cuando el pueblo lo coronó rey",
+                "Cuando conocieron al sumo sacerdote"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Las Escrituras se volvieron para ellos un libro nuevo.",
+              "pergamino": "Paráfrasis del capítulo 55: Después del bautismo del Espíritu comprendieron que habían estado en presencia del Señor de gloria. Sus lecciones, antes entendidas oscuramente, les parecieron una nueva revelación; escudriñaron las profecías y entraron en comunión con la divinidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 16:12, ¿qué dijo Jesús que aún no podían llevar?",
+              "respuestaCorrecta": "Muchas cosas que todavía les quería decir",
+              "distractores": [
+                "Las armas de los soldados",
+                "La cruz de la gente",
+                "Las cargas de los sacerdotes según los escribas"
+              ],
+              "referencia": "Juan 16:12",
+              "explicacion": "El Espíritu los guiaría después a toda verdad."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la comprensión de los discípulos:",
+              "secuenciaCorrecta": [
+                "Conviven con Jesús sin entender su gloria",
+                "Lo ven partir al cielo",
+                "Reciben el Espíritu Santo",
+                "Comprenden las profecías y se regocijan en padecer afrenta"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Les dolió haber sido tan lentos para creer.",
+              "pergamino": "Paráfrasis del capítulo 55: Recordaron con remordimiento su incredulidad: Tomás pidió ver las heridas y Pedro lo negó. Pero después se regocijaron de ser tenidos por dignos de padecer afrenta por el Nombre, queriendo seguirlo aun perdiéndolo todo."
+            }
+          ],
+          "dibujo": [
+            "..Y.Y.Y.YY.Y.Y.Y..",
+            "...YYYYYYYYYYYY...",
+            "Y.YYYYYYYYYYYYYY.Y",
+            ".YYYWWWWWWWWWWYYY.",
+            "YYWWWWWWWWWWWWWWYY",
+            ".YWWWWWWWWWWWWWWY.",
+            "YYWWWWWWWWWWWWWWYY",
+            ".YYWWWWWWWWWWWWYY.",
+            "Y.YYWWWWWWWWWWYY.Y",
+            ".YYYYYYYYYYYYYYYY.",
+            "..Y.Y.Y.YY.Y.Y.Y..",
+            "..................",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Un reino que no es de este mundo",
+          "jefe": "EL REINO TERRENAL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una corona de hierro sobre un mapa lleno de banderas y espadas.",
+            "mentira": "«Si Cristo no gobierna con leyes y tribunales, gobernaremos nosotros en su nombre.»",
+            "comoVencerlo": "El reino de Cristo no se establece por decisiones de tribunales ni por poder humano (cap. 55)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué deseaban los judíos de su Mesías?",
+              "respuestaCorrecta": "Un dominio temporal y poderoso sobre las naciones",
+              "distractores": [
+                "Un maestro retirado del mundo como pensaban muchos",
+                "Un sacerdote del templo",
+                "Un siervo silencioso"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Lo habrían recibido si hubiera impuesto sus leyes.",
+              "pergamino": "Paráfrasis del capítulo 55: Habrían recibido a Jesús si hubiera establecido un dominio temporal, impuesto lo que ellos consideraban leyes de Dios y los hubiera hecho agentes de su autoridad. Pero él no quiso aceptar el trono terrenal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 18:36):\n«Mi reino no es de este ____.»",
+              "respuestaCorrecta": "mundo",
+              "distractores": [
+                "pueblo",
+                "tiempo",
+                "templo"
+              ],
+              "referencia": "Juan 18:36",
+              "explicacion": "Lo dijo ante Pilato."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué Jesús no intentó reformas civiles?",
+              "respuestaCorrecta": "Había que regenerar el corazón",
+              "distractores": [
+                "Porque era indiferente al dolor",
+                "Porque temía a los romanos",
+                "Porque no conocía los abusos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "El gobierno de su tiempo era corrupto y opresivo.",
+              "pergamino": "Paráfrasis del capítulo 55: Había extorsión, intolerancia y crueldad, pero Jesús no atacó los abusos nacionales ni condenó a los enemigos de la nación. No por indiferencia, sino porque el remedio no estaba en medidas externas, sino en un corazón renovado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 1:12, ¿qué da Cristo a quienes lo reciben?",
+              "respuestaCorrecta": "Potestad de ser hechos hijos de Dios",
+              "distractores": [
+                "Poder sobre los reyes según los escribas",
+                "Riquezas en la tierra",
+                "Un cargo en el templo"
+              ],
+              "referencia": "Juan 1:12",
+              "explicacion": "No son engendrados de sangre ni de voluntad humana."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el reino verdadero:",
+              "secuenciaCorrecta": [
+                "Los hombres desean un reino político",
+                "Jesús rehúsa el trono terrenal",
+                "Obra el Espíritu en cada corazón",
+                "Nace un pueblo con la naturaleza de Cristo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "El único poder capaz de elevar a la humanidad.",
+              "pergamino": "Paráfrasis del capítulo 55: Hoy hay quienes creen que construyen el reino de Cristo con leyes humanas impuestas por autoridad. Pero el agente humano de esta obra es la enseñanza y la práctica de la Palabra de Dios, no la fuerza civil."
+            }
+          ],
+          "dibujo": [
+            ".Y.Y.Y.Y..Y.Y.Y.Y.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RrRRrRRrrRRrRRrR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "..RRRRRRRRRRRRRR..",
+            "...RRRRRRRRRRRR...",
+            "....rrrrrrrrrr....",
+            "...rrrrrrrrrrrr...",
+            "..rrrrrrrrrrrrrr..",
+            ".rrrrrrrrrrrrrrrr.",
+            "rrrrrrrrrrrrrrrrrr",
+            "rrrrrrrrrrrrrrrrrr"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Embajadores de Cristo",
+          "jefe": "EL EVANGELIO DEL PODER",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de armadura con sello de gobierno que sostiene una cruz como espada.",
+            "mentira": "«Impón la fe con leyes: así el mundo será de Cristo.»",
+            "comoVencerlo": "El reino avanza por embajadores que predican a Cristo crucificado, como Pablo en Corinto (cap. 55)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se propuso predicar Pablo en la perversa ciudad de Corinto?",
+              "respuestaCorrecta": "A Jesucristo, y a éste crucificado",
+              "distractores": [
+                "Un programa político según los escribas",
+                "Las leyes de Roma",
+                "La filosofía griega"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Corinto estaba contaminada por los vicios del paganismo.",
+              "pergamino": "Paráfrasis del capítulo 55: En una ciudad rica y perversa, Pablo no usó argumentos de poder humano. Predicó a Cristo crucificado, y personas corrompidas por pecados vergonzosos fueron lavadas, santificadas y justificadas en el nombre del Señor Jesús."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (2 Corintios 5:20):\n«Así que, somos embajadores en nombre de Cristo; os rogamos: ____ con Dios.»",
+              "respuestaCorrecta": "Reconciliaos",
+              "distractores": [
+                "Pelead",
+                "Ocultaos así",
+                "Esperad"
+              ],
+              "referencia": "2 Corintios 5:20",
+              "explicacion": "Ruegan como si Dios mismo rogase."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes cumplen realmente la obra del reino hoy?",
+              "respuestaCorrecta": "Quienes predican verdades que salvan",
+              "distractores": [
+                "Los que reclaman apoyo de gobernantes",
+                "Los que construyen templos",
+                "Los que dominan a otros"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "No los que buscan leyes humanas.",
+              "pergamino": "Paráfrasis del capítulo 55: La obra del reino no incumbe a quienes reclaman reconocimiento de los gobernantes terrenales, sino a quienes proclaman verdades que producen en quienes las reciben la experiencia de Pablo: Cristo vive en mí."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Gálatas 2:20, ¿qué dijo Pablo de su vida?",
+              "respuestaCorrecta": "Con Cristo estoy crucificado",
+              "distractores": [
+                "Soy dueño absoluto de mi destino",
+                "Me bastan mis obras buenas",
+                "Yo mismo me justifico ante Dios"
+              ],
+              "referencia": "Gálatas 2:20",
+              "explicacion": "Ya no vive él, sino Cristo en él."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el testimonio de Pablo:",
+              "secuenciaCorrecta": [
+                "Pablo llega a Corinto con un solo mensaje",
+                "Predica a Cristo crucificado",
+                "Personas corrompidas son lavadas y justificadas",
+                "Se declara embajador que ruega reconciliarse con Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 55",
+              "explicacion": "Ese es el único poder que eleva a la humanidad.",
+              "pergamino": "Paráfrasis del capítulo 55: La transformación de vidas, no el poder político, es la prueba de que el reino de Dios avanza. Cada creyente es un embajador que ruega en nombre de Cristo a otros que se reconcilien con Dios."
+            }
+          ],
+          "dibujo": [
+            "......KKKKKK......",
+            ".....KKKKKKKK.....",
+            "...KKKKKKKKKKKK...",
+            "..KKKSSSSSSSSKKK..",
+            "..KKKSKSKKSKSKKK..",
+            "...KKSSSSSSSSKK...",
+            "..LLLLLLLLLLLLLL..",
+            ".LLLLLLLLLLLLLLLL.",
+            "LLLLLLWWWWWWLLLLLL",
+            "LLLLLLLWWWWLLLLLLL",
+            "LLLLLLWWWWWWLLLLLL",
+            ".LLLLLLWWWWLLLLLL.",
+            ".LLL.LLWWWWLL.LLL.",
+            ".LLL..LLLLLL..LLL."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 56,
+      "nombre": "«Dejad los niños venir a mí»",
+      "nombreCorto": "DEJAD LOS NIÑOS VENIR A MÍ",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Brazos Abiertos",
+      "fuente": "Capítulo 56 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol2",
+      "piezaTexto": "Dejad los niños venir á mí, y no los impidáis; porque de tales es el reino de Dios.",
+      "piezaReferencia": "Marcos 10:14",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Las madres y los niños",
+          "jefe": "EL ESTORBO DE LOS DISCÍPULOS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos hombres de brazos cruzados que bloquean un portal ante madres con niños.",
+            "mentira": "«El Maestro está ocupado: que no lo molesten con asuntos de pequeños.»",
+            "comoVencerlo": "Jesús reprendió a los discípulos y recibió a los niños con ternura (cap. 56)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué intentaron los discípulos despedir a las madres?",
+              "respuestaCorrecta": "Creían a Jesús muy ocupado",
+              "distractores": [
+                "Temían a los fariseos",
+                "Les pareció que había poco espacio",
+                "Querían cobrar una ofrenda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Creyeron hacerle un favor.",
+              "pergamino": "Paráfrasis del capítulo 56: Entre los judíos era costumbre llevar a los niños a un rabino para que los bendijera con la imposición de manos. Los discípulos miraron con desagrado a las madres, pensando que los niños eran demasiado tiernos para beneficiarse de la visita."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 19:14):\n«Dejad á los niños, y no les impidáis de venir á mí; porque de los tales es el ____ de los cielos.»",
+              "respuestaCorrecta": "reino",
+              "distractores": [
+                "templo",
+                "trono",
+                "poder"
+              ],
+              "referencia": "Mateo 19:14",
+              "explicacion": "Los discípulos incurrían en su desagrado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús después de reprender a los discípulos?",
+              "respuestaCorrecta": "Tomó a los niños en brazos y los bendijo",
+              "distractores": [
+                "Los despidió con amabilidad según los escribas",
+                "Les dio dinero",
+                "Los envió al templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Las madres volvieron a casa consoladas y fortalecidas.",
+              "pergamino": "Paráfrasis del capítulo 56: Jesús oyó con simpatía la tímida petición y esperó a ver cómo las trataban los discípulos. Luego los reprendió, tomó a los pequeños, puso las manos sobre ellos y les dio la bendición que habían venido a buscar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 10:16, ¿qué hizo Jesús con los niños?",
+              "respuestaCorrecta": "Los abrazó y los bendijo poniendo las manos sobre ellos",
+              "distractores": [
+                "Los despidió con un regalo",
+                "Los dejó a cargo de los discípulos como pensaban muchos",
+                "Los envió con sus padres de vuelta"
+              ],
+              "referencia": "Marcos 10:16",
+              "explicacion": "Su bendición fue personal y tierna."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena:",
+              "secuenciaCorrecta": [
+                "Las madres traen a sus pequeños a Jesús",
+                "Los discípulos intentan despedirlas",
+                "Jesús los reprende: «Dejad los niños venir a mí»",
+                "Abraza y bendice a cada uno"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Jesús amó siempre a los niños.",
+              "pergamino": "Paráfrasis del capítulo 56: La alabanza de labios puros era música para sus oídos y refrescaba su espíritu cuando lo agobiaba el trato con hombres astutos e hipócritas. Su rostro bondadoso y sus modales amables le ganaban la confianza de los niños."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..SSS........SSS..",
+            ".SSSSS......SSSSS.",
+            ".SSKSKS....SKSKSS.",
+            "..SSSSS....SSSSS..",
+            ".EEEEEEEEEEEEEEEE.",
+            "EEEEEEEEEEEEEEEEEE",
+            "SEEEEEEEEEEEEEEEES",
+            "SSSSSSSSSSSSSSSSSS",
+            "SEEEEEEEEEEEEEEEES",
+            ".EEEEEEEEEEEEEEEE.",
+            ".EEE..EEEEEE..EEE.",
+            ".EEE..EEEEEE..EEE.",
+            ".EEE..EEEEEE..EEE."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Madres y esperanza",
+          "jefe": "EL CANSANCIO DE LA MADRE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una figura encorvada con un cesto pesado bajo un cielo oscuro y lluvioso.",
+            "mentira": "«Nadie ve tu esfuerzo ni lo entiende: ya no puedes seguir.»",
+            "comoVencerlo": "Cristo conoce el corazón de cada madre y ofrece gracia suficiente para educar a sus hijos (cap. 56)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué conoce Jesús de cada madre?",
+              "respuestaCorrecta": "Su afán por educar a sus hijos",
+              "distractores": [
+                "Solo sus errores del pasado",
+                "Únicamente sus ofrendas al templo",
+                "Nada de su vida diaria en casa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Él tuvo una madre que luchó con la pobreza.",
+              "pergamino": "Paráfrasis del capítulo 56: El que tuvo una madre que luchó con privaciones, el que hizo un largo viaje por la mujer cananea y devolvió el hijo a la viuda de Naín, se conmueve hoy por la tristeza de una madre y ofrece consuelo y ayuda en todo pesar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 18:16):\n«Dejad los niños venir á mí, y no los impidáis; porque de los tales es el ____ de Dios.»",
+              "respuestaCorrecta": "reino",
+              "distractores": [
+                "amor",
+                "favor",
+                "trono"
+              ],
+              "referencia": "Lucas 18:16",
+              "explicacion": "Lo dijo Jesús, llamándolos a él."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pueden hacer las madres con sus cargas?",
+              "respuestaCorrecta": "Ponerlas a los pies del Salvador",
+              "distractores": [
+                "Guardarlas en silencio",
+                "Esperar que otros las resuelvan ya",
+                "Cargarlas solas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Las puertas están abiertas para toda madre.",
+              "pergamino": "Paráfrasis del capítulo 56: Las madres de hoy pueden acudir a Jesús con sus perplejidades y hallarán gracia suficiente para dirigir a sus hijos. Aun un lactante puede morar bajo la sombra del Todopoderoso por la fe de su madre que ora."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Salmos 91:1, ¿quién mora bajo la sombra del Omnipotente?",
+              "respuestaCorrecta": "El que habita al abrigo del Altísimo",
+              "distractores": [
+                "El que construye una torre",
+                "El que posee muchas tierras según los escribas",
+                "El que guarda silencio"
+              ],
+              "referencia": "Salmos 91:1",
+              "explicacion": "La fe de la madre cubre a sus pequeños."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la confianza de la madre:",
+              "secuenciaCorrecta": [
+                "Llega con sus cargas y perplejidades",
+                "Las pone a los pies de Jesús",
+                "Recibe gracia suficiente",
+                "Vuelve a su hogar con nueva esperanza"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Cristo es el ayudador de las madres hoy como entonces.",
+              "pergamino": "Paráfrasis del capítulo 56: Juan el Bautista estuvo lleno del Espíritu desde su nacimiento. Si vivimos en comunión con Dios, podemos esperar que el Espíritu moldee a nuestros pequeños desde los primeros momentos."
+            }
+          ],
+          "dibujo": [
+            ".....PPPPPPPP.....",
+            "....PPPPPPPPPP....",
+            "....PPSSSSSSPP....",
+            "....PPSKSSKSPP....",
+            ".....PPSSSSPP.....",
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPpPPPPpPPPPP.",
+            "PPPPPpppPPpppPPPPP",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            "..PPPPPPPPPPPPPP..",
+            "..bbbbbbbbbbbbbb.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La escuela del hogar",
+          "jefe": "LA DUREZA DEL HOGAR",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un jardín seco con una azada rota y un clavel marchito.",
+            "mentira": "«Corrige con rudeza y sofoca los afectos: eso es lo que forma el carácter.»",
+            "comoVencerlo": "El hogar cristiano es una escuela donde Cristo es el maestro y los padres sus ayudantes (cap. 56)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ejemplo natural usa el capítulo para enseñar a los padres?",
+              "respuestaCorrecta": "El del jardinero paciente",
+              "distractores": [
+                "El del cazador paciente",
+                "El del herrero en su fragua",
+                "El del pescador en el mar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Un trato rudo solo rompe los delicados tallos.",
+              "pergamino": "Paráfrasis del capítulo 56: El jardinero no cultiva un clavel o una rosa con esfuerzo violento sino regando el suelo y protegiéndolo del viento impetuoso y del sol abrasador. Así, con toques suaves y un ministerio amante, se moldea el carácter según el de Cristo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Proverbios 22:6):\n«Instruye al niño en su camino, y aun cuando fuere viejo no se ____ de él.»",
+              "respuestaCorrecta": "apartará",
+              "distractores": [
+                "olvidará",
+                "cansará",
+                "burlará"
+              ],
+              "referencia": "Proverbios 22:6",
+              "explicacion": "La enseñanza del hogar da fruto con los años."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué hay tantos adultos de corazón duro, según el capítulo?",
+              "respuestaCorrecta": "Su afecto fue reprimido",
+              "distractores": [
+                "Porque no tuvieron riquezas",
+                "Porque estudiaron demasiado",
+                "Porque nacieron endurecidos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "La luz del amor divino debe derretir su frío egoísmo.",
+              "pergamino": "Paráfrasis del capítulo 56: Cuando el afecto sincero se considera debilidad y se reprime, la mejor naturaleza se ahoga desde la infancia. Para que los hijos tengan el tierno espíritu de Jesús es necesario estimular sus impulsos generosos y amantes."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Efesios 6:4, ¿cómo deben criar los padres a los hijos?",
+              "respuestaCorrecta": "En la amonestación del Señor",
+              "distractores": [
+                "Con mucha severidad y castigo",
+                "Dejándolos hacer lo que quieran",
+                "Con regalos y premios siempre"
+              ],
+              "referencia": "Efesios 6:4",
+              "explicacion": "El método de Cristo es el de la bondad."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la enseñanza en el hogar:",
+              "secuenciaCorrecta": [
+                "Los padres se ganan la confianza de sus hijos",
+                "Les muestran a Cristo en la naturaleza",
+                "Les enseñan a traer sus pecados a Jesús",
+                "El hogar llega a ser escuela con Cristo como maestro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "No hace falta saber el momento exacto de la conversión.",
+              "pergamino": "Paráfrasis del capítulo 56: Los niños deben aprender a creer que Jesús los perdona y los recibe como recibía a los niños cuando estuvo en la tierra. Cuando obedecen a su madre porque la aman, están aprendiendo las primeras lecciones de su vida cristiana."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "..G.G.G.GG.G.G.G..",
+            ".GG.GGGGGGGGGG.GG.",
+            ".G..G.G.GG.G.G..G.",
+            "....G........G....",
+            ".rrrrrrrrrrrrrrrr.",
+            "rrrrrrrrrrrrrrrrrr",
+            "rrrrrrrrrrrrrrrrrr",
+            ".rrrrrrrrrrrrrrrr.",
+            "..rrrrrrrrrrrrrr..",
+            "...rrrrrrrrrrrr...",
+            "....rrrrrrrrrr....",
+            ".....rrrrrrrr....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "No los impidáis",
+          "jefe": "LA RELIGIÓN LÓBREGA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una iglesia oscura con ventanas tapiadas y niños mirando por una rendija.",
+            "mentira": "«El cielo es aburrido y triste: los niños no tienen lugar aquí.»",
+            "comoVencerlo": "Los cristianos no deben apartar a los niños de Jesús con frialdad y dureza (cap. 56)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quiénes hablaba Jesús cuando dijo a sus discípulos que no impidieran a los niños?",
+              "respuestaCorrecta": "A todos los cristianos de todos los siglos",
+              "distractores": [
+                "Solo a los doce",
+                "Solo a los sacerdotes como pensaban muchos",
+                "Solo a las madres"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Es como si dijera: «Vendrán a mí si no los impedís».",
+              "pergamino": "Paráfrasis del capítulo 56: Hablaba a los dirigentes de la iglesia, a los ministros y a todos los cristianos. Nuestro carácter diferente al de Cristo puede representarlo falsamente y apartar a los pequeños por frialdad y dureza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 10:15):\n«De cierto os digo, que el que no recibiere el reino de Dios como un ____, no entrará en él.»",
+              "respuestaCorrecta": "niño",
+              "distractores": [
+                "rey",
+                "sabio",
+                "siervo"
+              ],
+              "referencia": "Marcos 10:15",
+              "explicacion": "Ellos le reciben con facilidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué impresión no debemos dar a los niños sobre la religión?",
+              "respuestaCorrecta": "Que es lóbrega y sin gozo",
+              "distractores": [
+                "Que es un camino de amor",
+                "Que Cristo los llama",
+                "Que el hogar es una escuela"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Nada da mayor gozo a Jesús que verlos entregarse a él en su juventud.",
+              "pergamino": "Paráfrasis del capítulo 56: No debemos hablar de la religión como algo que los niños no pueden entender, ni obrar como si no esperáramos que acepten a Cristo en su infancia. Cuando el Espíritu mueve sus corazones, debemos cooperar con su obra."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Eclesiastés 12:1, ¿cuándo debe acordarse uno de su Creador?",
+              "respuestaCorrecta": "En los días de la juventud",
+              "distractores": [
+                "En la vejez",
+                "Cuando llegue la muerte ya",
+                "Después de las pruebas"
+              ],
+              "referencia": "Eclesiastés 12:1",
+              "explicacion": "La flor y frescura de los años es de Cristo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el cuidado del rebaño joven:",
+              "secuenciaCorrecta": [
+                "El Espíritu mueve el corazón del niño",
+                "Los padres y la iglesia cooperan con su obra",
+                "Se le enseña que Jesús lo llama",
+                "El niño se entrega al Salvador en su juventud"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 56",
+              "explicacion": "Jesús mira con anhelo a quienes compró con su sangre.",
+              "pergamino": "Paráfrasis del capítulo 56: Su corazón se siente atraído no solo a los niños que mejor se portan, sino también a los que han heredado rasgos difíciles. Con sabiduría y tacto se les puede dar valor y esperanza para ver su carácter transformado."
+            }
+          ],
+          "dibujo": [
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKLKLKKKKLKLKKKK",
+            "KKKKLKLKKKKLKLKKKK",
+            "KKKKLKLKKKKLKLKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KLKLKKKKKKKKKKLKLK",
+            "KLKLKKKKKKKKKKLKLK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 57,
+      "nombre": "«Una cosa te falta»",
+      "nombreCorto": "UNA COSA TE FALTA",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Tesoro en el Cielo",
+      "fuente": "Capítulo 57 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "torre",
+      "piezaTexto": "Una cosa te falta: ve, vende todo lo que tienes, y da á los pobres, y tendrás tesoro en el cielo; y ven, sígueme, tomando tu cruz.",
+      "piezaReferencia": "Marcos 10:21",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El joven que corrió",
+          "jefe": "LA JUSTICIA DEL JOVEN",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre con corona de laurel ante un espejo que lo muestra más grande de lo que es.",
+            "mentira": "«Todo lo guardé desde mi juventud: ¿qué más puede faltarme?»",
+            "comoVencerlo": "Cristo miró al joven con amor, pero él se creía justo y no veía su verdadera necesidad (cap. 57)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién era el joven que corrió a Jesús?",
+              "respuestaCorrecta": "Un gobernante con grandes posesiones",
+              "distractores": [
+                "Un pescador del Jordán",
+                "Un soldado romano",
+                "Un sacerdote del templo según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Se arrodilló ante Jesús y preguntó con sinceridad.",
+              "pergamino": "Paráfrasis del capítulo 57: Había visto el amor de Cristo hacia los niños y su corazón ardía; corrió tras él, se arrodilló y le hizo la pregunta más importante para toda alma: qué debía hacer para tener vida eterna."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 18:22):\n«Aún una cosa te falta: vende todo lo que tienes, y da á los ____.»",
+              "respuestaCorrecta": "pobres",
+              "distractores": [
+                "sacerdotes",
+                "reyes",
+                "amigos"
+              ],
+              "referencia": "Lucas 18:22",
+              "explicacion": "Y tendrás tesoro en el cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué respondió el joven cuando Jesús mencionó los mandamientos?",
+              "respuestaCorrecta": "Que los había guardado desde su juventud",
+              "distractores": [
+                "Que no los conocía",
+                "Que era imposible guardarlos según los escribas",
+                "Que ya los había olvidado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Tenía alta estima de su propia justicia.",
+              "pergamino": "Paráfrasis del capítulo 57: Su respuesta fue positiva: «Todo esto guardé desde mi juventud». No suponía ser deficiente en algo, pero sentía que le faltaba algo que no tenía, y por eso preguntó: «¿Qué más me falta?»"
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 10:21, ¿cómo miró Jesús al joven?",
+              "respuestaCorrecta": "Con amor",
+              "distractores": [
+                "Con enojo",
+                "Con desprecio",
+                "Con indiferencia"
+              ],
+              "referencia": "Marcos 10:21",
+              "explicacion": "Cristo leyó su carácter y lo amó."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el encuentro:",
+              "secuenciaCorrecta": [
+                "El joven corre tras Jesús y se arrodilla",
+                "Pregunta qué debe hacer para la vida eterna",
+                "Jesús le cita los mandamientos",
+                "El joven responde que todo lo ha guardado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Jesús leía el corazón del joven.",
+              "pergamino": "Paráfrasis del capítulo 57: Jesús preguntó por qué lo llamaba «bueno»: quería probar su sinceridad y ver si reconocía en él al Hijo de Dios. El joven sentía la necesidad de algo, pero aún se creía justo."
+            }
+          ],
+          "dibujo": [
+            "....YYYYYYYYYY....",
+            "...YYYYYYYYYYYY...",
+            "..Y.WWWWWWWWWW.Y..",
+            "..YWWWWWWWWWWWWY..",
+            ".YWWWKWWKKWWKWWWY.",
+            ".YWWWWWWWWWWWWWWY.",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWWWYYWWWWWWYYWWWW",
+            "WWWWYYWWWWWWYYWWWW",
+            "WWWWWWWWWWWWWWWWWW",
+            ".WWWWWWWWWWWWWWWW.",
+            "..WWW..WWWW..WWW.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La llaga del carácter",
+          "jefe": "EL AMOR AL YO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra con espejo en lugar de rostro, rodeada de monedas flotantes.",
+            "mentira": "«Primero tú, siempre tú: renunciar es perder.»",
+            "comoVencerlo": "El joven necesitaba el amor de Dios en el alma; su falta vital era el egoísmo (cap. 57)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuál era la «única cosa» que le faltaba al joven?",
+              "respuestaCorrecta": "El amor de Dios en su alma",
+              "distractores": [
+                "Más estudio de la ley de Moisés",
+                "Otro cargo importante en el concilio",
+                "Una buena reputación entre todos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Era un principio vital que corrompería toda su naturaleza.",
+              "pergamino": "Paráfrasis del capítulo 57: Cristo vio que esa sola falta, si no se suplía, sería fatal: el egoísmo se fortalecería. Para recibir el amor de Dios el joven debía renunciar a su supremo amor a sí mismo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 19:21):\n«Si quieres ser perfecto, anda, vende lo que tienes, y dalo á los pobres, y tendrás ____ en el cielo.»",
+              "respuestaCorrecta": "tesoro",
+              "distractores": [
+                "lugar",
+                "premio",
+                "nombre"
+              ],
+              "referencia": "Mateo 19:21",
+              "explicacion": "Y ven, sígueme."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ofreció Jesús al joven con esa invitación?",
+              "respuestaCorrecta": "Ser colaborador suyo y hacerse hijo de Dios",
+              "distractores": [
+                "Un puesto en el concilio según los escribas",
+                "Una gran fortuna",
+                "Un reino en la tierra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Habría crecido en la atmósfera de su presencia.",
+              "pergamino": "Paráfrasis del capítulo 57: Jesús vio en él a alguien que, unido al Salvador, podría ser una fuerza divina entre los hombres. Le ofrecía hacerlo espejo de la semejanza de Dios y santificarlo para uso del Maestro."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 6:21, ¿dónde está el corazón de una persona?",
+              "respuestaCorrecta": "Donde está su tesoro",
+              "distractores": [
+                "Donde vive su familia",
+                "Donde nació",
+                "Donde descansa"
+              ],
+              "referencia": "Mateo 6:21",
+              "explicacion": "Lo que más apreciamos gobierna nuestros afectos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la prueba:",
+              "secuenciaCorrecta": [
+                "Jesús mira al joven con amor",
+                "Le muestra la única cosa que le falta",
+                "Lo invita a elegir entre tesoro celestial y grandeza mundana",
+                "Lo llama: «Ven, sígueme»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Dejó la decisión en sus manos.",
+              "pergamino": "Paráfrasis del capítulo 57: Jesús le mostró la llaga de su carácter y vigiló con ansia mientras el joven pesaba la cuestión. Sus palabras parecían severas y exigentes, pero eran palabras de sabiduría: su aceptación era la única esperanza de salvación."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".PPPPPPP..PPPPPPP.",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPSSSSSSSSSSSSSSPP",
+            "PPSKSSKSSSSKSSKSPP",
+            "PPSSSSSSSSSSSSSSPP",
+            "PPPSSSSSSSSSSSSPPP",
+            ".PPPPPPPPPPPPPPPP.",
+            "..SSSSSSSSSSSSSS..",
+            ".SSSSSSSSSSSSSSSS.",
+            "SSSSSSSSSSSSSSSSSS",
+            "SSSSSSSSSSSSSSSSSS",
+            ".SSSSSSSSSSSSSSSS.",
+            "..PPPPPPPPPPPPPP.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Se fue triste",
+          "jefe": "EL ÍDOLO DE LAS RIQUEZAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una pila de monedas con rostro sonriente sobre un pedestal de oro, con rayos oscuros.",
+            "mentira": "«El cielo es incierto; el oro, en cambio, es seguro. Quédate.»",
+            "comoVencerlo": "El joven amaba los dones de Dios más que al Dador; las riquezas eran su ídolo (cap. 57)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo reaccionó el joven ante la invitación de Jesús?",
+              "respuestaCorrecta": "Se fue triste porque tenía muchas posesiones",
+              "distractores": [
+                "Aceptó con alegría",
+                "Se enojó y atacó a Jesús como pensaban muchos",
+                "Pidió más tiempo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Quería el tesoro celestial, pero también las ventajas de su riqueza.",
+              "pergamino": "Paráfrasis del capítulo 57: Entendió lo que entrañaban las palabras de Cristo y se entristeció. Deseaba la vida eterna, pero no estaba dispuesto a hacer el sacrificio necesario; el costo le pareció demasiado grande."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Josué 24:15):\n«Escogeos hoy a quién ____: si á dioses ó á Jehová.»",
+              "respuestaCorrecta": "sirváis",
+              "distractores": [
+                "améis",
+                "temáis ya",
+                "paséis"
+              ],
+              "referencia": "Josué 24:15",
+              "explicacion": "Le fue dejada la decisión."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué demostró su decisión sobre su aserto de haber guardado la ley?",
+              "respuestaCorrecta": "Que era falso: las riquezas eran su ídolo",
+              "distractores": [
+                "Que era verdadero",
+                "Que la ley era imposible según los escribas",
+                "Que Jesús se equivocó"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "No podía guardar los mandamientos con el mundo en primer lugar.",
+              "pergamino": "Paráfrasis del capítulo 57: Amaba los dones de Dios más que al Dador. El Salvador no significaba tanto para él como sus bienes y su fama entre los hombres. Rechazó la vida eterna y desde entonces el mundo recibió su culto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Timoteo 6:10, ¿qué es raíz de todos los males?",
+              "respuestaCorrecta": "El amor al dinero",
+              "distractores": [
+                "La pobreza",
+                "El trabajo",
+                "La juventud según los escribas"
+              ],
+              "referencia": "1 Timoteo 6:10",
+              "explicacion": "Algunos se extraviaron de la fe por codicia."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la decisión:",
+              "secuenciaCorrecta": [
+                "Jesús le ofrece el tesoro del cielo",
+                "El joven mide el costo de seguirle",
+                "Prefiere sus posesiones y su fama",
+                "Se va triste, rechazando la vida eterna"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Millares hacen esa misma elección.",
+              "pergamino": "Paráfrasis del capítulo 57: Muchos, como el joven príncipe, pesan a Cristo contra el mundo y eligen el mundo. Se apartan diciendo en su corazón que no quieren que este hombre los dirija, sin ver todo lo que pierden."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "...YYOYYYYYYOYY...",
+            "..YYYYYYYYYYYYYY..",
+            "..YYKYYKYYKYYKYY..",
+            "..YYYYYYYYYYYYYY..",
+            "..YYYKKKYYKKKYYY..",
+            "...YYYYYYYYYYYY...",
+            "..OOOOOOOOOOOOOO..",
+            ".OOOOOOOOOOOOOOOO.",
+            "OOOYYOOOOOOOOYYOOO",
+            "OOOOOOOOOOOOOOOOOO",
+            "OOOOOOOOOOOOOOOOOO",
+            "OOOOOOOOOOOOOOOOOO"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Entrega total",
+          "jefe": "EL SERVICIO PARCIAL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre con un pie en una puerta dorada y otro en un camino de piedras.",
+            "mentira": "«Da algo, pero guarda lo mejor: Dios entenderá.»",
+            "comoVencerlo": "La entrega del yo es la sustancia de la enseñanza de Cristo; todo lo que tenemos le pertenece (cap. 57)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué requiere Cristo de quienes quieren ser sus discípulos?",
+              "respuestaCorrecta": "Entregarle todo lo que tienen y son",
+              "distractores": [
+                "Una parte de sus bienes",
+                "Solo obediencia exterior",
+                "Solo un diezmo de su tiempo según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "No puede aceptarse algo menor que la obediencia.",
+              "pergamino": "Paráfrasis del capítulo 57: Solo quienes digan: «Señor, todo lo que tengo y soy te pertenece» serán reconocidos como hijos de Dios. Guardar poco o mucho sin entregarlo a Dios retiene lo que reduce la fuerza moral y la eficiencia."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 25:23):\n«Bien, buen siervo y fiel; entra en el ____ de tu señor.»",
+              "respuestaCorrecta": "gozo",
+              "distractores": [
+                "trono",
+                "reino",
+                "descanso"
+              ],
+              "referencia": "Mateo 25:23",
+              "explicacion": "Es el premio de quien devuelve a Dios lo suyo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Para qué confía Dios recursos y talentos a las personas?",
+              "respuestaCorrecta": "Para ayudar a los necesitados",
+              "distractores": [
+                "Para acumular más riquezas propias",
+                "Para ser admirados por todos",
+                "Para tener comodidad y descanso"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "El joven debía administrar sus bienes para beneficio de los menesterosos.",
+              "pergamino": "Paráfrasis del capítulo 57: El que emplea los bienes como Dios quiere se vuelve colaborador del Salvador y gana almas para Cristo, porque representa su carácter. El gozo de ver almas redimidas es la recompensa de quienes siguen sus pisadas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Hebreos 12:2, ¿qué soportó Jesús por el gozo puesto delante de él?",
+              "respuestaCorrecta": "La cruz, menospreciando la vergüenza",
+              "distractores": [
+                "La burla de los niños",
+                "La pobreza de Nazaret",
+                "El cansancio del camino según los escribas"
+              ],
+              "referencia": "Hebreos 12:2",
+              "explicacion": "Su ejemplo anima al discípulo a seguirle."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino del discípulo:",
+              "secuenciaCorrecta": [
+                "Reconoce que todo pertenece a Dios",
+                "Renuncia al yo y entrega su voluntad",
+                "Usa sus recursos para ayudar a otros",
+                "Entra en el gozo de su Señor"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 57",
+              "explicacion": "Quien devuelve lo suyo al Señor acumula tesoros.",
+              "pergamino": "Paráfrasis del capítulo 57: La entrega del yo suena exigente porque no hay otra forma de salvar al hombre que separándolo de aquello que, de conservarse, desmoralizaría todo su ser. Quien lo hace recibe el gozo de ver almas salvadas."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".....BBBBBBBB.....",
+            "....BBBBBBBBBB....",
+            "....BBSSSSSSBB....",
+            "....BBSKSSKSBB....",
+            ".....BSSSSSSB.....",
+            "...BBBBBBBBBBBB...",
+            "..BBBBBBBBBBBBBB..",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBB..bbbbbb..BBB.",
+            ".BB...bbbbbb...BB.",
+            ".BB....bbbb....BB.",
+            ".BBB...bbbb...BBB."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

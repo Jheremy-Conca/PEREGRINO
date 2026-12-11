@@ -9239,6 +9239,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 25,
+   "nombre": "El llamamiento a orillas del mar",
+   "nombreCorto": "LLAMAMIENTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Barca de Pedro",
+   "fuente": "Capítulo 25 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "rio",
+   "piezaTexto": "«Venid en pos de mí, y os haré pescadores de hombres»: lo dejaron todo y le siguieron.",
+   "piezaReferencia": "Mateo 4:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El púlpito en el barco",
+     "jefe": "LA MULTITUD QUE APREMIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una muchedumbre que se agolpa en la orilla empujando una barca vacía.",
+      "mentira": "«Quien enseña al aire libre a gente común no tiene autoridad.»",
+      "comoVencerlo": "Jesús usó una barca como púlpito y la naturaleza como ilustración de sus lecciones (cap. 25)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús entró en el barco de Pedro para enseñar?",
+       "respuestaCorrecta": "Para escapar de la presión de la multitud y ser oído mejor",
+       "distractores": [
+        "Para cruzar el lago hacia otra ciudad",
+        "Para evitar a los fariseos que lo seguían según los escribas",
+        "Para descansar de una noche sin dormir"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Desde el barco podía ser visto y oído por todos.",
+       "pergamino": "Paráfrasis del capítulo 25: Jesús buscó una hora tranquila a orillas del agua, pero la gente se reunió y lo apremió de todas partes. Entró entonces en el barco de Pedro y le pidió apartarse un poco de la orilla. Desde allí enseñó mejor a la muchedumbre. El lago, los campos y el sol le daban objetos con que ilustrar sus lecciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 4:19):\n«Y díceles: Venid en pos de mí, y os haré ____ de hombres.»",
+       "respuestaCorrecta": "pescadores",
+       "distractores": [
+        "pastores",
+        "labradores",
+        "sembradores"
+       ],
+       "referencia": "Mateo 4:19",
+       "explicacion": "Con esa frase llamó Jesús a los primeros discípulos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Pedro cuando Jesús le ordenó echar la red de día?",
+       "respuestaCorrecta": "Obedeció, aunque llevaba toda la noche sin pescar nada",
+       "distractores": [
+        "Se negó porque no era el tiempo de pescar según los escribas",
+        "Pidió que otro lo hiciera en su lugar",
+        "Echó la red sin decir una palabra de fe"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "El amor a su Maestro lo llevó a obedecer una orden aparentemente absurda.",
+       "pergamino": "Paráfrasis del capítulo 25: La noche era el único tiempo favorable para pescar en aquellas aguas claras, así que echar la red de día parecía una empresa desesperada. Pedro estaba descorazonado, pero dijo: «en tu palabra echaré la red». El amor a su Maestro lo llevó a obedecer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 5:5, ¿qué dijo Pedro antes de echar la red?",
+       "respuestaCorrecta": "«En tu palabra echaré la red»",
+       "distractores": [
+        "«Maestro, no es tiempo de pescar»",
+        "«Mis redes están rotas y vacías»",
+        "«Señor, envía a otros pescadores»"
+       ],
+       "referencia": "Lucas 5:5",
+       "explicacion": "La obediencia de fe precedió al milagro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo ocurrido a orillas del lago:",
+       "secuenciaCorrecta": [
+        "Jesús, apremiado por la gente, entra en el barco de Pedro",
+        "Enseña a la multitud desde el barco",
+        "Ordena a Pedro echar la red mar adentro",
+        "La red se llena tanto que empieza a romperse"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Fue el milagro más claro de su poder divino que Pedro había visto.",
+       "pergamino": "Paráfrasis del capítulo 25: Jesús subió al barco de Pedro y desde allí enseñó a la multitud en la ribera. Al terminar, ordenó a Pedro ir mar adentro y echar la red. Pedro obedeció y la pesca fue tan grande que la red se rompía y fue necesario llamar a Santiago y a Juan."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...SSSSSSSSSSSS...",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      "..Ss..........sS..",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGKKKKKKGGGGG.",
+      ".GGGGGGKKKKGGGGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "«Apártate de mí, Señor»",
+     "jefe": "LA PRESENCIA QUE REVELA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pescador de rodillas ante una luz que lo ilumina, con redes enormes detrás.",
+      "mentira": "«Si eres pecador, aléjate de Dios; no eres digno.»",
+      "comoVencerlo": "Ante la santidad Pedro vio su impureza, pero Jesús no lo apartó: lo llamó (cap. 25)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Pedro dijo «Apártate de mí, Señor, porque soy hombre pecador»?",
+       "respuestaCorrecta": "Ante la pureza infinita de Jesús sintió su propia impureza",
+       "distractores": [
+        "Porque temía que los barcos se hundieran",
+        "Porque Jesús lo había reprendido en público según los escribas",
+        "Porque sus compañeros se burlaban de él"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Así les pasó a Daniel e Isaías al contemplar la gloria de Dios.",
+       "pergamino": "Paráfrasis del capítulo 25: El milagro mostró a Pedro a Aquel que tiene sujeta toda la naturaleza. La presencia de la divinidad reveló su falta de santidad. Lo vencieron el amor, la vergüenza por su incredulidad, la gratitud y el sentimiento de su impureza frente a la pureza infinita. Sin embargo, se aferró a los pies de Jesús."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 5:10):\n«...Y Jesús dijo á Simón: No temas: desde ahora ____ hombres.»",
+       "respuestaCorrecta": "pescarás",
+       "distractores": [
+        "salvarás",
+        "buscarás",
+        "guiarás"
+       ],
+       "referencia": "Lucas 5:10",
+       "explicacion": "El llamado llegó después de que Pedro se reconoció pecador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué tienen en común Pedro, Isaías y Daniel ante la presencia de Dios?",
+       "respuestaCorrecta": "Todos se sintieron indignos y luego fueron enviados",
+       "distractores": [
+        "Todos huyeron de la presencia divina y se escondieron",
+        "Todos pidieron una señal todavía mayor para creer en él",
+        "Todos callaron para siempre ante la gloria del Señor"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "El llamado a trabajar para Cristo viene después de la propia desconfianza.",
+       "pergamino": "Paráfrasis del capítulo 25: Daniel cayó como muerto ante el ángel. Isaías exclamó «¡Ay de mí! que soy muerto» al ver la gloria del Señor, y recién entonces recibió el mensaje divino. Pedro, tras negarse a sí mismo y confiar en el poder de Cristo, fue llamado. La humanidad, ante la perfección divina, se siente deficiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 6:5, ¿qué exclamó el profeta al ver al Rey, Jehová de los ejércitos?",
+       "respuestaCorrecta": "«¡Ay de mí! que soy muerto»",
+       "distractores": [
+        "«Aquí estoy, envíame a mí»",
+        "«Santo, santo, santo es Jehová»",
+        "«¿Quién podrá subsistir ante él?»"
+       ],
+       "referencia": "Isaías 6:5",
+       "explicacion": "El profeta se vio inmundo antes de ser enviado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Pedro hacia el discipulado:",
+       "secuenciaCorrecta": [
+        "Obedece la orden aunque estaba descorazonado",
+        "Contempla el milagro y reconoce el poder divino",
+        "Cae a los pies de Jesús: «soy hombre pecador»",
+        "Jesús responde «No temas» y lo llama a pescar hombres"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Hasta entonces ninguno se había unido completamente a Jesús como colaborador.",
+       "pergamino": "Paráfrasis del capítulo 25: Pedro, desanimado por la noche infructuosa, obedeció. El milagro le reveló quién era Jesús y quién era él mismo: cayó a sus pies como pecador. Jesús respondió con «No temas: desde ahora pescarás hombres». Solo entonces fue llamado a abandonar su vida anterior y a trabajar con Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Pescadores sin letras",
+     "jefe": "LA SABIDURÍA DE LOS SABIOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sabio de gran túnica cruzado de brazos frente a una red tendida por pescadores.",
+      "mentira": "«Dios solo llama a los más cultos y estudiados.»",
+      "comoVencerlo": "Jesús pasó por alto a los sabios que confiaban en sí mismos y eligió a humildes capaces de aprender (cap. 25)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús eligió a pescadores sin letras y no a los sabios de su tiempo?",
+       "respuestaCorrecta": "Confiaban tanto en sí mismos que no querían aprender",
+       "distractores": [
+        "Porque despreciaba toda educación y toda cultura humana",
+        "Porque los rabinos eran todos hipócritas y corruptos",
+        "Porque los pescadores eran más ricos que los doctores"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Cuando la cultura está regida por el amor de Dios, es una bendición.",
+       "pergamino": "Paráfrasis del capítulo 25: El Salvador no menospreciaba la educación consagrada a Dios. Pero pasó por alto a los sabios porque tenían tanta confianza en sí mismos que no podían simpatizar con la humanidad doliente ni colaborar con el Hombre de Nazaret. Eligió a pescadores humildes, no educados en las tradiciones erróneas y susceptibles de ser enseñados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 7:46):\n«Los ministriles respondieron: Nunca ha hablado ____ así como este hombre.»",
+       "respuestaCorrecta": "hombre",
+       "distractores": [
+        "profeta",
+        "maestro",
+        "rabino"
+       ],
+       "referencia": "Juan 7:46",
+       "explicacion": "Los discípulos se sentaron a los pies del Maestro divino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿cuál es la obra más elevada de la educación?",
+       "respuestaCorrecta": "Impartir la energía vivificadora que se recibe de alma a alma",
+       "distractores": [
+        "Comunicar solamente conocimientos",
+        "Formar a los hombres para el éxito en el mundo según los escribas",
+        "Enseñar de memoria las tradiciones"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Únicamente la vida puede engendrar vida.",
+       "pergamino": "Paráfrasis del capítulo 25: No es la obra más alta de la educación comunicar meros conocimientos, sino impartir esa energía vivificadora que se recibe por el contacto de la mente con la mente y del alma con el alma. Los discípulos, tras tres años junto a Jesús, llegaron a ser como él en mente y carácter, y los hombres notaron que habían estado con él."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«La vida fue manifestada, y vimos, y testificamos». ¿Quién la escribió, según el capítulo?",
+       "respuestaCorrecta": "Juan, el discípulo amado",
+       "distractores": [
+        "Pedro, el pescador de Betsaida",
+        "Santiago, su hermano",
+        "Mateo, el publicano"
+       ],
+       "referencia": "1 Juan 1:2",
+       "explicacion": "Juan fue quien más cedió al poder de esa vida maravillosa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Jesús forma a sus colaboradores:",
+       "secuenciaCorrecta": [
+        "Elige hombres humildes con capacidad innata",
+        "Los asocia consigo durante tres años de contacto diario",
+        "Despierta con mano hábil las facultades dormidas",
+        "Llegan a ser como él en mente y carácter"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Los hombres se dieron cuenta de que habían estado con Jesús.",
+       "pergamino": "Paráfrasis del capítulo 25: Jesús elige a hombres humildes y susceptibles de ser enseñados, con facultades dormidas que necesitaban el toque de una mano hábil. Durante tres años los asoció a su vida diaria, y terminaron siendo semejantes a él en mente y carácter. El éxito de sus labores se debió únicamente a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El que ama más hace más bien",
+     "jefe": "EL YO QUE ESTORBA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un conducto de agua obstruido por una piedra grande con la forma de un corazón.",
+      "mentira": "«Solo los dotados y reconocidos pueden servir a Dios.»",
+      "comoVencerlo": "Quien pone el yo a un lado deja obrar al Espíritu: su utilidad no tiene límite (cap. 25)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué determina la utilidad de un siervo de Dios?",
+       "respuestaCorrecta": "Poner el yo a un lado y dejar obrar al Espíritu",
+       "distractores": [
+        "El talento natural que posea cada siervo de Dios",
+        "El número de años de estudio en las mejores escuelas",
+        "El reconocimiento y el aplauso que reciba del mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "El que más ame a Cristo hará la mayor suma de bien.",
+       "pergamino": "Paráfrasis del capítulo 25: No tiene límite la utilidad de quien, poniendo el yo a un lado, deja obrar al Espíritu Santo y vive una vida completamente consagrada a Dios. Con tal que los suyos quieran quitar los obstáculos, él derramará las aguas de salvación en raudales abundantes mediante los conductos humanos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 6:38):\n«Dad, y se os dará; medida buena, apretada, remecida, y ____...»",
+       "respuestaCorrecta": "rebosando",
+       "distractores": [
+        "completa",
+        "abundante",
+        "justa"
+       ],
+       "referencia": "Lucas 6:38",
+       "explicacion": "Cristo recompensó con abundancia el uso de la barca de Pedro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurriría si los hombres de vida humilde fueran estimulados a servir?",
+       "respuestaCorrecta": "Habría cien personas trabajando para Cristo donde hay una",
+       "distractores": [
+        "Los dirigentes perderían toda su autoridad sobre el pueblo",
+        "Se multiplicarían las divisiones dentro de la iglesia entera",
+        "Nada cambiaría en la iglesia ni en el mundo de nuestros días"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "Ninguna mano refrenadora debería reprimir su celo.",
+       "pergamino": "Paráfrasis del capítulo 25: Si los hombres de vida humilde fuesen estimulados a hacer todo el bien que podrían, y ninguna mano refrenadora reprimiese su celo, habría cien personas trabajando para Cristo donde hay actualmente una sola. Dios toma a los hombres como son y los educa para su servicio si quieren entregarse a él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 5:11, ¿qué hicieron los discípulos al llegar a tierra?",
+       "respuestaCorrecta": "Lo dejaron todo y le siguieron",
+       "distractores": [
+        "Volvieron a sus casas con la pesca",
+        "Vendieron los barcos y esperaron",
+        "Se quedaron a repartir los peces"
+       ],
+       "referencia": "Lucas 5:11",
+       "explicacion": "El que llama provee: antes los había asegurado con la pesca."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que Cristo hace en el discípulo consagrado:",
+       "secuenciaCorrecta": [
+        "El Espíritu vivifica todas sus facultades",
+        "La mente se desarrolla armoniosamente",
+        "El carácter débil se transforma en fuerte y firme",
+        "Llega a ser semejante a Cristo en mente y carácter"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 25",
+       "explicacion": "La devoción continua establece una relación íntima entre Jesús y su discípulo.",
+       "pergamino": "Paráfrasis del capítulo 25: Recibido en el alma, el Espíritu de Dios vivifica todas las facultades. La mente consagrada sin reserva se desarrolla armoniosamente y se fortalece, y el carácter vacilante se vuelve firme. La devoción continua une tan íntimamente al discípulo con Jesús que llega a parecerse a él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...AAA......AAA...",
+      "..AAAAAA..AAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      "AAAAAAAAAAAAAAAAAA",
+      ".aaaaaaaaaaaaaaaa.",
+      "..................",
+      "..C...C....C...C..",
+      "...C...C..C...C...",
+      "..C...C....C...C..",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "En Capernaúm",
+   "nombreCorto": "CAPERNAÚM",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Plaza de Capernaúm",
+   "fuente": "Capítulo 26 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Les enseñaba como quien tiene autoridad: su palabra libera, sana y llena de vida.",
+   "piezaReferencia": "Marcos 1:22",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Su ciudad",
+     "jefe": "LA ENSEÑANZA FRÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un escriba que lee un rollo de memoria sin levantar la vista.",
+      "mentira": "«Basta repetir las tradiciones de los ancianos.»",
+      "comoVencerlo": "Los escribas enseñaban como una lección de memoria; Jesús, con autoridad y vida (cap. 26)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Capernaúm era buen centro para la obra del Salvador?",
+       "respuestaCorrecta": "Estaba en un camino de mucho tránsito entre las naciones",
+       "distractores": [
+        "Porque allí no vivía ningún fariseo",
+        "Porque estaba junto al templo de Jerusalén según los escribas",
+        "Porque tenía el mayor mercado de Galilea"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Sus lecciones serían llevadas a otras naciones y a muchas familias.",
+       "pergamino": "Paráfrasis del capítulo 26: Capernaúm estaba sobre el camino de Damasco a Jerusalén, Egipto y el Mediterráneo. Gente de muchos países y clases sociales pasaba por ella, y Jesús podía encontrar allí a representantes de todas las naciones. Así se fomentaría la investigación de las profecías y su misión sería presentada al mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:22):\n«...les enseñaba como quien tiene ____, y no como los escribas.»",
+       "respuestaCorrecta": "potestad",
+       "distractores": [
+        "sabiduría",
+        "ternura",
+        "ciencia"
+       ],
+       "referencia": "Marcos 1:22",
+       "explicacion": "Su palabra tenía autoridad y vida propia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la enseñanza de los escribas y ancianos, según el capítulo?",
+       "respuestaCorrecta": "Fría y formalista, como una lección de memoria",
+       "distractores": [
+        "Apasionada pero poco clara para el pueblo común",
+        "Llena de ejemplos tomados de la naturaleza y del campo",
+        "Centrada en la ley de Moisés y en los profetas antiguos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Habían sustituido la Palabra por sus ideas y tradiciones.",
+       "pergamino": "Paráfrasis del capítulo 26: Sin inspiración de Dios, los escribas profesaban explicar la ley en la rutina de las ceremonias, pero su palabra no tenía poder vital. Hablaban con duda y vacilación, como si las Escrituras pudieran significar una cosa o la opuesta. Jesús, en cambio, presentaba las Escrituras como autoridad indudable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 4:32, ¿qué hacía la gente al oír su doctrina?",
+       "respuestaCorrecta": "Se maravillaba, porque su palabra era con potestad",
+       "distractores": [
+        "Discutía con él sobre las tradiciones de los ancianos",
+        "Pedía una señal del cielo antes de creer en él",
+        "Se retiraba en silencio sin comprender nada de nada"
+       ],
+       "referencia": "Lucas 4:32",
+       "explicacion": "Era un contraste evidente con los demás maestros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la llegada de Jesús a Capernaúm:",
+       "secuenciaCorrecta": [
+        "Jesús establece su morada en Capernaúm, «su ciudad»",
+        "Allí encuentra a gente de muchas naciones",
+        "Los ángeles preparan los corazones para recibirlo",
+        "Llena la sinagoga el sábado y muchos no pueden entrar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Todo el cielo estaba conmovido de interés por su ministerio.",
+       "pergamino": "Paráfrasis del capítulo 26: Capernaúm llegó a ser conocida como «su ciudad». Como estaba en una ruta de mucho tránsito, Jesús podía encontrar allí a gente de toda clase. Los ángeles preparaban los corazones, y cuando el pueblo supo que el Maestro estaba allí, toda la ciudad se conmovió y la sinagoga se llenó en sábado."
+      }
+     ],
+     "dibujo": [
+      "SSSSSSSSSSSSSSSSSS",
+      "Ss..............sS",
+      "S...r........r...S",
+      "S...rr.KKKK.rr...S",
+      "S....rKKKKKKr....S",
+      "S.....KRKKRK.....S",
+      "Ss....KKKKKK....sS",
+      "S.SSs.KKWWKK.sSS.S",
+      "S...SsKKKKKKsS...S",
+      "S....KKKKKKKK....S",
+      "S....KSSSSSSK....S",
+      "S....KK....KK....S",
+      "SKKKKKKKKKKKKKKKKS",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El Maestro del pueblo",
+     "jefe": "LA DOCTRINA SIN ILUSTRAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rollo cerrado junto a lirios, aves y una semilla que nadie mira.",
+      "mentira": "«La verdad solo se explica con palabras difíciles.»",
+      "comoVencerlo": "Jesús tomaba sus ilustraciones de lo cotidiano: las aves, los lirios, la semilla, el pastor (cap. 26)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde tomaba Jesús sus ilustraciones?",
+       "respuestaCorrecta": "De las cosas de la vida diaria que sus oyentes conocían",
+       "distractores": [
+        "De las enseñanzas de los rabinos",
+        "De las obras de los filósofos griegos según los escribas",
+        "De los rollos de la ley ceremonial"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Cada vez que veían esas cosas, recordaban sus palabras.",
+       "pergamino": "Paráfrasis del capítulo 26: Las aves del aire, los lirios del campo, la semilla, el pastor y las ovejas eran los objetos con que Cristo ilustraba la verdad inmortal. Sus ilustraciones eran sencillas pero profundas, y desde entonces, siempre que los oyentes veían estas cosas, recordaban sus palabras."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 50:4):\n«...para saber hablar en sazón palabra al ____.»",
+       "respuestaCorrecta": "cansado",
+       "distractores": [
+        "sabio",
+        "fuerte ya",
+        "rico"
+       ],
+       "referencia": "Isaías 50:4",
+       "explicacion": "Jesús variaba su mensaje según su auditorio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué características tenía el lenguaje de Jesús, según el capítulo?",
+       "respuestaCorrecta": "Era puro, refinado y claro como un arroyo cristalino",
+       "distractores": [
+        "Era solemne y reservado a los eruditos según los escribas",
+        "Era vago para evitar ofender",
+        "Era técnico y lleno de citas rabínicas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Hacía hermosa la verdad presentándola de manera directa y sencilla.",
+       "pergamino": "Paráfrasis del capítulo 26: Su lenguaje era puro, refinado y claro como un arroyo cristalino, y su hablar sonaba como música a quienes estaban acostumbrados a las voces monótonas de los rabinos. Nunca adulaba a los hombres: los más educados quedaban encantados y los indoctos obtenían siempre provecho."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 7:29, ¿cómo enseñaba Jesús a las multitudes?",
+       "respuestaCorrecta": "Como quien tiene autoridad, y no como los escribas",
+       "distractores": [
+        "Como un maestro más de la ley",
+        "Con citas de los rabinos antiguos",
+        "Sin tomar posición sobre la verdad según los escribas"
+       ],
+       "referencia": "Mateo 7:29",
+       "explicacion": "La autoridad de su palabra lo diferenciaba de los demás maestros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo conquistaba Jesús a su auditorio:",
+       "secuenciaCorrecta": [
+        "Se encontraba con la gente en su propio terreno",
+        "Presentaba la verdad de la manera más sencilla",
+        "Sorprendía con ilustraciones tomadas de la vida diaria",
+        "Llegaba al corazón con compasión y sin adulación"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Los afligidos sentían que vinculaba su interés con los suyos.",
+       "pergamino": "Paráfrasis del capítulo 26: Jesús se encontraba con la gente en su terreno, como quien conoce sus perplejidades. Hacía bella la verdad presentándola con sencillez y la grababa con ilustraciones de lo cotidiano. Sin adular a nadie, su tierna compasión caía como un toque sanador sobre los corazones cansados."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......GGGGG.......",
+      "......WWWWW.......",
+      "......WKWKW.......",
+      "......WWKWW...G...",
+      "......WWWWW..GYG..",
+      ".....WWWWWWW.G.G..",
+      "....WWWWWWWWWGYG..",
+      "...ssWWWWWWWss.G..",
+      "..sWWWWWWWWWWWWs..",
+      ".sWWWWWWWWWWWWWWs.",
+      "sWWWWWWWWWWWWWWWWs",
+      ".sssWWWsssWWWsss..",
+      "....sss...sss....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El endemoniado de la sinagoga",
+     "jefe": "EL DOMINIO DEL DEMONIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura encadenada con una sombra detrás de sus ojos y una mano de luz que se acerca.",
+      "mentira": "«Una vez que has caído, no hay libertad posible.»",
+      "comoVencerlo": "El demonio testificó del poder de Cristo; el cautivo fue libertado por una palabra de autoridad (cap. 26)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál era el propósito de Satanás al conducir a su víctima a la sinagoga?",
+       "respuestaCorrecta": "Interrumpir a Jesús y desviar la atención de sus palabras",
+       "distractores": [
+        "Atacar a los escribas y a los ancianos que lo escuchaban allí",
+        "Destruir la sinagoga con todos los que estaban dentro de ella",
+        "Revelar a toda la gente de Capernaúm quién era Jesús en verdad"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Pero Jesús reprendió al demonio: «Enmudece, y sal de él».",
+       "pergamino": "Paráfrasis del capítulo 26: Mientras Jesús hablaba del reino y de su misión de libertar a los cautivos de Satanás, un grito de terror interrumpió el culto. La gente dejó de oír sus palabras: ese era el propósito de Satanás. Jesús reprendió al demonio, que salió sin hacer daño alguno al hombre, y la gente quedó asombrada ante su autoridad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:25):\n«Y Jesús le riñó, diciendo: ____, y sal de él.»",
+       "respuestaCorrecta": "Enmudece",
+       "distractores": [
+        "Retírate",
+        "Huye",
+        "Calla"
+       ],
+       "referencia": "Marcos 1:25",
+       "explicacion": "Jesús impuso silencio al demonio y lo expulsó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿cómo llegó este hombre a ser dominado por Satanás?",
+       "respuestaCorrecta": "Se entregó a los placeres hasta perder el dominio propio",
+       "distractores": [
+        "Heredó la posesión de su familia desde varias generaciones",
+        "Fue castigado por los fariseos por creer en Jesús y su obra",
+        "Nunca tuvo conciencia de lo que hacía ni de su estado real"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "El placer fascinante de los comienzos termina en la desesperación.",
+       "pergamino": "Paráfrasis del capítulo 26: Fascinado por los placeres del pecado, quiso hacer de su vida una diversión y no pensó que se volvería un terror para el mundo. La intemperancia y la frivolidad pervirtieron sus nobles atributos y Satanás lo dominó. Cuando quiso recuperar su virilidad, ya era tarde y se hallaba impotente en las garras del maligno."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«¿Qué palabra es ésta, que con autoridad y potencia manda a los espíritus inmundos?». ¿Quiénes lo dijeron?",
+       "respuestaCorrecta": "Los presentes en la sinagoga, asombrados",
+       "distractores": [
+        "Los escribas, burlándose según los escribas",
+        "Los discípulos de Juan",
+        "Los soldados romanos"
+       ],
+       "referencia": "Lucas 4:36",
+       "explicacion": "La muchedumbre reconoció la autoridad sobre el mundo espiritual."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que le ocurrió al endemoniado:",
+       "secuenciaCorrecta": [
+        "Se entregó al placer y a la frivolidad",
+        "Satanás lo dominó por completo",
+        "En presencia de Jesús, un rayo de luz atravesó su tiniebla",
+        "Jesús lo libertó y él alabó a Dios entre lágrimas de gratitud"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Ningún clamor de un alma en necesidad queda sin ser oído, aunque no se exprese en palabras.",
+       "pergamino": "Paráfrasis del capítulo 26: La intemperancia y la frivolidad lo llevaron a depender del mal hasta ser dominado. Ante Jesús, un rayo de luz le hizo desear la libertad, aunque el demonio resistía. Jesús habló con autoridad y lo libertó: sus ojos, antes de locura, brillaron de inteligencia y cayeron lágrimas de agradecimiento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...BBBBBBBBBBBB...",
+      "..BbPPPPPPPPPPBK..",
+      "..BbBBBBBBBBBBBK..",
+      "..BbBRRBBBBRRBBK..",
+      "SSSSSSSSSSSSSSSSSS",
+      "..BbBBBBrrrBBBBK..",
+      "..BbBBBrrGrrBBBK..",
+      "..BbBBBBrrrBBBBK..",
+      "SSSSSSSSSSSSSSSSSS",
+      "..BbBBBBBBBBBBBK..",
+      "..BbPPPPPPPPPPBK..",
+      "...BBBBBBBBBBBB...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La palabra que vence",
+     "jefe": "EL ENEMIGO DISFRAZADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un ángel de luz con una sombra de cuernos tras sus alas, ante una Biblia abierta.",
+      "mentira": "«Duda de la Biblia: así encontrarás luz en otras fuentes.»",
+      "comoVencerlo": "Cristo venció por la Palabra; quien la pierde queda expuesto a espíritus de error (cap. 26)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el medio por el cual se puede vencer al maligno?",
+       "respuestaCorrecta": "El poder de la Palabra, como lo hizo Cristo",
+       "distractores": [
+        "La fuerza de voluntad personal según los escribas",
+        "Los ritos de los sacerdotes",
+        "El aislamiento de la sociedad"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Dios no domina nuestra mente sin nuestro consentimiento.",
+       "pergamino": "Paráfrasis del capítulo 26: Los dirigentes de Israel descuidaron el único medio por el que podían resistir a los malos espíritus: la Palabra de Dios, con la cual Cristo venció al maligno. La estudiaban solo para sostener sus tradiciones, le hacían expresar sentidos que Dios no le había dado y negaban verdades esenciales. Así se propagaba la incredulidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 8:32):\n«Y conoceréis la verdad, y la verdad os ____.»",
+       "respuestaCorrecta": "libertará",
+       "distractores": [
+        "salvará",
+        "guardará ya",
+        "enseñará"
+       ],
+       "referencia": "Juan 8:32",
+       "explicacion": "Es la promesa por la cual cualquiera puede vencer el dominio del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consecuencia tiene minar la fe en la Biblia como Palabra de Dios?",
+       "respuestaCorrecta": "Los hombres buscan luz y poder en otras fuentes engañosas",
+       "distractores": [
+        "Se fortalece la unidad de la iglesia en todos los países",
+        "Se evita el fanatismo religioso en todas las congregaciones",
+        "Se obtiene una comprensión más profunda de las Escrituras"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "Quienes rechazan las restricciones de la Palabra quedan sin defensas.",
+       "pergamino": "Paráfrasis del capítulo 26: Una vez que Satanás ha minado la fe en la Biblia, conduce a los hombres a otras fuentes en busca de luz y poder. Las críticas y especulaciones sobre las Escrituras abren la puerta al espiritismo y la teosofía, formas modernas del antiguo paganismo, y muchos quedan dominados por una voluntad más fuerte que la suya."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 49:24, ¿qué pregunta hace Dios sobre la presa del valiente?",
+       "respuestaCorrecta": "«¿Será quitada la presa al valiente?»",
+       "distractores": [
+        "«¿Quién resistirá a mi ira?»",
+        "«¿Dónde está tu fortaleza?»",
+        "«¿Quién abrirá las puertas del cautivo?»"
+       ],
+       "referencia": "Isaías 49:24",
+       "explicacion": "Dios responde que la cautividad será quitada al valiente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo la incredulidad prepara el dominio del mal:",
+       "secuenciaCorrecta": [
+        "Se estudia la Palabra solo para sostener tradiciones",
+        "Se le hace decir lo que Dios no dijo",
+        "Se despoja a la Biblia de su poder regenerador",
+        "Se abre la puerta a los espíritus mentirosos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 26",
+       "explicacion": "La historia se repite en nuestros días.",
+       "pergamino": "Paráfrasis del capítulo 26: Los dirigentes judíos estudiaban la Palabra para sostener sus tradiciones y la interpretaban con explicaciones místicas que oscurecían lo claro. La Palabra perdió su poder y los malos espíritus hacían su voluntad. Hoy, quienes disecan la Biblia y dan más autoridad a sus opiniones abren las puertas al espiritismo."
+      }
+     ],
+     "dibujo": [
+      ".......AA.........",
+      "......A..A........",
+      ".......AA.........",
+      "...aaaaaaaaaaaa...",
+      "...aAAAAAAAAAAa...",
+      "....AAAAAAAAAA....",
+      "....ARRAAAARRA....",
+      "....AAAAAAAAAA....",
+      "....APKPKPKPKA....",
+      "....APPPPPPPPA....",
+      "....AAAAAAAAAA....",
+      "...aaaaaaaaaaaa...",
+      "..aaaaaaaaaaaaaa..",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "nombre": "«Puedes limpiarme»",
+   "nombreCorto": "PUEDES LIMPIARME",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Vestidura Limpia",
+   "fuente": "Capítulo 27 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "«Señor, si quieres, puedes limpiarme»: Jesús lo tocó y respondió «Quiero; sé limpio».",
+   "piezaReferencia": "Marcos 1:40-41",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El clamor «¡Inmundo!»",
+     "jefe": "EL DESTIERRO DEL LEPROSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre cubierto de harapos que avisa con una campana mientras la gente huye.",
+      "mentira": "«Su mal es castigo de Dios: aléjate de él.»",
+      "comoVencerlo": "La lepra simbolizaba el pecado; el leproso se atrevió a acercarse a Cristo y fue limpiado (cap. 27)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la lepra era vista como símbolo del pecado?",
+       "respuestaCorrecta": "Era arraigada, incurable por medios humanos y mortífera",
+       "distractores": [
+        "Porque solo afectaba a los idólatras de aquellos tiempos",
+        "Porque se contagiaba con solo mirar a la persona enferma",
+        "Porque solo el sacerdote podía sanarla en el templo santo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Los judíos la llamaban «el azote» y «el dedo de Dios».",
+       "pergamino": "Paráfrasis del capítulo 27: La lepra era la más temida de las enfermedades de Oriente: incurable y contagiosa, con efectos horribles. Los judíos la consideraban un castigo por el pecado. Profundamente arraigada y mortífera, era símbolo del pecado, y el leproso era despedido de las habitaciones de los hombres como si estuviera ya muerto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:40):\n«...Si ____, puedes limpiarme.»",
+       "respuestaCorrecta": "quieres",
+       "distractores": [
+        "pudieras",
+        "debes",
+        "puedes"
+       ],
+       "referencia": "Marcos 1:40",
+       "explicacion": "El leproso no dudó del poder de Jesús, sino que apeló a su voluntad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obligaciones imponía la ley ritual al leproso?",
+       "respuestaCorrecta": "Aislarse, rasgar sus vestiduras y gritar «¡Inmundo!»",
+       "distractores": [
+        "Vivir en el templo bajo la vigilancia de los levitas",
+        "Pagar una multa a los sacerdotes en cada luna nueva",
+        "Llevar una señal de ceniza sobre la frente toda su vida"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Ni aun los reyes estaban exentos: debían entregar el cetro y huir.",
+       "pergamino": "Paráfrasis del capítulo 27: Si los sacerdotes lo declaraban leproso, era aislado de su familia y de la congregación y obligado a anunciar su calamidad: rasgar vestiduras y hacer resonar la alarma. Lo que tocaba quedaba inmundo. Un monarca leproso debía entregar el cetro y huir de la sociedad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Levítico 13:45, ¿qué debía pregonar el leproso?",
+       "respuestaCorrecta": "«¡Inmundo! ¡inmundo!»",
+       "distractores": [
+        "«¡Apártense de mí!»",
+        "«¡Dios me ha castigado!»",
+        "«¡Misericordia, Señor!»"
+       ],
+       "referencia": "Levítico 13:45",
+       "explicacion": "El leproso era un desterrado vivo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fe del leproso hacia Jesús:",
+       "secuenciaCorrecta": [
+        "Oye de las obras de Jesús y empieza a creer",
+        "Decide buscar al Salvador aunque no podía entrar en las ciudades",
+        "Se acerca entre la gente que retrocede con horror",
+        "Cae a sus pies y clama «Señor, si quieres, puedes limpiarme»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "No veía a la gente: veía solo al Hijo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 27: A pesar de las restricciones, la fe nació en su corazón al oír de las obras de Jesús. Se abrió camino hacia él aunque la multitud retrocedía de horror, y olvidó el temor de todos. Solo veía al Hijo de Dios, y cayendo a sus pies le rogó su limpieza."
+      }
+     ],
+     "dibujo": [
+      "...G.......G......",
+      "..GGG.....GGG.....",
+      "..GRG.....GRG.....",
+      "..GGG.....GGG.....",
+      ".GGGGG...GGGGG....",
+      "..G.G.....G.G.....",
+      ".SSSSSSSSSSSSSS...",
+      "..BBBBBBBBBBBBB.BB",
+      ".BBBBBBBBBBBBBBBBK",
+      ".BBBBBBBBBBBBBB.BB",
+      "..B..B.....B..B...",
+      "..B..B.....B..B...",
+      "..b..b.....b..b...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "«Quiero; sé limpio»",
+     "jefe": "EL TOQUE QUE CONTAMINA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mano limpia que se acerca a otra enferma sin mancharse.",
+      "mentira": "«Si lo tocas, quedarás inmundo tú también.»",
+      "comoVencerlo": "Jesús tocó al leproso sin contaminarse: su toque da vida y quita la lepra del pecado (cap. 27)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando Jesús tocó al leproso?",
+       "respuestaCorrecta": "No se contaminó, y su toque impartió poder vivificador",
+       "distractores": [
+        "Quedó inmundo por siete días, según mandaba la ley ritual",
+        "Debió purificarse en el templo antes de seguir enseñando",
+        "Perdió parte de su poder divino al tocar al hombre enfermo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "La lepra fue quitada: su carne quedó como la de un niño sano.",
+       "pergamino": "Paráfrasis del capítulo 27: Los discípulos trataron de impedir que Jesús lo tocase porque quien tocaba a un leproso quedaba inmundo. Pero Jesús no recibió ninguna contaminación: su toque impartió un poder vivificador. La superficie escamosa desapareció y fue reemplazada por el suave color rosado de la piel de un niño sano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:41):\n«Y Jesús, teniendo ____ de él, extendió su mano, y le tocó...»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "compasión ya",
+        "lástima",
+        "ternura"
+       ],
+       "referencia": "Marcos 1:41",
+       "explicacion": "Su respuesta nació de su corazón compasivo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué ilustra la curación de la lepra la obra de Cristo?",
+       "respuestaCorrecta": "Con la limpieza del alma, imposible al hombre",
+       "distractores": [
+        "Con la sanidad de todo mal físico que aflige a los hombres",
+        "Con el cumplimiento exacto de todo el ritual de purificación",
+        "Con el poder de Cristo sobre toda la naturaleza y los mares"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Quien diga con fe «Señor, si quieres, puedes limpiarme» oirá «Quiero: sé limpio».",
+       "pergamino": "Paráfrasis del capítulo 27: La lepra del pecado es arraigada, mortífera e imposible de eliminar por el poder humano. Pero Jesús, al venir a morar en la humanidad, no se contamina: su presencia tiene poder para sanar al pecador. Quien caiga a sus pies con fe oirá su respuesta: «Quiero: sé limpio»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Juan 1:9, ¿qué hace Dios cuando confesamos nuestros pecados?",
+       "respuestaCorrecta": "Nos perdona y nos limpia de toda maldad",
+       "distractores": [
+        "Nos aparta hasta ser dignos",
+        "Nos exige una ofrenda mayor",
+        "Nos da un plazo para reparar según los escribas"
+       ],
+       "referencia": "1 Juan 1:9",
+       "explicacion": "Dios es fiel y justo para perdonar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la curación del leproso:",
+       "secuenciaCorrecta": [
+        "El leproso clama a los pies de Jesús",
+        "Jesús extiende la mano y lo toca",
+        "Dice «Quiero: sé limpio» y la lepra desaparece",
+        "Le manda mostrarse al sacerdote con la ofrenda de Moisés"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Sin la declaración del sacerdote, no podría volver a su familia y a la sociedad.",
+       "pergamino": "Paráfrasis del capítulo 27: Jesús tocó al hombre y dijo «Quiero: sé limpio». De inmediato su carne se sanó y los nervios y músculos se restauraron. Jesús lo mandó al templo con la ofrenda de la ley, para que los sacerdotes lo examinaran antes de que les llegara rumor alguno del milagro y pudieran dar un fallo imparcial."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGG....",
+      "..G...G.G.G...G...",
+      "..G..GGGGGGG..G...",
+      "...G.FFFFFFF.G....",
+      ".....FRFFFRF......",
+      ".....FFFFFFF......",
+      ".....FFbbbFF......",
+      "......bbbbb.......",
+      "...VVVVVVVVVVVV...",
+      ".FFVVVVGVVVVVVFF..",
+      "...VVVVGVVVVVV....",
+      "...VVVVGVVVVVV....",
+      "..VVVVVGVVVVVVV...",
+      "..VVVVVVVVVVVVV..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El paralítico del techo",
+     "jefe": "LA CARGA DEL PECADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una camilla que baja por el techo abierto de una casa llena de gente.",
+      "mentira": "«Tu enfermedad es castigo: no hay esperanza para ti.»",
+      "comoVencerlo": "Más que la salud física, el paralítico anhelaba el perdón; Cristo se lo dio primero (cap. 27)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deseaba más el paralítico al buscar a Jesús?",
+       "respuestaCorrecta": "El alivio de su carga de pecado y la seguridad del perdón",
+       "distractores": [
+        "Recuperar solo el uso de sus piernas",
+        "Recibir una ofrenda de los sacerdotes como pensaban muchos",
+        "Poder viajar a Jerusalén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Estaría contento de vivir o morir, según fuese la voluntad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 27: Su enfermedad provenía de una vida de pecado y el remordimiento amargaba sus sufrimientos. Los fariseos lo habían declarado incurable. Pero sus amigos le dieron esperanza, y más que la curación física, él anhelaba el perdón y la paz con el Cielo. Con eso estaría contento de vivir o de morir."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 2:5):\n«...dice al paralítico: Hijo, tus ____ te son perdonados.»",
+       "respuestaCorrecta": "pecados",
+       "distractores": [
+        "culpas ya",
+        "males",
+        "faltas"
+       ],
+       "referencia": "Marcos 2:5",
+       "explicacion": "Jesús sanó primero el alma antes que el cuerpo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los amigos al no poder entrar por la multitud?",
+       "respuestaCorrecta": "Abrieron un boquete en el techo y lo bajaron a Jesús",
+       "distractores": [
+        "Esperaron fuera hasta que terminó la reunión de Jesús",
+        "Pidieron a Jesús que saliera a la calle a atenderlos allí",
+        "Regresaron al día siguiente cuando hubiera menos gente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "La fe sencilla halló un camino donde parecía no haberlo.",
+       "pergamino": "Paráfrasis del capítulo 27: Tan densa era la muchedumbre que no podían llegar siquiera al alcance de la voz de Jesús. Por indicación del enfermo, sus amigos lo llevaron al techo de la casa de Pedro, abrieron un boquete y lo bajaron a los pies de Cristo. El discurso quedó interrumpido y Jesús miró el rostro entristecido."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«Blasfemias dice. ¿Quién puede perdonar pecados, sino solo Dios?». ¿Quiénes lo pensaron?",
+       "respuestaCorrecta": "Los fariseos y doctores de la ley presentes",
+       "distractores": [
+        "Los discípulos de Jesús",
+        "Los amigos del paralítico según los escribas",
+        "Los familiares de Pedro"
+       ],
+       "referencia": "Marcos 2:7",
+       "explicacion": "Habían venido como espías, buscando un motivo para acusarlo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sanidad del paralítico:",
+       "secuenciaCorrecta": [
+        "Sus amigos lo llevan a la casa de Pedro, llena de gente",
+        "Lo bajan por el techo a los pies de Jesús",
+        "Jesús le dice «Confía, hijo; tus pecados te son perdonados»",
+        "Le manda levantarse y el hombre sale cargando su lecho"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Para mostrar que el Hijo del hombre tiene potestad en la tierra de perdonar pecados.",
+       "pergamino": "Paráfrasis del capítulo 27: Jesús vio la fe del enfermo y le dio el perdón, y su carga de desesperación se desvaneció. Ante la objeción de los fariseos, mostró su poder con otra orden: «Levántate, toma tu cama, y vete a tu casa». El hombre se puso de pie con fuerza juvenil y salió delante de todos, y todos glorificaron a Dios."
+      }
+     ],
+     "dibujo": [
+      "........A.........",
+      ".......A.A........",
+      "........A.........",
+      ".......A..........",
+      "........K.........",
+      ".....ggggggg......",
+      "...ggggggggggg....",
+      "..gggRRgggRRggg...",
+      "..ggggggggggggggg.",
+      "..ggggKKKKggggg.gg",
+      "...ggggggggggg..g.",
+      "....gggggggggggg..",
+      "......bbbbb.......",
+      ".....bbbbbbb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La peor de las enfermedades",
+     "jefe": "LA INCREDULIDAD DE LOS RABINOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un grupo de rabinos de brazos cruzados junto a un hombre que se levanta sano.",
+      "mentira": "«Mejor atrincherarse en la tradición que reconocer a Jesús.»",
+      "comoVencerlo": "Cuanto más convincente era la prueba, más se atrincheraban en la incredulidad (cap. 27)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los fariseos no reconocieron el poder divino de Jesús?",
+       "respuestaCorrecta": "No sentían necesidad y se atrincheraron en la incredulidad",
+       "distractores": [
+        "No habían visto ningún milagro de Jesús en toda Galilea y Judea",
+        "Creían en su poder, pero no querían creer en su Padre celestial",
+        "No entendieron bien el idioma arameo en que Jesús les hablaba"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "La lepra y la parálisis no eran tan terribles como el fanatismo y la incredulidad.",
+       "pergamino": "Paráfrasis del capítulo 27: El Espíritu de vida se cernía sobre la asamblea, pero los fariseos y doctores no discernían su presencia: no sentían necesidad alguna y la curación no era para ellos. Cuanto más convincente era la prueba de su poder de perdonar pecados, tanto más firmemente se atrincheraban en la incredulidad, y salieron a inventar nuevas maquinaciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 5:14):\n«...que si demandáremos alguna cosa conforme á su ____, él nos oye.»",
+       "respuestaCorrecta": "voluntad",
+       "distractores": [
+        "justicia",
+        "palabra",
+        "promesa"
+       ],
+       "referencia": "1 Juan 5:14",
+       "explicacion": "Pedir liberación del pecado siempre está conforme a su voluntad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia hay entre pedir bendiciones terrenales y pedir liberación del pecado?",
+       "respuestaCorrecta": "Lo terrenal puede dilatarse; el perdón del pecado se concede",
+       "distractores": [
+        "Ambas se responden siempre de inmediato y sin demora alguna",
+        "Ambas pueden ser negadas por Dios si falta algún mérito propio",
+        "La liberación del pecado se concede solo a quienes lo merecen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Dios quiere limpiarnos del pecado y hacernos sus hijos.",
+       "pergamino": "Paráfrasis del capítulo 27: Al pedir bendiciones terrenales, la respuesta puede dilatarse o Dios puede darnos algo diferente de lo que pedimos. Pero no sucede así cuando pedimos liberación del pecado: él quiere limpiarnos, hacernos hijos suyos y habilitarnos para una vida santa. Cristo se dio a sí mismo por nuestros pecados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 6:7, ¿qué ocurrió con muchos sacerdotes después de la ascensión?",
+       "respuestaCorrecta": "Una gran multitud de ellos obedecía a la fe",
+       "distractores": [
+        "Se opusieron aún más a los apóstoles según los escribas",
+        "Abandonaron Jerusalén",
+        "Se dividieron en sectas"
+       ],
+       "referencia": "Hechos 6:7",
+       "explicacion": "La luz que parecía rechazada no fue dada en vano."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto del testimonio del leproso sanado:",
+       "secuenciaCorrecta": [
+        "Jesús lo envía a los sacerdotes con la ofrenda de la ley",
+        "Los sacerdotes lo examinan y certifican su curación",
+        "La sentencia queda registrada públicamente como testimonio",
+        "Tras la ascensión, muchos sacerdotes obedecen a la fe"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 27",
+       "explicacion": "Tuvieron oportunidad de conocer la verdad y sacar provecho de la luz.",
+       "pergamino": "Paráfrasis del capítulo 27: Los mismos sacerdotes que habían condenado al leproso al destierro certificaron su curación. Esa sentencia pública fue un testimonio permanente a favor de Cristo, y probó que la acusación de oponerse a la ley de Moisés era falsa. Muchos corazones fueron conmovidos aunque por un tiempo no dieron señal, y luego muchos sacerdotes obedecieron a la fe."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....c......c......",
+      "...cUc....cUc.....",
+      "..cUUUc..cUUUc....",
+      ".cUUUUUccUUUUUc...",
+      "cUUURRUUUURRUUUc..",
+      "UUUUUUUUUUUUUUUUc.",
+      "UUNNNNNNNNNNNNUUU.",
+      "UNNuNNNNuNNNNuNNUU",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNuNNNNuNNNNNuNNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -8,7 +8,7 @@ export function PADT(t){
  const p=Math.ceil(parseFloat(t.style.fontSize)*0.4);
  t.updateDisplayOrigin=function(){const q=this.padding.top;this._displayOriginX=this.originX*this.width;this._displayOriginY=this.originY*(this.height-q)+q;return this};
  t.setPadding(t.padding.left,p,t.padding.right,t.padding.bottom);return t}
-export const T=(sc,x,y,s,o)=>PADT(sc.add.text(x,y,s,Object.assign({fontFamily:F,fontSize:'10px',color:'#f4e4bc',align:'center'},o||{}))).setOrigin(.5);
+export const T=(sc,x,y,s,o)=>PADT(sc.add.text(x,y,s,Object.assign({fontFamily:F,fontSize:'10px',color:'#f4e4bc',align:'center',lineSpacing:4},o||{}))).setOrigin(.5);
 export function btn(sc,x,y,w,h,label,fill,cb,fs){
  const r=sc.add.rectangle(x,y,w,h,fill).setStrokeStyle(3,0x8d82c4).setInteractive({useHandCursor:true});
  const t=T(sc,x,y,label,{fontSize:fs||'9px',wordWrap:{width:w-16}});

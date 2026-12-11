@@ -13,7 +13,7 @@ export class Camino extends Phaser.Scene{
   const P=this,d=P.d;stars(P);
   const pool=EVENTOS.filter(e=>e!==ultimo);P.ev=d.ev||Phaser.Utils.Array.GetRandom(pool);ultimo=P.ev;
   T(P,180,28,(ETQ[P.LB]||'unidad').toUpperCase()+' '+(d.b+1)+' · NIVEL '+(P.lv+1),{fontSize:'9px',color:'#f2b632'});
-  P.add.rectangle(180,362,360,4,0x4a3f78);
+  P.suelo=P.add.rectangle(180,362,360,4,0x4a3f78);
   P.hero=P.add.image(-30,336,d.hero.k).setDepth(5);
   P.tweens.add({targets:P.hero,x:70,duration:1400,onComplete:()=>P[P.ev]()});
   btn(P,180,610,140,26,'SALTAR >',0x251d44,()=>P.ir(),'8px');
@@ -36,7 +36,7 @@ export class Camino extends Phaser.Scene{
  }
  // Tres sendas: seguro, atajo con riesgo u ofrenda
  bifurcacion(){
-  const P=this;P.tit.setText('EL CAMINO SE DIVIDE');P.cuerpo.setY(140).setText('Elige por dónde seguir.\nLo que elijas te acompaña a la batalla.');
+  const P=this;P.tit.setText('EL CAMINO SE DIVIDE');P.hero.setVisible(false);P.suelo.setVisible(false);P.cuerpo.setY(140).setText('Elige por dónde seguir.\nLo que elijas te acompaña a la batalla.');
   const op=[
    ['SENDA SEGURA\n+15 LUZ',{luz:15,txt:'+15 LUZ'}],
    ['ATAJO PELIGROSO\n+35 LUZ, pero empiezas con 4 vidas',{luz:35,hp:-1,txt:'+35 LUZ, −1 vida'}],

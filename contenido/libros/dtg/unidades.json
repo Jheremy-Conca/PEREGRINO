@@ -15014,6 +15014,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 40,
+   "nombre": "Una noche sobre el lago",
+   "nombreCorto": "NOCHE SOBRE EL LAGO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Ancla de la Barca",
+   "fuente": "Capítulo 40 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Mas luego Jesús les habló, diciendo: Confiad, yo soy; no tengáis miedo.",
+   "piezaReferencia": "Mateo 14:27",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El intento de coronarlo",
+     "jefe": "LA CORONA DE LA MULTITUD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una muchedumbre con una corona de oro en alto frente a un hombre que da un paso atrás.",
+      "mentira": "«Acepta el trono ahora: el pueblo lo pide y Roma tiembla.»",
+      "comoVencerlo": "Jesús detuvo el movimiento que habría traído violencia y estorbado su reino espiritual (cap. 40)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quiso hacer la multitud después del milagro de los panes?",
+       "respuestaCorrecta": "Tomarlo por fuerza y proclamarlo rey",
+       "distractores": [
+        "Seguirlo a Jerusalén para la Pascua",
+        "Pedirle que predicara en la sinagoga",
+        "Regresar a sus casas en silencio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Creían ver en él al Libertador esperado, el profeta de Moisés.",
+       "pergamino": "Paráfrasis del capítulo 40: Quien había alimentado a miles con cinco panes y dos peces les parecía el Profeta anunciado por Moisés. Imaginaban que haría de Judea un paraíso terrenal, quebrantaría el poder de Roma y daría a Israel el dominio. En su entusiasmo estaban listos para tomarlo por fuerza y coronarlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:14):\n«Este verdaderamente es el ____ que había de venir al mundo.»",
+       "respuestaCorrecta": "profeta",
+       "distractores": [
+        "Mesías ya",
+        "rey",
+        "Cristo"
+       ],
+       "referencia": "Juan 6:14",
+       "explicacion": "Veían en el milagro una señal, pero con ojos terrenales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús detuvo ese movimiento sin dilación?",
+       "respuestaCorrecta": "Traería violencia y estorbaría su reino espiritual",
+       "distractores": [
+        "Porque los fariseos lo apoyaban",
+        "Porque no quería ser rey de ningún pueblo según los escribas",
+        "Porque Roma lo había prohibido"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Jesús conocía el resultado que ellos no podían prever.",
+       "pergamino": "Paráfrasis del capítulo 40: Los sacerdotes y príncipes ya buscaban su vida y lo acusaban de apartar a la gente de ellos. La violencia y la insurrección seguirían a un intento de ponerlo en el trono, y la obra del reino espiritual quedaría estorbada. Por eso ordenó a los discípulos volver a Capernaúm y despidió a la multitud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 6:15, ¿qué hizo Jesús al saber que querían hacerlo rey?",
+       "respuestaCorrecta": "Se retiró al monte, él solo",
+       "distractores": [
+        "Se escondió entre la multitud",
+        "Aceptó la corona con humildad",
+        "Volvió a Jerusalén"
+       ],
+       "referencia": "Juan 6:15",
+       "explicacion": "Subió a orar por los hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de aquella tarde:",
+       "secuenciaCorrecta": [
+        "La multitud, maravillada, decide proclamarlo rey",
+        "Jesús manda a los discípulos cruzar el lago",
+        "Con una orden serena dispersa a la multitud",
+        "Sube solo al monte a orar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Su porte regio apagó el tumulto sin una pregunta.",
+       "pergamino": "Paráfrasis del capítulo 40: Aunque los discípulos protestaron, Jesús les habló con una autoridad nunca antes asumida y se volvieron en silencio al mar. Luego ordenó a la multitud dispersarse y su actitud fue tan decidida que nadie se atrevió a desobedecerle. Quedó solo y subió al monte a orar."
+      }
+     ],
+     "dibujo": [
+      "....G.G.G.G.......",
+      "....GGGGGGG.......",
+      "....GYGYGYG.......",
+      "....FFFFFFF.......",
+      "....FKFFFKF.......",
+      "....FFFFFFF.......",
+      "....bbbbbbb.......",
+      "..VVVbbbbbVVV.....",
+      ".FVVVVGGGVVVVF....",
+      ".FVVVVVGVVVVVF....",
+      "..VVVVVGVVVVV.....",
+      "LlLlLlLlLlLlLlLlLl",
+      "lLlLlLlLlLlLlLlLlL",
+      "LlLlLlLlLlLlLlLlLl"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La oración en el monte",
+     "jefe": "LA IMPACIENCIA CON EL MAESTRO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Discípulos con los brazos cruzados en una barca oscura que miran hacia una orilla vacía.",
+      "mentira": "«Si hubieras insistido, habríamos logrado el trono: tu Señor se equivocó.»",
+      "comoVencerlo": "Jesús oró con agonía por los discípulos, cuya fe sería probada por un engaño popular frustrado (cap. 40)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué oraba Jesús en el monte durante horas?",
+       "respuestaCorrecta": "Por los hombres y por los discípulos que serían probados",
+       "distractores": [
+        "Por su propio descanso y fuerza",
+        "Por la destrucción de los fariseos",
+        "Por el éxito de la misión de los doce según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Sabía que sus días de ministerio personal estaban casi terminados.",
+       "pergamino": "Paráfrasis del capítulo 40: Oraba no por sí mismo sino por los hombres: pidió poder para revelarles el carácter divino de su misión, para que Satanás no cegase su entendimiento. Con el alma afligida oró por los discípulos, cuyas esperanzas, basadas en un engaño popular, se frustrarían de la manera más dolorosa: verían su crucifixión en vez de su exaltación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 14:23):\n«Y despedidas las gentes, subió al monte, apartado, á ____: y como fué la tarde del día, estaba allí solo.»",
+       "respuestaCorrecta": "orar",
+       "distractores": [
+        "velar",
+        "ayunar",
+        "descansar"
+       ],
+       "referencia": "Mateo 14:23",
+       "explicacion": "Intercedió sin compañía de los discípulos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se sentían los discípulos al dejar a Jesús en la orilla?",
+       "respuestaCorrecta": "Descontentos e impacientes, murmurando contra su orden",
+       "distractores": [
+        "Alegres y llenos de paz",
+        "Agradecidos por el descanso",
+        "Decididos a esperarlo en silencio como pensaban muchos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "La incredulidad estaba posesionándose de su mente.",
+       "pergamino": "Paráfrasis del capítulo 40: Murmuraban porque no les había permitido proclamarlo rey y se culpaban por haber cedido con facilidad. El amor a los honores los cegaba. Se preguntaban por qué Jesús no se revelaba como rey, por qué no había salvado a Juan, e incluso si podría ser un impostor, como decían los fariseos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 43:2, ¿qué promete Dios cuando pasamos por las aguas?",
+       "respuestaCorrecta": "Que él estará con nosotros",
+       "distractores": [
+        "Que evitaremos todo peligro",
+        "Que las aguas se secarán",
+        "Que no sentiremos temor"
+       ],
+       "referencia": "Isaías 43:2",
+       "explicacion": "Los ríos no nos anegarán."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de los discípulos en la oscuridad:",
+       "secuenciaCorrecta": [
+        "Dejan a Jesús descontentos en la orilla",
+        "Murmuran por no haberlo hecho rey",
+        "Razonan hasta caer en tinieblas espirituales",
+        "Dios envía una tormenta para ocupar sus mentes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Olvidaron las lecciones preciosas de aquel día.",
+       "pergamino": "Paráfrasis del capítulo 40: Habían olvidado las palabras de Cristo y las horas de gran bendición. Estaban en medio de aguas agitadas con pensamientos tumultuosos e irrazonables. Dios hace esto con frecuencia cuando los hombres se crean cargas y dificultades: les da otra cosa que ocupe sus mentes y afligir sus almas."
+      }
+     ],
+     "dibujo": [
+      "..............BBBB",
+      "....bbbbb.....BbbB",
+      "...bbbbbbb....BbbB",
+      "...bFFFFFb....BbbB",
+      "...bFKFKFb....BGbB",
+      "...bFFFFFb....BbbB",
+      "....FrrrF.....BbbB",
+      "..VVVVVVVVV...BbbB",
+      ".FVVVYVVVVVFGGBbbB",
+      "..VVVYVVVVV..GBbbB",
+      "..VVVVVVVVV...BbbB",
+      "..VVVVVVVVV...BbbB",
+      "..VVVVVVVVV...BbbB",
+      "...bb...bb....BBBB"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Jesús sobre las aguas",
+     "jefe": "EL TEMOR A LO DESCONOCIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una silueta luminosa sobre las olas que los remeros toman por un fantasma.",
+      "mentira": "«Lo que viene sobre el agua en la noche es un enemigo que te destruirá.»",
+      "comoVencerlo": "Quien venía a ayudarlos fue tomado por enemigo; Jesús calmó su temor: «Yo soy, no tengáis miedo» (cap. 40)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pensaron los discípulos al ver a Jesús caminar sobre el agua?",
+       "respuestaCorrecta": "Que era un fantasma que presagiaba su destrucción",
+       "distractores": [
+        "Que era un ángel de Dios",
+        "Que era un pescador de otra barca según los escribas",
+        "Que era un hombre de Betsaida"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Tuvieron por enemigo al que venía en su ayuda.",
+       "pergamino": "Paráfrasis del capítulo 40: En el momento en que se creyeron perdidos, un rayo de luz reveló una figura misteriosa sobre el agua. Los discípulos soltaron los remos y gritaron atemorizados. Jesús siguió avanzando como si quisiese pasar más allá, hasta que lo reconocieron y clamaron por ayuda, y él los tranquilizó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 14:27):\n«Mas luego Jesús les habló, diciendo: Confiad, yo soy; no tengáis ____.»",
+       "respuestaCorrecta": "miedo",
+       "distractores": [
+        "temor",
+        "pena",
+        "duda"
+       ],
+       "referencia": "Mateo 14:27",
+       "explicacion": "Su voz aquietó el espanto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Jesús al velar a sus discípulos durante la tormenta?",
+       "respuestaCorrecta": "Que nunca los perdió de vista, aunque no lo vieran",
+       "distractores": [
+        "Que los dejó solos para probarlos",
+        "Que no podía ayudarlos en la noche según los escribas",
+        "Que debían salvarse por sí solos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Los vigilaba como una madre a su hijo.",
+       "pergamino": "Paráfrasis del capítulo 40: El que velaba en la orilla vio a aquellos hombres luchar con la tempestad. Ni por un momento los perdió de vista: con la más profunda solicitud sus ojos siguieron al barco agitado con su preciosa carga, porque esos hombres habían de ser la luz del mundo. Cuando sus corazones fueron subyugados y oraron, les fue concedida ayuda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 14:33, ¿qué dijeron al verlo en el barco?",
+       "respuestaCorrecta": "«Verdaderamente eres Hijo de Dios»",
+       "distractores": [
+        "«Maestro, enséñanos a orar»",
+        "«Nunca más te dejaremos solo» allí",
+        "«Ahora te haremos rey»"
+       ],
+       "referencia": "Mateo 14:33",
+       "explicacion": "El poder sobre el mar confirmó su divinidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la llegada de Jesús al barco:",
+       "secuenciaCorrecta": [
+        "Los discípulos luchan con los remos hasta la cuarta vela",
+        "Una figura misteriosa se acerca sobre el agua",
+        "Jesús les dice: «Yo soy, no temáis»",
+        "El viento cesa y llegan a la orilla donde iban"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "La noche de horror fue sucedida por la luz del alba.",
+       "pergamino": "Paráfrasis del capítulo 40: Cuando Jesús tomó su lugar en el barco, el viento cesó y pronto llegaron a la tierra adonde iban. Los discípulos y los otros que estaban a bordo se postraron a los pies de Jesús con corazones agradecidos, diciendo: «Verdaderamente eres Hijo de Dios»."
+      }
+     ],
+     "dibujo": [
+      "..............WWW.",
+      "............WWWWW.",
+      "..........WWWWWWA.",
+      "........WWWWWWWA..",
+      "......WWWRWWRWA...",
+      ".....WWWWWWWWA....",
+      "....AWWWWWWWA.....",
+      "....AAWWWWWA......",
+      ".....AAWWAA.......",
+      "......SSS.........",
+      ".....SSS..........",
+      "....SK............",
+      "...KK.............",
+      "..UUU............."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Pedro sobre las aguas",
+     "jefe": "LA CONFIANZA EN SÍ MISMO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre que mira atrás a sus compañeros mientras una ola se levanta entre él y el Maestro.",
+      "mentira": "«Eres lo bastante fuerte: mira cómo caminas, puedes solo.»",
+      "comoVencerlo": "Pedro empezó a hundirse al apartar sus ojos de Jesús; la seguridad está en depender de Cristo (cap. 40)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué empezó a hundirse Pedro?",
+       "respuestaCorrecta": "Apartó la vista de Jesús y miró atrás con satisfacción propia",
+       "distractores": [
+        "Porque Jesús lo soltó de la mano",
+        "Porque el viento era demasiado fuerte para todos en la práctica",
+        "Porque no quiso ir hacia Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "El punto donde se creía fuerte era donde era débil.",
+       "pergamino": "Paráfrasis del capítulo 40: Mirando a Jesús, Pedro caminaba con seguridad; pero cuando con satisfacción propia miró hacia atrás a sus compañeros, sus ojos se apartaron del Salvador. Las olas se elevaron entre él y el Maestro, sintió miedo y su fe le abandonó: por la incredulidad y el ensalzamiento propio casi perdió la vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 14:30):\n«...comenzándose á hundir, dió voces, diciendo: Señor, ____.»",
+       "respuestaCorrecta": "sálvame",
+       "distractores": [
+        "ayúdame",
+        "escúchame",
+        "libérame"
+       ],
+       "referencia": "Mateo 14:30",
+       "explicacion": "Fijó otra vez sus ojos en Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quería revelar Jesús a Pedro con este incidente?",
+       "respuestaCorrecta": "Su debilidad y su necesidad de depender del poder divino",
+       "distractores": [
+        "Que Pedro era más fuerte que los demás según los escribas",
+        "Que el mar obedecía a Pedro",
+        "Que debía evitar las tormentas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Si hubiera aprendido esta lección, no habría fracasado en la gran prueba.",
+       "pergamino": "Paráfrasis del capítulo 40: Jesús leía el carácter de sus discípulos y quería revelar a Pedro su propia debilidad, mostrándole que su seguridad estaba en depender constantemente del poder divino. Solo desconfiando totalmente de sí y fiando en el Salvador podía andar seguro en la tormenta de la tentación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 14:31, ¿qué le dijo Jesús al sacarlo del agua?",
+       "respuestaCorrecta": "«Oh hombre de poca fe, ¿por qué dudaste?»",
+       "distractores": [
+        "«Pedro, ¿por qué viniste?»",
+        "«Quédate en el barco la próxima vez» allí",
+        "«No has aprendido nada de mí»"
+       ],
+       "referencia": "Mateo 14:31",
+       "explicacion": "Extendió la mano al instante y lo sostuvo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el episodio de Pedro:",
+       "secuenciaCorrecta": [
+        "Pedro pide ir a Jesús sobre las aguas y oye: «Ven»",
+        "Camina con seguridad mirando al Maestro",
+        "Mira atrás, teme y empieza a hundirse",
+        "Clama «Señor, sálvame» y Jesús toma su mano"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 40",
+       "explicacion": "Jesús no nos invita a seguirle para luego abandonarnos.",
+       "pergamino": "Paráfrasis del capítulo 40: Cuando la dificultad nos sobreviene, con cuánta frecuencia somos como Pedro: miramos las olas en vez de mantener los ojos fijos en el Salvador. Pero él nos invita a seguirle y no nos abandona: «Cuando pasares por las aguas, yo seré contigo». La prueba diaria determina la victoria o derrota en la gran crisis."
+      }
+     ],
+     "dibujo": [
+      "......AAAAA.......",
+      ".....AAAAAAA......",
+      ".....ARRAARRA.....",
+      ".....AAAAAAAA.....",
+      "......AKKKKA......",
+      "...AAAAAKAAAAAA...",
+      "..AA.AAAAKAAA.AA..",
+      "..A..AAAKAAAA..A..",
+      ".....cCcCcCcC.....",
+      ".....CcCcCcCc.....",
+      "......cCcCcC......",
+      ".......CcCc.......",
+      "......cc..cc......",
+      ".....ccc..ccc....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "nombre": "La crisis en Galilea",
+   "nombreCorto": "CRISIS EN GALILEA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Pan Vivo",
+   "fuente": "Capítulo 41 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Yo soy el pan de vida: el que á mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.",
+   "piezaReferencia": "Juan 6:35",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Buscadores del pan",
+     "jefe": "EL HAMBRE DEL VIENTRE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una multitud con platos vacíos que sigue una barca ignorando una luz en el cielo.",
+      "mentira": "«Si te da pan, sigue a Jesús; si no, olvida sus palabras.»",
+      "comoVencerlo": "Lo buscaban porque habían comido, no por las señales; Jesús los invitó a trabajar por el alimento eterno (cap. 41)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué buscaban a Jesús los que lo siguieron al día siguiente?",
+       "respuestaCorrecta": "Porque comieron del pan y esperaban más beneficios temporales",
+       "distractores": [
+        "Porque creían en sus enseñanzas",
+        "Porque querían ver otro milagro de sanidad según los escribas",
+        "Porque los fariseos los enviaron"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Jesús les dijo que trabajaran por la comida que permanece.",
+       "pergamino": "Paráfrasis del capítulo 41: No le buscaban por algún motivo digno: como habían sido alimentados, esperaban más beneficios temporales vinculándose con él. Jesús les dijo con tristeza: «Me buscáis, no porque habéis visto las señales, sino porque comisteis el pan y os hartasteis», e instó a buscar el alimento espiritual que dura para vida eterna."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:27):\n«Trabajad no por la comida que perece, mas por la comida que á vida ____ permanece.»",
+       "respuestaCorrecta": "eterna",
+       "distractores": [
+        "perpetua",
+        "segura",
+        "plena"
+       ],
+       "referencia": "Juan 6:27",
+       "explicacion": "Solo el Hijo de Dios la puede dar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es «la obra de Dios» que debían hacer, según Jesús?",
+       "respuestaCorrecta": "Que crean en el que Dios ha enviado",
+       "distractores": [
+        "Que cumplan más ritos y observancias",
+        "Que ayunen y den limosnas",
+        "Que luchen por la libertad de Israel"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "El precio del cielo es Jesús mismo.",
+       "pergamino": "Paráfrasis del capítulo 41: Los oyentes habían hecho muchas obras penosas para recomendarse a Dios y querían saber qué observancia les daría más mérito. Jesús respondió: «Esta es la obra de Dios, que creáis en el que él ha enviado». El camino al cielo es la fe en el Cordero de Dios que quita el pecado del mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 6:29, ¿cuál es la obra de Dios?",
+       "respuestaCorrecta": "Que creáis en el que él ha enviado",
+       "distractores": [
+        "Que guardéis las tradiciones según los escribas",
+        "Que ofrezcáis sacrificios",
+        "Que alimentéis a los pobres"
+       ],
+       "referencia": "Juan 6:29",
+       "explicacion": "La fe en Cristo es el comienzo de toda obra verdadera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de la multitud:",
+       "secuenciaCorrecta": [
+        "Lo buscan por el pan que comieron",
+        "Jesús los invita a buscar el alimento eterno",
+        "Preguntan qué obras deben hacer para merecer el cielo",
+        "Jesús responde: «Que creáis en el que él ha enviado»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "El hecho de que no se declarara rey era un misterio para ellos.",
+       "pergamino": "Paráfrasis del capítulo 41: Muchos preguntaban por qué, si Jesús hacía obras tan admirables, no daba a todos los suyos salud, fuerza y riquezas, ni los libraba de sus opresores. Su negativa a ser rey fue mal interpretada: concluyeron que dudaba de su misión. Así abrieron su corazón a la incredulidad que Satanás sembró."
+      }
+     ],
+     "dibujo": [
+      "......WWWWW.......",
+      ".....WWWWWWW......",
+      "....WWFFFFFWW.....",
+      "....WWFRFRFWW.....",
+      "....WWFFFFFWW.....",
+      "....WWFKKKFWW.....",
+      ".....W.FFF.W......",
+      "....NNNNNNNNN.....",
+      "...NNNNWWWNNNN.BBB",
+      "..NNNNNNNNNNNNNBBB",
+      "..NNNNNNNNNNN..B..",
+      "..NNNNNNNNNNN..B..",
+      ".BBBBBBBBBBBBBBBB.",
+      ".bbbbbbbbbbbbbbbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El pan del cielo",
+     "jefe": "LA EXALTACIÓN DE MOISÉS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una estatua de Moisés con un plato de maná frente a un hombre humilde con una hogaza.",
+      "mentira": "«Moisés dio el pan del cielo: no necesitamos otro mensajero.»",
+      "comoVencerlo": "El maná era figura del verdadero pan del cielo, que es Cristo, el que da vida al mundo (cap. 41)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién pertenecía el verdadero pan que descendió del cielo?",
+       "respuestaCorrecta": "A Cristo, que da vida al mundo",
+       "distractores": [
+        "A Moisés, que lo dio a Israel",
+        "A Elías, que fue alimentado en el desierto",
+        "A los ángeles, que sirven a Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "El maná era figura de Cristo, que guió a Israel en el desierto.",
+       "pergamino": "Paráfrasis del capítulo 41: Los judíos honraban a Moisés como dador del maná, perdiendo de vista a Aquel por quien la obra se hizo. Jesús les dijo: «No os dio Moisés pan del cielo; mas mi Padre os da el verdadero pan del cielo». Era Cristo quien había conducido y alimentado a los hebreos en el desierto; el maná era una figura del pan verdadero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:35):\n«Yo soy el pan de ____: el que á mí viene, nunca tendrá hambre.»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "Dios",
+        "cielo",
+        "verdad"
+       ],
+       "referencia": "Juan 6:35",
+       "explicacion": "Su figura era conocida para los judíos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los rabinos no entendieron la figura del pan de vida?",
+       "respuestaCorrecta": "Porque no comprendían las Escrituras que hablaban de ello",
+       "distractores": [
+        "Porque Jesús habló en un idioma extraño según los escribas",
+        "Porque el pan era símbolo de Roma",
+        "Porque ya lo habían entendido bien"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Moisés y Jeremías ya habían empleado esa figura.",
+       "pergamino": "Paráfrasis del capítulo 41: La figura era familiar: Moisés había dicho que el hombre no vive solo de pan, y Jeremías que halló las palabras de Dios y las comió. Los rabinos solían decir que comer pan, en sentido espiritual, era estudiar la ley y hacer buenas obras. Si hubieran comprendido las Escrituras, habrían entendido a Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 6:37, ¿qué hace Jesús con el que viene a él?",
+       "respuestaCorrecta": "No lo echa fuera",
+       "distractores": [
+        "Lo prueba por mucho tiempo",
+        "Lo envía de vuelta a su casa",
+        "Lo pone a trabajar"
+       ],
+       "referencia": "Juan 6:37",
+       "explicacion": "Todos los que lo reciben tendrán vida eterna."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la enseñanza sobre el pan:",
+       "secuenciaCorrecta": [
+        "Jesús declara: «Yo soy el pan de vida»",
+        "Recuerda que el maná no impedía la muerte",
+        "Explica que su pan alimenta el alma para la vida eterna",
+        "Quien come de este pan vivirá para siempre"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "El maná sostenía solo la existencia terrenal.",
+       "pergamino": "Paráfrasis del capítulo 41: El maná podía sostener solamente la existencia terrenal; no impedía la llegada de la muerte ni aseguraba la inmortalidad. El pan del cielo alimentaría el alma para la vida eterna. Por eso Jesús declaró: «Yo soy el pan vivo que he descendido del cielo: si alguno comiere de este pan, vivirá para siempre»."
+      }
+     ],
+     "dibujo": [
+      ".BBBBBBBBBBBBBBBB.",
+      ".BeeeeeeeeeeeeeeB.",
+      ".BeWWeWeWWeeeeeeB.",
+      ".BeeeeeeeeeeeeeeB.",
+      ".BeeRReeeeeRReeeB.",
+      ".BeeeeeeeeeeeeeeB.",
+      ".BeeeeWWWWWWeeeeB.",
+      ".BeeeeeeeeeeeeeeB.",
+      ".BBBBBBBBBBBBBBBB.",
+      "...B..........B...",
+      "...B....W.....B...",
+      "..B............B..",
+      "..B............B..",
+      ".B..............B."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Comer su carne y beber su sangre",
+     "jefe": "LA LETRA SIN ESPÍRITU",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre que muerde una letra enorme y no ve la luz que sale de ella.",
+      "mentira": "«Las palabras de Jesús deben entenderse solo al pie de la letra.»",
+      "comoVencerlo": "Comer su carne y beber su sangre es recibirlo como Salvador personal; la Palabra es espíritu y vida (cap. 41)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa comer la carne y beber la sangre de Cristo?",
+       "respuestaCorrecta": "Recibirlo como Salvador personal y asimilar su vida",
+       "distractores": [
+        "Comer la comida de la Pascua cada año",
+        "Participar de ritos con sangre de animales según los escribas",
+        "Conocer teóricamente sus palabras"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "El alimento no beneficia a menos que se coma y sea parte de nuestro ser.",
+       "pergamino": "Paráfrasis del capítulo 41: Es recibirle como Salvador personal, creyendo que perdona nuestros pecados y que somos completos en él. Contemplando su amor y espaciándonos en él, llegamos a participar de su naturaleza. Lo que es el alimento para el cuerpo, debe serlo Cristo para el alma: un conocimiento teórico no nos beneficia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:63):\n«El espíritu es el que da vida; la ____ nada aprovecha.»",
+       "respuestaCorrecta": "carne",
+       "distractores": [
+        "letra",
+        "ley",
+        "muerte"
+       ],
+       "referencia": "Juan 6:63",
+       "explicacion": "Sus palabras son espíritu y son vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el capítulo sobre la Palabra de Dios?",
+       "respuestaCorrecta": "Cada uno debe recibir vida de ella por sí mismo",
+       "distractores": [
+        "Basta que otros nos la expliquen",
+        "Solo los sacerdotes pueden entenderla",
+        "Es suficiente conocer algunos versículos según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Debemos tomar un versículo y meditar el pensamiento que Dios puso en él.",
+       "pergamino": "Paráfrasis del capítulo 41: Como debemos comer por nosotros mismos para recibir alimento, así hemos de recibir la Palabra por nosotros mismos, no solo por medio de otra mente. Debemos estudiar cuidadosamente la Biblia pidiendo ayuda al Espíritu Santo, y espaciarnos en el pensamiento hasta que sea nuestro. Las promesas y amonestaciones son para mí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 6:53, ¿qué sucede a quien no come su carne ni bebe su sangre?",
+       "respuestaCorrecta": "No tiene vida en sí",
+       "distractores": [
+        "Se pierde su ofrenda",
+        "Es juzgado por los ancianos",
+        "Debe repetir la Pascua"
+       ],
+       "referencia": "Juan 6:53",
+       "explicacion": "La vida de Cristo se hace nuestra por la fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo la Palabra transforma:",
+       "secuenciaCorrecta": [
+        "Se recibe la Palabra con fe y se asimila",
+        "Sus principios son parte del ser y fuerza motriz",
+        "La Palabra amolda los pensamientos y el carácter",
+        "El Espíritu Santo reproduce la imagen de Dios en el discípulo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Esto es comer el Pan que descendió del cielo.",
+       "pergamino": "Paráfrasis del capítulo 41: La Palabra de Dios recibida en el alma amolda los pensamientos y entra en el desarrollo del carácter. Mirando a Jesús con el ojo de la fe seremos fortalecidos. La Palabra destruye la naturaleza terrenal e imparte nueva vida en Cristo; el amor reemplaza al odio y el corazón recibe la semejanza divina."
+      }
+     ],
+     "dibujo": [
+      "......AAAA........",
+      "...AAAAAAAAAA.....",
+      "..AAAAAAAAAAAAA...",
+      ".AAAAaaaaaaAAAAA..",
+      ".AAAaaaaaaaaaAAAA.",
+      "AAAAaaNNNNaaaAAAAA",
+      ".AAAaaaaaaaaaAAAA.",
+      "..AAAAAAAAAAAAAA..",
+      "....aAAAAAAAAa....",
+      "....Y......Y......",
+      "...YY.....YY......",
+      "....YY.....YY.....",
+      ".....Y......Y.....",
+      "....Y......Y......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "¿A quién iremos?",
+     "jefe": "LA DESERCIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una larga fila de figuras que se alejan de un hombre que se queda con doce.",
+      "mentira": "«Si la verdad es dura, es mejor irse: nadie podrá obligarte.»",
+      "comoVencerlo": "Muchos se fueron ofendidos; Pedro confesó: «Tú tienes palabras de vida eterna» (cap. 41)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué muchos discípulos dejaron de seguir a Jesús?",
+       "respuestaCorrecta": "La verdad exigía renunciar a sus ambiciones",
+       "distractores": [
+        "Porque Jesús los despidió y los echó de su lado",
+        "Porque descubrieron que era un impostor engañoso",
+        "Porque los romanos los amenazaron con castigarlos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Amaban demasiado el mundo para aceptar una vida de humildad.",
+       "pergamino": "Paráfrasis del capítulo 41: Su entusiasmo se enfrió: las palabras de Jesús eran para ellos una confesión de que no era el Mesías esperado ni daría recompensas terrenales. Eran demasiado vanos y justos en su propia estima para recibir reprensión. Habían tomado la forma sin el espíritu, la envoltura sin el grano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:68):\n«Señor, ¿á quién iremos? tú tienes palabras de vida ____.»",
+       "respuestaCorrecta": "eterna",
+       "distractores": [
+        "divina",
+        "verdadera",
+        "plena"
+       ],
+       "referencia": "Juan 6:68",
+       "explicacion": "Pedro expresó la fe de los doce."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Pedro cuando Jesús preguntó si ellos también se irían?",
+       "respuestaCorrecta": "Que no tenían a quién ir, él tiene palabras de vida",
+       "distractores": [
+        "Que se irían a Jerusalén a consultar con los rabinos",
+        "Que esperarían una nueva señal antes de decidirse",
+        "Que necesitaban pensarlo esa noche con sus familias"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Dejar a Jesús era caer entre ritualistas y ambiciosos.",
+       "pergamino": "Paráfrasis del capítulo 41: Los maestros de Israel eran esclavos del formalismo; los fariseos y saduceos estaban en constante contienda. Los discípulos habían hallado más paz y gozo con Cristo que en toda su vida anterior. Perderlo era quedar a la deriva en un mar sombrío y tormentoso. Pedro confesó: «Tú eres el Cristo, el Hijo del Dios viviente»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 6:66, ¿qué hicieron muchos discípulos desde entonces?",
+       "respuestaCorrecta": "Volvieron atrás y ya no andaban con él",
+       "distractores": [
+        "Se quedaron más cerca de él",
+        "Se fueron a vender sus bienes según los escribas",
+        "Fundaron una nueva escuela"
+       ],
+       "referencia": "Juan 6:66",
+       "explicacion": "La verdad escrutadora separó el tamo del trigo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis:",
+       "secuenciaCorrecta": [
+        "Jesús presenta la verdad escrutadora en la sinagoga",
+        "Muchos dicen: «Dura es esta palabra»",
+        "Se apartan de él y ya no andan más con Jesús",
+        "Pedro confiesa que él es el Cristo, el Hijo del Dios viviente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 41",
+       "explicacion": "Con esta prueba Jesús fortaleció a sus verdaderos seguidores.",
+       "pergamino": "Paráfrasis del capítulo 41: Jesús provocó la crisis mientras podía fortalecer la fe de sus seguidores con su presencia personal. Preveía que en la hora de Getsemaní y la cruz el ejemplo de los egoístas habría arrastrado a otros; así allanó el camino de los discípulos y los preparó para su prueba culminante."
+      }
+     ],
+     "dibujo": [
+      "..BBBBBBBBBBBBBB..",
+      "...uuuuuuuuuuuu...",
+      "...uYYYYYYYYYYu...",
+      "....uYRRYYRRYu....",
+      ".....uYYYYYYu.....",
+      "......uYYYYu......",
+      ".......uYYu.......",
+      ".......uYYu.......",
+      "......u.YY.u......",
+      ".....u...Y..u.....",
+      "....u....Y...u....",
+      "...u...YYYY...u...",
+      "...uYYYYYYYYYYu...",
+      "..BBBBBBBBBBBBBB.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 42,
+   "nombre": "La tradición",
+   "nombreCorto": "LA TRADICIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Ley Sobre la Tradición",
+   "fuente": "Capítulo 42 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Mas en vano me honran, enseñando doctrinas y mandamientos de hombres.",
+   "piezaReferencia": "Mateo 15:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La trampa de los espías",
+     "jefe": "LA QUEJA DEL DETALLE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un escriba con una lista infinita de lavados que señala las manos de los discípulos.",
+      "mentira": "«Si no te lavas como indica la tradición, eres pecador.»",
+      "comoVencerlo": "Los espías atacaron a los discípulos por el rito para distraer la atención de lo esencial (cap. 42)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué acusaron los escribas a los discípulos?",
+       "respuestaCorrecta": "De no lavarse las manos como ordena la tradición",
+       "distractores": [
+        "De quebrantar el sábado ante toda la multitud",
+        "De comer alimentos impuros en la casa de un gentil",
+        "De predicar en la sinagoga sin permiso de los ancianos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Atacaron indirectamente a Cristo a través de ellos.",
+       "pergamino": "Paráfrasis del capítulo 42: Los escribas y fariseos enviados desde Jerusalén criticaron a los discípulos: «¿Por qué tus discípulos traspasan la tradición de los ancianos? porque no se lavan las manos cuando comen pan». Las reglas de purificación eran innumerables y la vida entera no habría bastado para aprenderlas todas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 15:3):\n«¿Por qué también vosotros traspasáis el ____ de Dios por vuestra tradición?»",
+       "respuestaCorrecta": "mandamiento",
+       "distractores": [
+        "precepto ya",
+        "mandato",
+        "decreto"
+       ],
+       "referencia": "Mateo 15:3",
+       "explicacion": "Jesús volvió la pregunta sobre sus acusadores."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo suele actuar Satanás cuando la verdad llega con poder?",
+       "respuestaCorrecta": "Excita disputas sobre cuestiones menores para distraer",
+       "distractores": [
+        "Calla a los predicadores con violencia según los escribas",
+        "Hace creer que la verdad no existe",
+        "Atrae multitudes hacia el error"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "No hay que dejarse arrastrar a controversias que arruinan almas.",
+       "pergamino": "Paráfrasis del capítulo 42: Siempre que el mensaje de la verdad llega con poder especial, Satanás provoca alguna disputa sobre cuestiones de menor importancia para distraer de la verdadera. Las preguntas que más importan son: ¿creo con fe salvadora en el Hijo de Dios? ¿Está mi vida en armonía con la ley divina?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 7:8, ¿qué hacían los fariseos con el mandamiento de Dios?",
+       "respuestaCorrecta": "Lo dejaban para guardar la tradición humana",
+       "distractores": [
+        "Lo cumplían mejor que nadie en todo el pueblo de Israel",
+        "Lo enseñaban solo en secreto a algunos discípulos",
+        "Lo escribían en los dinteles de sus casas cada día"
+       ],
+       "referencia": "Marcos 7:8",
+       "explicacion": "Se ocupaban de lavaduras de jarros y vasos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el choque con la tradición:",
+       "secuenciaCorrecta": [
+        "Los espías llegan a Jesús desde Jerusalén",
+        "Acusan a los discípulos de no lavarse las manos",
+        "Jesús no se defiende y desenmascara su espíritu",
+        "Les muestra que invalidan el mandamiento por su tradición"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "La pureza ceremonial se convirtió en una larga lucha sin fin.",
+       "pergamino": "Paráfrasis del capítulo 42: Las reglas rabínicas eran tenidas por más sagradas que la ley misma y al contradecir el Sinaí se daba preferencia a la tradición. La vida de los observantes era una larga lucha contra la contaminación ceremonial, un sinfín de lavacros y purificaciones que desviaba la atención de los grandes principios."
+      }
+     ],
+     "dibujo": [
+      "..........uuuu....",
+      "........uuUUUUu...",
+      ".......uUUUUUUUu..",
+      "......uUUWKUUWKUu.",
+      ".....uUUUWKUUWKUu.",
+      "....uUUUUUUUUUUUu.",
+      "...uUUUUUUKKUUUu..",
+      "..uUUUUUUUUUUUu...",
+      ".uUUUUUUUUUUuu....",
+      "uUUUUUuuuuu.......",
+      "uUUUuu............",
+      ".uUu..............",
+      "..u...............",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El Corbán",
+     "jefe": "LA DEVOCIÓN FALSA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre que cierra con llave un cofre dorado mientras un anciano pobre extiende la mano.",
+      "mentira": "«Dedica tus bienes al templo y quedas libre de ayudar a tus padres.»",
+      "comoVencerlo": "Los rabinos desechaban el quinto mandamiento con la excusa del Corbán (cap. 42)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplo dio Jesús de cómo invalidaban el mandamiento?",
+       "respuestaCorrecta": "El Corbán: ofrecer a Dios para no ayudar a padres",
+       "distractores": [
+        "El diezmo de la menta y del comino cada semana",
+        "El lavado de manos antes de cada comida del día",
+        "El descanso excesivo en el sábado según los rabinos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Podían conservar sus bienes toda su vida bajo pretexto de devoción.",
+       "pergamino": "Paráfrasis del capítulo 42: Enseñaban que consagrar la propiedad al templo era más sagrado que sostener a los padres: bastaba pronunciar «Corbán» sobre los bienes y el hijo podía conservarlos para sí mientras viviera, y luego pasaban al templo. Así quedaba libre para deshonrar y defraudar a sus padres bajo pretexto de devoción a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 15:8):\n«Este pueblo de labios me honra; mas su corazón lejos está de ____.»",
+       "respuestaCorrecta": "mí",
+       "distractores": [
+        "Dios",
+        "aquí",
+        "él"
+       ],
+       "referencia": "Mateo 15:8",
+       "explicacion": "Isaías ya lo había profetizado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mandamiento invalidaba el Corbán?",
+       "respuestaCorrecta": "El quinto: honrar al padre y a la madre",
+       "distractores": [
+        "El primero: no tener otros dioses según los escribas",
+        "El cuarto: acordarse del sábado",
+        "El octavo: no hurtarás"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Eran meticulosos con la tradición y descuidaban el mandamiento.",
+       "pergamino": "Paráfrasis del capítulo 42: Desechaban el quinto mandamiento como si no importara, pero eran muy meticulosos con las tradiciones de los ancianos. Jesús nunca menoscabó el deber de dar ofrendas: él dio las indicaciones de la ley sobre los diezmos y elogió a la viuda que dio todo, pero el celo aparente de los rabinos cubría su deseo de ensalzamiento propio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 15:9, ¿qué enseñan los que honran en vano?",
+       "respuestaCorrecta": "Doctrinas y mandamientos de hombres",
+       "distractores": [
+        "La ley de Moisés fielmente según los escribas",
+        "Los salmos de David",
+        "Las profecías de Daniel"
+       ],
+       "referencia": "Mateo 15:9",
+       "explicacion": "El culto vacío tiene la forma sin el corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la denuncia de Jesús:",
+       "secuenciaCorrecta": [
+        "Cita el mandamiento: «Honra a tu padre y a tu madre»",
+        "Muestra cómo el Corbán lo anulaba",
+        "Los llama hipócritas citando a Isaías",
+        "Declara que ponían sus reglas sobre los principios divinos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "No pudieron acusarlo de violar la ley del Sinaí.",
+       "pergamino": "Paráfrasis del capítulo 42: Las palabras de Cristo eran una requisitoria contra el farisaísmo: al ensalzar sus requerimientos por encima de los principios divinos, los rabinos se ensalzaban más que a Dios. Los diputados de Jerusalén se llenaron de ira, pues Jesús hablaba como quien defendía la ley contra sus tradiciones."
+      }
+     ],
+     "dibujo": [
+      ".g..............g.",
+      ".gg............gg.",
+      "..gg..gggggg..gg..",
+      "...gggGGGGGGggg...",
+      ".....GRRGGRRG.....",
+      ".....GGGGGGGG.....",
+      "......GbGGbG......",
+      "....ggGGGGGGgg....",
+      "..gggGKKKKKKGggg..",
+      "..gG.GKOYYOKG.Gg..",
+      "..gG.GKOOOOKG.Gg..",
+      ".....GKKKKKKG.....",
+      "....gggggggggg....",
+      "...bbbbbbbbbbbb..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Lo que contamina",
+     "jefe": "LA PUREZA EXTERNA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Unas manos blancas relucientes sobre un corazón negro que gotea oscuridad.",
+      "mentira": "«Lo que entra al cuerpo es lo que contamina: cuida el lavado.»",
+      "comoVencerlo": "La contaminación no viene de afuera sino de adentro: la mala acción, palabra y pensamiento (cap. 42)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es lo que contamina realmente a un hombre?",
+       "respuestaCorrecta": "La mala acción, palabra y pensamiento del corazón",
+       "distractores": [
+        "Comer sin lavarse antes las manos ceremonialmente",
+        "Tocar objetos considerados impuros por los rabinos",
+        "Estar cerca de los gentiles en los caminos de Galilea"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "La pureza e impureza se refieren al alma.",
+       "pergamino": "Paráfrasis del capítulo 42: Jesús explicó a la multitud, y luego con más plenitud a sus discípulos, que la contaminación no proviene de afuera sino de adentro. La mala acción, la mala palabra, el mal pensamiento y la transgresión de la ley de Dios, y no la negligencia de las ceremonias externas humanas, es lo que contamina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 15:11):\n«No lo que entra en la boca contamina al hombre; mas lo que ____ de la boca, esto contamina.»",
+       "respuestaCorrecta": "sale",
+       "distractores": [
+        "viene",
+        "brota",
+        "nace"
+       ],
+       "referencia": "Mateo 15:11",
+       "explicacion": "Las palabras revelan el corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionaron los discípulos ante la ira de los fariseos?",
+       "respuestaCorrecta": "Le dijeron a Jesús que los fariseos se habían ofendido",
+       "distractores": [
+        "Se alegraron por la derrota de los espías según los escribas",
+        "Pidieron perdón a los fariseos",
+        "Se fueron sin decir nada"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Esperaban que Jesús los conciliara.",
+       "pergamino": "Paráfrasis del capítulo 42: Vieron las miradas airadas de los espías y oyeron sus murmuraciones de venganza. Olvidando que Cristo leía el corazón, le dijeron que los fariseos se habían ofendido, esperando que los aplacara. Él respondió: «Toda planta que no plantó mi Padre celestial, será desarraigada»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 15:19, ¿de dónde salen los malos pensamientos?",
+       "respuestaCorrecta": "Del corazón",
+       "distractores": [
+        "De los ojos",
+        "De las manos",
+        "De la mente de otros"
+       ],
+       "referencia": "Mateo 15:19",
+       "explicacion": "La contaminación empieza adentro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la enseñanza sobre la contaminación:",
+       "secuenciaCorrecta": [
+        "Los fariseos se aferran a los lavamientos externos",
+        "Jesús enseña que lo que sale de adentro contamina",
+        "La mala acción y palabra revelan un corazón sin Dios",
+        "Toda planta no plantada por el Padre será desarraigada"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Las tradiciones de los rabinos eran de este mundo, no del cielo.",
+       "pergamino": "Paráfrasis del capítulo 42: Por grande que fuera su autoridad sobre el pueblo, las tradiciones de los rabinos no podían soportar la prueba de Dios. Cada invención humana que haya sustituido los mandamientos de Dios resultará inútil en el día en que Dios traerá toda obra a juicio, sobre toda cosa oculta, buena o mala."
+      }
+     ],
+     "dibujo": [
+      "......vvvvv.......",
+      ".....vNNNNNv......",
+      ".....vNYNYNv......",
+      ".....vNNNNNv......",
+      "......vNrNv.......",
+      "...vvvvNNNvvvv....",
+      "..vNNNNNNNNNNNv...",
+      "..vN.vNNNNNv.Nv...",
+      "....vNNNNNNNv.....",
+      "....vNN...NNv.....",
+      "..O.O.O.O.O.O.O...",
+      "..OYOYOYOYOYOYO...",
+      ".AAAAAAAAAAAAAAA..",
+      ".aaaaaaaaaaaaaaa.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La Palabra sola",
+     "jefe": "LA TRADICIÓN DE LOS PADRES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza con un libro viejo de reglas humanas contra una Biblia abierta que brilla.",
+      "mentira": "«Lo que siempre se ha hecho tiene más autoridad que lo que dice la Palabra.»",
+      "comoVencerlo": "Dios nos invita a aceptar la Palabra del Padre eterno en lugar de la autoridad humana (cap. 42)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advierte el capítulo sobre las costumbres y tradiciones hoy?",
+       "respuestaCorrecta": "Algunas instituciones solo tienen base humana",
+       "distractores": [
+        "Que todas las tradiciones son buenas y necesarias hoy",
+        "Que nadie las mantiene en nuestro tiempo actual",
+        "Que ya no existe diferencia alguna con la ley de Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Se suplantan las de creación divina por las humanas.",
+       "pergamino": "Paráfrasis del capítulo 42: La sustitución de los mandamientos de Dios por preceptos de hombres no ha cesado. Aun entre los cristianos hay instituciones y costumbres que no tienen mejor fundamento que la tradición de los padres: al descansar sobre la sola autoridad humana, han suplantado a las de creación divina. Los hombres se aferran a ellas y odian a quienes les muestran su error."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:99):\n«Más que todos mis ____ he entendido: porque tus testimonios son mi meditación.»",
+       "respuestaCorrecta": "enseñadores",
+       "distractores": [
+        "maestros ya",
+        "sabios",
+        "ancianos"
+       ],
+       "referencia": "Salmos 119:99",
+       "explicacion": "David aprendió de la Palabra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enemistad se repite según el capítulo en el tiempo del fin?",
+       "respuestaCorrecta": "La que sufre el pueblo que guarda los mandamientos de Dios",
+       "distractores": [
+        "La que sufre el pueblo que no obedece como pensaban muchos",
+        "La que sufren los líderes políticos",
+        "La que sufren los comerciantes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Es la misma enemistad que se manifestó en los días de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 42: En esta época, cuando se llama la atención a los mandamientos de Dios y a la fe de Jesús, se ve la misma enemistad de los días de Cristo. Acerca del último pueblo de Dios está escrito que el dragón se airó contra la mujer y fue a hacer guerra contra los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 12:17, ¿contra quiénes hace guerra el dragón?",
+       "respuestaCorrecta": "Contra los que guardan los mandamientos de Dios",
+       "distractores": [
+        "Contra los que predican",
+        "Contra los que no creen",
+        "Contra los que ofrecen ofrendas según los escribas"
+       ],
+       "referencia": "Apocalipsis 12:17",
+       "explicacion": "Y tienen el testimonio de Jesucristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado final del capítulo:",
+       "secuenciaCorrecta": [
+        "Muchos aceptan costumbres y tradiciones de los padres",
+        "Dios los invita a aceptar su Palabra",
+        "En la Biblia sola se encuentra la verdad sin mezcla de error",
+        "Atienden la advertencia: «En vano me honran»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 42",
+       "explicacion": "Toda planta que no plantó el Padre será desarraigada.",
+       "pergamino": "Paráfrasis del capítulo 42: En lugar de la autoridad de los llamados padres de la iglesia, Dios nos invita a aceptar la Palabra del Padre eterno, el Señor de los cielos y la tierra. En ella sola se encuentra la verdad sin mezcla de error. Quien acepta la autoridad humana debe prestar atención a la amonestación de las palabras de Cristo."
+      }
+     ],
+     "dibujo": [
+      "........V.........",
+      ".......VVV........",
+      "......VVYVV.......",
+      ".....VVVVVVV......",
+      "...VVVVVVVVVVV....",
+      ".....FFFFFFF......",
+      ".....FRFFFRF......",
+      ".....FFKKKFF......",
+      "....VVVVVVVVV.....",
+      "...VVYVVVVVYVV.GG.",
+      "..FVVVVVVVVVVVFGGG",
+      "...VVVVVYVVVVV.GGG",
+      "...VVVVVVVVVVV....",
+      "..VVVVVVVVVVVVV..."
+     ]
+    }
+   ]
   }
  ]
 }

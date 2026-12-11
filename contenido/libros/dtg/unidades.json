@@ -3464,6 +3464,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 10,
+   "nombre": "La voz que clamaba en el desierto",
+   "nombreCorto": "LA VOZ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Trompeta del Desierto",
+   "fuente": "Capítulo 10 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Una voz en el desierto llamó al arrepentimiento y preparó el camino del Señor.",
+   "piezaReferencia": "Isaías 40:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Zacarías en el templo",
+     "jefe": "LA DUDA DEL ANCIANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote anciano con el incensario en la mano y los labios sellados.",
+      "mentira": "«Dios es demasiado grande para cumplir lo que promete a alguien como tú.»",
+      "comoVencerlo": "La fe recibe lo que Dios promete, aun cuando parezca imposible (cap. 10)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué dudó Zacarías ante el anuncio del ángel?",
+       "respuestaCorrecta": "La misericordia de Dios le parecía demasiado grande para creerla",
+       "distractores": [
+        "No creía en la existencia de los ángeles",
+        "Temía que el pueblo se burlara de su anuncio",
+        "Había dejado de orar por la venida del Mesías según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Llevaba años orando por el Redentor y el cielo le trajo la respuesta, pero lo dominaron el temor y la condenación propia.",
+       "pergamino": "Paráfrasis del capítulo 10: Durante muchos años Zacarías había orado por la venida del Redentor. Cuando el cielo mandó su mensajero para anunciar que sus oraciones serían contestadas, la misericordia de Dios le pareció demasiado grande para creer en ella, y se llenó de temor y de condenación propia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 1:13):\n«Zacarías, no temas; porque tu ____ ha sido oída, y tu mujer Elisabet te parirá un hijo.»",
+       "respuestaCorrecta": "oración",
+       "distractores": [
+        "ofrenda",
+        "promesa",
+        "voz"
+       ],
+       "referencia": "Lucas 1:13",
+       "explicacion": "El ángel le aseguró que Dios había escuchado lo que durante años había pedido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste señala el capítulo entre Zacarías y la virgen de Nazaret?",
+       "respuestaCorrecta": "Zacarías pidió una señal; María respondió con dulce fe infantil",
+       "distractores": [
+        "María dudó del mensaje; Zacarías lo celebró",
+        "Ambos pidieron una señal para creer",
+        "Zacarías creyó de inmediato; María pidió pruebas en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "María respondió: «Hágase a mí conforme a tu palabra»; en el anciano sacerdote la fe vaciló por un momento.",
+       "pergamino": "Paráfrasis del capítulo 10: El capítulo contrasta la incredulidad de Zacarías con la dulce fe infantil de María, cuya respuesta al asombroso anuncio fue entregarse a la palabra del ángel. El nacimiento de Juan, como el de Isaac y el de Jesús, enseña que lo que no podemos hacer lo hace el poder de Dios en el alma creyente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 1:20, ¿por qué quedó mudo Zacarías?",
+       "respuestaCorrecta": "Por no creer las palabras del ángel",
+       "distractores": [
+        "Por haber entrado sin permiso al lugar santísimo",
+        "Por haber dudado de la edad de su esposa Elisabet",
+        "Por haber olvidado el orden del servicio del incienso"
+       ],
+       "referencia": "Lucas 1:20",
+       "explicacion": "La señal fue a la vez corrección y confirmación: estaría mudo hasta que se cumpliera la promesa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que pasó con Zacarías en el templo:",
+       "secuenciaCorrecta": [
+        "Sale en suerte para poner el incienso ante el altar de oro",
+        "Un ángel se le aparece a la derecha del altar",
+        "Duda de la promesa y queda mudo hasta que se cumpla",
+        "Sale del lugar santo con el rostro resplandeciente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "El pueblo entendió por su rostro y por sus señas que había visto una visión.",
+       "pergamino": "Paráfrasis del capítulo 10: Zacarías ejercía su turno y le tocó poner el incienso delante del altar de oro. El ángel Gabriel le anunció un hijo, y al dudar quedó mudo. Cuando salió a bendecir al pueblo no pudo hablar, pero su rostro resplandecía con la gloria de Dios y todos entendieron que había visto una visión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......BBBBBBBBBBB.",
+      "....BBLLLLLLLLLLB.",
+      "...BLLRRLLLLRRLLB.",
+      "....BBLLLKKKLLLLB.",
+      "......BBBBBBBBBBB.",
+      "........bB........",
+      "........bB........",
+      ".PPPPPPPbBPP......",
+      "PLLLLLLLbBLLP.....",
+      ".PPPPPPPbBPP......",
+      "........bB........",
+      "......EEbBEE......",
+      ".....EEEEEEEEE...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El joven del desierto",
+     "jefe": "EL LUJO Y LA OSTENTACIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un banquete servido sobre una mesa que se hunde bajo el peso.",
+      "mentira": "«Una vida cómoda y de apetitos libres es lo que hace fuerte a un profeta.»",
+      "comoVencerlo": "Dios formó a Juan en el desierto, con dominio propio y sin lujos (cap. 10)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué debía Juan dominar sus apetitos y pasiones desde niño?",
+       "respuestaCorrecta": "Para ser un mensajero sano y firme que reprobara los excesos",
+       "distractores": [
+        "Para ser aceptado como sacerdote en Jerusalén",
+        "Para evitar las enfermedades del desierto",
+        "Porque su familia no tenía dinero para otra cosa en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "En su tiempo abundaban el lujo, los banquetes y la borrachera, que embotaban la sensibilidad al pecado.",
+       "pergamino": "Paráfrasis del capítulo 10: En tiempo de Juan se habían difundido la codicia, el amor al lujo y los placeres sensuales, que producían enfermedad y embotaban las percepciones espirituales. Juan debía destacarse como reformador: su vida abstemia y su ropaje sencillo reprobaban los excesos de su época."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 40:3):\n«Voz que clama en el ____: Barred camino á Jehová: enderezad calzada á nuestro Dios.»",
+       "respuestaCorrecta": "desierto",
+       "distractores": [
+        "templo ya",
+        "camino",
+        "monte"
+       ],
+       "referencia": "Isaías 40:3",
+       "explicacion": "La profecía sobre el precursor señala el lugar de su mensaje: el desierto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no envió a Juan a las escuelas de los rabinos?",
+       "respuestaCorrecta": "Lo habrían arruinado; Dios lo llamó a la naturaleza",
+       "distractores": [
+        "Porque los rabinos no aceptaban discípulos de Judea",
+        "Porque Juan no quería ser sacerdote",
+        "Porque ya sabía todo lo que enseñaban los maestros"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "En su soledad estudió la naturaleza, la revelación y la providencia, lejos del tumulto del mundo.",
+       "pergamino": "Paráfrasis del capítulo 10: En el orden natural, Juan habría sido educado para el sacerdocio, pero la educación de las escuelas rabínicas lo habría arruinado para su obra. Dios lo llamó al desierto para aprender de la naturaleza y del Dios de la naturaleza, en medio de colinas áridas y cuevas rocosas donde nada lo interrumpía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 1:38, ¿qué respondió María al ángel?",
+       "respuestaCorrecta": "He aquí la sierva del Señor; hágase á mí conforme á tu palabra",
+       "distractores": [
+        "Nunca podré creer una cosa tan grande",
+        "Pide una señal a mi prima Elisabet primero como pensaban muchos",
+        "Que lo anuncie Gabriel a mi esposo José"
+       ],
+       "referencia": "Lucas 1:38",
+       "explicacion": "Es el contraste con la duda de Zacarías: una fe sencilla, dispuesta a recibir lo que Dios promete."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la formación de Juan el Bautista:",
+       "secuenciaCorrecta": [
+        "Sus padres le repiten las palabras del ángel desde niño",
+        "Acepta el cometido sagrado y se consagra como nazareno",
+        "Elige el desierto y una vida sencilla, lejos de la sociedad",
+        "Estudia en soledad la naturaleza y los rollos proféticos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Desconfiaba de su propia fuerza y huía del contacto constante con el pecado.",
+       "pergamino": "Paráfrasis del capítulo 10: Desde la niñez los padres de Juan le recordaron su misión y él la aceptó. Dedicado a Dios como nazareno, se vistió como los antiguos profetas y comió langostas y miel silvestre. En el desierto halló su escuela y su santuario, donde meditaba, oraba y estudiaba las profecías del Mesías."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "......FFFFF.......",
+      "......FRFRF.......",
+      "......FFFFF.......",
+      ".......FKF........",
+      "....VVVVVVVVV.....",
+      "...FVVVVGVVVVF....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VV.....VV.....",
+      "..GGGGGGGGGGGGG...",
+      "..gGgGgGgGgGgGg...",
+      "..ggggggggggggg..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El mensaje que sacude",
+     "jefe": "LA PRESUNCIÓN DE LA HERENCIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un fariseo con túnica fina que señala un árbol genealógico.",
+      "mentira": "«Tenemos a Abraham por padre: nadie puede quitarnos el favor de Dios.»",
+      "comoVencerlo": "El valor de un árbol se juzga por su fruto, no por su nombre (Mt 3:8-10)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué errores cometían los judíos respecto a la promesa de Dios a Israel?",
+       "respuestaCorrecta": "Creían que bastaba descender de Abrahán, sin condiciones",
+       "distractores": [
+        "Creían que la promesa solo valía para los sacerdotes así",
+        "Pensaban que la promesa se había cumplido en David",
+        "Negaban que Dios hubiera hecho promesa alguna"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Dios había dicho: «Daré mi ley en sus entrañas»; el favor se asegura a quienes llevan su ley en el corazón.",
+       "pergamino": "Paráfrasis del capítulo 10: Los judíos interpretaban que su descendencia natural de Abrahán les daba derecho a la promesa de que Israel no sería desechado. Pasaban por alto las condiciones: el favor de Dios se asegura a aquellos en cuyo corazón está escrita su ley; sin ella, su pecado los separaba y los tenía bajo servidumbre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 3:8):\n«Haced pues ____ dignos de arrepentimiento.»",
+       "respuestaCorrecta": "frutos",
+       "distractores": [
+        "votos",
+        "sacrificios",
+        "ofrendas"
+       ],
+       "referencia": "Mateo 3:8",
+       "explicacion": "Juan pedía pruebas visibles de un cambio real, no solo palabras o ceremonias."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué trataba Juan con dureza a los fariseos que pedían el bautismo?",
+       "respuestaCorrecta": "Eran oportunistas sin convicción de pecado",
+       "distractores": [
+        "Porque eran extranjeros y no podían ser bautizados",
+        "Porque ya habían sido bautizados antes",
+        "Porque dudaban de que Dios existiera"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Esperaban hallar favor ante el Príncipe venidero y fortalecer su influencia con el pueblo.",
+       "pergamino": "Paráfrasis del capítulo 10: Entre los escribas y fariseos que acudían a Juan, el Espíritu Santo le hizo comprender que muchos no tenían verdadera convicción de pecado: eran oportunistas que esperaban hallar favor ante el Príncipe venidero y fortalecer su influencia sobre el pueblo recibiendo el bautismo de este joven maestro popular."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 3:10, ¿qué pasa con el árbol que no hace buen fruto?",
+       "respuestaCorrecta": "Es cortado y echado en el fuego",
+       "distractores": [
+        "Se deja crecer hasta la siguiente cosecha",
+        "Se trasplanta a un huerto mejor",
+        "Se cubre con tierra para que renazca"
+       ],
+       "referencia": "Mateo 3:10",
+       "explicacion": "El hacha está puesta a la raíz: lo que cuenta es el fruto, no el nombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de las multitudes a Juan:",
+       "secuenciaCorrecta": [
+        "Juan proclama que el reino de los cielos se ha acercado",
+        "Acuden príncipes, rabinos, soldados, publicanos y campesinos",
+        "Los oyentes preguntan: «¿Pues qué haremos?»",
+        "Juan manda compartir, ser justos y no usar la violencia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Los súbditos del reino debían dar evidencia de fe y arrepentimiento en su vida diaria.",
+       "pergamino": "Paráfrasis del capítulo 10: El mensaje de Juan conmovió a toda la nación, y personas de todas las clases acudieron al Jordán. Convencidos por sus palabras, le preguntaron qué debían hacer. Les respondió que compartieran lo que tenían, que los publicanos no cobraran de más y que los soldados no abusaran: la bondad, la honradez y la fidelidad debían notarse en su vida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....bbbbb........",
+      "....bbbbbbb.......",
+      "....bFFFFFb.......",
+      "....FRFFRFF.......",
+      "....FFFFFFF....S..",
+      ".....FKKKF.....S..",
+      "...LLLLLLLLL...S..",
+      "..LLLLLLLLLLLF.S..",
+      "..FLLLLLLLLL..SSS.",
+      "....LLLLLLL...SSS.",
+      "....bb...bb.......",
+      "..BBBBBBBBBGBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fuego consumidor",
+     "jefe": "LA SEGURIDAD FALSA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que susurra desde una pila de leña seca.",
+      "mentira": "«Si naciste en el pueblo de Dios, no necesitas cambiar nada.»",
+      "comoVencerlo": "Quien se aferra al pecado se identifica con él; la gloria de Dios lo consumiría (cap. 10)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Generación de víboras, ¿quién os ha enseñado á huir de la ira que vendrá?»\n¿Quién lo dijo, según Mateo 3:7?",
+       "respuestaCorrecta": "Juan el Bautista, a los fariseos y saduceos",
+       "distractores": [
+        "Jesús, a los sacerdotes del templo",
+        "Zacarías, a la multitud en Jerusalén según los escribas",
+        "Gabriel, a los habitantes de Judea"
+       ],
+       "referencia": "Mateo 3:7",
+       "explicacion": "Juan se negó a adular: no da mensajes de paz a quien no está dispuesto a cambiar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 3:11):\n«...él os bautizará en Espíritu Santo y en ____.»",
+       "respuestaCorrecta": "fuego",
+       "distractores": [
+        "agua",
+        "poder",
+        "luz"
+       ],
+       "referencia": "Mateo 3:11",
+       "explicacion": "El Espíritu consume el pecado en todos los que se someten a su poder."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Soy descendiente de Abrahán; eso me basta». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Dios puede levantar hijos de las piedras; cuenta el carácter",
+       "distractores": [
+        "Tiene razón: la herencia asegura la salvación",
+        "Solo vale si sus padres fueron sacerdotes",
+        "Vale si también paga el diezmo con puntualidad según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Dios no dependía de ellos: podía llamar a otros, como llamó a Abrahán de un pueblo pagano.",
+       "pergamino": "Paráfrasis del capítulo 10: Juan declaró que la situación delante de Dios se decide por el carácter y la vida, no por el nombre. Dios podía llamar a otros a su servicio, como llamó a Abrahán de entre paganos; y aunque los corazones parecieran tan muertos como las piedras del desierto, su Espíritu podía vivificarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué debía el suelo del corazón ser quebrantado antes del Evangelio?",
+       "respuestaCorrecta": "Para que, despertados por el peligro, buscaran sanidad en Jesús",
+       "distractores": [
+        "Para que se avergonzaran ante los romanos",
+        "Para que olvidaran su historia como pueblo como pensaban muchos",
+        "Para que dejaran de ir al templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "Antes de pedir sanidad debían ver el peligro de las heridas del pecado.",
+       "pergamino": "Paráfrasis del capítulo 10: Antes que pudiera alojarse la semilla del Evangelio, el suelo del corazón debía ser quebrantado. Los oyentes debían ser despertados para ver el peligro de las heridas del pecado antes de buscar sanidad en Jesús. Dios no envía mensajeros a adular al pecador ni a arrullarlo en una seguridad fatal."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 10:",
+       "secuenciaCorrecta": [
+        "Juan anuncia que el que viene bautizará en Espíritu y fuego",
+        "Dios consume el pecado de quienes se someten a su poder",
+        "Quien se aferra al pecado se identifica con él",
+        "Muchos creen que Juan es el Mesías, pero él los dirige a Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 10",
+       "explicacion": "La misma gloria que da vida a los justos destruye a los impíos.",
+       "pergamino": "Paráfrasis del capítulo 10: Juan anunció a uno más poderoso que él, que bautizaría en Espíritu Santo y en fuego. En quienes se someten, el Espíritu consume el pecado; quien se aferra al pecado llega a identificarse con él y la gloria de Dios lo destruye también. Multitudes lo seguían, pero él buscaba toda ocasión de dirigir su fe a Aquel que había de venir."
+      }
+     ],
+     "dibujo": [
+      "....aaaaaaaaaa....",
+      "...aAAAAAAAAAAa...",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKKAAAAKKAAa..",
+      "..aAAKRAAAAKRAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAAAAaaAAAAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "..aAAAKKKKKKAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "...aAAAAAAAAAAa...",
+      "....aaaaaaaaaa....",
+      ".......aaaa......."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "nombre": "El bautismo",
+   "nombreCorto": "EL BAUTISMO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Fuente del Jordán",
+   "fuente": "Capítulo 11 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "En el Jordán, el cielo se abrió y el Padre declaró: «Este es mi Hijo amado».",
+   "piezaReferencia": "Mateo 3:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hacia el Jordán",
+     "jefe": "LA SOSPECHA DE COMPLOT",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dos sombras que se hablan al oído tras una columna.",
+      "mentira": "«Los primos Jesús y Juan se pusieron de acuerdo para apoyarse.»",
+      "comoVencerlo": "La Providencia los mantuvo separados para que no se los acusara de conspirar (cap. 11)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no se relacionaron Jesús y Juan antes del bautismo, siendo primos?",
+       "respuestaCorrecta": "Para que nadie los acusara de haber conspirado juntos",
+       "distractores": [
+        "Porque sus familias estaban enemistadas según los escribas",
+        "Porque Juan no sabía que Jesús existía",
+        "Porque Jesús vivía en Egipto"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Vivieron en ambientes muy distintos, recluidos y sin comunicarse: Nazaret de Galilea y el desierto de Judea.",
+       "pergamino": "Paráfrasis del capítulo 11: Jesús y Juan eran primos, estrechamente relacionados por las circunstancias de su nacimiento, pero no habían tenido relación directa. La Providencia lo ordenó así para que nunca pudiera acusárselos de conspirar y sostenerse mutuamente en sus pretensiones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 3:15):\n«Deja ahora; porque así nos conviene cumplir toda ____.»",
+       "respuestaCorrecta": "justicia",
+       "distractores": [
+        "ley",
+        "promesa",
+        "profecía"
+       ],
+       "referencia": "Mateo 3:15",
+       "explicacion": "Con suave autoridad, Jesús respondió a la resistencia de Juan."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sabía Juan acerca de Jesús antes del bautismo?",
+       "respuestaCorrecta": "Creía que era el Mesías, pero sin certeza total",
+       "distractores": [
+        "Que no era el Mesías, sino un maestro más",
+        "Nada, porque nunca había oído hablar de él allí",
+        "Que sería su rival ante el pueblo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Los largos años de oscuridad de Jesús daban lugar a dudar, pero Juan esperaba con fe el tiempo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 11: Juan conocía los acontecimientos del nacimiento de Jesús y su vida sin pecado, y creía que era el Mesías, aunque sin seguridad positiva. Que Jesús permaneciera tantos años en la obscuridad daba ocasión a dudar, pero Juan esperaba con fe; se le había revelado que el Mesías vendría a pedirle el bautismo y entonces se daría una señal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 3:21, ¿qué hacía Jesús cuando se abrió el cielo?",
+       "respuestaCorrecta": "Estaba orando, recién bautizado",
+       "distractores": [
+        "Predicaba a la multitud en el Jordán",
+        "Leía un rollo del profeta Isaías",
+        "Curaba a un enfermo a la orilla del río"
+       ],
+       "referencia": "Lucas 3:21",
+       "explicacion": "El cielo se abrió mientras oraba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Jesús hacia el bautismo:",
+       "secuenciaCorrecta": [
+        "Las noticias del profeta del desierto llegan a Galilea",
+        "En Nazaret, Jesús reconoce que ha llegado su tiempo",
+        "Deja su trabajo y se despide de su madre",
+        "Sigue a sus compatriotas que acuden al Jordán"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "La carpintería que había sido de José quedó atrás: empezaba su misión.",
+       "pergamino": "Paráfrasis del capítulo 11: El mensaje de Juan cundió por toda Galilea y alcanzó a campesinos y pescadores. En Nazaret, en la carpintería que había sido de José, uno reconoció el llamamiento: dejó su trabajo diario, se despidió de su madre y siguió a sus compatriotas hacia el Jordán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..G...............",
+      "..GG..GGGGGGGGG...",
+      ".GGGGGGGGGGGGGGG..",
+      ".GRGGGGGGGGGGGGGG.",
+      ".GGGGGgGGGGGGGGgG.",
+      "..GKGGGGGGGGGGGG..",
+      "....GG.GG..GG.GG..",
+      "....GG.GG..GG.GG..",
+      "....gg.gg..gg.gg..",
+      "..SSSSSSSSSSSSSS..",
+      "..SsSsSsSsSsSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..ssssssssssssss.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Una pureza nunca vista",
+     "jefe": "EL ASOMBRO QUE ESTORBA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con el rostro entre las manos, de rodillas en la orilla.",
+      "mentira": "«No eres digno de bautizar a alguien tan puro: échate atrás.»",
+      "comoVencerlo": "Jesús pidió con firmeza y suavidad lo que convenía cumplir (Mt 3:15)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué percibió Juan en Jesús al verlo llegar?",
+       "respuestaCorrecta": "Una pureza de carácter que nunca había visto en nadie",
+       "distractores": [
+        "Un parecido con los rabinos que conocía",
+        "El orgullo de alguien que se creía mejor según los escribas",
+        "El cansancio de un viaje demasiado largo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "La misma atmósfera de su presencia era santa e inspiraba reverencia; concordaba con lo revelado sobre el Mesías.",
+       "pergamino": "Paráfrasis del capítulo 11: Cuando Jesús vino a ser bautizado, Juan reconoció en él una pureza de carácter que nunca había percibido en nadie. Entre las multitudes había oído relatos de crímenes; nunca había estado en contacto con alguien que irradiara una influencia tan divina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 1:6):\n«...con la cual nos hizo ____ en el Amado.»",
+       "respuestaCorrecta": "aceptos",
+       "distractores": [
+        "libres ya",
+        "justos",
+        "hijos"
+       ],
+       "referencia": "Efesios 1:6",
+       "explicacion": "En Cristo, el cielo acepta a la humanidad: su bautismo lo expresa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se resistía Juan a bautizar a Jesús?",
+       "respuestaCorrecta": "Un pecador no podía bautizar al que no tenía pecado",
+       "distractores": [
+        "Porque no tenía permiso para bautizar en el Jordán ya",
+        "Porque Jesús le pidió que lo hiciera en secreto",
+        "Porque creía que Jesús ya había sido bautizado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "El bautismo era una confesión de culpa que debía ser lavada; Jesús no necesitaba arrepentirse.",
+       "pergamino": "Paráfrasis del capítulo 11: Juan vacilaba: ¿cómo podía él, pecador, bautizar al que era sin pecado? ¿Y por qué se sometía a un rito de confesión de culpa quien no necesitaba arrepentimiento? Exclamó que él mismo necesitaba ser bautizado por Jesús; con firme y suave autoridad, Jesús le pidió dejar ahora, porque convenía cumplir toda justicia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 3:16, ¿cómo descendió el Espíritu de Dios sobre Jesús?",
+       "respuestaCorrecta": "Como paloma",
+       "distractores": [
+        "Como una lengua de fuego",
+        "Como un viento recio",
+        "Como una nube resplandeciente"
+       ],
+       "referencia": "Mateo 3:16",
+       "explicacion": "La paloma de luz pura fue el emblema adecuado del Manso y Humilde."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena del bautismo:",
+       "secuenciaCorrecta": [
+        "Juan resiste: «Yo he menester ser bautizado de ti»",
+        "Jesús responde que conviene cumplir toda justicia",
+        "Juan lo conduce al Jordán y lo sepulta en el agua",
+        "Al subir, los cielos se abren y desciende el Espíritu"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Jesús no se bautizó por culpa propia: se identificó con los pecadores.",
+       "pergamino": "Paráfrasis del capítulo 11: Juan quiso negarse, pero Jesús le pidió que cediera. Lo condujo al Jordán y lo sepultó en el agua; al subir del agua, los cielos se abrieron y vio al Espíritu de Dios descender como paloma. Jesús no recibió el bautismo como confesión de culpa: se identificó con los pecadores, dando los pasos que nosotros debemos dar."
+      }
+     ],
+     "dibujo": [
+      "..........EEEE....",
+      ".........EEEEEE...",
+      ".........EKEEKE...",
+      ".........EEEEEE...",
+      "..........ErrE....",
+      "...EEEE...EEEE....",
+      "..EeEEeE..EeEE....",
+      "..EEeeEEEEEEeE....",
+      "...EEEEeEEEEE.....",
+      "..AWWAWWAWWAWWA...",
+      "..LLLLLLLLLLLLLL..",
+      "..LlLlLlLlLlLlLL..",
+      "...LLLLLLLLLLLL...",
+      "....llllllllll...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El Cordero de Dios",
+     "jefe": "EL SACRIFICIO COMO SOBORNO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza con una ofrenda en un plato y un rostro severo en el otro.",
+      "mentira": "«Los sacrificios sirven para calmar la ira de un Dios que se deleita en castigar.»",
+      "comoVencerlo": "El don que nos reconcilia con Dios proviene de su amor (cap. 11)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Abrahán en el carnero provisto en lugar de Isaac?",
+       "respuestaCorrecta": "Un símbolo de Aquel que moriría por los pecadores",
+       "distractores": [
+        "Una recompensa por su obediencia, sin más significado",
+        "Un sacrificio común para la fiesta de la Pascua",
+        "Una señal de que Dios rechazaba los sacrificios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "El Espíritu repitió la ilustración por Isaías: «como cordero fue llevado al matadero».",
+       "pergamino": "Paráfrasis del capítulo 11: En el monte Moria, Abrahán había oído a su hijo preguntar dónde estaba el cordero, y Dios proveyó un carnero en lugar de Isaac: un símbolo del que moriría por los pecados de los hombres. Isaías repitió la ilustración, pero los hijos de Israel no habían comprendido la lección."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:29):\n«He aquí el ____ de Dios, que quita el pecado del mundo.»",
+       "respuestaCorrecta": "Cordero",
+       "distractores": [
+        "Hijo",
+        "Siervo ya",
+        "Pastor"
+       ],
+       "referencia": "Juan 1:29",
+       "explicacion": "Juan señaló a Jesús con estas palabras, aunque nadie discernió entonces todo su significado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué error cometían muchos con los sacrificios?",
+       "respuestaCorrecta": "Como dones para aplacar a Dios, igual que los paganos",
+       "distractores": [
+        "Los consideraban demasiado costosos para el pueblo ya",
+        "Los ofrecían solo en los días de fiesta",
+        "Los reservaban solo para los pecados de los reyes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Dios quería enseñarles que el don que los reconcilia con él proviene de su amor.",
+       "pergamino": "Paráfrasis del capítulo 11: Muchos israelitas consideraban los sacrificios de manera muy parecida a como los paganos miraban los suyos: como dones con que propiciar a la Divinidad. Dios deseaba enseñarles que el don que los reconcilia con él proviene de su propio amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 22:8, ¿qué respondió Abrahán a la pregunta de Isaac?",
+       "respuestaCorrecta": "Dios se proveerá de cordero para el holocausto, hijo mío",
+       "distractores": [
+        "Compraremos un cordero en la ciudad vecina",
+        "El cordero lo traerá uno de nuestros siervos",
+        "No hará falta cordero: ofreceremos tus oraciones en la práctica"
+       ],
+       "referencia": "Génesis 22:8",
+       "explicacion": "Dios mismo proveyó: así se anunciaba al Cordero de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el significado del «Cordero de Dios»:",
+       "secuenciaCorrecta": [
+        "Abrahán ve en el monte Moria el cordero provisto por Dios",
+        "Isaías profetiza: «Como cordero fue llevado al matadero»",
+        "Juan señala a Jesús: «He aquí el Cordero de Dios»",
+        "Nadie entre los oyentes discierne aún su pleno significado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "La lección de los sacrificios apuntaba siempre a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 11: El carnero provisto en el Moria, la profecía de Isaías sobre el cordero llevado al matadero y la exclamación de Juan junto al Jordán forman una misma línea: todos señalan a Cristo. Pero ni los oyentes, ni aun el que pronunció las palabras, discernieron entonces el verdadero significado del «Cordero de Dios»."
+      }
+     ],
+     "dibujo": [
+      "....GGGGGG........",
+      "...GVVVVVVG.......",
+      "...VVVVVVVV.......",
+      "...FFFFFFFF.......",
+      "...FKFFFFKF.......",
+      "...FFFrrFFF.......",
+      "....FFFFFF..LLL...",
+      "..VVVGGGGVVV.LgL..",
+      ".VVVVVGGVVVVLLLLL.",
+      ".VVVVVVVVVVVLgLgL.",
+      "FFVVVVVVVVVFLLLLL.",
+      ".VVVVVVVVVVLLLLLLL",
+      "..VVVVVVVV.LlLlLlL",
+      "..bb....bb.lllllll"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Aceptos en el Amado",
+     "jefe": "LA CONDENACIÓN SIN SALIDA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que cierra una puerta enorme con cadenas.",
+      "mentira": "«Eres demasiado pecador: el cielo está cerrado para ti.»",
+      "comoVencerlo": "La voz del Padre abarca a toda la humanidad: Jesús abrió el camino (cap. 11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Este es mi Hijo amado, en el cual tengo contentamiento».\n¿Quién lo dijo, según Mateo 3:17?",
+       "respuestaCorrecta": "El Padre, desde los cielos abiertos",
+       "distractores": [
+        "Juan el Bautista, desde el río",
+        "Un ángel, enviado por el Padre",
+        "El Espíritu Santo, en forma de paloma"
+       ],
+       "referencia": "Mateo 3:17",
+       "explicacion": "Se oyó una voz de los cielos, confirmando a Jesús como Hijo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:2):\n«Muy amados, ahora somos ____ de Dios, y aun no se ha manifestado lo que hemos de ser.»",
+       "respuestaCorrecta": "hijos",
+       "distractores": [
+        "siervos",
+        "amigos",
+        "herederos"
+       ],
+       "referencia": "1 Juan 3:2",
+       "explicacion": "La voz que habló a Jesús habla a toda alma creyente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Mi pecado es tan grande que el cielo me rechaza». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Dios habló a Jesús como a nuestro representante",
+       "distractores": [
+        "Tiene razón: el cielo solo acepta a los justos ya",
+        "Solo los sacerdotes pueden acercarse al Padre",
+        "Debe esperar a que Juan lo bautice primero"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "A pesar de nuestros pecados y debilidades, en Cristo hemos sido hechos aceptos; el más pecaminoso puede hallar acceso al Padre.",
+       "pergamino": "Paráfrasis del capítulo 11: Las palabras dichas a Jesús en el Jordán abarcan a toda la humanidad: Dios habló a Jesús como nuestro representante. No obstante todos nuestros pecados y debilidades, no somos desechados como inútiles, pues nos hizo aceptos en el Amado. La gloria que descansó sobre Jesús es una prenda de su amor hacia nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pedía Jesús en su oración después del bautismo, según el capítulo?",
+       "respuestaCorrecta": "Que el Padre aceptara a la humanidad en su Hijo",
+       "distractores": [
+        "Que el Padre lo librara de la cruz",
+        "Que Juan fuera reconocido como profeta según los escribas",
+        "Que se apresurara el fin del mundo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Intercedía para vencer la incredulidad de los hombres y romper las ligaduras con que Satanás los encadenó.",
+       "pergamino": "Paráfrasis del capítulo 11: Jesús se arrodilló junto al río: sabía cuánto el pecado endureció los corazones y cuán difícil sería que discernieran su misión. Intercedió para vencer su incredulidad, romper las ligaduras de Satanás y pedir el testimonio de que Dios aceptaba la humanidad en la persona de su Hijo. El Padre mismo respondió."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 11:",
+       "secuenciaCorrecta": [
+        "Jesús ora y los cielos se abren sobre él",
+        "Resuena la voz: «Este es mi Hijo amado»",
+        "La luz que cayó sobre él alcanza a quien ora contra la tentación",
+        "Cristo abrió un camino por el que el pecador llega al Padre"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 11",
+       "explicacion": "Jesús ha vuelto a unir la tierra con la esfera de la gloria.",
+       "pergamino": "Paráfrasis del capítulo 11: El cielo se abrió sobre Jesús y el Padre habló. El capítulo concluye que esa luz caerá sobre nosotros cuando oremos pidiendo ayuda contra la tentación, y que el Redentor ha abierto el camino de modo que hasta el más pecaminoso, menesteroso y despreciado halle acceso al Padre y hogar en las mansiones que Jesús prepara."
+      }
+     ],
+     "dibujo": [
+      "...........KKK....",
+      "............K.....",
+      "...........KKK.KK.",
+      "................K.",
+      "...............KK.",
+      "..bbb.............",
+      ".bFFFb............",
+      ".FKFKF.UUUUUUUUUU.",
+      ".FFrFFUUUUUUUUUUUU",
+      ".WWWWWUUUUUUUUUUUU",
+      "LLLLLLLLLLLLLLLLLL",
+      "LlllllllllllllllLL",
+      "L................L",
+      "l................l"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "nombre": "La tentación",
+   "nombreCorto": "LA TENTACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Piedra del Desierto",
+   "fuente": "Capítulo 12 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Con «Escrito está», Cristo venció la primera tentación y abrió el camino de nuestra victoria.",
+   "piezaReferencia": "Mateo 4:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Llevado por el Espíritu",
+     "jefe": "LA PRETENSIÓN DEL USURPADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un príncipe oscuro sentado sobre un globo terráqueo agrietado.",
+      "mentira": "«Esta tierra es mía: el hombre me eligió como soberano.»",
+      "comoVencerlo": "Cristo, como Hijo del hombre, permaneció leal y desmintió la pretensión de Satanás (cap. 12)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue Jesús al desierto, según el capítulo 12?",
+       "respuestaCorrecta": "Lo llevó el Espíritu a contemplar su misión",
+       "distractores": [
+        "Huyendo de las multitudes que lo seguían ya",
+        "Para buscar a Juan el Bautista",
+        "Por orden de los sacerdotes de Jerusalén"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "No invitó a la tentación: iba a fortalecerse para la senda manchada de sangre que recorrería.",
+       "pergamino": "Paráfrasis del capítulo 12: Jesús fue llevado al desierto por el Espíritu de Dios; no invitó a la tentación. Fue a estar solo, a contemplar su misión y su obra, y a fortalecerse con ayuno y oración para la senda manchada de sangre que iba a recorrer. Satanás, sabiéndolo, pensó que era la mejor ocasión para atacarlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:12):\n«Y luego el Espíritu le ____ al desierto.»",
+       "respuestaCorrecta": "impele",
+       "distractores": [
+        "invita",
+        "conduce",
+        "envía"
+       ],
+       "referencia": "Marcos 1:12",
+       "explicacion": "El texto subraya que fue el Espíritu, no su propia iniciativa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reclamaba Satanás después de hacer pecar al hombre?",
+       "respuestaCorrecta": "Que la tierra era suya y que el hombre lo había elegido soberano",
+       "distractores": [
+        "Que el cielo le pertenecía por derecho de rebelión en la práctica",
+        "Que Dios le había entregado la tierra",
+        "Que podía ser reconciliado con Dios sin Cristo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Con su dominio de los hombres, creía dominar el mundo; Cristo vino a desmentir esa pretensión.",
+       "pergamino": "Paráfrasis del capítulo 12: Después de inducir al hombre a pecar, Satanás reclamó la tierra como suya y se llamó príncipe de este mundo. Declaró que el hombre lo había elegido soberano y que, mediante su dominio sobre los hombres, dominaba el mundo. Cristo venía a desmentir esa pretensión, y todos los que desearan ser librados podrían serlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 1:13, ¿qué pasó con Jesús en el desierto durante cuarenta días?",
+       "respuestaCorrecta": "Era tentado de Satanás, y los ángeles le servían",
+       "distractores": [
+        "Predicaba a las multitudes del desierto",
+        "Era alimentado por los cuervos cada día",
+        "Recibía visitas de los discípulos de Juan según los escribas"
+       ],
+       "referencia": "Marcos 1:13",
+       "explicacion": "Estuvo solo, con las fieras, pero no abandonado por el cielo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena por qué importaba el conflicto del desierto:",
+       "secuenciaCorrecta": [
+        "Satanás reclama la tierra como suya tras la caída de Adán",
+        "Cristo viene a desmentir esa pretensión",
+        "Como Hijo del hombre, Cristo permanecerá leal a Dios",
+        "El dominio que Adán perdió será recuperado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Todos los que desean liberación del poder de Satanás pueden ser librados.",
+       "pergamino": "Paráfrasis del capítulo 12: Con la caída, Satanás se proclamó dueño del mundo. Cristo vino a mostrar que su dominio no era completo: como Hijo del hombre permanecería leal a Dios, demostrando que la pretensión de Satanás era falsa. El dominio que Adán perdió por el pecado sería recuperado y todos los que quisieran serían librados."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".gGGGGGGg.gGGGGGg.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWWA.AKKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWA.AWKKKWA.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWA..AWKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWWA.AWrrWA.",
+      ".AWWWWWWA..ArrrrA.",
+      ".AWWWWWA..AWWrrWA.",
+      ".gGGGGGg..gGGGGGg.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Adán y Cristo",
+     "jefe": "LA IMPOSIBILIDAD DE VENCER",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una cadena con un eslabón roto que no se puede soldar.",
+      "mentira": "«Nadie puede vencer la tentación; Cristo no pudo ser vencido, así que no es ejemplo.»",
+      "comoVencerlo": "Cristo tomó la humanidad con todo su pasivo, con posibilidad de ceder (cap. 12)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué se diferenciaba la prueba de Cristo de la de Adán?",
+       "respuestaCorrecta": "Adán estaba fuerte; Cristo asumió una humanidad debilitada",
+       "distractores": [
+        "Adán tenía más tentaciones que Cristo",
+        "Cristo tuvo ayuda de los ángeles; Adán no",
+        "Adán fue probado en el desierto; Cristo en un huerto en todo caso"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Durante cuatro mil años la familia humana había perdido fuerza física, mental y moral, y Cristo tomó esas flaquezas.",
+       "pergamino": "Paráfrasis del capítulo 12: Cuando Adán fue asaltado, no pesaba sobre él ningún efecto del pecado: gozaba de plenitud de fuerza y de comunión con los ángeles en el Edén. Jesús entró en el desierto tras cuatro mil años en que la humanidad había perdido fuerza física, mental y moral, y tomó sobre sí las flaquezas de la humanidad degenerada para rescatarla."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:1):\n«¿Conque Dios os ha dicho: No ____ de todo árbol del huerto?»",
+       "respuestaCorrecta": "comáis",
+       "distractores": [
+        "toquéis",
+        "miréis",
+        "habléis"
+       ],
+       "referencia": "Génesis 3:1",
+       "explicacion": "La serpiente disfrazó su duda con una pregunta aparentemente inocente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué importa que Cristo pudiera ceder a la tentación?",
+       "respuestaCorrecta": "Si no, no ocuparía la posición de Adán ni podría socorrernos",
+       "distractores": [
+        "Para que su victoria no tuviera valor para nosotros",
+        "Porque la tentación solo sirve si no tiene consecuencias así",
+        "Para demostrar que la ley de Dios no podía cumplirse"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Su victoria es nuestra solo si afrontó un conflicto real: «no tenemos que soportar nada que él no haya soportado».",
+       "pergamino": "Paráfrasis del capítulo 12: Muchos sostienen que era imposible para Cristo ser vencido. En tal caso no estaría en la posición de Adán ni podría ganar la victoria que Adán dejó de ganar, ni socorrernos. Nuestro Salvador tomó la humanidad con todo su pasivo, con la posibilidad de ceder; no tenemos que soportar nada que él no haya soportado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 14:30, ¿qué dijo Jesús del príncipe de este mundo?",
+       "respuestaCorrecta": "Viene, pero no tiene nada en mí",
+       "distractores": [
+        "Viene, y no podré resistirlo sin ayuda",
+        "Viene, y los discípulos deberán defenderme",
+        "Se retirará antes de que llegue la cruz"
+       ],
+       "referencia": "Juan 14:30",
+       "explicacion": "Nada en él respondía a los sofismas de Satanás: no consintió en pecar ni por un pensamiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lógica de la primera tentación:",
+       "secuenciaCorrecta": [
+        "Adán cayó por complacer el apetito",
+        "Donde empezó la ruina debe empezar la redención",
+        "Cristo ayuna cuarenta días y cuarenta noches",
+        "Satanás se acerca cuando Jesús está débil por el hambre"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Cristo venció el apetito en favor del hombre, con un dominio propio más fuerte que el hambre o la misma muerte.",
+       "pergamino": "Paráfrasis del capítulo 12: El apetito fue la base de la primera gran tentación, tanto para la pareja del Edén como para Cristo. Por complacer el apetito Adán cayó; por sobreponerse a él Cristo debía vencer. Después de cuarenta días y cuarenta noches de ayuno, débil y macilento, tuvo hambre, y entonces vino el tentador."
+      }
+     ],
+     "dibujo": [
+      "......vv..vv......",
+      ".....v..vv..v.....",
+      "......vv..vv......",
+      ".......v..v.......",
+      "..V..V......V..V..",
+      "..VVVVVVVVVVVVVV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvRRvvvvvvRRvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvvvKKKKKKvvvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VVVVVVVVVVVVVV..",
+      ".vvvvvvvvvvvvvvvv.",
+      "vvvvvvvvvvvvvvvvvv"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "«Si eres Hijo de Dios»",
+     "jefe": "LA DUDA DISFRAZADA DE LUZ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ser radiante con ojos fríos que señala piedras en el suelo.",
+      "mentira": "«Prueba que eres Hijo de Dios: haz un milagro para ti mismo.»",
+      "comoVencerlo": "Cristo no usó su poder en su propio beneficio, y no parlamentó con la tentación (cap. 12)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué delató el carácter del visitante que se presentó como ángel?",
+       "respuestaCorrecta": "Su «Si eres Hijo de Dios»",
+       "distractores": [
+        "Su voz, que sonaba demasiado fuerte",
+        "Su ropa, que no tenía luz alguna",
+        "Su pedido de que Jesús lo adorara"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Si Jesús hubiera obrado el milagro, habría aceptado la duda que el tentador sembraba.",
+       "pergamino": "Paráfrasis del capítulo 12: Satanás se presentó como un ser que parecía un ángel del cielo y afirmó que el ayuno había terminado. Pero sus primeras palabras, «Si eres Hijo de Dios», delataban su carácter: insinuaban desconfianza. Si Jesús hubiera hecho lo que sugería, habría aceptado la duda, como Eva en el Edén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 8:3):\n«...para hacerte saber que el hombre no vivirá de solo ____, mas de todo lo que sale de la boca de Jehová.»",
+       "respuestaCorrecta": "pan",
+       "distractores": [
+        "agua",
+        "maná",
+        "carne"
+       ],
+       "referencia": "Deuteronomio 8:3",
+       "explicacion": "Jesús repitió a Satanás lo que Dios había dicho a Israel en el desierto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Cristo se negó a hacer un milagro para sí mismo?",
+       "respuestaCorrecta": "Vino a soportar la prueba como nosotros, sin poder propio",
+       "distractores": [
+        "Porque no tenía poder para convertir piedras",
+        "Porque el milagro habría asustado a los ángeles en la práctica",
+        "Porque Satanás ya había visto uno en el cielo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Ni entonces ni nunca realizó un milagro en favor suyo: sus obras fueron todas en beneficio de otros.",
+       "pergamino": "Paráfrasis del capítulo 12: Cristo no había de ejercer el poder divino para su propio beneficio. Había venido para soportar la prueba como debemos soportarla nosotros, dejándonos un ejemplo de fe y sumisión. Ni en esta ocasión ni en ninguna otra de su vida realizó un milagro en favor suyo; sus obras admirables fueron todas hechas para beneficio de otros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 4:4, ¿qué respondió Jesús al tentador?",
+       "respuestaCorrecta": "Escrito está: no con solo el pan vivirá el hombre",
+       "distractores": [
+        "Vete, Satanás: solo a Dios adoraré según los escribas",
+        "No tentarás al Señor tu Dios",
+        "Mi hora aún no ha llegado"
+       ],
+       "referencia": "Mateo 4:4",
+       "explicacion": "Su arma fue la Palabra, no la discusión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el disfraz del tentador en el desierto:",
+       "secuenciaCorrecta": [
+        "Aparece un ser que parece un ángel del cielo",
+        "Afirma que Dios lo envía a dar por terminado el ayuno",
+        "Señala las piedras que parecen panes",
+        "Sus palabras «Si eres Hijo de Dios» delatan su carácter"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Se presentó como libertador, pero buscaba que Jesús dudara de su Padre.",
+       "pergamino": "Paráfrasis del capítulo 12: Como en respuesta a las oraciones del Salvador, apareció un ser que parecía un ángel y aseguró venir de parte de Dios para declarar terminado el ayuno. Señalando las piedras que parecían panes, dijo: «Si eres Hijo de Dios, di que estas piedras se hagan pan». Esas primeras palabras lo delataron: insinuaban desconfianza."
+      }
+     ],
+     "dibujo": [
+      "......ssss........",
+      ".....sSSSSs.......",
+      "....sSKKKKSs......",
+      "....sKWKKWKs......",
+      "....sKKKKKKs......",
+      "....sKKFFKKs......",
+      ".....sSFSSs.......",
+      "....sSSFSSSs......",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s...s...s..s...",
+      "..s..s...s...s...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Escrito está",
+     "jefe": "LA DESCONFIANZA EN LA HORA DÉBIL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra paciente junto a una hoguera apagada.",
+      "mentira": "«Cuando estés al límite, nadie te va a socorrer: haz algo por ti mismo.»",
+      "comoVencerlo": "Cristo respondió con «Escrito está» y esperó el tiempo de Dios (cap. 12)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Si eres Hijo de Dios, di que estas piedras se hagan pan».\n¿Quién lo dijo, según Mateo 4:3?",
+       "respuestaCorrecta": "El tentador",
+       "distractores": [
+        "Un ángel enviado por el Padre",
+        "Juan el Bautista",
+        "Uno de los fariseos"
+       ],
+       "referencia": "Mateo 4:3",
+       "explicacion": "Aprovechó el momento de mayor debilidad y de más hambre de Jesús."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 6:33):\n«Mas buscad primeramente el reino de Dios y su ____, y todas estas cosas os serán añadidas.»",
+       "respuestaCorrecta": "justicia",
+       "distractores": [
+        "verdad",
+        "palabra ya",
+        "gloria"
+       ],
+       "referencia": "Mateo 6:33",
+       "explicacion": "Quien confía en Dios no necesita sacrificar su conciencia para sostenerse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Un pequeño milagro para comer no habría dañado a nadie». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Habría malogrado el plan de salvación al no confiar en el Padre",
+       "distractores": [
+        "Tiene razón: fue una tentación muy menor",
+        "Lo habría hecho solo si los ángeles lo permitían en la práctica",
+        "Habría sido válido si el pan se repartía a otros"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Si la confianza de Cristo en Dios se quebraba, Satanás obtendría la victoria en todo el conflicto.",
+       "pergamino": "Paráfrasis del capítulo 12: Satanás sabía que si lograba quebrantar la confianza de Cristo en Dios obtendría la victoria en todo el conflicto. Esperaba que, bajo la desesperación y el hambre extrema, Jesús perdiera la fe en su Padre y obrara un milagro en favor suyo; si lo hubiera hecho, habría malogrado el plan de salvación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñan los casos de Moisés y de Elías sobre el tentador?",
+       "respuestaCorrecta": "Ataca en la hora de mayor debilidad",
+       "distractores": [
+        "Solo ataca a los que nunca han orado",
+        "Solo tienta a los que viven en ciudades",
+        "Ataca a los fuertes antes de que se cansen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Moisés tras cuarenta años de peregrinación, y Elías tras el Carmelo, fallaron en el momento de cansancio.",
+       "pergamino": "Paráfrasis del capítulo 12: Fue en el tiempo de mayor debilidad cuando Cristo fue asaltado por las tentaciones más fieras. Así había vencido a los hombres: cuando faltaba la fuerza y la fe dejaba de reposar en Dios. Moisés, cansado por cuarenta años de peregrinaciones, y Elías, tras el Carmelo, huyendo ante las amenazas de Jezabel, son ejemplos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo respondió Cristo a la tentación:",
+       "secuenciaCorrecta": [
+        "Jesús reconoce a Satanás desde el principio",
+        "No quiere parlamentar con la tentación",
+        "Responde con la Palabra: «Escrito está»",
+        "Espera el tiempo en que Dios le traerá alivio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 12",
+       "explicacion": "Parlamentando con el enemigo le damos ventajas; resistiendo con la Palabra evitamos derrotas.",
+       "pergamino": "Paráfrasis del capítulo 12: Aunque Jesús reconoció a Satanás desde el principio, no se sintió provocado a entrar en controversia. Fortalecido por el recuerdo de la voz del cielo, se apoyó en el amor de su Padre y respondió con la Escritura. En toda tentación, el arma de su lucha fue la Palabra de Dios, y esperó el tiempo en que Dios le traería alivio."
+      }
+     ],
+     "dibujo": [
+      ".......WWWW.......",
+      "......WKWWKW......",
+      "..ss..WWWWWW..ss..",
+      ".sWWs..WWWW..sWWs.",
+      ".sWWWs.WWWW.sWWWs.",
+      "..sWWWsWWWWsWWWs..",
+      "...sss..WW..sss...",
+      "........ss........",
+      ".....LLLLLLLL.....",
+      "...l.LLLLLLLL.l...",
+      "...lLKLKLKLKLLl...",
+      "....LLLLLLLLLL....",
+      ".....LLLLLLLL.....",
+      "......llllll......"
+     ]
+    }
+   ]
   }
  ]
 }

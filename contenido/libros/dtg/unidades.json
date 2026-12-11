@@ -16337,6 +16337,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 43,
+      "nombre": "Barreras quebrantadas",
+      "nombreCorto": "BARRERAS QUEBRANTADAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Muro Derribado",
+      "fuente": "Capítulo 43 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "muralla",
+      "piezaTexto": "Ya no hay Judío ni Griego; no hay siervo ni libre; no hay varón ni hembra: porque todos vosotros sois uno en Cristo Jesús.",
+      "piezaReferencia": "Gálatas 3:28",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Hacia Tiro y Sidón",
+          "jefe": "LA FRONTERA DEL ORGULLO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una muralla de piedra con dos puertas cerradas entre un pueblo y sus vecinos.",
+            "mentira": "«Dios solo se ocupa de los tuyos; los de afuera no cuentan.»",
+            "comoVencerlo": "Jesús cruzó la frontera para atender a una mujer pagana y enseñar a sus discípulos (cap. 43)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Adónde se retiró Jesús después del choque con los fariseos?",
+              "respuestaCorrecta": "A los confines de Fenicia, cerca de Tiro y Sidón",
+              "distractores": [
+                "A Jerusalén, para la Pascua como pensaban muchos",
+                "A la orilla de Betsaida",
+                "A las montañas de Samaria"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Buscaba retiro, y también un encuentro preciso.",
+              "pergamino": "Paráfrasis del capítulo 43: Pasó por Galilea hasta la región montañosa de Fenicia. Desde allí se veían Tiro y Sidón, con sus templos paganos, y más allá el Mediterráneo, por donde un día viajaría el Evangelio. Aún no era el tiempo: ahora debía preparar a sus discípulos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 15:22):\n«...clamaba, diciéndole: Señor, Hijo de David, ten ____ de mí; mi hija es malamente atormentada del demonio.»",
+              "respuestaCorrecta": "misericordia",
+              "distractores": [
+                "paciencia ya",
+                "caridad",
+                "favor"
+              ],
+              "referencia": "Mateo 15:22",
+              "explicacion": "Su amor de madre la llevó a pedir ayuda."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué los judíos miraban con desprecio a aquella mujer?",
+              "respuestaCorrecta": "Era pagana, de la antigua raza cananea, idólatra",
+              "distractores": [
+                "Era samaritana y adoraba en Gerizim según los escribas",
+                "Era una comerciante rica de Tiro",
+                "Era viuda de un soldado romano"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Estaba excluida de las ventajas que los judíos disfrutaban.",
+              "pergamino": "Paráfrasis del capítulo 43: Los habitantes de la región descendían de los cananeos, eran idólatras y los judíos los odiaban. Ella había buscado ayuda en sus dioses sin hallarla; al oír que aquel profeta sanaba toda clase de males, rico o pobre, nació en su corazón una esperanza que no quiso perder."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 7:26, ¿de qué nación era la mujer?",
+              "respuestaCorrecta": "Griega, sirofenisa de nación",
+              "distractores": [
+                "Samaritana de Sicar",
+                "Judía de Galilea",
+                "Egipcia de Alejandría según los escribas"
+              ],
+              "referencia": "Marcos 7:26",
+              "explicacion": "Era extranjera para Israel."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el comienzo del encuentro:",
+              "secuenciaCorrecta": [
+                "Jesús se retira hacia Tiro y Sidón",
+                "Una mujer cananea sale a su encuentro",
+                "Ella clama pidiendo misericordia por su hija",
+                "Jesús no le responde palabra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Cristo se colocó en el camino de la mujer que lo buscaba.",
+              "pergamino": "Paráfrasis del capítulo 43: Jesús sabía que ella anhelaba verlo y se puso en su camino. Ayudándola en su aflicción podía dar una lección viva a los discípulos, a quienes había traído justo para eso. Quería que vieran la ignorancia que había junto a las tierras de Israel, y cuán poco hacía el pueblo escogido por esas almas."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "SS..............SS",
+            "SSrrrrrrrrrrrrrrSS",
+            "SSWWrrWWrrWWrrWWSS",
+            "SSrrrrrrrrrrrrrrSS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "SS..............SS",
+            "ssss..........ssss"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El silencio de Jesús",
+          "jefe": "EL SILENCIO QUE DESALIENTA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una puerta de piedra sin picaporte frente a una mano que golpea.",
+            "mentira": "«Si no te responde, es que no le importas: vete.»",
+            "comoVencerlo": "La mujer siguió clamando: la fe persevera aunque la respuesta parezca tardar (cap. 43)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús al principio ante la petición de la mujer?",
+              "respuestaCorrecta": "No le respondió, como si no la hubiera oído",
+              "distractores": [
+                "La despidió con enojo",
+                "La sanó de inmediato",
+                "Le pidió que volviera mañana según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Quería que sus discípulos vieran el trato frío de los judíos.",
+              "pergamino": "Paráfrasis del capítulo 43: Jesús recibió a aquella representante de un pueblo despreciado tal como lo habrían hecho los judíos. Así sus discípulos verían cuán fría y despiadada sería esa actitud, y luego cuán compasivo era su propio trato al conceder lo pedido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 15:23):\n«Mas él no le respondió ____. Y llegándose sus discípulos, le rogaron, diciendo: Envíala.»",
+              "respuestaCorrecta": "palabra",
+              "distractores": [
+                "enseguida",
+                "en voz alta",
+                "con enojo"
+              ],
+              "referencia": "Mateo 15:23",
+              "explicacion": "Su silencio probaba una fe que no se rendía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidieron los discípulos, molestos por su insistencia?",
+              "respuestaCorrecta": "Que Jesús la despidiera",
+              "distractores": [
+                "Que la sanara pronto",
+                "Que la dejara hablar con él",
+                "Que la llevaran a Capernaúm"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Creyeron que a su Maestro le agradaba el prejuicio judío.",
+              "pergamino": "Paráfrasis del capítulo 43: Al ver que Jesús la trataba con indiferencia, los discípulos supusieron que compartía el prejuicio contra los cananeos. Pero la mujer dirigía su ruego a un Salvador compasivo, y la respuesta de Jesús fue en realidad un reproche velado hacia ellos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 15:24, ¿qué dijo Jesús de su misión?",
+              "respuestaCorrecta": "«No soy enviado sino a las ovejas perdidas de Israel»",
+              "distractores": [
+                "«Soy enviado a todas las naciones por igual» según los escribas",
+                "«Vine solo a los fariseos y a los escribas»",
+                "«No hay lugar para extranjeros en mi reino»"
+              ],
+              "referencia": "Mateo 15:24",
+              "explicacion": "Era una verdad que ella misma iba a probar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la insistencia de la mujer:",
+              "secuenciaCorrecta": [
+                "Jesús guarda silencio ante su clamor",
+                "Los discípulos piden que la despida",
+                "Jesús habla de las ovejas perdidas de Israel",
+                "Ella se postra a sus pies: «Señor, socórreme»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Su fervor creció en lugar de apagarse.",
+              "pergamino": "Paráfrasis del capítulo 43: La mujer presentó su caso con instancia y creciente fervor, postrándose ante Cristo. Aunque la respuesta parecía darle la razón al prejuicio judío, no era una puerta cerrada para ella: recordaba a los discípulos que Jesús había venido para salvar a todo el que quisiera aceptarlo."
+            }
+          ],
+          "dibujo": [
+            ".....GGGGGGGG.....",
+            "....GGGGGGGGGG....",
+            "....GGGGGGGGGG....",
+            "...GGGGGGGGGGGG...",
+            "..GGGGGGGGGGGGGG..",
+            "..GGgGGGGGGGGgGG..",
+            ".GGGgGGGGGGGGgGGG.",
+            ".GGGgGGGGGGGGgGGG.",
+            "GGGGgGGGGGGGGgGGGG",
+            "GGGGGGGGGGGGGGGGGG",
+            "GGggggggggggggggGG",
+            ".......WWWW.......",
+            "......WWWWWW......",
+            ".......WWWW......."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Los perrillos y las migajas",
+          "jefe": "EL DESPRECIO AL EXTRANJERO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de manto fino que aparta con el pie a una mujer arrodillada junto a la mesa.",
+            "mentira": "«El pan es de los tuyos: a los de fuera, ni las sobras.»",
+            "comoVencerlo": "La mujer aceptó el lugar más humilde y pidió solo migajas; Jesús premió su fe sin orgullo (cap. 43)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué daba a entender la frase sobre el pan de los hijos y los perrillos?",
+              "respuestaCorrecta": "Que no era justo dar a extranjeros lo del pueblo favorecido",
+              "distractores": [
+                "Que ya no quedaba pan para nadie",
+                "Que debía esperar al día siguiente",
+                "Que los perros eran de la casa de Israel según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Habría desanimado a cualquier suplicante menos fervorosa.",
+              "pergamino": "Paráfrasis del capítulo 43: Era como afirmar que las bendiciones traídas al pueblo favorecido de Dios no debían darse a los enemigos de Israel. Una persona menos ferviente se habría ido desanimada; ella, en cambio, vio que había llegado su oportunidad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 15:27):\n«Y ella dijo: Sí, Señor; mas los perrillos comen de las ____ que caen de la mesa de sus señores.»",
+              "respuestaCorrecta": "migajas",
+              "distractores": [
+                "hogazas",
+                "cestas",
+                "costras"
+              ],
+              "referencia": "Mateo 15:27",
+              "explicacion": "Pidió el privilegio más pequeño."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué vio la mujer bajo la aparente negativa de Jesús?",
+              "respuestaCorrecta": "Una compasión que él no podía ocultar",
+              "distractores": [
+                "Un rechazo definitivo",
+                "Una prueba para los discípulos nada más",
+                "Un cansancio de largo viaje"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Sin orgullo nacional ni religioso, lo reconoció como Redentor.",
+              "pergamino": "Paráfrasis del capítulo 43: Los hijos comen en la mesa del padre, pero los perros no quedan sin alimento: hay migajas para ellos. Si aquellos recibían tantas bendiciones, ¿no habría alguna para ella? Si la tenían por perro, estaba dispuesta a recibir el privilegio de un perro. No tenía prejuicio ni orgullo que estorbara su fe."
+            },
+            {
+              "tipo": "quien",
+              "enunciado": "¿Quién dijo que hasta los perrillos comen las migajas de la mesa de sus señores?",
+              "respuestaCorrecta": "La mujer cananea",
+              "distractores": [
+                "Marta de Betania",
+                "Una viuda de Naín",
+                "La mujer del flujo de sangre"
+              ],
+              "referencia": "Marcos 7:28",
+              "explicacion": "Su respuesta ganó el elogio de Jesús."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "Ella se postra: «Señor, socórreme»",
+                "Jesús habla del pan de los hijos y los perrillos",
+                "Ella responde que los perrillos comen las migajas",
+                "Jesús ve su fe y le concede lo pedido"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Había probado su fe y ya no la veía extranjera.",
+              "pergamino": "Paráfrasis del capítulo 43: Con su trato, Jesús mostró que la que Israel consideraba una paria ya no era extranjera sino hija en la familia de Dios. Como hija, tenía derecho a los dones del Padre, y él se los concedió."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "......BBBBBB......",
+            "......BBBBBB......",
+            "......BBBBBB......",
+            "......BBBBBB......",
+            "......BBBBBB......",
+            ".....BBBBBBBB.....",
+            ".BBBBBBBBBBBBBBBB.",
+            "BBBBBBBBBBBBBBBBBB",
+            "BBLLLLLLLLLLLLLLBB",
+            "BBBBBBBBBBBBBBBBBB",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbbbbbbbbbbbbbbbb"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "«Grande es tu fe»",
+          "jefe": "LA EXCLUSIVIDAD JUDAICA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una torre cerrada con un letrero que solo deja pasar a un linaje.",
+            "mentira": "«La gracia es privilegio de una raza: no la compartas.»",
+            "comoVencerlo": "El muro de separación debía caer: Cristo salva a todo el que cree, sin distinción (cap. 43)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús al ver la fe de la mujer?",
+              "respuestaCorrecta": "«Oh mujer, grande es tu fe; sea hecho contigo como quieres»",
+              "distractores": [
+                "«Tu hija será sana cuando llegues a casa» según los escribas",
+                "«Ve y no lo cuentes a nadie»",
+                "«Tu fe es poca, pero te ayudaré»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Desde aquella hora su hija quedó sana.",
+              "pergamino": "Paráfrasis del capítulo 43: Volviéndose hacia ella con una mirada de compasión y amor, concedió lo que pedía. El demonio no volvió a atormentar a la joven, y la madre se fue reconociendo a su Salvador y feliz por lo que había obtenido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Gálatas 3:28):\n«Ya no hay Judío ni ____; no hay siervo ni libre; no hay varón ni hembra.»",
+              "respuestaCorrecta": "Griego",
+              "distractores": [
+                "Romano",
+                "Samaritano",
+                "Fenicio"
+              ],
+              "referencia": "Gálatas 3:28",
+              "explicacion": "Cristo derribó los muros entre los pueblos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué quería enseñar Jesús a sus discípulos con este milagro?",
+              "respuestaCorrecta": "Que su amor no se limita a ninguna raza ni nación",
+              "distractores": [
+                "Que debían quedarse solo en Judea",
+                "Que los gentiles no necesitaban el Evangelio allí",
+                "Que no debían salir de Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "Quería sacarlos de su exclusivismo judaico.",
+              "pergamino": "Paráfrasis del capítulo 43: Fue el único milagro de aquel viaje, y Jesús fue hasta allí para realizarlo. Quería aliviar a la madre y, a la vez, dar un ejemplo de misericordia hacia un pueblo despreciado para cuando ya no estuviera con ellos. Los discípulos veían campos amplios de trabajo fuera de Judea."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Efesios 3:6, ¿qué son los gentiles en Cristo?",
+              "respuestaCorrecta": "Coherederos y consortes de la promesa",
+              "distractores": [
+                "Siervos de los judíos",
+                "Visitantes sin herencia",
+                "Discípulos de segunda clase según los escribas"
+              ],
+              "referencia": "Efesios 3:6",
+              "explicacion": "Por el Evangelio comparten la promesa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección del viaje:",
+              "secuenciaCorrecta": [
+                "Jesús cruza la frontera hacia tierra de paganos",
+                "Prueba la fe de la mujer ante sus discípulos",
+                "Concede lo pedido y su hija queda sana",
+                "Los discípulos descubren un campo amplio fuera de Judea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 43",
+              "explicacion": "No hay barrera que la fe no pueda traspasar.",
+              "pergamino": "Paráfrasis del capítulo 43: El orgullo y el prejuicio siguen levantando muros entre las personas, pero ninguna barrera, de hombres o de Satanás, impide a la fe llegar a Cristo. Las castas son aborrecibles a Dios: a sus ojos todas las almas valen lo mismo, y todos están invitados a venir y vivir."
+            }
+          ],
+          "dibujo": [
+            "..YYYYYYYYYYYYYY..",
+            ".YGGGGGGGGGGGGGGY.",
+            "YGG...GGGGGG...GGY",
+            "YG.....GGGG.....GY",
+            "YG.....GGGG.....GY",
+            "YGG...GGGGGG...GGY",
+            ".YGGGGGGGGGGGGGGY.",
+            "..YGGGGGGGGGGGGY..",
+            "...YGGGGGGGGGGY...",
+            "....YGGGGGGGGY....",
+            "....YGGGGGGGGY....",
+            "....YGGYGGYGGY....",
+            "....YGGYGGYGGY....",
+            "....YGGYGGYGGY...."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 44,
+      "nombre": "La verdadera señal",
+      "nombreCorto": "LA VERDADERA SEÑAL",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Señal de Jonás",
+      "fuente": "Capítulo 44 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "antorcha",
+      "piezaTexto": "La generación mala y adulterina demanda señal; mas señal no le será dada, sino la señal de Jonás profeta.",
+      "piezaReferencia": "Mateo 16:4",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "«Sé abierto»",
+          "jefe": "EL OÍDO ENDURECIDO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una oreja de piedra con una grieta donde entra un rayo de luz.",
+            "mentira": "«No escuches más: lo que dice no es para ti.»",
+            "comoVencerlo": "Jesús abrió oídos y lengua; la verdad se oye cuando el corazón se abre (cap. 44)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo sanó Jesús al sordo y tartamudo de Decápolis?",
+              "respuestaCorrecta": "Lo apartó y tocó sus oídos y su lengua",
+              "distractores": [
+                "Con una sola palabra pronunciada desde lejos",
+                "Lo bañó tres veces en el lago de Genesaret",
+                "Le dio a beber agua tomada de un manantial"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Esta vez no sanó con una palabra, como acostumbraba.",
+              "pergamino": "Paráfrasis del capítulo 44: Lo llevó aparte de la multitud, puso sus dedos en sus oídos y tocó su lengua. Mirando al cielo suspiró, pensando en los oídos que no querían abrirse a la verdad y en las lenguas que no reconocían al Redentor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 7:34):\n«Y mirando al cielo, gimió, y le dice: Ephphatha: que es, Sé ____.»",
+              "respuestaCorrecta": "abierto",
+              "distractores": [
+                "sano",
+                "libre",
+                "limpio ya"
+              ],
+              "referencia": "Marcos 7:34",
+              "explicacion": "La orden devolvió el oído y el habla."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo el hombre sanado, aunque Jesús le pidió callar?",
+              "respuestaCorrecta": "Lo publicó por todas partes",
+              "distractores": [
+                "Se quedó en silencio por años",
+                "Se unió a los doce discípulos",
+                "Fue a contarlo en Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "El agradecimiento no se podía contener.",
+              "pergamino": "Paráfrasis del capítulo 44: Aquella región era la de los endemoniados de Gádara, donde la gente había echado a Jesús. Pero los mensajeros que él dejó habían despertado el deseo de verlo. Cuando volvió, le trajeron a este hombre, y ya sano, su testimonio corrió por todas partes."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 7:37, ¿qué decía la gente asombrada?",
+              "respuestaCorrecta": "Bien todo lo ha hecho: a los sordos hace oír",
+              "distractores": [
+                "Es Elías que ha vuelto a la tierra",
+                "Su poder viene de Beelzebú",
+                "Ha de venir otro profeta mayor que él según los escribas"
+              ],
+              "referencia": "Marcos 7:37",
+              "explicacion": "Maravillados, reconocieron la obra de Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la jornada en Decápolis:",
+              "secuenciaCorrecta": [
+                "Jesús vuelve a la región de Decápolis",
+                "Le traen a un hombre sordo y tartamudo",
+                "Lo sana aparte con la orden «Sé abierto»",
+                "La multitud pagana glorifica al Dios de Israel"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Los paganos recibieron con alegría al que Gádara había echado.",
+              "pergamino": "Paráfrasis del capítulo 44: Jesús subió a una montaña, y la multitud acudió con enfermos y cojos que ponían a sus pies; él los sanaba a todos. Aunque eran paganos, glorificaban al Dios de Israel."
+            }
+          ],
+          "dibujo": [
+            "...SSSSSSSSSSSS...",
+            "..SSSSSSSSSSSSSS..",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSssssssssssssSS.",
+            "SSSsSSSSSSSSSSsSSS",
+            "SSSsSSSSssSSSSsSSS",
+            "SSSsSSssSSssSSsSSS",
+            "SSSsSSsSSSSsSSsSSS",
+            ".SSSsSSsSSsSSsSSS.",
+            ".SSSSsssSSsssSSSS.",
+            "..SSSSSSSSSSSSSS..",
+            "...SSSSSSSSSSSS...",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Siete panes para cuatro mil",
+          "jefe": "EL CÁLCULO DE LA ESCASEZ",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una balanza con un solo pan de un lado y una multitud del otro.",
+            "mentira": "«No alcanza: haz las cuentas y despide a la gente.»",
+            "comoVencerlo": "Jesús multiplicó lo poco que le entregaron; la fe cuenta con su poder (cap. 44)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuánto tiempo estuvo la multitud con Jesús antes del milagro?",
+              "respuestaCorrecta": "Tres días",
+              "distractores": [
+                "Un día",
+                "Siete días",
+                "Cuarenta días"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Dormían al aire libre y se agolpaban para oírlo.",
+              "pergamino": "Paráfrasis del capítulo 44: Durante tres días la gente rodeó al Salvador, durmiendo de noche a la intemperie y de día agolpándose ávidamente para oír sus palabras y ver sus obras. Al fin de los tres días se habían agotado sus provisiones."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 15:32):\n«...enviarlos ayunos no quiero, porque no desmayen en el ____.»",
+              "respuestaCorrecta": "camino",
+              "distractores": [
+                "desierto",
+                "lago",
+                "monte"
+              ],
+              "referencia": "Mateo 15:32",
+              "explicacion": "Su compasión miraba la necesidad concreta."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué dudaron los discípulos esta vez?",
+              "respuestaCorrecta": "Eran gentiles y el prejuicio judío seguía fuerte",
+              "distractores": [
+                "Porque no les quedaba ni un solo trozo de pan ya",
+                "Porque nunca habían presenciado un milagro",
+                "Porque Jesús no les había pedido nada aún"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Ya habían visto el milagro de Betsaida.",
+              "pergamino": "Paráfrasis del capítulo 44: En Betsaida habían visto cómo su pequeña provisión alcanzó para miles, pero no confiaron en que lo haría otra vez, y aquellos que Jesús alimentó entonces eran judíos. Preguntaron: ¿de dónde podría alguien hartar a estos aquí en el desierto? Con todo, obedecieron y le trajeron lo que tenían."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 15:34, ¿qué tenían los discípulos?",
+              "respuestaCorrecta": "Siete panes y unos pocos pececillos",
+              "distractores": [
+                "Cinco panes y dos peces",
+                "Doce panes y un cordero",
+                "Tres panes y siete peces según los escribas"
+              ],
+              "referencia": "Mateo 15:34",
+              "explicacion": "Poco, pero en manos de Jesús bastó."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el milagro:",
+              "secuenciaCorrecta": [
+                "Los discípulos preguntan de dónde sacar pan en el desierto",
+                "Traen siete panes y unos pocos peces",
+                "Jesús da gracias y los reparte",
+                "Sobran siete cestos de fragmentos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Cuatro mil hombres, además de mujeres y niños, quedaron satisfechos.",
+              "pergamino": "Paráfrasis del capítulo 44: La multitud fue alimentada, y Jesús la despidió llena de alegría y gratitud. Luego cruzó el lago con sus discípulos hacia Magdalá, al sur de la llanura de Genesaret."
+            }
+          ],
+          "dibujo": [
+            "BBBBBBBBBBBBBBBBBB",
+            "BLLLLLLLLLLLLLLLLB",
+            "B.......BB.......B",
+            "BBBBBBBBBBBBBBBBBB",
+            "B.Y..Y.YBBY.Y..Y.B",
+            "BBBBBBBBBBBBBBBBBB",
+            "B..Y..Y.BB.Y..Y..B",
+            "BBBBBBBBBBBBBBBBBB",
+            "BY..Y.YYBBYY.Y..YB",
+            "BBBBBBBBBBBBBBBBBB",
+            "B.Y.Y...BB...Y.Y.B",
+            "BBBBBBBBBBBBBBBBBB",
+            "BLLLLLLLLLLLLLLLLB",
+            "BBBBBBBBBBBBBBBBBB"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La señal de Jonás",
+          "jefe": "LA ALIANZA DEL ESCEPTICISMO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un fariseo y un saduceo con las manos unidas ante un cielo que exigen ver abierto.",
+            "mentira": "«Muéstranos una señal y entonces creeremos.»",
+            "comoVencerlo": "La mayor señal es una vida que revela el carácter de Dios y un corazón transformado (cap. 44)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes se unieron para pedirle una señal del cielo?",
+              "respuestaCorrecta": "Fariseos y saduceos, enemigos entre sí",
+              "distractores": [
+                "Escribas y publicanos según los escribas",
+                "Herodianos y zelotes",
+                "Levitas y samaritanos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Los iguales se buscan: el mal se une contra lo bueno.",
+              "pergamino": "Paráfrasis del capítulo 44: Los saduceos, ricos y aristócratas, cortejaban a Roma; los fariseos fomentaban el odio contra Roma. Pero se unieron contra Cristo. Pedían un prodigio como el del sol detenido en tiempos de Josué, aunque lo que necesitaban no era una prueba externa sino una renovación espiritual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 16:3):\n«Hipócritas, que sabéis hacer diferencia en la faz del ____; ¿y las señales de los tiempos no podéis?»",
+              "respuestaCorrecta": "cielo",
+              "distractores": [
+                "mar",
+                "campo",
+                "monte"
+              ],
+              "referencia": "Mateo 16:3",
+              "explicacion": "Leían el clima pero no la obra de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuál era la mayor evidencia de que Jesús venía de Dios?",
+              "respuestaCorrecta": "Una vida que revelaba el carácter de Dios",
+              "distractores": [
+                "Un prodigio en el cielo a su orden según los escribas",
+                "Su fama entre las multitudes",
+                "Su linaje de la casa de David"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Su vida entera era el mayor de los milagros.",
+              "pergamino": "Paráfrasis del capítulo 44: Sus milagros eran para bendición de la gente, y eso mismo ofendía a quienes habían causado con su egoísmo la aflicción que él aliviaba. Hoy también el cambio de un corazón humano, el amor a Dios donde antes había obstinación, es la señal que el Evangelio da de su origen divino."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 12:40, ¿qué señal prometió Jesús?",
+              "respuestaCorrecta": "Pasar tres días y tres noches en la tierra",
+              "distractores": [
+                "Detener el sol por un día entero sobre el valle",
+                "Caminar sobre las aguas del mar de nuevo",
+                "Hacer caer fuego del cielo sobre el monte"
+              ],
+              "referencia": "Mateo 12:40",
+              "explicacion": "Anunciaba su muerte y su resurrección."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la respuesta de Jesús:",
+              "secuenciaCorrecta": [
+                "Fariseos y saduceos piden una señal del cielo",
+                "Jesús los llama hipócritas por no discernir los tiempos",
+                "Gime en su espíritu ante esa generación incrédula",
+                "Promete solo la señal de Jonás y se aparta"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Ninguna señal habría beneficiado a quien no quería creer.",
+              "pergamino": "Paráfrasis del capítulo 44: Se dirigió al barco con sus discípulos y cruzaron de nuevo el lago en silencio. Si no oían a Moisés y a los profetas, tampoco se persuadirían aunque alguien resucitara de entre los muertos."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".rr.rr......rr.rr.",
+            ".rrrrr......rrrrr.",
+            ".rrrrrr....rrrrrr.",
+            ".FFFFrr....rrFFFF.",
+            ".FKFFFF....FFFFKF.",
+            ".FFFFFF....FFFFFF.",
+            "..FFFFFF..FFFFFF..",
+            "...rrFFFFFFFFrr...",
+            "..rrrrFFFFFFrrrr..",
+            ".rrrrFFFFFFFFrrrr.",
+            ".rrr.WWWWWWWW.rrr.",
+            "rr...WWW..WWW...rr",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La levadura de los fariseos",
+          "jefe": "EL FERMENTO ESCONDIDO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una masa que se hincha sobre un plato, con una mano que la tapa para que nadie la vea.",
+            "mentira": "«Un poquito de apariencia no daña a nadie.»",
+            "comoVencerlo": "El egoísmo y la hipocresía se vencen solo con el poder de Dios, que busca su gloria (cap. 44)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué creyeron los discípulos que significaba la advertencia sobre la levadura?",
+              "respuestaCorrecta": "Que no debían comprar pan a fariseos ni saduceos",
+              "distractores": [
+                "Que debían ayunar toda la semana según los escribas",
+                "Que no se acercaran a Magdalá",
+                "Que cuidaran el pan de la Pascua"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Olvidaron que quien alimentó a miles no hablaba de pan.",
+              "pergamino": "Paráfrasis del capítulo 44: Se habían olvidado de llevar pan en la partida repentina, así que pensaron que se refería a eso. Jesús los reprendió: el que alimentó a miles con panes y peces no se refería a alimento temporal, sino a un peligro: que el astuto razonar de fariseos y saduceos los hundiera en la incredulidad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 12:1):\n«...Guardaos de la levadura de los Fariseos, que es ____.»",
+              "respuestaCorrecta": "hipocresía",
+              "distractores": [
+                "codicia",
+                "soberbia ya",
+                "mentira"
+              ],
+              "referencia": "Lucas 12:1",
+              "explicacion": "La levadura obra sin ser vista."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo actúa la hipocresía, como la levadura?",
+              "respuestaCorrecta": "Obra sin que se note y transforma todo el carácter",
+              "distractores": [
+                "Se nota enseguida y se corrige sola según los escribas",
+                "Afecta solo a los que enseñan",
+                "Desaparece con el tiempo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Si se tolera en el corazón, impregna el carácter y la vida.",
+              "pergamino": "Paráfrasis del capítulo 44: Los fariseos ocultaban la verdadera tendencia de sus doctrinas e inculcaban sus falsos principios con astucia; una vez aceptados, actuaban como levadura en la harina. Su raíz era el egoísmo: la glorificación propia era el objeto de su vida, y eso los cegaba al propósito de la misión de Cristo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:28, ¿qué oró Jesús como principio de su vida?",
+              "respuestaCorrecta": "«Padre, glorifica tu nombre»",
+              "distractores": [
+                "«Padre, líbrame de esta hora»",
+                "«Haz mi voluntad en la tierra»",
+                "«Que se haga mi gloria»"
+              ],
+              "referencia": "Juan 12:28",
+              "explicacion": "Ese es también el principio del que lo sigue."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la advertencia:",
+              "secuenciaCorrecta": [
+                "Cruzan el lago y olvidan llevar pan",
+                "Jesús dice: «Guardaos de la levadura de los fariseos»",
+                "Los discípulos piensan que habla del pan",
+                "Jesús los reprende y explica el peligro de la hipocresía"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 44",
+              "explicacion": "Solo el poder de Dios destierra el egoísmo y la simulación.",
+              "pergamino": "Paráfrasis del capítulo 44: La fe que aceptamos es verdadera cuando destruye el egoísmo y la simulación y nos lleva a buscar la gloria de Dios y no la nuestra. La religión de Cristo es la sinceridad misma, y el Espíritu Santo es quien implanta ese celo."
+            }
+          ],
+          "dibujo": [
+            "..P.P.P....P.P.P..",
+            ".PPPPPPP..PPPPPPP.",
+            "PPpPPpPPPPPPpPPpPP",
+            ".PPPPPPPPPPPPPPPP.",
+            "..CCCCCCCCCCCCCC..",
+            ".CcccccCCCCcccccC.",
+            ".CcccccCCCCcccccC.",
+            "CCcccccCCCCcccccCC",
+            "CCcccccCCCCcccccCC",
+            "CCcPPPcCCCCcPPPcCC",
+            "CCcPpPcCCCCcPpPcCC",
+            "CCcccccCCCCcccccCC",
+            ".CCCCCCCCCCCCCCCC.",
+            "..CCCCCCCCCCCCCC.."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 45,
+      "nombre": "Previsiones de la cruz",
+      "nombreCorto": "PREVISIONES DE LA CRUZ",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Roca Viva",
+      "fuente": "Capítulo 45 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "piedra",
+      "piezaTexto": "Respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente.",
+      "piezaReferencia": "Mateo 16:16",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "¿Quién dicen que soy?",
+          "jefe": "LA OPINIÓN DE LA MULTITUD",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un coro de voces que señalan a distintos lados, sin acertar con el rostro del Maestro.",
+            "mentira": "«Es un profeta más, un reformador: nada que merezca lealtad.»",
+            "comoVencerlo": "Pedro confesó que Jesús es el Cristo, el Hijo del Dios viviente; la fe lo recibe tal como es (cap. 45)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Dónde estaban Jesús y los discípulos cuando él hizo la pregunta?",
+              "respuestaCorrecta": "Cerca de Cesarea de Filipos, fuera de Galilea",
+              "distractores": [
+                "En el templo de Jerusalén como pensaban muchos",
+                "A orillas de Capernaúm",
+                "En la casa de Pedro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Allí los rodeaban las formas del paganismo.",
+              "pergamino": "Paráfrasis del capítulo 45: Estaban en una región donde prevalecía la idolatría, lejos de la influencia del judaísmo. Jesús quería que, al ver la superstición, sintieran responsabilidad hacia los paganos. Antes de hablarles de sus sufrimientos, se apartó solo a orar para que sus corazones se prepararan."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 16:16):\n«Respondiendo Simón Pedro, dijo: Tú eres el Cristo, el ____ del Dios viviente.»",
+              "respuestaCorrecta": "Hijo",
+              "distractores": [
+                "Verbo",
+                "Siervo",
+                "Profeta"
+              ],
+              "referencia": "Mateo 16:16",
+              "explicacion": "Pedro expresó la fe de los doce."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué opinaba la gente sobre Jesús, según los discípulos?",
+              "respuestaCorrecta": "Algunos lo creían profeta, pero no el Mesías",
+              "distractores": [
+                "Todos lo aceptaban como el Mesías",
+                "Nadie sabía quién era",
+                "Lo tenían por un sacerdote de Jerusalén allí"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Israel no supo reconocer a su Mesías.",
+              "pergamino": "Paráfrasis del capítulo 45: Con tristeza, los discípulos admitieron que Israel no había reconocido a su Mesías. Algunos lo llamaban Hijo de David, otros querían hacerlo rey, otros lo aceptaban como profeta; pero muchos no creían que fuese el Mesías."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 16:14, ¿qué decían algunos de Jesús?",
+              "respuestaCorrecta": "Que era Juan el Bautista, Elías o Jeremías",
+              "distractores": [
+                "Que era el rey Herodes",
+                "Que era un sumo sacerdote",
+                "Que era un escriba de Nazaret según los escribas"
+              ],
+              "referencia": "Mateo 16:14",
+              "explicacion": "Tenían por grande a Jesús, sin saber quién era."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo en Cesarea de Filipos:",
+              "secuenciaCorrecta": [
+                "Jesús se aparta a orar",
+                "Pregunta qué dicen los hombres de él",
+                "Los discípulos cuentan las opiniones de la gente",
+                "Pregunta: «¿Quién decís que soy?»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Les dio ocasión de confesar su fe antes de la prueba.",
+              "pergamino": "Paráfrasis del capítulo 45: Antes de revelarles lo que esperaba, Jesús les permitió confesar su fe en él para que se fortalecieran para la prueba que venía."
+            }
+          ],
+          "dibujo": [
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWKKKKWWWWKKKKWWW",
+            "WWWWWKWWWWWWKWWWWW",
+            "WWWWKKWWWWWWKKWWWW",
+            "WWWWWWWWWWWWWWWWWW",
+            ".WWWWWWWWWWWWWWWW.",
+            "..W.....WW.....W..",
+            "..WW...WWWW...WW..",
+            ".....WWWWWWWW.....",
+            "....WWKWWWWKWW....",
+            "....WWWWWWWWWW....",
+            "...WWWKKWWKKWWW...",
+            "....WWWWWWWWWW....",
+            ".....WW....WW....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Sobre esta roca",
+          "jefe": "LAS PUERTAS DEL INFIERNO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un portón de hierro con ojos de fuego que embiste contra una roca sin moverla.",
+            "mentira": "«Tu iglesia es pequeña y débil: caerá bajo mi ataque.»",
+            "comoVencerlo": "La iglesia está fundada en Cristo, la Roca viva; contra ella no prevalecerán (cap. 45)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Sobre qué fundó Cristo su iglesia?",
+              "respuestaCorrecta": "Sobre sí mismo, la Roca viva",
+              "distractores": [
+                "Sobre Pedro y sus sucesores",
+                "Sobre los doce apóstoles",
+                "Sobre el templo de Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Pedro significa piedra; la Roca es Cristo.",
+              "pergamino": "Paráfrasis del capítulo 45: Pedro no era la roca de la iglesia: las puertas del infierno prevalecieron contra él cuando negó a su Señor. La iglesia fue edificada sobre Aquel contra quien no podían prevalecer; esa Roca es su propio cuerpo, quebrantado y herido por nosotros."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (1 Corintios 3:11):\n«Porque nadie puede poner otro fundamento que el que está puesto, el cual es ____.»",
+              "respuestaCorrecta": "Jesucristo",
+              "distractores": [
+                "Pedro",
+                "la fe",
+                "la ley así"
+              ],
+              "referencia": "1 Corintios 3:11",
+              "explicacion": "Todo lo demás se edifica sobre él."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué son «las llaves del reino de los cielos»?",
+              "respuestaCorrecta": "Las palabras de Cristo, que abren y cierran el cielo",
+              "distractores": [
+                "Dos llaves de plata para Pedro",
+                "El poder de elegir a los salvos como pensaban muchos",
+                "Las puertas del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Declaran bajo qué condiciones son recibidos o rechazados los hombres.",
+              "pergamino": "Paráfrasis del capítulo 45: Todas las palabras de la Escritura son de Cristo y están incluidas en esa frase. Quienes predican la Palabra tienen una misión de resultados eternos. Jesús no confió el Evangelio a Pedro solo: repitió las mismas palabras a la iglesia y a los doce como representantes de los creyentes."
+            },
+            {
+              "tipo": "quien",
+              "enunciado": "¿A quién dijo Jesús: «Bienaventurado eres, Simón, hijo de Jonás»?",
+              "respuestaCorrecta": "A Pedro",
+              "distractores": [
+                "A Andrés",
+                "A Juan",
+                "A Tomás"
+              ],
+              "referencia": "Mateo 16:17",
+              "explicacion": "No se lo reveló carne ni sangre, sino el Padre."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la declaración sobre la iglesia:",
+              "secuenciaCorrecta": [
+                "Pedro confiesa que Jesús es el Cristo",
+                "Jesús lo llama bienaventurado: el Padre se lo reveló",
+                "Declara que edificará su iglesia sobre la roca",
+                "Promete que las puertas del infierno no prevalecerán"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Seis mil años de tempestades no han movido la Roca.",
+              "pergamino": "Paráfrasis del capítulo 45: Parecía débil aquella iglesia, un puñado de creyentes frente a los demonios y los hombres malos. Pero edificada sobre la Roca de su fortaleza, no podía ser derribada: la fe ha edificado sobre Cristo y las tempestades de la ira satánica siguen golpeándolo sin moverlo."
+            }
+          ],
+          "dibujo": [
+            "..O..O..OO..O..O..",
+            "..OO.O.OOOO.O.OO..",
+            "..OOOOOOOOOOOOOO..",
+            ".rrrrrrrrrrrrrrrr.",
+            "rrKKKKKKKKKKKKKKrr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rKKOKOKOKKOKOKOKKr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rKKKKKKKKKKKKKKKKr",
+            "rrrrrrrrrrrrrrrrrr",
+            "RRRRRRRRRRRRRRRRRR"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La reprensión a Pedro",
+          "jefe": "LA VOZ DE LA TENTACIÓN",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra con labios dulces que susurra al oído de un hombre que abraza a su Maestro.",
+            "mentira": "«Evita la cruz: un reino sin dolor es posible.»",
+            "comoVencerlo": "Jesús reconoció tras las palabras de Pedro la voz del tentador y siguió hacia la cruz (cap. 45)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué anunció Jesús desde entonces a sus discípulos?",
+              "respuestaCorrecta": "Que debía ir a Jerusalén, padecer, morir y resucitar",
+              "distractores": [
+                "Que pronto sería coronado rey",
+                "Que se retiraría a Galilea",
+                "Que los fariseos al fin lo aceptarían según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Hasta entonces había evitado hablarles de su muerte.",
+              "pergamino": "Paráfrasis del capítulo 45: Había llegado el momento de apartar el velo que ocultaba el futuro. Los discípulos escucharon mudos de tristeza y asombro: tras aceptar que era el Hijo de Dios, sus palabras sobre el sufrimiento y la muerte les parecían incomprensibles."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 16:22):\n«Señor, ten compasión de ti: en ninguna manera esto te ____.»",
+              "respuestaCorrecta": "acontezca",
+              "distractores": [
+                "suceda",
+                "pase",
+                "alcance ya"
+              ],
+              "referencia": "Mateo 16:22",
+              "explicacion": "Pedro no quería ver la cruz en la obra de Cristo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién estaba detrás del pensamiento que Pedro expresó?",
+              "respuestaCorrecta": "Satanás, que repetía la tentación del desierto",
+              "distractores": [
+                "Los escribas de Jerusalén",
+                "Los otros discípulos, en secreto según los escribas",
+                "El mismo Jesús, que lo probaba"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Le ofrecía de nuevo gloria sin sacrificio.",
+              "pergamino": "Paráfrasis del capítulo 45: En el desierto Satanás ofreció a Cristo el dominio del mundo sin humillación ni sacrificio. Ahora presentaba la misma tentación por medio del discípulo, intentando fijar la mirada de Pedro en la gloria terrenal para que no viera la cruz."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 16:23, ¿qué dijo Jesús?",
+              "respuestaCorrecta": "«Quítate de delante de mí, Satanás; me eres escándalo»",
+              "distractores": [
+                "«Pedro, quédate a mi lado en Cesarea»",
+                "«Hombre de poca fe, ¿por qué dudaste?»",
+                "«Bienaventurado el que no se escandalice» según los escribas"
+              ],
+              "referencia": "Mateo 16:23",
+              "explicacion": "Sus palabras iban dirigidas al tentador, no a Pedro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena:",
+              "secuenciaCorrecta": [
+                "Jesús anuncia su sufrimiento y su muerte",
+                "Pedro lo toma aparte y quiere impedirlo",
+                "Jesús reprende a Satanás, que habla por Pedro",
+                "Pedro aprende lentamente que la senda pasa por la cruz"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Quería llegar cara a cara con su siervo errante.",
+              "pergamino": "Paráfrasis del capítulo 45: Jesús pensaba en su discípulo: pidió al tentador que se quitara de en medio para poder revelar a Pedro el misterio de su amor. Fue una lección amarga y lenta: Pedro rehuía la comunión en el sufrimiento, pero en el horno aprendería su bendición."
+            }
+          ],
+          "dibujo": [
+            "....EEEEEEEEEE....",
+            "...EEEEEEEEEEEE...",
+            "...EEKEEKKEEKEE...",
+            "...EEEEEEEEEEEE...",
+            "....EEEEEEEEEE....",
+            ".....EEEEEEEE.....",
+            "....EEEE..EEEE....",
+            "...EEEE....EEEE...",
+            "..EEEE......EEEE..",
+            "..EEEE......EEEE..",
+            "...EEEEE..EEEEE...",
+            "....EEEEEEEEEE....",
+            "..R..EEEEEEEE..R..",
+            ".RR.EEEE..EEEE.RR."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Toma tu cruz",
+          "jefe": "LA CRUZ EVITADA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una cruz de madera apoyada en un rincón, cubierta por una tela fina para no verla.",
+            "mentira": "«Sigue a Cristo, pero sin renunciar a nada.»",
+            "comoVencerlo": "Seguir a Cristo es negarse a sí mismo y tomar la cruz cada día: el egoísmo es muerte (cap. 45)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió Jesús a quien quisiera seguirlo?",
+              "respuestaCorrecta": "Que se niegue a sí mismo y tome su cruz cada día",
+              "distractores": [
+                "Que guarde silencio sobre su identidad según los escribas",
+                "Que lo siga solo en tiempos de paz",
+                "Que abandone a su familia sin más"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "La cruz era el suplicio más cruel y humillante de Roma.",
+              "pergamino": "Paráfrasis del capítulo 45: Se obligaba a los peores criminales a cargar la cruz hasta su ejecución. Jesús ordenaba a sus discípulos llevarla tras él: una entrega completa hasta la muerte. Y todo eso, él mismo lo había aceptado primero por ellos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 16:24):\n«Si alguno quiere venir en pos de mí, niéguese a sí mismo, y tome su ____, y sígame.»",
+              "respuestaCorrecta": "cruz",
+              "distractores": [
+                "carga",
+                "vara",
+                "senda"
+              ],
+              "referencia": "Mateo 16:24",
+              "explicacion": "Es la condición del discípulo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué dice la lección que el egoísmo es muerte?",
+              "respuestaCorrecta": "Ningún miembro vive si solo se sirve a sí mismo",
+              "distractores": [
+                "Porque aleja al creyente de las multitudes",
+                "Porque produce pobreza material en el hogar así",
+                "Porque solo daña a los demás y nunca a uno"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Somos miembros unos de otros.",
+              "pergamino": "Paráfrasis del capítulo 45: Si el corazón dejara de mandar sangre a la mano y a la cabeza, pronto perdería su fuerza. Así el amor de Cristo se difunde por todo su cuerpo, y el alma que se niega a dar acaba perdiéndose. El hijo de Dios es eslabón de la cadena echada para salvar al mundo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 16:26, ¿qué pierde quien gana todo el mundo?",
+              "respuestaCorrecta": "Su propia alma",
+              "distractores": [
+                "Su fortuna así",
+                "Su familia",
+                "Su nombre"
+              ],
+              "referencia": "Mateo 16:26",
+              "explicacion": "Nada compensa el valor del alma."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el llamado de Jesús:",
+              "secuenciaCorrecta": [
+                "Jesús llama a la multitud y a los discípulos",
+                "Dice: «Niéguese a sí mismo y tome su cruz»",
+                "Declara que quien pierde su vida por él la salvará",
+                "Señala su venida en la gloria de Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 45",
+              "explicacion": "Más allá de la humillación presente, les mostró la gloria.",
+              "pergamino": "Paráfrasis del capítulo 45: Jesús señaló su venida, no con el esplendor de un trono terrenal sino con la gloria de Dios y las huestes celestiales, y entonces pagará a cada uno conforme a sus obras. Los discípulos, sin embargo, aún tenían los ojos fijos en la humillación cercana."
+            }
+          ],
+          "dibujo": [
+            ".....BBBBBBBB.....",
+            ".....BBBBBBBB.....",
+            ".....BBBBBBBB.....",
+            ".....BBBBBBBB.....",
+            "BBBBBBBBBBBBBBBBBB",
+            "BWWWWWWWWWWWWWWWWB",
+            "BWWWWWWWWWWWWWWWWB",
+            ".BWWWWWWWWWWWWWWB.",
+            ".....BWWWWWWB.....",
+            ".....BWWWWWWB.....",
+            ".....BWWWWWWB.....",
+            "....BWWWWWWWWB....",
+            "....BWWWWWWWWB....",
+            "....bbbbbbbbbb...."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

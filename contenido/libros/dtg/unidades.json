@@ -13859,6 +13859,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 37,
+   "nombre": "Los primeros evangelistas",
+   "nombreCorto": "PRIMEROS EVANGELISTAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Sandalias del Mensajero",
+   "fuente": "Capítulo 37 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "De gracia recibisteis, dad de gracia.",
+   "piezaReferencia": "Mateo 10:8",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Enviados de dos en dos",
+     "jefe": "EL MENSAJERO SOLITARIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un caminante con una sola sandalia que se detiene sin compañero ante una puerta cerrada.",
+      "mentira": "«Evangeliza a tu manera y por tu cuenta: nadie debe acompañarte.»",
+      "comoVencerlo": "Jesús envió a los discípulos de dos en dos para que se ayudaran, oraran y supliera uno la debilidad del otro (cap. 37)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo envió Jesús a los doce a predicar?",
+       "respuestaCorrecta": "De dos en dos, por los pueblos y aldeas",
+       "distractores": [
+        "Uno por uno, cada cual en su ciudad",
+        "Todos juntos en una sola caravana",
+        "Con los fariseos como guías del grupo ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "Así podían animarse, consultar y orar juntos.",
+       "pergamino": "Paráfrasis del capítulo 37: Jesús llamó a los doce y los envió de dos en dos: el hermano asociado al hermano, el amigo al amigo. Así podían ayudarse, consultar y orar juntos, supliendo cada uno la debilidad del otro. Del mismo modo envió más tarde a los setenta; la obra de evangelización tendría mucho más éxito si se siguiera este ejemplo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:7):\n«Y yendo, predicad, diciendo: El ____ de los cielos se ha acercado.»",
+       "respuestaCorrecta": "reino",
+       "distractores": [
+        "poder",
+        "tiempo",
+        "día"
+       ],
+       "referencia": "Mateo 10:7",
+       "explicacion": "Su mensaje era el mismo de Juan y de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obras debían acompañar el mensaje de los discípulos?",
+       "respuestaCorrecta": "Las mismas obras de misericordia de Jesús",
+       "distractores": [
+        "Debates con los fariseos sobre el Mesías ya",
+        "Discursos largos en las sinagogas",
+        "Cultos públicos para convocar al pueblo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "Debían sanar, limpiar leprosos y consolar en su nombre.",
+       "pergamino": "Paráfrasis del capítulo 37: No debían entrar en controversia sobre si Jesús era el Mesías, sino hacer en su nombre las obras de misericordia que él hacía: sanar enfermos, limpiar leprosos, resucitar muertos, echar fuera demonios. Durante su ministerio Jesús dedicó más tiempo a sanar a los enfermos que a predicar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:8, ¿cómo debían dar lo que habían recibido?",
+       "respuestaCorrecta": "De gracia",
+       "distractores": [
+        "Con una ofrenda",
+        "Por un precio justo",
+        "A cambio de hospedaje"
+       ],
+       "referencia": "Mateo 10:8",
+       "explicacion": "Lo recibieron gratis y debían darlo gratis."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ministerio de los discípulos:",
+       "secuenciaCorrecta": [
+        "Jesús llama a los doce y los envía de dos en dos",
+        "Anuncian que el reino de los cielos se ha acercado",
+        "Sanan enfermos y consuelan a los afligidos",
+        "La gente conoce a Jesús por la misericordia mostrada"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "El amor de Cristo reforma más que la espada o el tribunal.",
+       "pergamino": "Paráfrasis del capítulo 37: Los discípulos anunciaban el reino y obraban con misericordia, como el Maestro. Su voz era para muchos el primer sonido oído y su nombre la primera palabra pronunciada. Jesús era como una corriente vital que difundía vida y gozo por donde pasaba; sus seguidores han de obrar como él obró."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....bbbbb........",
+      "....bbbbbbb.......",
+      "....bFFFFFb.......",
+      "....FRFFRFF.......",
+      "....FFFFFFF....S..",
+      ".....FKKKF.....S..",
+      "...LLLLLLLLL...S..",
+      "..LLLLLLLLLLLF.S..",
+      "..FLLLLLLLLL..SSS.",
+      "....LLLLLLL...SSS.",
+      "....bb...bb.......",
+      "..BBBBBBBBBGBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Preparación sencilla",
+     "jefe": "EL APEGO A LOS MEDIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un viajero cargado de equipaje y distintivos que no puede pasar por una casa humilde.",
+      "mentira": "«Para ser respetado necesitas lujo, título y una gran sinagoga.»",
+      "comoVencerlo": "Su preparación debía ser sencilla: nada debía distraerlos, provocar oposición o cerrar puertas (cap. 37)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes debían ir en su primera jira?",
+       "respuestaCorrecta": "Solo a las ovejas perdidas de la casa de Israel",
+       "distractores": [
+        "A los gentiles y a los samaritanos según los escribas",
+        "A los romanos de Cesarea",
+        "A todas las naciones de la tierra"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "Los judíos debían ser mensajeros a los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 37: Si hubiesen predicado a gentiles y samaritanos antes de tiempo, habrían perdido su influencia sobre los judíos y excitado el prejuicio de los fariseos. Aun los apóstoles tardaron en comprender que el Evangelio era para todas las naciones. Los judíos debían oír primero para ser luego mensajeros a los gentiles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 10:5):\n«En cualquiera casa donde entrareis, primeramente decid: ____ sea á esta casa.»",
+       "respuestaCorrecta": "Paz",
+       "distractores": [
+        "Gozo",
+        "Bien",
+        "Luz"
+       ],
+       "referencia": "Lucas 10:5",
+       "explicacion": "El hogar sería bendecido por sus oraciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía ser su manera de vestir y trabajar?",
+       "respuestaCorrecta": "Sencilla, de casa en casa y sin atavío que los distinguiera",
+       "distractores": [
+        "Con vestiduras de maestros religiosos",
+        "Con carpas y estrados en las plazas",
+        "Con ropa fina y regalos para los ricos como pensaban muchos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "No debían malgastar tiempo en saludos inútiles ni agasajos.",
+       "pergamino": "Paráfrasis del capítulo 37: No debían adoptar la indumentaria de los maestros religiosos ni atavío que los distinguiera de los humildes campesinos, ni convocar cultos públicos en las sinagogas: su trabajo era de casa en casa, aceptando la hospitalidad de los dignos con el saludo «Paz sea a esta casa», con oraciones, cantos y lectura de las Escrituras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:14, ¿qué debían hacer si no los recibían?",
+       "respuestaCorrecta": "Sacudir el polvo de sus pies",
+       "distractores": [
+        "Quedarse a discutir con ellos",
+        "Pedir fuego del cielo",
+        "Llamar a la autoridad"
+       ],
+       "referencia": "Mateo 10:14",
+       "explicacion": "El rechazo del mensaje tiene consecuencias solemnes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el trabajo en cada lugar:",
+       "secuenciaCorrecta": [
+        "Entran en la casa con el saludo «Paz sea a esta casa»",
+        "Aceptan la hospitalidad de los dignos",
+        "Oran, cantan y presentan las Escrituras en familia",
+        "Sacuden el polvo si nadie quiere oír la palabra"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "Su mensaje era la palabra de vida eterna.",
+       "pergamino": "Paráfrasis del capítulo 37: Eran heraldos de la verdad que preparaban el camino del Maestro. El destino de los hombres dependía de aceptar o rechazar el mensaje; por eso Jesús los preparó solemnemente, y el hogar que recibía a los mensajeros recibía a Jesús mismo."
+      }
+     ],
+     "dibujo": [
+      "....aaaaaaaaaa....",
+      "...aAAAAAAAAAAa...",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKKAAAAKKAAa..",
+      "..aAAKRAAAAKRAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAAAAaaAAAAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "..aAAAKKKKKKAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "...aAAAAAAAAAAa...",
+      "....aaaaaaaaaa....",
+      ".......aaaa......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Lobos y ovejas",
+     "jefe": "LA ASPEREZA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un lobo con túnica de discípulo que grita con rabia a una oveja asustada.",
+      "mentira": "«Responde a los enemigos de la verdad con el mismo tono duro que ellos.»",
+      "comoVencerlo": "Jesús dijo siempre la verdad con amor; el espíritu amable bajo provocación habla más que el argumento (cap. 37)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Jesús que debían ser los discípulos entre los lobos?",
+       "respuestaCorrecta": "Prudentes como serpientes y sencillos como palomas",
+       "distractores": [
+        "Fuertes como leones y astutos como zorras",
+        "Silenciosos como la noche y duros como piedras así",
+        "Veloces como águilas y ocultos como topos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "Cristo nunca suprimió una palabra de verdad, pero la dijo con amor.",
+       "pergamino": "Paráfrasis del capítulo 37: Cristo ejerció el mayor tacto y bondad: nunca fue rudo ni causó una pena innecesaria a un alma sensible. Denunció la hipocresía, pero había lágrimas en su voz. Los siervos de Cristo no deben actuar por los dictados del corazón natural, sino por una íntima comunión con Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:16):\n«...sed pues prudentes como serpientes, y ____ como palomas.»",
+       "respuestaCorrecta": "sencillos",
+       "distractores": [
+        "mansos",
+        "puros",
+        "callados ya"
+       ],
+       "referencia": "Mateo 10:16",
+       "explicacion": "Prudencia y sencillez van juntas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde procede la cólera y la acusación, según el capítulo?",
+       "respuestaCorrecta": "Del espíritu de Satanás, que es quien se aíra",
+       "distractores": [
+        "Del celo santo por la verdad según los escribas",
+        "De la fe verdadera en Cristo",
+        "De la sabiduría del Espíritu"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "El espíritu amable bajo provocación convence más que un argumento.",
+       "pergamino": "Paráfrasis del capítulo 37: Es el dragón el que se aíra: la cólera y las acusaciones revelan el espíritu de Satanás. Los siervos de Dios deben comerciar con la moneda del cielo, la verdad con su imagen e inscripción. Su gloria es su fuerza; con los ojos en su hermosura presentarán el Evangelio con tacto y amabilidad divina."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Efesios 6:12, ¿contra quién es nuestra lucha?",
+       "respuestaCorrecta": "Contra potestades espirituales",
+       "distractores": [
+        "Contra los romanos de las ciudades",
+        "Contra los fariseos de cada sinagoga",
+        "Contra nuestros propios parientes"
+       ],
+       "referencia": "Efesios 6:12",
+       "explicacion": "Pero también hay ayuda sobrenatural."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo vencer en la controversia:",
+       "secuenciaCorrecta": [
+        "Se confía en el amor de Dios y no en la sabiduría humana",
+        "El Espíritu Santo reviste de una panoplia divina",
+        "El siervo se mantiene sereno ante el insulto",
+        "La voz no copia los aullidos de los lobos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "No hay que confiar en quienes no conocen a Dios.",
+       "pergamino": "Paráfrasis del capítulo 37: El que se ve en controversia enfrenta no solo a hombres sino a Satanás y sus agentes. Si confía en el amor de Dios su espíritu se conservará sereno aun bajo insultos personales; el Espíritu Santo influirá en su mente y en su corazón para que su voz no copie las notas de los lobos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..G...............",
+      "..GG..GGGGGGGGG...",
+      ".GGGGGGGGGGGGGGG..",
+      ".GRGGGGGGGGGGGGGG.",
+      ".GGGGGgGGGGGGGGgG.",
+      "..GKGGGGGGGGGGGG..",
+      "....GG.GG..GG.GG..",
+      "....GG.GG..GG.GG..",
+      "....gg.gg..gg.gg..",
+      "..SSSSSSSSSSSSSS..",
+      "..SsSsSsSsSsSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..ssssssssssssss.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fieles hasta el fin",
+     "jefe": "EL MIEDO A CONFESAR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura encapuchada que susurra bajo un techo mientras una trompeta suena afuera.",
+      "mentira": "«Calla tu fe hasta estar seguro de que no te costará nada.»",
+      "comoVencerlo": "El seguidor de Cristo no teme a quienes matan el cuerpo, confiesa sus principios y no compra la paz con la verdad (cap. 37)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían prepararse los discípulos para hablar ante los tribunales?",
+       "respuestaCorrecta": "Atesorando la Palabra cada día, sin discurso preparado",
+       "distractores": [
+        "Escribiendo un discurso con ayuda de abogados según los escribas",
+        "Callando y esperando que los otros hablaran",
+        "Memorizando las respuestas de los rabinos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "El Espíritu les recordaría las verdades necesarias.",
+       "pergamino": "Paráfrasis del capítulo 37: No debían preparar discurso alguno; la preparación era diaria: atesorar las verdades de la Palabra y fortalecer la fe por la oración. En el juicio el Espíritu Santo les haría recordar lo necesario. Quien hubiese descuidado la Palabra y nunca probado la gracia no podría esperar esa ayuda."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:22):\n«...mas el que soportare hasta el ____, éste será salvo.»",
+       "respuestaCorrecta": "fin",
+       "distractores": [
+        "final",
+        "día",
+        "último"
+       ],
+       "referencia": "Mateo 10:22",
+       "explicacion": "La perseverancia es la marca del discípulo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tendría la persecución sobre el Evangelio?",
+       "respuestaCorrecta": "Esparciría la luz ante gobernantes que nunca la habrían oído",
+       "distractores": [
+        "Lo borraría de las ciudades",
+        "Lo haría más lento y conocido solo por pocos según los escribas",
+        "Solo traería desánimo y huida de todos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "En la hora del juicio, el Espíritu del Padre hablaría por ellos.",
+       "pergamino": "Paráfrasis del capítulo 37: La persecución esparce la luz: los siervos de Cristo son llevados ante los grandes de la tierra, que quizá nunca habrían oído el Evangelio, y su testimonio revela el verdadero carácter de la fe. Pedro y Juan, Esteban y Pablo lo vivieron: los hombres reconocían que habían estado con Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:32, ¿qué hará Jesús con quien lo confiese ante los hombres?",
+       "respuestaCorrecta": "Lo confesará delante de su Padre",
+       "distractores": [
+        "Lo librará de toda prueba",
+        "Lo hará rico en la tierra",
+        "Lo ocultará de sus enemigos allí"
+       ],
+       "referencia": "Mateo 10:32",
+       "explicacion": "Confesar a Cristo exige tener a Cristo en el corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fidelidad del discípulo:",
+       "secuenciaCorrecta": [
+        "Teme únicamente traicionar la verdad y su cometido",
+        "No compra la paz con la transigencia",
+        "Confiesa a Cristo con mansedumbre y amor",
+        "Cristo lo confiesa ante el Padre y los santos ángeles"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 37",
+       "explicacion": "La verdadera paz no se obtiene traicionando los buenos principios.",
+       "pergamino": "Paráfrasis del capítulo 37: Jesús nunca compró la paz con la transigencia: amaba demasiado a los hombres para callar ante una conducta funesta. Sus siervos siguen lo que hace a la paz, pero sin traicionar la verdad. El que quiera confesar a Cristo debe tener a Cristo en sí: no puede comunicar lo que no recibió."
+      }
+     ],
+     "dibujo": [
+      "..........EEEE....",
+      ".........EEEEEE...",
+      ".........EKEEKE...",
+      ".........EEEEEE...",
+      "..........ErrE....",
+      "...EEEE...EEEE....",
+      "..EeEEeE..EeEE....",
+      "..EEeeEEEEEEeE....",
+      "...EEEEeEEEEE.....",
+      "..AWWAWWAWWAWWA...",
+      "..LLLLLLLLLLLLLL..",
+      "..LlLlLlLlLlLlLL..",
+      "...LLLLLLLLLLLL...",
+      "....llllllllll...."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "nombre": "Venid, reposad un poco",
+   "nombreCorto": "REPOSAD UN POCO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Retiro del Desierto",
+   "fuente": "Capítulo 38 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Venid vosotros aparte al lugar desierto, y reposad un poco.",
+   "piezaReferencia": "Marcos 6:31",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El informe de los apóstoles",
+     "jefe": "EL ORGULLO DEL ÉXITO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un trofeo dorado con la inscripción «Yo» que proyecta una sombra larga sobre la barca.",
+      "mentira": "«Estos resultados son tuyos: no necesitas rendir cuentas a nadie.»",
+      "comoVencerlo": "Los discípulos contaron todo a Jesús, que vio sus errores y su cansancio y los llamó aparte (cap. 38)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los discípulos al volver de su jira misionera?",
+       "respuestaCorrecta": "Contaron a Jesús todo lo que habían hecho y enseñado",
+       "distractores": [
+        "Se ocultaron para descansar solos",
+        "Fundaron una escuela propia en la ciudad",
+        "Esperaron que Jesús les hiciera preguntas según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Su unión íntima con él les animaba a contarle todo.",
+       "pergamino": "Paráfrasis del capítulo 38: Le presentaron los incidentes favorables y desfavorables: la alegría de los resultados y el pesar por sus fracasos, faltas y debilidades. Habían cometido errores en su primera obra de evangelización, y mientras relataban francamente lo sucedido, Jesús vio que necesitaban muchas instrucciones y también reposo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 6:31):\n«Venid vosotros aparte al lugar ____, y reposad un poco.»",
+       "respuestaCorrecta": "desierto",
+       "distractores": [
+        "solitario",
+        "tranquilo",
+        "seguro"
+       ],
+       "referencia": "Marcos 6:31",
+       "explicacion": "Jesús quería estar a solas con ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro corrían los discípulos al ver sus éxitos?",
+       "respuestaCorrecta": "Atribuirse el mérito y caer en orgullo espiritual",
+       "distractores": [
+        "Perder la fuerza de sus piernas",
+        "Quedarse sin trabajo en la ciudad según los escribas",
+        "Ser expulsados de su ciudad natal"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Debían aprender que su fuerza no residía en sí mismos.",
+       "pergamino": "Paráfrasis del capítulo 38: Al notar el éxito de sus labores, corrían peligro de atribuirse el mérito, de sentir orgullo espiritual y de caer bajo las tentaciones de Satanás. Les esperaba una gran obra, y ante todo debían aprender que su fuerza no residía en sí mismos, sino en Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 12:7, ¿qué quiere Dios en vez de sacrificio?",
+       "respuestaCorrecta": "Misericordia",
+       "distractores": [
+        "Ayuno",
+        "Oraciones largas",
+        "Ofrendas mayores"
+       ],
+       "referencia": "Mateo 12:7",
+       "explicacion": "Cristo es compasivo con quienes lo sirven."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el retiro de los discípulos:",
+       "secuenciaCorrecta": [
+        "Vuelven y cuentan a Jesús todo lo vivido",
+        "Jesús ve su cansancio y sus errores",
+        "Los invita aparte a un lugar desierto",
+        "En comunión con él reciben instrucciones nuevas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Necesitaban alimentarse del pan de vida.",
+       "pergamino": "Paráfrasis del capítulo 38: Habían consultado a Cristo en todo, pero estuvieron un tiempo solos y a veces angustiados sin saber qué hacer. Ahora necesitaban comunión con Jesús y recibir instrucciones para su obra futura, como Moisés en el Sinaí, David en las colinas de Judea o Elías junto al arroyo de Carit."
+      }
+     ],
+     "dibujo": [
+      "....GGGGGG........",
+      "...GVVVVVVG.......",
+      "...VVVVVVVV.......",
+      "...FFFFFFFF.......",
+      "...FKFFFFKF.......",
+      "...FFFrrFFF.......",
+      "....FFFFFF..LLL...",
+      "..VVVGGGGVVV.LgL..",
+      ".VVVVVGGVVVVLLLLL.",
+      ".VVVVVVVVVVVLgLgL.",
+      "FFVVVVVVVVVFLLLLL.",
+      ".VVVVVVVVVVLLLLLLL",
+      "..VVVVVVVV.LlLlLlL",
+      "..bb....bb.lllllll"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Dolor y descanso",
+     "jefe": "EL BULLICIO SIN FIN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj sin manecillas y un hombre que corre en círculos con las manos llenas.",
+      "mentira": "«Mientras haya necesidad, no debes detenerte jamás.»",
+      "comoVencerlo": "Cristo y sus discípulos tomaron un descanso que no fue egoísta, sino de comunión y mayor eficiencia (cap. 38)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué noticia llegó a Jesús mientras los discípulos estaban en su jira?",
+       "respuestaCorrecta": "La muerte de Juan el Bautista",
+       "distractores": [
+        "La entrada de los romanos en Galilea",
+        "La expulsión de los fariseos del templo",
+        "La visita de Herodes a Capernaúm"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Presentó vívidamente el fin al que se dirigían sus pasos.",
+       "pergamino": "Paráfrasis del capítulo 38: Los discípulos de Juan sepultaron su cuerpo mutilado y fueron a dar las nuevas a Jesús. Aunque antes habían envidiado a Cristo y dudado de su misión, ahora buscaban consuelo y unieron su interés con el suyo. Para Jesús la muerte del Bautista anunciaba su propio fin, y las sombras se acumulaban sobre su senda."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 46:10):\n«Estad quietos, y conoced que yo soy ____.»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "Señor",
+        "Jehová",
+        "santo"
+       ],
+       "referencia": "Salmos 46:10",
+       "explicacion": "En el silencio del alma se oye mejor su voz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue el descanso de Jesús y sus discípulos en el retiro?",
+       "respuestaCorrecta": "Dedicado a la obra de Dios y a mayor eficiencia en ella",
+       "distractores": [
+        "Un tiempo de placeres y diversión",
+        "Un sueño largo sin conversación",
+        "Una fiesta con los discípulos de Juan según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Allí Jesús corrigió sus errores y les reveló más verdad.",
+       "pergamino": "Paráfrasis del capítulo 38: El descanso no fue egoísta ni complaciente; no lo dedicaron a buscar placeres. Conversaron de la obra de Dios y de cómo alcanzar mayor eficiencia. Jesús corrigió sus errores, les aclaró la mejor manera de acercarse a la gente y les reveló más plenamente los tesoros de la verdad divina."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 9:38, ¿qué debemos rogar al Señor de la mies?",
+       "respuestaCorrecta": "Que envíe obreros a su mies",
+       "distractores": [
+        "Que dé más lluvia a los campos",
+        "Que nos libre de toda labor",
+        "Que multiplique el trigo"
+       ],
+       "referencia": "Mateo 9:38",
+       "explicacion": "Dios asigna a cada uno su obra según su capacidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la enseñanza sobre el descanso del obrero:",
+       "secuenciaCorrecta": [
+        "Los rabinos medían la religión por un bullicio constante",
+        "Se descuida la piedad personal bajo tensión continua",
+        "Se agobian las facultades del cuerpo y del alma",
+        "Cristo invita aparte a descansar un poco"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Dios no quiere que unos pocos estén recargados mientras otros no llevan carga.",
+       "pergamino": "Paráfrasis del capítulo 38: No es prudente estar siempre bajo la tensión del trabajo y la excitación, aun atendiendo necesidades espirituales: se descuida la piedad personal y se agobian mente, alma y cuerpo. Satanás se aprovecha de la debilidad humana por el exceso de celo. Cristo dice aún a los cansados: «Venid aparte y reposad»."
+      }
+     ],
+     "dibujo": [
+      "...........KKK....",
+      "............K.....",
+      "...........KKK.KK.",
+      "................K.",
+      "...............KK.",
+      "..bbb.............",
+      ".bFFFb............",
+      ".FKFKF.UUUUUUUUUU.",
+      ".FFrFFUUUUUUUUUUUU",
+      ".WWWWWUUUUUUUUUUUU",
+      "LLLLLLLLLLLLLLLLLL",
+      "LlllllllllllllllLL",
+      "L................L",
+      "l................l"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La oración de Jesús",
+     "jefe": "LA ACTIVIDAD COMO SALVADOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un engranaje enorme con rostro de pergamino que gira sin oración ni silencio.",
+      "mentira": "«Si trabajas más, Dios no hará falta: tu actividad te salvará.»",
+      "comoVencerlo": "Quien ha de servir necesita meditación, oración y estudio; la obra eficaz es la hecha con mucha oración (cap. 38)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro describe el capítulo cuando aumenta la actividad?",
+       "respuestaCorrecta": "Confiar en planes humanos y orar menos",
+       "distractores": [
+        "Dormir demasiado",
+        "Tener muchas enemistades según los escribas",
+        "Volverse demasiado lento"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Hay peligro de hacer de la actividad un salvador.",
+       "pergamino": "Paráfrasis del capítulo 38: Al aumentar la actividad, si los hombres tienen éxito en alguna obra para Dios, hay peligro de que confíen en planes y métodos humanos, que oren menos y tengan menos fe, y de hacer de su actividad un salvador. Necesitamos mirar constantemente a Jesús, sabiendo que es su poder el que realiza la obra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:35):\n«...salió y se fué á un lugar desierto, y allí ____.»",
+       "respuestaCorrecta": "oraba",
+       "distractores": [
+        "velaba",
+        "lloraba",
+        "dormía"
+       ],
+       "referencia": "Marcos 1:35",
+       "explicacion": "Jesús se retiraba a orar, aun en su vida más ocupada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba Jesús en los lugares apartados?",
+       "respuestaCorrecta": "Comunión con el Padre y fuerza divina para sus deberes",
+       "distractores": [
+        "Evitar a los escribas",
+        "Descanso del cuerpo solamente",
+        "Tiempo para planear su ministerio como pensaban muchos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "En la oración se descargaba de los pesares que le abrumaban.",
+       "pergamino": "Paráfrasis del capítulo 38: Ninguna vida estuvo tan llena de trabajo y responsabilidad como la de Jesús, y cuán a menudo se le encontraba en oración. Como uno de nosotros, dependía enteramente de Dios, y en el lugar secreto buscaba fuerza divina para salir fortalecido a los deberes y pruebas. Por la comunión recibía vida para impartirla al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 5:16, ¿qué hacía Jesús aunque la multitud lo buscaba?",
+       "respuestaCorrecta": "Se apartaba a los desiertos y oraba",
+       "distractores": [
+        "Se ocultaba en la ciudad",
+        "Predicaba más de noche",
+        "Enviaba a sus discípulos solos allí"
+       ],
+       "referencia": "Lucas 5:16",
+       "explicacion": "Su vida de servicio se sostenía en oración."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se prepara el alma para trabajar:",
+       "secuenciaCorrecta": [
+        "Se toma tiempo para meditación, oración y estudio",
+        "Se oye individualmente la voz de Dios",
+        "Se calla toda otra voz y se espera en quietud",
+        "El alma refrigerada difunde luz y paz entre la multitud"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "El silencio del alma hace más distinta la voz de Dios.",
+       "pergamino": "Paráfrasis del capítulo 38: Cada uno necesita experiencia personal en conocer la voluntad de Dios, oírle hablar al corazón. Cuando las demás voces callan y esperamos en quietud, el silencio del alma hace más distinta la voz de Dios. Allí está el verdadero descanso y la preparación eficaz para toda obra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".gGGGGGGg.gGGGGGg.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWWA.AKKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWA.AWKKKWA.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWA..AWKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWWA.AWrrWA.",
+      ".AWWWWWWA..ArrrrA.",
+      ".AWWWWWA..AWWrrWA.",
+      ".gGGGGGg..gGGGGGg.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sabiduría de lo alto",
+     "jefe": "LA FALTA DE SABIDURÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un laberinto de espejos donde un hombre pregunta a todas las paredes menos al cielo.",
+      "mentira": "«Resuelve sin consultar a Dios: él no se ocupa de tus detalles.»",
+      "comoVencerlo": "Dios da sabiduría a todos abundantemente; individualmente debemos oírle hablar al corazón (cap. 38)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofrece Dios a quien le pide sabiduría?",
+       "respuestaCorrecta": "Se la da abundantemente y no zahiere",
+       "distractores": [
+        "Se la da solo a los ancianos",
+        "Se la da con reproches severos según los escribas",
+        "Se la niega si no lo merece"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Cristo es el Consejero Admirable.",
+       "pergamino": "Paráfrasis del capítulo 38: Aquel de quien está escrito «Dios fuerte, Padre eterno, Príncipe de paz» es el Consejero Admirable, que ha invitado a pedirle sabiduría y la da a todos abundantemente y no zahiere. Necesitamos más sencillez y confianza en nuestro Salvador y llevarle nuestras necesidades."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 1:5):\n«...demándela á Dios, el cual da á todos ____, y no zahiere.»",
+       "respuestaCorrecta": "abundantemente",
+       "distractores": [
+        "libremente así",
+        "siempre",
+        "fielmente"
+       ],
+       "referencia": "Santiago 1:5",
+       "explicacion": "Dios no reprocha al que pide."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe revelar la vida de los que reciben la preparación divina?",
+       "respuestaCorrecta": "Una vida en armonía con Dios y no con las costumbres del mundo",
+       "distractores": [
+        "Una vida solitaria y apartada del trabajo como pensaban muchos",
+        "Una vida de ostentación y mucha actividad",
+        "Una vida de queja por las pruebas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Cada uno necesita experiencia personal de la voluntad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 38: En los que reciben la preparación divina debe revelarse una vida que no está en armonía con el mundo, sus costumbres o prácticas. Cada uno necesita tener experiencia personal en conocer la voluntad de Dios y oírle individualmente hablar al corazón, en lugar de depender de lo que otros dicen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 14:26, ¿qué hará el Consolador, el Espíritu Santo?",
+       "respuestaCorrecta": "Enseñará todas las cosas",
+       "distractores": [
+        "Callará a los enemigos del reino",
+        "Quitará toda prueba del camino",
+        "Dará riquezas a los fieles"
+       ],
+       "referencia": "Juan 14:26",
+       "explicacion": "El Consejero divino nos guía y nos recuerda lo que Cristo dijo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la invitación a la quietud:",
+       "secuenciaCorrecta": [
+        "Nos apartamos del bullicio de las actividades",
+        "Escuchamos su voz en la quietud del alma",
+        "Recibimos el verdadero descanso en él",
+        "Salimos a servir con luz, paz y fragancia divina"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 38",
+       "explicacion": "Esta es la preparación eficaz para todo trabajo para Dios.",
+       "pergamino": "Paráfrasis del capítulo 38: «Estad quietos, y conoced que yo soy Dios.» Solo en esa quietud se encuentra el verdadero descanso y la preparación eficaz para toda obra. Entre la muchedumbre apresurada y el recargo de las actividades, el alma refrigerada queda rodeada de una atmósfera de luz y de paz, respira fragancia y revela un poder divino."
+      }
+     ],
+     "dibujo": [
+      "......vv..vv......",
+      ".....v..vv..v.....",
+      "......vv..vv......",
+      ".......v..v.......",
+      "..V..V......V..V..",
+      "..VVVVVVVVVVVVVV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvRRvvvvvvRRvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvvvKKKKKKvvvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VVVVVVVVVVVVVV..",
+      ".vvvvvvvvvvvvvvvv.",
+      "vvvvvvvvvvvvvvvvvv"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "nombre": "«Dadles vosotros de comer»",
+   "nombreCorto": "DADLES DE COMER",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Canasto de los Doce",
+   "fuente": "Capítulo 39 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Mas Jesús les dijo: No tienen necesidad de irse: dadles vosotros de comer.",
+   "piezaReferencia": "Mateo 14:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La compasión del Pastor",
+     "jefe": "LA IMPACIENCIA ANTE LA NECESIDAD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una colina con miles de sombras hambrientas y un hombre cansado que no cierra la puerta.",
+      "mentira": "«Estás agotado: despide a la gente y vete.»",
+      "comoVencerlo": "Jesús, interrumpido en su descanso, tuvo compasión de la multitud porque eran como ovejas sin pastor (cap. 39)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Jesús al ver a la multitud que interrumpió su retiro?",
+       "respuestaCorrecta": "Con compasión, sin impaciencia, y los atendió",
+       "distractores": [
+        "Con enojo, y volvió a la barca",
+        "Los despidió para seguir descansando según los escribas",
+        "Los envió a las aldeas a comer"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Veía que una necesidad mayor requería su atención.",
+       "pergamino": "Paráfrasis del capítulo 39: Aunque interrumpido y privado de su descanso, no manifestó impaciencia. Desde la ladera miraba a la multitud en movimiento y su corazón se conmovió: tuvo compasión de ellos porque eran como ovejas sin pastor. Dejó su retiro, halló un lugar conveniente para atenderlos y les enseñó el camino de la salvación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 6:34):\n«...tuvo compasión de ellos, porque eran como ____ que no tenían pastor.»",
+       "respuestaCorrecta": "ovejas",
+       "distractores": [
+        "corderos",
+        "hijos",
+        "niños"
+       ],
+       "referencia": "Marcos 6:34",
+       "explicacion": "La multitud no recibía ayuda de sacerdotes ni príncipes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué había tanta gente en aquel lugar?",
+       "respuestaCorrecta": "Se acercaba la Pascua y muchos peregrinos buscaban a Jesús",
+       "distractores": [
+        "Por una orden de Herodes",
+        "Por una fiesta del pueblo de la región como pensaban muchos",
+        "Por una feria de mercaderes"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Eran como cinco mil hombres, sin contar mujeres y niños.",
+       "pergamino": "Paráfrasis del capítulo 39: La Pascua se acercaba, y de cerca y de lejos se reunían grupos de peregrinos camino a Jerusalén para ver a Jesús. Algunos fueron por tierra y otros en barcos. Antes de que Cristo llegara a la orilla ya había una multitud esperándolo, de unos cinco mil hombres, sin contar mujeres y niños."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 14:14, ¿qué hizo Jesús al ver el gentío?",
+       "respuestaCorrecta": "Tuvo compasión y sanó a los enfermos",
+       "distractores": [
+        "Se retiró a orar solo",
+        "Mandó a los discípulos a enseñarles ya",
+        "Los despidió a sus casas"
+       ],
+       "referencia": "Mateo 14:14",
+       "explicacion": "Las aguas de vida fluían de Cristo mientras enseñaba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tarde junto al mar:",
+       "secuenciaCorrecta": [
+        "Una multitud sigue a Jesús hasta el lugar apartado",
+        "Jesús los recibe y les enseña con compasión",
+        "Sana a los enfermos hasta que cae la tarde",
+        "Los discípulos le piden que despida a la gente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "El día les parecía el cielo en la tierra.",
+       "pergamino": "Paráfrasis del capítulo 39: Oían palabras de gracia tan sencillas que les parecían bálsamo de Galaad. El poder de su mano impartía alegría y vida a los moribundos. No se daban cuenta de cuánto hacía que no comían. Al ponerse el sol, Jesús estaba pálido por el cansancio y el hambre, pero no podía apartarse de la multitud."
+      }
+     ],
+     "dibujo": [
+      "......ssss........",
+      ".....sSSSSs.......",
+      "....sSKKKKSs......",
+      "....sKWKKWKs......",
+      "....sKKKKKKs......",
+      "....sKKFFKKs......",
+      ".....sSFSSs.......",
+      "....sSSFSSSs......",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s...s...s..s...",
+      "..s..s...s...s...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cinco panes y dos peces",
+     "jefe": "LA INCREDULIDAD DE LOS MEDIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una canasta casi vacía y una fila interminable de manos extendidas.",
+      "mentira": "«Esto es muy poco: no hay forma de que alcance para todos.»",
+      "comoVencerlo": "El poco alimento bastó en manos de Cristo: sus órdenes son promesas apoyadas por su poder (cap. 39)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Jesús a los discípulos cuando le pidieron despedir a la gente?",
+       "respuestaCorrecta": "«Dadles vosotros de comer»",
+       "distractores": [
+        "«Que cada uno compre en su aldea»",
+        "«Hagan una fiesta con sus ofrendas»",
+        "«Esperen hasta mañana temprano»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Esto lo dijo para probar la fe de Felipe.",
+       "pergamino": "Paráfrasis del capítulo 39: Muchos habían venido de lejos y no habían comido desde la mañana. Pero Jesús dijo: «Dadles vosotros de comer», y preguntó a Felipe de dónde comprarían pan, para probar su fe. Felipe vio un mar de cabezas y respondió que doscientos denarios no alcanzarían; Andrés mencionó el muchacho con cinco panes y dos peces."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:9):\n«Un muchacho está aquí que tiene cinco ____ de cebada y dos pececillos.»",
+       "respuestaCorrecta": "panes",
+       "distractores": [
+        "panecillos",
+        "tortas",
+        "hogazas"
+       ],
+       "referencia": "Juan 6:9",
+       "explicacion": "«¿Mas qué es esto entre tantos?»"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo organizó Jesús a la multitud antes de repartir el alimento?",
+       "respuestaCorrecta": "Los hizo sentar en la hierba en grupos de cincuenta y cien",
+       "distractores": [
+        "Los puso en filas junto al mar",
+        "Los dividió por tribus de Israel",
+        "Los dejó de pie, cada cual donde estaba según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Así se conservaba el orden y todos presenciaban el milagro.",
+       "pergamino": "Paráfrasis del capítulo 39: Jesús pidió a los discípulos que hicieran sentar a la gente sobre la hierba en grupos de cincuenta y de cien, para conservar el orden y para que todos pudiesen presenciar lo que iba a hacer. Luego alzó los ojos al cielo, bendijo, partió los panes y los dio a los discípulos, y estos a la gente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 14:19, ¿qué hizo Jesús antes de partir los panes?",
+       "respuestaCorrecta": "Alzó los ojos al cielo y bendijo",
+       "distractores": [
+        "Los repartió sin decir nada allí",
+        "Los contó delante de todos",
+        "Los guardó para su familia"
+       ],
+       "referencia": "Mateo 14:19",
+       "explicacion": "Los discípulos los repartieron entre las gentes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el milagro de los panes:",
+       "secuenciaCorrecta": [
+        "Jesús pregunta de dónde se comprará pan",
+        "Andrés presenta cinco panes y dos peces",
+        "Jesús alza los ojos al cielo y bendice",
+        "Los discípulos reparten y recogen doce canastos llenos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Cristo nunca hizo un milagro que no suplía una necesidad verdadera.",
+       "pergamino": "Paráfrasis del capítulo 39: La multitud comió y se hartó, y de los pedazos sobrantes se llenaron doce cofines. Era un menú humilde, la comida diaria de los pescadores de Galilea. Cristo pudo haber ofrecido un banquete, pero los alimentos hechos solo para satisfacer el apetito no habrían impartido una lección benéfica."
+      }
+     ],
+     "dibujo": [
+      ".......WWWW.......",
+      "......WKWWKW......",
+      "..ss..WWWWWW..ss..",
+      ".sWWs..WWWW..sWWs.",
+      ".sWWWs.WWWW.sWWWs.",
+      "..sWWWsWWWWsWWWs..",
+      "...sss..WW..sss...",
+      "........ss........",
+      ".....LLLLLLLL.....",
+      "...l.LLLLLLLL.l...",
+      "...lLKLKLKLKLLl...",
+      "....LLLLLLLLLL....",
+      ".....LLLLLLLL.....",
+      "......llllll......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Nada se pierda",
+     "jefe": "EL DESPERDICIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un campo lleno de migajas pisoteadas junto a un canasto vacío al borde del camino.",
+      "mentira": "«Lo que sobra no vale nada: déjalo y sigue adelante.»",
+      "comoVencerlo": "«Recoged los pedazos»: no se debe perder ninguna ventaja temporal ni palabra de salvación (cap. 39)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección doble enseñó Jesús al decir «Recoged los pedazos»?",
+       "respuestaCorrecta": "Nada se ha de desperdiciar, ni temporal ni espiritual",
+       "distractores": [
+        "Que debemos guardar comida para días de ayuno según los escribas",
+        "Que la comida debe ser abundante siempre",
+        "Que el milagro debe repetirse cada día"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Ni una palabra de la salvación debe caer inútilmente.",
+       "pergamino": "Paráfrasis del capítulo 39: No hemos de perder ninguna ventaja temporal: recójase todo lo que alivie la necesidad de los hambrientos. Debe haber el mismo cuidado en lo espiritual: al repartir los canastos, la gente pensó en sus amigos en casa. Así los del festín debían dar a otros el pan del cielo y repetir lo que habían aprendido de las maravillas de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:12):\n«Recoged los ____ que han quedado, porque no se pierda nada.»",
+       "respuestaCorrecta": "pedazos",
+       "distractores": [
+        "restos ya",
+        "panes",
+        "trozos"
+       ],
+       "referencia": "Juan 6:12",
+       "explicacion": "Los doce canastos se repartieron por la región."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reveló Jesús sobre el mundo natural al alimentar a los cinco mil?",
+       "respuestaCorrecta": "Que Dios obra un milagro cada día en la producción de las mieses",
+       "distractores": [
+        "Que la tierra produce sola sin intervención",
+        "Que los milagros solo suceden en el desierto como pensaban muchos",
+        "Que Dios se desentiende del trabajo humano"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Es la vida de Dios la que hace germinar la simiente.",
+       "pergamino": "Paráfrasis del capítulo 39: Jesús alzó el velo del mundo natural: los hombres preparan el suelo y siembran, pero es la vida de Dios la que hace germinar la semilla; la lluvia, el aire y el sol son de Dios. Es Dios quien alimenta cada día los millones con las mieses de esta tierra, pero los hombres pierden de vista su intervención."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 4:28, ¿cómo fructifica la tierra?",
+       "respuestaCorrecta": "Primero hierba, luego espiga, después grano lleno",
+       "distractores": [
+        "Primero fruto, luego flor, después hoja según los escribas",
+        "De golpe, en una sola noche",
+        "Solo con riego constante"
+       ],
+       "referencia": "Marcos 4:28",
+       "explicacion": "Dios cuida de cada etapa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección de la cosecha diaria:",
+       "secuenciaCorrecta": [
+        "Los hombres preparan el suelo y siembran",
+        "La vida de Dios hace germinar la semilla",
+        "La lluvia, el aire y el sol hacen crecer la mies",
+        "El hombre debe reconocer a Dios en sus dones y glorificarlo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Dios desea vivificar nuestros sentidos embotados.",
+       "pergamino": "Paráfrasis del capítulo 39: Dios obra cada día el milagro de la cosecha. Muchos atribuyen su poder a causas naturales o a instrumentos humanos, glorificando al hombre y pervirtiendo sus dones. Dios desea que discernamos su bondad y le reconozcamos en sus dones para que sean, como él quería, una bendición para nosotros."
+      }
+     ],
+     "dibujo": [
+      "SSSSSSSSSSSSSSSSSS",
+      "Ss..............sS",
+      "S...r........r...S",
+      "S...rr.KKKK.rr...S",
+      "S....rKKKKKKr....S",
+      "S.....KRKKRK.....S",
+      "Ss....KKKKKK....sS",
+      "S.SSs.KKWWKK.sSS.S",
+      "S...SsKKKKKKsS...S",
+      "S....KKKKKKKK....S",
+      "S....KSSSSSSK....S",
+      "S....KK....KK....S",
+      "SKKKKKKKKKKKKKKKKS",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Impartir y recibir",
+     "jefe": "LA CONFIANZA EN LOS NÚMEROS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un gran edificio de oficinas lleno de gente que se pasa la carga unos a otros.",
+      "mentira": "«Si hay organizaciones y números, no hace falta tu esfuerzo personal.»",
+      "comoVencerlo": "Impartimos solo lo que recibimos de Cristo; la obra depende de la fe sencilla y de la responsabilidad personal (cap. 39)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cadena describe el capítulo en la distribución del pan?",
+       "respuestaCorrecta": "Cristo da a los discípulos y ellos a la gente",
+       "distractores": [
+        "Los discípulos compraron y los repartieron solos",
+        "La gente compartió entre sí sin ayuda de nadie",
+        "Jesús lo repartió solo a cada persona del lugar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "Podemos impartir únicamente lo que recibimos de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 39: Cristo recibía del Padre; impartía a los discípulos; ellos impartían a la multitud; y las personas unas a otras. Los discípulos eran el medio de comunicación entre Cristo y la gente. Los más inteligentes pueden dar a otros solo lo que reciben, y reciben únicamente a medida que imparten."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 16:15):\n«Id por todo el mundo; predicad el ____ á toda criatura.»",
+       "respuestaCorrecta": "evangelio",
+       "distractores": [
+        "mensaje ya",
+        "reino",
+        "pan"
+       ],
+       "referencia": "Marcos 16:15",
+       "explicacion": "La orden misionera está apoyada por su poder."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué peligro corremos al trabajar para Cristo?",
+       "respuestaCorrecta": "Confiar demasiado en talentos y números en lugar de en Dios",
+       "distractores": [
+        "Trabajar con demasiado entusiasmo",
+        "Obedecer sus instrucciones sin pensar",
+        "Asumir toda la responsabilidad personal como pensaban muchos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "El éxito depende de la pureza del propósito y la fe sencilla.",
+       "pergamino": "Paráfrasis del capítulo 39: Corremos el peligro de confiar demasiado en lo que el hombre con sus talentos puede hacer, perdiendo de vista al único Artífice Maestro; de pasar la carga a organizaciones en vez de confiar en la fuente de toda fuerza. El trabajo con éxito depende no tanto de números o talento como de la pureza del propósito y la sencillez de una fe ferviente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Corintios 9:8, ¿qué es poderoso Dios para hacer?",
+       "respuestaCorrecta": "Que abunde en vosotros toda gracia",
+       "distractores": [
+        "Que seamos libres de toda necesidad",
+        "Que nadie sufra nunca más",
+        "Que tengamos más que los demás"
+       ],
+       "referencia": "2 Corintios 9:8",
+       "explicacion": "Para que abundemos en toda buena obra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fe que multiplica los recursos:",
+       "secuenciaCorrecta": [
+        "Traemos a Jesús nuestros panes de cebada",
+        "Extendemos las manos de la fe para recibir de él",
+        "Lo poco empleado con sabiduría se multiplica al impartirlo",
+        "Somos sostenidos y damos a otros el pan de vida"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 39",
+       "explicacion": "A medida que impartimos, seguimos recibiendo.",
+       "pergamino": "Paráfrasis del capítulo 39: Los medios que tenemos tal vez no parezcan suficientes, pero si avanzamos con fe en el poder de Dios, se presentarán abundantes recursos. Lo poco empleado sabia y económicamente en el servicio del Señor se multiplica al ser impartido, como la pequeña provisión de panes en las manos de Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......GGGGG.......",
+      "......WWWWW.......",
+      "......WKWKW.......",
+      "......WWKWW...G...",
+      "......WWWWW..GYG..",
+      ".....WWWWWWW.G.G..",
+      "....WWWWWWWWWGYG..",
+      "...ssWWWWWWWss.G..",
+      "..sWWWWWWWWWWWWs..",
+      ".sWWWWWWWWWWWWWWs.",
+      "sWWWWWWWWWWWWWWWWs",
+      ".sssWWWsssWWWsss..",
+      "....sss...sss....."
+     ]
+    }
+   ]
   }
  ]
 }

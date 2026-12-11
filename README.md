@@ -58,10 +58,10 @@ El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados
 |---|---|---|
 | Las 28 creencias | 28 | completo |
 | El camino a Cristo | 13 | completo |
-| El Deseado de todas las gentes | 36 de 87 capítulos | en curso (siguiente: capítulos 37 al 39) |
+| El Deseado de todas las gentes | 39 de 87 capítulos | en curso (siguiente: capítulos 40 al 42) |
 | El conflicto de los siglos | — | pendiente |
 
-Hoy hay 87 personajes (3 iniciales, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
+Hoy hay 90 personajes (3 iniciales, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
 
 **Derechos de autor.** El texto bíblico es Reina-Valera 1909 (dominio público). Los libros de Elena G. de White **no se copian**: las preguntas y los pergaminos son paráfrasis propias con la referencia del capítulo. Los PDF de los libros no están en el repositorio y no deben subirse (`*.pdf` está en `.gitignore`).
 
@@ -123,7 +123,7 @@ Para buscar el texto de un versículo: `python3 herramientas/texto_biblico.py "J
 ## Estado y pendientes
 
 - Probar en un móvil real: saltos, esquivar, tamaños de letra.
-- Capítulos 37 en adelante de *El Deseado de todas las gentes*.
+- Capítulos 40 en adelante de *El Deseado de todas las gentes*.
 - *El conflicto de los siglos*.
 - Dibujos propios para los jefes de *El Deseado* (hoy son provisionales).
 - Cuentas y progreso en la nube (Supabase) y app nativa (Capacitor).

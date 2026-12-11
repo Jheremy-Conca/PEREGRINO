@@ -23339,6 +23339,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 61,
+      "nombre": "Zaqueo",
+      "nombreCorto": "ZAQUEO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Casa Salvada",
+      "fuente": "Capítulo 61 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "puerta",
+      "piezaTexto": "Porque el Hijo del hombre vino a buscar y a salvar lo que se había perdido.",
+      "piezaReferencia": "Lucas 19:10",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Jericó, ciudad de palmeras",
+          "jefe": "EL PREJUICIO DE JERICÓ",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una multitud de espaldas que cierra el paso a un hombrecillo con gesto de burla.",
+            "mentira": "«Ese hombre no tiene arreglo: nadie le dará lugar.»",
+            "comoVencerlo": "Cristo ve el anhelo oculto del corazón y llama por su nombre al que todos desprecian (cap. 61)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué cargo tenía Zaqueo en Jericó?",
+              "respuestaCorrecta": "Principal de los publicanos",
+              "distractores": [
+                "Sumo sacerdote",
+                "Capitán romano",
+                "Maestro de la ley según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Era judío, pero sus compatriotas lo detestaban.",
+              "pergamino": "Paráfrasis del capítulo 61: Zaqueo era jefe de los recaudadores de impuestos en una ciudad de mucho tráfico. Su fortuna era el premio de una profesión aborrecida, sinónimo de extorsión, pero bajo esa apariencia había un corazón sensible a lo divino."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 19:5):\n«Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu ____.»",
+              "respuestaCorrecta": "casa",
+              "distractores": [
+                "mesa",
+                "aldea",
+                "viña"
+              ],
+              "referencia": "Lucas 19:5",
+              "explicacion": "Jesús se invitó a sí mismo al hogar del despreciado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué despertó en Zaqueo lo que oyó de Jesús?",
+              "respuestaCorrecta": "Esperanza de cambiar de vida",
+              "distractores": [
+                "Deseo de más riquezas",
+                "Odio hacia los rabinos según los escribas",
+                "Temor de los romanos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "También había oído el llamado de Juan el Bautista al arrepentimiento.",
+              "pergamino": "Paráfrasis del capítulo 61: Al saber que Jesús trataba con bondad a las clases proscritas, Zaqueo sintió que era pecador ante Dios, pero también que el arrepentimiento era posible aun para él. ¿No era publicano uno de los discípulos del Maestro?"
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 19:4, ¿a qué subió Zaqueo para ver a Jesús?",
+              "respuestaCorrecta": "A un árbol sicómoro",
+              "distractores": [
+                "A una higuera según los escribas",
+                "A un muro",
+                "A un tejado"
+              ],
+              "referencia": "Lucas 19:4",
+              "explicacion": "Era de poca estatura y corrió delante de la multitud."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el encuentro:",
+              "secuenciaCorrecta": [
+                "Zaqueo anhela ver a Jesús",
+                "Corre delante de la multitud",
+                "Sube a un sicómoro",
+                "Jesús lo mira y lo llama por su nombre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "El deseo no expresado de Zaqueo habló al corazón de Jesús.",
+              "pergamino": "Paráfrasis del capítulo 61: Por encima del clamor de sacerdotes y rabinos, el anhelo callado del jefe de los publicanos llegó al Salvador. La comitiva se detuvo bajo el árbol y Jesús miró hacia arriba con una mirada que parecía leer el alma."
+            }
+          ],
+          "dibujo": [
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNNNNNNNNNNNNN",
+            "NSSSSSSSSSSSSSSSSN",
+            "NSKKSSSSSSSSSSKKSN",
+            "NSSKSSSSSSSSSSKSSN",
+            "NSSSSSSSSSSSSSSSSN",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSKKKKKKKKKKKKSS.",
+            "..SSSSSSSSSSSSSS..",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Hacer restitución",
+          "jefe": "LA AVARICIA DEL PUBLICANO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un recaudador de túnica rica que aprieta una bolsa y vigila a los pobres con recelo.",
+            "mentira": "«Lo que tomé es mío; devolverlo sería perder.»",
+            "comoVencerlo": "Zaqueo da la mitad a los pobres y devuelve el cuádruple a quien defraudó (cap. 61)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué había empezado a hacer Zaqueo antes de ver a Jesús?",
+              "respuestaCorrecta": "Devolver lo defraudado",
+              "distractores": [
+                "Vender su casa",
+                "Huir de Jericó",
+                "Pedir un cargo mayor ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Empezó a seguir la convicción antes de ser acusado por nadie.",
+              "pergamino": "Paráfrasis del capítulo 61: Antes de mirar el rostro de Cristo, Zaqueo ya había iniciado la obra que lo mostraba como verdadero penitente. Antes que el hombre lo acusara, había confesado su pecado y rendido su corazón al Espíritu Santo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 19:8):\n«He aquí, Señor, la mitad de mis ____ doy a los pobres.»",
+              "respuestaCorrecta": "bienes",
+              "distractores": [
+                "tierras",
+                "campos",
+                "viñas"
+              ],
+              "referencia": "Lucas 19:8",
+              "explicacion": "Y si en algo había defraudado a alguien, lo devolvería con el cuatro tanto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué muestra un arrepentimiento genuino, según el capítulo?",
+              "respuestaCorrecta": "Una reforma de la vida",
+              "distractores": [
+                "Lágrimas en público ya",
+                "Ayunos prolongados",
+                "Muchas ofrendas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Ningún arrepentimiento que no obre una reforma es genuino.",
+              "pergamino": "Paráfrasis del capítulo 61: Tan pronto como Zaqueo se rindió al Espíritu, abandonó toda práctica contraria a la integridad. Hacía lo que la ley de Dios mandaba desde antiguo: ser justo con el prójimo y temer al Señor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Juan el Bautista a los publicanos en Lucas 3:13?",
+              "respuestaCorrecta": "No exijáis más de lo ordenado",
+              "distractores": [
+                "Dejad vuestro oficio según los escribas",
+                "Entregad todo a Roma",
+                "Huid al desierto"
+              ],
+              "referencia": "Lucas 3:13",
+              "explicacion": "Esas palabras habían impresionado la mente de Zaqueo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el arrepentimiento de Zaqueo:",
+              "secuenciaCorrecta": [
+                "Se rinde a la convicción del Espíritu",
+                "Empieza a restituir a los perjudicados",
+                "Confiesa en público ante la multitud",
+                "Promete la mitad a los pobres y el cuádruple"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "La restitución fue la prueba de su sinceridad.",
+              "pergamino": "Paráfrasis del capítulo 61: Zaqueo se puso en pie ante todos y expresó su amor al nuevo Maestro con hechos. Su confesión pública y su restitución mostraron que la gracia había transformado su manera de vivir y de manejar el dinero."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....RRRRRRRR.....",
+            "......NNNNNN......",
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNYYYYYYNNNNN.",
+            ".NNNNYYYYYYYYNNNN.",
+            "NNNNNYYYYYYYYNNNNN",
+            "NNNNNNYYYYYYNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".NNNNNNNNNNNNNNNN.",
+            "..NNNNNNNNNNNNNN.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Hoy ha venido la salvación",
+          "jefe": "EL MURMULLO DE LOS RABINOS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un corro de rabinos de ceño fruncido que se susurran al oído con dedos acusadores.",
+            "mentira": "«Entró a posar con un pecador: ¡qué escándalo!»",
+            "comoVencerlo": "Cristo recibe al pecador arrepentido y lo reconoce como hijo de Abrahán (cap. 61)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué se quejaron los rabinos?",
+              "respuestaCorrecta": "De que posara con un pecador",
+              "distractores": [
+                "De que sanara en sábado",
+                "De que hablara con Pilato ya",
+                "De que cobrara impuestos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Murmuraron con descontento y desdén.",
+              "pergamino": "Paráfrasis del capítulo 61: Mientras Zaqueo, abrumado por el amor de Cristo, caminaba como en sueño hacia su casa, los rabinos miraban con rostros ceñudos. Nunca entendieron que Jesús vino precisamente a los que se saben enfermos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 19:9):\n«Hoy ha venido la ____ a esta casa; por cuanto él también es hijo de Abraham.»",
+              "respuestaCorrecta": "salvación",
+              "distractores": [
+                "paz",
+                "bendición",
+                "gracia"
+              ],
+              "referencia": "Lucas 19:9",
+              "explicacion": "La declaró Jesús ante la multitud."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién fue bendecido junto con Zaqueo?",
+              "respuestaCorrecta": "Toda su familia",
+              "distractores": [
+                "Solo los pobres",
+                "Los rabinos",
+                "Los soldados"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Cristo fue a su casa para instruir a los suyos en las cosas del reino.",
+              "pergamino": "Paráfrasis del capítulo 61: Zaqueo y su familia habían sido expulsados de la sinagoga por el desprecio de los adoradores. Ahora su hogar era el más favorecido de Jericó: acogían al divino Maestro y oían por sí mismos las palabras de vida."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Gálatas 3:7, ¿quiénes son hijos de Abraham?",
+              "respuestaCorrecta": "Los que son de fe",
+              "distractores": [
+                "Los de sangre",
+                "Los circuncidados",
+                "Los fariseos"
+              ],
+              "referencia": "Gálatas 3:7",
+              "explicacion": "Por eso Cristo llamó hijo de Abrahán a Zaqueo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el día en Jericó:",
+              "secuenciaCorrecta": [
+                "Jesús se detiene bajo el sicómoro",
+                "Zaqueo recibe a Jesús en su casa",
+                "Los rabinos murmuran",
+                "Jesús declara que hoy llegó la salvación"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Cuando Cristo es recibido como Salvador, la salvación viene al alma.",
+              "pergamino": "Paráfrasis del capítulo 61: Zaqueo no recibió a Jesús como a un forastero cualquiera, sino como al que mora en el templo del alma. Los escribas y fariseos murmuraron, pero el Señor lo reconoció como hijo de Abrahán."
+            }
+          ],
+          "dibujo": [
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            "..SSSSSSSSSSSSSS..",
+            "..SKKSSSSSSSSKKS..",
+            "..SSSSSSSSSSSSSS..",
+            "..SSSSSSSSSSSSSS..",
+            ".LSSSSSSSSSSSSSSL.",
+            "LLLSSSKKKKKKSSSLLL",
+            "LLLLLSSSSSSSSLLLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            ".LLLLLLLLLLLLLLLL.",
+            ".LLLLLLLLLLLLLLLL.",
+            "..LLLLLLLLLLLLLL.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Santidad en los negocios",
+          "jefe": "EL ARREPENTIMIENTO SIN FRUTOS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un velo de humo gris con una balanza torcida y una bolsa que no se abre.",
+            "mentira": "«Confesar basta; devolver es de tontos.»",
+            "comoVencerlo": "La justicia de Cristo transforma la conducta; el convertido restituye (cap. 61)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué es la justicia de Cristo, según el capítulo?",
+              "respuestaCorrecta": "Un principio que transforma",
+              "distractores": [
+                "Un manto sobre el pecado ya",
+                "Un premio a los ricos",
+                "Un rito del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "No encubre pecados sin confesar ni abandonar.",
+              "pergamino": "Paráfrasis del capítulo 61: La justicia de Cristo no es un manto para cubrir pecados no confesados ni abandonados. Es un principio de vida que transforma el carácter y rige la conducta: entrega total del corazón para revelar los principios del cielo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Ezequiel 33:15):\n«Si el impío restituyere la prenda, devolviere lo que hubiere ____, ciertamente vivirá.»",
+              "respuestaCorrecta": "robado",
+              "distractores": [
+                "recibido",
+                "ganado",
+                "pedido"
+              ],
+              "referencia": "Ezequiel 33:15",
+              "explicacion": "Palabras que Zaqueo vivió al devolver lo defraudado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué debe escribirse en el libro del comerciante cristiano?",
+              "respuestaCorrecta": "«Santidad al Señor»",
+              "distractores": [
+                "«Honra al César»",
+                "«Fe y buenas obras»",
+                "«Dios proveerá»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "En el diario, el libro mayor, escrituras, recibos y letras.",
+              "pergamino": "Paráfrasis del capítulo 61: En sus negocios, el cristiano ha de mostrar cómo dirigiría Cristo las empresas comerciales. Quien profesa seguirlo y comercia con injusticia da falso testimonio contra el carácter de un Dios santo, justo y misericordioso."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Levítico 25:37, ¿qué no se debía hacer al hermano empobrecido?",
+              "respuestaCorrecta": "Prestarle a usura",
+              "distractores": [
+                "Ayudarlo con víveres",
+                "Hospedarlo en casa",
+                "Perdonarle la deuda"
+              ],
+              "referencia": "Levítico 25:37",
+              "explicacion": "Cristo mismo dio esas palabras desde la columna de nube."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena un arrepentimiento genuino:",
+              "secuenciaCorrecta": [
+                "La convicción del Espíritu Santo",
+                "La confesión del pecado",
+                "El abandono de las prácticas injustas",
+                "La restitución de lo defraudado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 61",
+              "explicacion": "Debemos devolver lo tomado y lo que habría rendido.",
+              "pergamino": "Paráfrasis del capítulo 61: Si hemos perjudicado a otros en el comercio, aun dentro del marco de la ley, debemos confesar el agravio y hacer restitución en la medida de lo posible, no solo de lo tomado sino de lo que habría ganado."
+            }
+          ],
+          "dibujo": [
+            "N..N....NN....N..N",
+            ".N.N...NNNN...N.N.",
+            ".NNN..NN..NN..NNN.",
+            "..NNN.NN..NN.NNN..",
+            "...NNNNNNNNNNNN...",
+            "....NNNNNNNNNN....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            ".NNNN.NNNNNN.NNNN."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 62,
+      "nombre": "La fiesta en casa de Simón",
+      "nombreCorto": "LA FIESTA EN CASA DE SIMÓN",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Vaso de Alabastro",
+      "fuente": "Capítulo 62 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "vasija",
+      "piezaTexto": "Dejadla; ¿por qué la fatigáis? Buena obra me ha hecho.",
+      "piezaReferencia": "Marcos 14:6",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Betania, seis días antes",
+          "jefe": "EL COMPLOT CONTRA LÁZARO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un grupo de sacerdotes con capas oscuras que traza líneas sobre un mapa a media voz.",
+            "mentira": "«Mientras Lázaro viva, ninguno de nosotros está seguro.»",
+            "comoVencerlo": "Quien resucitó por la palabra de Jesús da testimonio: el Hijo de Dios vive (cap. 62)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién era Simón de Betania?",
+              "respuestaCorrecta": "Un fariseo curado de lepra",
+              "distractores": [
+                "Un publicano rico",
+                "Un sacerdote del templo ya",
+                "Un pescador de Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Reconocía a Jesús como maestro, pero no como Salvador.",
+              "pergamino": "Paráfrasis del capítulo 62: Simón había sido sanado de la lepra y por gratitud ofreció un festín al Salvador. Se le consideraba discípulo, pero su carácter no había sido transformado ni habían cambiado sus principios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:1):\n«Seis días antes de la ____, vino Jesús a Betania, donde estaba Lázaro.»",
+              "respuestaCorrecta": "pascua",
+              "distractores": [
+                "siega",
+                "luna nueva",
+                "cosecha"
+              ],
+              "referencia": "Juan 12:1",
+              "explicacion": "Allí había resucitado Jesús a Lázaro de los muertos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué decidió el Sanedrín sobre Lázaro?",
+              "respuestaCorrecta": "Que también debía morir",
+              "distractores": [
+                "Que fuera desterrado",
+                "Que callara por dinero ya",
+                "Que fuera sacerdote"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Su sola existencia era una prueba viva del poder de Jesús.",
+              "pergamino": "Paráfrasis del capítulo 62: Los sacerdotes sabían que mientras Lázaro viviese no estarían seguros. Alguien que había estado cuatro días en la tumba y fue resucitado por una palabra provocaría una reacción del pueblo contra sus dirigentes."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:11, ¿por qué muchos judíos creían en Jesús?",
+              "respuestaCorrecta": "Por causa de Lázaro",
+              "distractores": [
+                "Por el templo",
+                "Por Pilato",
+                "Por los fariseos ya"
+              ],
+              "referencia": "Juan 12:11",
+              "explicacion": "Por eso los sacerdotes querían matar también a Lázaro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena los hechos:",
+              "secuenciaCorrecta": [
+                "Jesús llega a Betania seis días antes de la Pascua",
+                "Muchos acuden a ver a Lázaro",
+                "Los sacerdotes convocan un concilio",
+                "Deciden prender a Jesús en secreto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Temían que la opinión pública se pusiera de parte de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 62: Era peligroso apoderarse de Jesús abiertamente, pues las simpatías del pueblo estaban con él desde la resurrección de Lázaro. Esperaban llevarlo al tribunal en silencio y que luego la corriente popular se inclinara a su favor."
+            }
+          ],
+          "dibujo": [
+            "...rrrrrrrrrrrr...",
+            "..rrrrrrrrrrrrrr..",
+            ".rrrrrrrrrrrrrrrr.",
+            ".rrKKKKKKKKKKKKrr.",
+            ".rKKKKKKKKKKKKKKr.",
+            ".rKYYKKKKKKKKYYKr.",
+            ".rKKKKKKKKKKKKKKr.",
+            ".rrKKKKKKKKKKKKrr.",
+            "..rrrKKKKKKKKrrr..",
+            ".rrrrrrrrrrrrrrrr.",
+            "rrrrrrrrrrrrrrrrrr",
+            "rrrrrrrrrrrrrrrrrr",
+            "rrrr.rrrrrrrr.rrrr",
+            "rrrr.rrrrrrrr.rrrr"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El vaso de alabastro",
+          "jefe": "EL DESPILFARRO APARENTE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una vasija rota con un charco brillante y una mano que cuenta monedas con gesto de reproche.",
+            "mentira": "«¡Qué desperdicio! Eso se podía vender y dar a los pobres.»",
+            "comoVencerlo": "Nada es demasiado costoso para dar a Cristo; el amor no mide su ofrenda (cap. 62)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo María con el nardo de gran precio?",
+              "respuestaCorrecta": "Quebró el vaso y ungió a Jesús",
+              "distractores": [
+                "Lo vendió por los pobres",
+                "Lo guardó para su funeral allí",
+                "Lo regaló a Simón"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Había adquirido el perfume con gran sacrificio personal.",
+              "pergamino": "Paráfrasis del capítulo 62: María había oído a Jesús hablar de su muerte y anhelaba honrarle. Cuando oyó que sería coronado rey, su pena se volvió gozo y quiso ser la primera en honrar al Señor, derramando el ungüento sobre su cabeza y sus pies."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:3):\n«María tomó una libra de ungüento de nardo y limpió los pies de Jesús con sus ____.»",
+              "respuestaCorrecta": "cabellos",
+              "distractores": [
+                "manos",
+                "velos",
+                "vestidos"
+              ],
+              "referencia": "Juan 12:3",
+              "explicacion": "Y la casa se llenó del olor del ungüento."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué ungió María a Jesús?",
+              "respuestaCorrecta": "Por gratitud por su perdón",
+              "distractores": [
+                "Por mandato de Marta",
+                "Por costumbre de la fiesta",
+                "Para ser vista por todos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Jesús le había perdonado los pecados y devuelto a su hermano.",
+              "pergamino": "Paráfrasis del capítulo 62: Su ofrenda era la expresión exterior de un amor alimentado por corrientes celestiales hasta desbordar. Para Cristo valía más su deseo de honrarle que todo el ungüento precioso del mundo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:6, ¿qué era Judas?",
+              "respuestaCorrecta": "Ladrón que llevaba la bolsa",
+              "distractores": [
+                "El más generoso",
+                "Hermano de Lázaro según los escribas",
+                "Médico del grupo"
+              ],
+              "referencia": "Juan 12:6",
+              "explicacion": "Su interés por los pobres era solo apariencia."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena:",
+              "secuenciaCorrecta": [
+                "María quiebra el vaso de nardo",
+                "El perfume llena la casa",
+                "Judas critica el supuesto desperdicio",
+                "Jesús defiende a María"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Jesús dijo que ella se anticipó a ungir su cuerpo.",
+              "pergamino": "Paráfrasis del capítulo 62: Cristo elevó la voz sobre el murmullo y dijo que la obra de María sería recordada donde se predicara el Evangelio. Así como el alabastro fue quebrado y llenó la casa, su cuerpo sería quebrantado y la fragancia de su vida llenaría la tierra."
+            }
+          ],
+          "dibujo": [
+            "...WWWWWWWWWWWW...",
+            "...WWWWWWWWWWWW...",
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWW.WWWWWWWW.WWW.",
+            ".WWWW.WWWWWW.WWWW.",
+            ".WWWWW.WWWW.WWWWW.",
+            "..WWWWWWWWWWWWWW..",
+            "...WWWWWWWWWWWW...",
+            "PPPPPPPPPPPPPPPPPP",
+            ".PPPPPPPPPPPPPPPP.",
+            "PPP.PPPPPPPPPP.PPP"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El tesorero infiel",
+          "jefe": "JUDAS EL TESORERO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un discípulo de mirada esquiva que sostiene una bolsa de cuero y cuenta con la otra mano.",
+            "mentira": "«Piadoso por fuera, ladrón por dentro: nadie lo notará.»",
+            "comoVencerlo": "Cristo no desenmascara a Judas para no darle excusa; el traidor se condena solo (cap. 62)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hacía Judas con la bolsa de los discípulos?",
+              "respuestaCorrecta": "Tomaba dinero en secreto",
+              "distractores": [
+                "La guardaba bajo llave",
+                "La repartía a los pobres",
+                "La entregaba a Pedro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Estaba ansioso de poner en su bolsa todo lo que pudiera.",
+              "pergamino": "Paráfrasis del capítulo 62: Judas, tesorero del grupo, había sacado a escondidas dinero para su propio uso. Su supuesta simpatía por los pobres engañaba a los discípulos, que confiaban en su capacidad para las finanzas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:15):\n«Y ellos le asignaron treinta ____ de plata.»",
+              "respuestaCorrecta": "piezas",
+              "distractores": [
+                "talentos",
+                "denarios",
+                "minas"
+              ],
+              "referencia": "Mateo 26:15",
+              "explicacion": "Por mucho menos de lo que costó el ungüento de María."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué dejó Jesús sin acusar públicamente a Judas?",
+              "respuestaCorrecta": "Para no darle excusa de traición",
+              "distractores": [
+                "Porque no lo conocía",
+                "Porque temía a Judas",
+                "Porque Judas era inocente según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Una acusación abierta se habría tomado como motivo de la traición.",
+              "pergamino": "Paráfrasis del capítulo 62: Cristo podría haber abierto ante todos los capítulos oscuros de la vida de Judas, pero guardó silencio. Su mirada convenció a Judas de que el Salvador leía su hipocresía, y al elogiar a María lo reprendió sin palabras."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 26:14, ¿a quién fue Judas a ofrecer su ayuda?",
+              "respuestaCorrecta": "A los principales sacerdotes",
+              "distractores": [
+                "A los romanos según los escribas",
+                "A Herodes",
+                "A Pilato"
+              ],
+              "referencia": "Mateo 26:14",
+              "explicacion": "Se fue de la cena directamente al palacio del sumo sacerdote."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino de Judas:",
+              "secuenciaCorrecta": [
+                "Judas critica el acto de María",
+                "Jesús elogia a María",
+                "Judas va a los sacerdotes",
+                "Se le asignan treinta piezas de plata"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "La avaricia había subyugado todo buen rasgo de su carácter.",
+              "pergamino": "Paráfrasis del capítulo 62: Judas envidiaba la ofrenda hecha a Jesús y su corazón se llenó de celos. Por una cantidad muy inferior a la que costaba el vaso de ungüento, entregó a su Señor."
+            }
+          ],
+          "dibujo": [
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            ".NNNNNNNNNNNNNNNN.",
+            ".NSSSSSSSSSSSSSSN.",
+            ".NSYSSSSSSSSSSYSN.",
+            ".NSSSSSSSSSSSSSSN.",
+            ".NSSSSSSSSSSSSSSN.",
+            "..SSSKKKKKKKKSSS..",
+            "..SSSSSSSSSSSSSS..",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNRRRRRRRRRRRRNNN",
+            "NNRRRRRRRRRRRRRRNN",
+            "NYYRRRRRRRRRRRRYYN",
+            "NYYRRRRRRRRRRRRYYN"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Dos deudores",
+          "jefe": "EL ORGULLO DE SIMÓN",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un fariseo de túnica impecable y mirada altiva que señala con el dedo a una mujer arrodillada.",
+            "mentira": "«Si de verdad fuera profeta, sabría quién es ella.»",
+            "comoVencerlo": "Quien se cree justo ama poco; solo el perdonado mucho conoce cuánto debía (cap. 62)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pensó Simón de Jesús?",
+              "respuestaCorrecta": "Que no era profeta",
+              "distractores": [
+                "Que era el Mesías",
+                "Que era un rebelde",
+                "Que era un rey"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Dijo en su interior: «Si fuera profeta, conocería quién es la mujer que le toca».",
+              "pergamino": "Paráfrasis del capítulo 62: Simón no comprendía que el Hijo de Dios debía actuar como Dios, con compasión y misericordia. Su religión era un manto farisaico y el acto de María le resultaba exasperante."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 7:47):\n«Sus muchos pecados le son perdonados, porque amó ____.»",
+              "respuestaCorrecta": "mucho",
+              "distractores": [
+                "poco",
+                "primero",
+                "siempre"
+              ],
+              "referencia": "Lucas 7:47",
+              "explicacion": "Mas al que se perdona poco, poco ama."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué enseña la parábola de los dos deudores?",
+              "respuestaCorrecta": "Que ambos debían sin poder pagar",
+              "distractores": [
+                "Que un deudor era inocente según los escribas",
+                "Que el rico paga primero",
+                "Que las deudas se olvidan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Simón y la mujer eran los dos deudores.",
+              "pergamino": "Paráfrasis del capítulo 62: Jesús no buscaba medir la obligación de cada uno, pues cada cual tenía una deuda de gratitud imposible de pagar. Quería que Simón viera que su pecado superaba al de María como quinientos denarios exceden a cincuenta."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 7:41, ¿cuánto debía el primer deudor?",
+              "respuestaCorrecta": "Quinientos denarios",
+              "distractores": [
+                "Cien denarios",
+                "Mil denarios",
+                "Trescientos denarios"
+              ],
+              "referencia": "Lucas 7:41",
+              "explicacion": "El otro debía cincuenta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección a Simón:",
+              "secuenciaCorrecta": [
+                "Simón piensa que Jesús no es profeta",
+                "Jesús cuenta la parábola de los dos deudores",
+                "Jesús compara a Simón con María",
+                "Simón se humilla y se arrepiente"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 62",
+              "explicacion": "Una admonición paciente venció al orgulloso fariseo.",
+              "pergamino": "Paráfrasis del capítulo 62: Jesús no lo denunció severamente delante de los huéspedes, sino que lo convenció con una exposición del caso. Su orgullo fue humillado y el orgulloso fariseo llegó a ser un humilde y abnegado discípulo."
+            }
+          ],
+          "dibujo": [
+            "...vvvvvvvvvvvv...",
+            "..vvvvvvvvvvvvvv..",
+            "..vvvvvvvvvvvvvv..",
+            "..WWWWWWWWWWWWWW..",
+            "..SSSSSSSSSSSSSS..",
+            "..SKKSSSSSSSSKKS..",
+            "..SSSSSSSSSSSSSS..",
+            "..SSSSSSSSSSSSSS..",
+            "..SSKKKKKKKKKKSS..",
+            "...SSSSSSSSSSSS...",
+            ".vvvvvvvvvvvvvvvv.",
+            "vvvvVVVVVVVVVVvvvv",
+            "vvvvVVVVVVVVVVvvvv",
+            "vvvvVVVVVVVVVVvvvv"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 63,
+      "nombre": "Tu rey viene",
+      "nombreCorto": "TU REY VIENE",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Palma del Rey Humilde",
+      "fuente": "Capítulo 63 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol",
+      "piezaTexto": "He aquí tu rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno.",
+      "piezaReferencia": "Zacarías 9:9",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La profecía del asno",
+          "jefe": "LA ESPERANZA DE UN REINO TERRENAL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una corona dorada flotando sobre una espada, con soldados romanos diminutos al fondo.",
+            "mentira": "«El Mesías vendrá en armas y expulsará a Roma.»",
+            "comoVencerlo": "El Rey viene humilde, cabalgando un pollino, como lo predijo el profeta (cap. 63)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué profeta predijo esta entrada del Rey?",
+              "respuestaCorrecta": "Zacarías",
+              "distractores": [
+                "Jeremías",
+                "Daniel",
+                "Malaquías"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Lo dijo unos quinientos años antes del nacimiento de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 63: El que siempre había rechazado honores reales entraría ahora en Jerusalén como el prometido heredero del trono de David. La profecía de Zacarías sobre el rey humilde sobre un asno estaba por cumplirse."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 21:5):\n«He aquí, tu Rey viene a ti, ____, y sentado sobre una asna.»",
+              "respuestaCorrecta": "manso",
+              "distractores": [
+                "airado",
+                "armado",
+                "glorioso"
+              ],
+              "referencia": "Mateo 21:5",
+              "explicacion": "Cumplía la profecía dicha por el profeta."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué animal eligió Jesús para entrar?",
+              "respuestaCorrecta": "Un pollino nunca montado",
+              "distractores": [
+                "Un caballo blanco según los escribas",
+                "Un camello",
+                "Un carro real"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Era el animal que montaban los reyes de Israel.",
+              "pergamino": "Paráfrasis del capítulo 63: Jesús envió a dos discípulos con indicaciones detalladas, y la frase «El Señor los ha menester» abrió la puerta. Aunque le pertenecían millares de animales en los collados, dependió una vez más de la bondad de un extraño."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 19:34, ¿qué debían responder los discípulos?",
+              "respuestaCorrecta": "Que el Señor los necesita",
+              "distractores": [
+                "Que eran del templo",
+                "Que eran de Pilato",
+                "Que los devolverían hoy ya"
+              ],
+              "referencia": "Lucas 19:34",
+              "explicacion": "Su divinidad se reveló en las indicaciones exactas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena los preparativos:",
+              "secuenciaCorrecta": [
+                "Jesús envía a dos discípulos por la asna y el pollino",
+                "Los discípulos ponen sus mantos sobre el animal",
+                "Jesús se sienta y la multitud lo aclama",
+                "La gente tiende mantos y palmas en el camino"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Los discípulos creyeron que Jesús iba a proclamarse rey.",
+              "pergamino": "Paráfrasis del capítulo 63: Les extrañó que, habiendo viajado siempre a pie, decidiera ahora cabalgar. La esperanza nació en sus corazones al pensar que entraría a la capital a hacer valer su autoridad real."
+            }
+          ],
+          "dibujo": [
+            "Y...Y...YY...Y...Y",
+            "YY.YYY.YYYY.YYY.YY",
+            "YYYYYYYYYYYYYYYYYY",
+            "YYRYYYYYYYYYYYYRYY",
+            "YYYYYYYYYYYYYYYYYY",
+            "YYYYYYYYYYYYYYYYYY",
+            "........WW........",
+            "........WW........",
+            "........WW........",
+            "........WW........",
+            ".....KKKKKKKK.....",
+            "........NN........",
+            "........NN........",
+            "........NN........"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Hosannas",
+          "jefe": "LA ENVIDIA DE LOS FARISEOS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un fariseo de rostro verdoso que muerde una palma mientras la multitud canta.",
+            "mentira": "«Si el pueblo lo corona, nosotros lo perdemos todo.»",
+            "comoVencerlo": "El pueblo humilde adora con corazones felices lo que los soberbios intentan callar (cap. 63)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué extendía la multitud en el camino?",
+              "respuestaCorrecta": "Mantos, ramas y palmas",
+              "distractores": [
+                "Alfombras persas según los escribas",
+                "Oro y plata",
+                "Sacos de trigo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "No tenían pompa ni dones costosos, pero sí corazones felices.",
+              "pergamino": "Paráfrasis del capítulo 63: No podían exhibir pompa exterior, pero tributaban la adoración de corazones alegres. Esparcían palmas, emblema natural de victoria, y las agitaban en alto con sonoras aclamaciones y hosannas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 21:9):\n«¡Hosanna al Hijo de ____! Bendito el que viene en el nombre del Señor.»",
+              "respuestaCorrecta": "David",
+              "distractores": [
+                "Abraham",
+                "Moisés",
+                "Aarón"
+              ],
+              "referencia": "Mateo 21:9",
+              "explicacion": "Gritaban las multitudes que iban delante y detrás."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién guiaba la bestia que montaba Jesús?",
+              "respuestaCorrecta": "Lázaro, ya resucitado",
+              "distractores": [
+                "Pedro",
+                "Juan",
+                "Simón de Betania allí"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Su cuerpo se había corrompido en el sepulcro; ahora gozaba de gloriosa virilidad.",
+              "pergamino": "Paráfrasis del capítulo 63: Alrededor del Salvador estaban los trofeos de sus obras de amor: ciegos que abrían la marcha, mudos, cojos que saltaban, leprosos limpios, viudas y huérfanos. Lázaro, resucitado, guiaba al animal."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:13, ¿qué tomó la gente para recibirle?",
+              "respuestaCorrecta": "Ramos de palmas",
+              "distractores": [
+                "Antorchas según los escribas",
+                "Espadas",
+                "Panes"
+              ],
+              "referencia": "Juan 12:13",
+              "explicacion": "Y salió a recibirle con gritos de hosanna."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la procesión:",
+              "secuenciaCorrecta": [
+                "Los discípulos extienden sus mantos",
+                "La multitud agita palmas y clama hosannas",
+                "Los fariseos piden reprender a los discípulos",
+                "Jesús responde que las piedras clamarían"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Ni los fariseos pudieron frenar el entusiasmo.",
+              "pergamino": "Paráfrasis del capítulo 63: Con toda su autoridad intentaron imponer silencio al pueblo, pero sus amenazas solo aumentaron el entusiasmo. Temían que la multitud, por la fuerza del número, hiciera rey a Jesús."
+            }
+          ],
+          "dibujo": [
+            "...GGGGGGGGGGGG...",
+            "..GGGGGGGGGGGGGG..",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            "GGWWGGGGGGGGGGWWGG",
+            "GGWKGGGGGGGGGGKWGG",
+            "GGGGGGGGGGGGGGGGGG",
+            "GGGGGGGGGGGGGGGGGG",
+            "GGGKKKKKKKKKKKKGGG",
+            ".GGGGGGGGGGGGGGGG.",
+            "..GGGGGGGGGGGGGG..",
+            "..GGGGGGGGGGGGGG..",
+            ".gggggggggggggggg.",
+            "gggggggggggggggggg"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Las piedras clamarían",
+          "jefe": "EL SILENCIO IMPUESTO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura de humo con la mano sobre una boca que intenta gritar, entre piedras que vibran.",
+            "mentira": "«Cállense: esto no está permitido por las autoridades.»",
+            "comoVencerlo": "Dios mismo dispuso este triunfo; si los hombres callan, las piedras hablan (cap. 63)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se dijeron alarmados los gobernantes?",
+              "respuestaCorrecta": "«El mundo se va tras él»",
+              "distractores": [
+                "«Pronto se irá»",
+                "«Nadie lo sigue»",
+                "«Roma lo detendrá» según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Los sacerdotes tocaron la trompeta del templo, pero pocos respondieron.",
+              "pergamino": "Paráfrasis del capítulo 63: Miles salieron de la ciudad a dar la bienvenida a Jesús, saludándolo con palmas y cantos sagrados. Los gobernantes, alarmados, comprendieron que su influencia sobre el pueblo se desvanecía."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 19:40):\n«Os digo que si éstos callaren, las ____ clamarán.»",
+              "respuestaCorrecta": "piedras",
+              "distractores": [
+                "aguas",
+                "nubes",
+                "montañas"
+              ],
+              "referencia": "Lucas 19:40",
+              "explicacion": "Fue la respuesta de Jesús a los fariseos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué permitió Jesús esta demostración?",
+              "respuestaCorrecta": "Para atraer la atención a su sacrificio",
+              "distractores": [
+                "Para ser coronado",
+                "Para enfrentar a Roma",
+                "Para impresionar al Sanedrín según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Previó claramente que le llevaría a la cruz.",
+              "pergamino": "Paráfrasis del capítulo 63: Él, el verdadero Cordero de Dios, se puso aparte como una oblación mientras el pueblo estaba reunido para la Pascua. Quería que los ojos de todos siguieran su avance hacia la escena final."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 19:39, ¿qué pidieron algunos fariseos a Jesús?",
+              "respuestaCorrecta": "Que reprendiera a sus discípulos",
+              "distractores": [
+                "Que se marchara",
+                "Que se coronara rey",
+                "Que sanara a un ciego según los escribas"
+              ],
+              "referencia": "Lucas 19:39",
+              "explicacion": "Pero él respondió que las piedras clamarían."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el choque:",
+              "secuenciaCorrecta": [
+                "Los fariseos exigen silencio",
+                "Jesús dice que las piedras clamarían",
+                "Los fariseos se apartan callados",
+                "La multitud repite la profecía de Zacarías"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "El triunfo estaba determinado por Dios mismo.",
+              "pergamino": "Paráfrasis del capítulo 63: Había sido predicho por el profeta y el hombre era incapaz de desviar el propósito divino. Si los hombres callaban, Dios habría dado voz a las piedras inanimadas para saludar a su Hijo."
+            }
+          ],
+          "dibujo": [
+            "..LLLLLLLLLLLLLL..",
+            ".LLLLLLLLLLLLLLLL.",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLKKLLLLLLLLLLKKLL",
+            "LLKKLLLLLLLLLLKKLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLSSSSSSSSSSSSSSLL",
+            "LSSSSSSSSSSSSSSSSL",
+            "LSSSSSSSSSSSSSSSSL",
+            "LSSSSSSSSSSSSSSSSL",
+            "LLSSSSSSSSSSSSSSLL",
+            "LLLLLLLLLLLLLLLLLL",
+            ".LLLLLLLLLLLLLLLL.",
+            "..L.L.L.LL.L.L.L.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Jesús llora sobre Jerusalén",
+          "jefe": "LA CIUDAD QUE NO CONOCIÓ SU DÍA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una ciudad blanca y dorada bajo un cielo rojo, con una grieta que corre por sus murallas.",
+            "mentira": "«Aún hay tiempo; mañana también será un día como hoy.»",
+            "comoVencerlo": "Cristo llora ante la ciudad que lo rechaza; su misericordia sigue ofreciendo paz hasta el último rayo (cap. 63)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué lloró Jesús al ver la ciudad?",
+              "respuestaCorrecta": "Por Jerusalén, no por su propia muerte",
+              "distractores": [
+                "Por miedo a la cruz",
+                "Por la burla de Pilato",
+                "Por la traición de Judas según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Su tristeza no era egoísta.",
+              "pergamino": "Paráfrasis del capítulo 63: No era el pensamiento de su agonía lo que traspasaba su corazón, sino la visión de Jerusalén, que había rechazado al Hijo de Dios y estaba por quitarle la vida. Había venido a salvarla, ¿cómo podía abandonarla?"
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 19:42):\n«¡Oh si también tú conocieses, a lo menos en este tu día, lo que toca a tu ____!»",
+              "respuestaCorrecta": "paz",
+              "distractores": [
+                "juicio",
+                "templo",
+                "ruina"
+              ],
+              "referencia": "Lucas 19:42",
+              "explicacion": "Aquí el Salvador se detuvo, con palabras entrecortadas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué vio Jesús que le esperaba a Jerusalén?",
+              "respuestaCorrecta": "Cerco, hambre y ruina total",
+              "distractores": [
+                "Una larga prosperidad",
+                "Un nuevo templo de oro allí",
+                "Una alianza con Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Ni una piedra quedaría sobre otra.",
+              "pergamino": "Paráfrasis del capítulo 63: Vio la ciudad cercada por ejércitos, a sus habitantes sufriendo el hambre y la muerte, el Calvario cuajado de cruces como un bosque, los palacios destruidos y el templo en ruinas, la ciudad arada como un campo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 19:44, ¿por qué sería destruida Jerusalén?",
+              "respuestaCorrecta": "No conoció el tiempo de su visitación",
+              "distractores": [
+                "Se rebeló contra Roma según los escribas",
+                "No guardó el sábado",
+                "No pagó el diezmo"
+              ],
+              "referencia": "Lucas 19:44",
+              "explicacion": "El día de gracia de la ciudad estaba por terminar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena de la cima:",
+              "secuenciaCorrecta": [
+                "La procesión llega a la cresta del monte de los Olivos",
+                "Jesús contempla Jerusalén y su templo",
+                "Llora con palabras entrecortadas",
+                "Anuncia el cerco y la ruina de la ciudad"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 63",
+              "explicacion": "Aún no era demasiado tarde para que la ciudad se arrepintiera.",
+              "pergamino": "Paráfrasis del capítulo 63: Mientras los últimos rayos del sol demoraban sobre el templo, el gran corazón de amor de Cristo seguía intercediendo por Jerusalén. Si quería oír el llamado y recibir al Salvador, todavía podía salvarse."
+            }
+          ],
+          "dibujo": [
+            "........YY........",
+            "........WW........",
+            ".......WWWW.......",
+            "..W...WWWWWW...W..",
+            ".WWW.WWWWWWWW.WWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            "WWWKWWWWWWWWWWKWWW",
+            "WWWKWWWWWWWWWWKWWW",
+            "WWWWKWWWWWWWWKWWWW",
+            "WWWWKWWWWWWWWKWWWW",
+            "WWWKWWWWWWWWWWKWWW",
+            "WWWWWWWWWWWWWWWWWW"
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

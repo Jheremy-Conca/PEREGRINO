@@ -10394,6 +10394,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 28,
+   "nombre": "Leví Mateo",
+   "nombreCorto": "LEVÍ MATEO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Odre Nuevo",
+   "fuente": "Capítulo 28 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "incienso",
+   "piezaTexto": "Jesús no vino a llamar a justos, sino a pecadores a arrepentimiento: el vino nuevo exige odres nuevos.",
+   "piezaReferencia": "Lucas 5:32",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El publicano que lo dejó todo",
+     "jefe": "EL DESPRECIO AL PUBLICANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un cobrador sentado tras un mostrador, rodeado de gente que le da la espalda.",
+      "mentira": "«Un traidor a su pueblo no puede ser llamado por Dios.»",
+      "comoVencerlo": "Jesús vio en el publicano despreciado un corazón dispuesto a recibir la verdad (cap. 28)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los publicanos eran los funcionarios más odiados en Palestina?",
+       "respuestaCorrecta": "Cobraban impuestos para Roma y se enriquecían con extorsiones",
+       "distractores": [
+        "Eran sacerdotes que servían a los romanos como pensaban muchos",
+        "Eran extranjeros enviados por el César según la costumbre",
+        "Se negaban a pagar impuestos al templo como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Un judío que aceptaba ese cargo era tenido por traidor y apóstata.",
+       "pergamino": "Paráfrasis del capítulo 28: Los impuestos impuestos por una potencia extranjera recordaban a los judíos que su independencia había desaparecido. Los cobradores, además, cometían extorsiones por cuenta propia a expensas del pueblo. Un judío que aceptaba ese cargo era considerado traidor a su nación y clasificado con los más viles de la sociedad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 9:9):\n«Y pasando Jesús, vió á un hombre llamado Mateo, y dícele: ____.»",
+       "respuestaCorrecta": "Sígueme",
+       "distractores": [
+        "Ayúdame",
+        "Escúchame",
+        "Ven y cuenta"
+       ],
+       "referencia": "Mateo 9:9",
+       "explicacion": "Mateo se levantó y le siguió sin vacilar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Mateo al oír el llamado «Sígueme»?",
+       "respuestaCorrecta": "Lo dejó todo y le siguió, sin pensar en su negocio",
+       "distractores": [
+        "Pidió tiempo para arreglar sus cuentas pendientes con Roma",
+        "Preguntó cómo se mantendría su familia sin ese sueldo",
+        "Esperó a que los fariseos aprobaran su decisión primero"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "A Mateo en su riqueza y a Pedro en su pobreza llegó la misma prueba.",
+       "pergamino": "Paráfrasis del capítulo 28: No vaciló ni recordó el negocio lucrativo que cambiaba por penurias. Le bastaba estar con Jesús, escuchar sus palabras y unirse a su obra. Así hicieron también Pedro y sus compañeros: cuando Jesús les preguntó si les faltó algo cuando los envió sin bolsa, respondieron «Nada»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 22:35, ¿qué respondieron los discípulos cuando Jesús preguntó si algo les faltó?",
+       "respuestaCorrecta": "«Nada»",
+       "distractores": [
+        "«Casi todo»",
+        "«El pan de cada día»",
+        "«Alguien que cuidara de nosotros»"
+       ],
+       "referencia": "Lucas 22:35",
+       "explicacion": "Dios proveyó a quienes lo dejaron todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conversión de Mateo:",
+       "secuenciaCorrecta": [
+        "Mateo escucha la enseñanza de Jesús y siente su pecado",
+        "Teme que el gran Maestro no se fije en él",
+        "Jesús lo ve en su garita y le dice «Sígueme»",
+        "Mateo deja todo y lo sigue"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Los fariseos lo juzgaron por su empleo, Jesús vio su corazón.",
+       "pergamino": "Paráfrasis del capítulo 28: Mientras el Espíritu le revelaba su pecaminosidad, Mateo anhelaba pedir ayuda a Cristo, pero estaba acostumbrado al carácter exclusivo de los rabinos. Un día, sentado en su garita de peaje, oyó la invitación inesperada del Maestro. Dejadas todas las cosas, se levantó y lo siguió."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "........uu........",
+      "........uu....E...",
+      "........uu...E.E..",
+      ".......u..u...E...",
+      "......u....u......",
+      ".....u......u.....",
+      "....uEEEEEEEEu....",
+      "...uEEREEEEREEu...",
+      "..uEEEEEEEEEEEEu..",
+      "..uEEEEeeeeEEEEu..",
+      "..uEEEEEEEEEEEEu..",
+      "...uuuuuuuuuuuu...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El banquete de los proscritos",
+     "jefe": "LA MESA PROHIBIDA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una larga mesa con rostros de publicanos y proscritos, y un fariseo que mira desde la puerta.",
+      "mentira": "«Un maestro santo no se sienta con pecadores.»",
+      "comoVencerlo": "Jesús aceptó la mesa de los publicanos, pues su corazón era atraído por almas sedientas (cap. 28)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Mateo hizo un banquete para Jesús?",
+       "respuestaCorrecta": "Anhelaba llevar a Jesús a sus antiguos amigos y parientes",
+       "distractores": [
+        "Para celebrar un negocio exitoso en aquellos días en la práctica",
+        "Para ganarse el favor de los fariseos como pensaban muchos",
+        "Para despedirse de su familia como muchos creían en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Fueron incluidos publicanos y personas de reputación dudosa.",
+       "pergamino": "Paráfrasis del capítulo 28: En el gozo de su nuevo discipulado, Mateo quiso que sus antiguos asociados conocieran al Maestro. Convocó a parientes y amigos, publicanos y otros de dudosa reputación, proscritos por los vecinos escrupulosos. Jesús aceptó la cortesía aunque sabía que ofendería a los fariseos y lo comprometería ante el pueblo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 9:13):\n«...Misericordia quiero, y no ____: porque no he venido á llamar justos, sino pecadores á arrepentimiento.»",
+       "respuestaCorrecta": "sacrificio",
+       "distractores": [
+        "ceremonia ya",
+        "ofrenda según la costumbre",
+        "ayuno como muchos creían"
+       ],
+       "referencia": "Mateo 9:13",
+       "explicacion": "Jesús citó a Oseas a los fariseos que lo acusaban."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Jesús a la pregunta «¿Por qué come vuestro Maestro con publicanos?»",
+       "respuestaCorrecta": "Con la imagen del médico: lo necesitan los enfermos",
+       "distractores": [
+        "Con una parábola sobre el hijo pródigo y el hermano mayor",
+        "Callando ante sus acusadores hasta que se fueron todos",
+        "Con una cita de la ley sobre el ayuno de cada semana"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Los fariseos se creían sanos; en realidad estaban en peor condición.",
+       "pergamino": "Paráfrasis del capítulo 28: Jesús no esperó que sus discípulos contestasen: «Los que están sanos no tienen necesidad de médico, sino los enfermos». Los fariseos pretendían estar espiritualmente sanos, aunque estaban peor que los publicanos, quienes tenían menos fanatismo y suficiencia propia y eran más susceptibles a la verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 5:32, ¿a quiénes vino a llamar Jesús?",
+       "respuestaCorrecta": "A los pecadores a arrepentimiento",
+       "distractores": [
+        "A los justos a perseverar según los escribas",
+        "A los sacerdotes a servir según la costumbre",
+        "A los sabios a enseñar como muchos creían"
+       ],
+       "referencia": "Lucas 5:32",
+       "explicacion": "El Médico va donde está la necesidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo ocurrido en el banquete:",
+       "secuenciaCorrecta": [
+        "Mateo ofrece un banquete en su casa en honor de Jesús",
+        "Jesús se sienta como huésped honrado entre publicanos",
+        "Los rabinos acusan al Maestro ante sus discípulos",
+        "Jesús responde: «Misericordia quiero, y no sacrificio»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Entre los oyentes había quienes se convertirían después de Pentecostés.",
+       "pergamino": "Paráfrasis del capítulo 28: Jesús se sentó en la mesa de los proscritos y les mostró simpatía y amabilidad, y sus palabras despertaron nuevos impulsos en estos parias. Los rabinos, incapaces de acusarlo directamente, trataron de enajenar a los discípulos. Jesús respondió él mismo con la figura del médico y la cita de Oseas."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La pregunta del ayuno",
+     "jefe": "EL AYUNO SIN MISERICORDIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mesa vacía donde un hombre de cabeza gacha cuenta los días de ayuno sin mirar a los pobres.",
+      "mentira": "«Ayunar mucho me hace más justo ante Dios.»",
+      "comoVencerlo": "El verdadero ayuno es desatar ligaduras y saciar al hambriento: la devoción es servicio (cap. 28)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los discípulos de Jesús no ayunaban mientras Él estaba con ellos?",
+       "respuestaCorrecta": "Porque el esposo estaba presente: era tiempo de gozo, no de duelo",
+       "distractores": [
+        "Porque Jesús había abolido todo ayuno en aquellos días a la larga",
+        "Porque los discípulos eran demasiado débiles como pensaban muchos",
+        "Porque los fariseos lo prohibían como muchos creían por completo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Después de su partida vendrían días de prueba en los que ayunarían.",
+       "pergamino": "Paráfrasis del capítulo 28: Jesús usó la figura que Juan el Bautista había empleado: el amigo del esposo se goza con su voz. Con el Príncipe del cielo entre su pueblo, había gozo para pobres, ricos, ignorantes y sabios. Pero advirtió que vendrían días en que el esposo les sería quitado, y entonces ayunarían."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 58:6):\n«...deshacer los haces de opresión, y dejar ir libres á los ____...»",
+       "respuestaCorrecta": "quebrantados",
+       "distractores": [
+        "cautivos así",
+        "esclavos según la costumbre",
+        "pobres como muchos creían"
+       ],
+       "referencia": "Isaías 58:6",
+       "explicacion": "El ayuno verdadero libera a otros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué es el verdadero espíritu de devoción?",
+       "respuestaCorrecta": "La entrega del yo a un servicio voluntario a Dios y al hombre",
+       "distractores": [
+        "La humillación corporal y los múltiples sacrificios sin excepción",
+        "Los lamentos prolongados en solitario según la costumbre",
+        "La rigurosa observancia de las formas como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Toda la vida de Cristo fue un sacrificio de sí mismo por la salvación del mundo.",
+       "pergamino": "Paráfrasis del capítulo 28: El verdadero espíritu de devoción no se manifiesta en ociosos lamentos ni en la mera humillación corporal y los múltiples sacrificios, sino en la entrega del yo a un servicio voluntario a Dios y al hombre. Jesús ayunase en el desierto o comiese con publicanos, daba su vida para la redención de los perdidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 51:17, ¿cuáles son los sacrificios de Dios?",
+       "respuestaCorrecta": "El espíritu quebrantado",
+       "distractores": [
+        "Los holocaustos de bueyes",
+        "Los ayunos de cada semana",
+        "Los diezmos de las primicias"
+       ],
+       "referencia": "Salmos 51:17",
+       "explicacion": "Dios no desprecia el corazón contrito y humillado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento de Jesús sobre el ayuno:",
+       "secuenciaCorrecta": [
+        "Los discípulos de Juan preguntan por qué los suyos no ayunan",
+        "Jesús usa la figura del esposo y los invitados de la boda",
+        "Anuncia que el esposo les será quitado y entonces ayunarán",
+        "Muestra que el verdadero ayuno es servir a los necesitados"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "No trató de corregir su concepto erróneo, sino de aclarar su propia misión.",
+       "pergamino": "Paráfrasis del capítulo 28: Los discípulos de Juan, afligidos por la cárcel de su maestro y atrapados en la rutina rabínica, preguntaron por el ayuno. Jesús respondió con afecto con la figura del esposo y de las bodas, anunció los días de ayuno que vendrían por su muerte y, por medio de Isaías, mostró que el ayuno escogido por Dios es el servicio al afligido."
+      }
+     ],
+     "dibujo": [
+      "....pPPPPPPPPp....",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrPrrPPp...",
+      "...pPPPPPPPPPPp...",
+      "...pPRRPPPPRRPp...",
+      "...pPPPPPPPPPPp...",
+      "SSSSSSSSSSSSSSSSSS",
+      "...pPrPrrPrPrrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrrPrPrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrPrPrrPrrPp..",
+      "....pPPPPPPPPp....",
+      ".....pPPPPPPp....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Vino nuevo en odres nuevos",
+     "jefe": "LOS ODRES VIEJOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un odre reseco que revienta al llenarse de vino nuevo burbujeante.",
+      "mentira": "«Para qué cambiar: lo añejo es mejor.»",
+      "comoVencerlo": "La religión legal y la justicia propia no pueden contener la verdad viva; hay que vaciarse del yo (cap. 28)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra la parábola de los odres viejos?",
+       "respuestaCorrecta": "Que los dirigentes no podían contener la verdad viva",
+       "distractores": [
+        "Que el vino nuevo es peligroso en aquellos días en la práctica",
+        "Que lo antiguo siempre es mejor según la costumbre en la práctica",
+        "Que el vino debe guardarse como muchos creían desde el principio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "La enseñanza de Cristo no era doctrina nueva, sino la revelación de lo enseñado desde el principio.",
+       "pergamino": "Paráfrasis del capítulo 28: Los odres secos y quebradizos eran figura de sacerdotes, escribas y gobernantes sumidos en rutina de ceremonias y tradiciones. Mientras permanecían satisfechos con una religión legal, no podían ser depositarios de la verdad viva. La verdad de Dios, como el vino en fermentación, reventaría los viejos odres de la tradición farisaica."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:18):\n«...de mí compres oro afinado en fuego, para que seas hecho ____, y seas vestido de vestiduras blancas...»",
+       "respuestaCorrecta": "rico",
+       "distractores": [
+        "justo",
+        "sabio",
+        "fuerte"
+       ],
+       "referencia": "Apocalipsis 3:18",
+       "explicacion": "La fe y el amor son el oro probado en el fuego."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué una religión legal no puede conducir las almas a Cristo?",
+       "respuestaCorrecta": "Porque busca el mérito propio, sin amor y sin Cristo",
+       "distractores": [
+        "Porque descuida las ceremonias en aquellos días en la práctica",
+        "Porque exige demasiado a los fieles según la costumbre",
+        "Porque enseña verdades nuevas como muchos creían en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Nuestras propias obras no pueden nunca comprar la salvación.",
+       "pergamino": "Paráfrasis del capítulo 28: Muchos rechazan la salvación provista cuando ven que no pueden entretejer el yo en la obra: insisten en ser salvos haciendo alguna obra importante. Una religión legal no conduce a Cristo, pues no tiene amor ni a Cristo. Ayuno u oración con espíritu de justificación propia es abominación a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 2:4, ¿qué tenía el Señor contra Éfeso?",
+       "respuestaCorrecta": "Que había dejado su primer amor",
+       "distractores": [
+        "Que toleraba falsos profetas ya",
+        "Que no guardaba el sábado según la costumbre",
+        "Que no ayunaba suficiente como muchos creían"
+       ],
+       "referencia": "Apocalipsis 2:4",
+       "explicacion": "El amor es lo que Cristo quiere recuperar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de los nuevos odres:",
+       "secuenciaCorrecta": [
+        "El hombre se despoja de sí mismo y reconoce su pobreza",
+        "Mira a Cristo, Autor y Consumador de la fe",
+        "El amor de Cristo anima al creyente con nueva vida",
+        "El carácter de Cristo se manifiesta en él"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 28",
+       "explicacion": "Los nuevos odres pueden contener el nuevo vino.",
+       "pergamino": "Paráfrasis del capítulo 28: Antes de ser creyente en el sentido más pleno, el hombre debe despojarse de sí mismo. Entonces el Señor puede hacer de él una nueva criatura. Los nuevos odres contienen el nuevo vino: el amor de Cristo anima al creyente, y en quien mira al Autor y Consumador de la fe se manifiesta el carácter de Cristo."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G......S",
+      "......GGGGG......S",
+      ".....FFFFFFF.....S",
+      ".....FRFFFRF.....S",
+      ".....FbbbbbF.....S",
+      "......bbbbb......S",
+      "...rrrrrrrrrrr..FS",
+      "..rrrrrGrrrrrrrFFS",
+      ".FrrrrrGrrrrrr...S",
+      "..rrrrrGrrrrr....S",
+      "WWW.rrrrrrrrr....S",
+      "WKW.rrrrrrrrr....S",
+      ".W..bb.....bb....S",
+      "....bb.....bb....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "nombre": "El sábado",
+   "nombreCorto": "EL SÁBADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Monte del Reposo",
+   "fuente": "Capítulo 29 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "El Hijo del hombre es Señor aun del sábado: señal del poder creador y santificador de Cristo.",
+   "piezaReferencia": "Mateo 12:8",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Monumento de la creación",
+     "jefe": "EL DÍA OLVIDADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un calendario sin un día marcado y un árbol del Edén que se marchita al fondo.",
+      "mentira": "«El sábado era solo para los judíos.»",
+      "comoVencerlo": "El sábado nació en la creación y es una señal del poder y del amor de Cristo (cap. 29)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el origen del sábado, según el capítulo?",
+       "respuestaCorrecta": "En la creación, antes del Sinaí, como monumento de Dios",
+       "distractores": [
+        "Fue instituido en el monte Sinaí por Moisés en aquellos días",
+        "Nació con las tradiciones de los rabinos según la costumbre",
+        "Fue una costumbre de la época de David como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Por haber reposado, Dios bendijo y santificó el día séptimo.",
+       "pergamino": "Paráfrasis del capítulo 29: El sábado fue santificado cuando Dios terminó su obra y reposó. Lo puso aparte para uso santo y lo dio a Adán como día de descanso. Es un monumento de la creación y señal del poder y del amor de Dios. El pueblo de Israel ya lo conocía antes de llegar al Sinaí y lo guardó durante la travesía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:3):\n«Y bendijo Dios al día séptimo, y ____...»",
+       "respuestaCorrecta": "santificólo",
+       "distractores": [
+        "bendíjolo ya",
+        "apartólo según la costumbre",
+        "ordenólo como muchos creían"
+       ],
+       "referencia": "Génesis 2:3",
+       "explicacion": "Santificar es poner aparte para un uso santo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el sábado es una señal del poder de Cristo?",
+       "respuestaCorrecta": "Porque Cristo creó todas las cosas y es también el Santificador",
+       "distractores": [
+        "Porque Cristo lo instituyó en el Sinaí en aquellos días",
+        "Porque fue abolido en la cruz según la costumbre en la práctica",
+        "Porque solo pertenece a Israel como muchos creían en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Nos presenta a Cristo como Creador y como Santificador.",
+       "pergamino": "Paráfrasis del capítulo 29: «Todas las cosas por él fueron hechas.» Como Cristo creó todo, creó también el sábado, que nos lo presenta como Creador y como Santificador. Es señal del poder santificador que lo hace santo: «para que supiesen que yo soy Jehová que los santifico». Por eso se da a todos los que forman parte del Israel de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 16:28, ¿qué reprendió Jehová a quienes profanaron el sábado en el desierto?",
+       "respuestaCorrecta": "«¿Hasta cuándo no querréis guardar mis mandamientos?»",
+       "distractores": [
+        "«¿Por qué recogéis el maná en vano?» según los escribas",
+        "«¿Dónde está vuestro descanso?» según la costumbre en la práctica",
+        "«¿Quién os enseñó a trabajar hoy?» como muchos creían"
+       ],
+       "referencia": "Éxodo 16:28",
+       "explicacion": "Antes de llegar al Sinaí ya se guardaba el sábado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia del sábado:",
+       "secuenciaCorrecta": [
+        "Dios reposa y santifica el día séptimo en la creación",
+        "Lo da a Adán como día de descanso y monumento",
+        "Israel lo guarda en el desierto antes del Sinaí",
+        "Se incorpora al Decálogo: «Acordarte has del día del reposo»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Es de obligación imperecedera como los demás preceptos del Decálogo.",
+       "pergamino": "Paráfrasis del capítulo 29: El sábado no empezó en el Sinaí: Dios lo santificó en la creación y se lo dio a Adán. Israel lo conocía y lo guardaba en el desierto. Luego fue incorporado en la ley dada desde el Sinaí. No fue solo para Israel sino para el mundo entero, y se guardará en la tierra renovada."
+      }
+     ],
+     "dibujo": [
+      "...V....VV...V....",
+      "..VVV..VVVV.VVV...",
+      ".VVRVV.VRRV.VRVV..",
+      ".VVVVVVVVVVVVVVV..",
+      "VVRVRVVNNNVVRVRVV.",
+      ".VVVVVNNNNNVVVVV.S",
+      "..VVNNNNNNNNNVV.S.",
+      "S.VNNNNNNNNNNNV.S.",
+      ".S.NNRNNNNNRNN.S..",
+      "..SNNNNNNNNNNNS...",
+      "...NNNNNNNNNNN....",
+      "..AANNNNNNNNNAA...",
+      "..AA.NN.NN.NN.AA..",
+      ".AAAA........AAAA."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las espigas del sábado",
+     "jefe": "LA LEY DE LOS RABINOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rabino con una regla en la mano midiendo cuántas espigas puede arrancar un hambriento.",
+      "mentira": "«Trillar con las manos en sábado es un doble delito.»",
+      "comoVencerlo": "Los rabinos rodearon el sábado de requisitos pesados y presentaron a Dios como un tirano (cap. 29)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué acusación hicieron los espías cuando los discípulos arrancaron espigas?",
+       "respuestaCorrecta": "Que hacían lo que no era lícito en sábado: segar y trillar",
+       "distractores": [
+        "Que robaban el campo ajeno en aquellos días según la costumbre",
+        "Que ayunaban incorrectamente según la costumbre en la práctica",
+        "Que comían sin lavarse las manos como muchos creían por completo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Cualquier otro día no habría provocado comentario.",
+       "pergamino": "Paráfrasis del capítulo 29: Quien pasaba por un sembrado podía recoger lo que quisiera comer. Pero hacerlo en sábado fue tenido por profanación: según los rabinos, al juntar el grano lo segaban y al restregarlo lo trillaban, un doble delito. Los espías se quejaron a Jesús en el acto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 12:8):\n«Porque ____ es del sábado el Hijo del hombre.»",
+       "respuestaCorrecta": "Señor",
+       "distractores": [
+        "Autor",
+        "Dueño",
+        "Padre"
+       ],
+       "referencia": "Mateo 12:8",
+       "explicacion": "Cristo se declaró por encima de toda duda y de toda ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplos usó Jesús para defender a los discípulos?",
+       "respuestaCorrecta": "David y los panes; los sacerdotes que trabajan en sábado",
+       "distractores": [
+        "Elías en el monte Carmelo en aquellos días según la costumbre",
+        "Moisés en el desierto según la costumbre como muchos creían",
+        "Noé en el arca como muchos creían desde el principio por completo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Servir a Dios y salvar al hombre está de acuerdo con la ley del sábado.",
+       "pergamino": "Paráfrasis del capítulo 29: Citó a David, que con sus hombres comió los panes reservados a los sacerdotes cuando tuvo hambre, y a los sacerdotes del templo, que trabajan más intensamente en sábado sin culpa. Los discípulos, haciendo la obra de Cristo, estaban sirviendo a Dios, y lo necesario para su obra en sábado concuerda con la ley."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«El Hijo del hombre es Señor aun del sábado». ¿Quién lo dijo, según el capítulo?",
+       "respuestaCorrecta": "Jesús, al defender a sus discípulos",
+       "distractores": [
+        "Moisés en el Sinaí en aquellos días",
+        "Los fariseos entre ellos según los escribas",
+        "David en el templo como muchos creían"
+       ],
+       "referencia": "Lucas 6:5",
+       "explicacion": "Las instituciones de Dios son para beneficio de la humanidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa de Jesús del sábado:",
+       "secuenciaCorrecta": [
+        "Los espías acusan a los discípulos de segar y trillar en sábado",
+        "Jesús cita el caso de David y los panes de la proposición",
+        "Recuerda que los sacerdotes trabajan en el templo en sábado",
+        "Se declara Señor del sábado y cita «Misericordia quiero»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Si supieseis qué es misericordia, no condenaríais a los inocentes.",
+       "pergamino": "Paráfrasis del capítulo 29: Jesús respondió con ejemplos de la Escritura que mostraban la ignorancia de los rabinos. Si David pudo satisfacer su hambre con pan santo, los discípulos podían hacerlo en sábado. Se declaró Señor del sábado y les recordó que Dios quiere misericordia y no ritos vacíos."
+      }
+     ],
+     "dibujo": [
+      "......GGGGG.......",
+      ".....UGUGUGU......",
+      "....UGUGUGUGU.....",
+      "....UFFFFFFFU.....",
+      "....UFKFFFKFU.....",
+      "....UFFFFFFFU.....",
+      "....UG.FFF.GU.....",
+      "....UG.gGg.GU.....",
+      "...WWGGGGGGGWW....",
+      "..FWWWWWWWWWWWF.B.",
+      ".F.WWWWWWWWWWW..B.",
+      "...WWWWGWWWWWW.BB.",
+      "...WWWWWWWWWWW.B..",
+      "....FF.....FF..B.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La mano seca",
+     "jefe": "LA MISERICORDIA CALLADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con una mano encogida entre fariseos que se miran con sospecha.",
+      "mentira": "«Es más grave sanar en sábado que dejar sufrir a un hombre.»",
+      "comoVencerlo": "Jesús hizo bien en sábado: salvar la vida honra el día; la religión sin misericordia degrada al hombre (cap. 29)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pregunta hizo Jesús a los fariseos antes de sanar al hombre de la mano seca?",
+       "respuestaCorrecta": "¿Es lícito hacer bien en sábado, o hacer mal?",
+       "distractores": [
+        "¿Quién de vosotros ha leído la ley de Moisés?",
+        "¿Por qué no ayunáis los sábados? según la costumbre",
+        "¿Es lícito sanar a quien no tiene fe? como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Era máxima corriente que no hacer el bien, pudiendo, era hacer el mal.",
+       "pergamino": "Paráfrasis del capítulo 29: Jesús los enfrentó en su propio terreno. Era máxima entre los judíos que dejar de hacer el bien cuando había oportunidad era hacer lo malo, y que descuidar salvar una vida era matar. «Mas ellos callaban». Jesús los miró con enojo, condoliéndose de la ceguedad de su corazón, y sanó al hombre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 3:4):\n«¿Es lícito hacer bien en sábado, ó hacer mal? ¿salvar la vida, ó ____?»",
+       "respuestaCorrecta": "quitarla",
+       "distractores": [
+        "perderla",
+        "dejarla según la costumbre",
+        "guardarla"
+       ],
+       "referencia": "Marcos 3:4",
+       "explicacion": "Jesús confrontó a los fariseos con sus propios malos deseos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra el cuidado de los rabinos por un animal más que por una persona?",
+       "respuestaCorrecta": "Que las religiones falsas degradan al hombre bajo los brutos",
+       "distractores": [
+        "La bondad de los sacerdotes en aquellos días según la costumbre",
+        "La sencillez de la ley ritual según la costumbre en la práctica",
+        "La necesidad del trabajo del campo como muchos creían a la larga"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Toda religión falsa enseña a descuidar las necesidades de los hombres.",
+       "pergamino": "Paráfrasis del capítulo 29: Las religiones falsas nacen del deseo del hombre de exaltarse por encima de Dios, pero acaban degradándolo. Los espías cuidaban de un animal por la pérdida del dueño, pero dejaban sufrir a un hombre hecho a la imagen de Dios. El Evangelio, en cambio, valora a la humanidad como adquisición hecha por la sangre de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 3:5, ¿qué mandó Jesús al hombre de la mano seca?",
+       "respuestaCorrecta": "«Extiende tu mano»",
+       "distractores": [
+        "«Toma tu lecho y anda»",
+        "«Ve y muéstrate al sacerdote»",
+        "«Lava tu mano en el estanque»"
+       ],
+       "referencia": "Marcos 3:5",
+       "explicacion": "La mano fue restituida sana."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sanidad en la sinagoga:",
+       "secuenciaCorrecta": [
+        "Jesús ve a un hombre de mano paralizada; los fariseos vigilan",
+        "Lo invita a ponerse de pie",
+        "Pregunta si es lícito hacer bien en sábado",
+        "El hombre extiende la mano y queda sano"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Jesús derribó el muro de las exigencias tradicionales y honró el sábado.",
+       "pergamino": "Paráfrasis del capítulo 29: Sabiendo que sería considerado transgresor, Jesús no vaciló en sanar en sábado. Los fariseos vigilaban, deseosos de ver qué haría. Su pregunta los puso ante sus propios malos deseos: ellos querían matarlo mientras él salvaba vidas. Al sanar al hombre, Jesús honró el sábado y condenó la costumbre judía."
+      }
+     ],
+     "dibujo": [
+      ".....G.G.G........",
+      ".....GYGYG........",
+      ".....GGGGG........",
+      "....NFFFFFN.......",
+      "....NKVFKVN.......",
+      "....NFFFFFN.......",
+      "....NFFrFFN.......",
+      "....NNFFFNN.......",
+      "...rrrVVVrrr......",
+      "..FrrrrGrrrrF.PP..",
+      "...rrrrGrrrr.FPpP.",
+      "...rrrrrrrrr..PP..",
+      "..rrrrrrrrrrr.....",
+      "..rrrrrrrrrrr....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Señal del poder santificador",
+     "jefe": "LA LEY ABOLIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una tabla de piedra con un mandamiento borrado y una mano que lo repasa con luz.",
+      "mentira": "«Cristo violó el sábado y abolió la ley.»",
+      "comoVencerlo": "Cristo guardó los mandamientos del Padre; el sábado es delicia para quien ve a Cristo en él (cap. 29)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice el capítulo sobre quienes enseñan que Cristo violó el sábado?",
+       "respuestaCorrecta": "Repiten la actitud de los cavilosos judíos",
+       "distractores": [
+        "Que tienen razón en lo esencial en aquellos días",
+        "Que interpretan correctamente la ley según la costumbre",
+        "Que repiten lo que enseñaban los profetas como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Cristo dijo que él guardó los mandamientos de su Padre.",
+       "pergamino": "Paráfrasis del capítulo 29: Quienes sostienen que Cristo abolió la ley y que violó el sábado asumen la actitud de los judíos que lo acusaban y contradicen su declaración: «Yo también he guardado los mandamientos de mi Padre». Ni el Salvador ni sus discípulos violaron el sábado: Cristo fue el representante vivo de la ley."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 20:8):\n«Acordarte has del día del ____, para santificarlo.»",
+       "respuestaCorrecta": "reposo",
+       "distractores": [
+        "trabajo",
+        "pacto según la costumbre",
+        "Señor como muchos creían"
+       ],
+       "referencia": "Éxodo 20:8",
+       "explicacion": "El mandamiento comienza con «acordarte»: el sábado ya existía desde la creación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trata el capítulo la permanencia de la ley?",
+       "respuestaCorrecta": "El sábado seguirá siendo señal del Creador",
+       "distractores": [
+        "La ley terminó en la cruz en aquellos días",
+        "Solo permanece el sábado ceremonial según la costumbre",
+        "Cambió de día con el tiempo como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "En la tierra renovada, «de sábado en sábado» vendrán a adorar.",
+       "pergamino": "Paráfrasis del capítulo 29: Cristo declaró que ni una jota ni un tilde perecerá de la ley hasta que perezcan cielo y tierra, así que el sábado continuará como señal del poder del Creador. Cuando el Edén florezca otra vez, los habitantes de la tierra renovada subirán «de sábado en sábado» a adorar delante del Señor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 66:23, ¿qué ocurrirá «de mes en mes, y de sábado en sábado»?",
+       "respuestaCorrecta": "Toda carne vendrá a adorar delante del Señor",
+       "distractores": [
+        "Se cerrarán los templos como pensaban muchos",
+        "Habrá un año de jubileo según la costumbre como muchos creían",
+        "Se celebrará la Pascua como muchos creían desde el principio"
+       ],
+       "referencia": "Isaías 66:23",
+       "explicacion": "El sábado perdura en la nueva creación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se pervirtió el sábado:",
+       "secuenciaCorrecta": [
+        "Dios lo da como señal para quienes se apartan de la idolatría",
+        "Los judíos se apartan de Dios y pierden la justicia de Cristo",
+        "El sábado pierde su significado para ellos",
+        "Los rabinos lo rodean de requisitos pesados"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 29",
+       "explicacion": "Satanás pervierte el sábado porque es la señal del poder de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 29: El sábado debía distinguir a los israelitas como adoradores de Dios, pero para santificarlo los hombres mismos debían ser santos por la fe en la justicia de Cristo. Al apartarse de Dios, el sábado perdió significado. Los dirigentes lo rodearon de requisitos pesados y lo presentaron como carga de un Dios tirano."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....VVVV.OOOO.....",
+      "...VVVVV.OOOOO....",
+      "..VVRRVV.OORROO...",
+      "..VVVVVV.OOOOOO...",
+      "..VVKKVV.OOKKOO...",
+      "...VVVV...OOOO....",
+      "..vvvvvv.rrrrrr...",
+      ".vvvvvvv.rrrrrrr..",
+      "Fvvvvvvv.rrrrrrrF.",
+      "P.vvvvvv.rrrrrr.P.",
+      "P..vvvvv.rrrrr..P.",
+      "P..vv.vv.rr.rr..P.",
+      "P..vv.vv.rr.rr..P."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "nombre": "La ordenación de los doce",
+   "nombreCorto": "LOS DOCE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Columnas de los Doce",
+   "fuente": "Capítulo 30 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre2",
+   "piezaTexto": "«Estableció doce, para que estuviesen con él, y para enviarlos a predicar.»",
+   "piezaReferencia": "Marcos 3:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "En la montaña",
+     "jefe": "LA CIUDAD RUIDOSA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una ciudad bulliciosa con un camino que sube hacia una montaña tranquila.",
+      "mentira": "«Un santuario costoso es lo único digno de Dios.»",
+      "comoVencerlo": "Jesús eligió el campo y los collados como templo; allí ordenó a los doce (cap. 30)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús prefería enseñar a menudo al aire libre?",
+       "respuestaCorrecta": "Amaba la naturaleza, donde se revelaba su reino",
+       "distractores": [
+        "Porque lo habían expulsado de las sinagogas en aquellos días",
+        "Porque temía a los romanos según la costumbre como muchos creían",
+        "Porque no quería enseñar a los ricos como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Cada tranquilo retiro era para él un templo sagrado.",
+       "pergamino": "Paráfrasis del capítulo 30: Ninguna sinagoga podía contener a las muchedumbres, pero no solo por esto. Jesús amaba la naturaleza y la convertía en lección: en el crecimiento y desarrollo de lo creado se revelaban los principios de su reino. Los campos y colinas eran lugares favoritos, y los de abnegación armonizaban con la quietud del campo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 3:13):\n«Y subió al ____, y llamó á sí á los que él quiso; y vinieron á él.»",
+       "respuestaCorrecta": "monte",
+       "distractores": [
+        "templo",
+        "valle",
+        "lago como muchos creían"
+       ],
+       "referencia": "Marcos 3:13",
+       "explicacion": "Jesús llamó a los doce desde la ladera de una montaña cerca del mar de Galilea."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jesús la noche antes de ordenar a los doce?",
+       "respuestaCorrecta": "Pasó toda la noche en oración en la montaña",
+       "distractores": [
+        "Reunió a los escribas de Galilea en aquellos días",
+        "Enseñó a los discípulos hasta el amanecer ya",
+        "Predicó en la sinagoga de Capernaúm como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Los discípulos dormían al pie de la montaña.",
+       "pergamino": "Paráfrasis del capítulo 30: Sabiendo los peligros y la responsabilidad que recaería sobre ellos, y con un corazón que los amaba tiernamente, Jesús pasó toda la noche en oración por sus elegidos mientras dormían al pie del monte. Al amanecer los llamó porque tenía algo importante que comunicarles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 6:12, ¿qué hizo Jesús antes de elegir a los doce?",
+       "respuestaCorrecta": "Pasó la noche orando a Dios",
+       "distractores": [
+        "Ayunó cuarenta días en aquellos días",
+        "Predicó en el templo según los escribas",
+        "Reunió al Sanedrín como muchos creían"
+       ],
+       "referencia": "Lucas 6:12",
+       "explicacion": "La elección de los apóstoles nació de la oración."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ordenación de los doce:",
+       "secuenciaCorrecta": [
+        "Jesús sube a la montaña y ora toda la noche",
+        "Al amanecer llama a los que él quiso",
+        "Les da su instrucción final",
+        "Arrodillado, impone las manos y ora para dedicarlos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Así fueron ordenados al ministerio evangélico los discípulos del Señor.",
+       "pergamino": "Paráfrasis del capítulo 30: Jesús pasó la noche orando por los que iba a elegir. Al amanecer los llamó y les dio instrucción; luego, arrodillado en medio de ellos y con las manos sobre sus cabezas, los dedicó a su obra sagrada. Fue el primer paso en la organización de la iglesia que representaría a Cristo en la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......BBBBBBBBBBB.",
+      "....BBLLLLLLLLLLB.",
+      "...BLLRRLLLLRRLLB.",
+      "....BBLLLKKKLLLLB.",
+      "......BBBBBBBBBBB.",
+      "........bB........",
+      "........bB........",
+      ".PPPPPPPbBPP......",
+      "PLLLLLLLbBLLP.....",
+      ".PPPPPPPbBPP......",
+      "........bB........",
+      "......EEbBEE......",
+      ".....EEEEEEEEE...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Felipe, el tardo de corazón",
+     "jefe": "LA FE A MEDIAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un discípulo que cuenta monedas mientras el Maestro lo mira con paciencia.",
+      "mentira": "«Primero quiero ver, después creeré.»",
+      "comoVencerlo": "Felipe fue paciente y lentamente transformado; el divino Maestro soportó su incredulidad (cap. 30)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reveló la respuesta de Felipe en la multiplicación de los panes?",
+       "respuestaCorrecta": "Su falta de fe: calculó denarios en vez de confiar",
+       "distractores": [
+        "Su gran generosidad con los pobres de aquella multitud",
+        "Su dominio de las cuentas del grupo de los discípulos",
+        "Su temor a los fariseos que lo vigilaban de cerca allí"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Jesús estaba apenado: Felipe había visto sus obras.",
+       "pergamino": "Paráfrasis del capítulo 30: Para probarlo, Jesús le preguntó dónde comprarían pan para la multitud, y Felipe respondió con incredulidad: doscientos denarios no bastarían. Aunque había visto sus obras y sentido su poder, no tenía fe. Aun así, era alumno en la escuela de Cristo, y el divino Maestro soportó pacientemente su incredulidad y torpeza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 14:8):\n«Dícele Felipe: Señor, ____ el Padre, y nos basta.»",
+       "respuestaCorrecta": "muéstranos",
+       "distractores": [
+        "enséñanos ya",
+        "dánoslo según la costumbre",
+        "dinos de como muchos creían"
+       ],
+       "referencia": "Juan 14:8",
+       "explicacion": "Tres años con Jesús, y aún no entendía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con Felipe después del derramamiento del Espíritu Santo?",
+       "respuestaCorrecta": "Llegó a ser un maestro según el orden divino",
+       "distractores": [
+        "Dejó el discipulado en aquellos días según la costumbre",
+        "Pasó a ser un escriba según la costumbre como muchos creían",
+        "Fue el primer mártir como muchos creían desde el principio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Sabía de qué hablaba y enseñaba con seguridad que infundía convicción.",
+       "pergamino": "Paráfrasis del capítulo 30: Cuando el Espíritu Santo fue derramado sobre los discípulos, Felipe dejó de ser tardo de corazón. Se convirtió en un maestro que sabía de qué hablaba y enseñaba con una seguridad que infundía convicción en los oyentes. El mismo Cristo que lo soportó lo transformó."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«Señor, no sabemos a dónde vas: ¿cómo, pues, podemos saber el camino?». ¿Quién lo preguntó, según el capítulo?",
+       "respuestaCorrecta": "Tomás",
+       "distractores": [
+        "Felipe",
+        "Pedro",
+        "Judas Iscariote"
+       ],
+       "referencia": "Juan 14:5",
+       "explicacion": "Jesús respondió: «Yo soy el camino, y la verdad, y la vida»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fe de Felipe:",
+       "secuenciaCorrecta": [
+        "Anuncia a Natanael «Jesús, el hijo de José, de Nazaret»",
+        "Calcula doscientos denarios ante los cinco mil",
+        "Pide «muéstranos al Padre, y nos basta»",
+        "Tras Pentecostés se hace maestro de seguridad convincente"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Cristo lo sostuvo con paciencia hasta transformarlo.",
+       "pergamino": "Paráfrasis del capítulo 30: Felipe buscaba sinceramente la verdad pero era tardo de corazón: para él Jesús era «el hijo de José de Nazaret», dudó ante los cinco mil y pidió ver al Padre. Cristo lo soportó con paciencia, y cuando el Espíritu fue derramado, Felipe enseñó con seguridad que infundía convicción."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "......FFFFF.......",
+      "......FRFRF.......",
+      "......FFFFF.......",
+      ".......FKF........",
+      "....VVVVVVVVV.....",
+      "...FVVVVGVVVVF....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VV.....VV.....",
+      "..GGGGGGGGGGGGG...",
+      "..gGgGgGgGgGgGg...",
+      "..ggggggggggggg..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Judas y Juan",
+     "jefe": "EL CORAZÓN QUE NO SE RINDE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una bolsa de monedas junto a un manto de pescador con la frase «Hijos del trueno».",
+      "mentira": "«Con mis cualidades me bastan; no necesito ser cambiado.»",
+      "comoVencerlo": "Judas rechazó la gracia por sus ambiciones; Juan, con mal genio, se dejó transformar (cap. 30)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús no rechazó a Judas cuando pidió ser discípulo?",
+       "respuestaCorrecta": "Leyó su corazón y quiso mostrarle su amor para cambiarlo",
+       "distractores": [
+        "Porque ignoraba su carácter en aquellos días según la costumbre",
+        "Porque necesitaba un administrador según la costumbre a la larga",
+        "Porque los discípulos se lo exigieron como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Si abría su corazón, la gracia desterraría el egoísmo.",
+       "pergamino": "Paráfrasis del capítulo 30: Jesús no lo rechazó ni lo recibió con efusión, y le habló de su pobreza para desvanecer su esperanza de un alto puesto. Conocía los abismos de iniquidad en los que se hundiría, pero lo puso día tras día en contacto con su amor abnegado. Si quería abrir su corazón, la gracia desterraría el demonio del egoísmo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 8:20):\n«...mas el Hijo del hombre no tiene donde ____ su cabeza.»",
+       "respuestaCorrecta": "recueste",
+       "distractores": [
+        "repose ya",
+        "guarde según la costumbre",
+        "oculte como muchos creían"
+       ],
+       "referencia": "Mateo 8:20",
+       "explicacion": "Con esta respuesta Jesús desvaneció las ambiciones de Judas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Juan, «el discípulo amado», antes de ser transformado?",
+       "respuestaCorrecta": "De mal genio, vengativo, crítico y ambicioso de ser el primero",
+       "distractores": [
+        "Callado y temeroso en aquellos días según la costumbre a la larga",
+        "Indiferente a todo según la costumbre como muchos creían",
+        "Siempre manso y sumiso como muchos creían desde el principio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Contemplando la ternura de Jesús, abrió su corazón y llegó a ser hacedor de sus obras.",
+       "pergamino": "Paráfrasis del capítulo 30: Juan y su hermano eran llamados «hijos del trueno»: cualquier desprecio a Jesús despertaba su indignación. Tenía mal genio, espíritu vengativo y crítico, y ambicionaba el primer lugar. Pero día tras día contempló la ternura y tolerancia de Jesús, oyó sus lecciones de humildad y paciencia, y se dejó transformar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Corintios 4:7, ¿para qué tenemos este tesoro en vasos de barro?",
+       "respuestaCorrecta": "Para que la alteza del poder sea de Dios, y no de nosotros",
+       "distractores": [
+        "Para que no se pierda nunca en aquellos días según la costumbre",
+        "Para que los hombres lo estimen según la costumbre en la práctica",
+        "Para que los ángeles lo admiren como muchos creían en la práctica"
+       ],
+       "referencia": "2 Corintios 4:7",
+       "explicacion": "El poder que obra en la debilidad es el de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ruina de Judas:",
+       "secuenciaCorrecta": [
+        "Judas se une a Cristo con ambiciones de un alto puesto",
+        "Jesús señala su codicia con paciencia divina",
+        "Judas se niega a confesar su pecado y sigue con sus fraudes",
+        "Satanás se posesiona de él y llega a ser su representante"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Prefirió sus defectos a andar en la luz.",
+       "pergamino": "Paráfrasis del capítulo 30: Judas tuvo las mismas oportunidades que los demás, pero la verdad requerida contradecía sus deseos. Jesús pintó su carácter con paciencia, mas él no quiso confesar ni abandonar su iniquidad. Albergó malos deseos y pasiones vengativas hasta que Satanás se posesionó de él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....bbbbb........",
+      "....bbbbbbb.......",
+      "....bFFFFFb.......",
+      "....FRFFRFF.......",
+      "....FFFFFFF....S..",
+      ".....FKKKF.....S..",
+      "...LLLLLLLLL...S..",
+      "..LLLLLLLLLLLF.S..",
+      "..FLLLLLLLLL..SSS.",
+      "....LLLLLLL...SSS.",
+      "....bb...bb.......",
+      "..BBBBBBBBBGBBBB..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Vasos de barro",
+     "jefe": "EL VASO QUE SE CREE VACÍO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un jarro de barro agrietado de donde brota una luz brillante.",
+      "mentira": "«Soy demasiado imperfecto para que Dios me use.»",
+      "comoVencerlo": "Dios elige humanos imperfectos para que el poder sea de Él: la divinidad necesita a la humanidad (cap. 30)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el Evangelio fue confiado a hombres y no a ángeles?",
+       "respuestaCorrecta": "Para que se vea que el poder obrando en debilidad es de Dios",
+       "distractores": [
+        "Porque los ángeles no saben predicar en aquellos días a la larga",
+        "Porque Dios abandonó a los ángeles según la costumbre a la larga",
+        "Porque los hombres son más fuertes como muchos creían a la larga"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Los que fueron débiles saben compadecer a los ignorantes y extraviados.",
+       "pergamino": "Paráfrasis del capítulo 30: Cristo no elige ángeles que nunca cayeron sino seres humanos de pasiones iguales a aquellos que quieren salvar. Cuando el poder obra por la debilidad humana, se ve que es el poder de Dios. Y quien estuvo en peligro conoce los riesgos del camino y es llamado a buscar a otros en igual peligro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 5:2):\n«Que se pueda compadecer de los ____ y extraviados...»",
+       "respuestaCorrecta": "ignorantes",
+       "distractores": [
+        "débiles en aquellos días",
+        "pecadores ya",
+        "cansados como muchos creían"
+       ],
+       "referencia": "Hebreos 5:2",
+       "explicacion": "Quien conoció la flaqueza puede compadecer a otros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué relación hay entre lo divino y lo humano en la obra de salvación?",
+       "respuestaCorrecta": "Lo divino y lo humano son necesarios para salvar",
+       "distractores": [
+        "Lo humano es innecesario en aquellos días según la costumbre",
+        "Solo lo divino actúa en el mundo según la costumbre",
+        "Lo humano reemplaza a lo divino como muchos creían"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Cristo mora en el corazón por la fe y el poder del hombre se vuelve eficiente para el bien.",
+       "pergamino": "Paráfrasis del capítulo 30: Cristo se revistió de la humanidad para alcanzar a la humanidad. La divinidad necesitaba de la humanidad para ofrecer un medio de comunicación entre Dios y el hombre. El hombre necesita un poder exterior para ser restaurado, pero el agente humano sigue siendo esencial: mediante la cooperación con lo divino, su poder se hace eficiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 3:14, ¿para qué estableció Jesús a los doce?",
+       "respuestaCorrecta": "Para que estuviesen con él y para enviarlos a predicar",
+       "distractores": [
+        "Para gobernar Jerusalén en aquellos días según la costumbre",
+        "Para escribir los evangelios según la costumbre en la práctica",
+        "Para guardar el templo como muchos creían desde el principio"
+       ],
+       "referencia": "Marcos 3:14",
+       "explicacion": "Primero estar con él, luego ser enviados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Dios usa a los imperfectos:",
+       "secuenciaCorrecta": [
+        "Cristo llama a hombres con tendencias al mal, como los doce",
+        "Les enseña día tras día y los reprende con ternura",
+        "Su carácter se transforma al contemplarlo",
+        "Unidos, colaboran con los ángeles para presentar a Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 30",
+       "explicacion": "Cristo es el gran centro: se acercan unos a otros en la medida en que se acercan a él.",
+       "pergamino": "Paráfrasis del capítulo 30: Entre los apóstoles había un publicano, un celote, impulsivos, tímidos y ambiciosos. Cristo los llamó con sus defectos y, contemplándolo, sus caracteres se transformaron. Cuanto más se acercaban a él, más cerca estaban unos de otros. Hoy llama del mismo modo a todo aquel que se ofrece como aprendiz."
+      }
+     ],
+     "dibujo": [
+      "....aaaaaaaaaa....",
+      "...aAAAAAAAAAAa...",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKKAAAAKKAAa..",
+      "..aAAKRAAAAKRAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAAAAaaAAAAAa..",
+      "..aAAAAAAAAAAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "..aAAAKKKKKKAAAa..",
+      "..aAAKAKAKAKAAAa..",
+      "...aAAAAAAAAAAa...",
+      "....aaaaaaaaaa....",
+      ".......aaaa......."
+     ]
+    }
+   ]
   }
  ]
 }

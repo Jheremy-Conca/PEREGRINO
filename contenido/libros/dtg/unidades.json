@@ -11549,6 +11549,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 31,
+   "nombre": "El sermón del monte",
+   "nombreCorto": "SERMÓN DEL MONTE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Monte de las Bienaventuranzas",
+   "fuente": "Capítulo 31 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Cualquiera que oye estas palabras y las hace es como un hombre prudente que edificó su casa sobre la peña.",
+   "piezaReferencia": "Mateo 7:24",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Bienaventurados",
+     "jefe": "LA GRANDEZA MUNDANAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una multitud que mira hacia arriba con coronas de oro y mantos costosos soñados en los ojos.",
+      "mentira": "«El reino traerá riquezas, honores y esplendor a los elegidos.»",
+      "comoVencerlo": "Cristo frustró las esperanzas de grandeza terrenal y declaró quiénes entran en su reino (cap. 31)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba la multitud antes del sermón del monte?",
+       "respuestaCorrecta": "Que Jesús anunciara un reino terrenal de gloria para Israel",
+       "distractores": [
+        "Una condena severa contra los fariseos de Jerusalén y Judea",
+        "Una orden de huir de los romanos hacia las montañas de Galilea",
+        "Instrucciones detalladas para guardar el sábado según la ley"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Cristo frustró esas esperanzas de grandeza mundanal.",
+       "pergamino": "Paráfrasis del capítulo 31: Escribas y fariseos esperaban dominar a los romanos; los campesinos y pescadores soñaban con mansiones y costosos mantos. Todos creían que Israel sería honrado entre las naciones. Jesús no atacó directamente esos errores, sino que les habló de las condiciones para entrar en el reino y los dejó sacar sus conclusiones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:3):\n«Bienaventurados los ____ en espíritu: porque de ellos es el reino de los cielos.»",
+       "respuestaCorrecta": "pobres",
+       "distractores": [
+        "humildes",
+        "pequeños",
+        "sabios"
+       ],
+       "referencia": "Mateo 5:3",
+       "explicacion": "El Evangelio es para quienes reconocen su necesidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el Evangelio no se revela a los orgullosos espirituales?",
+       "respuestaCorrecta": "Porque quien se cree rico no siente necesidad de redención",
+       "distractores": [
+        "Porque Dios los ha rechazado desde el principio",
+        "Porque el Evangelio es solo para los pobres de dinero allí",
+        "Porque ellos no pueden entenderlo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Solo el que se vacía de suficiencia propia recibe el don de Dios.",
+       "pergamino": "Paráfrasis del capítulo 31: Los bienaventurados son los que reconocen su pobreza espiritual y sienten su necesidad de redención. El Evangelio no es revelado a los orgullosos que pretenden ser ricos y no necesitar nada, sino a los humildes y contritos. Una sola fuente fue abierta para el pecado: la de los pobres de espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:4, ¿qué recibirán los que lloran?",
+       "respuestaCorrecta": "Consolación",
+       "distractores": [
+        "Riquezas",
+        "Reconocimiento",
+        "Descanso eterno"
+       ],
+       "referencia": "Mateo 5:4",
+       "explicacion": "El verdadero pesar por el pecado viene del Espíritu Santo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el verdadero arrepentimiento:",
+       "secuenciaCorrecta": [
+        "El Espíritu revela la ingratitud del corazón",
+        "Contempla a Aquel a quien traspasó",
+        "Llora por los pecados que le causaron angustia",
+        "Renuncia al pecado y recibe gozo y consolación"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Las lágrimas del penitente son las gotas de lluvia que preceden al sol de la santidad.",
+       "pergamino": "Paráfrasis del capítulo 31: El verdadero pesar por el pecado es obra del Espíritu Santo: revela la ingratitud del corazón y nos lleva contritos al pie de la cruz. Allí lloramos por los pecados que causaron angustia a Cristo y renunciamos a ellos. Es tristeza que precede a un gozo que será fuente viva en el alma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..G...............",
+      "..GG..GGGGGGGGG...",
+      ".GGGGGGGGGGGGGGG..",
+      ".GRGGGGGGGGGGGGGG.",
+      ".GGGGGgGGGGGGGGgG.",
+      "..GKGGGGGGGGGGGG..",
+      "....GG.GG..GG.GG..",
+      "....GG.GG..GG.GG..",
+      "....gg.gg..gg.gg..",
+      "..SSSSSSSSSSSSSS..",
+      "..SsSsSsSsSsSsSS..",
+      "..SSSSSSSSSSSSSS..",
+      "..ssssssssssssss.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las bienaventuranzas",
+     "jefe": "LA FUERZA DEL ORGULLO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un puño cerrado sobre una espada de madera y un manso con las manos abiertas.",
+      "mentira": "«Responde a la ofensa con dureza: el que se humilla pierde.»",
+      "comoVencerlo": "La mansedumbre unida a Cristo es fuerza; el dominio propio es la mayor evidencia de nobleza (cap. 31)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿cuál es la mayor evidencia de nobleza en el cristiano?",
+       "respuestaCorrecta": "El dominio propio ante el ultraje y la crueldad",
+       "distractores": [
+        "Su elocuencia en las discusiones según los escribas",
+        "Sus muchas obras de caridad",
+        "Su riqueza y su posición"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "La humildad de corazón es la fuerza que da la victoria a los discípulos.",
+       "pergamino": "Paráfrasis del capítulo 31: El que bajo un ultraje o la crueldad no conserva un espíritu confiado y sereno despoja a Dios de su derecho a revelar en él su perfección de carácter. La humildad de corazón es la fuerza que da la victoria a los discípulos de Cristo y la prenda de su relación con los atrios celestiales."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:6):\n«Bienaventurados los que tienen hambre y sed de ____: porque ellos serán hartos.»",
+       "respuestaCorrecta": "justicia",
+       "distractores": [
+        "verdad",
+        "sabiduría",
+        "paz"
+       ],
+       "referencia": "Mateo 5:6",
+       "explicacion": "El deseo de semejanza con Dios nunca queda frustrado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué impide a los hombres ver a Dios, según «los de limpio corazón»?",
+       "respuestaCorrecta": "El egoísmo y todo pensamiento que empaña la visión",
+       "distractores": [
+        "La falta de estudio teológico y de conocimiento bíblico",
+        "La ausencia de ceremonias externas y de ritos sagrados",
+        "Su origen gentil y su falta de linaje entre el pueblo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "El corazón abnegado y confiado verá a Dios como misericordioso y piadoso.",
+       "pergamino": "Paráfrasis del capítulo 31: Todo pensamiento impuro contamina el alma y empaña la visión espiritual. Pero Cristo abarcó más que la impureza sensual y la contaminación ceremonial: el egoísmo nos impide contemplar a Dios, porque el que se complace a sí mismo juzga a Dios igual a sí. Solo el corazón abnegado lo verá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:9, ¿cómo serán llamados los pacificadores?",
+       "respuestaCorrecta": "Hijos de Dios",
+       "distractores": [
+        "Siervos fieles",
+        "Herederos de la tierra",
+        "Amigos del esposo"
+       ],
+       "referencia": "Mateo 5:9",
+       "explicacion": "Solo la gracia de Cristo crea paz verdadera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se alcanza la paz verdadera:",
+       "secuenciaCorrecta": [
+        "El mundo está en enemistad con la ley de Dios",
+        "Los planes humanos no alcanzan al corazón",
+        "Solo la gracia de Cristo crea paz verdadera",
+        "Esa gracia desaloja las malas pasiones que causan luchas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Los hombres no pueden fabricar la paz.",
+       "pergamino": "Paráfrasis del capítulo 31: El mundo en enemistad con la ley de Dios está también en enemistad consigo mismo. Los planes humanos para reformar a la sociedad no alcanzan al corazón. Solo la gracia de Cristo, implantada en el corazón, desaloja las malas pasiones: en lugar de la zarza crecerá haya, y en lugar de la ortiga crecerá arrayán."
+      }
+     ],
+     "dibujo": [
+      "..........EEEE....",
+      ".........EEEEEE...",
+      ".........EKEEKE...",
+      ".........EEEEEE...",
+      "..........ErrE....",
+      "...EEEE...EEEE....",
+      "..EeEEeE..EeEE....",
+      "..EEeeEEEEEEeE....",
+      "...EEEEeEEEEE.....",
+      "..AWWAWWAWWAWWA...",
+      "..LLLLLLLLLLLLLL..",
+      "..LlLlLlLlLlLlLL..",
+      "...LLLLLLLLLLLL...",
+      "....llllllllll...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sal, luz y ley",
+     "jefe": "LA RELIGIÓN DE LA TEORÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un libro de teología cerrado y un hombre de brazos cruzados que aprueba sin obrar.",
+      "mentira": "«Basta aceptar los dogmas correctos para ser cristiano.»",
+      "comoVencerlo": "La justicia de Cristo es conformidad del corazón y de la vida con la voluntad revelada de Dios (cap. 31)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa que los discípulos sean «la sal de la tierra»?",
+       "respuestaCorrecta": "Viven entre los hombres para preservarlos con el amor",
+       "distractores": [
+        "Deben apartarse del mundo para escapar a la persecución",
+        "Están hechos de un material especial y distinto a otros",
+        "Deben salar los alimentos de todo el pueblo de Israel"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Los cristianos de nombre solamente son sal que ha perdido su sabor.",
+       "pergamino": "Paráfrasis del capítulo 31: No debían apartarse del mundo para escapar a la persecución, sino morar entre los hombres para que el sabor del amor divino preservara al mundo de la corrupción. Quienes responden al Espíritu son los conductos de la bendición de Dios. Si fueran quitados, el mundo quedaría en desolación bajo el dominio de Satanás."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:17):\n«No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á ____.»",
+       "respuestaCorrecta": "cumplir",
+       "distractores": [
+        "cambiar",
+        "completar",
+        "mejorar"
+       ],
+       "referencia": "Mateo 5:17",
+       "explicacion": "Cristo vino a vindicar los derechos de la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los fariseos pensaban que Jesús despreciaba la ley?",
+       "respuestaCorrecta": "Conocían poco la ley por la práctica diaria",
+       "distractores": [
+        "Porque había quebrantado el sábado ante la multitud",
+        "Porque no citaba a Moisés cuando enseñaba al pueblo",
+        "Porque no visitaba el templo de Jerusalén en las fiestas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Jesús barría las inmundicias bajo las cuales la verdad estaba enterrada.",
+       "pergamino": "Paráfrasis del capítulo 31: Los fariseos se jactaban de obedecer, pero conocían tan poco sus principios por la práctica diaria que las palabras de Cristo les sonaban como herejía. Mientras él barría la inmundicia de las tradiciones bajo la cual la verdad había estado enterrada, ellos pensaban que barría la verdad misma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:14, ¿qué comparación hace Jesús con la ciudad?",
+       "respuestaCorrecta": "Una ciudad asentada sobre un monte no se puede esconder",
+       "distractores": [
+        "Una ciudad fortificada es segura",
+        "Una ciudad sin muros es débil",
+        "Una ciudad llena de luz atrae a todos según los escribas"
+       ],
+       "referencia": "Mateo 5:14",
+       "explicacion": "Los discípulos son luz del mundo, no una luz oculta."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento de Jesús sobre la ley:",
+       "secuenciaCorrecta": [
+        "Jesús declara que no vino a abrogar la ley sino a cumplirla",
+        "Si la ley fuera cambiable, Cristo no habría sufrido por ella",
+        "Su vida de obediencia ilustra los preceptos de la ley",
+        "Ni una jota ni un tilde perecerá hasta que todo sea hecho"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "Dios dio sus preceptos porque ama a la humanidad.",
+       "pergamino": "Paráfrasis del capítulo 31: Jesús refutó el cargo de los fariseos: su misión era vindicar los derechos de la ley. Si la ley pudiera cambiarse, Cristo no habría necesitado sufrir las consecuencias de nuestra transgresión. Con su propia obediencia mostró la ley en acción. Mientras duren cielo y tierra, ni una jota ni un tilde perecerá."
+      }
+     ],
+     "dibujo": [
+      "....GGGGGG........",
+      "...GVVVVVVG.......",
+      "...VVVVVVVV.......",
+      "...FFFFFFFF.......",
+      "...FKFFFFKF.......",
+      "...FFFrrFFF.......",
+      "....FFFFFF..LLL...",
+      "..VVVGGGGVVV.LgL..",
+      ".VVVVVGGVVVVLLLLL.",
+      ".VVVVVVVVVVVLgLgL.",
+      "FFVVVVVVVVVFLLLLL.",
+      ".VVVVVVVVVVLLLLLLL",
+      "..VVVVVVVV.LlLlLlL",
+      "..bb....bb.lllllll"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los frutos y la roca",
+     "jefe": "EL CIMIENTO DE ARENA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una casa que se hunde en arena movediza mientras otra permanece firme sobre la peña.",
+      "mentira": "«Oír el sermón basta: no hace falta practicarlo.»",
+      "comoVencerlo": "El yo es arena movediza; quien oye y obedece edifica sobre la peña (cap. 31)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué clase de justicia no entrará al reino de los cielos?",
+       "respuestaCorrecta": "La de los fariseos: ritos externos y teoría sin obediencia",
+       "distractores": [
+        "La de los publicanos que se arrepienten y cambian de vida",
+        "La de los gentiles que temen a Dios aunque no conocen la ley",
+        "La de los discípulos humildes que siguen a Cristo cada día"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "El mayor engaño era creer que un mero asentimiento constituía la justicia.",
+       "pergamino": "Paráfrasis del capítulo 31: Los rabinos consideraban su justicia como pasaporte al cielo: ceremonias externas y un conocimiento teórico de la verdad. Pero eso no produce frutos de justicia. Los fariseos se jactaban de ser hijos de Abrahán y de poseer los oráculos de Dios, pero su ortodoxia los llevó a crucificar al Señor de la gloria."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:48):\n«Sed, pues, vosotros perfectos, como vuestro ____ que está en los cielos es perfecto.»",
+       "respuestaCorrecta": "Padre",
+       "distractores": [
+        "Señor",
+        "Dios",
+        "Maestro"
+       ],
+       "referencia": "Mateo 5:48",
+       "explicacion": "Esta orden es una promesa de rescate del poder de Satanás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Jesús sobre dar limosna, orar y ayunar?",
+       "respuestaCorrecta": "Que no se haga para atraer atención, sino con sinceridad",
+       "distractores": [
+        "Que deben hacerse en público para dar ejemplo a los demás",
+        "Que son prácticas reservadas solo a los sacerdotes del templo",
+        "Que ya no son necesarias para quien posee una fe viva y sincera"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "El corazón del fariseo es un suelo árido donde no crece ninguna simiente de vida.",
+       "pergamino": "Paráfrasis del capítulo 31: Al dar limosna, orar o ayunar no se debe hacer nada para atraer la atención. Dad con sinceridad para beneficiar a los pobres, orad en comunión con Dios, ayunad sin pensamientos del yo. El que se entrega a Dios sin reservas es quien le rinde el servicio más aceptable, y el Padre que ve en secreto lo recompensará."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 7:24, ¿a quién compara Jesús al que oye sus palabras y las hace?",
+       "respuestaCorrecta": "A un hombre prudente que edificó su casa sobre la peña",
+       "distractores": [
+        "A un sembrador de buena semilla",
+        "A un siervo fiel en su mayordomía como pensaban muchos",
+        "A un pastor que cuida su rebaño"
+       ],
+       "referencia": "Mateo 7:24",
+       "explicacion": "La obediencia es el fundamento del carácter."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ilustración final del sermón:",
+       "secuenciaCorrecta": [
+        "Jesús dice que no basta oír sus palabras",
+        "Hay que hacer de ellas el fundamento del carácter",
+        "Edificar sobre teorías humanas es edificar sobre arena movediza",
+        "Quien edifica sobre su palabra resiste lluvias, ríos y vientos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 31",
+       "explicacion": "El yo no es sino una arena movediza.",
+       "pergamino": "Paráfrasis del capítulo 31: No basta oír: por la obediencia hay que hacer de las palabras de Cristo el fundamento del carácter. Edificar sobre teorías e inventos humanos es construir sobre arena movediza, y caerá ante los vientos de la tentación. Los principios que Cristo dio permanecerán como una casa fundada en la peña."
+      }
+     ],
+     "dibujo": [
+      "...........KKK....",
+      "............K.....",
+      "...........KKK.KK.",
+      "................K.",
+      "...............KK.",
+      "..bbb.............",
+      ".bFFFb............",
+      ".FKFKF.UUUUUUUUUU.",
+      ".FFrFFUUUUUUUUUUUU",
+      ".WWWWWUUUUUUUUUUUU",
+      "LLLLLLLLLLLLLLLLLL",
+      "LlllllllllllllllLL",
+      "L................L",
+      "l................l"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "nombre": "El centurión",
+   "nombreCorto": "EL CENTURIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Féretro Vacío",
+   "fuente": "Capítulo 32 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "«Mancebo, a ti digo, levántate»: su palabra da vida al muerto y al que está muerto en el pecado.",
+   "piezaReferencia": "Lucas 7:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Solamente di la palabra",
+     "jefe": "LA DISTANCIA DEL PREJUICIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un oficial romano que mira desde lejos a un maestro judío entre dos muros altos.",
+      "mentira": "«Un soldado romano no tiene derecho a pedir ayuda a un maestro judío.»",
+      "comoVencerlo": "El centurión derribó las vallas de odio nacional: su fe superó a la de Israel (cap. 32)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el centurión pidió a los ancianos judíos que intercedieran por él?",
+       "respuestaCorrecta": "Se sentía indigno de presentarse ante Jesús",
+       "distractores": [
+        "Porque temía a los romanos",
+        "Porque no sabía dónde vivía Jesús según los escribas",
+        "Porque estaba enfermo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Pensaba que ellos sabrían acercarse al gran Maestro.",
+       "pergamino": "Paráfrasis del capítulo 32: Aunque había derribado las vallas de prejuicio nacional y respetado el servicio de Dios, el centurión se sentía indigno de presentarse ante Jesús. Rogó a los ancianos judíos que le pidieran sanar a su siervo, creyendo que ellos conocían al Maestro y sabrían obtener su favor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 8:8):\n«...mas solamente ____ la palabra, y mi mozo sanará.»",
+       "respuestaCorrecta": "di",
+       "distractores": [
+        "escribe",
+        "da",
+        "pronuncia"
+       ],
+       "referencia": "Mateo 8:8",
+       "explicacion": "Su fe no exigió ni siquiera la presencia del Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trataba este oficial romano a su siervo enfermo?",
+       "respuestaCorrecta": "Lo amaba tiernamente, algo raro entre romanos",
+       "distractores": [
+        "Con indiferencia, como se trataba a todo esclavo del imperio",
+        "Con dureza, esperando que se recuperara pronto para trabajar",
+        "Lo había dejado abandonado en la casa cuando enfermó"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Su amor por el siervo reveló un corazón abierto a la gracia.",
+       "pergamino": "Paráfrasis del capítulo 32: Entre los romanos los siervos eran esclavos que se compraban y vendían y eran tratados con ultrajes y crueldad. Pero el centurión amaba tiernamente a su siervo, paralítico y a punto de morir, y deseaba su restablecimiento. Creía que Jesús podría sanarlo, aunque nunca lo había visto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 8:10, ¿qué dijo Jesús de la fe del centurión?",
+       "respuestaCorrecta": "Que ni aun en Israel había hallado fe tanta",
+       "distractores": [
+        "Que era la fe de los profetas según los escribas",
+        "Que tenía poca fe aún",
+        "Que debía crecer más"
+       ],
+       "referencia": "Mateo 8:10",
+       "explicacion": "Un extranjero sobrepasó la fe de los hijos del reino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro con el centurión:",
+       "secuenciaCorrecta": [
+        "El centurión se siente indigno y pide ayuda a los ancianos",
+        "Los ancianos presentan su deseo a Jesús",
+        "Jesús se encamina a su casa y el centurión envía otro mensaje",
+        "Jesús se maravilla y dice: «Como creíste te sea hecho»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "El siervo fue sano en el mismo momento.",
+       "pergamino": "Paráfrasis del capítulo 32: Una delegación de ancianos presentó el pedido a Jesús, que de inmediato se puso en camino. Pero el centurión, desconfiando de sí mismo, envió un mensaje: no era digno de que entrara en su casa. Jesús se maravilló de su fe, dijo que ni en Israel la había hallado y su siervo sanó al instante."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".gGGGGGGg.gGGGGGg.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWWA.AKKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWA.AWKKKWA.",
+      ".AWWWWWWA..AWWWWA.",
+      ".AWKKKKWA..AWKKWA.",
+      ".AWWWWWA..AWWWWWA.",
+      ".AWKKKWWWA.AWrrWA.",
+      ".AWWWWWWA..ArrrrA.",
+      ".AWWWWWA..AWWrrWA.",
+      ".gGGGGGg..gGGGGGg.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La fe del extranjero",
+     "jefe": "LA JUSTICIA PROPIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un anciano que enumera los méritos de un soldado romano con un rollo largo.",
+      "mentira": "«Merece ayuda porque ama a nuestra nación y edificó una sinagoga.»",
+      "comoVencerlo": "Los ancianos alegaron méritos; el centurión alegó su necesidad: así viene cada pecador (cap. 32)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia había entre los ancianos y el centurión en su manera de pedir?",
+       "respuestaCorrecta": "Ellos alababan sus méritos; él apeló a su necesidad",
+       "distractores": [
+        "Ellos pidieron con humildad y él lo hizo con orgullo",
+        "Ambos presentaron sus méritos ante el Salvador de todos",
+        "Ninguno confió realmente en el poder de Jesús para sanar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Su argumento era su gran necesidad, no su bondad.",
+       "pergamino": "Paráfrasis del capítulo 32: Los ancianos, en su propia justicia, dijeron que era digno porque amaba a su nación y había edificado una sinagoga. El centurión dijo de sí mismo: «No soy digno». No confiaba en su propia bondad; su argumento era su gran necesidad. Su fe echó mano de Cristo como Amigo y Salvador de la humanidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Tito 3:5):\n«No por obras de justicia que nosotros habíamos hecho, mas por su ____ nos salvó...»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "bondad",
+        "gracia",
+        "palabra allí"
+       ],
+       "referencia": "Tito 3:5",
+       "explicacion": "Nuestra necesidad, no nuestros méritos, es el único argumento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comparación usó el centurión para expresar su fe?",
+       "respuestaCorrecta": "Su autoridad sobre los soldados, que le obedecían",
+       "distractores": [
+        "La sabiduría de los grandes profetas de Israel de antaño",
+        "La autoridad de los escribas sobre el pueblo común",
+        "La fuerza de las legiones romanas en tiempo de guerra"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Jesús podía ordenar a la enfermedad que se alejara y le obedecería.",
+       "pergamino": "Paráfrasis del capítulo 32: «También yo soy hombre puesto en potestad, que tengo debajo de mí soldados.» Como él representaba el poder de Roma y sus soldados reconocían su autoridad, así Jesús representaba al Dios infinito y toda cosa creada obedecía su palabra. Podía ordenar a la enfermedad que se fuera, o llamar a mensajeros celestiales."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "«Os digo que ni aun en Israel he hallado tanta fe». ¿Quién lo dijo, según el capítulo?",
+       "respuestaCorrecta": "Jesús, maravillado, al oír al centurión",
+       "distractores": [
+        "Los ancianos de Capernaúm según los escribas",
+        "Pedro, ante la multitud",
+        "El mismo centurión"
+       ],
+       "referencia": "Lucas 7:9",
+       "explicacion": "El Salvador se maravilló, aunque había tenido tantos testigos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección de la fe del centurión:",
+       "secuenciaCorrecta": [
+        "Veía su indignidad y no confiaba en su bondad",
+        "Su argumento era su gran necesidad",
+        "Su fe echó mano de Cristo como Amigo y Salvador",
+        "Cada pecador puede venir así a Cristo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Cuando Satanás nos dice que somos pecadores, digámosle que Cristo vino a salvarlos.",
+       "pergamino": "Paráfrasis del capítulo 32: El centurión no se apoyó en su mérito sino en su necesidad. Su fe vio a Jesús como Amigo y Salvador de la humanidad y no solo como hacedor de milagros. Así viene cada pecador: sin nada que lo recomiende, pero con una súplica basada en su falta de fuerza, que hace necesario el poder redentor."
+      }
+     ],
+     "dibujo": [
+      "......vv..vv......",
+      ".....v..vv..v.....",
+      "......vv..vv......",
+      ".......v..v.......",
+      "..V..V......V..V..",
+      "..VVVVVVVVVVVVVV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvRRvvvvvvRRvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VvvvKKKKKKvvvV..",
+      "..VvvvvvvvvvvvvV..",
+      "..VVVVVVVVVVVVVV..",
+      ".vvvvvvvvvvvvvvvv.",
+      "vvvvvvvvvvvvvvvvvv"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los hijos del reino",
+     "jefe": "LA LUZ RECHAZADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una luz que entra por una ventana donde hay una cortina cerrada.",
+      "mentira": "«Somos hijos de Abrahán: la salvación es nuestra por herencia.»",
+      "comoVencerlo": "El centurión, nacido en el paganismo, vio la verdad que los hijos de Abrahán no veían (cap. 32)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste destacó Jesús entre los judíos y el centurión?",
+       "respuestaCorrecta": "Los judíos despreciaron la luz; el gentil la vio de lejos",
+       "distractores": [
+        "Los judíos eran mucho más pobres que los romanos de la ciudad",
+        "El centurión conocía mejor la ley y los profetas de Israel",
+        "Los judíos ignoraban por completo que vendría un Mesías al fin"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Fue una prenda de la obra del Evangelio entre los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 32: Los judíos habían recibido instrucción desde la niñez, las declaraciones de patriarcas y profetas y los sacrificios simbólicos, pero despreciaron la luz. El centurión, nacido en el paganismo y educado en la idolatría romana, vio la verdad a la cual los hijos de Abrahán eran ciegos y discernió a lo lejos la gloria del Hijo de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 8:11):\n«Y os digo que vendrán muchos del oriente y del ____, y se sentarán con Abraham, é Isaac, y Jacob...»",
+       "respuestaCorrecta": "occidente",
+       "distractores": [
+        "norte así",
+        "sur",
+        "mar"
+       ],
+       "referencia": "Mateo 8:11",
+       "explicacion": "Jesús vio a las naciones congregarse en su reino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advertencia dio Jesús a los hijos del reino?",
+       "respuestaCorrecta": "Serían echados a las tinieblas si rechazaban la gracia",
+       "distractores": [
+        "Serían perdonados por herencia de Abrahán y de sus padres",
+        "Serían los primeros en entrar al reino de los cielos, sin duda",
+        "No tendrían nada que temer por ser hijos del reino de Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Con profunda tristeza describió lo que acarreaba rechazar la gracia.",
+       "pergamino": "Paráfrasis del capítulo 32: Jesús anticipó con gozo a las almas de todas las naciones en su reino, pero con tristeza dijo a los judíos que muchos del oriente y occidente se sentarían con Abraham, Isaac y Jacob mientras los hijos del reino serían echados a las tinieblas de afuera. Hoy hay quienes preparan la misma fatal desilusión al rechazar la luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:9 (citado en el capítulo), ¿qué hace la luz verdadera?",
+       "respuestaCorrecta": "Alumbra a todo hombre que viene a este mundo",
+       "distractores": [
+        "Juzga a los incrédulos",
+        "Se retira de los orgullosos según los escribas",
+        "Alumbra solo a los elegidos"
+       ],
+       "referencia": "Juan 1:9",
+       "explicacion": "El centurión recibió la luz que otros rechazaron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo el centurión llegó a creer:",
+       "secuenciaCorrecta": [
+        "Oyó los informes sobre Jesús y le inspiraron fe",
+        "Vio en la enseñanza de Cristo lo que el alma necesita",
+        "Derribó las vallas de prejuicio entre romanos y judíos",
+        "Discernió a lo lejos la gloria del Hijo de Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "No esperó a ver si los judíos recibían a su Mesías.",
+       "pergamino": "Paráfrasis del capítulo 32: Los informes que había oído le inspiraron fe en Jesús. En la enseñanza de Cristo, tal como se la explicaron, halló lo que satisfacía la necesidad de su alma. Ya había derribado las vallas del prejuicio y respetaba a Dios y a los judíos. Aunque estaba lejos, discernió la gloria del Hijo de Dios."
+      }
+     ],
+     "dibujo": [
+      "......ssss........",
+      ".....sSSSSs.......",
+      "....sSKKKKSs......",
+      "....sKWKKWKs......",
+      "....sKKKKKKs......",
+      "....sKKFFKKs......",
+      ".....sSFSSs.......",
+      "....sSSFSSSs......",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s.S.S.S.S.s....",
+      "....S.S.S.S.S.....",
+      "...s...s...s..s...",
+      "..s..s...s...s...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El joven de Naín",
+     "jefe": "LA MUERTE QUE RETIENE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un féretro abierto en un camino polvoriento y una mano que lo toca sin contaminarse.",
+      "mentira": "«Satanás tiene la última palabra sobre los muertos.»",
+      "comoVencerlo": "Cristo, con su palabra, vence a la muerte y consuela con esperanza infinita (cap. 32)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jesús al ver el cortejo fúnebre del hijo de la viuda de Naín?",
+       "respuestaCorrecta": "Se compadeció, tocó el féretro y resucitó al joven",
+       "distractores": [
+        "Oró en silencio ante el féretro y luego siguió su camino",
+        "Pidió a los discípulos que resucitaran al joven por él",
+        "Llamó a los ancianos para que consolaran a la pobre viuda"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Ni aun el contacto con la muerte podía contaminarlo.",
+       "pergamino": "Paráfrasis del capítulo 32: Era el hijo unigénito de su madre viuda. Jesús se compadeció, le dijo «No llores» y tocó el féretro. Los portadores se pararon y, con voz clara y llena de autoridad, dijo: «Mancebo, a ti digo, levántate». El joven abrió los ojos y madre e hijo se abrazaron. Todos glorificaron a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 7:14):\n«...Y dice: ____, á ti digo, levántate.»",
+       "respuestaCorrecta": "Mancebo",
+       "distractores": [
+        "Joven",
+        "Hijo",
+        "Hombre ya"
+       ],
+       "referencia": "Lucas 7:14",
+       "explicacion": "Una sola palabra venció a la muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperanza ofrece Cristo ante nuestra tristeza por los muertos?",
+       "respuestaCorrecta": "Que vive por siglos y tiene las llaves de la muerte",
+       "distractores": [
+        "Que los muertos esperan en un lugar de tormento eterno",
+        "Que la muerte es el fin de todo y no hay nada después",
+        "Que ya no hay nada que esperar después de esta vida mortal"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Satanás no puede retener a los muertos cuando el Hijo de Dios les ordena vivir.",
+       "pergamino": "Paráfrasis del capítulo 32: El joven de Naín fue devuelto a esta vida para volver a morir, pero Cristo consuela con un mensaje de esperanza infinita: «Yo soy el que vivo, y he sido muerto; y vivo por siglos de siglos; y tengo las llaves de la muerte». Participó de carne y sangre para destruir al que tenía el imperio de la muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Efesios 5:14, ¿qué se dice a los que duermen?",
+       "respuestaCorrecta": "«Levántate de los muertos, y te alumbrará Cristo»",
+       "distractores": [
+        "«Espera en silencio la venida del Señor» según los escribas",
+        "«Descansa de tus obras»",
+        "«Vigila porque llegará el esposo»"
+       ],
+       "referencia": "Efesios 5:14",
+       "explicacion": "Su palabra es vida para el alma muerta en el pecado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el consuelo de la resurrección:",
+       "secuenciaCorrecta": [
+        "Cristo vence a la muerte con su palabra: «Levántate»",
+        "Satanás no puede retener a nadie que reciba esa palabra",
+        "El Señor descenderá con aclamación y trompeta de Dios",
+        "Los muertos en Cristo resucitan primero y luego los vivos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 32",
+       "explicacion": "Con estas palabras nos invita a consolarnos unos a otros.",
+       "pergamino": "Paráfrasis del capítulo 32: La palabra que levantó al joven de Naín es la misma que da vida al que está muerto en el pecado. Cuando el Señor descienda con voz de arcángel y trompeta de Dios, los muertos en Cristo resucitarán primero. Luego los vivos serán arrebatados con ellos y estarán siempre con el Señor."
+      }
+     ],
+     "dibujo": [
+      ".......WWWW.......",
+      "......WKWWKW......",
+      "..ss..WWWWWW..ss..",
+      ".sWWs..WWWW..sWWs.",
+      ".sWWWs.WWWW.sWWWs.",
+      "..sWWWsWWWWsWWWs..",
+      "...sss..WW..sss...",
+      "........ss........",
+      ".....LLLLLLLL.....",
+      "...l.LLLLLLLL.l...",
+      "...lLKLKLKLKLLl...",
+      "....LLLLLLLLLL....",
+      ".....LLLLLLLL.....",
+      "......llllll......"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "nombre": "¿Quiénes son mis hermanos?",
+   "nombreCorto": "MIS HERMANOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Hogar del Reino",
+   "fuente": "Capítulo 33 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tronoB",
+   "piezaTexto": "Todo aquel que hiciere la voluntad de mi Padre que está en los cielos, ése es mi hermano, y hermana, y madre.",
+   "piezaReferencia": "Mateo 12:50",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La incomprensión de los suyos",
+     "jefe": "LA PRUDENCIA HUMANA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Unos hermanos que tiran de un manto para detener a Jesús mientras él se aleja.",
+      "mentira": "«Si dijeras cosas aceptables a los fariseos, evitarías problemas.»",
+      "comoVencerlo": "Sus hermanos lo juzgaron con medida corta y no comprendieron su misión divina (cap. 33)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los hermanos de Jesús querían persuadirlo de cambiar su conducta?",
+       "respuestaCorrecta": "Les avergonzaba su relación con él y temían problemas",
+       "distractores": [
+        "Creían que era un falso profeta y un engañador del pueblo",
+        "Querían que se declarara rey para librarlos de los romanos",
+        "Habían sido expulsados de la sinagoga de Nazaret por su causa"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Algunos temían que su razón estuviese vacilando.",
+       "pergamino": "Paráfrasis del capítulo 33: Oían que pasaba noches en oración, que no tomaba tiempo para comer y que los fariseos lo acusaban de usar el poder de Satanás. Sentían el oprobio de su relación con él y se indignaban de que hubiera denunciado a escribas y fariseos. Pensaron que debía ser persuadido a ser más prudente y llevaron consigo a María."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 3:21):\n«...vinieron para prenderle: porque decían: Está fuera de ____.»",
+       "respuestaCorrecta": "sí",
+       "distractores": [
+        "control",
+        "razón",
+        "juicio"
+       ],
+       "referencia": "Marcos 3:21",
+       "explicacion": "Sus propios parientes no entendían su obra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús cuando le dijeron que su madre y hermanos lo buscaban?",
+       "respuestaCorrecta": "«¿Quién es mi madre y quiénes son mis hermanos?»",
+       "distractores": [
+        "Los despidió con enojo y siguió enseñando a la gente",
+        "Los recibió de inmediato y dejó de enseñar al pueblo",
+        "No respondió nada y siguió enseñando en silencio total"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Los que hacen la voluntad del Padre están unidos a él por un vínculo más íntimo.",
+       "pergamino": "Paráfrasis del capítulo 33: Jesús sabía lo que sentían en su corazón. Respondió con una pregunta y, extendiendo su mano hacia los discípulos, dijo: «He aquí mi madre y mis hermanos». Todo el que hiciera la voluntad del Padre sería su hermano, hermana y madre, unido a él por un vínculo más íntimo que el del parentesco humano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 12:50, ¿quién es hermano, hermana y madre de Jesús?",
+       "respuestaCorrecta": "Todo aquel que hiciere la voluntad de su Padre",
+       "distractores": [
+        "Cualquier descendiente de María",
+        "Quien nació en Nazaret",
+        "Quien guarda todas las tradiciones según los escribas"
+       ],
+       "referencia": "Mateo 12:50",
+       "explicacion": "El parentesco con Cristo se basa en la fe y la obediencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actitud de la familia de Jesús:",
+       "secuenciaCorrecta": [
+        "Oyen de sus largas noches de oración y su trabajo sin descanso",
+        "Sienten agudamente el oprobio de su relación con él",
+        "Concluyen que hay que persuadirlo y llevan consigo a María",
+        "Jesús responde: «¿Quién es mi madre y quiénes son mis hermanos?»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Su incredulidad echó una sombra sobre la vida terrenal de Jesús.",
+       "pergamino": "Paráfrasis del capítulo 33: Los hermanos, alarmados por los informes, sentían el oprobio de su relación con Jesús y decidieron persuadirlo a ser más prudente, llevando consigo a María. No comprendían su misión y le juzgaban desde su punto de vista humano. Jesús respondió con una pregunta que mostraba el vínculo verdadero."
+      }
+     ],
+     "dibujo": [
+      "SSSSSSSSSSSSSSSSSS",
+      "Ss..............sS",
+      "S...r........r...S",
+      "S...rr.KKKK.rr...S",
+      "S....rKKKKKKr....S",
+      "S.....KRKKRK.....S",
+      "Ss....KKKKKK....sS",
+      "S.SSs.KKWWKK.sSS.S",
+      "S...SsKKKKKKsS...S",
+      "S....KKKKKKKK....S",
+      "S....KSSSSSSK....S",
+      "S....KK....KK....S",
+      "SKKKKKKKKKKKKKKKKS",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El pecado contra el Espíritu",
+     "jefe": "EL ORGULLO DE LA INCREDULIDAD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un dignatario que cierra los ojos mientras una luz brillante lo ilumina.",
+      "mentira": "«Mejor decir que viene de Satanás que confesar mi error.»",
+      "comoVencerlo": "Rechazar finalmente al Espíritu corta el conducto por el cual Dios puede comunicarse (cap. 33)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los fariseos atribuyeron la obra de Jesús a Satanás?",
+       "respuestaCorrecta": "Rechazado ya, les era demasiado humillante reconocerlo",
+       "distractores": [
+        "Porque realmente creían que era un impostor y un hereje",
+        "Porque no habían presenciado ninguno de sus grandes milagros",
+        "Porque el mismo Satanás se los había susurrado al oído"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "No había uno solo que no se sintiera atraído hacia el Salvador.",
+       "pergamino": "Paráfrasis del capítulo 33: Habían oído en su corazón la voz del Espíritu que declaraba a Jesús el Ungido, y a la luz de su presencia habían comprendido su falta de santidad. Pero después de rechazarlo, era demasiado humillante recibirlo. Para no tener que confesar la verdad, procuraban con violencia rebatir su enseñanza y falsificar sus palabras."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 12:34):\n«...porque de la abundancia del ____ habla la boca.»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "alma",
+        "espíritu",
+        "entendimiento"
+       ],
+       "referencia": "Mateo 12:34",
+       "explicacion": "Las palabras revelan lo que hay en el interior."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿cómo se endurece el corazón?",
+       "respuestaCorrecta": "Por rechazar la luz poco a poco hasta anochecer",
+       "distractores": [
+        "Porque Dios lo endurece sin que el hombre pueda evitarlo",
+        "Por una sentencia repentina de Dios sobre los orgullosos",
+        "Por la falta de ceremonias en el culto de cada semana"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "No es Dios quien ciega los ojos de los hombres.",
+       "pergamino": "Paráfrasis del capítulo 33: Cuando un rayo de luz es despreciado, se produce un embotamiento parcial de las percepciones espirituales y se discierne menos claramente la siguiente revelación. Así aumentan las tinieblas hasta que anochece en el alma. Dios envía luz para corregir errores, pero es el rechazo de esa luz lo que ciega los ojos y endurece el corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 12:31, ¿qué blasfemia no será perdonada?",
+       "respuestaCorrecta": "La blasfemia contra el Espíritu",
+       "distractores": [
+        "La blasfemia contra el Padre",
+        "La blasfemia contra los ángeles",
+        "La blasfemia contra el templo"
+       ],
+       "referencia": "Mateo 12:31",
+       "explicacion": "Rechazarlo cierra la puerta al arrepentimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hacia el pecado imperdonable:",
+       "secuenciaCorrecta": [
+        "Se resiste la luz y se atribuye la obra del Espíritu a Satanás",
+        "Se rechaza persistentemente el llamado al arrepentimiento",
+        "Se entorpecen las percepciones espirituales",
+        "Se pierde finalmente todo deseo de reconciliarse con Dios"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Cada paso hacia el rechazamiento de Cristo es un paso hacia ese pecado.",
+       "pergamino": "Paráfrasis del capítulo 33: El pecado contra el Espíritu Santo es el resultado de despreciar persistentemente la invitación del Cielo a arrepentirse. Se cortan los canales por los que Dios obra en el corazón y se entorpecen las percepciones. Finalmente no queda deseo de volver a Dios, y no hay más nada que él pueda hacer por el alma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......GGGGG.......",
+      "......WWWWW.......",
+      "......WKWKW.......",
+      "......WWKWW...G...",
+      "......WWWWW..GYG..",
+      ".....WWWWWWW.G.G..",
+      "....WWWWWWWWWGYG..",
+      "...ssWWWWWWWss.G..",
+      "..sWWWWWWWWWWWWs..",
+      ".sWWWWWWWWWWWWWWs.",
+      "sWWWWWWWWWWWWWWWWs",
+      ".sssWWWsssWWWsss..",
+      "....sss...sss....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las palabras y el corazón vacío",
+     "jefe": "EL ALMA DESOCUPADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una casa barrida y adornada con la puerta abierta y siete sombras que entran.",
+      "mentira": "«Basta con echar el mal: lo demás no importa.»",
+      "comoVencerlo": "No basta con dejar el mal: quien no se entrega a Cristo cada día queda a merced del enemigo (cap. 33)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la parábola del espíritu inmundo que regresa?",
+       "respuestaCorrecta": "No basta dejar el mal: el corazón vacío vuelve a caer",
+       "distractores": [
+        "El mal desaparece para siempre cuando ha sido expulsado de él",
+        "Los demonios jamás pueden regresar a donde fueron echados",
+        "La liberación se recibe sin condiciones ni entrega diaria"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Basta que descuidemos aliarnos con el reino de la luz.",
+       "pergamino": "Paráfrasis del capítulo 33: El espíritu salido anda por lugares secos y vuelve a su casa, que halla desocupada, barrida y adornada; entonces trae otros siete peores. Como los oyentes del terreno pedregoso, muchos se gozaron en el amor de Dios pero no se entregaron a él cada día. No es necesario elegir el mal: basta descuidar la alianza con la luz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 12:36):\n«Mas yo os digo, que toda palabra ____ que hablaren los hombres, de ella darán cuenta en el día del juicio.»",
+       "respuestaCorrecta": "ociosa",
+       "distractores": [
+        "vana",
+        "necia",
+        "oculta"
+       ],
+       "referencia": "Mateo 12:36",
+       "explicacion": "Las palabras reaccionan sobre el carácter."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué es peligrosa la costumbre de criticar e irreverenciar la verdad?",
+       "respuestaCorrecta": "Reacciona sobre el carácter y fomenta la incredulidad",
+       "distractores": [
+        "Porque ofende a los demás y les resta el ánimo y la fe",
+        "Porque cuesta amigos y reputación entre los hermanos de fe",
+        "Porque es sinónimo de mal gusto entre personas educadas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Los hombres sienten la influencia de sus propias palabras.",
+       "pergamino": "Paráfrasis del capítulo 33: Las palabras no solo indican el carácter, sino que reaccionan sobre él. Una expresión dicha por impulso de Satanás puede llegar a creerse verdad por orgullo de retractarse. La costumbre de críticas descuidadas fomenta la irreverencia y la incredulidad, hasta que se llega a criticar y rechazar la obra del Espíritu Santo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 12:37, ¿por qué serás justificado o condenado?",
+       "respuestaCorrecta": "Por tus palabras",
+       "distractores": [
+        "Por tus ofrendas",
+        "Por tus oraciones",
+        "Por tus obras externas"
+       ],
+       "referencia": "Mateo 12:37",
+       "explicacion": "Las palabras manifiestan el corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se defiende el alma del mal:",
+       "secuenciaCorrecta": [
+        "Cristo debe morar en el corazón por la fe en su justicia",
+        "Hace falta una relación vital con Dios cada momento",
+        "Se coopera con los agentes celestiales",
+        "El alma entregada queda inexpugnable a los asaltos de Satanás"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "A menos que nos entreguemos a Cristo, seremos dominados por el maligno.",
+       "pergamino": "Paráfrasis del capítulo 33: Debemos estar bajo el dominio de uno de los dos poderes. La única defensa es que Cristo more en el corazón por la fe en su justicia, con una entrega momento tras momento. Un alma así, guardada por los agentes celestiales, es inexpugnable. Sin esa relación vital, podemos dejar malas costumbres pero seremos vencidos."
+      }
+     ],
+     "dibujo": [
+      "..............WWW.",
+      "............WWWWW.",
+      "..........WWWWWWA.",
+      "........WWWWWWWA..",
+      "......WWWRWWRWA...",
+      ".....WWWWWWWWA....",
+      "....AWWWWWWWA.....",
+      "....AAWWWWWA......",
+      ".....AAWWAA.......",
+      "......SSS.........",
+      ".....SSS..........",
+      "....SK............",
+      "...KK.............",
+      "..UUU............."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La familia celestial",
+     "jefe": "LA SOLEDAD DEL INCOMPRENDIDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hogar con la luz apagada y un hombre solo que mira hacia el cielo.",
+      "mentira": "«Nadie en tu casa te entiende: sufre solo.»",
+      "comoVencerlo": "Cristo, nuestro pariente más cercano, comprende nuestras pruebas y nos hace de su familia (cap. 33)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consuelo hay para quienes sufren incomprensión en su propia casa por causa de Cristo?",
+       "respuestaCorrecta": "Jesús soportó lo mismo y los invita a hallar alivio en él",
+       "distractores": [
+        "Que la incomprensión terminará pronto sin que hagamos nada",
+        "Que deben alejarse de su familia para servir mejor a Dios",
+        "Que no deben orar por quienes no los comprenden ni apoyan"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "No son dejados huérfanos para sobrellevar solos las pruebas.",
+       "pergamino": "Paráfrasis del capítulo 33: Jesús sintió la incomprensión en su propio hogar. Les es un alivio saber que se compadece de quienes sufren lo mismo: los invita a hallar compañerismo en él y alivio donde él lo halló, en la comunión con el Padre. Los que lo aceptan son recibidos como miembros de la familia celestial y llaman Padre a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 43:1):\n«...No temas, porque yo te ____; te puse nombre, mío eres tú.»",
+       "respuestaCorrecta": "redimí",
+       "distractores": [
+        "salvé",
+        "guardé",
+        "conozco"
+       ],
+       "referencia": "Isaías 43:1",
+       "explicacion": "El pariente cercano tenía el deber de redimir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra la ley del pariente redentor en Israel?",
+       "respuestaCorrecta": "Que Cristo se hizo pariente nuestro para redimirnos",
+       "distractores": [
+        "Que los parientes deben pagar las deudas de sus familiares",
+        "Que los pobres no tienen ningún derecho sobre su herencia",
+        "Que la esclavitud es legítima cuando hay deudas de por medio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "Más cercano que el padre, la madre o el amigo es el Señor nuestro Salvador.",
+       "pergamino": "Paráfrasis del capítulo 33: Cuando por pobreza un hebreo debía venderse y perder su patrimonio, el pariente más cercano debía redimirlo a él y su herencia. Así la redención de nosotros y de nuestra herencia perdida por el pecado recayó sobre Aquel que se hizo pariente nuestro. Más cercano que padre, madre o amigo es el Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 43:4, ¿qué dará Dios por tu alma?",
+       "respuestaCorrecta": "Hombres y naciones",
+       "distractores": [
+        "Oro y plata",
+        "Tierras y rebaños ya",
+        "Ángeles y tronos"
+       ],
+       "referencia": "Isaías 43:4",
+       "explicacion": "En sus ojos fuimos de grande estima."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la relación con la familia de Dios:",
+       "secuenciaCorrecta": [
+        "Aceptamos a Cristo como Salvador personal",
+        "Somos recibidos como miembros de la familia celestial",
+        "Llamamos Padre a su Padre",
+        "Honramos al Padre y tratamos con ternura a los hermanos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 33",
+       "explicacion": "¿No debiéramos estar listos para reconocer los derechos de nuestra relación divina?",
+       "pergamino": "Paráfrasis del capítulo 33: Los que aceptan a Cristo como Salvador personal son recibidos como miembros de la familia celestial y llaman Padre a su Padre. Son sus pequeñitos, caros a su corazón, con una ternura que supera la humana. Por eso debemos tratar con ternura a los hermanos y hermanas de nuestro Señor y honrar a nuestro Padre."
+      }
+     ],
+     "dibujo": [
+      "......AAAAA.......",
+      ".....AAAAAAA......",
+      ".....ARRAARRA.....",
+      ".....AAAAAAAA.....",
+      "......AKKKKA......",
+      "...AAAAAKAAAAAA...",
+      "..AA.AAAAKAAA.AA..",
+      "..A..AAAKAAAA..A..",
+      ".....cCcCcCcC.....",
+      ".....CcCcCcCc.....",
+      "......cCcCcC......",
+      ".......CcCc.......",
+      "......cc..cc......",
+      ".....ccc..ccc....."
+     ]
+    }
+   ]
   }
  ]
 }

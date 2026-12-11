@@ -18671,6 +18671,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 49,
+      "nombre": "La fiesta de las cabañas",
+      "nombreCorto": "LA FIESTA DE LAS CABAÑAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Agua Viva",
+      "fuente": "Capítulo 49 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "manantial",
+      "piezaTexto": "Si alguno tiene sed, venga á mí y beba. El que cree en mí, como dice la Escritura, ríos de agua viva correrán de su vientre.",
+      "piezaReferencia": "Juan 7:37-38",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Gratitud y cabañas",
+          "jefe": "LA FIESTA SIN SENTIDO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un templo iluminado y lleno de música, con un altar vacío al centro.",
+            "mentira": "«Celebra todo el ritual: ¿para qué recordar a quien lo ordenó?»",
+            "comoVencerlo": "La fiesta debía llevar al pueblo a recordar la bondad de Dios, no a quedarse en la pompa (cap. 49)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuántas veces al año debían los judíos reunirse en Jerusalén?",
+              "respuestaCorrecta": "Tres veces",
+              "distractores": [
+                "Una vez",
+                "Siete veces",
+                "Doce veces"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Dios dio las instrucciones desde la columna de nube.",
+              "pergamino": "Paráfrasis del capítulo 49: Tres veces al año el pueblo se congregaba con propósitos religiosos. Dios quería que esos aniversarios llamasen la atención hacia él, pero con pocas excepciones los sacerdotes y dirigentes habían perdido de vista ese propósito."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Salmos 136:1):\n«Alabad á Jehová, porque es bueno; porque para siempre es su ____.»",
+              "respuestaCorrecta": "misericordia",
+              "distractores": [
+                "justicia",
+                "gloria",
+                "fortaleza ya"
+              ],
+              "referencia": "Salmos 136:1",
+              "explicacion": "El salmo se elevaba con triunfo en la fiesta."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se celebraba la fiesta de las cabañas?",
+              "respuestaCorrecta": "Por la cosecha y la vida en el desierto",
+              "distractores": [
+                "Por la liberación del cautiverio en Babilonia",
+                "Por la dedicación del templo",
+                "Por la muerte de Aarón"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Era la reunión final del año.",
+              "pergamino": "Paráfrasis del capítulo 49: Se recordaba la bondad de Dios: el sol y la lluvia, las cosechas de olivas, palmas y vides. Y en memoria de la vida en tiendas durante el desierto, las familias moraban siete días en cabañas de ramas verdes por calles, atrios y techos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Levítico 23:42, ¿dónde moraban los israelitas siete días?",
+              "respuestaCorrecta": "En cabañas",
+              "distractores": [
+                "En casas de piedra",
+                "En las murallas",
+                "En el templo"
+              ],
+              "referencia": "Levítico 23:42",
+              "explicacion": "Así recordaban la vida en el desierto."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la preparación de la fiesta:",
+              "secuenciaCorrecta": [
+                "Se recoge la cosecha del año",
+                "El pueblo sube a Jerusalén con prendas de gozo",
+                "Levantan cabañas de ramas verdes",
+                "Celebran siete días con cantos y hosannas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "La ciudad parecía una hermosa selva.",
+              "pergamino": "Paráfrasis del capítulo 49: Antes de la fiesta venía el día de las expiaciones, donde el pueblo confesaba sus pecados y era declarado en paz con el Cielo. Así quedaba preparado el regocijo de la fiesta, con música y cantos que repercutían por las colinas."
+            }
+          ],
+          "dibujo": [
+            "...YYYYYYYYYYYY...",
+            "..YYOOOOOOOOOOYY..",
+            ".YOOOOOOOOOOOOOOY.",
+            "YOOOOOOOOOOOOOOOOY",
+            "YOOKKOOKKKKOOKKOOY",
+            "YOOKKOOKKKKOOKKOOY",
+            "YOOOOOOOOOOOOOOOOY",
+            "YOOOOKOOOOOOKOOOOY",
+            "YOOOKKKOOOOKKKOOOY",
+            ".YOOOOOOOOOOOOOOY.",
+            ".YYORORRRRRROROYY.",
+            "..YYOOOOOOOOOOYY..",
+            "...YYYYYYYYYYYY...",
+            "......rrrrrr......"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El consejo de sus hermanos",
+          "jefe": "LA INCREDULIDAD DE LOS HERMANOS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos hombres que empujan a un tercero hacia una puerta dorada con gesto de mando.",
+            "mentira": "«Si de veras eres el Mesías, deja de esconderte y demuéstralo ya.»",
+            "comoVencerlo": "Jesús esperó su hora señalada, sin dejarse empujar por motivos de ostentación (cap. 49)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le pidieron sus hermanos?",
+              "respuestaCorrecta": "Que fuera a Judea y se manifestara al mundo",
+              "distractores": [
+                "Que se quedara en Galilea",
+                "Que se escondiera en el desierto según los escribas",
+                "Que enviara a sus discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Con orgullo esperaban que probara su poder.",
+              "pergamino": "Paráfrasis del capítulo 49: Sus hermanos pensaban que era un error enemistarse con los grandes de la nación. Impresionados por sus obras y halagados por su fama en Galilea, esperaban que diera una prueba de poder en Jerusalén, y acariciaban la idea de que fuese el Príncipe de Israel."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 7:4):\n«Ninguno que procura ser claro hace algo en oculto. Si estas cosas haces, manifiéstate al ____.»",
+              "respuestaCorrecta": "mundo",
+              "distractores": [
+                "templo",
+                "pueblo",
+                "sumo sacerdote"
+              ],
+              "referencia": "Juan 7:4",
+              "explicacion": "El «si» expresaba duda e incredulidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué motivo tenían sus hermanos al hablarle así?",
+              "respuestaCorrecta": "El mismo egoísmo de quien ama la ostentación",
+              "distractores": [
+                "Un sincero deseo de protegerlo",
+                "El deseo de verlo lejos de Galilea según los escribas",
+                "Un encargo de los fariseos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Ese espíritu gobernaba al mundo.",
+              "pergamino": "Paráfrasis del capítulo 49: Querían que fuera un rey con trono y apoyo de sacerdotes, no el pan de vida. Se ofendieron al ver que tantos discípulos lo abandonaban y se apartaron para escapar a la cruz que implicaba reconocer que era el Enviado de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 7:6, ¿qué respondió Jesús a sus hermanos?",
+              "respuestaCorrecta": "«Mi tiempo aún no ha venido»",
+              "distractores": [
+                "«Subiré con vosotros mañana»",
+                "«No iré nunca a Jerusalén»",
+                "«Vuestro tiempo ya ha pasado»"
+              ],
+              "referencia": "Juan 7:6",
+              "explicacion": "Cada acontecimiento de su obra tenía su hora."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "Los hermanos lo animan a ir a Jerusalén",
+                "Lo desafían a manifestarse al mundo",
+                "Jesús dice que su tiempo aún no ha venido",
+                "Se queda en Galilea mientras ellos suben"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Los clasificó con el mundo, no con sus discípulos abnegados.",
+              "pergamino": "Paráfrasis del capítulo 49: El mundo no odia a quienes se le parecen; odiaba a Jesús porque daba testimonio de que sus obras eran malas. Él no buscaba comodidad ni engrandecimiento: había sido enviado para dar su vida, y no debía precipitarse ni apresurar la crisis."
+            }
+          ],
+          "dibujo": [
+            "....SS......SS....",
+            "....SS......SS....",
+            "....SS......SS....",
+            "...SSSS....SSSS...",
+            "...SSSS....SSSS...",
+            ".SSSSSSSSSSSSSSSS.",
+            "SSSSSSSSSSSSSSSSSS",
+            "SsSSSSSSSSSSSSSSsS",
+            "SsSSSSSSSSSSSSSSsS",
+            ".SSSSSSSSSSSSSSSS.",
+            "..SSSSSSSSSSSSSS..",
+            "..SSSSSSSSSSSSSS..",
+            "...rrrrrrrrrrrr...",
+            "...rrrrrrrrrrrr..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "En medio de la fiesta",
+          "jefe": "LA EMBOSCADA DE LOS DIRIGENTES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Hombres de manto largo escondidos tras columnas, con piedras bajo la túnica.",
+            "mentira": "«Espera a que esté solo y préndelo lejos de la multitud.»",
+            "comoVencerlo": "Jesús entró al templo con dignidad en plena fiesta y nadie pudo tocarlo antes de su hora (cap. 49)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo llegó Jesús a Jerusalén?",
+              "respuestaCorrecta": "Solo, en silencio y por una ruta poco frecuentada",
+              "distractores": [
+                "Con una gran caravana de Galilea",
+                "Entre aclamaciones de la multitud según los escribas",
+                "Escoltado por sus hermanos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Evitó una demostración que predispusiera a las autoridades.",
+              "pergamino": "Paráfrasis del capítulo 49: Eligió un camino poco transitado para no atraer la atención ni provocar una manifestación popular que enfureciera a los gobernantes. Los fariseos preguntaban con ansiedad dónde estaba, pero nadie lo sabía."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 7:14):\n«Mas ya a la mitad de la fiesta, subió Jesús al ____, y enseñaba.»",
+              "respuestaCorrecta": "templo",
+              "distractores": [
+                "monte ya",
+                "pozo",
+                "muro"
+              ],
+              "referencia": "Juan 7:14",
+              "explicacion": "Entró en plena fiesta, cuando nadie lo esperaba."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se asombraba la gente de su enseñanza?",
+              "respuestaCorrecta": "No había estudiado en la escuela de los rabinos",
+              "distractores": [
+                "Hablaba en un idioma extranjero según los escribas",
+                "Era un sacerdote de Jerusalén",
+                "Citaba a los filósofos griegos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Su Maestro era el Dios del cielo.",
+              "pergamino": "Paráfrasis del capítulo 49: Nadie era considerado apto para enseñar si no había estudiado con los rabinos, y Jesús, como Juan el Bautista, era visto como ignorante. Pero había recibido la más alta sabiduría directamente de Dios, y sus palabras superaban en conocimiento a los sacerdotes."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 7:16, ¿de quién dijo Jesús que era su doctrina?",
+              "respuestaCorrecta": "De aquel que lo envió",
+              "distractores": [
+                "De los rabinos de Jerusalén",
+                "De Moisés y de Elías",
+                "De su propio ingenio"
+              ],
+              "referencia": "Juan 7:16",
+              "explicacion": "Su enseñanza venía del Padre."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la aparición en el templo:",
+              "secuenciaCorrecta": [
+                "Los dirigentes preguntan dónde está",
+                "Jesús entra al atrio en medio de la fiesta",
+                "Toda voz se acalla ante su dignidad",
+                "Enseña con autoridad y la multitud queda hechizada"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Ninguno de sus enemigos pudo hacerle daño por el momento.",
+              "pergamino": "Paráfrasis del capítulo 49: Sus palabras mostraban un conocimiento del ritual de los sacrificios y de los profetas que superaba al de los rabinos. Rompió las barreras del formalismo y la tradición, y hasta los más violentos se vieron imposibilitados de perjudicarle."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            "..KKKRKKKKKKRKKK..",
+            "..KKRRRKKKKRRRKK..",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKGKKKKGKKKKKK",
+            "KKKKKKGKKKKGKKKKKK",
+            ".KKKKKKGKKGKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "..KKKKKKKKKKKKKK.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "El agua de la vida",
+          "jefe": "LA CISTERNA ROTA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un cántaro agrietado del que se escapa el agua mientras alguien sigue llenándolo.",
+            "mentira": "«Bebe del placer, del aplauso y del éxito: eso saciará tu sed.»",
+            "comoVencerlo": "Jesús invitó a todo el que tenga sed a venir a él, fuente que no se agota (cap. 49)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué recordaba la ceremonia del agua del Cedrón?",
+              "respuestaCorrecta": "La roca golpeada en el desierto",
+              "distractores": [
+                "El paso del Jordán",
+                "La lluvia del tiempo de Elías ya",
+                "El diluvio de Noé"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "La roca simbolizaba a Cristo, herido para dar salvación.",
+              "pergamino": "Paráfrasis del capítulo 49: El sacerdote sacaba agua del Cedrón y la vertía en el altar mientras sonaban trompetas, y se cantaba que de las fuentes de la salud se sacarían aguas con gozo. Era un símbolo de la roca de la que Dios dio agua a los sedientos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 7:37):\n«Si alguno tiene sed, venga á mí y ____.»",
+              "respuestaCorrecta": "beba",
+              "distractores": [
+                "coma",
+                "pida",
+                "calle"
+              ],
+              "referencia": "Juan 7:37",
+              "explicacion": "El último día de la fiesta alzó la voz en el templo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué venía tan a propósito la invitación de Jesús?",
+              "respuestaCorrecta": "En medio de tanta pompa, nada saciaba la sed del alma",
+              "distractores": [
+                "Porque se había acabado el agua de la fiesta según los escribas",
+                "Porque los sacerdotes pidieron un discurso",
+                "Porque era día de ayuno"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Ni la luz ni la música aplacaban el anhelo de lo imperecedero.",
+              "pergamino": "Paráfrasis del capítulo 49: Habían visto luz y color y oído la mejor música, pero no había nada que satisficiera las necesidades del espíritu. Jesús invitaba a beber en la fuente de vida, un manantial que brota para vida eterna, y ricos y pobres, encumbrados y humildes eran igualmente bienvenidos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Isaías 12:3, ¿de dónde se sacan aguas con gozo?",
+              "respuestaCorrecta": "De las fuentes de la salvación",
+              "distractores": [
+                "De los pozos de Jacob",
+                "De las cisternas del templo ya",
+                "De los ríos de Babilonia"
+              ],
+              "referencia": "Isaías 12:3",
+              "explicacion": "La fiesta cantaba esa promesa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el llamado del último día:",
+              "secuenciaCorrecta": [
+                "El pueblo, cansado, llega al último día de la fiesta",
+                "El sacerdote repite la ceremonia del agua",
+                "Jesús alza la voz: «Si alguno tiene sed, venga a mí»",
+                "Promete ríos de agua viva a quien crea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 49",
+              "explicacion": "Quien bebe de él no vuelve a quedar con sed.",
+              "pergamino": "Paráfrasis del capítulo 49: Muchos lloraban esperanzas frustradas o guardaban un agravio secreto, o trataban de llenar su anhelo con las cosas del mundo, para hallar que habían trabajado por una cisterna rota. El clamor de Jesús los arrancó de su pesar y despertó una nueva esperanza."
+            }
+          ],
+          "dibujo": [
+            "....CCCCCCCCCC....",
+            "...CCCCCCCCCCCC...",
+            "...BBBBBBBBBBBB...",
+            "..bbbbbbbbbbbbbb..",
+            ".bBBBBBBBBBBBBBBb.",
+            ".bBBKBBBBBBBBKBBb.",
+            "bBBBBKBBBBBBKBBBBb",
+            "bBBBBBKBBBBKBBBBBb",
+            "bBBBBKBBBBBBKBBBBb",
+            "bBBBBBBBBBBBBBBBBb",
+            ".bBBBBBBBBBBBBBBb.",
+            "..bbbbbbbbbbbbbb..",
+            "...CC.C.CC.C.CC...",
+            "....C.C.CC.C.C...."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 50,
+      "nombre": "Entre trampas y peligros",
+      "nombreCorto": "ENTRE TRAMPAS Y PELIGROS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Primera Piedra",
+      "fuente": "Capítulo 50 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "llave",
+      "piezaTexto": "Y como perseveraron preguntándole, enderezóse, y díjoles: El que de vosotros esté sin pecado, arroje contra ella la piedra el primero.",
+      "piezaReferencia": "Juan 8:7",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "¿Con qué autoridad?",
+          "jefe": "LA SOSPECHA SEMBRADA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre con una copa de veneno que susurra al oído de un maestro mientras otros lo rodean.",
+            "mentira": "«Antes de creer, pregunta quién eres y con qué derecho hablas.»",
+            "comoVencerlo": "La verdad se reconoce con un corazón dispuesto a obedecer, no con un examen frío de títulos (cap. 50)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué preguntaron los gobernantes a Jesús el primer día de la fiesta?",
+              "respuestaCorrecta": "Con qué autoridad enseñaba",
+              "distractores": [
+                "Por qué no había subido antes",
+                "Cuántos discípulos tenía",
+                "Si pagaba el tributo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Querían desviar la atención hacia su propia autoridad.",
+              "pergamino": "Paráfrasis del capítulo 50: Todo el tiempo lo siguieron espías con nuevas trampas para silenciarlo y humillarlo ante el pueblo. Querían apartar la atención de su mensaje y llevarla a su derecho de enseñar. Jesús no respondió la sospecha, sino que presentó la verdad vital para la salvación."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 7:18):\n«El que habla de sí mismo, su propia ____ busca.»",
+              "respuestaCorrecta": "gloria",
+              "distractores": [
+                "ventaja",
+                "fama",
+                "honra"
+              ],
+              "referencia": "Juan 7:18",
+              "explicacion": "Quien busca la gloria del que lo envió es verdadero."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué depende comprender la verdad, según Jesús?",
+              "respuestaCorrecta": "Menos de la mente que de un corazón dispuesto a obedecer",
+              "distractores": [
+                "Del nivel de estudio de cada persona como pensaban muchos",
+                "Del cargo que se ocupa en el templo",
+                "De la edad y la experiencia"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "La verdad exige el homenaje de la voluntad.",
+              "pergamino": "Paráfrasis del capítulo 50: La verdad se recibe por una obra de gracia en el corazón y exige renunciar a todo pecado que el Espíritu revele. Quien se entrega a Dios con honrado deseo de conocer su voluntad sabrá distinguir al que habla de parte de Dios del que habla de sí mismo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 7:17, ¿quién conocerá si la doctrina es de Dios?",
+              "respuestaCorrecta": "El que quisiere hacer su voluntad",
+              "distractores": [
+                "El que más estudios tenga",
+                "El que lleve más años en el templo",
+                "El que más pregunte"
+              ],
+              "referencia": "Juan 7:17",
+              "explicacion": "La obediencia abre los ojos a la verdad."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la respuesta de Jesús:",
+              "secuenciaCorrecta": [
+                "Los gobernantes preguntan con qué autoridad enseña",
+                "Jesús declara que su doctrina viene del que lo envió",
+                "Muestra que quien busca la gloria de Dios es verdadero",
+                "Revela que ellos buscan matarlo aun violando la ley"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Les mostró que leía su corazón.",
+              "pergamino": "Paráfrasis del capítulo 50: Como un rayo, sus palabras mostraron a los rabinos el abismo al que se lanzaban. Por un instante se llenaron de terror, pero no quisieron ser amonestados y ocultaron sus designios homicidas llamándolo endemoniado."
+            }
+          ],
+          "dibujo": [
+            ".......K..K.......",
+            "..K...K....K...K..",
+            "...K.KK.KK.KK.K...",
+            "....KKKKKKKKKK....",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWKKKWWWWKKKWWW.",
+            "WWWKRRKKWWKKRRKWWW",
+            "WWWKRKKKWWKKKRKWWW",
+            ".WWWKKKWWWWKKKWWW.",
+            "..WWWWWWWWWWWWWW..",
+            "....KKKKKKKKKK....",
+            "...K.KK.KK.KK.K...",
+            "..K...K....K...K..",
+            ".......K..K......."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Dudas sobre su origen",
+          "jefe": "EL ERROR SOBRE EL MESÍAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un cuadro de un rey con corona ante una multitud que rechaza a un humilde galileo.",
+            "mentira": "«El Mesías vendrá de manera misteriosa: este es de Nazaret, no puede serlo.»",
+            "comoVencerlo": "Conviene comparar con cuidado la profecía con los hechos; los oficiales volvieron conmovidos (cap. 50)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué creían muchos sobre el origen del Mesías?",
+              "respuestaCorrecta": "Que no se sabría de dónde vendría",
+              "distractores": [
+                "Que nacería en Egipto, lejos de Israel",
+                "Que sería un ángel enviado del cielo",
+                "Que vendría del desierto de Judea y Moab"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Sus ideas erróneas daban lugar a las dudas.",
+              "pergamino": "Paráfrasis del capítulo 50: Se creía que el Mesías nacería en Belén pero luego desaparecería, y que en su segunda aparición nadie sabría de dónde viene. El concepto popular de su gloria no se cumplía en el humilde Jesús, y Satanás aprovechaba para sugerir dudas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 7:48):\n«¿Ha creído en él alguno de los príncipes, ó de los ____?»",
+              "respuestaCorrecta": "fariseos",
+              "distractores": [
+                "sacerdotes",
+                "levitas",
+                "escribas"
+              ],
+              "referencia": "Juan 7:48",
+              "explicacion": "Preguntaron como si el rango decidiera la verdad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ocurrió con los oficiales enviados a arrestar a Jesús?",
+              "respuestaCorrecta": "Volvieron sin él, conmovidos por sus palabras",
+              "distractores": [
+                "Lo arrestaron en el atrio como pensaban muchos",
+                "Huyeron de la ciudad",
+                "Se unieron a los doce"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Aun los instrumentos de la ley sintieron su influencia.",
+              "pergamino": "Paráfrasis del capítulo 50: Se quedaron cerca para oír algo que pudieran usar contra él, pero al escuchar se olvidaron de su propósito, arrobados. Vieron lo que los sacerdotes no querían ver: la humanidad inundada por la gloria de la divinidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 7:51, ¿qué objetó Nicodemo a los fariseos?",
+              "respuestaCorrecta": "Que la ley no juzga a nadie sin oírlo primero",
+              "distractores": [
+                "Que Jesús era de Belén",
+                "Que los testigos eran pocos según los escribas",
+                "Que ya era muy tarde"
+              ],
+              "referencia": "Juan 7:51",
+              "explicacion": "Su defensa detuvo el procedimiento del consejo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el choque en el consejo:",
+              "secuenciaCorrecta": [
+                "Los oficiales vuelven sin traer a Jesús",
+                "Los fariseos los interrogan con enojo",
+                "Nicodemo pide que se oiga al acusado",
+                "El consejo se disuelve y cada uno se va a su casa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Prefirieron condenar sin oír antes que reconocer la verdad.",
+              "pergamino": "Paráfrasis del capítulo 50: Los dirigentes preguntaron si alguno de los príncipes había creído, como si el número o el rango decidiera la verdad. Los hombres rara vez preguntan si algo es verdad, sino quién lo propaga."
+            }
+          ],
+          "dibujo": [
+            ".Y......YY......Y.",
+            ".YY....YYYY....YY.",
+            ".YYY..YYYYYY..YYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".YYRYYYYYYYYYYRYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".rrrrrrrrrrrrrrrr.",
+            "..rrrrrrrrrrrrrr..",
+            "...rrrrrrrrrrrr...",
+            "....rrrrrrrrrr....",
+            ".....rrrrrrrr.....",
+            "......rrrrrr......",
+            ".......rrrr.......",
+            "........rr........"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La mujer sorprendida",
+          "jefe": "EL ACUSADOR HIPÓCRITA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un fariseo de rostro duro que arrastra del brazo a una mujer, con una piedra oculta bajo el manto.",
+            "mentira": "«Acusa en voz alta para que nadie vea tu propia culpa.»",
+            "comoVencerlo": "Jesús les devolvió la pregunta a su conciencia: nadie sin pecado pudo tirar la primera piedra (cap. 50)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué trampa preparaban los escribas y fariseos?",
+              "respuestaCorrecta": "Acusar a Jesús, dijera lo que dijera sobre la mujer",
+              "distractores": [
+                "Probar su conocimiento de la geografía según los escribas",
+                "Obligarlo a pagar un tributo",
+                "Hacerle repetir un milagro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Si la perdonaba, despreciaba a Moisés; si la condenaba, usurpaba a Roma.",
+              "pergamino": "Paráfrasis del capítulo 50: Aquellos hombres, que se daban por guardianes de la justicia, habían inducido ellos mismos a su víctima al pecado para entrampar a Jesús. Presentaron con falsa reverencia la pregunta, y Él leía el corazón y el carácter de cada uno."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 8:11):\n«Y Jesús le dijo: Ni yo te condeno: vete, y no ____ más.»",
+              "respuestaCorrecta": "peques",
+              "distractores": [
+                "huyas",
+                "mientas",
+                "vuelvas"
+              ],
+              "referencia": "Juan 8:11",
+              "explicacion": "Sus palabras fueron perdón y llamado a una nueva vida."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús al principio, sin responder?",
+              "respuestaCorrecta": "Escribió en el polvo sus secretos",
+              "distractores": [
+                "Se alejó sin decir palabra a nadie ahí",
+                "Pidió testigos de la acusación formal",
+                "Llamó a un sacerdote del templo mayor"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Los acusadores se estremecieron al ver su propia vida escrita.",
+              "pergamino": "Paráfrasis del capítulo 50: Cuando los acusadores, impacientes, siguieron los ojos de Jesús hasta el suelo, la expresión de su rostro cambió: allí estaban trazados los secretos culpables de sus vidas. Temían que la iniquidad oculta fuera revelada a la multitud."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 8:7, ¿qué dijo Jesús a los acusadores?",
+              "respuestaCorrecta": "«El que esté sin pecado, arroje la piedra el primero»",
+              "distractores": [
+                "«Moisés ordenó lapidar a quien peca»",
+                "«Dejad que Roma la juzgue»",
+                "«Todos habéis pecado: tomad sus piedras» según los escribas"
+              ],
+              "referencia": "Juan 8:7",
+              "explicacion": "No dejó la ley ni usurpó la autoridad de Roma."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena:",
+              "secuenciaCorrecta": [
+                "Arrastran a una mujer ante Jesús y la acusan",
+                "Jesús escribe en el polvo sin responder",
+                "Dice: «El que esté sin pecado, arroje la primera piedra»",
+                "Los acusadores se retiran uno tras otro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Jesús se quedó solo con la mujer.",
+              "pergamino": "Paráfrasis del capítulo 50: Con la cabeza y los ojos bajos, uno tras otro, se fueron furtivamente, dejando a su víctima con el compasivo Salvador. Para la mujer, esas palabras habían sonado como una sentencia de muerte; al verlos irse, oyó una frase de esperanza."
+            }
+          ],
+          "dibujo": [
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKWWWWWWWWWWWWWWKK",
+            "KKWWWWWWWWWWWWWWKK",
+            "KWKKWWKKWWKKWWKKWK",
+            "KWKKWWKKWWKKWWKKWK",
+            "KWWWWWWWWWWWWWWWWK",
+            "KWWWWWWWWWWWWWWWWK",
+            "KWRRWWKWWWWKWWRRWK",
+            "KKWWRWWKWWKWWRWWKK",
+            "KKKWWWWWWWWWWWWKKK",
+            ".KKKKKWWWWWWKKKKK.",
+            "..KKKKWWWWWWKKKK..",
+            "...KKK......KKK..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Ni yo te condeno",
+          "jefe": "EL ODIO AL PECADOR",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre con el puño cerrado que señala a un caído mientras da la espalda a una mano abierta.",
+            "mentira": "«Condena a quien yerra y aléjate de él: así te mantendrás puro.»",
+            "comoVencerlo": "Cristo aborrece el pecado pero ama al pecador; así ha de actuar el que lo sigue (cap. 50)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué distinción muestra Jesús con la mujer?",
+              "respuestaCorrecta": "Rechaza el pecado, pero ama y levanta al pecador",
+              "distractores": [
+                "Ignora el pecado para no ofenderla según los escribas",
+                "Condena a la persona y al pecado",
+                "Deja la decisión a los fariseos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Los hombres aborrecen al pecador y aman el pecado.",
+              "pergamino": "Paráfrasis del capítulo 50: Jesús no toleró el pecado ni redujo el sentido de la culpa, pero no trató de condenar sino de salvar. El mundo tenía solo desprecio para la pecadora; Jesús le dio consuelo y esperanza. El amor cristiano es lento para censurar y listo para perdonar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 3:17):\n«Porque no envió Dios á su Hijo al mundo, para que ____ al mundo, mas para que el mundo sea salvo por él.»",
+              "respuestaCorrecta": "condene",
+              "distractores": [
+                "ame",
+                "hunda ya",
+                "calle"
+              ],
+              "referencia": "Juan 3:17",
+              "explicacion": "Cristo vino a salvar, no a condenar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo la mujer después de ser perdonada?",
+              "respuestaCorrecta": "Lloró a sus pies y fue discípula fiel",
+              "distractores": [
+                "Volvió a su vida anterior en la calle",
+                "Se escondió en Jerusalén por mucho tiempo",
+                "Se fue sin decir una palabra a nadie"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Fue el principio de una nueva vida de pureza y paz.",
+              "pergamino": "Paráfrasis del capítulo 50: Su corazón se enterneció; confesó sus pecados con amargas lágrimas. Jesús realizó un milagro mayor que sanar una enfermedad grave: curó la enfermedad espiritual que lleva a la muerte eterna. Ella retribuyó su misericordia con amor y devoción abnegados."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Romanos 8:1, ¿qué hay para los que están en Cristo Jesús?",
+              "respuestaCorrecta": "Ninguna condenación",
+              "distractores": [
+                "Un juicio severo",
+                "Una larga espera",
+                "Una condenación menor"
+              ],
+              "referencia": "Romanos 8:1",
+              "explicacion": "El perdón en Cristo es completo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el perdón de Jesús:",
+              "secuenciaCorrecta": [
+                "Jesús se endereza y pregunta dónde están sus acusadores",
+                "La mujer responde que ninguno la ha condenado",
+                "Jesús dice: «Ni yo te condeno»",
+                "La envía con una orden: «Vete, y no peques más»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 50",
+              "explicacion": "Esta es una lección para todo el que lo sigue.",
+              "pergamino": "Paráfrasis del capítulo 50: No es seguidor de Cristo quien desvía la mirada de los que yerran. Los que se apresuran a acusar son con frecuencia más culpables que ellos. Quien ama a Cristo busca animar al errante y corroborar sus pies en el camino de la santidad."
+            }
+          ],
+          "dibujo": [
+            "..SSSS......SSSS..",
+            ".SSSSSSSSSSSSSSSS.",
+            "SSSSSSSSSSSSSSSSSS",
+            "SsSSsSSsSSsSSsSSsS",
+            "SSSSSSSSSSSSSSSSSS",
+            "SsSSsSSsSSsSSsSSsS",
+            "SSSSSSSSSSSSSSSSSS",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSSSSSSSSSSSSSSS.",
+            "..SSSSSSSSSSSSSS..",
+            "...rrrrrrrrrrrr...",
+            "...rrrrrrrrrrrr...",
+            "...rrrrrrrrrrrr...",
+            "...rrrrrrrrrrrr..."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 51,
+      "nombre": "«La luz de la vida»",
+      "nombreCorto": "LA LUZ DE LA VIDA",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Luz de la Vida",
+      "fuente": "Capítulo 51 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "ventana",
+      "piezaTexto": "Otra vez Jesús les habló, diciendo: Yo soy la luz del mundo; el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.",
+      "piezaReferencia": "Juan 8:12",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "«Yo soy la luz del mundo»",
+          "jefe": "LA LUZ APAGADA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una lámpara gigante cuya llama es tapada por una campana, con una ciudad a oscuras.",
+            "mentira": "«No necesitas luz: tus propias ideas bastan para guiarte.»",
+            "comoVencerlo": "Cristo es la luz verdadera que alumbra a todo hombre; quien lo sigue no anda en tinieblas (cap. 51)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se hacía en el atrio del templo durante la fiesta por la noche?",
+              "respuestaCorrecta": "Se encendían grandes lámparas en dos columnas",
+              "distractores": [
+                "Se quemaba incienso en el altar",
+                "Se encendían fogatas en los montes según los escribas",
+                "Se apagaban las luces de la ciudad"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Recordaba la columna de luz del desierto.",
+              "pergamino": "Paráfrasis del capítulo 51: Después del sacrificio de la tarde se encendían las lámparas colgantes que alumbraban Jerusalén. La ceremonia conmemoraba la columna de luz que guiaba a Israel y señalaba la venida del Mesías, y los hombres canosos y los sacerdotes danzaban con regocijo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 8:12):\n«Yo soy la luz del ____; el que me sigue, no andará en tinieblas.»",
+              "respuestaCorrecta": "mundo",
+              "distractores": [
+                "templo",
+                "cielo",
+                "día"
+              ],
+              "referencia": "Juan 8:12",
+              "explicacion": "Lo dijo al amanecer, señalando la luz del sol."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué entendió el pueblo al oír que Jesús era «la luz del mundo»?",
+              "respuestaCorrecta": "Que se declaraba el Mesías prometido",
+              "distractores": [
+                "Que hablaba de las lámparas del templo",
+                "Que pedía más fiestas",
+                "Que anunciaba la caída de Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Simeón y Isaías ya habían aplicado esa profecía al Mesías.",
+              "pergamino": "Paráfrasis del capítulo 51: La luz había sido siempre símbolo de la presencia de Dios: la creación, la columna de fuego, el Sinaí, el propiciatorio, el templo de Salomón, los pastores de Belén. En esas palabras Cristo declaró su unidad con Dios y su relación con toda la familia humana."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Isaías 9:2, ¿qué vio el pueblo que andaba en tinieblas?",
+              "respuestaCorrecta": "Gran luz",
+              "distractores": [
+                "Un gran ejército",
+                "Una ciudad nueva",
+                "Un cordero sin mancha"
+              ],
+              "referencia": "Isaías 9:2",
+              "explicacion": "La luz no era solo para los judíos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la declaración:",
+              "secuenciaCorrecta": [
+                "Las lámparas del templo recuerdan la columna de luz",
+                "Sale el sol sobre el monte de los Olivos",
+                "Jesús dice: «Yo soy la luz del mundo»",
+                "Los fariseos le preguntan: «¿Tú quién eres?»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Los grandes pensadores solo reflejan su luz.",
+              "pergamino": "Paráfrasis del capítulo 51: Como la luna y los planetas brillan con luz reflejada, los grandes maestros del mundo, hasta donde dicen verdad, reflejan los rayos del Sol de justicia. Todo destello de inteligencia procede de la Luz del mundo."
+            }
+          ],
+          "dibujo": [
+            ".....L.LLLL.L.....",
+            "......L....L......",
+            ".....LL.LL.LL.....",
+            "...GGGGGGGGGGGG...",
+            "..GGgggGGGGgggGG..",
+            "..GGgKgGGGGgKgGG..",
+            "...GGGGGGGGGGGG...",
+            "....GGGGGGGGGG....",
+            "....GGGGGGGGGG....",
+            "...GGGGGGGGGGGG...",
+            "..GGGGGGGGGGGGGG..",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La verdad os hará libres",
+          "jefe": "LA LIBERTAD APARENTE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre con cadenas invisibles que presume ante el espejo de ser dueño de sí mismo.",
+            "mentira": "«Nadie manda sobre ti: haz lo que quieras y serás libre.»",
+            "comoVencerlo": "Solo quien se une a Cristo es verdaderamente libre; el pecado esclaviza (cap. 51)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué respondieron los fariseos a «la verdad os libertará»?",
+              "respuestaCorrecta": "Que eran de Abrahán y jamás sirvieron",
+              "distractores": [
+                "Que querían ser libres del yugo de Roma",
+                "Que pedían más pruebas de sus palabras",
+                "Que ya conocían toda la verdad desde antes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Olvidaban su larga sujeción a un yugo extranjero.",
+              "pergamino": "Paráfrasis del capítulo 51: Jesús miró a esos hombres esclavos de la malicia y respondió con tristeza que todo el que hace pecado es siervo del pecado. Quien rehúsa entregarse a Dios está bajo otro poder: puede hablar de libertad, pero vive en la más abyecta esclavitud."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 8:36):\n«Así que, si el Hijo os libertare, seréis ____ libres.»",
+              "respuestaCorrecta": "verdaderamente",
+              "distractores": [
+                "totalmente así",
+                "siempre",
+                "plenamente"
+              ],
+              "referencia": "Juan 8:36",
+              "explicacion": "Cristo es la verdad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo se prueba ser hijo de Abrahán, según el capítulo?",
+              "respuestaCorrecta": "Por su carácter y obras, no linaje",
+              "distractores": [
+                "Por el nombre de la familia y la tribu",
+                "Por la circuncisión sola, sin obras",
+                "Por vivir en la tierra de Judea y Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "La verdadera sucesión es de espíritu y no de títulos.",
+              "pergamino": "Paráfrasis del capítulo 51: Los verdaderos hijos de Abrahán vivirían como él en obediencia a Dios y no procurarían matar a quien dice la verdad. Del mismo modo, la sucesión apostólica no está en transmitir autoridad eclesiástica, sino en una relación espiritual con los apóstoles y sus verdades."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 8:34, ¿qué es todo aquel que hace pecado?",
+              "respuestaCorrecta": "Siervo de pecado",
+              "distractores": [
+                "Hijo de Abrahán ya",
+                "Libre de la ley",
+                "Juez de otros"
+              ],
+              "referencia": "Juan 8:34",
+              "explicacion": "Cristo vino a romper esas cadenas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la disputa:",
+              "secuenciaCorrecta": [
+                "Jesús promete conocer la verdad que libera",
+                "Los fariseos reclaman que nunca fueron esclavos",
+                "Jesús declara que quien peca es siervo del pecado",
+                "Anuncia que el Hijo hace verdaderamente libres"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "La libertad se halla al llegar a ser uno con Cristo.",
+              "pergamino": "Paráfrasis del capítulo 51: En la obra de redención no hay compulsión: el hombre elige a quién servir. Cuando el alma se entrega a Cristo, hay la más completa sensación de libertad, y la ley a la que nos sujetamos es la ley de libertad."
+            }
+          ],
+          "dibujo": [
+            "...LLLLLLLLLLLL...",
+            "..LL..........LL..",
+            "..L............L..",
+            "..L..LLLLLLLL..L..",
+            "..LL.LKKLLKKL.LL..",
+            "...LL.LLLLLL.LL...",
+            "....LLL....LLL....",
+            ".....LL....LL.....",
+            "......LL..LL......",
+            ".....LLLLLLLL.....",
+            "...LLLLLLLLLLLL...",
+            "..LLKKKLLLLKKKLL..",
+            "..LLLLLLLLLLLLLL..",
+            "...LLLLLLLLLLLL..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "«Antes que Abraham fuese»",
+          "jefe": "EL NOMBRE BLASFEMADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una piedra alzada contra un resplandor que lleva escrito un nombre sagrado.",
+            "mentira": "«Un hombre no puede ser anterior a Abrahán: eso es blasfemia.»",
+            "comoVencerlo": "Jesús se declaró el YO SOY, el Dios eterno de Israel, y los que no lo recibieron quisieron apedrearlo (cap. 51)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le fue mostrado a Abrahán con el sacrificio de Isaac?",
+              "respuestaCorrecta": "El sacrificio del Hijo de Dios por el pecado",
+              "distractores": [
+                "La destrucción de Sodoma",
+                "La futura tierra de Egipto según los escribas",
+                "El nacimiento de Ismael"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Su oración de ver a Cristo antes de morir fue contestada.",
+              "pergamino": "Paráfrasis del capítulo 51: Abrahán deseaba ver al Mesías y se le dio una comunicación sobrenatural. Al levantar el cuchillo sobre Isaac y oír la voz del cielo, comprendió que Dios haría un sacrificio mayor al dar a su Hijo único para salvar a los pecadores."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 8:58):\n«De cierto, de cierto os digo: Antes que Abraham fuese, yo ____.»",
+              "respuestaCorrecta": "soy",
+              "distractores": [
+                "fui",
+                "era",
+                "seré"
+              ],
+              "referencia": "Juan 8:58",
+              "explicacion": "Reclamó el nombre eterno de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo reaccionaron los dirigentes ante esa declaración?",
+              "respuestaCorrecta": "Tomaron piedras; Jesús salió",
+              "distractores": [
+                "Lo adoraron y le dieron mucha honra",
+                "Lo llevaron ante el gobernador romano",
+                "Se retiraron todos en completo silencio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Para ellos, reclamar ser uno con Dios era blasfemia.",
+              "pergamino": "Paráfrasis del capítulo 51: Había caído el silencio sobre la multitud: el nombre dado a Moisés para expresar la presencia eterna era reclamado por aquel rabino galileo. Los sacerdotes y el pueblo clamaron blasfemia; Jesús se escondió y pasó por en medio de ellos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 8:56, ¿qué hizo Abrahán al ver el día de Cristo?",
+              "respuestaCorrecta": "Lo vio y se gozó",
+              "distractores": [
+                "Se llenó de temor",
+                "Se escondió, dudando",
+                "Lo rechazó con ira"
+              ],
+              "referencia": "Juan 8:56",
+              "explicacion": "Señalaba la provisión de Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la confrontación:",
+              "secuenciaCorrecta": [
+                "Jesús afirma que Abrahán se gozó por ver su día",
+                "Los fariseos se burlan: no tiene cincuenta años",
+                "Jesús declara: «Antes que Abraham fuese, yo soy»",
+                "Toman piedras y él sale del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "La Luz brillaba y las tinieblas no la comprendieron.",
+              "pergamino": "Paráfrasis del capítulo 51: El hombre no puede hacer expiación por sí mismo, y el sistema pagano de sacrificios era inaceptable. Solo el Hijo de Dios puede cargar con la culpa del mundo, y Abrahán, por su propio sufrimiento, pudo contemplar esa misión."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "......LL..LL......",
+            ".....LLLLLLLL.....",
+            "..LL.LLLLLLLL.LL..",
+            ".LLLLLLLLLLLLLLLL.",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLKLLLLLLLLKLLLL",
+            "LLLLKLLLLLLLLKLLLL",
+            "LLLLLKLLLLLLKLLLLL",
+            "LLLKLLLLLLLLLLKLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLLLLLLLLLLLLLLL",
+            "LLLLLLLLLLLLLLLLLL"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "El ciego de nacimiento",
+          "jefe": "LA CEGUERA VOLUNTARIA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un grupo de fariseos con los ojos cubiertos por vendas que dicen «vemos».",
+            "mentira": "«Ya ves lo bastante: no necesitas más luz que tus propias ideas.»",
+            "comoVencerlo": "Los que reconocen su necesidad reciben vista; quienes dicen «vemos» quedan en su ceguera (cap. 51)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué creían los discípulos sobre el hombre ciego de nacimiento?",
+              "respuestaCorrecta": "Que su ceguera era castigo por algún pecado",
+              "distractores": [
+                "Que era un impostor",
+                "Que había nacido en sábado",
+                "Que era un profeta escondido según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Jesús dijo que era para que las obras de Dios se manifestaran.",
+              "pergamino": "Paráfrasis del capítulo 51: Se creía que cada aflicción era castigo por una falta del que sufría o de sus padres. Esa idea falseada la había inducido Satanás, para que los hombres vieran la enfermedad como un castigo arbitrario de Dios. Jesús no explicó la causa, sino cuál sería el resultado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 9:25):\n«...una cosa sé, que habiendo yo sido ciego, ahora ____.»",
+              "respuestaCorrecta": "veo",
+              "distractores": [
+                "oigo",
+                "creo",
+                "hablo"
+              ],
+              "referencia": "Juan 9:25",
+              "explicacion": "Su testimonio simple venció los argumentos de los fariseos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hicieron los fariseos tras sus respuestas firmes?",
+              "respuestaCorrecta": "Lo ultrajaron y lo excomulgaron",
+              "distractores": [
+                "Lo felicitaron por su fe",
+                "Lo llevaron al templo en triunfo",
+                "Lo enviaron a Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "No pudieron negar el milagro, solo expulsar al testigo.",
+              "pergamino": "Paráfrasis del capítulo 51: El hombre enfrentó a sus inquisidores en su propio terreno y su razonamiento fue incontestable. Los rabinos recogieron sus mantos, como si temieran contaminarse, y lo excomulgaron; pero Jesús lo encontró poco después y le dio una revelación mayor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 9:5, ¿qué dijo Jesús de sí mismo antes de sanarlo?",
+              "respuestaCorrecta": "«Luz soy del mundo»",
+              "distractores": [
+                "«Yo soy el pastor de las ovejas»",
+                "«Yo soy el camino y la verdad»",
+                "«Yo soy la puerta del redil»"
+              ],
+              "referencia": "Juan 9:5",
+              "explicacion": "Su milagro era un testimonio de su misión."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el milagro:",
+              "secuenciaCorrecta": [
+                "Jesús ve a un hombre ciego de nacimiento",
+                "Pone lodo en sus ojos y lo envía a lavarse en Siloé",
+                "El hombre vuelve viendo y los vecinos dudan",
+                "Los fariseos lo interrogan y lo excomulgan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 51",
+              "explicacion": "Los que dicen «vemos» quedan con su pecado.",
+              "pergamino": "Paráfrasis del capítulo 51: Jesús vino para que los que no ven vean, y los que ven sean cegados. Los fariseos no confesaban necesidad alguna y rehusaban venir a él, y por eso quedaron en una ceguera de la que ellos mismos eran culpables."
+            }
+          ],
+          "dibujo": [
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPSSSSSSSSSSSSPP.",
+            ".PSSSSSSSSSSSSSSP.",
+            ".PSSKKKKKKKKKKSSP.",
+            "PPSSKKKKKKKKKKSSPP",
+            "PPSSKKKKKKKKKKSSPP",
+            "PPSSSSSSSSSSSSSSPP",
+            "PPSSSSSSSSSSSSSSPP",
+            ".PSSSsSSSSSSsSSSP.",
+            ".PPSSSSSSSSSSSSPP.",
+            "..PPSSSSSSSSSSPP..",
+            "...PPPPPPPPPPPP..."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

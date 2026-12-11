@@ -5,6 +5,8 @@ intacto al primero que usa un dibujo y transforma a los demás: espejo, otra pal
 de 5x5 según el tema del nombre (corona, nube, moneda, ojo...). Se corre antes de generar_unidades.py.
 Uso: python3 herramientas/diferenciar_jefes.py [libro ...]   (por defecto: dtg)"""
 import json, sys, zlib, glob, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from siluetas import SIL, CLAVES
 RAIZ = os.path.join(os.path.dirname(__file__), '..', 'contenido', 'libros')
 ORDEN = ['creencias', 'cc']  # dueños originales del arte (no se tocan)
 
@@ -100,9 +102,17 @@ def tema(nombre, s):
         if k in n: return e
     return sorted(EMB)[s % len(EMB)]
 
+def elegir_silueta(nombre, s, usos):
+    """Silueta por tema del nombre; si ya se usó mucho (o no hay tema), la menos usada."""
+    n = ' ' + nombre.upper() + ' '
+    for k, sil in CLAVES:
+        if k in n and usos[sil] <= 5: return sil
+    return sorted(SIL, key=lambda x: (usos[x], zlib.crc32((x + str(s)).encode())))[0]
+
 def main():
     libros = sys.argv[1:] or ['dtg']
     vistos = set()
+    usos = {k: 0 for k in SIL}
     for L in ORDEN:  # reserva los dibujos de los libros originales
         d = json.load(open(f'{RAIZ}/{L}/unidades.json'))
         for u in (d['unidades'] if isinstance(d, dict) else d):
@@ -115,7 +125,8 @@ def main():
             for n in u['niveles']:
                 base = n['dibujo']; s = semilla(n['jefe'] + str(u['numero']))
                 if L in ORDEN: vistos.add(tuple(base)); continue
-                orig = n.get('_orig', base)
+                sil = elegir_silueta(n['jefe'], s, usos); usos[sil] += 1
+                orig = SIL[sil]; n['_silueta'] = sil
                 lista = [tema(n['jefe'], s)] + [x for x in sorted(EMB)]
                 f = None
                 for k in range(200):  # primer intento: el tema del nombre; si choca, otras combinaciones

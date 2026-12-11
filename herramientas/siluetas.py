@@ -1,0 +1,501 @@
+"""Siluetas propias de jefes (18 x 14, letras de BPAL). Las simétricas se escriben por la mitad izquierda (9 columnas)."""
+H = {  # mitad izquierda; se espeja
+'torre': """..S.S.S.S
+..SSSSSSS
+..SSSSSSS
+...SSSSSS
+...SsSSSS
+...SKKSSS
+...SKKSSS
+...SSSSSS
+...SsSSSS
+..SSSSSSS
+..SSSSSSS
+.SSSSSSSS
+.SsSsSsSs
+.SSSSSSSS""",
+'ojo': """.........
+.........
+.....KKKK
+...KKWWWW
+..KWWWWWW
+.KWWWOOOO
+.KWWOYYYK
+.KWWOYYYK
+.KWWWOOOO
+..KWWWWWW
+...KKWWWW
+.....KKKK
+.........
+.........""",
+'tormenta': """.........
+.........
+...sssss.
+..sSSSSSS
+.sSSSSSSS
+sSSSSSSSS
+sSSSSSSSS
+sSSSSSSSS
+.ssssssss
+..C..C..C
+.C..C..C.
+..C..C..C
+.C..C..C.
+.........""",
+'demonio': """.R.......
+.RR......
+..RR.....
+..rrrrrrr
+.rrrrrrrr
+.rrYKrrrr
+.rrrrrrrr
+.rrrrrrrr
+.rrKWKWKW
+..rrKKKKK
+..rrrrrrr
+...rrrrrr
+.........
+.........""",
+'calavera': """.........
+.........
+...WWWWWW
+..WWWWWWW
+.WWWWWWWW
+.WWWWWWWW
+.WKKKWWWW
+.WKKKWWWW
+.WWWWWWWK
+..WWWWWWW
+..WKWKWKW
+...WWWWWW
+.........
+.........""",
+'corona': """.........
+.........
+.G...G..G
+.GG..GG.G
+.GGG.GGGG
+.GGGGGGGG
+.GgGgGgGg
+.GGGGGGGG
+.GgGGGRGG
+.GGGGGGGG
+.gggggggg
+.........
+.........
+.........""",
+'balanza': """.........
+.......GG
+.......SS
+SSSSSSSSS
+S.......S
+S.......S
+.S......S
+SSSS....S
+GGGG....S
+.GG.....S
+........S
+.......SS
+.ssssssss
+.........""",
+'libro': """.........
+.........
+.........
+.BBBBBBBB
+BPPPPPPPb
+BPKKKKPPb
+BPPPPPPPb
+BPKKKKKPb
+BPPPPPPPb
+BPKKKPPPb
+BPPPPPPPb
+.BBBBBBBB
+.........
+.........""",
+'bolsa': """.........
+.........
+......bbb
+.....BBBB
+.....rrrr
+....BBBBB
+...BBBBBB
+..BBBBBBB
+.BBBBBGGG
+.BBBBGgGG
+.BBBBGGGG
+.BBBBBGGg
+.bbbbbbbb
+.........""",
+'puerta': """.........
+....bbbbb
+..bbBBBBB
+.bBBBBBBB
+.bBBBBBBB
+.bBBBBBBB
+.bBBBBBBK
+.bBBBBGBK
+.bBBBBBBK
+.bBBBBBBK
+.bBBBBBBK
+.bBBBBBBK
+.bbbbbbbb
+.........""",
+'muro': """.........
+.........
+SS.SS.SS.
+SSSSSSSSS
+SsSSsSSsS
+SSSSSSSSS
+SSsSSSsSS
+SSSSSSSSS
+SsSSsSSsS
+SSSSKKKKK
+SSSSKKKKK
+SSSSKKKKK
+SSSSKKKKK
+sssssssss""",
+'escudo': """.........
+.GGGGGGGG
+.GrrrrrrG
+.GrrrrrrG
+.GGGGGGGG
+.GrrrrrrG
+.GrrrrrrG
+..GrrrrrG
+...GrrrrG
+....GrrrG
+.....GrrG
+......GGG
+.........
+.........""",
+'lobo': """.S.......
+.SS......
+.SSSSSSSS
+.SSSSSSSS
+.SSYKSSSS
+.SSSSSSSS
+..SSSSSSS
+..sSSSKKK
+...SSSSSK
+...SWSWSK
+....SSSSS
+.....sssS
+.........
+.........""",
+'ave': """.........
+.........
+Aa.......
+AAAa.....
+.AAAAa...
+..AAAAAaa
+...AAAAAA
+....AAAAA
+......AAA
+.......AA
+.......AY
+........Y
+.........
+.........""",
+'llama': """.........
+........O
+.......OO
+......OOY
+.....OOYY
+....OOOYY
+...OOOYYY
+...OOYYYY
+..OOOYYWY
+..OOOYYYY
+..OOOOYYY
+...OOOOOO
+....rrrrr
+.........""",
+'montana': """.........
+........W
+.......WW
+......WWS
+.....WSSS
+....WSSSS
+...SSSSSS
+..SSsSSSS
+.SSSsSSSS
+.SSSSSsSS
+SSSSSSSSS
+SsSSSSSSs
+sssssssss
+.........""",
+'arbol': """.b...b..b
+..b..b.b.
+...b.bb..
+....bbb..
+.....bbB
+.....bBB
+.....bBB
+.....bBB
+....bBBB
+...bBBBB
+..bbBBBB
+.bbbbbbb
+.........
+.........""",
+'zarza': """E...E...E
+.E.E.E.E.
+..EEEEEE.
+E.EeEeEEE
+.EEEEEEEE
+..EeEEeEE
+E.EEEEEEE
+.EEeEEEEe
+..EEEEEEE
+E.EeEeEEe
+.EEEEEEEE
+..E.EE.E.
+.E.....E.
+E.......E""",
+'mascara': """.........
+..PPPPPPP
+.PPPPPPPP
+.PPPPPPPP
+.PKKPPPPP
+.PKKPPPPP
+.PPPPPPPP
+.PPPPPPrr
+..PPPPPPP
+..PrrrrrK
+..PPKKKKK
+...PPPPPP
+.........
+.........""",
+'reloj': """.........
+.bbbbbbbb
+..CCCCCCC
+..CYYYYYY
+...CYYYYY
+....CCYYY
+.....CCYY
+.....CCYY
+....CYYYY
+...CYYYYY
+..CYYYYYY
+..CYYYYYY
+.bbbbbbbb
+.........""",
+'grillete': """.........
+.....SSSS
+...SSSsss
+..SSs....
+.SSs.....
+.Ss......
+.Ss......
+.Ss......
+.Ss......
+.SSs.....
+..SSs....
+...SSSsss
+.....SSSS
+.........""",
+'encapuchado': """.........
+....vvvvv
+...vNNNNN
+..vNNNNNN
+..vNNNNNN
+..vNrNNNN
+..vNNNNNN
+..vvNNNNN
+..vvvNNNN
+.vvvvvNNN
+.vvvvvvvv
+.vvvvvvvv
+.vvvvvvvv
+.v.vv.vv.""",
+'sacerdote': """.....UUUU
+....UUUUU
+....UUUUU
+....UGGGG
+....FFFFF
+....FKFFF
+....FFFFF
+...UUUUUU
+..UUGGGUU
+..UUUUUUU
+.UUUUUUUU
+.UUUUUUUU
+.UUUUUUUU
+.uuuuuuuu""",
+'multitud': """.........
+.......FF
+.FFF...FK
+.FKF...FF
+.FFF...FF
+.RRR..RRR
+RRRRRRRRR
+RRRRRRRRR
+RrRRRRrRR
+RRRRRRRRR
+rrrrrrrrr
+.........
+.........
+.........""",
+'caliz': """.........
+.GGGGGGGG
+.GGGGGGGG
+.GgGGGGGG
+..GGGGGGG
+..GRGGGGG
+...GGGGGG
+....GGGGG
+.....GGGg
+.....gGGG
+.....GGGG
+....GGGGG
+...GGGGGG
+.gggggggg""",
+'trono': """.........
+.bbbbbbbb
+.bBBBBBBB
+.bBBBBBBB
+.bBBrrrrr
+.bBBrrrrr
+.bBBrrrrr
+.bBBBBBBB
+.bGGGGGGG
+.bbrrrrrr
+.bbrrrrrr
+.bBBBBBBB
+.bB.....B
+.bb......""",
+'mano': """.........
+.........
+..FFFFFFF
+.FLFLFLFL
+.FFFFFFFF
+.FFFFFFFF
+.FFFFFFFF
+.FFFFFFFF
+..FFFFFFF
+..LFFFFFF
+...FFFFFF
+...rrrrrr
+...rrrrrr
+.........""",
+'corazon_piedra': """.........
+..SSSS.SS
+.SSSSSSSS
+.SSsSSSSS
+.SSSSSSSS
+.SsSSSSSS
+.SSSSSsSS
+..SSSSSSS
+..SSsSSSS
+...SSSSSS
+....SSSSS
+.....SSSS
+......SSS
+.......SS""",
+'leviatan': """.........
+..ccccccc
+.ccccccuu
+.ccYKcccc
+.ccccccuc
+.cccccccc
+.cKKKKKKK
+.KWKWKWKW
+.KKKKKKKK
+.ccWcWcWc
+..ccccccc
+...ccccuu
+.........
+.........""",
+'espejo': """.........
+...GGGGGG
+..GGGGGGG
+.GGCCCCCC
+.GGCuuCCC
+.GGCCuCCC
+.GGCCCCCC
+.GGCCCCCC
+.GGCCCCCC
+..GGCCCCC
+...GGGGGG
+.....GGGG
+......GGG
+.........""",
+'pergamino': """.........
+.........
+.pPPPPPPP
+pPPPPPPPP
+pPKKKKKKK
+.PPPPPPPP
+.PKKKKKKK
+.PPPPPPPP
+.PKKKKKKK
+.PPPPPPPP
+pPPPPPPPP
+.pPPPPPPP
+.........
+.........""",
+}
+F = {  # completas (18 columnas)
+'serpiente': """.......EEE........
+......EEEEE.......
+.....EEYEYEE......
+.....EEEEEEE......
+......EEKKE.......
+.......EEE........
+......EEE.........
+.....EEEEEE.......
+....EEEeeEEE......
+...EEEEEEEEEE.....
+..EEeeeeeeeeEE....
+..EEEEEEEEEEEE....
+...eeEEEEEEEee....
+.....eeeeeeee.....""",
+'ola': """..................
+..........CCC.....
+........CCCCCC....
+.......CCuuuCCC...
+......CCu...uCCC..
+.....CCu.....CCC..
+C...CCCu....cCC...
+CCCCCCcc..ccCC.CC.
+CcCCCcccccccCCCCCC
+cCcccccccccccccccc
+cccccccccccccccccc
+cccccccccccccccccc
+.cccccccccccccccc.
+..................""",
+}
+SIL = {k: [r.rjust(9, '.') + r.rjust(9, '.')[::-1] for r in v.split('\n')] for k, v in H.items()}
+SIL.update({k: v.split('\n') for k, v in F.items()})
+for k, v in SIL.items():
+    assert len(v) == 14 and all(len(r) == 18 for r in v), (k, len(v), [len(r) for r in v])
+# palabras del nombre del jefe -> siluetas posibles (se prueba en orden)
+CLAVES = [
+ ('TORRE','torre'),('FORTALEZA','torre'),('ORGULLO','corona'),('CORONA','corona'),('REY','trono'),('TRONO','trono'),
+ ('DUDA','ojo'),('INCREDUL','ojo'),('ESPÍA','ojo'),('VER','ojo'),('VIGIL','ojo'),
+ ('TEMPESTAD','tormenta'),('NOCHE','tormenta'),('ANSIEDAD','tormenta'),('NIEBLA','tormenta'),('SOMBRA','encapuchado'),
+ ('LEGI','demonio'),('ENGAÑADOR','demonio'),('ACUSADOR','serpiente'),('SERPIENTE','serpiente'),('TENTA','serpiente'),('MENTIRA','serpiente'),
+ ('TEMOR','calavera'),('MUERTE','calavera'),('MIEDO','calavera'),
+ ('JUSTICIA','balanza'),('MÉRITO','balanza'),('OBRAS','balanza'),('JUICIO','balanza'),
+ ('LETRA','libro'),('LEY','libro'),('ESCRIB','pergamino'),('TRADICI','pergamino'),('RITUAL','pergamino'),
+ ('MUNDO','bolsa'),('RIQUEZA','bolsa'),('DINERO','bolsa'),('INTER','bolsa'),('CODICIA','bolsa'),
+ ('PUERTA','puerta'),('BARRERA','muro'),('MURO','muro'),('MURALLA','muro'),('PARED','muro'),('SEPARACI','muro'),
+ ('SERVIDUMBRE','grillete'),('YUGO','grillete'),('PESO','grillete'),('CADENA','grillete'),('PRISI','grillete'),
+ ('DEFENS','escudo'),('PUREZA','escudo'),('RESISTENCIA','escudo'),
+ ('BESTIA','lobo'),('LOBO','lobo'),('VIOLENCIA','lobo'),('IRA','lobo'),('ODIO','lobo'),
+ ('DESERCI','ave'),('ABANDON','ave'),('CODICIOSO','ave'),
+ ('FUEGO','llama'),('VENGANZA','llama'),('PASI','llama'),
+ ('LAGO','ola'),('MAR','ola'),('AGUA','ola'),('DILUVIO','ola'),
+ ('EXALTACI','montana'),('ALTURA','montana'),('MONTE','montana'),('GRANDEZA','montana'),
+ ('DESIERTO','arbol'),('ESTERIL','arbol'),('INFRUCT','arbol'),('HIGUERA','arbol'),
+ ('QUEJA','zarza'),('DETALLE','zarza'),('CRÍTIC','zarza'),('ESPINA','zarza'),('AMARGURA','zarza'),
+ ('DEVOCI','mascara'),('HIPOCRES','mascara'),('FALSA','mascara'),('APARIENCIA','mascara'),('FARISE','mascara'),
+ ('IMPACIENCIA','reloj'),('TIEMPO','reloj'),('DEMORA','reloj'),
+ ('PRESTIGIO','espejo'),('YO ','espejo'),('SÍ MISMO','espejo'),('VANIDAD','espejo'),
+ ('MULTITUD','multitud'),('GENTE','multitud'),('PUEBLO','multitud'),('NACIONAL','multitud'),('MURMUR','multitud'),
+ ('FIESTA','caliz'),('PLACER','caliz'),('VINO','caliz'),('COPA','caliz'),('EMBRIAG','caliz'),
+ ('SACERDO','sacerdote'),('ANÁS','sacerdote'),('SANEDR','sacerdote'),('AUTORIDAD','sacerdote'),
+ ('PODER','mano'),('CONTROL','mano'),('FUERZA','mano'),('MANO','mano'),
+ ('DUREZA','corazon_piedra'),('ENDURECI','corazon_piedra'),('CORAZÓN','corazon_piedra'),('INDIFERENCIA','corazon_piedra'),
+ ('PECADO','leviatan'),('ABISMO','leviatan'),('HAMBRE','leviatan'),('VIENTRE','leviatan'),('LEVIAT','leviatan'),
+]

@@ -4619,6 +4619,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 13,
+   "nombre": "La victoria",
+   "nombreCorto": "LA VICTORIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Torre del Nombre",
+   "fuente": "Capítulo 13 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Cristo venció donde Adán cayó; quien corre al nombre de Jehová es levantado.",
+   "piezaReferencia": "Proverbios 18:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Sobre el pináculo",
+     "jefe": "LA PRESUNCIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un acróbata a punto de saltar desde lo alto de una torre, con la Biblia abierta en la mano.",
+      "mentira": "«Dios prometió cuidarte: arrójate, que no te pasará nada.»",
+      "comoVencerlo": "Jesús se negó a salir del camino de la obediencia para forzar a la Providencia (cap. 13)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué omitió Satanás al citar la promesa de los ángeles?",
+       "respuestaCorrecta": "Las palabras «que te guarden en todos tus caminos»",
+       "distractores": [
+        "La mención de los ángeles que sostienen",
+        "La referencia al pie que no tropieza en piedra así",
+        "El nombre del Señor que da la promesa"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Dios promete guardar a quien anda por los caminos que él eligió, no por los que el tentador sugiere.",
+       "pergamino": "Paráfrasis del capítulo 13: Al citar la promesa del Salmo, Satanás omitió la condición: «que te guarden en todos tus caminos», es decir, en todos los que Dios haya elegido. Jesús se negó a salir de la senda de la obediencia y no quiso colocarse, sin que se le ordenara, en una situación que obligara a su Padre a intervenir para salvarlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:12):\n«Y respondiendo Jesús, le dijo: Dicho está: No ____ al Señor tu Dios.»",
+       "respuestaCorrecta": "tentarás",
+       "distractores": [
+        "servirás",
+        "olvidarás",
+        "juzgarás"
+       ],
+       "referencia": "Lucas 4:12",
+       "explicacion": "Con una cita de la Escritura, el Salvador rechazó pedir pruebas a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo comenzaba la segunda tentación, igual que la primera?",
+       "respuestaCorrecta": "Con la insinuación de duda: «Si eres Hijo de Dios»",
+       "distractores": [
+        "Con una amenaza de muerte inmediata",
+        "Con una promesa de riquezas en la tierra según los escribas",
+        "Con un elogio de la humildad de Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Cristo se sintió tentado a contestar al «si», pero se abstuvo de la menor aceptación de la duda.",
+       "pergamino": "Paráfrasis del capítulo 13: La segunda tentación, como la primera, vino precedida de la insinuación de desconfianza: «Si eres Hijo de Dios». Jesús se sintió tentado a responder al «si», pero evitó la mínima aceptación de la duda. No iba a poner en peligro su vida solo para darle pruebas a Satanás, porque Dios ya había declarado que era su Hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 4:5, ¿dónde puso el diablo a Jesús?",
+       "respuestaCorrecta": "Sobre las almenas del templo, en la santa ciudad",
+       "distractores": [
+        "En la cima del monte de los Olivos",
+        "Junto a la puerta oriental de Jerusalén según los escribas",
+        "Al borde de un precipicio del Jordán"
+       ],
+       "referencia": "Mateo 4:5",
+       "explicacion": "Era un lugar público y elevado: el tentador pretendía una demostración espectacular."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la segunda tentación:",
+       "secuenciaCorrecta": [
+        "Satanás lleva a Jesús a la santa ciudad, sobre el templo",
+        "Le dice: «Échate abajo» y cita la promesa de los ángeles",
+        "Jesús responde: «No tentarás al Señor tu Dios»",
+        "El tentador queda sin argumento: no puede obligar a pecar"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Satanás puede instar, pero no puede obligar a nadie a pecar.",
+       "pergamino": "Paráfrasis del capítulo 13: Satanás supuso que enfrentaba a Jesús en su propio terreno: la Escritura. Le presentó palabras de la boca de Dios para apoyar su engaño. Pero aunque el tentador puede insistir, no puede forzar, y Jesús, con otra cita de la Palabra, rehusó probar a Dios y permaneció firme en la voluntad del Padre."
+      }
+     ],
+     "dibujo": [
+      "SSSSSSSSSSSSSSSSSS",
+      "Ss..............sS",
+      "S...r........r...S",
+      "S...rr.KKKK.rr...S",
+      "S....rKKKKKKr....S",
+      "S.....KRKKRK.....S",
+      "Ss....KKKKKK....sS",
+      "S.SSs.KKWWKK.sSS.S",
+      "S...SsKKKKKKsS...S",
+      "S....KKKKKKKK....S",
+      "S....KSSSSSSK....S",
+      "S....KK....KK....S",
+      "SKKKKKKKKKKKKKKKKS",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Fe y presunción",
+     "jefe": "LA FE FALSIFICADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un espejo que refleja una fe dorada pero hueca por dentro.",
+      "mentira": "«Si Dios es amor, puedo hacer lo que quiera: me salvará igual.»",
+      "comoVencerlo": "La fe se aferra a las promesas y produce obediencia; la presunción las usa para disculpar la transgresión (cap. 13)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo define el capítulo la presunción?",
+       "respuestaCorrecta": "Como la falsificación satánica de la fe",
+       "distractores": [
+        "Como un exceso de confianza en uno mismo, sin relación con la fe",
+        "Como la timidez ante las promesas de Dios",
+        "Como una forma de humildad profunda"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "La fe se aferra a las promesas y obedece; la presunción las usa como excusa para transgredir.",
+       "pergamino": "Paráfrasis del capítulo 13: Según el capítulo, la presunción es la falsificación satánica de la fe. Ambas se aferran a las promesas de Dios, pero la fe produce obediencia y la presunción las usa, como Satanás, para disculpar la transgresión. Reclamar el favor del cielo sin cumplir las condiciones de una promesa no es fe."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 11:6):\n«Empero sin ____ es imposible agradar á Dios.»",
+       "respuestaCorrecta": "fe",
+       "distractores": [
+        "ley",
+        "obras",
+        "temor"
+       ],
+       "referencia": "Hebreos 11:6",
+       "explicacion": "El que se allega a Dios debe creer que él existe y que premia a quienes lo buscan."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los israelitas en el desierto cuando tuvieron sed?",
+       "respuestaCorrecta": "Exigieron a Moisés una prueba de que Dios estaba con ellos",
+       "distractores": [
+        "Se arrepintieron y pidieron perdón a Dios",
+        "Volvieron a Egipto en busca de agua",
+        "Ofrecieron un sacrificio de acción de gracias según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Dios había obrado maravillosamente por ellos y, aun así, en la dificultad dudaron y le exigieron pruebas.",
+       "pergamino": "Paráfrasis del capítulo 13: En Refidim, Israel exclamó: «¿Está, pues, Jehová entre nosotros, o no?». A pesar de las maravillas que Dios había hecho, al verse en dificultades dudaron y exigieron pruebas de su presencia. Eso fue tentar a Dios, y Satanás pretendía que Cristo hiciera lo mismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 17:7, ¿qué nombre se dio a aquel lugar por lo ocurrido?",
+       "respuestaCorrecta": "Massah y Meribah",
+       "distractores": [
+        "Betel y Peniel ya",
+        "Mara y Elim",
+        "Horeb y Sinaí"
+       ],
+       "referencia": "Éxodo 17:7",
+       "explicacion": "Los nombres recuerdan la rencilla del pueblo y que tentaron a Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el razonamiento del capítulo sobre fe y presunción:",
+       "secuenciaCorrecta": [
+        "La fe verdadera se funda en las promesas de la Escritura",
+        "Pedimos a Dios porque él cumplirá, no para probar si cumple",
+        "La presunción reclama el favor sin cumplir las condiciones",
+        "Salir de la obediencia es entrar en terreno de Satanás"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "No presentamos peticiones para probar que Dios nos ama, sino porque nos ama.",
+       "pergamino": "Paráfrasis del capítulo 13: El capítulo enseña que la fe verdadera tiene su base en las promesas y provisiones de la Escritura. Oramos no para probar si Dios cumplirá su palabra, sino porque la cumplirá; no para comprobar su amor, sino porque nos ama. Cuando el tentador no logra excitar la desconfianza, empuja a la presunción, y salirse de la obediencia es aventurarse en su terreno."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......GGGGG.......",
+      "......WWWWW.......",
+      "......WKWKW.......",
+      "......WWKWW...G...",
+      "......WWWWW..GYG..",
+      ".....WWWWWWW.G.G..",
+      "....WWWWWWWWWGYG..",
+      "...ssWWWWWWWss.G..",
+      "..sWWWWWWWWWWWWs..",
+      ".sWWWWWWWWWWWWWWs.",
+      "sWWWWWWWWWWWWWWWWs",
+      ".sssWWWsssWWWsss..",
+      "....sss...sss....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El reino usurpado",
+     "jefe": "EL ATAJO SIN CRUZ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un tentador con corona prestada, ofreciendo ciudades brillantes desde una montaña.",
+      "mentira": "«Adórame y tendrás el reino sin pasar por el sufrimiento.»",
+      "comoVencerlo": "Cristo no vendió su lealtad: su reino se establece en justicia y no en un dominio sujeto a Satanás (cap. 13)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué era solo en parte verdad que a Satanás le fuera entregado el reino del mundo?",
+       "respuestaCorrecta": "Su dominio fue arrebatado a Adán, que era vicegerente del Creador",
+       "distractores": [
+        "Porque Dios nunca había creado el mundo",
+        "Porque Satanás había recibido el trono del Hijo",
+        "Porque los hombres eligieron al diablo en un concilio ya entonces"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "El dominio de Satanás no era independiente: la tierra es de Dios, y él confió todo a su Hijo.",
+       "pergamino": "Paráfrasis del capítulo 13: Satanás dijo algo que era verdad solo en parte y lo dijo para engañar. Su dominio era el que había arrebatado a Adán, pero Adán era vicegerente del Creador, no un soberano independiente. La tierra es de Dios, y cuando Adán entregó su soberanía, Cristo siguió siendo el Rey legítimo; Satanás solo puede ejercer su autoridad usurpada en la medida en que Dios lo permite."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 4:10):\n«...Al Señor tu Dios ____, y á él solo servirás.»",
+       "respuestaCorrecta": "adorarás",
+       "distractores": [
+        "temerás",
+        "honrarás",
+        "buscarás"
+       ],
+       "referencia": "Mateo 4:10",
+       "explicacion": "Con estas palabras Jesús despidió al tentador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué habría significado para Cristo aceptar la oferta de Satanás?",
+       "respuestaCorrecta": "Renunciar a la victoria del gran conflicto",
+       "distractores": [
+        "Ahorrarle sufrimiento al mundo entero",
+        "Fundar un reino de justicia sin oposición ya",
+        "Recibir un trono por mérito propio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Si Satanás prevalecía, significaría el triunfo de la rebelión que comenzó en el cielo.",
+       "pergamino": "Paráfrasis del capítulo 13: La misión de Cristo solo podía cumplirse por medio de padecimientos. Aceptar la oferta lo habría librado del espantoso porvenir, pero habría sido renunciar a la victoria del gran conflicto. Satanás había pecado en el cielo tratando de ensalzarse sobre el Hijo de Dios; si prevalecía ahora, la rebelión habría triunfado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 4:17, ¿quién se enseñorea del reino de los hombres?",
+       "respuestaCorrecta": "El Altísimo, que lo da a quien quiere",
+       "distractores": [
+        "El más fuerte entre los reyes de la tierra",
+        "El príncipe de las tinieblas",
+        "Cada pueblo por su propia sabiduría"
+       ],
+       "referencia": "Daniel 4:17",
+       "explicacion": "El tentador solo ejerce el dominio que Dios le permite."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tercera tentación:",
+       "secuenciaCorrecta": [
+        "Satanás se muestra como jefe de la rebelión y dios de este mundo",
+        "Muestra desde un monte alto los reinos del mundo en su gloria",
+        "Ofrece todo si Jesús lo adora",
+        "Jesús lo despide: «Vete, Satanás»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Cristo no quiso venderse: había venido a establecer un reino de justicia.",
+       "pergamino": "Paráfrasis del capítulo 13: Satanás no se presentó como un monstruo, sino como un ángel poderoso aunque caído. Desde una alta montaña desplegó ante Jesús, en un panorama, los reinos del mundo con su gloria y ocultó el rastro del mal. Pidió adoración a cambio, y Jesús lo rechazó con la Escritura: el que se rebeló en el cielo no compraría el homenaje del Hijo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...BBBBBBBBBBBB...",
+      "..BbPPPPPPPPPPBK..",
+      "..BbBBBBBBBBBBBK..",
+      "..BbBRRBBBBRRBBK..",
+      "SSSSSSSSSSSSSSSSSS",
+      "..BbBBBBrrrBBBBK..",
+      "..BbBBBrrGrrBBBK..",
+      "..BbBBBBrrrBBBBK..",
+      "SSSSSSSSSSSSSSSSSS",
+      "..BbBBBBBBBBBBBK..",
+      "..BbPPPPPPPPPPBK..",
+      "...BBBBBBBBBBBB...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Huye de vosotros",
+     "jefe": "EL ÉXITO A CUALQUIER PRECIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un mercader con el rostro en sombras que susurra cifras, riquezas y honores.",
+      "mentira": "«Para triunfar en este mundo tienes que servirme: la honradez es una idea caprichosa.»",
+      "comoVencerlo": "Nadie vence solo; el alma más débil que se refugia en el nombre de Jehová hace huir a Satanás (cap. 13)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Someteos pues á Dios; resistid al diablo, y de vosotros huirá».\n¿Quién lo escribió, según el capítulo 13?",
+       "respuestaCorrecta": "El apóstol Santiago",
+       "distractores": [
+        "El rey David",
+        "Moisés en el desierto",
+        "El profeta Isaías"
+       ],
+       "referencia": "Santiago 4:7",
+       "explicacion": "El capítulo cita este pasaje para mostrar cómo vence todo creyente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 18:10):\n«Torre fuerte es el nombre de Jehová: á él correrá el ____, y será levantado.»",
+       "respuestaCorrecta": "justo",
+       "distractores": [
+        "fuerte",
+        "pobre",
+        "sabio"
+       ],
+       "referencia": "Proverbios 18:10",
+       "explicacion": "Satanás tiembla y huye ante el alma más débil que busca refugio en ese nombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la misma tentación que Satanás presenta a los hombres, según el capítulo?",
+       "respuestaCorrecta": "Ofrecer el mundo a cambio de la integridad",
+       "distractores": [
+        "Pedirles que abandonen todos sus bienes",
+        "Convencerlos de que Dios no existe",
+        "Mostrarles solo las desgracias de la vida ya"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Les dice que, sean cuales fueren las verdades de la vida eterna, para tener éxito aquí deben servirle.",
+       "pergamino": "Paráfrasis del capítulo 13: Satanás se acerca a los hombres con la misma tentación, y con más éxito: les ofrece el reino de este mundo si reconocen su supremacía. Les pide sacrificar la integridad, despreciar la conciencia y satisfacer el egoísmo. Mientras seduce con el dominio mundanal, conquista el dominio del alma, y a cambio los despoja de la herencia de los hijos de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no podemos vencer al tentador con nuestras propias fuerzas?",
+       "respuestaCorrecta": "Solo se vence por la sumisión a Dios y la fe en él",
+       "distractores": [
+        "Porque Satanás es más fuerte que Dios",
+        "Porque la tentación es siempre irresistible",
+        "Porque Dios no interviene en las tentaciones según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Jesús venció por la sumisión a Dios y la fe en él; así podemos obligar a Satanás a alejarse.",
+       "pergamino": "Paráfrasis del capítulo 13: Cuando tratamos de resistirle con nuestra propia fuerza caemos víctimas de sus designios, porque él venció a la humanidad. Pero Jesús venció por la sumisión a Dios y la fe en él, y su victoria fue tan completa como el fracaso de Adán. Quien se somete a Dios y resiste al diablo, lo ve huir."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final del capítulo 13:",
+       "secuenciaCorrecta": [
+        "Satanás se retira vencido, humillado e irritado",
+        "Jesús cae exhausto, con la palidez de la muerte en el rostro",
+        "Los ángeles lo fortalecen con alimento y con el amor del Padre",
+        "Jesús sale a completar la obra hasta redimir a la especie caída"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 13",
+       "explicacion": "Nunca comprenderemos el costo de nuestra redención hasta estar delante del trono.",
+       "pergamino": "Paráfrasis del capítulo 13: Cuando Satanás se retiró, Jesús cayó exhausto, como moribundo. Los ángeles, que habían contemplado el conflicto, lo fortalecieron con alimento y con un mensaje del amor del Padre y de que todo el cielo triunfaba en su victoria. Reanimado, salió a completar su obra. Los redimidos recordarán un día que él corrió el riesgo de perderse eternamente por nosotros."
+      }
+     ],
+     "dibujo": [
+      ".......AA.........",
+      "......A..A........",
+      ".......AA.........",
+      "...aaaaaaaaaaaa...",
+      "...aAAAAAAAAAAa...",
+      "....AAAAAAAAAA....",
+      "....ARRAAAARRA....",
+      "....AAAAAAAAAA....",
+      "....APKPKPKPKA....",
+      "....APPPPPPPPA....",
+      "....AAAAAAAAAA....",
+      "...aaaaaaaaaaaa...",
+      "..aaaaaaaaaaaaaa..",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "nombre": "«Hemos hallado al Mesías»",
+   "nombreCorto": "HALLAMOS AL MESÍAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cielo Abierto",
+   "fuente": "Capítulo 14 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Con los primeros discípulos empezó la iglesia: «Venid y ved»; y los cielos están abiertos.",
+   "piezaReferencia": "Juan 1:51",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La delegación del Sanedrín",
+     "jefe": "EL ORGULLO DE LOS RABINOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rabino de lujosa vestidura con los brazos cruzados y la mirada altiva.",
+      "mentira": "«Que el profeta se presente ante nosotros: nosotros decidimos quién es enviado de Dios.»",
+      "comoVencerlo": "Juan se declaró solo una voz que prepara el camino del Señor (cap. 14)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué envió el Sanedrín una delegación a Juan el Bautista?",
+       "respuestaCorrecta": "Porque debía aprobar o rechazar la obra de Juan",
+       "distractores": [
+        "Porque Juan había pedido su autorización según los escribas",
+        "Porque los romanos se lo ordenaron",
+        "Porque Juan había atacado el templo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "El poder del Sanedrín sobre el pueblo decaía y debía decidir cómo mantener su posición.",
+       "pergamino": "Paráfrasis del capítulo 14: Juan no había pedido la sanción del Sanedrín y había reprendido a gobernantes y pueblo por igual, pero el pueblo lo seguía con avidez. El entusiasmo creciente obligaba al Sanedrín a sancionar o rechazar su obra, y como su influencia sobre el pueblo decaía, le importaba saber cómo conservar su posición. Por eso enviaron una delegación de sacerdotes y levitas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:23):\n«Yo soy la ____ del que clama en el desierto: Enderezad el camino del Señor.»",
+       "respuestaCorrecta": "voz",
+       "distractores": [
+        "luz",
+        "mano",
+        "sombra"
+       ],
+       "referencia": "Juan 1:23",
+       "explicacion": "Juan se definió con una profecía de Isaías: solo preparaba el camino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Juan cuando le preguntaron si era el Cristo?",
+       "respuestaCorrecta": "«No soy yo el Cristo»",
+       "distractores": [
+        "«Lo seré cuando el Sanedrín lo apruebe»",
+        "«Soy Elías, que ha vuelto del cielo»",
+        "«No sé quién soy»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Juan sabía lo que pensaban los rabinos y se negó a aceptar honores que no le correspondían.",
+       "pergamino": "Paráfrasis del capítulo 14: Cuando los altivos delegados le preguntaron quién era, Juan respondió sin rodeos: «No soy yo el Cristo». Tampoco se declaró Elías en persona ni «el profeta». Se definió con la profecía de Isaías: una voz que clama en el desierto para preparar el camino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 40:4, ¿qué ocurre con los valles y los montes ante el camino del Señor?",
+       "respuestaCorrecta": "Todo valle es alzado y todo monte bajado",
+       "distractores": [
+        "Los valles se inundan y los montes se mantienen",
+        "Solo los valles son allanados",
+        "Los montes se multiplican"
+       ],
+       "referencia": "Isaías 40:4",
+       "explicacion": "Es la figura del Evangelio que humilla el orgullo humano y levanta al abatido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el diálogo entre la delegación y Juan:",
+       "secuenciaCorrecta": [
+        "Los rabinos preguntan: «¿Tú, quién eres?»",
+        "Juan niega ser el Cristo, Elías o el profeta",
+        "Se define como la voz que clama en el desierto",
+        "Les anuncia que en medio de ellos hay uno a quien no conocen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "El mensaje al Sanedrín fue claro: el Mesías ya estaba entre ellos.",
+       "pergamino": "Paráfrasis del capítulo 14: Los rabinos llegaron con aire de autoridad y preguntaron a Juan quién era. Él negó ser el Cristo, Elías o el profeta y se definió como voz en el desierto. Al fin, con el rostro iluminado, declaró que en medio de ellos estaba uno a quien no conocían: el que venía después de él, cuya correa no era digno de desatar."
+      }
+     ],
+     "dibujo": [
+      "...G.......G......",
+      "..GGG.....GGG.....",
+      "..GRG.....GRG.....",
+      "..GGG.....GGG.....",
+      ".GGGGG...GGGGG....",
+      "..G.G.....G.G.....",
+      ".SSSSSSSSSSSSSS...",
+      "..BBBBBBBBBBBBB.BB",
+      ".BBBBBBBBBBBBBBBBK",
+      ".BBBBBBBBBBBBBB.BB",
+      "..B..B.....B..B...",
+      "..B..B.....B..B...",
+      "..b..b.....b..b...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El Cordero señalado",
+     "jefe": "LA EXPECTATIVA DE UN REY",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una corona de papel dorado sobre una túnica humilde.",
+      "mentira": "«El Mesías vendrá con pompa y gloria; este hombre pobre no puede serlo.»",
+      "comoVencerlo": "Jesús vino con humildad para ser ejemplo y Redentor a la vez (cap. 14)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué muchos quedaron perplejos al ver a Jesús entre la multitud?",
+       "respuestaCorrecta": "Era sencillo y no coincidía con sus esperanzas de gloria",
+       "distractores": [
+        "Porque ya nadie lo conocía en la región",
+        "Porque llevaba armas y ropas de guerra",
+        "Porque se negó a hablar con los discípulos de Juan en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Pálido, cansado y demacrado, con la humilde vestimenta de los pobres; solo Juan lo reconoció.",
+       "pergamino": "Paráfrasis del capítulo 14: Después del ayuno en el desierto, Jesús se veía pálido, cansado y demacrado, con la humilde vestimenta de los pobres. Nada en su porte indicaba alta jerarquía, y muchos se desilusionaron: no pronunció las palabras que querían oír, que restauraría el reino de Israel. Pero quienes lo miraron vieron un rostro donde la compasión divina se unía a la conciencia del poder."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:36):\n«Y mirando á Jesús que andaba por allí, dijo: He aquí el ____ de Dios.»",
+       "respuestaCorrecta": "Cordero",
+       "distractores": [
+        "Hijo",
+        "Siervo ya",
+        "Pastor"
+       ],
+       "referencia": "Juan 1:36",
+       "explicacion": "Con estas palabras, al día siguiente, Juan volvió a señalar a Jesús, y dos discípulos lo siguieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué vino Jesús con pobreza y humillación, según el capítulo?",
+       "respuestaCorrecta": "Para ser nuestro ejemplo y también nuestro Redentor",
+       "distractores": [
+        "Porque no pudo reunir los medios para una fiesta mayor",
+        "Porque el pueblo no quería a un rey",
+        "Porque su Padre se lo prohibió"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Si hubiera venido con pompa real, no habría podido enseñar la humildad ni dar esperanza a los humildes.",
+       "pergamino": "Paráfrasis del capítulo 14: El capítulo pregunta: si Jesús hubiera aparecido con pompa real, ¿cómo habría enseñado la humildad? ¿Cómo habría presentado las verdades del sermón del monte? ¿Dónde quedaría la esperanza de los humildes? Vino con pobreza para ser nuestro ejemplo y Redentor a la vez, aunque para muchos fue imposible asociar al señalado por Juan con sus esperanzas de gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 53:7, ¿cómo fue llevado el Siervo al matadero?",
+       "respuestaCorrecta": "Como cordero, sin abrir su boca",
+       "distractores": [
+        "Como un león herido, rugiendo ya",
+        "Como un príncipe, con cortejo",
+        "Como un pastor, con su rebaño"
+       ],
+       "referencia": "Isaías 53:7",
+       "explicacion": "Esta profecía iluminó a Juan sobre la obra sacrificial del Mesías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Juan fue comprendiendo la misión de Cristo:",
+       "secuenciaCorrecta": [
+        "En el bautismo señala a Jesús como Cordero de Dios",
+        "Estudia con nuevo interés las profecías y los sacrificios",
+        "Ve su venida más profunda de lo que discernían los sacerdotes",
+        "Aún no distingue al sacrificio doliente del rey vencedor"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Juan no veía todavía las dos fases de la obra de Cristo con nitidez.",
+       "pergamino": "Paráfrasis del capítulo 14: Cuando Juan señaló a Jesús como el Cordero de Dios, una luz nueva iluminó la obra del Mesías. Durante las semanas siguientes estudió las profecías y la enseñanza de los sacrificios con renovado interés. No distinguía claramente las dos fases de la obra de Cristo, como sacrificio doliente y como rey vencedor, pero veía que su venida tenía más sentido que el que advertían sacerdotes y pueblo."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGG....",
+      "..G...G.G.G...G...",
+      "..G..GGGGGGG..G...",
+      "...G.FFFFFFF.G....",
+      ".....FRFFFRF......",
+      ".....FFFFFFF......",
+      ".....FFbbbFF......",
+      "......bbbbb.......",
+      "...VVVVVVVVVVVV...",
+      ".FFVVVVGVVVVVVFF..",
+      "...VVVVGVVVVVV....",
+      "...VVVVGVVVVVV....",
+      "..VVVVVGVVVVVVV...",
+      "..VVVVVVVVVVVVV..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Venid y ved",
+     "jefe": "EL PREJUICIO CRÍTICO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra con lupa que examina cada palabra buscando un error.",
+      "mentira": "«De Nazaret no puede salir nada bueno; ni vale la pena ir a ver.»",
+      "comoVencerlo": "Quien viene con humildad y sed de verdad recibe luz; quien viene a criticar cierra la puerta (cap. 14)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia hubo entre los primeros discípulos y los sacerdotes y gobernantes?",
+       "respuestaCorrecta": "Los discípulos vinieron a aprender; los gobernantes, a criticar",
+       "distractores": [
+        "Los discípulos ya eran sabios en la ley",
+        "Los gobernantes no conocían las Escrituras",
+        "Los discípulos pidieron una señal antes de seguir en la práctica"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Si Juan y Andrés hubieran tenido el espíritu de los gobernantes, se habrían presentado como críticos, no como discípulos.",
+       "pergamino": "Paráfrasis del capítulo 14: Juan y Andrés siguieron a Jesús y se quedaron con él ese día; en su compañía las Escrituras del Antiguo Testamento se llenaron de luz. Si hubieran tenido el espíritu incrédulo de los gobernantes, habrían ido como críticos a juzgar sus palabras. La contrición, la fe y el amor habilitan el alma para recibir sabiduría del cielo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:39):\n«Díceles: ____ y ved.»",
+       "respuestaCorrecta": "Venid",
+       "distractores": [
+        "Id",
+        "Creed",
+        "Callad"
+       ],
+       "referencia": "Juan 1:39",
+       "explicacion": "Jesús los invitó a conocerlo de cerca, sin presionarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Natanael al saber que Jesús era de Nazaret?",
+       "respuestaCorrecta": "Con prejuicio: «¿De Nazaret puede haber algo de bueno?»",
+       "distractores": [
+        "Con alegría inmediata y adoración",
+        "Con indiferencia total ante el anuncio",
+        "Con la certeza de que era el rey de Israel según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Felipe no entró en controversia; le dijo simplemente: «Ven y ve».",
+       "pergamino": "Paráfrasis del capítulo 14: Natanael había estado orando bajo la higuera y las palabras de Felipe parecieron la respuesta a su oración, pero al oír «de Nazaret» volvieron los prejuicios. Felipe no discutió; respondió: «Ven y ve». Cuando Jesús lo recibió diciendo que era un verdadero israelita sin engaño, Natanael confesó que era el Hijo de Dios y el Rey de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:47, ¿cómo describió Jesús a Natanael?",
+       "respuestaCorrecta": "Un verdadero israelita, en el cual no hay engaño",
+       "distractores": [
+        "Un discípulo entusiasta pero ingenuo según los escribas",
+        "Un maestro de la ley muy estricto",
+        "Un hombre dividido entre dos amos"
+       ],
+       "referencia": "Juan 1:47",
+       "explicacion": "Jesús leyó su corazón: había venido con deseo sincero de oír la verdad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro de Natanael con Jesús:",
+       "secuenciaCorrecta": [
+        "Natanael ora bajo la higuera pidiendo luz sobre Juan",
+        "Felipe: «Hemos hallado a aquel de quien escribió Moisés»",
+        "Responde con prejuicio y Felipe dice: «Ven y ve»",
+        "Jesús lo recibe y Natanael confiesa: «Tú eres el Hijo de Dios»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Su fe superó a la de quien lo había traído a Jesús.",
+       "pergamino": "Paráfrasis del capítulo 14: Natanael se había retirado a orar bajo una higuera por el anuncio de Juan. Cuando Felipe le dijo que había hallado al Mesías, su prejuicio contra Nazaret apareció, pero fue a ver. Jesús le reveló que lo había visto debajo de la higuera, y su fe fue más allá que la de Felipe. Viendo y juzgando por sí mismo, llegó a ser discípulo."
+      }
+     ],
+     "dibujo": [
+      "........A.........",
+      ".......A.A........",
+      "........A.........",
+      ".......A..........",
+      "........K.........",
+      ".....ggggggg......",
+      "...ggggggggggg....",
+      "..gggRRgggRRggg...",
+      "..ggggggggggggggg.",
+      "..ggggKKKKggggg.gg",
+      "...ggggggggggg..g.",
+      "....gggggggggggg..",
+      "......bbbbb.......",
+      ".....bbbbbbb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La escalera abierta",
+     "jefe": "EL CIELO CERRADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un guardián de puertas con llaves pesadas que declara cerrado el cielo.",
+      "mentira": "«El cielo está lejos y cerrado: tus oraciones no llegan a nadie.»",
+      "comoVencerlo": "Por Cristo los cielos están abiertos: los ángeles suben con las oraciones y bajan con bendición (cap. 14)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Tú eres Simón, hijo de Jonás: tú serás llamado Cephas (que quiere decir, Piedra)».\n¿Quién lo dijo, según Juan 1:42?",
+       "respuestaCorrecta": "Jesús, al mirar a Simón",
+       "distractores": [
+        "Andrés, al presentar a su hermano",
+        "Juan el Bautista, junto al Jordán",
+        "Felipe, cuando halló a Natanael"
+       ],
+       "referencia": "Juan 1:42",
+       "explicacion": "El Salvador leyó su carácter, su historia y su futuro con una mirada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:51):\n«...veréis el cielo abierto, y los ángeles de Dios que suben y descienden sobre el ____ del hombre.»",
+       "respuestaCorrecta": "Hijo",
+       "distractores": [
+        "Pueblo",
+        "Siervo",
+        "Señor"
+       ],
+       "referencia": "Juan 1:51",
+       "explicacion": "Cristo es el medio de comunicación entre Dios y los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección sobre el trabajo personal enseña el llamamiento de los primeros discípulos?",
+       "respuestaCorrecta": "Que cada creyente debe llevar a sus vecinos a Cristo",
+       "distractores": [
+        "Que solo los predicadores pueden ganar almas según los escribas",
+        "Que basta asistir a la iglesia cada semana",
+        "Que el testimonio personal es opcional"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Juan dirigió a Andrés, Andrés a Simón, Felipe a Natanael: así comenzó la iglesia cristiana.",
+       "pergamino": "Paráfrasis del capítulo 14: Juan dirigió dos discípulos a Cristo; Andrés halló a su hermano Simón; Felipe buscó a Natanael. Estos ejemplos enseñan la importancia del esfuerzo personal y de los llamamientos directos a parientes, amigos y vecinos. Muchos creyentes dejan toda la obra al predicador, pero Dios dejó una parte a los miembros: los corazones amantes alcanzan a muchos que esperan que alguien les hable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué influencia sobre otros señala el capítulo como más eficaz?",
+       "respuestaCorrecta": "Una vida de amor desinteresado y mansedumbre de Cristo",
+       "distractores": [
+        "Un argumento lógico imbatible en debate según los escribas",
+        "Una voz muy fuerte que se imponga",
+        "Evitar el trato con quienes no creen"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Los hombres pueden resistir la lógica y las súplicas, pero no pueden contradecir una vida de amor.",
+       "pergamino": "Paráfrasis del capítulo 14: Nuestra influencia no depende tanto de lo que decimos como de lo que somos. Los hombres pueden combatir nuestra lógica y resistir nuestras súplicas, pero una vida de amor desinteresado es un argumento que no pueden contradecir. Quien trata de iluminar a otros será él mismo bendecido, porque participar en la obra de Cristo desarrolla un carácter como el suyo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la promesa de Jesús a Natanael sobre el cielo abierto:",
+       "secuenciaCorrecta": [
+        "Jesús: «¿Porque te dije que te vi debajo de la higuera, crees?»",
+        "Le promete ver cosas mayores",
+        "Declara que verán el cielo abierto",
+        "Los ángeles suben con oraciones y bajan con bendición"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 14",
+       "explicacion": "Toda bendición de Dios nos llega por Cristo, mediante sus mensajeros celestiales.",
+       "pergamino": "Paráfrasis del capítulo 14: Jesús recordó a Natanael que había visto su oración secreta y le prometió cosas mayores. Anunció que verían el cielo abierto y los ángeles ascendiendo y descendiendo sobre el Hijo del hombre. El bautismo era una señal: los cielos están abiertos y nunca se cerrarán. Cristo une a los hombres con Dios y a Dios con los hombres."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....c......c......",
+      "...cUc....cUc.....",
+      "..cUUUc..cUUUc....",
+      ".cUUUUUccUUUUUc...",
+      "cUUURRUUUURRUUUc..",
+      "UUUUUUUUUUUUUUUUc.",
+      "UUNNNNNNNNNNNNUUU.",
+      "UNNuNNNNuNNNNuNNUU",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNuNNNNuNNNNNuNNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "En las bodas de Caná",
+   "nombreCorto": "LAS BODAS DE CANÁ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Tinaja de Caná",
+   "fuente": "Capítulo 15 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Con la primera señal en una boda, Jesús honró el hogar y manifestó su gloria.",
+   "piezaReferencia": "Juan 2:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una fiesta en Galilea",
+     "jefe": "EL MILAGRO ESPECTACULAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un escenario con luces, trompetas y una multitud boquiabierta.",
+      "mentira": "«El Mesías debe comenzar su obra con una demostración deslumbrante ante los dirigentes de Jerusalén.»",
+      "comoVencerlo": "Jesús reveló su poder en una reunión familiar, para aumentar la alegría de una boda (cap. 15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde mostró Jesús su poder por primera vez, según el capítulo?",
+       "respuestaCorrecta": "En una fiesta de bodas, en una pequeña aldea de Galilea",
+       "distractores": [
+        "Ante el Sanedrín en Jerusalén",
+        "En el templo, durante una gran fiesta según los escribas",
+        "En el desierto, delante de Juan"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Así demostró su simpatía por los hombres y su deseo de contribuir a su felicidad.",
+       "pergamino": "Paráfrasis del capítulo 15: Jesús no inició su ministerio con una gran obra delante del Sanedrín. Su poder se manifestó en una reunión familiar, en la pequeña aldea de Caná, para aumentar el placer de una boda. Así demostró su simpatía por los hombres y su deseo de contribuir a su felicidad: del desierto de la tentación salía para dar a los hombres la copa de la bendición."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 2:11):\n«Este principio de señales hizo Jesús en Caná de Galilea, y manifestó su ____.»",
+       "respuestaCorrecta": "gloria",
+       "distractores": [
+        "poder",
+        "nombre",
+        "verdad"
+       ],
+       "referencia": "Juan 2:11",
+       "explicacion": "El resultado fue que sus discípulos creyeron en él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué problema surgió durante la fiesta?",
+       "respuestaCorrecta": "Se agotó la provisión de vino",
+       "distractores": [
+        "Faltaron invitados a la ceremonia",
+        "Se descompuso la comida del banquete",
+        "Los novios no llegaron a tiempo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Que faltara en una fiesta habría sido interpretado como falta de hospitalidad.",
+       "pergamino": "Paráfrasis del capítulo 15: Era costumbre que las bodas durasen varios días. Antes de terminar, se descubrió que se había acabado el vino, algo inusitado que se interpretaría como falta de hospitalidad. María, pariente de los novios y colaboradora en los arreglos, dijo a Jesús: «Vino no tienen», como una sugerencia de que él podía suplir la necesidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 2:5, ¿qué dijo María a los que servían?",
+       "respuestaCorrecta": "Haced todo lo que os dijere",
+       "distractores": [
+        "Id a buscar vino en el pueblo",
+        "Esperad hasta que llegue su hora",
+        "Llamad al maestresala de inmediato"
+       ],
+       "referencia": "Juan 2:5",
+       "explicacion": "María confió plenamente en Jesús aunque no entendía del todo su misión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo ocurrido antes del milagro en Caná:",
+       "secuenciaCorrecta": [
+        "Jesús regresa a Galilea desde el Jordán",
+        "Es invitado con sus discípulos a una boda de parientes",
+        "Se agota el vino en la fiesta",
+        "María dice: «Vino no tienen»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "María encontró a un Hijo con el rostro cambiado, marcado por el conflicto del desierto.",
+       "pergamino": "Paráfrasis del capítulo 15: Desde el Jordán, Jesús regresó a Galilea. Debía celebrarse una boda de parientes de José y María en Caná, y fue invitado con sus discípulos. Allí volvió a ver a su madre, que lo notó distinto por las huellas del conflicto del desierto. Durante la fiesta faltó el vino, y María se lo hizo notar a Jesús."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "........uu........",
+      "........uu....E...",
+      "........uu...E.E..",
+      ".......u..u...E...",
+      "......u....u......",
+      ".....u......u.....",
+      "....uEEEEEEEEu....",
+      "...uEEREEEEREEu...",
+      "..uEEEEEEEEEEEEu..",
+      "..uEEEEeeeeEEEEu..",
+      "..uEEEEEEEEEEEEu..",
+      "...uuuuuuuuuuuu...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "«Aún no ha venido mi hora»",
+     "jefe": "EL DERECHO DE PARENTESCO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una madre orgullosa que señala a su hijo ante todos y le indica qué hacer.",
+      "mentira": "«Por ser familia, tengo derecho a dirigir tu obra.»",
+      "comoVencerlo": "Jesús era Hijo de Dios antes que hijo de María: ningún vínculo terrenal debía dirigir su misión (cap. 15)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo interpreta el capítulo la respuesta de Jesús: «¿Qué tengo yo contigo, mujer?»",
+       "respuestaCorrecta": "Como cortesía oriental, no como frialdad",
+       "distractores": [
+        "Como una reprensión áspera y despectiva",
+        "Como una negativa definitiva a ayudar",
+        "Como una señal de enojo por la interrupción"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Jesús volvió a dirigirse así a su madre en la cruz, al confiarla al discípulo más amado.",
+       "pergamino": "Paráfrasis del capítulo 15: La respuesta, por brusca que parezca, no expresaba frialdad ni falta de cortesía: la forma estaba de acuerdo con la costumbre oriental, usada con las personas a quienes se quería mostrar respeto. En la cruz, en su último acto de ternura, Jesús volvió a dirigirse a ella de la misma manera. El amor de su tono, mirada y modales interpretaba sus palabras."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 20:12):\n«Honra á tu padre y á tu ____.»",
+       "respuestaCorrecta": "madre",
+       "distractores": [
+        "hermano",
+        "maestro",
+        "pueblo"
+       ],
+       "referencia": "Éxodo 20:12",
+       "explicacion": "Todo acto de Jesús estuvo en armonía con el mandamiento que él mismo dio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro corría María, según el capítulo?",
+       "respuestaCorrecta": "Pensar que el parentesco le daba derechos sobre su misión",
+       "distractores": [
+        "Perder la fe en el anuncio del ángel de Nazaret",
+        "Olvidar a sus parientes por seguir a los discípulos",
+        "Creer que Jesús ya no la amaba como antes del Jordán allí"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "El parentesco no la colocaba en una relación espiritual distinta de cualquier otra alma humana.",
+       "pergamino": "Paráfrasis del capítulo 15: Había peligro de que María considerara que su relación con Jesús le daba derechos especiales sobre él y facultad para dirigirlo en su misión. Jesús aclaró la distinción entre su relación con ella como Hijo del hombre y como Hijo de Dios. María, como cualquier alma, podía hallar salvación solo por medio del Cordero de Dios; no poseía méritos en sí misma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 2:4, ¿qué dijo Jesús a María sobre su hora?",
+       "respuestaCorrecta": "Que aún no había venido su hora",
+       "distractores": [
+        "Que su hora llegaría al terminar la fiesta",
+        "Que su hora ya había llegado en el Jordán",
+        "Que su hora dependía de los rabinos"
+       ],
+       "referencia": "Juan 2:4",
+       "explicacion": "Cada paso de su vida terrenal seguía el plan trazado desde la eternidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el diálogo en el que Jesús aclara su misión:",
+       "secuenciaCorrecta": [
+        "María dice: «Vino no tienen»",
+        "Jesús responde: «Aún no ha venido mi hora»",
+        "Se aclara que ningún vínculo terrenal dirige su obra",
+        "María ordena a los siervos: «Haced todo lo que os dijere»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Con fe plena, María preparó el terreno sin ofenderse.",
+       "pergamino": "Paráfrasis del capítulo 15: Las palabras «aún no ha venido mi hora» indican que cada acto de Jesús cumplía el plan trazado desde la eternidad, guiado paso a paso por el Padre. Él respondía también a la expectativa de María y de su pueblo, que esperaba un Mesías con trono. Pese a ello, María confió, y el primer milagro honró su fe y fortaleció a los discípulos."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las seis tinajas",
+     "jefe": "LA ALEGRÍA QUE DEFRAUDA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una copa dorada que, al beber, se vuelve amarga.",
+      "mentira": "«Disfruta ahora lo mejor y ya verás qué viene después: el mundo siempre da primero lo bueno.»",
+      "comoVencerlo": "Los dones de Jesús son siempre frescos y nuevos; el mundo ofrece lo mejor primero y después cansancio (cap. 15)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste señaló el maestresala sobre el vino servido?",
+       "respuestaCorrecta": "Los hombres sirven lo bueno primero; Jesús, lo mejor al final",
+       "distractores": [
+        "El vino nuevo era más fuerte que el anterior según los escribas",
+        "El vino nuevo había sido traído de Jerusalén",
+        "El vino del principio era el mejor de todos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "El mundo hace lo mismo con sus dones: agrada a los ojos y fascina, pero no satisface.",
+       "pergamino": "Paráfrasis del capítulo 15: El maestresala dijo al novio: «Todo hombre pone primero el buen vino… mas tú has guardado el buen vino hasta ahora». El capítulo lo aplica: el mundo ofrece lo que agrada a los ojos pero no satisface, y lo que empieza con canto termina en cansancio. Los dones de Jesús, en cambio, son siempre frescos y nuevos, y cada uno aumenta la capacidad de gozar el siguiente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 2:7):\n«Díceles Jesús: Henchid estas ____ de agua. E hinchiéronlas hasta arriba.»",
+       "respuestaCorrecta": "tinajuelas",
+       "distractores": [
+        "vasijas",
+        "copas",
+        "tinajas grandes"
+       ],
+       "referencia": "Juan 2:7",
+       "explicacion": "Los siervos obedecieron sin entender y el agua se convirtió en vino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simbolizaban el agua y el vino del milagro?",
+       "respuestaCorrecta": "El bautismo en su muerte y el derramamiento de su sangre",
+       "distractores": [
+        "La ley de Moisés y la gracia",
+        "El Antiguo y el Nuevo Pacto sin relación entre sí en la práctica",
+        "La alegría del mundo y la tristeza del cielo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "El agua fue traída por manos humanas, pero solo la palabra de Cristo le dio virtud de dar vida.",
+       "pergamino": "Paráfrasis del capítulo 15: El don de Cristo en el festín fue un símbolo: el agua representaba el bautismo en su muerte, y el vino, el derramamiento de su sangre por los pecados del mundo. El agua la llevaron manos humanas, pero solo la palabra de Cristo podía darle virtud. Así sucedería con los ritos que señalaran su muerte: solo tienen eficacia por el poder de Cristo, obrando por la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Proverbios 20:1, ¿cómo describe el texto el vino y la cerveza?",
+       "respuestaCorrecta": "El vino es escarnecedor y la cerveza alborotadora",
+       "distractores": [
+        "El vino alegra el corazón sin peligro según los escribas",
+        "La cerveza fortalece al sabio",
+        "Ambos son bendición sin límite"
+       ],
+       "referencia": "Proverbios 20:1",
+       "explicacion": "El capítulo señala que Cristo no contradijo su propia enseñanza: el vino que proveyó era jugo puro de uva."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el milagro de las tinajas:",
+       "secuenciaCorrecta": [
+        "Jesús ordena llenar de agua las seis tinajas de piedra",
+        "Los siervos las llenan hasta arriba",
+        "Manda sacar y llevar al maestresala",
+        "El maestresala prueba un vino mejor que el anterior"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "El milagro mostró su gloria y los discípulos creyeron en él.",
+       "pergamino": "Paráfrasis del capítulo 15: Junto a la puerta había seis grandes tinajas de piedra. Jesús ordenó llenarlas de agua, y luego presentar lo sacado al maestresala. Donde había agua fluyó vino: el maestresala lo halló mejor que cualquier otro. Ni él ni los invitados sabían de dónde venía; los siervos lo sabían, y Jesús se retiró tan quedamente que ni siquiera los discípulos lo notaron."
+      }
+     ],
+     "dibujo": [
+      "....pPPPPPPPPp....",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrPrrPPp...",
+      "...pPPPPPPPPPPp...",
+      "...pPRRPPPPRRPp...",
+      "...pPPPPPPPPPPp...",
+      "SSSSSSSSSSSSSSSSSS",
+      "...pPrPrrPrPrrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrrPrPrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrPrPrrPrrPp..",
+      "....pPPPPPPPPp....",
+      ".....pPPPPPPp....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El hogar y la mesa",
+     "jefe": "LA RELIGIÓN SIN ALEGRÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura de piedra con rostro severo, sin sonrisa, rodeada de gente que huye.",
+      "mentira": "«El cristiano debe ser lóbrego y apartarse de todos: la fiesta es para el mundo.»",
+      "comoVencerlo": "Jesús honró el casamiento y llevó el Evangelio a la mesa y al hogar; el cristiano revela su alegría y su santidad en el trato (cap. 15)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "quien",
+       "enunciado": "«Como el gozo del esposo con la esposa, así se gozará contigo el Dios tuyo».\n¿Qué profeta lo anunció?",
+       "respuestaCorrecta": "Isaías",
+       "distractores": [
+        "Daniel",
+        "Jeremías",
+        "Zacarías"
+       ],
+       "referencia": "Isaías 62:5",
+       "explicacion": "El capítulo cita esta imagen nupcial para mostrar cuánto se goza Dios en su pueblo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 13:4):\n«____ en todos el matrimonio, y el lecho sin mancilla.»",
+       "respuestaCorrecta": "Honroso",
+       "distractores": [
+        "Santo",
+        "Útil",
+        "Seguro ya"
+       ],
+       "referencia": "Hebreos 13:4",
+       "explicacion": "Con su presencia en la boda, Jesús honró el casamiento como institución divina."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo sobre cómo relacionarse con quienes no conocen a Cristo?",
+       "respuestaCorrecta": "Ir donde están, sin sancionar el pecado",
+       "distractores": [
+        "Aislarse de ellos para no contaminarse",
+        "Esperar a que ellos vengan a la iglesia",
+        "Evitar toda reunión social"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Jesús buscó a la gente en las calles, las casas, las barcas, la sinagoga y en una boda, y llevaba a Dios al hogar.",
+       "pergamino": "Paráfrasis del capítulo 15: Jesús iba entre la gente como quien desea su bien: en las calles, las casas, las barcas, la sinagoga, a orillas del lago, en una boda. Preparó a sus discípulos por el trato y el contacto personal. El capítulo pide seguir su ejemplo: no apartarse de los demás, sin participar de sus locuras ni sancionar el pecado con palabras, hechos, silencio o presencia; llevar a Jesús dondequiera que se vaya."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué impresión falsa no debemos dar al mundo, según el capítulo?",
+       "respuestaCorrecta": "Que el cristiano es un ser lóbrego y sin dicha",
+       "distractores": [
+        "Que todo cristiano es rico",
+        "Que la fe elimina los problemas",
+        "Que la religión es solo para ancianos según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Doquiera reine su espíritu, morará la paz, y también el gozo, porque hay confianza serena en Dios.",
+       "pergamino": "Paráfrasis del capítulo 15: El capítulo advierte contra dar la impresión falsa de que los cristianos son un pueblo lóbrego. Con los ojos fijos en Jesús vemos al Redentor compasivo y recibimos luz de su rostro; donde reina su espíritu hay paz y gozo. Los seguidores de Jesús no son estatuas sino hombres y mujeres vivientes, que reflejan sobre otros la luz que brilla sobre ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del capítulo 15:",
+       "secuenciaCorrecta": [
+        "Jesús honra el casamiento y las reuniones de inocente gozo social",
+        "El matrimonio simboliza la unión de Cristo con su pueblo",
+        "La alegría de las bodas anticipa la cena del Cordero",
+        "El cristiano refleja con obras la luz de Cristo ante los demás"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 15",
+       "explicacion": "Su alegría simbolizaba el gozo de llevar a la Esposa a la casa del Padre.",
+       "pergamino": "Paráfrasis del capítulo 15: Al asistir a la boda, Jesús honró el matrimonio como institución divina. En ambos Testamentos esa relación representa la unión tierna y sagrada de Cristo con su pueblo; la alegría de las bodas anuncia el día en que llevará a la Esposa a la casa del Padre y se celebrará la cena de las bodas del Cordero. Por eso, quien lo conoce refleja con obras la luz de Cristo."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G......S",
+      "......GGGGG......S",
+      ".....FFFFFFF.....S",
+      ".....FRFFFRF.....S",
+      ".....FbbbbbF.....S",
+      "......bbbbb......S",
+      "...rrrrrrrrrrr..FS",
+      "..rrrrrGrrrrrrrFFS",
+      ".FrrrrrGrrrrrr...S",
+      "..rrrrrGrrrrr....S",
+      "WWW.rrrrrrrrr....S",
+      "WKW.rrrrrrrrr....S",
+      ".W..bb.....bb....S",
+      "....bb.....bb....."
+     ]
+    }
+   ]
   }
  ]
 }

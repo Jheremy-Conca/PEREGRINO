@@ -86,7 +86,7 @@ export class Biblioteca extends Phaser.Scene{
    const t=T(P,190,y-28,e.t,{fontSize:e.t.length>24?'7px':'9px',color:on?'#f4e4bc':'#8a86a0',wordWrap:{width:290},lineSpacing:4});
    const s=T(P,190,y-4,e.sub,{fontSize:'6px',color:on?'#c9b98f':'#6a6c80',wordWrap:{width:290},lineSpacing:4});
    T(P,340,y-40,e.tag||'',{fontSize:'5px',color:on?'#a79bd6':'#4a4468'}).setOrigin(1,.5);
-   if(on&&NAV.libro===e.id)T(P,340,y-24,'ÚLTIMO: '+(ETQ[e.id]==='creencia'?'CREENCIA ':'CAP. ')+(NAV.b+1),{fontSize:'6px',color:'#f2b632'}).setOrigin(1,.5);
+   if(on&&NAV.libro===e.id)T(P,48,y-41,'ÚLTIMO: '+(ETQ[e.id]==='creencia'?'CREENCIA ':'CAP. ')+(NAV.b+1),{fontSize:'6px',color:'#f2b632'}).setOrigin(0,.5);
    if(on){
     T(P,190,y+24,av.c+'/'+e.total+' '+(ETQ[e.id]==='creencia'?'creencias':'capítulos')+' · '+av.s+' estrellas',{fontSize:'7px',color:'#3fd1b0'});
     const w=290,x0=45;P.add.rectangle(x0+w/2,y+40,w,6,0x4a3f78);if(av.c>0)P.add.rectangle(x0+(w*av.c/e.total)/2,y+40,w*av.c/e.total,6,e.col)

@@ -125,7 +125,7 @@ Para buscar el texto de un versículo: `python3 herramientas/texto_biblico.py "J
 - Probar en un móvil real: saltos, esquivar, tamaños de letra.
 - Capítulos 43 en adelante de *El Deseado de todas las gentes*.
 - *El conflicto de los siglos*.
-- Dibujos propios para los jefes de *El Deseado* (hoy son provisionales).
+- Dibujos totalmente nuevos para los jefes de *El Deseado* (hoy cada jefe es único: parte de un dibujo existente y se diferencia con `herramientas/diferenciar_jefes.py`).
 - Cuentas y progreso en la nube (Supabase) y app nativa (Capacitor).
 
 Detalle completo en [`CONTEXTO.md`](CONTEXTO.md).

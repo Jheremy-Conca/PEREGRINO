@@ -12704,6 +12704,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 34,
+   "nombre": "La invitación",
+   "nombreCorto": "LA INVITACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Yugo Suave",
+   "fuente": "Capítulo 34 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+   "piezaReferencia": "Mateo 11:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Venid a mí",
+     "jefe": "EL PESO DEL PECADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre doblado bajo un fardo de piedra con cadenas que arrastra por el camino.",
+      "mentira": "«Esta carga es tuya y nadie puede quitártela: aguántala solo.»",
+      "comoVencerlo": "Cristo tomó nuestro lugar y lleva la culpa y los cuidados de quien se los confía (cap. 34)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes pueden acudir a la invitación «Venid a mí»?",
+       "respuestaCorrecta": "Todos los cansados y cargados, lo sepan o no",
+       "distractores": [
+        "Solo los pecadores públicos y los publicanos",
+        "Únicamente los discípulos que ya lo siguen",
+        "Los fariseos que cumplen todos los ritos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "Todos están agobiados con cargas que solo Cristo puede quitar.",
+       "pergamino": "Paráfrasis del capítulo 34: Jesús invitó a escribas y rabinos, que sentían un vacío que los ritos no llenaban, y a publicanos y pecadores, que ocultaban desconfianza y temor tras los placeres. Sépanlo o no, todos los seres humanos están cansados y cargados con cosas que solo Cristo puede suprimir."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 53:6):\n«...mas Jehová ____ en él el pecado de todos nosotros.»",
+       "respuestaCorrecta": "cargó",
+       "distractores": [
+        "puso ya",
+        "echó",
+        "dejó"
+       ],
+       "referencia": "Isaías 53:6",
+       "explicacion": "El Ser sin pecado tomó nuestro lugar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la carga más pesada que llevamos, según el capítulo?",
+       "respuestaCorrecta": "La carga del pecado",
+       "distractores": [
+        "La carga de la pobreza",
+        "La carga de la enfermedad",
+        "La carga del trabajo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "Si se nos deja solos con ella, nos aplastará.",
+       "pergamino": "Paráfrasis del capítulo 34: La carga más pesada es la del pecado; abandonados a nosotros mismos, nos aplastaría. Pero el Ser sin pecado tomó nuestro lugar, llevó la carga de nuestra culpabilidad y la quitará de nuestros hombros cansados. También lleva la congoja y el pesar de quien se los confía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 2:18, ¿para qué es poderoso Jesús?",
+       "respuestaCorrecta": "Para socorrer a los que son tentados",
+       "distractores": [
+        "Para evitar que lleguemos a ser tentados",
+        "Para tentar a quienes de verdad lo siguen",
+        "Para castigar con dureza a todo tentado"
+       ],
+       "referencia": "Hebreos 2:18",
+       "explicacion": "Sabe por experiencia nuestras debilidades."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo recibimos el alivio de Cristo:",
+       "secuenciaCorrecta": [
+        "Reconocemos que estamos cansados y cargados",
+        "Acudimos a Jesús con nuestra necesidad",
+        "Él quita la carga de nuestra culpa",
+        "Nos lleva sobre su corazón y nos da descanso"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "Cuanto más pesadas nuestras cargas, más bienaventurado el descanso.",
+       "pergamino": "Paráfrasis del capítulo 34: Cristo invita a presentarle cada ansiedad y prueba. Cuanto más débiles e impotentes nos reconocemos, más fuertes somos en su fortaleza. Él ve nuestras debilidades, nos vela tembloroso y nos lleva sobre su corazón mientras descargamos en él lo que no podemos llevar."
+      }
+     ],
+     "dibujo": [
+      "........A.........",
+      ".......A.A........",
+      "........A.........",
+      ".......A..........",
+      "........K.........",
+      ".....ggggggg......",
+      "...ggggggggggg....",
+      "..gggRRgggRRggg...",
+      "..ggggggggggggggg.",
+      "..ggggKKKKggggg.gg",
+      "...ggggggggggg..g.",
+      "....gggggggggggg..",
+      "......bbbbb.......",
+      ".....bbbbbbb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El yugo de Cristo",
+     "jefe": "LA SERVIDUMBRE DEL MUNDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un amo disfrazado que enyuga a sus esclavos con aplausos, cadenas doradas y deudas.",
+      "mentira": "«Sirve a la norma del mundo y serás feliz.»",
+      "comoVencerlo": "El yugo de Cristo, la ley de amor, nos libra del yugo agobiante de la ambición mundana (cap. 34)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el yugo que Jesús ofrece?",
+       "respuestaCorrecta": "El servicio a Dios mediante su ley de amor",
+       "distractores": [
+        "Un castigo por el pecado pasado",
+        "Una carga de ritos y tradiciones según los escribas",
+        "La esclavitud bajo el imperio"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "El yugo es un instrumento de servicio para trabajar con Cristo.",
+       "pergamino": "Paráfrasis del capítulo 34: El yugo se pone a los bueyes para el trabajo; así Cristo nos llama a servir mientras dure la vida, como colaboradores suyos. El yugo que nos liga al servicio es la ley de Dios, la gran ley de amor revelada en el Edén, proclamada en el Sinaí y escrita en el corazón en el nuevo pacto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 11:30):\n«Porque mi yugo es ____, y ligera mi carga.»",
+       "respuestaCorrecta": "fácil",
+       "distractores": [
+        "suave",
+        "justo",
+        "leve"
+       ],
+       "referencia": "Mateo 11:30",
+       "explicacion": "El yugo de Cristo alivia en vez de agobiar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué sufren tanto quienes tratan de alcanzar la norma del mundo?",
+       "respuestaCorrecta": "Porque su servicio hiere la conciencia y los agobia",
+       "distractores": [
+        "Porque Dios los castiga por ser ricos",
+        "Porque el mundo siempre los rechaza",
+        "Porque no tienen tiempo para descansar según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "La congoja continua desgasta las fuerzas vitales.",
+       "pergamino": "Paráfrasis del capítulo 34: Muchos eligieron el servicio del mundo, aceptaron sus perplejidades y adoptaron sus costumbres; así su carácter queda mancillado y su vida se vuelve carga agobiadora. Para satisfacer la ambición y los deseos mundanales hieren la conciencia y suman remordimiento. Cristo los invita a dejar ese yugo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 6:34, ¿por qué no debemos congojarnos?",
+       "respuestaCorrecta": "Basta al día su propio afán",
+       "distractores": [
+        "Porque mañana todo será fácil",
+        "Porque Dios no se preocupa",
+        "Porque el día no tiene afán"
+       ],
+       "referencia": "Mateo 6:34",
+       "explicacion": "Lo demás les será añadido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se aligera la carga de la vida:",
+       "secuenciaCorrecta": [
+        "Se pone a un lado el yugo de servidumbre al mundo",
+        "Se acepta el yugo de Cristo",
+        "Se busca primero el reino de Dios y su justicia",
+        "Se ve desvanecer la perplejidad y aparece una senda clara"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "Dios tiene mil maneras de proveernos de las que nada sabemos.",
+       "pergamino": "Paráfrasis del capítulo 34: La congoja es ciega y no discierne lo futuro, pero Jesús ve el fin desde el principio y tiene preparado un camino en toda dificultad. Quienes ponen el servicio y la honra de Dios en primer lugar verán desvanecerse las perplejidades y percibirán una senda clara ante sus pies."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....c......c......",
+      "...cUc....cUc.....",
+      "..cUUUc..cUUUc....",
+      ".cUUUUUccUUUUUc...",
+      "cUUURRUUUURRUUUc..",
+      "UUUUUUUUUUUUUUUUc.",
+      "UUNNNNNNNNNNNNUUU.",
+      "UNNuNNNNuNNNNuNNUU",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNuNNNNuNNNNNuNNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Aprended de mí",
+     "jefe": "EL AMOR A SÍ MISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un espejo gigante frente a un hombre que no ve a nadie más y cuya paz se agrieta.",
+      "mentira": "«Eres lo más importante: busca siempre el puesto más alto.»",
+      "comoVencerlo": "El amor a sí mismo trae inquietud; la mansedumbre y la entrega a Cristo traen paz (cap. 34)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa entrar en la escuela de Cristo?",
+       "respuestaCorrecta": "Aprender su mansedumbre y humildad",
+       "distractores": [
+        "Estudiar solo la teología",
+        "Ocupar los puestos de honor",
+        "Retirarse del trabajo diario según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "La redención prepara el alma para el cielo conociendo a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 34: La redención es el proceso por el cual el alma se prepara para el cielo; significa conocer a Cristo y emanciparse de ideas, costumbres y prácticas aprendidas en la escuela del príncipe de las tinieblas. El alma debe ser librada de todo lo que se opone a la lealtad a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 11:29):\n«Aprended de mí, que soy ____ y humilde de corazón.»",
+       "respuestaCorrecta": "manso",
+       "distractores": [
+        "sabio",
+        "justo",
+        "santo"
+       ],
+       "referencia": "Mateo 11:29",
+       "explicacion": "Su corazón vivía en perfecta armonía con Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué muchos creyentes tienen un corazón angustiado?",
+       "respuestaCorrecta": "Temen entregarse del todo a Dios",
+       "distractores": [
+        "Piensan que Dios los ha olvidado por completo",
+        "No conocen las Escrituras ni sus promesas",
+        "Creen que la ley de Dios es demasiado pesada"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "El amor a sí mismo es lo que trae inquietud.",
+       "pergamino": "Paráfrasis del capítulo 34: Cristo, en perfecta armonía con Dios, tenía perfecta paz: no lo halagaban los aplausos ni lo deprimían las censuras. Muchos que profesan seguirle tienen corazón ansioso porque rehúyen las consecuencias de una entrega total. A menos que se rindan así, no podrán hallar paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 26:3, ¿a quién guarda Dios en completa paz?",
+       "respuestaCorrecta": "A aquel cuyo pensamiento en Dios persevera",
+       "distractores": [
+        "Al que acumula riquezas",
+        "Al que nunca sufre pruebas según los escribas",
+        "Al que domina a los demás"
+       ],
+       "referencia": "Isaías 26:3",
+       "explicacion": "La paz viene de confiar en Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hacia la paz de Cristo:",
+       "secuenciaCorrecta": [
+        "Nacemos de lo alto y recibimos el sentir de Cristo",
+        "Dejamos de buscar el puesto más elevado",
+        "Nos sentamos a sus pies a aprender de él",
+        "Poseemos nuestra alma con paciencia y hallamos reposo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "El valor de la obra está en proporción con el Espíritu impartido.",
+       "pergamino": "Paráfrasis del capítulo 34: Cuando hayamos nacido de lo alto tendremos el sentir que hubo en Jesús y no buscaremos el puesto más elevado. El valor de nuestra obra no está en la ostentación ni en el celo en nuestra propia fuerza, sino en el impartimiento del Espíritu Santo. La confianza en Dios trae paciencia."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "........uu........",
+      "........uu....E...",
+      "........uu...E.E..",
+      ".......u..u...E...",
+      "......u....u......",
+      ".....u......u.....",
+      "....uEEEEEEEEu....",
+      "...uEEREEEEREEu...",
+      "..uEEEEEEEEEEEEu..",
+      "..uEEEEeeeeEEEEu..",
+      "..uEEEEEEEEEEEEu..",
+      "...uuuuuuuuuuuu...",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El descanso eterno",
+     "jefe": "LA ANSIEDAD DEL ALMA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena sin fin y un hombre que se retuerce las manos mientras llueve ceniza.",
+      "mentira": "«Todo depende de ti: no descansarás hasta resolverlo todo.»",
+      "comoVencerlo": "En perfecta entrega a Cristo hay descanso perfecto; aquí empieza el cielo (cap. 34)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Dios a Moisés cuando éste pidió conocer su camino?",
+       "respuestaCorrecta": "«Mi rostro irá contigo, y te haré descansar»",
+       "distractores": [
+        "«Te daré la tierra prometida»",
+        "«Serás libre de todo trabajo»",
+        "«Te enviaré un ángel poderoso» según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "El que anda por el camino de los mandamientos anda con Cristo.",
+       "pergamino": "Paráfrasis del capítulo 34: Cuando Moisés oró «muéstrame ahora tu camino», el Señor respondió: «Mi rostro irá contigo, y te haré descansar». El que anda en el camino de los mandamientos de Dios anda en compañía de Cristo, y en su amor el corazón descansa. Ninguna cosa del mundo puede entristecer a quien Jesús alegra con su presencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 6:16):\n«...preguntad por las sendas ____, cuál sea el buen camino, y andad por él.»",
+       "respuestaCorrecta": "antiguas",
+       "distractores": [
+        "rectas ya",
+        "largas",
+        "viejas"
+       ],
+       "referencia": "Jeremías 6:16",
+       "explicacion": "La senda buena conduce al descanso del alma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo la vida enredada del creyente?",
+       "respuestaCorrecta": "Un modelo que el Artífice desentraña para su gloria",
+       "distractores": [
+        "Un laberinto sin salida ni solución alguna para él",
+        "Un castigo permanente por todas sus faltas pasadas",
+        "Un misterio que nadie jamás podrá llegar a entender"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "En la perfecta aquiescencia hay descanso perfecto.",
+       "pergamino": "Paráfrasis del capítulo 34: Nuestra vida puede parecer enredada, pero al confiarnos al sabio Artífice Maestro él desentrañará el modelo de vida y carácter que sea para su gloria. Ese carácter, que expresa el carácter de Cristo, será recibido en el Paraíso de Dios, donde los miembros de una raza renovada andarán con él en vestiduras blancas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 7:17, ¿qué hará Dios con las lágrimas?",
+       "respuestaCorrecta": "Limpiará toda lágrima de los ojos",
+       "distractores": [
+        "Las contará una por una",
+        "Las guardará en un frasco según los escribas",
+        "Las dejará para siempre"
+       ],
+       "referencia": "Apocalipsis 7:17",
+       "explicacion": "El Cordero guiará a fuentes vivas de aguas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descanso que empieza aquí y culmina allá:",
+       "secuenciaCorrecta": [
+        "Respondemos a la invitación: «Venid, aprended de mí»",
+        "Comenzamos aquí la vida eterna",
+        "Andamos con Jesús, llenos de su amor y su presencia",
+        "Ante el trono nos pastorea el Cordero a fuentes vivas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 34",
+       "explicacion": "El cielo consiste en acercarse incesantemente a Dios por Cristo.",
+       "pergamino": "Paráfrasis del capítulo 34: Al entrar por Jesús en el descanso empezamos a disfrutar del cielo. Respondemos a su invitación y comenzamos la vida eterna. Cuanto más conozcamos a Dios, más intensa será nuestra felicidad. Aquí recibimos lo que la naturaleza humana puede soportar, pero lo que nos espera más allá es mucho mayor."
+      }
+     ],
+     "dibujo": [
+      "..a.....GgG....a..",
+      ".aAa...G.G.G..aAa.",
+      ".aAAa..FFFFF.aAAa.",
+      "aAAAa..FRFRF.aAa..",
+      "aAAAAa.FFFFF.aA...",
+      "aAAA.aVVVVVVVa....",
+      ".aA..VVVVVVVVV....",
+      ".a..FVVVVVVVVVF...",
+      "....VVVVVGVVVV....",
+      "....VVVVVVVVVV....",
+      "...VVVVVVVVVVVV...",
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      "....A...A.....A..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "nombre": "«Calla, enmudece»",
+   "nombreCorto": "CALLA, ENMUDECE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Barca de la Calma",
+   "fuente": "Capítulo 35 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "Y levantándose, increpó al viento, y dijo á la mar: Calla, enmudece. Y cesó el viento, y fué hecha grande bonanza.",
+   "piezaReferencia": "Marcos 4:39",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La tempestad en el lago",
+     "jefe": "LA TEMPESTAD DEL LAGO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un barco azotado por olas negras bajo un rayo que revela a un hombre dormido en la popa.",
+      "mentira": "«Tus fuerzas bastan: no despiertes al Maestro.»",
+      "comoVencerlo": "Cuando se agota el esfuerzo propio, clamar a Cristo nunca es en vano (cap. 35)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús quiso cruzar el lago aquel anochecer?",
+       "respuestaCorrecta": "Estaba agotado y buscó un lugar solitario",
+       "distractores": [
+        "Para huir de los fariseos de Jerusalén ya",
+        "Para sanar a los enfermos de Gádara",
+        "Para visitar a su familia en Nazaret"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Había enseñado todo el día y apenas comió o descansó.",
+       "pergamino": "Paráfrasis del capítulo 35: Tras un día de parábolas, enseñanza y sanidades, con las críticas de los fariseos agravando su labor, Jesús estaba tan cansado que resolvió retirarse a algún lugar solitario al otro lado del lago. Despidió a la multitud y se acostó en la popa del barco, donde se quedó dormido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 4:40):\n«¿Por qué estáis así ____? ¿Cómo no tenéis fe?»",
+       "respuestaCorrecta": "amedrentados",
+       "distractores": [
+        "asustados ya",
+        "turbados",
+        "cansados"
+       ],
+       "referencia": "Marcos 4:40",
+       "explicacion": "Su temor reveló su falta de confianza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron primero los discípulos al estallar la tempestad?",
+       "respuestaCorrecta": "Lucharon solos con su habilidad y olvidaron a Jesús",
+       "distractores": [
+        "Despertaron a Jesús de inmediato para pedirle ayuda",
+        "Oraron todos juntos con calma y esperaron su respuesta",
+        "Regresaron remando a la orilla con todas sus fuerzas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Únicamente al desesperar de lo que podían hacer, se volvieron a él.",
+       "pergamino": "Paráfrasis del capítulo 35: Aquellos valientes pescadores habían guiado su barco a puerto en muchas tempestades, pero ahora su fuerza y habilidad no valían nada. Absortos en sus esfuerzos se olvidaron de que Jesús estaba a bordo. Solo cuando reconocieron vanas sus labores, se acordaron de Aquel por cuya orden habían zarpado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 4:38, ¿qué dijeron los discípulos al despertarlo?",
+       "respuestaCorrecta": "«¿No tienes cuidado que perecemos?»",
+       "distractores": [
+        "«Maestro, enséñanos a orar»",
+        "«Señor, manda que bajemos»",
+        "«Despierta, el sol ha salido» según los escribas"
+       ],
+       "referencia": "Marcos 4:38",
+       "explicacion": "Dudaron de su cuidado aunque estaba con ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena de la tempestad:",
+       "secuenciaCorrecta": [
+        "Jesús duerme en la popa mientras estalla el viento",
+        "Los discípulos luchan con las olas y desesperan",
+        "Clamaron: «Señor, sálvanos, que perecemos»",
+        "Jesús se levanta y ordena al mar: «Calla, enmudece»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Nunca dio un alma expresión a este clamor sin que fuese oído.",
+       "pergamino": "Paráfrasis del capítulo 35: Los discípulos clamaron al Maestro entre la oscuridad y el rugido del huracán. Al resplandor de un rayo vieron la paz del cielo en su rostro. Jesús se levantó, alzó la mano y dijo al mar airado: «Calla, enmudece». La tempestad cesó, las olas reposaron y las estrellas volvieron a brillar."
+      }
+     ],
+     "dibujo": [
+      "....pPPPPPPPPp....",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrPrrPPp...",
+      "...pPPPPPPPPPPp...",
+      "...pPRRPPPPRRPp...",
+      "...pPPPPPPPPPPp...",
+      "SSSSSSSSSSSSSSSSSS",
+      "...pPrPrrPrPrrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrrPrrPrPrPp..",
+      "...pPPPPPPPPPPp...",
+      "...pPrPrPrrPrrPp..",
+      "....pPPPPPPPPp....",
+      ".....pPPPPPPp....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La paz de Jesús",
+     "jefe": "EL TEMOR SIN FE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube negra con ojos sobre un barco donde un hombre tranquilo extiende la mano.",
+      "mentira": "«Si Jesús durmiera de verdad, no le importarías.»",
+      "comoVencerlo": "Jesús descansaba en la fe, confiando en el Padre; nosotros hemos de confiar en él (cap. 35)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué descansaba Jesús durante la tempestad?",
+       "respuestaCorrecta": "En la fe en el amor y cuidado del Padre",
+       "distractores": [
+        "En su poder de dueño del mar",
+        "En la habilidad de los pescadores según los escribas",
+        "En que la tormenta pasaría pronto"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "No dijo: «No puedo yo de mí mismo hacer nada» por casualidad.",
+       "pergamino": "Paráfrasis del capítulo 35: Jesús no confiaba en la posesión de la omnipotencia: había depuesto ese poder y decía «No puedo yo de mí mismo hacer nada». Confiaba en el poder del Padre y descansaba en la fe en el amor y cuidado de Dios. La palabra que calmó la tempestad era el poder de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 4:41):\n«¿Quién es éste, que aun el viento y la ____ le obedecen?»",
+       "respuestaCorrecta": "mar",
+       "distractores": [
+        "lluvia",
+        "nube",
+        "tierra"
+       ],
+       "referencia": "Marcos 4:41",
+       "explicacion": "La multitud presenció el milagro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué revelaron los discípulos con su temor en el peligro?",
+       "respuestaCorrecta": "Su incredulidad, pues buscaron salvarse a sí mismos",
+       "distractores": [
+        "Su valentía para enfrentar el mar según los escribas",
+        "Su amor por la barca y las redes",
+        "Su obediencia a la voz de Jesús"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Si hubiesen confiado en él, habrían sido guardados en paz.",
+       "pergamino": "Paráfrasis del capítulo 35: Si los discípulos hubiesen confiado en Jesús, habrían sido guardados en paz. Su temor en el tiempo de peligro reveló su incredulidad: en sus esfuerzos por salvarse se olvidaron de Jesús, y solo cuando desesperaron de lo que podían hacer, se volvieron a él y pudo ayudarles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 107:29, ¿qué hace Dios con la tempestad?",
+       "respuestaCorrecta": "La hace parar en sosiego",
+       "distractores": [
+        "La lleva a otro lugar ya",
+        "La deja pasar sola",
+        "La envía de nuevo"
+       ],
+       "referencia": "Salmos 107:29",
+       "explicacion": "Sus ondas se apaciguan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena nuestra experiencia con las tempestades de la vida:",
+       "secuenciaCorrecta": [
+        "Nos rodean las tentaciones y batallamos solos",
+        "Confiamos en nuestra propia fuerza hasta perder la esperanza",
+        "Nos acordamos de Jesús y clamamos a él",
+        "Él nos da la ayuda que necesitamos en la mejor manera"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "En la tierra o en el mar, con el Salvador en el corazón no hay que temer.",
+       "pergamino": "Paráfrasis del capítulo 35: Cuántas veces vivimos lo que vivieron los discípulos: batallamos solos con la tormenta, olvidando a Aquel que puede ayudarnos, hasta que nos acordamos de Jesús. Si clamamos a él para que nos salve, no clamaremos en vano; aunque reprende con tristeza nuestra incredulidad, nunca deja de darnos la ayuda que necesitamos."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G......S",
+      "......GGGGG......S",
+      ".....FFFFFFF.....S",
+      ".....FRFFFRF.....S",
+      ".....FbbbbbF.....S",
+      "......bbbbb......S",
+      "...rrrrrrrrrrr..FS",
+      "..rrrrrGrrrrrrrFFS",
+      ".FrrrrrGrrrrrr...S",
+      "..rrrrrGrrrrr....S",
+      "WWW.rrrrrrrrr....S",
+      "WKW.rrrrrrrrr....S",
+      ".W..bb.....bb....S",
+      "....bb.....bb....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los endemoniados de Gádara",
+     "jefe": "LA LEGIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Dos figuras encadenadas entre tumbas que se mueven como fieras bajo una luna fría.",
+      "mentira": "«Estos hombres no tienen remedio: huye de ellos.»",
+      "comoVencerlo": "Jesús libró a los endemoniados: solo en su presencia hay salvaguardia contra Satanás (cap. 35)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Jesús ante los endemoniados que corrían hacia él?",
+       "respuestaCorrecta": "No huyó: levantó su mano y los detuvo con autoridad",
+       "distractores": [
+        "Se retiró al barco con los discípulos según los escribas",
+        "Los dejó pasar sin mirarlos",
+        "Pidió ayuda a los gadarenos"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Les ordenó a los espíritus inmundos que saliesen.",
+       "pergamino": "Paráfrasis del capítulo 35: Desde las tumbas, dos hombres corrieron hacia ellos con cadenas rotas colgando de sus cuerpos, tan deformados por los demonios que parecían fieras. Los discípulos huyeron, pero Jesús, que había calmado la tempestad y vencido a Satanás, levantó la mano y los hombres no pudieron acercarse más."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 5:9):\n«...Legión me llamo; porque somos ____.»",
+       "respuestaCorrecta": "muchos",
+       "distractores": [
+        "pocos",
+        "fuertes",
+        "feroces"
+       ],
+       "referencia": "Marcos 5:9",
+       "explicacion": "El poder del mal es grande, pero no vence a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el capítulo sobre las profundidades de la degradación?",
+       "respuestaCorrecta": "Muestran lo que la humanidad llegaría a ser bajo Satanás",
+       "distractores": [
+        "Muestran el castigo de Dios sobre algunos según los escribas",
+        "Muestran una enfermedad común y curable",
+        "Muestran un caso sin esperanza"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Cristo vino a librar a los hombres del poder de Satanás.",
+       "pergamino": "Paráfrasis del capítulo 35: Aquellos míseros seres de los sepulcros, esclavos de pasiones indomables, representan lo que la humanidad llegaría a ser entregada a la jurisdicción satánica. Satanás enajena los sentidos, debilita el cuerpo, oscurece el intelecto y degrada el alma. Los hombres se entregan a él al rechazar la invitación del Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 57:20, ¿a qué se parecen los impíos?",
+       "respuestaCorrecta": "A la mar en tempestad que no puede estarse quieta",
+       "distractores": [
+        "A un árbol seco en el desierto según los escribas",
+        "A una nube sin agua",
+        "A un río que se desborda"
+       ],
+       "referencia": "Isaías 57:20",
+       "explicacion": "Sin paz con Dios no hay quietud."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la liberación de los endemoniados:",
+       "secuenciaCorrecta": [
+        "Dos hombres furiosos corren hacia Jesús desde las tumbas",
+        "Jesús levanta su mano y ordena a los espíritus que salgan",
+        "Los demonios entran en la piara y esta cae al lago",
+        "Los hombres, vestidos y sanos, glorifican a Dios a sus pies"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Había amanecido en sus mentes.",
+       "pergamino": "Paráfrasis del capítulo 35: Con autoridad Jesús ordenó salir a los espíritus inmundos. La piara se despeñó al lago, y un cambio maravilloso se verificó en los hombres: sus ojos brillaron de inteligencia, sus rostros se volvieron benignos, y con alegres voces alabaron a Dios por su liberación."
+      }
+     ],
+     "dibujo": [
+      "...V....VV...V....",
+      "..VVV..VVVV.VVV...",
+      ".VVRVV.VRRV.VRVV..",
+      ".VVVVVVVVVVVVVVV..",
+      "VVRVRVVNNNVVRVRVV.",
+      ".VVVVVNNNNNVVVVV.S",
+      "..VVNNNNNNNNNVV.S.",
+      "S.VNNNNNNNNNNNV.S.",
+      ".S.NNRNNNNNRNN.S..",
+      "..SNNNNNNNNNNNS...",
+      "...NNNNNNNNNNN....",
+      "..AANNNNNNNNNAA...",
+      "..AA.NN.NN.NN.AA..",
+      ".AAAA........AAAA."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los primeros misioneros",
+     "jefe": "EL INTERÉS TERRENAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un mercader que cuenta monedas sobre el mar mientras una luz queda sin recibirse.",
+      "mentira": "«Vale más tu ganancia que esa gracia: que se vaya.»",
+      "comoVencerlo": "Los gadarenos pidieron a Jesús que se fuera; los sanados llevaron luz a Decápolis (cap. 35)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los gadarenos pidieron a Jesús que se apartara?",
+       "respuestaCorrecta": "Temieron la pérdida de sus intereses terrenales",
+       "distractores": [
+        "Porque no creyeron en el milagro",
+        "Porque lo tomaron por un espía romano según los escribas",
+        "Porque querían honrarlo en su pueblo"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Trataron como intruso al que había vencido al príncipe de las tinieblas.",
+       "pergamino": "Paráfrasis del capítulo 35: A la gente le pareció de mayor importancia la pérdida de los cerdos que la liberación de los cautivos de Satanás. Estaban absortos en las cosas terrenales; el pesar por su pérdida cegó sus ojos a la misericordia del Salvador. Temiendo la ruina financiera resolvieron librarse de su presencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 5:19):\n«...cuéntales cuán grandes cosas el Señor ha hecho ____.»",
+       "respuestaCorrecta": "contigo",
+       "distractores": [
+        "en ti",
+        "por ti",
+        "por todos"
+       ],
+       "referencia": "Marcos 5:19",
+       "explicacion": "Su testimonio personal era su misión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué encargo dio Jesús a los hombres sanados?",
+       "respuestaCorrecta": "Ir a sus casas y contar lo que el Señor hizo por ellos",
+       "distractores": [
+        "Seguirlo en la barca como discípulos",
+        "Callar lo ocurrido para no causar alarma según los escribas",
+        "Esperar su regreso en las tumbas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Fueron los primeros misioneros enviados a Decápolis.",
+       "pergamino": "Paráfrasis del capítulo 35: Los sanados deseaban quedarse con su libertador, pero Jesús los mandó a sus casas a contar cuán grandes cosas había hecho el Señor. Tan pronto como Jesús les señaló su deber, estuvieron listos para obedecer. Fueron por toda Decápolis declarando su poder salvador, y recibieron mayor bendición que si se hubieran quedado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Juan 1:3, ¿qué anunciamos nosotros?",
+       "respuestaCorrecta": "Lo que hemos visto y oído",
+       "distractores": [
+        "Lo que otros nos han contado",
+        "Lo que imaginamos del cielo",
+        "Lo que dice la tradición"
+       ],
+       "referencia": "1 Juan 1:3",
+       "explicacion": "El testimonio propio es el que Cristo pide."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo la luz volvió a Gádara:",
+       "secuenciaCorrecta": [
+        "Los gadarenos piden a Jesús que se aleje",
+        "Los sanados cuentan su experiencia en Decápolis",
+        "La gente se maravilla y se abre la puerta del Evangelio",
+        "Jesús vuelve y miles oyen el mensaje de salvación"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 35",
+       "explicacion": "Satanás procuraba apartarlos del Salvador, pero dirigió su atención a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 35: Al destruir los cerdos, Satanás quería apartar a la gente de Cristo, pero el incidente despertó a toda la comarca. Los que habían sido agentes de las tinieblas fueron conductos de luz. Cuando Jesús volvió a Decápolis, durante tres días miles de la región oyeron el mensaje de salvación."
+      }
+     ],
+     "dibujo": [
+      "......GGGGG.......",
+      ".....UGUGUGU......",
+      "....UGUGUGUGU.....",
+      "....UFFFFFFFU.....",
+      "....UFKFFFKFU.....",
+      "....UFFFFFFFU.....",
+      "....UG.FFF.GU.....",
+      "....UG.gGg.GU.....",
+      "...WWGGGGGGGWW....",
+      "..FWWWWWWWWWWWF.B.",
+      ".F.WWWWWWWWWWW..B.",
+      "...WWWWGWWWWWW.BB.",
+      "...WWWWWWWWWWW.B..",
+      "....FF.....FF..B.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "nombre": "El toque de la fe",
+   "nombreCorto": "EL TOQUE DE LA FE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Orla del Manto",
+   "fuente": "Capítulo 36 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Y él le dijo: Hija, tu fe te ha hecho salva: ve en paz, y queda sana de tu azote.",
+   "piezaReferencia": "Marcos 5:34",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El príncipe de la sinagoga",
+     "jefe": "LA DILACIÓN QUE IMPACIENTA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un padre que tironea la túnica de Jesús mientras la multitud lo retiene a cada paso.",
+      "mentira": "«Si Jesús se detiene, tu hija morirá: no creas ya.»",
+      "comoVencerlo": "Jesús dijo a Jairo: «No temas, cree solamente», y la fe prevaleció sobre el mensaje de muerte (cap. 36)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Jairo a Jesús?",
+       "respuestaCorrecta": "Que pusiera las manos sobre su hija moribunda",
+       "distractores": [
+        "Que predicara en su sinagoga",
+        "Que sanara a su esposa",
+        "Que lo defendiera de los rabinos según los escribas"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Los discípulos se sorprendieron de que Jesús accediera al altivo rabino.",
+       "pergamino": "Paráfrasis del capítulo 36: Jairo, príncipe de la sinagoga, se arrojó angustiado a los pies de Jesús: «Mi hija está a la muerte: ven y pondrás las manos sobre ella». Jesús se encaminó de inmediato; los discípulos se sorprendieron de verlo acceder a la súplica del altivo rabino, pero lo acompañaron, y la multitud los siguió."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 5:36):\n«...No temas, cree ____.»",
+       "respuestaCorrecta": "solamente",
+       "distractores": [
+        "firmemente",
+        "siempre",
+        "ahora"
+       ],
+       "referencia": "Marcos 5:36",
+       "explicacion": "La fe vence al temor aun ante la noticia de muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Jesús al saber que la niña ya había muerto?",
+       "respuestaCorrecta": "Dijo: «No temas, cree solamente, y será salva»",
+       "distractores": [
+        "Dio media vuelta, pues era inútil según los escribas",
+        "Pidió a Jairo que no lo molestara",
+        "Envió a un discípulo a verla"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Su oído distinguió las palabras del mensajero.",
+       "pergamino": "Paráfrasis del capítulo 36: La casa no quedaba lejos, pero la muchedumbre apretujaba a Jesús y él se detenía para aliviar a algún doliente. Un mensajero trajo a Jairo la noticia de que su hija había muerto y era inútil molestar al Maestro. Mas el oído de Jesús distinguió las palabras: «No temas, cree solamente»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 5:41, ¿qué dijo Jesús a la niña?",
+       "respuestaCorrecta": "«Muchacha, a ti digo, levántate»",
+       "distractores": [
+        "«Despierta y come algo» según los escribas",
+        "«Sal de la casa»",
+        "«Ven y sígueme»"
+       ],
+       "referencia": "Marcos 5:41",
+       "explicacion": "Lo dijo en el idioma familiar del hogar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la resurrección de la hija de Jairo:",
+       "secuenciaCorrecta": [
+        "Jairo ruega a Jesús que vaya a su casa",
+        "Un mensajero anuncia que la niña ha muerto",
+        "Jesús saca a los burlones y entra con los padres y tres más",
+        "Toma su mano y la niña se levanta"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Los padres la estrecharon en sus brazos llorando de alegría.",
+       "pergamino": "Paráfrasis del capítulo 36: Jesús sacó a los plañideros que se burlaban, tomó al padre, a la madre, a Pedro, Santiago y Juan, y entró en la cámara mortuoria. Tomando la mano de la niña dijo suavemente: «Muchacha, a ti digo, levántate». El pulso de la vida volvió a latir y ella se levantó."
+      }
+     ],
+     "dibujo": [
+      ".....G.G.G........",
+      ".....GYGYG........",
+      ".....GGGGG........",
+      "....NFFFFFN.......",
+      "....NKVFKVN.......",
+      "....NFFFFFN.......",
+      "....NFFrFFN.......",
+      "....NNFFFNN.......",
+      "...rrrVVVrrr......",
+      "..FrrrrGrrrrF.PP..",
+      "...rrrrGrrrr.FPpP.",
+      "...rrrrrrrrr..PP..",
+      "..rrrrrrrrrrr.....",
+      "..rrrrrrrrrrr....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La mujer que tocó el manto",
+     "jefe": "LA ENFERMEDAD INCURABLE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una mujer extenuada entre la multitud que extiende una mano delgada hacia un borde de tela.",
+      "mentira": "«Doce años de fracaso: no hay remedio para ti.»",
+      "comoVencerlo": "Su esperanza revivió al oír de Cristo, y su fe se concentró en un solo toque (cap. 36)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo sufría la mujer que tocó el manto de Jesús?",
+       "respuestaCorrecta": "Doce años, sin hallar cura en los médicos",
+       "distractores": [
+        "Tres años, por una herida de guerra según los escribas",
+        "Siete años, por una plaga",
+        "Desde su nacimiento"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Había gastado todos sus recursos y había sido declarada incurable.",
+       "pergamino": "Paráfrasis del capítulo 36: Esta pobre mujer había sufrido doce años una enfermedad que hacía de su vida una carga. Gastó todos sus recursos en médicos sin resultado, hasta ser declarada incurable. Sus esperanzas revivieron al oír de las curaciones de Cristo, y quiso ir a él, aunque la multitud no le dejaba acercarse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 5:28):\n«Si tocare tan solamente su ____, seré salva.»",
+       "respuestaCorrecta": "vestido",
+       "distractores": [
+        "manto ya",
+        "mano",
+        "borde"
+       ],
+       "referencia": "Marcos 5:28",
+       "explicacion": "Su fe se concentró en un toque."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pensó la mujer para decidirse a acercarse a Jesús?",
+       "respuestaCorrecta": "Que si lograba tocar su vestido, sería salva",
+       "distractores": [
+        "Que debía pedir permiso a los discípulos así",
+        "Que Jesús la vería y la llamaría",
+        "Que era imposible ser sanada"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "En aquel toque se concentró la fe de su vida.",
+       "pergamino": "Paráfrasis del capítulo 36: Entre la confusión no podía hablarle ni lograr más que vislumbrarle. Con temor de perder su única oportunidad, se adelantó con esfuerzo y extendió la mano hasta tocar apenas el borde de su manto. En aquel momento supo que había quedado sana: su dolor y debilidad fueron reemplazados por el vigor de la perfecta salud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 8:48, ¿qué le dijo Jesús?",
+       "respuestaCorrecta": "«Hija, tu fe te ha salvado: ve en paz»",
+       "distractores": [
+        "«Hija, tu oro te ha sanado»",
+        "«Mujer, no vuelvas a tocarme» según los escribas",
+        "«Ve y pide al sacerdote»"
+       ],
+       "referencia": "Lucas 8:48",
+       "explicacion": "La fe la sanó, no el contacto con el manto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sanidad de la mujer:",
+       "secuenciaCorrecta": [
+        "Oye de las curaciones de Cristo y sus esperanzas revivieron",
+        "Lucha entre la multitud para acercarse",
+        "Extiende la mano y toca el borde de su manto",
+        "Jesús se detiene: «¿Quién es el que me ha tocado?»"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "El Salvador distinguió el toque de la fe del contacto casual.",
+       "pergamino": "Paráfrasis del capítulo 36: Jesús se detuvo y preguntó quién le había tocado. Pedro respondió que la multitud lo apretaba, pero Jesús insistió: «Me ha tocado alguien; porque yo he conocido que ha salido virtud de mí». Podía distinguir el toque de la fe del contacto casual de la muchedumbre desprevenida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....VVVV.OOOO.....",
+      "...VVVVV.OOOOO....",
+      "..VVRRVV.OORROO...",
+      "..VVVVVV.OOOOOO...",
+      "..VVKKVV.OOKKOO...",
+      "...VVVV...OOOO....",
+      "..vvvvvv.rrrrrr...",
+      ".vvvvvvv.rrrrrrr..",
+      "Fvvvvvvv.rrrrrrrF.",
+      "P.vvvvvv.rrrrrr.P.",
+      "P..vvvvv.rrrrr..P.",
+      "P..vv.vv.rr.rr..P.",
+      "P..vv.vv.rr.rr..P."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La fe que sana",
+     "jefe": "LA FE NOMINAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un libro abierto y una mano que no toca nada; al lado, otra mano extendida con fuerza.",
+      "mentira": "«Basta con creer acerca de Cristo: no hace falta tocarlo.»",
+      "comoVencerlo": "La fe salvadora no es asentimiento intelectual, sino aferrarse a Cristo como Salvador personal (cap. 36)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús no permitió que la curación se atribuyera al manto?",
+       "respuestaCorrecta": "Porque la sanidad vino por la fe, no por el contacto",
+       "distractores": [
+        "Porque el manto tenía poder oculto según los escribas",
+        "Porque quería ocultar el milagro",
+        "Porque tocarlo era pecado"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "No se dio oportunidad a que la superstición creciera.",
+       "pergamino": "Paráfrasis del capítulo 36: Jesús no dio oportunidad a que la superstición proclamase una virtud sanadora en el mero acto de tocar sus vestidos. No fue el contacto exterior sino la fe que se aferraba a su poder divino lo que realizó la curación. La multitud que lo apretaba no sintió esa virtud; la mujer, creyendo, sí."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 43:12):\n«Vosotros pues sois mis ____, dice Jehová, que yo soy Dios.»",
+       "respuestaCorrecta": "testigos",
+       "distractores": [
+        "siervos",
+        "profetas",
+        "hijos"
+       ],
+       "referencia": "Isaías 43:12",
+       "explicacion": "Nuestra confesión revela a Cristo al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia hay entre creer acerca de Cristo y creer en él?",
+       "respuestaCorrecta": "Creer en él es aceptarlo como Salvador personal",
+       "distractores": [
+        "Creer acerca de él es suficiente según los escribas",
+        "Creer en él es solo estudiarlo",
+        "No hay ninguna diferencia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "La fe salvadora es una transacción: nos une a Dios en un pacto.",
+       "pergamino": "Paráfrasis del capítulo 36: La fe salvadora no es un mero asentimiento intelectual. El que aguarda hasta tener conocimiento completo antes de ejercer fe no puede recibir bendición. No basta creer acerca de Cristo: debemos creer en él, aceptándolo como Salvador personal, lo cual nos pone en posesión de sus méritos. La fe genuina es vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:1, ¿qué es la fe?",
+       "respuestaCorrecta": "La sustancia de lo que se espera",
+       "distractores": [
+        "La esperanza puesta en lo que se ve",
+        "Una opinión personal sobre lo divino",
+        "La suma total de las buenas obras"
+       ],
+       "referencia": "Hebreos 11:1",
+       "explicacion": "Quien se acerca a Dios debe creer que existe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo la fe llega a ser vida:",
+       "secuenciaCorrecta": [
+        "No basta hablar de religión de manera casual",
+        "Se acepta a Cristo como Salvador personal",
+        "Se une el alma con Dios mediante un pacto",
+        "La fe viva da vigor y hace al alma una potencia vencedora"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Una fe viva significa un aumento de vigor.",
+       "pergamino": "Paráfrasis del capítulo 36: El hablar de religión de manera casual y el orar sin hambre del alma no valen nada. La fe nominal, que acepta a Cristo solo como Salvador del mundo, no trae sanidad. La fe salvadora es un pacto por el cual quienes reciben a Cristo se unen con Dios, y significa aumento de vigor y confianza implícita."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "......BBBBBBBBBBB.",
+      "....BBLLLLLLLLLLB.",
+      "...BLLRRLLLLRRLLB.",
+      "....BBLLLKKKLLLLB.",
+      "......BBBBBBBBBBB.",
+      "........bB........",
+      "........bB........",
+      ".PPPPPPPbBPP......",
+      "PLLLLLLLbBLLP.....",
+      ".PPPPPPPbBPP......",
+      "........bB........",
+      "......EEbBEE......",
+      ".....EEEEEEEEE...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La gratitud que confiesa",
+     "jefe": "LA INGRATITUD CALLADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Nueve figuras que se alejan sin mirar atrás y una sola que vuelve de rodillas.",
+      "mentira": "«Disfruta el don en secreto: no hace falta decir nada.»",
+      "comoVencerlo": "Quien recibe la gracia debe confesarla: nuestro testimonio revela a Cristo al mundo (cap. 36)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Jesús quiso que la mujer confesara públicamente la sanidad?",
+       "respuestaCorrecta": "Los dones del Evangelio no se disfrutan en secreto",
+       "distractores": [
+        "Para avergonzarla delante de toda la multitud presente",
+        "Para cobrarle algo por la sanidad que había recibido",
+        "Para probar si decía la verdad sobre su larga dolencia"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Quiso darle palabras de consuelo y bendecir a los discípulos.",
+       "pergamino": "Paráfrasis del capítulo 36: Después de sanarla, Jesús deseó que ella reconociese la bendición. Los dones del Evangelio no se obtienen a hurtadillas ni se disfrutan en secreto. Nuestra confesión de su fidelidad es el factor escogido por el Cielo para revelar a Cristo al mundo; el testimonio de nuestra propia experiencia es lo más eficaz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 116:12):\n«¿Qué pagaré á Jehová por todos sus ____ para conmigo?»",
+       "respuestaCorrecta": "beneficios",
+       "distractores": [
+        "favores ya",
+        "dones",
+        "bienes"
+       ],
+       "referencia": "Salmos 116:12",
+       "explicacion": "Respondemos a su bondad con gratitud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra el caso de los diez leprosos sanados?",
+       "respuestaCorrecta": "Que muchos olvidan al Señor que los sanó",
+       "distractores": [
+        "Que Jesús sana solo a los judíos según los escribas",
+        "Que la lepra no tiene cura",
+        "Que la gratitud no importa"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "Solo uno volvió a darle gloria.",
+       "pergamino": "Paráfrasis del capítulo 36: Cuando los diez leprosos fueron sanados en el camino, uno solo volvió para darle gloria; los otros siguieron su camino olvidando a Aquel que los había sanado. ¡Cuántos hacen todavía lo mismo! El Señor obra de continuo para beneficiar a la humanidad, pero muchos corazones no quedan impresionados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 91:6, ¿de qué libra Dios?",
+       "respuestaCorrecta": "De la pestilencia que ande en oscuridad",
+       "distractores": [
+        "De toda prueba del camino según los escribas",
+        "De la voz de los hombres",
+        "De la sequía del desierto"
+       ],
+       "referencia": "Salmos 91:6",
+       "explicacion": "Su protección es de todos los días."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se fortalece la fe con el recuerdo:",
+       "secuenciaCorrecta": [
+        "Refrescamos en la mente todo don de Dios",
+        "La fe se fortalece para pedir y recibir más",
+        "Levantamos nuestras piedras de testimonio",
+        "Declaramos con gratitud lo que Dios ha hecho por nosotros"
+       ],
+       "referencia": "El Deseado de todas las gentes, cap. 36",
+       "explicacion": "La menor bendición nos estimula más que los relatos ajenos.",
+       "pergamino": "Paráfrasis del capítulo 36: Para nuestro propio beneficio debemos refrescar en la mente todo don de Dios; así se fortalece la fe para pedir y recibir siempre más. Como Israel, levantemos nuestras piedras de testimonio e inscribamos sobre ellas lo que Dios ha hecho por nosotros, declarando con corazones conmovidos por la gratitud sus tiernas misericordias."
+      }
+     ],
+     "dibujo": [
+      "......G.G.G.......",
+      "......GGGGG.......",
+      "......FFFFF.......",
+      "......FRFRF.......",
+      "......FFFFF.......",
+      ".......FKF........",
+      "....VVVVVVVVV.....",
+      "...FVVVVGVVVVF....",
+      "....VVVVGVVVV.....",
+      "....VVVVVVVVV.....",
+      "....VV.....VV.....",
+      "..GGGGGGGGGGGGG...",
+      "..gGgGgGgGgGgGg...",
+      "..ggggggggggggg..."
+     ]
+    }
+   ]
   }
  ]
 }

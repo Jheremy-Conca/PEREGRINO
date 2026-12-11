@@ -53,7 +53,7 @@ Los tipos de reto nuevos encajan así: **completar el versículo** funciona en t
 
 - La Biblia sigue siendo la **única fuente citada textualmente**, en Reina-Valera 1909 (dominio público, ya en `contenido/biblia/rv1909.json`).
 - Los libros de Elena G. de White: el original en inglés es de dominio público, **pero la traducción al español que tiene el autor probablemente no lo es**. Regla: **no se copia el texto del libro al repositorio** (igual que con el PDF de las 28 creencias, `*.pdf` está en `.gitignore`).
-- Cómo se cita entonces: cada reto lleva `fuente` con libro y capítulo (por ejemplo `{"libro":"dtg","capitulo":12}`), y el pergamino es **paráfrasis propia** del autor o de Claude, marcada con `r: 0` («paráfrasis»), junto con el pasaje bíblico real cuando exista (`r: 1`). Si el autor confirma que usará una traducción de dominio público, se podrá citar con comillas y página; hasta entonces, paráfrasis.
+- Cómo se cita entonces: cada reto lleva `fuente` con libro y capítulo (por ejemplo `{"libro":"dtg","capitulo":12}`), y el pergamino es **paráfrasis propia** del autor, marcada con `r: 0` («paráfrasis»), junto con el pasaje bíblico real cuando exista (`r: 1`). Si el autor confirma que usará una traducción de dominio público, se podrá citar con comillas y página; hasta entonces, paráfrasis.
 - Las referencias a la Biblia dentro de cada capítulo siguen el mismo revisor: pasaje real, ≤ 900 caracteres.
 
 ## 5. Estructura de archivos propuesta

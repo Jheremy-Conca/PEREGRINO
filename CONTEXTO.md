@@ -1,12 +1,12 @@
 # CONTEXTO DEL PROYECTO: El Peregrino (28 creencias)
 
-Actualizado: 7 de diciembre de 2026. Este archivo resume todo lo decidido y construido para poder continuar en cualquier conversación o con Claude Code. Donde difiera de `GAME_DESIGN.md`, **manda este archivo** (ver sección 9).
+Actualizado: 7 de diciembre de 2026. Este archivo resume todo lo decidido y construido para poder continuar el proyecto en cualquier momento. Donde difiera de `GAME_DESIGN.md`, **manda este archivo** (ver sección 9).
 
 ## 1. Qué es
 
 Juego de aventura retro (pixel art, estilo Zelda/RPG) para aprender a fondo las 28 creencias fundamentales adventistas, con esfuerzo real y no con trivia. Web y móvil (PWA). Cada creencia es como un "libro" del que se exprime todo el contenido. A futuro se agregarán otros libros como "Mundos" (El conflicto de los siglos, El deseado de todas las gentes).
 
-Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express, Supabase (Postgres). **No usa TypeScript ni Angular.** Trabaja en español; prefiere comunicación directa y eficiente. Cuando delega una decisión de diseño ("tú eres el jefe"), Claude decide y lo justifica.
+Autor: Jh (desarrollador junior). Stack que domina: Vue 3 / Nuxt, Node + Express, Supabase (Postgres). **No usa TypeScript ni Angular.** Trabaja en español; prefiere comunicación directa y eficiente.
 
 ## 2. Principios de diseño (lo que el autor pidió)
 
@@ -60,8 +60,8 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
 
 ## 4. Estado actual del prototipo
 
-- **Prototipo jugable**: https://claude.ai/artifact/RYB3Lsuks2qSZ1pkvQQvWB (carpeta `prototipo/`, se abre con `prototipo/index.html`).
-- **Diseño visual** (pantallas móviles, anterior al prototipo): https://claude.ai/artifact/NrgKewZtNhoyEwEFeLe667
+- **Prototipo jugable** (carpeta `prototipo/`, se abre con `prototipo/index.html`).
+- **Diseño visual** (pantallas móviles, anterior al prototipo).
 - Tecnología del prototipo: Phaser 3.80.1 (CDN), JavaScript sin módulos (scripts normales, funciona abriendo el archivo directamente), sonido generado con WebAudio (música y efectos chiptune), gráficos dibujados en código, progreso en localStorage (`pgs`).
 - **Organización en archivos (7 dic 2026, pedido del autor para que ningún archivo se sature):**
   - `contenido/libros/creencias/unidades.json` es la **única fuente del contenido**: retos, fichas, aliado, pieza, nombre corto y también los **dibujos de los jefes** (`dibujo` y `dibujoTransformado` de cada nivel, 14 filas de 18 letras; cada letra es un color de la paleta `BPAL` de `js/graficos.js`).
@@ -69,7 +69,7 @@ Cada creencia completada construye una pieza de la ciudad. Las piezas se debilit
   - El código del juego está dividido por tema: `js/base.js` (constantes, sonido, registro de creencias), `js/personajes.js`, `js/graficos.js`, `js/ui.js`, `js/escenas/` (`select.js`, `mapa.js`, `batalla.js`, `libro.js`, `sion.js`) y `js/main.js` (arranque). El orden de carga está en `index.html`.
   - Para publicar el artifact se suben todos los archivos de `prototipo/` con sus rutas.
 - **Publicación para jugadores (7 dic 2026, pedido del autor para compartir con amigos):** GitHub Pages, gratis porque el repositorio es público. Dirección: https://jheremy-conca.github.io/PEREGRINO/
-  - `.github/workflows/publicar.yml` publica la carpeta `prototipo/` en cada push que la cambie (rama `claude/youthful-cannon-vhcqxd` o `main`), o a mano desde la pestaña Actions («Run workflow»).
+  - `.github/workflows/publicar.yml` publica la carpeta `prototipo/` en cada push que la cambie (rama `main`), o a mano desde la pestaña Actions («Run workflow»).
   - Requisito, una sola vez: en GitHub, Settings > Pages > Build and deployment > Source: **GitHub Actions**.
   - `index.html` tiene título, descripción, ícono (`img/icono.png`) e imagen para la vista previa al compartir (`img/portada.png`, 1200×630).
   - El pie del menú dice «Versión beta · contenido en revisión doctrinal».
@@ -196,7 +196,7 @@ Tipos `completar` (completa el versículo: el enunciado trae la cita con «____�
 
 El autor tiene libros (PDF o físicos) de las creencias adventistas. El método acordado:
 1. Subir **una creencia por vez** (PDF o fotos de las páginas).
-2. Claude analiza el libro y extrae conceptos, pasajes, argumentos y objeciones comunes.
+2. Se analiza el libro y extrae conceptos, pasajes, argumentos y objeciones comunes.
 3. Rehace los 20 retos de esa creencia con más profundidad: más básicos al inicio y más complejos al final, con pergaminos más fieles.
 4. Propone jefes y aliados relacionados con lo que enseña el libro.
 5. **Límite**: los libros tienen derechos de autor. Se usan para analizar y redactar preguntas originales; no se reproducen párrafos.
@@ -226,7 +226,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las 28 creencias con el libro (falta revisión doctrinal y prueba con personas) | Creencia 1 de referencia |
 | 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
-| 4 | Pasar el prototipo a Nuxt + Phaser con Claude Code (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
+| 4 | Pasar el prototipo a Nuxt + Phaser (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
 | 5 | Diario, repaso espaciado, ciudad de Sion, ficha de personajes | Bucle completo de una creencia |
 | 6 | Creencias 4 a 28 por regiones, con libro de cada una | Mundo 1 completo |
 | 7 | Cuenta, nube y dúo | Multijugador |

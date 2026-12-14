@@ -28007,6 +28007,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 73,
+      "nombre": "«No se turbe vuestro corazón»",
+      "nombreCorto": "NO SE TURBE VUESTRO CORAZÓN",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Casa de Muchas Moradas",
+      "fuente": "Capítulo 73 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "templo",
+      "piezaTexto": "En la casa de mi Padre muchas moradas hay; voy, pues, a preparar lugar para vosotros.",
+      "piezaReferencia": "Juan 14:2",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Muchas moradas",
+          "jefe": "EL TEMOR DE LA SEPARACIÓN",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra alargada que separa a once figuras de la silueta de su Maestro.",
+            "mentira": "«Si él se va, estamos solos y perdidos.»",
+            "comoVencerlo": "Cristo aparta la mirada de los discípulos del destierro terrenal al hogar celestial (cap. 73)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús que haría al partir?",
+              "respuestaCorrecta": "Preparar lugar para ellos",
+              "distractores": [
+                "Fundar un reino terrenal ya",
+                "Reunir un ejército",
+                "Escribir su ley"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "No significaba una separación final.",
+              "pergamino": "Paráfrasis del capítulo 73: Los discípulos temían quedar solos, pero Cristo los dirigió a pensar en el hogar celestial. Su partida tenía el objeto opuesto al que temían: iba a edificar mansiones y volver a buscarlos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 14:1):\n«No se turbe vuestro corazón; creéis en Dios, creed también en ____.»",
+              "respuestaCorrecta": "mí",
+              "distractores": [
+                "su Hijo",
+                "el templo",
+                "los ángeles"
+              ],
+              "referencia": "Juan 14:1",
+              "explicacion": "Les pidió fe en él como en el Padre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué debían hacer los discípulos mientras él preparaba lugar?",
+              "respuestaCorrecta": "Edificar un carácter semejante al divino",
+              "distractores": [
+                "Construir un templo como pensaban muchos",
+                "Volver a la pesca",
+                "Esconderse"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Cristo edificaba mansiones; ellos, carácter.",
+              "pergamino": "Paráfrasis del capítulo 73: Mientras él les preparaba mansiones, ellos habían de formar un carácter conforme a la semejanza divina. La esperanza del regreso daba sentido a la espera."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 14:3, ¿qué prometió hacer después de preparar lugar?",
+              "respuestaCorrecta": "Venir otra vez y tomarlos",
+              "distractores": [
+                "Enviar a los ángeles",
+                "Llamarlos por carta",
+                "Esperar que subieran solos"
+              ],
+              "referencia": "Juan 14:3",
+              "explicacion": "Para que donde él esté, estén ellos también."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la promesa:",
+              "secuenciaCorrecta": [
+                "Cristo anuncia su partida",
+                "Los discípulos se turban",
+                "Les promete preparar lugar",
+                "Les asegura que volverá por ellos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "La partida no era una separación final.",
+              "pergamino": "Paráfrasis del capítulo 73: Jesús sabía que el enemigo asalta con más éxito a los desanimados. Por eso quiso apartar su atención de las cosas que se ven y fijarla en las que no se ven."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El camino",
+          "jefe": "LA DUDA SIN CAMINO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una encrucijada con mil senderos y ninguno con señal, y un hombre que mira el mapa sin entender.",
+            "mentira": "«Hay muchos caminos al cielo; cada uno elige el suyo.»",
+            "comoVencerlo": "Cristo se revela como el único camino, la verdad y la vida (cap. 73)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús ser?",
+              "respuestaCorrecta": "El camino, la verdad y la vida",
+              "distractores": [
+                "Solo un maestro",
+                "Un profeta mayor",
+                "Un camino entre varios según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Nadie viene al Padre sino por él.",
+              "pergamino": "Paráfrasis del capítulo 73: No hay muchos caminos al cielo ni puede cada uno escoger el suyo. Cristo ha sido el camino desde el Edén: lo fue para Adán, para Abel y para todos los patriarcas y profetas que fueron salvos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 14:6):\n«Yo soy el camino, y la verdad, y la ____.»",
+              "respuestaCorrecta": "vida",
+              "distractores": [
+                "luz",
+                "puerta",
+                "paz"
+              ],
+              "referencia": "Juan 14:6",
+              "explicacion": "Respuesta a la duda de Tomás."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió Felipe?",
+              "respuestaCorrecta": "Que les mostrara al Padre",
+              "distractores": [
+                "Una señal del cielo",
+                "Un lugar en el reino allí",
+                "Más pan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Con eso le bastaba.",
+              "pergamino": "Paráfrasis del capítulo 73: Cristo se asombró de aquella dureza de entendimiento después de tres años. Sus obras mostraban al Padre, y quien lo veía a él veía al Padre, porque seguía siendo divino aunque se había hecho hombre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 14:9, ¿qué ha visto el que ha visto a Jesús?",
+              "respuestaCorrecta": "Al Padre",
+              "distractores": [
+                "Un profeta",
+                "Un ángel",
+                "A Moisés"
+              ],
+              "referencia": "Juan 14:9",
+              "explicacion": "Cristo representa al Padre ante la humanidad."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "Tomás pregunta por el camino",
+                "Jesús: yo soy el camino",
+                "Felipe pide ver al Padre",
+                "Jesús: quien me ve, ve al Padre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Las obras de Cristo atestiguaban su divinidad.",
+              "pergamino": "Paráfrasis del capítulo 73: Su fe podía descansar en las obras que ningún hombre habría podido hacer. Cristo quería que los discípulos anclaran su fe en Dios y no se hundieran cuando llegara la tormenta."
+            }
+          ],
+          "dibujo": [
+            "....Y........Y....",
+            "....Y........Y....",
+            "....Y........Y....",
+            "..YYYYYYYYYYYYYY..",
+            ".Y..............Y.",
+            "Y...Y.YYYYYY.Y...Y",
+            "....Y........Y....",
+            "....Y........Y....",
+            "..Y.YYY....YYY.Y..",
+            ".Y..Y.Y....Y.Y..Y.",
+            "Y...Y..Y..Y..Y...Y",
+            "....Y........Y....",
+            "....Y........Y....",
+            "....Y........Y...."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El Consolador",
+          "jefe": "EL HUÉRFANO ESPIRITUAL",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura pequeña con una lámpara apagada bajo un cielo cerrado.",
+            "mentira": "«Sin él no hay quien me guíe ni me consuele.»",
+            "comoVencerlo": "Cristo promete otro Consolador que estará con ellos para siempre (cap. 73)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién prometió enviar?",
+              "respuestaCorrecta": "Al Espíritu de verdad",
+              "distractores": [
+                "A un ejército de ángeles",
+                "A un nuevo profeta",
+                "A un sumo sacerdote"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Estaría con ellos para siempre.",
+              "pergamino": "Paráfrasis del capítulo 73: El Espíritu Santo es el representante de Cristo, libre de la limitación de la personalidad humana. Por él, el Salvador sería accesible a todos, aun más cerca que si no hubiese ascendido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 14:18):\n«No os dejaré ____; vendré a vosotros.»",
+              "respuestaCorrecta": "huérfanos",
+              "distractores": [
+                "solos",
+                "tristes ya",
+                "presos"
+              ],
+              "referencia": "Juan 14:18",
+              "explicacion": "Una promesa para toda circunstancia."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué convenía que Cristo se fuera?",
+              "respuestaCorrecta": "El Espíritu lo haría accesible a todos",
+              "distractores": [
+                "Para evitar la cruz",
+                "Para descansar",
+                "Para hallar otra nación según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Nadie tendría ventaja por contacto personal con él.",
+              "pergamino": "Paráfrasis del capítulo 73: Estorbado por la humanidad, Cristo no podía estar en todo lugar. El Espíritu como su sucesor haría que nadie tuviera ventaja por su situación geográfica o su cercanía física con él."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 16:13, ¿a dónde guiaría el Espíritu de verdad?",
+              "respuestaCorrecta": "A toda la verdad",
+              "distractores": [
+                "A los reinos terrenales",
+                "A las riquezas",
+                "Al templo"
+              ],
+              "referencia": "Juan 16:13",
+              "explicacion": "No hablaría de sí mismo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la obra del Consolador:",
+              "secuenciaCorrecta": [
+                "Cristo ruega al Padre",
+                "El Padre envía al Consolador",
+                "El Espíritu recuerda lo enseñado",
+                "Los discípulos testifican a los pueblos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Ninguna distancia nos separa del Consolador.",
+              "pergamino": "Paráfrasis del capítulo 73: En toda tristeza y aflicción, cuando el futuro parece sombrío, el Consolador se envía en respuesta a la oración de fe. Está siempre a nuestra diestra para apoyarnos y animarnos."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".....BBBBBBBB.....",
+            "....BBBBBBBBBB....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "....BBBBBBBBBB....",
+            "...BBBBBBBBBBBB...",
+            "...BBBBBBBBBBBB...",
+            "..BBBBBBBBBBBBBB..",
+            "..BBBBBBBBBBBBBB..",
+            "..BB.BBBBBBBB.BB..",
+            "..BB.BBBBBBBB.BB.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La vid y la advertencia",
+          "jefe": "LA SEGURIDAD DE SÍ MISMO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un hombre que se mira en un espejo con aire triunfal mientras la tormenta se acerca.",
+            "mentira": "«Aunque todos caigan, yo no caeré.»",
+            "comoVencerlo": "Cristo enseña a permanecer en él y a desconfiar de sí mismo (cap. 73)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Con qué se comparó Jesús?",
+              "respuestaCorrecta": "Con la vid verdadera",
+              "distractores": [
+                "Con la palmera según los escribas",
+                "Con el cedro",
+                "Con el roble"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "La vid se aferra al enrejado.",
+              "pergamino": "Paráfrasis del capítulo 73: No escogió el cedro ni la palmera, que se sostienen solos. La vid depende de su apoyo y así sube; Cristo, en su humanidad, dependió del poder divino. Sus discípulos son los pámpanos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 15:5):\n«Separados de mí nada podéis ____.»",
+              "respuestaCorrecta": "hacer",
+              "distractores": [
+                "tener",
+                "guardar",
+                "soñar"
+              ],
+              "referencia": "Juan 15:5",
+              "explicacion": "Los pámpanos viven por la vid."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué advirtió Jesús a Pedro?",
+              "respuestaCorrecta": "Que lo negaría antes del canto del gallo",
+              "distractores": [
+                "Que huiría a Galilea",
+                "Que lo vendería",
+                "Que dudaría de la resurrección según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Pedro protestó con vehemencia.",
+              "pergamino": "Paráfrasis del capítulo 73: Pedro era sincero, pero no se conocía a sí mismo. En su corazón había amor propio y una seguridad que superaban aun su amor por Cristo. La advertencia era una invitación a escudriñarse."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 14:27, ¿qué dejó Jesús a sus discípulos?",
+              "respuestaCorrecta": "Paz",
+              "distractores": [
+                "Oro",
+                "Una espada",
+                "Un reino"
+              ],
+              "referencia": "Juan 14:27",
+              "explicacion": "Una paz distinta a la del mundo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la advertencia:",
+              "secuenciaCorrecta": [
+                "Cristo se presenta como la vid",
+                "Los pámpanos permanecen en él",
+                "Anuncia la dispersión de los discípulos",
+                "Pedro protesta que no lo negará"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 73",
+              "explicacion": "Antes de la negación, el perdón.",
+              "pergamino": "Paráfrasis del capítulo 73: Jesús les aseguró que iría delante de ellos a Galilea después de resucitar. Antes de que lo negaran, ya les aseguraba el perdón, y su amor por ellos no faltaría."
+            }
+          ],
+          "dibujo": [
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            ".....SSSSSSSS.....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...GGGGGGGGGGGG...",
+            "..GGGGGGGGGGGGGG..",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGYGGGGGGYGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 74,
+      "nombre": "Getsemaní",
+      "nombreCorto": "GETSEMANÍ",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Copa de Getsemaní",
+      "fuente": "Capítulo 74 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol",
+      "piezaTexto": "Padre mío, si es posible, pase de mí esta copa; empero no como yo quiero, sino como tú.",
+      "piezaReferencia": "Mateo 26:39",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La noche de la agonía",
+          "jefe": "LA CARGA DE LA CULPA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una montaña de losas oscuras que aplasta a un hombre de rodillas.",
+            "mentira": "«Esta carga te separará para siempre del Padre.»",
+            "comoVencerlo": "Cristo carga la culpa de toda la humanidad y se somete (cap. 74)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué cargaba Jesús en el huerto?",
+              "respuestaCorrecta": "La culpabilidad de la humanidad",
+              "distractores": [
+                "La ira de Pilato",
+                "Una cruz de madera",
+                "El dolor de un solo pecador así"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Sobre el que no conoció pecado fue puesta la iniquidad de todos.",
+              "pergamino": "Paráfrasis del capítulo 74: El pecado le parecía tan terrible, y tan pesada su culpabilidad, que estaba tentado a temer quedar privado para siempre del amor de su Padre. Se sentía excluido de la luz de la presencia sostenedora de Dios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:38):\n«Mi alma está muy triste hasta la ____.»",
+              "respuestaCorrecta": "muerte",
+              "distractores": [
+                "noche ya",
+                "tumba",
+                "hora"
+              ],
+              "referencia": "Mateo 26:38",
+              "explicacion": "Dijo a Pedro, Santiago y Juan."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué temía Jesús?",
+              "respuestaCorrecta": "Quedar separado del amor del Padre",
+              "distractores": [
+                "Perder su reino",
+                "Ser olvidado",
+                "La burla de los soldados según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Sentía cuán terrible es la ira de Dios contra la transgresión.",
+              "pergamino": "Paráfrasis del capítulo 74: Nunca antes los discípulos le habían visto tan completamente triste y callado. Su cuerpo se tambaleaba y cada paso le costaba un esfuerzo penoso, pues llevaba el peso de la culpa del mundo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 26:36, ¿cómo se llamaba el lugar adonde fue con sus discípulos?",
+              "respuestaCorrecta": "Getsemaní",
+              "distractores": [
+                "Betania ya",
+                "Siloé",
+                "Betfagé"
+              ],
+              "referencia": "Mateo 26:36",
+              "explicacion": "Allí dijo: Sentaos aquí, entre tanto que voy y oro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la llegada al huerto:",
+              "secuenciaCorrecta": [
+                "Salen hacia el huerto",
+                "Jesús se sume en silencio",
+                "Deja a los discípulos y toma a tres",
+                "Se aparta a orar solo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Nunca había estado con el corazón tan lleno de tristeza.",
+              "pergamino": "Paráfrasis del capítulo 74: Había visitado muchas veces aquel lugar para meditar y orar, pero nunca en una noche como esa. La luna llena iluminaba el huerto y la ciudad de peregrinos dormía en silencio."
+            }
+          ],
+          "dibujo": [
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "...SSSSSSSSSSSS...",
+            "..SSSSSSSSSSSSSS..",
+            "..SSKSSSSSSSSKSS..",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Si es posible",
+          "jefe": "EL SUEÑO DE LOS DISCÍPULOS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Tres siluetas dormidas junto a una piedra bajo una luna blanca.",
+            "mentira": "«Ya habrá tiempo de orar; ahora toca descansar.»",
+            "comoVencerlo": "Cristo ora hasta someterse y es fortalecido por un ángel (cap. 74)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué encontró Jesús al volver junto a sus discípulos?",
+              "respuestaCorrecta": "Los halló durmiendo",
+              "distractores": [
+                "Los halló orando",
+                "Los halló huyendo ya",
+                "Los halló armados"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Los discípulos no velaron con él.",
+              "pergamino": "Paráfrasis del capítulo 74: Buscaba un poco de compañía humana en su hora de mayor angustia, pero los halló dormidos. Su corazón sintió la soledad de quien debía llevar solo el peso del mundo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:41):\n«El espíritu a la verdad está presto, pero la ____ es débil.»",
+              "respuestaCorrecta": "carne",
+              "distractores": [
+                "mente",
+                "fuerza",
+                "fe"
+              ],
+              "referencia": "Mateo 26:41",
+              "explicacion": "Los invitó a velar y orar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió Jesús en su oración?",
+              "respuestaCorrecta": "Que pasara la copa, si era posible",
+              "distractores": [
+                "Legiones de ángeles según los escribas",
+                "Un lugar tranquilo",
+                "Más discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Y que se hiciera la voluntad del Padre.",
+              "pergamino": "Paráfrasis del capítulo 74: Su humanidad rehuía el sufrimiento, pero se sometió: no como él quería, sino como el Padre. Aceptó beber la copa porque solo así podía salvarse el hombre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 22:43, ¿quién lo fortaleció?",
+              "respuestaCorrecta": "Un ángel del cielo",
+              "distractores": [
+                "Pedro",
+                "Un profeta según los escribas",
+                "Juan"
+              ],
+              "referencia": "Lucas 22:43",
+              "explicacion": "Estaba en agonía y oraba más intensamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la oración:",
+              "secuenciaCorrecta": [
+                "Jesús ora de rodillas",
+                "Halla dormidos a sus discípulos",
+                "Vuelve a orar la misma oración",
+                "Un ángel viene a fortalecerlo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "El Hijo no fue dejado totalmente solo.",
+              "pergamino": "Paráfrasis del capítulo 74: Un ser celestial vino a fortalecerlo; no a quitarle la copa, sino a darle fuerza para beberla. Así pudo continuar hasta el final del conflicto."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            "..................",
+            "BBBBBBBBBBBBBBBBBB"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El beso",
+          "jefe": "EL BESO DEL TRAIDOR",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de manto oscuro que se inclina para besar a otro en la mejilla con la mano en la bolsa.",
+            "mentira": "«Salve, Maestro: la mejor máscara es el afecto.»",
+            "comoVencerlo": "Cristo llama amigo al traidor y se entrega voluntariamente (cap. 74)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo señaló Judas a Jesús?",
+              "respuestaCorrecta": "Con un beso",
+              "distractores": [
+                "Con una antorcha",
+                "Con un grito",
+                "Con una moneda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Era una señal convenida con la turba.",
+              "pergamino": "Paráfrasis del capítulo 74: Judas se adelantó con una falsa muestra de afecto para entregarlo. Jesús lo recibió con tristeza, sin condenarlo, y aun entonces le dio una última oportunidad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 22:48):\n«Judas, ¿con un ____ entregas al Hijo del hombre?»",
+              "respuestaCorrecta": "beso",
+              "distractores": [
+                "abrazo",
+                "saludo",
+                "pacto"
+              ],
+              "referencia": "Lucas 22:48",
+              "explicacion": "Jesús lo miró a los ojos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Pedro al ver el arresto?",
+              "respuestaCorrecta": "Cortó la oreja de un siervo",
+              "distractores": [
+                "Huyó al instante",
+                "Se escondió",
+                "Gritó a los soldados según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Cristo lo reprendió y sanó al herido.",
+              "pergamino": "Paráfrasis del capítulo 74: Pedro desenvainó la espada en defensa del Maestro, pero ese no era el camino de Cristo. Jesús sanó la oreja del siervo y entregó su vida por propia voluntad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 18:10, ¿cómo se llamaba el siervo herido?",
+              "respuestaCorrecta": "Malco",
+              "distractores": [
+                "Barrabás",
+                "Simón",
+                "Anás"
+              ],
+              "referencia": "Juan 18:10",
+              "explicacion": "Era siervo del sumo sacerdote."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el arresto:",
+              "secuenciaCorrecta": [
+                "Judas guía a la turba",
+                "Se acerca y besa a Jesús",
+                "Pedro hiere a Malco",
+                "Jesús sana la oreja"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Jesús se entregó por propia voluntad.",
+              "pergamino": "Paráfrasis del capítulo 74: No necesitaba escapar ni resistir. Podía haber pedido legiones de ángeles, pero eligió el camino de la entrega, sabiendo que solo así se cumplirían las Escrituras."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....RRRRRRRR.....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "SKKKKKKKKKKKKKKKKS",
+            "SKKYYKKKKKKKKYYKKS",
+            ".KKYYKKKKKKKKYYKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La hora de las tinieblas",
+          "jefe": "LA POTESTAD DE LAS TINIEBLAS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra enorme con manos de garra que cubre un huerto de olivos bajo la luna.",
+            "mentira": "«Esta es nuestra hora; ya nadie podrá salvarlo.»",
+            "comoVencerlo": "Cristo reina en la entrega, y la tiniebla no tiene la última palabra (cap. 74)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús de aquella hora a los que lo arrestaron?",
+              "respuestaCorrecta": "Esta es vuestra hora y la potestad de las tinieblas",
+              "distractores": [
+                "Esta es la hora del triunfo de Roma",
+                "Esta es la hora del descanso de los fieles",
+                "Esta es la hora de vuestra victoria sobre Satanás ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Cristo reconoció el poder temporal del enemigo.",
+              "pergamino": "Paráfrasis del capítulo 74: El que había llamado a los ángeles a su favor aceptó que la hora del poder de las tinieblas era parte del plan. Su arresto no fue una derrota, sino el camino a la victoria final."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:52):\n«Vuelve tu ____ a su lugar.»",
+              "respuestaCorrecta": "espada",
+              "distractores": [
+                "lanza ya",
+                "vara",
+                "mano"
+              ],
+              "referencia": "Mateo 26:52",
+              "explicacion": "Dicho a Pedro tras herir a Malco."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hicieron los discípulos al ser arrestado Jesús?",
+              "respuestaCorrecta": "Lo dejaron y huyeron",
+              "distractores": [
+                "Lo defendieron",
+                "Pidieron un juicio",
+                "Se entregaron también"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Se cumplió lo anunciado en el monte de las Olivas.",
+              "pergamino": "Paráfrasis del capítulo 74: Los discípulos, que habían prometido seguirlo hasta la muerte, se dispersaron temerosos. Cumplieron así la palabra: Heriré al Pastor y las ovejas serán dispersas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 26:53, ¿cuántas legiones de ángeles podría pedir?",
+              "respuestaCorrecta": "Más de doce",
+              "distractores": [
+                "Tres según los escribas",
+                "Mil",
+                "Una"
+              ],
+              "referencia": "Mateo 26:53",
+              "explicacion": "Pero eligió no hacerlo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el fin de la noche:",
+              "secuenciaCorrecta": [
+                "Los discípulos duermen",
+                "Jesús se entrega a los soldados",
+                "Los discípulos huyen",
+                "Lo llevan atado a Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 74",
+              "explicacion": "Cristo quedó solo ante sus acusadores.",
+              "pergamino": "Paráfrasis del capítulo 74: Atado y rodeado de una turba, Jesús caminó de nuevo hacia la ciudad. La luna de Pascua seguía brillando mientras comenzaba la parte más oscura de su camino."
+            }
+          ],
+          "dibujo": [
+            "KK.KKKKKKKKKKKK.KK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKRKRKKKKRKRKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKK.KKKKKKKKKK.KKK",
+            "KK..KKKKKKKKKK..KK",
+            "K...KKKKKKKKKK...K",
+            "K....KKKKKKKK....K",
+            ".....KKKKKKKK.....",
+            "......KKKKKK......"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 75,
+      "nombre": "Ante Annás y Caifás",
+      "nombreCorto": "ANTE ANNÁS Y CAIFÁS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Mirada del Maestro",
+      "fuente": "Capítulo 75 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "ventana",
+      "piezaTexto": "Y vuelto el Señor, miró a Pedro.",
+      "piezaReferencia": "Lucas 22:61",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Ante Annás",
+          "jefe": "EL JUICIO NOCTURNO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un tribunal a oscuras con jueces que susurran y una vela a punto de apagarse.",
+            "mentira": "«Basta con encontrar una acusación; la verdad no importa.»",
+            "comoVencerlo": "Cristo habla a la luz y expone la ilegalidad de sus acusadores (cap. 75)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A dónde llevaron primero a Jesús?",
+              "respuestaCorrecta": "Al palacio de Annás",
+              "distractores": [
+                "Al palacio de Pilato",
+                "Al templo",
+                "A la fortaleza Antonia"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Annás era el sumo sacerdote anterior.",
+              "pergamino": "Paráfrasis del capítulo 75: Era más de medianoche cuando la turba lo condujo apresuradamente. Annás, cabeza de la familia sacerdotal, debía examinarlo primero con su experiencia, por temor a que Caifás fracasara."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 18:20):\n«Yo manifiestamente he hablado al ____.»",
+              "respuestaCorrecta": "mundo",
+              "distractores": [
+                "pueblo",
+                "templo",
+                "César"
+              ],
+              "referencia": "Juan 18:20",
+              "explicacion": "Nada hablé en oculto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué buscaba Annás con su interrogatorio?",
+              "respuestaCorrecta": "Probar sedición o blasfemia",
+              "distractores": [
+                "Pruebas de sanidades según los escribas",
+                "Un pacto con Roma",
+                "Su abdicación"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Si probaban sedición, Roma lo condenaría.",
+              "pergamino": "Paráfrasis del capítulo 75: Había dos acusaciones posibles: la blasfemia, que lo condenaría ante los judíos, y la sedición, que lo haría ante Roma. Annás intentó la segunda, sin éxito."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 18:22, ¿qué hizo un alguacil tras la respuesta de Jesús?",
+              "respuestaCorrecta": "Lo golpeó",
+              "distractores": [
+                "Lo aplaudió",
+                "Lo defendió",
+                "Lo liberó"
+              ],
+              "referencia": "Juan 18:22",
+              "explicacion": "Lo consideró una falta de respeto."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el juicio preliminar:",
+              "secuenciaCorrecta": [
+                "Atan a Jesús en Getsemaní",
+                "Lo llevan ante Annás",
+                "Annás lo interroga sobre su doctrina",
+                "Lo envían a Caifás"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Su arresto nocturno violaba su propia ley.",
+              "pergamino": "Paráfrasis del capítulo 75: Sus propios reglamentos declaraban que todo hombre era inocente hasta que se probara su culpa. Por ellos mismos, los sacerdotes estaban condenados."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".......YYYY.......",
+            "......YYYYYY......",
+            "..................",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            "..KSSKKKKKKKKSSK..",
+            "..KSSKKKKKKKKSSK..",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Falsos testigos",
+          "jefe": "EL TESTIMONIO FALSO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un círculo de testigos con bocas desencajadas cuyas palabras se enredan como hilos.",
+            "mentira": "«Con suficientes mentiras, algo se sostendrá.»",
+            "comoVencerlo": "Cristo calla ante el perjurio como cordero ante sus trasquiladores (cap. 75)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ocurrió con los testimonios contra Jesús?",
+              "respuestaCorrecta": "Se contradecían",
+              "distractores": [
+                "Eran idénticos",
+                "No llegaron a oírse",
+                "Los aprobó Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Bajo examen desmentían sus propias declaraciones.",
+              "pergamino": "Paráfrasis del capítulo 75: Los testigos habían sido sobornados, pero sus declaraciones eran vagas y contradictorias. El proceso no adelantaba y las maquinaciones parecían a punto de fracasar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 14:56):\n«Muchos decían falso testimonio contra él, mas sus testimonios no ____.»",
+              "respuestaCorrecta": "concertaban",
+              "distractores": [
+                "alcanzaban ya",
+                "convencían",
+                "bastaban"
+              ],
+              "referencia": "Marcos 14:56",
+              "explicacion": "Un testimonio sin fundamento."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué había hablado Jesús al decir «destruid este templo»?",
+              "respuestaCorrecta": "De su propio cuerpo",
+              "distractores": [
+                "De derribar piedras",
+                "De Roma",
+                "Del Sanedrín"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Era su manera de predecir su muerte y resurrección.",
+              "pergamino": "Paráfrasis del capítulo 75: En lenguaje figurado había predicho su muerte y resurrección. Los testigos retorcieron sus palabras para acusarlo de amenazar el templo físico."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 26:63, ¿cómo reaccionó Jesús ante las acusaciones?",
+              "respuestaCorrecta": "Callaba",
+              "distractores": [
+                "Gritaba",
+                "Lloraba",
+                "Huía"
+              ],
+              "referencia": "Mateo 26:63",
+              "explicacion": "Como cordero ante sus trasquiladores."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el tribunal:",
+              "secuenciaCorrecta": [
+                "Buscan testigos falsos",
+                "Sus testimonios se contradicen",
+                "Jesús guarda silencio",
+                "Caifás lo conjura por el Dios viviente"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Caifás recurrió al último medio.",
+              "pergamino": "Paráfrasis del capítulo 75: Cuando la acusación no avanzaba, Caifás procuró obligar a Cristo a condenarse a sí mismo. Se levantó con el rostro descompuesto e hizo un juramento solemne para exigir una respuesta."
+            }
+          ],
+          "dibujo": [
+            "..RRR........RRR..",
+            ".R...R......R...R.",
+            ".R.R.R......R.R.R.",
+            ".R.R.R.RRRR.R.R.R.",
+            "..RRR.R.RR.R.RRR..",
+            ".....R.R..R.R.....",
+            "..RRR..R..R..RRR..",
+            ".R...RR....RR...R.",
+            ".R.R.R......R.R.R.",
+            ".R.R.R.RRRR.R.R.R.",
+            "..RRR.R.RR.R.RRR..",
+            ".....R.R..R.R.....",
+            "......R....R......",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Tú lo has dicho",
+          "jefe": "LA FURIA DE CAIFÁS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un sumo sacerdote de manto rasgado y ojos desorbitados que señala a un preso sereno.",
+            "mentira": "«Que lo pierda su propia boca.»",
+            "comoVencerlo": "Cristo confiesa la verdad y anuncia su regreso como Juez (cap. 75)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué respondió Jesús al sumo sacerdote?",
+              "respuestaCorrecta": "Tú lo has dicho",
+              "distractores": [
+                "No lo sé",
+                "Es lo que dicen",
+                "Pregunta a Pilato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Reconoció su identidad con autoridad.",
+              "pergamino": "Paráfrasis del capítulo 75: No podía callar ante una pregunta hecha en nombre del Altísimo. Aun sabiendo que su respuesta aseguraría su muerte, confesó claramente su carácter y misión."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:64):\n«Habéis de ver al Hijo del hombre sentado a la diestra de la ____ de Dios.»",
+              "respuestaCorrecta": "potencia",
+              "distractores": [
+                "gloria ya",
+                "casa",
+                "ley"
+              ],
+              "referencia": "Mateo 26:64",
+              "explicacion": "Y viniendo en las nubes del cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Caifás ante esas palabras?",
+              "respuestaCorrecta": "Rasgó su manto",
+              "distractores": [
+                "Se arrodilló",
+                "Se retiró",
+                "Oró en silencio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Pidió que lo condenaran por blasfemia.",
+              "pergamino": "Paráfrasis del capítulo 75: La advertencia del juicio final hirió al saduceo, que negaba la resurrección. Rasgó su manto para simular horror y exigió que condenaran al preso sin más trámite."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 26:66, ¿qué sentencia dieron?",
+              "respuestaCorrecta": "Es reo de muerte",
+              "distractores": [
+                "Es inocente",
+                "Pena de azotes ya",
+                "Destierro"
+              ],
+              "referencia": "Mateo 26:66",
+              "explicacion": "Todos lo condenaron."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la condena:",
+              "secuenciaCorrecta": [
+                "Caifás lo conjura",
+                "Jesús confiesa que es el Hijo de Dios",
+                "Caifás rasga sus vestiduras",
+                "El concilio lo condena por blasfemia"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Nunca olvidó aquella mirada.",
+              "pergamino": "Paráfrasis del capítulo 75: Por un momento la divinidad de Cristo fulguró a través de su aspecto humano. El sumo sacerdote vaciló bajo la mirada que parecía leer sus pensamientos ocultos."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....RRRRRRRR.....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWRWWWWWWWWWWRWW.",
+            ".WWWRWWWWWWWWRWWW.",
+            ".WWWWRWWWWWWRWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Pedro en el patio",
+          "jefe": "EL GALLO DEL ALBA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un gallo sobre una pared gris, con un hombre encogido de vergüenza a sus pies.",
+            "mentira": "«Yo no lo conozco; que me dejen en paz.»",
+            "comoVencerlo": "Cristo mira a Pedro con amor y lo lleva al arrepentimiento (cap. 75)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuántas veces negó Pedro a Jesús?",
+              "respuestaCorrecta": "Tres",
+              "distractores": [
+                "Una",
+                "Dos",
+                "Siete"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "Una vez más cantó el gallo.",
+              "pergamino": "Paráfrasis del capítulo 75: Había prometido dar su vida por Jesús, pero la confianza en sí mismo lo llevó a negarlo ante una criada y los presentes. La tentación se presentó cuando menos preparado estaba."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:75):\n«Y saliendo fuera, lloró ____.»",
+              "respuestaCorrecta": "amargamente",
+              "distractores": [
+                "en silencio",
+                "a solas",
+                "de rodillas"
+              ],
+              "referencia": "Mateo 26:75",
+              "explicacion": "Se acordó de la palabra de Jesús."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué recordó Pedro al cantar el gallo?",
+              "respuestaCorrecta": "La palabra de Jesús",
+              "distractores": [
+                "Su pesca según los escribas",
+                "Su barca",
+                "Su deuda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "La mirada del Maestro lo alcanzó.",
+              "pergamino": "Paráfrasis del capítulo 75: Al sonar el gallo recordó la advertencia del aposento alto. Jesús, vuelto hacia él, lo miró con amor, no con reproche, y aquella mirada quebrantó su corazón."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 18:15, ¿quién entró con Pedro al patio del sumo sacerdote?",
+              "respuestaCorrecta": "Otro discípulo",
+              "distractores": [
+                "Andrés según los escribas",
+                "Tomás",
+                "Felipe"
+              ],
+              "referencia": "Juan 18:15",
+              "explicacion": "Era conocido del sumo sacerdote."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la caída de Pedro:",
+              "secuenciaCorrecta": [
+                "Pedro sigue de lejos",
+                "Niega conocer a Jesús",
+                "Canta el gallo",
+                "Jesús lo mira y Pedro llora"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 75",
+              "explicacion": "La gracia lo buscó incluso en su caída.",
+              "pergamino": "Paráfrasis del capítulo 75: Pedro salió y lloró con amargo arrepentimiento. La mirada de Cristo, en lugar de condenarlo, fue el principio de su restauración y de su valiente servicio posterior."
+            }
+          ],
+          "dibujo": [
+            "......RR..RR......",
+            ".....RRR..RRR.....",
+            ".....YYY..YYY.....",
+            "....RRRR..RRRR....",
+            "...RRRRRRRRRRRR...",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "..RRRRRRRRRRRRRR..",
+            "...RRRRRRRRRRRR...",
+            ".....YY....YY.....",
+            ".....YY....YY.....",
+            "....YYY....YYY....",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

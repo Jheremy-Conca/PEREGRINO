@@ -131,6 +131,9 @@ export const HEROES=[
   {k:'msr',n:'MISERICORDIOSO',t:'escudo',why:"Abrió su puerta al necesitado sin saber a quién servía: su bondad te cubre.",u:{libro:'dtg',b:69,lv:3},v:{sk:'media',hair:'corto',hc:0x3a2a1a,beard:'corta',bc:0x3a2a1a,body:'tunica',c1:0x5a7a3a,c2:0xe9e4d6,c3:0xe0b84a,item:'vasija'}},
   {k:'sdp',n:'SIERVO DE SIERVOS',t:'segunda',why:"Se ciñó la toalla y lavó los pies: quien se humilla recibe otra oportunidad.",u:{libro:'dtg',b:70,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'larga',bc:0x2a1a0e,body:'larga',c1:0xe9e4d6,c2:0x2e5f8a,c3:0xa8302a,item:'tela'}},
   {k:'cna',n:'COMENSAL DE LA CENA',t:'pista',why:"Participó del pan y de la copa con corazón limpio: ve el camino con claridad.",u:{libro:'dtg',b:71,lv:3},v:{sk:'clara',hair:'rizado',hc:0x4a2a1a,body:'tunica',c1:0x8a2a2a,c2:0xe9e4d6,c3:0xe0b84a,item:'copa'}},
+  {k:'mrd',n:'MORADOR DEL CIELO',t:'luzx',why:"Confía en la casa del Padre: donde hay esperanza, la luz abre el camino.",u:{libro:'dtg',b:72,lv:3},v:{sk:'media',hair:'corto',hc:0x4a3a2a,body:'larga',c1:0xe9e4d6,c2:0xe0b84a,c3:0x2e5f8a,item:'lampara'}},
+  {k:'orc',n:'ORANTE DE GETSEMANÍ',t:'abierto',why:"Se sometió a la voluntad del Padre: su oración abre lo que parece cerrado.",u:{libro:'dtg',b:73,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'tunica',c1:0xe9e4d6,c2:0xa8302a,c3:0xe0b84a,item:'copa'}},
+  {k:'plr',n:'PEDRO ARREPENTIDO',t:'doble',why:"Lloró amargamente y volvió: su segundo intento vale por dos.",u:{libro:'dtg',b:74,lv:3},v:{sk:'clara',hair:'rizado',hc:0x6a4a2a,beard:'corta',bc:0x6a4a2a,body:'tunica',c1:0x2e5f8a,c2:0xe9e4d6,c3:0x8a5a2a,item:'red'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

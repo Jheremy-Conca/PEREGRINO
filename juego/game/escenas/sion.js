@@ -80,9 +80,10 @@ export class Sion extends Phaser.Scene{
    const r=P.add.rectangle(180,y,336,98,on?0x2a2150:0x15112a).setStrokeStyle(3,on?e.col:0x4a3f78).setInteractive({useHandCursor:true});
    T(P,180,y-38,BARRIO[e.id],{fontSize:'8px',color:on?'#f4e4bc':'#6a6c80'});
    if(on){
-    const L=e.id==='creencias'?BEL:unidades(e.id),per=14;
-    L.forEach((b,i)=>{if(!b.ok)return;const ok=sionOk(i,e.id),x=26+(i%per)*23.5,yy=y-12+Math.floor(i/per)*22;
-     const im=P.add.image(x,yy,SPK(e.id,i)).setScale(.36);if(!ok)im.setTintFill(0x0e0a1c).setAlpha(.8)});
+    const L=e.id==='creencias'?BEL:unidades(e.id),den=L.length>28,per=den?Math.ceil(L.length/3):14,sp=den?316/per:23.5,rh=den?sp:22,esc=den?sp*.9/(10*SPRI):.36;
+    // si el libro tiene muchas piezas (ej. 87) se dibujan en miniatura, en 3 filas, para que quepan en la tarjeta
+    L.forEach((b,i)=>{if(!b.ok)return;const ok=sionOk(i,e.id),x=(den?20:26)+(i%per)*sp,yy=y-(den?18:12)+Math.floor(i/per)*rh;
+     const im=P.add.image(x,yy,SPK(e.id,i)).setScale(esc);if(!ok)im.setTintFill(0x0e0a1c).setAlpha(.8)});
     T(P,180,y+36,av.n+'/'+av.t+' piezas',{fontSize:'7px',color:av.n===av.t?'#f2b632':'#3fd1b0'})
    }else T(P,180,y+6,'PRÓXIMAMENTE',{fontSize:'8px',color:'#6a6c80'});
    r.on('pointerdown',()=>{sfx.click();if(!on){P.info.setText(BARRIO[e.id]+': se abrirá cuando llegue el libro.');return}P.scene.start('Sion',{libro:e.id,ov:1,back:d.back})})});

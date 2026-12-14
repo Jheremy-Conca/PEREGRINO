@@ -5,6 +5,7 @@ import {HEROES,unlocked} from '../personajes.js'
 import {AJ,COL,PG,T,btn,fz,guardarProg,stars} from '../ui.js'
 import {BARRIO,SPK,mkSion} from './sion.js'
 import {crearExamen} from './examen.js'
+import {fiestaJesus,jesusVictoria} from '../jesus_ui.js'
 // Escena Batalla: los 5 retos de un nivel contra su jefe.
 export class Batalla extends Phaser.Scene{
  constructor(){super('Batalla')}
@@ -305,6 +306,7 @@ export class Batalla extends Phaser.Scene{
   };
   const fiestas=nueH.map(h=>({tit:h.tr?'¡TRANSFORMADO!':'¡PERSONAJE DESBLOQUEADO!',tex:h.k,esc:3.4,nom:h.n,sub:'HABILIDAD: '+h.d.replace('\n',' '),txt:h.why}));
   if(win&&full&&!P.EX&&!pAntes){mkSion(P);fiestas.push({tit:'¡NUEVA PIEZA DE SION!',tex:SPK(P.LB,P.bi),esc:3.2,nom:String(P.B.piece||'').toUpperCase(),sub:(BARRIO[P.LB]||'TU CIUDAD'),txt:'Tu ciudad crece con cada '+(ETQ[P.LB]||'unidad')+' completado.\nMírala en CIUDAD DE SION.'})}
+  if(win&&(P.EX||full))fiestas.push(fiestaJesus(jesusVictoria(P.LB,P.bi,P.EX)));
   if(win&&fiestas.length)P.celebrar(fiestas,mostrar);else mostrar()
  }
  // Animación de celebración (personaje desbloqueado, transformación, pieza de Sion): rayos giratorios, la imagen crece

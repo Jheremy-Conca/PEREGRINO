@@ -65,6 +65,8 @@ El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados
 | El Deseado de todas las gentes | 87 de 87 capítulos | completo |
 | El conflicto de los siglos | — | pendiente |
 
+Jesús acompaña como guía: sus palabras (RV1909) aparecen al empezar cada capítulo de *El Deseado* y al ganar una unidad o un Juicio.
+
 Hoy hay 139 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
 
 **Derechos de autor.** El texto bíblico es Reina-Valera 1909 (dominio público). Los libros de Elena G. de White **no se copian**: las preguntas y los pergaminos son paráfrasis propias con la referencia del capítulo. Los PDF de los libros no están en el repositorio y no deben subirse (`*.pdf` está en `.gitignore`).

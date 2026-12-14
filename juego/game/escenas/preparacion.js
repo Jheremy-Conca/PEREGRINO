@@ -20,8 +20,8 @@ export class Preparacion extends Phaser.Scene{
   btn(P,50,24,84,26,'< VOLVER',0x251d44,()=>{sfx.click();P.scene.start(P.EXM?'Inicio':'Unidades',{libro:d.libro,pg:Math.floor((d.b||0)/28)})},'8px');
   if(!P.EXM)recordarNav(d.libro||'creencias',d.b);
   const B=P.EXM?null:BIBLIOTECA[d.libro||'creencias'][d.b];
-  T(P,180,62,P.EXM?'EL JUICIO FINAL':(ETQ[d.libro]||'unidad').toUpperCase()+' '+(d.b+1),{fontSize:'12px',color:'#f2b632'});
-  T(P,180,86,P.EXM?'20 acusaciones · '+((CATALOGO.find(e=>e.id===d.libro)||CATALOGO[0]).t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')):B.n,{fontSize:'8px',color:'#c9b98f',wordWrap:{width:330}});
+  T(P,180,62,P.EXM?(d.libro==='todos'?'EL GRAN JUICIO':'EL JUICIO FINAL'):(ETQ[d.libro]||'unidad').toUpperCase()+' '+(d.b+1),{fontSize:'12px',color:'#f2b632'});
+  T(P,180,86,P.EXM?'20 acusaciones · '+(d.libro==='todos'?'TODOS LOS LIBROS':(CATALOGO.find(e=>e.id===d.libro)||CATALOGO[0]).t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')):B.n,{fontSize:'8px',color:'#c9b98f',wordWrap:{width:330}});
   // Filtros: por libro, por habilidad y «solo desbloqueados». Los desbloqueados salen primero.
   const libros=['todos'].concat(Object.keys(BIBLIOTECA).filter(k=>BIBLIOTECA[k].some(Boolean)));
   const nl=k=>k==='todos'?'TODOS':(CATALOGO.find(e=>e.id===k)||{t:k}).t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO').replace('LAS 28 CREENCIAS','28 CREENCIAS');

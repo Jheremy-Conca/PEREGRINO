@@ -2,7 +2,7 @@
 import Phaser from 'phaser'
 import {BEL,ETQ,silenciado,silenciar,sfx,unidades} from '../base.js'
 import {AJ,NAV,PG,T,btn,guardarAJ,stars} from '../ui.js'
-import {EXAMEN_MIN,unidadesCompletas} from './examen.js'
+import {EXAMEN_MIN,GRAN,unidadesCompletas,completasTodos} from './examen.js'
 import {DEF_MIN,piezasConstruidas} from './defensa.js'
 // Pantallas de navegación: Inicio -> Biblioteca (libros) -> Unidades (cuadrícula del libro) -> Preparación -> Mapa.
 // CATALOGO = libros de la biblioteca. Los que no tienen contenido aún se ven apagados («próximamente»).
@@ -51,7 +51,7 @@ export class Inicio extends Phaser.Scene{
  }
  // Panel de «El Juicio»: un examen por libro (se abre con EXAMEN_MIN unidades completas de ese libro)
  juicio(){
-  const P=this,c=P.add.container(0,0).setDepth(40),libros=CATALOGO.filter(e=>e.on&&unidades(e.id).length>0);
+  const P=this,c=P.add.container(0,0).setDepth(40),libros=CATALOGO.filter(e=>e.on&&unidades(e.id).length>0).concat([{id:GRAN,t:'EL GRAN JUICIO · TODOS LOS LIBROS',gran:1}]);
   const bg=P.add.rectangle(180,320,360,640,0x0d0a1c,.97).setInteractive();
   const pa=P.add.rectangle(180,320,330,70+libros.length*84+56,0x251d44).setStrokeStyle(4,0xf2b632);
   const y0=320-(70+libros.length*84+56)/2;
@@ -59,12 +59,12 @@ export class Inicio extends Phaser.Scene{
   const t2=T(P,180,y0+50,'Elige el libro con el que te examinas',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:300}});
   c.add([bg,pa,t1,t2]);
   libros.forEach((e,k)=>{
-   const y=y0+104+k*84,n=unidadesCompletas(e.id).length,ok=n>=EXAMEN_MIN,et=ETQ[e.id]==='creencia'?'creencias':'capítulos';
-   const b=btn(P,180,y,290,70,e.t,ok?0x2e2552:0x15112a,()=>{
+   const y=y0+104+k*84,n=e.gran?completasTodos():unidadesCompletas(e.id).length,ok=n>=EXAMEN_MIN,et=e.gran?'unidades':ETQ[e.id]==='creencia'?'creencias':'capítulos';
+   const b=btn(P,180,y,290,70,e.t,ok?(e.gran?0x4a2f78:0x2e2552):0x15112a,()=>{
     if(!ok){P.info.setText('EL JUICIO · '+e.t+': completa '+EXAMEN_MIN+' '+et+' para abrirlo (llevas '+n+').');c.destroy();return}
     c.destroy();P.scene.start('Preparacion',{exam:1,libro:e.id})},e.t.length>24?'7px':'9px');
    b.t.setY(y-12);
-   const s=T(P,180,y+14,ok?'LISTO · '+n+' '+et+' completos':'Faltan '+(EXAMEN_MIN-n)+' '+et+' ('+n+'/'+EXAMEN_MIN+')',{fontSize:'7px',color:ok?'#3fd1b0':'#a79bd6'});
+   const s=T(P,180,y+14,ok?'LISTO · '+n+' '+et+(e.gran?' completas (mezcla)':' completos'):'Faltan '+(EXAMEN_MIN-n)+' '+et+' ('+n+'/'+EXAMEN_MIN+')',{fontSize:'7px',color:ok?'#3fd1b0':'#a79bd6'});
    c.add([b.r,b.t,s])});
   const cb=btn(P,180,y0+70+libros.length*84+12,160,30,'CERRAR',0x1b1630,()=>c.destroy(),'8px');
   c.add([cb.r,cb.t])

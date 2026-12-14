@@ -50,7 +50,7 @@ Cada unidad completada levanta una pieza en tu **Ciudad de Sion**, organizada en
 
 ### Libro del Peregrino y el Juicio
 
-El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados, personas, dioses falsos, parábolas y mentiras. **El Juicio** es un examen mixto con preguntas de las unidades que ya completaste.
+El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados, personas, dioses falsos, parábolas y mentiras. **El Juicio** es un examen mixto con preguntas de las unidades que ya completaste, uno por libro. **El Gran Juicio** mezcla las preguntas de todos los libros (se abre con 4 unidades completas de cualquier libro, repartidas parejo entre libros).
 
 ## Libros
 

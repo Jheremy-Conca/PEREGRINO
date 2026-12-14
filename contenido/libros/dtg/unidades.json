@@ -32675,6 +32675,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 85,
+      "nombre": "De nuevo a orillas del mar",
+      "nombreCorto": "A ORILLAS DEL MAR",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Brasas de la Ribera",
+      "fuente": "Capítulo 85 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "mesa",
+      "piezaTexto": "Díceles Jesús: Venid, comed.",
+      "piezaReferencia": "Juan 21:12",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Una noche sin pesca",
+          "jefe": "LA RED VACÍA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una red remendada que cuelga flácida, sin un solo pez, bajo un cielo gris.",
+            "mentira": "«Sin el Maestro, todo esfuerzo es en vano; vuelve a lo de antes.»",
+            "comoVencerlo": "Cristo llena la red que ellos no pudieron llenar solos (cap. 85)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hicieron los siete discípulos al volver a Galilea?",
+              "respuestaCorrecta": "Salieron a pescar de noche",
+              "distractores": [
+                "Fueron a predicar a Capernaúm",
+                "Esperaron en silencio en el monte",
+                "Regresaron a Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Pedro propuso volver a su oficio.",
+              "pergamino": "Paráfrasis del capítulo 85: Mientras esperaban a su Señor, a Pedro le pesó el ocio y propuso echar las redes. Todos acordaron, pues necesitaban alimento y ropa, y trabajaron toda la noche sin tomar nada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 21:3):\n«Y salieron, y entraron en un barco; y aquella noche no ____ nada.»",
+              "respuestaCorrecta": "tomaron",
+              "distractores": [
+                "vieron",
+                "pidieron",
+                "vendieron"
+              ],
+              "referencia": "Juan 21:3",
+              "explicacion": "El esfuerzo sin Cristo quedó vacío."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué hablaron durante las largas horas de la noche?",
+              "respuestaCorrecta": "De Jesús y de sus obras",
+              "distractores": [
+                "De los impuestos de Roma",
+                "De vender el barco",
+                "De los fariseos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Las orillas les traían recuerdos.",
+              "pergamino": "Paráfrasis del capítulo 85: Rodeados de recuerdos de Jesús, el mar donde calmó la tempestad, la playa donde alimentó a la multitud, hablaron de él y se preguntaban con tristeza por su propio futuro."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 21:5, ¿qué les preguntó el extraño desde la orilla?",
+              "respuestaCorrecta": "Si tenían algo de comer",
+              "distractores": [
+                "Si necesitaban un guía",
+                "Si habían visto a Pedro",
+                "Si vendían pescado"
+              ],
+              "referencia": "Juan 21:5",
+              "explicacion": "Les llamó con ternura."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la noche:",
+              "secuenciaCorrecta": [
+                "Pedro propone ir a pescar",
+                "Salen en el barco",
+                "Trabajan toda la noche sin éxito",
+                "Un extraño los llama desde la playa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Fue una noche de esfuerzo estéril.",
+              "pergamino": "Paráfrasis del capítulo 85: Un observador solitario e invisible los seguía con los ojos desde la orilla. El Señor conocía su cansancio y esperaba el momento justo para mostrarse."
+            }
+          ],
+          "dibujo": [
+            "BBBBBBBBBBBBBBBBBB",
+            "BpBpBpBpBBpBpBpBpB",
+            ".BpBpBpBppBpBpBpB.",
+            ".BpBpBpBppBpBpBpB.",
+            "..BpBpBpBBpBpBpB..",
+            "..BpBpBpBBpBpBpB..",
+            "...BpBpBppBpBpB...",
+            "...BpBpBppBpBpB...",
+            "....BpBpBBpBpB....",
+            "....BpBpBBpBpB....",
+            ".....BpBppBpB.....",
+            "....BBBBBBBBBB....",
+            ".....bbbbbbbb.....",
+            "......bbbbbb......"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Desde la orilla",
+          "jefe": "LA NIEBLA DEL AMANECER",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una bruma gris sobre el agua que oculta una figura luminosa en la playa.",
+            "mentira": "«Es un extraño; no puede ayudarte, sigue como estás.»",
+            "comoVencerlo": "Cristo se da a conocer con una orden y un milagro (cap. 85)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ordenó el extraño que hicieran con la red?",
+              "respuestaCorrecta": "Echarla a la derecha del barco",
+              "distractores": [
+                "Recogerla y volver a tierra",
+                "Echarla en aguas más profundas",
+                "Dejarla secar al sol"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Una orden sencilla que lo cambió todo.",
+              "pergamino": "Paráfrasis del capítulo 85: Obedecieron sin saber quién hablaba y no podían sacar la red por la multitud de peces. Entonces Juan, el discípulo amado, reconoció al Señor por el milagro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 21:6):\n«Echad la red a la mano derecha del barco, y ____.»",
+              "respuestaCorrecta": "hallaréis",
+              "distractores": [
+                "pescaréis",
+                "volveréis",
+                "descansaréis"
+              ],
+              "referencia": "Juan 21:6",
+              "explicacion": "Obedecer abrió la puerta de la abundancia."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quién reconoció primero al Señor y qué dijo?",
+              "respuestaCorrecta": "Juan: «El Señor es»",
+              "distractores": [
+                "Pedro: «Es un fantasma»",
+                "Tomás: «Quiero ver sus manos»",
+                "Santiago: «Es un pescador»"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Reconoció el estilo de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 85: Juan avisó a Pedro con tres palabras. Pedro, lleno de gozo, se echó al agua y llegó pronto a su Maestro, mientras los demás arrastraban la red repleta."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 21:7, ¿cómo se refiere el texto a Juan al decir quién avisó?",
+              "respuestaCorrecta": "Aquel discípulo al cual amaba Jesús",
+              "distractores": [
+                "El discípulo más joven del grupo ya",
+                "El hijo del trueno",
+                "El hermano de Andrés"
+              ],
+              "referencia": "Juan 21:7",
+              "explicacion": "Fue quien identificó la mano del Señor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el amanecer:",
+              "secuenciaCorrecta": [
+                "Echan la red a la derecha",
+                "No pueden sacarla por los peces",
+                "Juan reconoce al Señor",
+                "Pedro se lanza al agua"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Cada paso responde a la palabra de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 85: Cuando descendieron a tierra, ya había ascuas y comida preparadas. Estaban demasiado asombrados para preguntar de dónde venía el fuego."
+            }
+          ],
+          "dibujo": [
+            ".....AAAAAAAA.....",
+            "...AAAAAAAAAAAA...",
+            "..AAAAAAAAAAAAAA..",
+            ".AAAAAAAAAAAAAAAA.",
+            "AAAKKAAAAAAAAKKAAA",
+            "AAAKKAAAAAAAAKKAAA",
+            "AAAAAAAAAAAAAAAAAA",
+            "AAAAAaaaaaaaaAAAAA",
+            ".aaAAAAAAAAAAAAaa.",
+            "..aaAAaaAAaaAAaa..",
+            "...aaaaaaaaaaaa...",
+            "....aaaaaaaaaa....",
+            ".....aaaaaaaa.....",
+            "......aaaaaa......"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "¿Me amas?",
+          "jefe": "LA VERGÜENZA DE LAS TRES NEGACIONES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un pescador de espaldas con un gallo gris a sus pies y tres brasas apagadas.",
+            "mentira": "«Fallaste tanto que no puedes volver a servir.»",
+            "comoVencerlo": "Cristo restaura a Pedro con tres preguntas de amor (cap. 85)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le preguntó Jesús a Pedro junto al fuego?",
+              "respuestaCorrecta": "Si le amaba",
+              "distractores": [
+                "Si volvería a negarle",
+                "Si conocía el camino",
+                "Si tenía miedo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "El amor es la condición para servir.",
+              "pergamino": "Paráfrasis del capítulo 85: Pedro lo había negado tres veces, y tres veces se le dio la oportunidad de confesar su amor. El Salvador señaló una sola condición esencial para ser discípulo y pastor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 21:15):\n«Dícele: Sí, Señor: tú sabes que te ____. Dícele: Apacienta mis corderos.»",
+              "respuestaCorrecta": "amo",
+              "distractores": [
+                "sigo",
+                "temo",
+                "admiro"
+              ],
+              "referencia": "Juan 21:15",
+              "explicacion": "Una confesión humilde, sin comparaciones."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué tarea le encargó Jesús a Pedro tras restaurarlo?",
+              "respuestaCorrecta": "Apacentar corderos y ovejas",
+              "distractores": [
+                "Dirigir la reunión en Jerusalén",
+                "Dejar la pesca y callar",
+                "Cobrar los diezmos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Fue restaurado y comisionado a la vez.",
+              "pergamino": "Paráfrasis del capítulo 85: El Pedro convertido seguía siendo fervoroso, pero la gracia regía su celo. Ya no era impetuoso ni vanidoso, sino sereno y dócil, capaz de alimentar al rebaño."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 21:17, ¿cómo se sintió Pedro ante la tercera pregunta?",
+              "respuestaCorrecta": "Se entristeció",
+              "distractores": [
+                "Se enojó según los escribas",
+                "Se rió",
+                "Se fue"
+              ],
+              "referencia": "Juan 21:17",
+              "explicacion": "Entonces apeló al conocimiento de Cristo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la restauración:",
+              "secuenciaCorrecta": [
+                "Jesús pregunta: ¿me amas?",
+                "Pedro confiesa su amor",
+                "Jesús dice: apacienta mis corderos",
+                "Pedro se entristece a la tercera vez"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Tres negaciones, tres oportunidades.",
+              "pergamino": "Paráfrasis del capítulo 85: El Señor enseñó a sus discípulos a tratar al transgresor con paciencia y amor perdonador. Su amor hacia Pedro nunca vaciló, y así debe ser el del subpastor."
+            }
+          ],
+          "dibujo": [
+            "....bbbbbbbbbb....",
+            "...bbbbbbbbbbbb...",
+            "..bbbbbbbbbbbbbb..",
+            "..bbFFFFFFFFFFbb..",
+            "..bbFFKFFFFKFFbb..",
+            "..bbFFFFFFFFFFbb..",
+            "..bbbFFFFFFFFbbb..",
+            ".bbbbbbbbbbbbbbbb.",
+            "bbbbbbbbbbbbbbbbbb",
+            "bbbrbbbrbbrbbbrbbb",
+            "bbbbbbbbbbbbbbbbbb",
+            ".bbbbbbbbbbbbbbbb.",
+            ".bbbbbbbbbbbbbbbb.",
+            ".bbbbbbbbbbbbbbbb."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Sígueme",
+          "jefe": "LA MIRADA AL VECINO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un pescador que señala con el dedo hacia otro, con su propia red sin recoger.",
+            "mentira": "«¿Y qué será de aquél? Mejor mira lo que le toca a otro.»",
+            "comoVencerlo": "Cristo llama a cada uno a seguirle sin compararse (cap. 85)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le anunció Jesús a Pedro sobre su futuro?",
+              "respuestaCorrecta": "Que seguiría a su Señor hasta la muerte",
+              "distractores": [
+                "Que viviría sin sufrir",
+                "Que dirigiría un reino en Jerusalén así",
+                "Que se retiraría al mar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Cuando sea viejo, otro le llevará.",
+              "pergamino": "Paráfrasis del capítulo 85: Para fortalecerlo ante la prueba final, Jesús le reveló lo que le esperaba. Pedro no se desalentó: ya no amaba solo al Maestro, sino a Dios, y estaba preparado para sufrir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 21:18):\n«Cuando ya fueres viejo, extenderás tus manos, y te ceñirá otro, y te llevará adonde no ____.»",
+              "respuestaCorrecta": "quieras",
+              "distractores": [
+                "pienses",
+                "busques",
+                "puedas"
+              ],
+              "referencia": "Juan 21:18",
+              "explicacion": "Una predicción de su muerte."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo fue crucificado Pedro, según lo pidió él mismo?",
+              "respuestaCorrecta": "Con la cabeza hacia abajo",
+              "distractores": [
+                "Sobre una colina cercana ya",
+                "En secreto, de noche",
+                "Junto a Juan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Se sintió indigno de morir como su Señor.",
+              "pergamino": "Paráfrasis del capítulo 85: Cuando por fin llegó a la cruz, pidió ser crucificado con la cabeza hacia abajo. Pensó que era un honor demasiado grande sufrir en la misma posición que su Maestro."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 21:22, ¿qué respondió Jesús ante la pregunta sobre otro discípulo?",
+              "respuestaCorrecta": "Tú, sígueme",
+              "distractores": [
+                "Quédate a esperar",
+                "Pregúntale tú mismo",
+                "Vuelve a pescar"
+              ],
+              "referencia": "Juan 21:22",
+              "explicacion": "Cada uno responde por su propio llamado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el encargo:",
+              "secuenciaCorrecta": [
+                "Jesús camina a solas con Pedro",
+                "Le revela cómo morirá",
+                "Le ordena: Sígueme",
+                "Pedro queda dispuesto a sufrir"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 85",
+              "explicacion": "Seguir a Cristo es una decisión personal.",
+              "pergamino": "Paráfrasis del capítulo 85: Hasta entonces Pedro había conocido a Cristo según la carne. Ahora lo conocía como Dios, y su Señor era todo en todo para él."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "..KKKWWWWWWWWKKK..",
+            ".KWWWWWWWWWWWWWWK.",
+            "KWUKKWWWWWWWWKKUWK",
+            "KWUKKWWWWWWWWKKUWK",
+            ".KWUUWWWWWWWWUUWK.",
+            "..KKKWWWWWWWWKKK..",
+            "....KKKKKKKKKK....",
+            "..................",
+            "..................",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 86,
+      "nombre": "Id, doctrinad a todas las naciones",
+      "nombreCorto": "ID A LAS NACIONES",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Mandato a las Naciones",
+      "fuente": "Capítulo 86 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "trompeta",
+      "piezaTexto": "Por tanto, id, y doctrinad a todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo.",
+      "piezaReferencia": "Mateo 28:19",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Cita en el monte",
+          "jefe": "LA SOSPECHA DE LA MONTAÑA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una ladera con cientos de siluetas que miran a todos lados, encorvadas por el miedo.",
+            "mentira": "«Quizá no sea cierto; mejor esperar a ver si otro lo confirma.»",
+            "comoVencerlo": "Cristo se presenta ante todos y despeja la duda (cap. 86)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuántos creyentes se reunieron en el monte de Galilea?",
+              "respuestaCorrecta": "Unos quinientos",
+              "distractores": [
+                "Solo los doce",
+                "Unos cincuenta",
+                "Más de diez mil"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Llegaron por caminos indirectos.",
+              "pergamino": "Paráfrasis del capítulo 86: Cristo mismo había señalado antes de su muerte el lugar y la fecha. Los creyentes llegaron de todas direcciones, por caminos distintos, para evitar la sospecha de los judíos envidiosos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:17):\n«Y como le vieron, le adoraron: mas algunos ____.»",
+              "respuestaCorrecta": "dudaban",
+              "distractores": [
+                "huyeron",
+                "callaron",
+                "lloraban"
+              ],
+              "referencia": "Mateo 28:17",
+              "explicacion": "Aun ante Cristo resucitado hubo quien dudó."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús al presentarse en medio de ellos?",
+              "respuestaCorrecta": "Les habló y mostró sus heridas",
+              "distractores": [
+                "Les pidió que se alejaran de allí",
+                "Habló solo con Pedro",
+                "Los reprendió a gritos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Muchos lo veían por primera vez.",
+              "pergamino": "Paráfrasis del capítulo 86: Nadie supo de dónde ni cómo vino. En sus manos y sus pies estaban las marcas de la cruz, y su rostro era como el de Dios, así que lo adoraron."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 28:16, ¿adónde fueron los once?",
+              "respuestaCorrecta": "A Galilea, al monte indicado",
+              "distractores": [
+                "Al templo en Jerusalén según los escribas",
+                "A Betania",
+                "A la orilla del Jordán"
+              ],
+              "referencia": "Mateo 28:16",
+              "explicacion": "Cumplían la cita prometida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la reunión:",
+              "secuenciaCorrecta": [
+                "El ángel recuerda la promesa",
+                "Los creyentes viajan a Galilea",
+                "Jesús aparece en la ladera",
+                "Le adoran, aunque algunos dudan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Una cita anunciada con antelación.",
+              "pergamino": "Paráfrasis del capítulo 86: Fue la única entrevista de muchos creyentes con Jesús después de su resurrección. Los que dudaron perdieron mucho por su incredulidad."
+            }
+          ],
+          "dibujo": [
+            "........ss........",
+            ".......ssss.......",
+            "......sSSSSs......",
+            ".....sSSSSSSs.....",
+            "....sSSSSSSSSs....",
+            "...sSWKSSSSKWSs...",
+            "..sSSSSSSSSSSSSs..",
+            ".sSSSSSSSSSSSSSSs.",
+            ".sSWKSSSSSSSSKWSs.",
+            "sSSSSSSSSSSSSSSSSs",
+            "sSSSSSSSSSSSSSSSSs",
+            "sSSSWKSSSSSSKWSSSs",
+            "ssssssssssssssssss",
+            "ssssssssssssssssss"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Toda potestad",
+          "jefe": "EL TRONO SOLO TERRENAL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un trono diminuto sobre una colina polvorienta, con una corona de barro.",
+            "mentira": "«El Mesías vendrá a reinar sobre Jerusalén y a destruir a sus enemigos.»",
+            "comoVencerlo": "Cristo declara su autoridad universal y un reino espiritual (cap. 86)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué declaró Jesús antes de enviarlos?",
+              "respuestaCorrecta": "Que toda potestad le era dada",
+              "distractores": [
+                "Que el reino sería de David",
+                "Que ya no habría persecución ya",
+                "Que volvería en un año"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Estaba a un paso de su trono celestial.",
+              "pergamino": "Paráfrasis del capítulo 86: Sus palabras elevaron el pensamiento de los oyentes por encima de lo terrenal. Declaró que su sacrificio era completo y que, con autoridad ilimitada, iniciaba su mediación."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:18):\n«Toda potestad me es dada en el ____ y en la tierra.»",
+              "respuestaCorrecta": "cielo",
+              "distractores": [
+                "templo",
+                "monte",
+                "trono"
+              ],
+              "referencia": "Mateo 28:18",
+              "explicacion": "La autoridad de Cristo abarca todo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué reino reiteró Jesús que iba a establecer?",
+              "respuestaCorrecta": "Uno espiritual, no un reino temporal",
+              "distractores": [
+                "Un reino militar en Jerusalén según los escribas",
+                "Un imperio sobre Roma",
+                "Una república de sacerdotes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Ya se lo había dicho antes.",
+              "pergamino": "Paráfrasis del capítulo 86: Les recordó que no vino a reinar como rey terrenal en el trono de David. Todo lo sufrido había sido ordenado en los concilios del cielo y predicho por los profetas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:47, ¿qué debía predicarse en su nombre?",
+              "respuestaCorrecta": "Arrepentimiento y remisión de pecados",
+              "distractores": [
+                "Venganza contra los gentiles",
+                "La restauración del templo",
+                "Las tradiciones de los ancianos según los escribas"
+              ],
+              "referencia": "Lucas 24:47",
+              "explicacion": "Comenzando por Jerusalén."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la enseñanza:",
+              "secuenciaCorrecta": [
+                "Jesús declara su autoridad",
+                "Recuerda su reino espiritual",
+                "Explica las Escrituras",
+                "Les ordena comenzar en Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Todo estaba predicho.",
+              "pergamino": "Paráfrasis del capítulo 86: Jerusalén había sido escenario de su asombrosa condescendencia. Allí debía empezar la obra, para que la luz alcanzara luego a toda la tierra."
+            }
+          ],
+          "dibujo": [
+            ".......GGGG.......",
+            "......GGGGGG......",
+            ".....gGGGGGGg.....",
+            ".....gGGGGGGg.....",
+            ".....gGGGGGGg.....",
+            ".....gGGGGGGg.....",
+            "..LLLLLLLLLLLLLL..",
+            "..lLLLLLLLLLLLLl..",
+            "..llllllllllllll..",
+            "..ll..........ll..",
+            "..ll..........ll..",
+            "..ll..........ll..",
+            "..ll..........ll..",
+            "llllllllllllllllll"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Hasta lo último",
+          "jefe": "EL MURO DEL EXCLUSIVISMO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Una muralla de piedra con un sacerdote altivo detrás, cerrando la puerta a los de afuera.",
+            "mentira": "«La verdad es solo para nuestro pueblo; los demás no la merecen.»",
+            "comoVencerlo": "Cristo envía una fe que no distingue casta ni país (cap. 86)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué problema había hecho del pueblo judío un pueblo exclusivista?",
+              "respuestaCorrecta": "El farisaísmo",
+              "distractores": [
+                "La falta de templo",
+                "La dominación griega",
+                "La falta de maestros"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Se miraban a sí mismos como el mundo.",
+              "pergamino": "Paráfrasis del capítulo 86: Los atavíos, costumbres y tradiciones los incapacitaban para ser luz del mundo. Cristo comisionó una fe que no encerrase idea de casta ni de país."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Isaías 52:7):\n«¡Cuán ____ son sobre los montes los pies del que trae buenas nuevas!»",
+              "respuestaCorrecta": "hermosos",
+              "distractores": [
+                "rápidos",
+                "cansados",
+                "firmes"
+              ],
+              "referencia": "Isaías 52:7",
+              "explicacion": "El mensajero es honrado por Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes debían recibir el evangelio, según el mandato?",
+              "respuestaCorrecta": "Todas las naciones y clases de hombres",
+              "distractores": [
+                "Solo los judíos dispersos según los escribas",
+                "Solo los de Jerusalén",
+                "Solo los sacerdotes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Una fe que se adapta a todos.",
+              "pergamino": "Paráfrasis del capítulo 86: Los discípulos eran colaboradores de su Redentor en la obra de salvar al mundo. La luz debía resplandecer con rayos claros sobre encumbrados y humildes, ricos y pobres."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 24:14, ¿qué sucederá cuando el evangelio sea predicado en todo el mundo?",
+              "respuestaCorrecta": "Entonces vendrá el fin",
+              "distractores": [
+                "Terminará la persecución",
+                "Se restaurará el templo",
+                "Volverá el maná"
+              ],
+              "referencia": "Mateo 24:14",
+              "explicacion": "Es testimonio a todas las gentes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el alcance:",
+              "secuenciaCorrecta": [
+                "Jerusalén",
+                "Judea",
+                "Samaria",
+                "Hasta lo último de la tierra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "El círculo se amplía.",
+              "pergamino": "Paráfrasis del capítulo 86: Cristo enseña a mirar a toda alma menesterosa como a un hermano, y al mundo como el campo de trabajo, entre amigos y enemigos."
+            }
+          ],
+          "dibujo": [
+            "SSSsSSSsSSsSSSsSSS",
+            "ssssssssssssssssss",
+            "SsSSSsSSSSSSsSSSsS",
+            "ssssssssssssssssss",
+            "SSSsSSSsSSsSSSsSSS",
+            "ssssssssssssssssss",
+            "SsGGGGGSSSSGGGGGsS",
+            "sssGGGGssssGGGGsss",
+            "SSsGKKGsSSsGKKGsSS",
+            "sssGGGGssssGGGGsss",
+            "SsSSSsSSSSSSsSSSsS",
+            "ssssssssssssssssss",
+            "SSSsSSSsSSsSSSsSSS",
+            "ssssssssssssssssss"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Con vosotros siempre",
+          "jefe": "EL TEMOR DE IR SOLOS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura diminuta ante un camino larguísimo, sin compañía alguna.",
+            "mentira": "«Es demasiada tarea y nadie caminará contigo.»",
+            "comoVencerlo": "Cristo promete su presencia y su poder hasta el fin (cap. 86)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué promesa acompaña al mandato de ir?",
+              "respuestaCorrecta": "Su presencia con ellos siempre",
+              "distractores": [
+                "Comodidad en el camino",
+                "La ausencia de enfermedades ya",
+                "Honores de los reyes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "No los envió solos.",
+              "pergamino": "Paráfrasis del capítulo 86: Repitió varias veces estas palabras para que comprendiesen su significado. Los dones del Espíritu son prometidos a todo creyente conforme a su necesidad en la obra del Señor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:20):\n«He aquí, yo estoy con vosotros ____ los días, hasta el fin del mundo.»",
+              "respuestaCorrecta": "todos",
+              "distractores": [
+                "siempre",
+                "muchos",
+                "cada uno de"
+              ],
+              "referencia": "Mateo 28:20",
+              "explicacion": "Una promesa sin excepción de día."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué lección dejan sus curaciones a los discípulos?",
+              "respuestaCorrecta": "Usar medios naturales y señalar al gran Médico",
+              "distractores": [
+                "Evitar a los enfermos",
+                "Cobrar por sanar",
+                "Aplicar solo remedios secretos según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Cristo usó barro y el estanque de Siloé.",
+              "pergamino": "Paráfrasis del capítulo 86: Lo que curaba era el poder del Médico, aunque empleaba medios sencillos y naturales. Los siervos son sus conductos y deben enseñar a conservar la salud en armonía con las leyes de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 16:18, ¿qué harán los creyentes con los enfermos?",
+              "respuestaCorrecta": "Pondrán sus manos y sanarán",
+              "distractores": [
+                "Los apartarán del pueblo",
+                "Los dejarán al cuidado de los sacerdotes",
+                "Los llevarán a Jerusalén"
+              ],
+              "referencia": "Marcos 16:18",
+              "explicacion": "Una promesa para todo creyente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la comisión:",
+              "secuenciaCorrecta": [
+                "Cristo declara su autoridad",
+                "Manda hacer discípulos",
+                "Ordena bautizar y enseñar",
+                "Promete estar con ellos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 86",
+              "explicacion": "Autoridad, mandato y compañía.",
+              "pergamino": "Paráfrasis del capítulo 86: El Salvador siente el mal de todo doliente y quiere obrar por sus siervos. La misma esencia del Evangelio es la restauración de cuerpo y alma."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "........PP........",
+            "........PP........",
+            ".......PPPP.......",
+            ".......PPPP.......",
+            "......pKKKKp......",
+            "......pKKKKp......",
+            ".....ppPPPPpp.....",
+            "....pppPPPPppp....",
+            "...ppppPPPPpppp...",
+            "..pppppPPPPppppp..",
+            ".pppppPPPPPPppppp.",
+            "pppppPPPPPPPPppppp",
+            "pppppPPPPPPPPppppp"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 87,
+      "nombre": "«A mi padre y a vuestro padre»",
+      "nombreCorto": "A MI PADRE",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Nube de Gloria",
+      "fuente": "Capítulo 87 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "trono",
+      "piezaTexto": "Y habiendo dicho estas cosas, viéndolo ellos, fué alzado; y una nube le recibió y le quitó de sus ojos.",
+      "piezaReferencia": "Hechos 1:9",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Rumbo al monte",
+          "jefe": "EL RECUERDO DEL RECHAZO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una ciudad de murallas grises vista desde un monte, con sombras que apuntan a la cumbre.",
+            "mentira": "«Te rechazaron; no merecen tu amor ni tu bendición.»",
+            "comoVencerlo": "Cristo se despide con ternura y no con reproches (cap. 87)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Desde qué monte ascendió Jesús, y por qué ese lugar?",
+              "respuestaCorrecta": "Desde las Olivas, santificado por su presencia",
+              "distractores": [
+                "Desde Sión, la ciudad de David según los escribas",
+                "Desde Moria, por el templo",
+                "Desde el Carmelo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Eligió el lugar de sus oraciones y lágrimas.",
+              "pergamino": "Paráfrasis del capítulo 87: Ni Sión ni Moria fueron honrados así, pues allí Cristo había sido burlado y rechazado. En el monte de las Olivas había hallado descanso, oración y un hogar en Betania."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:50):\n«Y los sacó fuera hasta Bethania, y alzando sus manos, los ____.»",
+              "respuestaCorrecta": "bendijo",
+              "distractores": [
+                "envió",
+                "despidió",
+                "reprendió"
+              ],
+              "referencia": "Lucas 24:50",
+              "explicacion": "Su último acto fue una bendición."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué repasó Jesús con ellos camino al monte?",
+              "respuestaCorrecta": "Las lecciones de Getsemaní y de la vid",
+              "distractores": [
+                "Los nombres de los profetas según los escribas",
+                "Las leyes del templo",
+                "Los planes de un ejército"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Repitió sus instrucciones anteriores.",
+              "pergamino": "Paráfrasis del capítulo 87: Los discípulos no sabían que era la última entrevista. Al acercarse a Getsemaní, se detuvo para que recordaran las lecciones de la noche de su agonía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Hechos 1:12, ¿desde qué monte volvieron los discípulos a Jerusalén?",
+              "respuestaCorrecta": "El que se llama de las Olivas",
+              "distractores": [
+                "El Hermón",
+                "El Sinaí",
+                "El Carmelo según los escribas"
+              ],
+              "referencia": "Hechos 1:12",
+              "explicacion": "Estaba cerca de la ciudad."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino:",
+              "secuenciaCorrecta": [
+                "Jesús sale con los once",
+                "Pasan por la puerta de Jerusalén",
+                "Se detienen cerca de Getsemaní",
+                "Llegan a Betania en la cumbre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Fue un paseo de despedida.",
+              "pergamino": "Paráfrasis del capítulo 87: Los discípulos no sabían que era su última entrevista. Sus palabras finales fueron de la más profunda ternura, sin reproches por sus faltas."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "....e.e.ee.e.e....",
+            "..e.eeeeeeeeee.e..",
+            ".eeE..........Eee.",
+            "eE..............Ee",
+            "eE..............Ee",
+            "eE..............Ee",
+            "eE..............Ee",
+            ".eE............Ee.",
+            "..eEE........EEe..",
+            "...eeEEEEEEEEee...",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Desde Betania",
+          "jefe": "LA DISTANCIA DEL CIELO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una nube gris que se aleja hacia arriba dejando un vacío en la cumbre.",
+            "mentira": "«Si se va, estarás solo y sin ayuda.»",
+            "comoVencerlo": "Cristo asciende y promete su presencia (cap. 87)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo ascendió Jesús?",
+              "respuestaCorrecta": "Lentamente, con las manos extendidas",
+              "distractores": [
+                "De repente, entre truenos y relámpagos",
+                "De noche, sin que lo vieran",
+                "Con una espada alzada"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Un poder superior lo atraía.",
+              "pergamino": "Paráfrasis del capítulo 87: Rayos de luz parecían irradiar de su rostro mientras los miraba con amor. Una nube de gloria lo ocultó de su vista mientras llegaban sus palabras de promesa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:51):\n«Y aconteció que bendiciéndolos, se fué de ellos; y fué llevado arriba al ____.»",
+              "respuestaCorrecta": "cielo",
+              "distractores": [
+                "monte",
+                "templo",
+                "aire"
+              ],
+              "referencia": "Lucas 24:51",
+              "explicacion": "Ascendió mientras bendecía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se oyó mientras la nube lo recibía?",
+              "respuestaCorrecta": "Su promesa y música celestial",
+              "distractores": [
+                "Un silencio total en el monte",
+                "Un trueno",
+                "El llanto de los ángeles"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Coro y promesa a la vez.",
+              "pergamino": "Paráfrasis del capítulo 87: Mientras subía, los discípulos miraban para alcanzar la última vislumbre. Llegaron hasta ellos los acordes más dulces del coro celestial junto con su promesa."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Hechos 1:10, ¿quiénes se pusieron junto a ellos?",
+              "respuestaCorrecta": "Dos varones en vestidos blancos",
+              "distractores": [
+                "Dos soldados romanos",
+                "Dos sacerdotes del templo según los escribas",
+                "Dos escribas"
+              ],
+              "referencia": "Hechos 1:10",
+              "explicacion": "Eran los ángeles que acompañaron a Cristo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la ascensión:",
+              "secuenciaCorrecta": [
+                "Alza sus manos para bendecirlos",
+                "Asciende lentamente",
+                "Una nube de gloria lo oculta",
+                "Suena el coro celestial"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "El cielo lo recibió con gloria.",
+              "pergamino": "Paráfrasis del capítulo 87: Todo el cielo había esperado el fin de su estada en un mundo afligido por la maldición del pecado. Ahora iba a recibir a su Rey."
+            }
+          ],
+          "dibujo": [
+            "....WWWWWWWWWW....",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            ".WWWWWWWWWWWWWWWW.",
+            "..WWWWWWWWWWWWWW..",
+            "....c...cc...c....",
+            "..................",
+            "...c.c.c..c.c.c...",
+            "..................",
+            "..c...c.cc.c...c..",
+            "..................",
+            "EEEEEEEEEEEEEEEEEE",
+            "BBBBBBBBBBBBBBBBBB"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Vendrá otra vez",
+          "jefe": "EL OLVIDO DE LA PROMESA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Una figura mirando al cielo con la boca abierta y los pies clavados en el suelo.",
+            "mentira": "«Se fue y no volverá; nada que esperar.»",
+            "comoVencerlo": "Los ángeles confirman que volverá como se fue (cap. 87)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué prometieron los dos ángeles sobre Jesús?",
+              "respuestaCorrecta": "Que vendría otra vez como había ascendido",
+              "distractores": [
+                "Que no volvería nunca",
+                "Que volvería en secreto",
+                "Que enviaría a otro en su lugar según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Se quedaron a consolar a los discípulos.",
+              "pergamino": "Paráfrasis del capítulo 87: Los ángeles pertenecían al grupo más exaltado y habían estado con Cristo toda su vida en la tierra. Pudieron irse con la hueste, pero se quedaron por simpatía hacia los discípulos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Hechos 1:11):\n«Varones Galileos, ¿qué estáis mirando al ____?»",
+              "respuestaCorrecta": "cielo",
+              "distractores": [
+                "monte",
+                "templo",
+                "camino"
+              ],
+              "referencia": "Hechos 1:11",
+              "explicacion": "El mismo Jesús vendrá otra vez."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Con qué actitud regresaron los discípulos a Jerusalén?",
+              "respuestaCorrecta": "Con gozo y alabanza a Dios",
+              "distractores": [
+                "Con miedo y tristeza según los escribas",
+                "Con vergüenza",
+                "Con dudas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Sus enemigos esperaban verlos derrotados.",
+              "pergamino": "Paráfrasis del capítulo 87: En vez de pesar y derrota, mostraban rostros brillantes de felicidad no terrenal. Contaban la historia de la resurrección y la ascensión, y muchos recibían su testimonio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:52, ¿con qué regresaron a Jerusalén tras adorarle?",
+              "respuestaCorrecta": "Con gran gozo",
+              "distractores": [
+                "Con temor",
+                "Con prisa",
+                "Con tristeza ya"
+              ],
+              "referencia": "Lucas 24:52",
+              "explicacion": "Después de adorarle."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el regreso:",
+              "secuenciaCorrecta": [
+                "Dos ángeles les hablan",
+                "Vuelven a Jerusalén",
+                "Cuentan la historia con gozo",
+                "Esperan el Pentecostés"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "La esperanza cambió su ánimo.",
+              "pergamino": "Paráfrasis del capítulo 87: Sabían que tenían un amigo cerca del trono de Dios y anhelaban presentar sus peticiones al Padre en el nombre de Jesús."
+            }
+          ],
+          "dibujo": [
+            "...bbbbbbbbbbbb...",
+            "..bbbbbbbbbbbbbb..",
+            "..FFFFFFFFFFFFFF..",
+            "..FKFFFFFFFFFFKF..",
+            "..FFFFFFFFFFFFFF..",
+            "..FFFFKKKKKKFFFF..",
+            "..FFFFFFFFFFFFFF..",
+            "...UUUUUUUUUUUU...",
+            "..UUUUUUUUUUUUUU..",
+            ".UUUUUUUUUUUUUUUU.",
+            "FUUUUUUUUUUUUUUUUF",
+            ".UUUUUUUUUUUUUUUU.",
+            ".UUUUUUUUUUUUUUUU.",
+            ".UUUUUUUUUUUUUUUU."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Las puertas eternas",
+          "jefe": "EL ACUSADOR VENCIDO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un guardián de rostro sombrío ante unas puertas inmensas, con un papel de acusaciones roto.",
+            "mentira": "«Tu justicia no está satisfecha; los que Cristo salvó no entrarán.»",
+            "comoVencerlo": "Cristo presenta su obra consumada ante el Padre (cap. 87)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hace Jesús al presentarse ante el Padre?",
+              "respuestaCorrecta": "Señala sus heridas y pide a los suyos con él",
+              "distractores": [
+                "Pide una corona de inmediato según los escribas",
+                "Se retira a descansar",
+                "Condena a Satanás de palabra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "Presentó los trofeos de su triunfo.",
+              "pergamino": "Paráfrasis del capítulo 87: Con un ademán detuvo a la hueste que quería adorarlo. Mostró su cabeza herida, su costado traspasado y sus manos, y ofreció la gavilla de las primicias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Salmos 24:7):\n«Alzad, oh puertas, vuestras ____, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.»",
+              "respuestaCorrecta": "cabezas",
+              "distractores": [
+                "manos",
+                "torres ya",
+                "luces"
+              ],
+              "referencia": "Salmos 24:7",
+              "explicacion": "Los ángeles le abren paso."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué proclamó la voz de Dios tras la presentación de Cristo?",
+              "respuestaCorrecta": "Que la justicia estaba satisfecha",
+              "distractores": [
+                "Que el mundo sería destruido",
+                "Que Satanás sería perdonado",
+                "Que había que esperar mil años ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "El pacto fue cumplido.",
+              "pergamino": "Paráfrasis del capítulo 87: Satanás fue vencido y los hijos de Cristo fueron declarados justificados ante los mundos que no cayeron. Los brazos del Padre rodearon a su Hijo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Hebreos 7:25, ¿qué hace Cristo por los que se llegan a Dios?",
+              "respuestaCorrecta": "Vive siempre para interceder por ellos",
+              "distractores": [
+                "Los juzga a diario",
+                "Les entrega un reino terrenal",
+                "Les concede quedar en silencio según los escribas"
+              ],
+              "referencia": "Hebreos 7:25",
+              "explicacion": "Su obra continúa en el cielo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la entrada:",
+              "secuenciaCorrecta": [
+                "Los ángeles piden abrir las puertas",
+                "Los portales se abren",
+                "Cristo presenta su obra al Padre",
+                "El cielo lo adora"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 87",
+              "explicacion": "La victoria es celebrada.",
+              "pergamino": "Paráfrasis del capítulo 87: Los cantos de triunfo se mezclaron con las arpas, y todo el cielo rebosó de gozo y alabanza. El amor ha vencido; lo que estaba perdido se ha hallado."
+            }
+          ],
+          "dibujo": [
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            "..KKrKKKKKKKKrKK..",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKVVVVVVVVVVVVVVKK",
+            "KKVVVVVVVVVVVVVVKK",
+            "KKVVWWWWWWWWWWVVKK",
+            "KKVVWKKWKKWKKWVVKK",
+            "KKVVWWWWWWWWWWVVKK",
+            "KKVVVVVVVVVVVVVVKK",
+            ".KKVVVVVVVVVVVVKK.",
+            ".KKVVVVVVVVVVVVKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

@@ -143,6 +143,9 @@ export const HEROES=[
   {k:'mgd',n:'MAGDALENA',t:'luzx',why:"Reconoció al Maestro cuando dijo su nombre: su luz ilumina lo oculto.",u:{libro:'dtg',b:81,lv:3},v:{sk:'media',hair:'largo',hc:0x3a1a0e,head:'velo',hd:0x8a2a2a,body:'vestido',c1:0x8a2a2a,c2:0xe9e4d6,c3:0xe0b84a,item:'vasija'}},
   {k:'emu',n:'CAMINANTE DE EMAÚS',t:'pista',why:"Sintió arder su corazón en el camino: te señala la ruta correcta.",u:{libro:'dtg',b:82,lv:3},v:{sk:'clara',hair:'corto',hc:0x6a4a2a,beard:'corta',bc:0x6a4a2a,body:'tunica',c1:0x8a6a3a,c2:0xe9e4d6,c3:0x5a3a1a,item:'baculo'}},
   {k:'tms',n:'TOMÁS CREYENTE',t:'escudo',why:"Tocó las heridas y creyó: su fe te protege de la duda.",u:{libro:'dtg',b:83,lv:3},v:{sk:'oscura',hair:'rizado',hc:0x1a1008,beard:'corta',bc:0x1a1008,body:'tunica',c1:0x2e5f8a,c2:0xe9e4d6,c3:0xe0b84a,item:'pergamino'}},
+  {k:'pdr',n:'PEDRO RESTAURADO',t:'segunda',why:"Fue perdonado tres veces: te da otra oportunidad cuando fallas.",u:{libro:'dtg',b:84,lv:3},v:{sk:'media',hair:'corto',hc:0x6a6a6e,beard:'corta',bc:0x6a6a6e,body:'tunica',c1:0x2f6f8f,c2:0xe9e4d6,c3:0xc9a35c,item:'red'}},
+  {k:'mnr',n:'MENSAJERO DE LAS NACIONES',t:'pista',why:"Fue enviado a todo pueblo: su mandato te muestra el camino.",u:{libro:'dtg',b:85,lv:3},v:{sk:'oscura',hair:'rizado',hc:0x1a1008,body:'larga',c1:0x7a3f2a,c2:0xe9e4d6,c3:0xe0b84a,item:'baculo'}},
+  {k:'ats',n:'TESTIGO DE LA ASCENSIÓN',t:'luzx',why:"Vio la nube de gloria: su esperanza te da luz extra.",u:{libro:'dtg',b:86,lv:3},v:{sk:'clara',hair:'largo',hc:0x4a3220,head:'tela',hd:0xf4e4bc,body:'tunica',c1:0xf4e4bc,c2:0xe0b84a,c3:0x7fb7ff,item:'lampara'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

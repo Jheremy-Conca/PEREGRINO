@@ -48,6 +48,10 @@ Cada unidad completada levanta una pieza en tu **Ciudad de Sion**, organizada en
   <img src="docs/img/libro.png" width="190" alt="Libro del Peregrino">
 </p>
 
+### Cuenta y progreso en la nube
+
+Opcional: con una cuenta (correo y contraseña, vía Supabase) el progreso se guarda en la nube y se puede continuar en otro dispositivo. Nunca se pierde progreso: se une lo del dispositivo con lo de la nube, quedándose con las mayores estrellas por nivel. Sin configurar Supabase el juego funciona igual y no aparece el botón CUENTA. Pasos de configuración y SQL en [docs/nube-supabase.md](docs/nube-supabase.md).
+
 ### Libro del Peregrino y el Juicio
 
 El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados, personas, dioses falsos, parábolas y mentiras. **El Juicio** es un examen mixto con preguntas de las unidades que ya completaste, uno por libro. **El Gran Juicio** mezcla las preguntas de todos los libros (se abre con 4 unidades completas de cualquier libro, repartidas parejo entre libros).

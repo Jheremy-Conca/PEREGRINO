@@ -4,6 +4,8 @@ import {BEL,ETQ,silenciado,silenciar,sfx,unidades} from '../base.js'
 import {AJ,NAV,PG,T,btn,guardarAJ,stars} from '../ui.js'
 import {EXAMEN_MIN,GRAN,unidadesCompletas,completasTodos} from './examen.js'
 import {DEF_MIN,piezasConstruidas} from './defensa.js'
+import {nubeActiva} from '../nube.js'
+import {abrirCuenta} from '../nube_ui.js'
 // Pantallas de navegación: Inicio -> Biblioteca (libros) -> Unidades (cuadrícula del libro) -> Preparación -> Mapa.
 // CATALOGO = libros de la biblioteca. Los que no tienen contenido aún se ven apagados («próximamente»).
 // Para activar un libro nuevo basta con ponerle on:1 (su contenido ya debe estar registrado en BIBLIOTECA).
@@ -31,7 +33,8 @@ export class Inicio extends Phaser.Scene{
   btn(P,180,442,260,40,'EL JUICIO',0x251d44,()=>{sfx.click();P.juicio()},'10px');
   const E=NAV.libro&&CATALOGO.find(e=>e.id===NAV.libro&&e.on&&unidades(e.id).length>NAV.b);
   if(E){const c=btn(P,180,492,260,32,'CONTINUAR · '+E.t.replace('EL CAMINO A CRISTO','CAMINO A CRISTO')+' '+(NAV.b+1),0x2d4f9c,()=>{sfx.click();P.scene.start('Preparacion',{libro:E.id,b:NAV.b})},E.t.length>20?'6px':'7px')}
-  btn(P,180,590,150,26,'AJUSTES',0x251d44,()=>{sfx.click();P.ajustes()},'8px');
+  if(nubeActiva()){btn(P,100,590,150,26,'CUENTA',0x251d44,()=>{sfx.click();abrirCuenta()},'8px');btn(P,260,590,150,26,'AJUSTES',0x251d44,()=>{sfx.click();P.ajustes()},'8px')}
+  else btn(P,180,590,150,26,'AJUSTES',0x251d44,()=>{sfx.click();P.ajustes()},'8px');
   T(P,180,626,'Versión beta · contenido en revisión doctrinal',{fontSize:'7px',color:'#a79bd6'})
  }
  // Panel de ajustes: letra grande, modo daltónico y sonido

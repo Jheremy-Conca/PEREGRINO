@@ -1,0 +1,51 @@
+# Cuentas y progreso en la nube (Supabase)
+
+El juego guarda el progreso en el dispositivo (`localStorage`). Con una cuenta, ese progreso también se guarda en Supabase y se puede usar en otros dispositivos. Es opcional: **sin configurar nada, el juego funciona igual y el botón CUENTA no aparece**.
+
+## Qué se sincroniza y cómo se fusiona
+
+- Se sube: el progreso (`pgs2`: estrellas por nivel de cada libro), las notas del Juicio (`pgx`, `pgx_<libro>`, `pgx_todos`), la mejor defensa (`pgd`) y lo ya leído del Libro del Peregrino (`pgl`).
+- No se sube: los ajustes (`pga`) ni el último libro abierto (`pgn`), que son de cada dispositivo.
+- Regla de fusión (`fusionar` en `juego/game/nube.js`): **nunca se pierde progreso**. De cada nivel se queda la mayor cantidad de estrellas entre el dispositivo y la nube; de las notas, la mayor; lo leído, la unión. Salir de la cuenta no borra nada del dispositivo.
+- Si en un dispositivo con progreso de otra cuenta se entra con una cuenta distinta, se pregunta si usar solo el progreso de la cuenta nueva o unir ambos.
+- Cuándo se sincroniza: al entrar, al pulsar SINCRONIZAR AHORA y 4 segundos después de guardar un nivel o un Juicio (si hay sesión). Sin conexión no pasa nada: el progreso queda en el dispositivo y se sube la próxima vez.
+
+## Configuración (una sola vez)
+
+1. Crea un proyecto en <https://supabase.com> (plan gratuito).
+2. En **SQL Editor** ejecuta:
+
+```sql
+create table public.progreso (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  datos jsonb not null default '{}'::jsonb,
+  actualizado timestamptz not null default now()
+);
+
+alter table public.progreso enable row level security;
+
+create policy "ver el propio progreso" on public.progreso
+  for select to authenticated using (auth.uid() = user_id);
+create policy "crear el propio progreso" on public.progreso
+  for insert to authenticated with check (auth.uid() = user_id);
+create policy "actualizar el propio progreso" on public.progreso
+  for update to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
+create policy "borrar el propio progreso" on public.progreso
+  for delete to authenticated using (auth.uid() = user_id);
+
+grant select, insert, update, delete on public.progreso to authenticated;
+```
+
+3. En **Authentication > URL Configuration**: *Site URL* = `https://jheremy-conca.github.io/PEREGRINO/`. En **Authentication > Providers > Email** se puede dejar la confirmación por correo activada (el juego avisa «revisa tu correo») o desactivarla para probar.
+4. En **Project Settings > API** copia la *Project URL* y la clave *anon public* (es pública por diseño; la protección la dan las políticas de arriba. **Nunca uses la clave `service_role` en el juego**).
+5. En GitHub: **Settings > Secrets and variables > Actions > Variables** crea `SUPABASE_URL` y `SUPABASE_ANON_KEY` con esos dos valores. El flujo `publicar.yml` los pasa al compilar como `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` (leídos en `juego/game/nube_config.js`).
+6. Vuelve a publicar (push a `main` o *Run workflow*). Aparece el botón CUENTA en el inicio.
+
+Para probar en local: `VITE_SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... npx nuxt generate` (o `nuxt dev`).
+
+## Cómo funciona (para quien mantenga el código)
+
+- `juego/game/nube.js`: llamadas REST sin dependencias (`/auth/v1/signup`, `/auth/v1/token`, `/rest/v1/progreso`), sesión en `localStorage` (`pgu`), renovación del token y la fusión (`recogerLocal`, `fusionar`, `sincronizar`).
+- `juego/game/nube_ui.js`: el panel de cuenta, en HTML sobre el juego (el teclado del móvil funciona mejor que con campos de Phaser).
+- `ui.js` expone `alGuardar(fn)`; `guardarProg()` lo llama, y así `nube.js` sabe cuándo subir.
+- Una fila por usuario en `public.progreso` (`datos` es un JSON con `prog`, `leido`, `x` y `pgd`). Cada usuario solo ve y cambia la suya.

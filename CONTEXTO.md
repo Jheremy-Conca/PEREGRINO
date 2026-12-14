@@ -302,3 +302,11 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - Cada jefe tiene un diseño único (silueta distinta a las demás, no solo otro color). Tras escribir unidades nuevas corre `python3 herramientas/jefes_unicos.py` (deja intactos los dibujos ya únicos; a los repetidos les da una silueta a mano de `siluetas.py` si el nombre encaja, o un monstruo armado por `monstruos.py` (relleno) y `herramientas/dibujos/*.txt` (un dibujo a mano por jefe, según su nombre y capítulo; `cercanos.py` lista siluetas parecidas)) y luego `python3 herramientas/generar_unidades.py <libro>`. Los jefes de dtg generados llevan `_gen: true`.
 - Los builders de preguntas están en el scratchpad de la sesión (no en el repo); para seguir con el cap. 4 en adelante se lee el capítulo del PDF y se agrega la unidad al JSON, luego `generar_unidades.py dtg`.
 - El Juicio de un libro requiere 4 unidades completas (`EXAMEN_MIN`), así que el de dtg se abre al completar 4.
+
+## Cuentas y progreso en la nube (14 dic 2026)
+
+- Supabase opcional, sin dependencias nuevas (API REST). `juego/game/nube.js` (sesión, fusión, sincronización), `nube_ui.js` (panel de cuenta en HTML sobre el juego), `nube_config.js` (lee `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` al compilar). Sin esas variables no aparece el botón CUENTA y todo sigue local.
+- Se sincroniza `pgs2` (progreso), `pgx*` (notas del Juicio), `pgd` y `pgl`; no `pga` ni `pgn`. Fusión: máximo por nivel, nunca se pierde progreso. Al entrar con otra cuenta en un dispositivo con progreso ajeno se pregunta (usar solo el de la cuenta nueva o unir). Sube solo 4 s después de `guardarProg()` (gancho `alGuardar` en `ui.js`), al entrar y con SINCRONIZAR AHORA.
+- Tabla `public.progreso` (una fila por usuario, RLS). SQL y pasos en `docs/nube-supabase.md`; el flujo `publicar.yml` pasa las variables `SUPABASE_URL` y `SUPABASE_ANON_KEY` de GitHub (Settings > Variables).
+- Probado con un Supabase simulado en el navegador (scratchpad `nube_test.js`: crear cuenta, entrar, contraseña mala, fusión entre dos dispositivos, cambio de cuenta, sin conexión). **No se ha probado contra un proyecto Supabase real**: el autor debe crearlo y definir las variables.
+- Ojo: el panel es HTML y detiene los eventos de ratón/táctiles para que Phaser (que escucha en `window`) no pulse los botones de detrás.

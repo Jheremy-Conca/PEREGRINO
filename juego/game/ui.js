@@ -27,7 +27,8 @@ export const PROG={};
 try{Object.assign(PROG,JSON.parse(localStorage.getItem('pgs2')||'{}'))}catch(e){}
 try{const v=localStorage.getItem('pgs');if(v&&!localStorage.getItem('pgs2')){PROG.creencias=JSON.parse(v);localStorage.setItem('pgs2',JSON.stringify(PROG))}}catch(e){}
 export const PG=libro=>PROG[libro]||(PROG[libro]={});
-export function guardarProg(){try{localStorage.setItem('pgs2',JSON.stringify(PROG))}catch(e){}}
+let _alGuardar=null;export const alGuardar=f=>{_alGuardar=f}; // lo usa nube.js para sincronizar al guardar
+export function guardarProg(){try{localStorage.setItem('pgs2',JSON.stringify(PROG))}catch(e){}if(_alGuardar)_alGuardar()}
 
 // Ajustes de accesibilidad (localStorage «pga»): letra grande y modo para daltónicos.
 export const AJ={letra:0,dalto:0};

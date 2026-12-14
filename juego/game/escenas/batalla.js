@@ -284,7 +284,7 @@ export class Batalla extends Phaser.Scene{
   const P=this;P.cierraExpl();const full=P.EX||P.lv===3,st=Math.max(1,5-(P.errors||0)-(P.hintsUsed?1:0)),prm=P.EX?{hero:P.H,studio:P.studio,exam:1,libro:P.LB}:{hero:P.H,libro:P.LB,b:P.bi,studio:P.studio,level:P.lv};
   P.lock=true;music(false);win?sfx.win():sfx.lose();
   const had=HEROES.filter(unlocked),pAntes=((PG(P.LB)[P.bi]||[])[3]||0)>0;
-  if(win&&P.EX){P.coins+=30;try{const k='pgx'+(P.LB==='creencias'?'':'_'+P.LB),v=Math.max(st,+localStorage.getItem(k)||0);localStorage.setItem(k,v)}catch(e){}}
+  if(win&&P.EX){P.coins+=30;try{const k='pgx'+(P.LB==='creencias'?'':'_'+P.LB),v=Math.max(st,+localStorage.getItem(k)||0);localStorage.setItem(k,v)}catch(e){}guardarProg()}
   else if(win){P.coins+=10;const a=PG(P.LB)[P.bi]||(PG(P.LB)[P.bi]=[0,0,0,0]);a[P.lv]=Math.max(a[P.lv],st);guardarProg()}
   const nueH=HEROES.filter(h=>unlocked(h)&&!had.includes(h)),nue=nueH.map(h=>h.n),nt=nue.length?'¡Nuevo personaje!\n'+nue.join(', ')+'\n\n':'';
   const mostrar=()=>{

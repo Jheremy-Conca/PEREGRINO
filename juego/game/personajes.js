@@ -2,13 +2,13 @@
 import {BIBLIOTECA,ETQ} from './base.js'
 import {PG} from './ui.js'
 // personajes.js: personajes jugables, sus habilidades y cómo se desbloquean.
-// Personajes jugables. t = habilidad: pista, golpe, escudo, segunda, doble, estrella, abierto o luzx (ver AB y ABD).
+// Personajes jugables. t = habilidad: pista, golpe, escudo, segunda, doble, estrella, abierto, luzx o paz (solo Jesús; ver AB y ABD).
 // u = cómo se desbloquea: {b: creencia (índice), lv: nivel (índice)}; sin u, disponible desde el inicio.
 // tr = se desbloquea al transformarse un jefe (no al completar la creencia).
-export const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',segunda:'SEGUNDA CHANCE',doble:'DOBLE PISTA',estrella:'ESTRELLA SEGURA',abierto:'LEER GRATIS',luzx:'LUZ EXTRA'};
-export const ABD={pista:'una pista gratis',golpe:'tu próximo acierto es crítico: +10 de Luz',escudo:'te cubre del próximo error',segunda:'si fallas, vuelves a elegir sin que cuente como error',doble:'descartas dos respuestas malas',estrella:'tu primer error del nivel no te quita estrella',abierto:'se abre el pergamino y ganas +2 de Luz',luzx:'cada acierto del nivel da +3 de Luz extra'};
+export const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',segunda:'SEGUNDA CHANCE',doble:'DOBLE PISTA',estrella:'ESTRELLA SEGURA',abierto:'LEER GRATIS',luzx:'LUZ EXTRA',paz:'MI PAZ'};
+export const ABD={pista:'una pista gratis',golpe:'tu próximo acierto es crítico: +10 de Luz',escudo:'te cubre del próximo error',segunda:'si fallas, vuelves a elegir sin que cuente como error',doble:'descartas dos respuestas malas',estrella:'tu primer error del nivel no te quita estrella',abierto:'se abre el pergamino y ganas +2 de Luz',luzx:'cada acierto del nivel da +3 de Luz extra',paz:'te cubre del próximo error y recuperas 1 vida'};
 export const HEROES=[
- {k:'jes',n:'JESÚS',t:'escudo',why:"El Buen Pastor, el protagonista de toda la historia: «He aquí yo estoy con vosotros todos los días» (Mt 28:20).",v:{sk:'media',hair:'largo',hc:0x5a3b22,beard:'corta',bc:0x5a3b22,body:'larga',c1:0xf4f0e6,c2:0xc8323c,c3:0x2d4f9c,item:'cayado'}},
+ {k:'jes',n:'JESÚS',t:'paz',why:"El Buen Pastor, el protagonista de toda la historia: «He aquí yo estoy con vosotros todos los días» (Mt 28:20).",v:{sk:'media',hair:'largo',hc:0x5a3b22,beard:'corta',bc:0x5a3b22,body:'larga',c1:0xf4f0e6,c2:0xc8323c,c3:0x2d4f9c,item:'cayado'}},
  {k:'moi',n:'MOISÉS',t:'pista',why:'Habló con Dios cara a cara (Éx 33:11).',v:{sk:'media',hair:'corto',hc:0xe9e4d6,head:'tela',hd:0xe8d9a8,hd2:0x8a5a2b,beard:'larga',bc:0xe9e4d6,body:'larga',c1:0x8a5a2b,c2:0x6b4a2b,c3:0x4a3220,item:'baculo'}},
  {k:'dav',n:'DAVID',t:'golpe',why:'Venció a Goliat en el nombre del Señor.',v:{sk:'clara',hair:'rizado',hc:0xa8451f,head:'diadema',hd:0xf2b632,body:'tunica',c1:0x8a5a2b,c2:0x6b4a2b,c3:0xc8323c,item:'arpa'}},
  {k:'ped',n:'PEDRO',t:'escudo',why:'Cayó, fue restaurado y quedó firme (Jn 21).',v:{sk:'media',hair:'rizado',hc:0x9a9aae,beard:'corta',bc:0x9a9aae,body:'tunica',c1:0x2d6cdf,c2:0x2d4f9c,c3:0xc9b98f,item:'llaves'}},

@@ -10,8 +10,8 @@ import {CATALOGO} from './biblioteca.js'
 // Escena Preparación: elegir personaje y modo antes de jugar una unidad (o El Juicio).
 // SEL recuerda el personaje y el modo elegidos mientras dura la sesión.
 export const SEL={hero:null,studio:false,fl:'todos',fh:'todas',solo:false};
-const HABS=['todas','pista','doble','golpe','escudo','segunda','estrella','abierto','luzx'];
-const NHAB={todas:'TODAS',pista:'PISTA',golpe:'GOLPE',escudo:'ESCUDO',segunda:'2.ª CHANCE',doble:'DOBLE',estrella:'ESTRELLA',abierto:'LEER',luzx:'LUZ'};
+const HABS=['todas','pista','doble','golpe','escudo','segunda','estrella','abierto','luzx','paz'];
+const NHAB={todas:'TODAS',pista:'PISTA',golpe:'GOLPE',escudo:'ESCUDO',segunda:'2.ª CHANCE',doble:'DOBLE',estrella:'ESTRELLA',abierto:'LEER',luzx:'LUZ',paz:'PAZ'};
 export class Preparacion extends Phaser.Scene{
  constructor(){super('Preparacion')}
  init(d){this.d=d||{};this.EXM=!!this.d.exam}

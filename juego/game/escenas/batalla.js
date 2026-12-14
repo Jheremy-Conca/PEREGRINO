@@ -261,6 +261,7 @@ export class Batalla extends Phaser.Scene{
   else if(k==='estrella'){P.guard=true;P.msg('Estrella segura: tu primer error de este nivel no cuenta','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
   else if(k==='abierto'){P.readP();if(!P.ovl)return}
   else if(k==='luzx'){P.luzx=true;P.msg('¡Luz extra! Cada acierto da +3 de Luz en este nivel','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}
+  else if(k==='paz'){P.shield=true;if(P.hp<5){P.hp++;P.upd()}P.msg('«Mi paz os doy»: cubre tu próximo error y recuperas 1 vida','#7fb7ff');P.ring(P.hero.x,P.hero.y,0xf4e4bc);P.ring(P.hero.x,P.hero.y,0x3fd1b0)}
   else{P.shield=true;P.msg('¡Escudo listo! Cubre tu próximo error','#7fb7ff');P.ring(P.hero.x,P.hero.y,0x3f8fd1)}
   sfx.up();P.abUsed=true;P.abB.t.setAlpha(.3);P.abB.r.setAlpha(.5)
  }

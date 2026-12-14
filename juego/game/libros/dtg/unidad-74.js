@@ -1,6 +1,6 @@
 // dtg · unidad 74: Getsemaní
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:74,n:"GETSEMANÍ",ally:"",piece:"Copa de Getsemaní",pi:"arbol",pt:"Padre mío, si es posible, pase de mí esta copa; empero no como yo quiero, sino como tú.",pr:"Mateo 26:39",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"La noche de la agonía",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:74,n:"GETSEMANÍ",ally:"",piece:"Copa de Getsemaní",
   items:[
   op("¿Cómo señaló Judas a Jesús?","Con un beso",["Con una antorcha", "Con un grito", "Con una moneda"],"El Deseado de todas las gentes, cap. 74","Era una señal convenida con la turba.","Paráfrasis del capítulo 74: Judas se adelantó con una falsa muestra de afecto para entregarlo. Jesús lo recibió con tristeza, sin condenarlo, y aun entonces le dio una última oportunidad.",0),
   oc("Completa el versículo (Lucas 22:48):\n«Judas, ¿con un ____ entregas al Hijo del hombre?»","beso",["abrazo", "saludo", "pacto"],"Lucas 22:48","Jesús lo miró a los ojos.","Entonces Jesús le dijo: Judas, ¿con beso entregas al Hijo del hombre?",1),
-  op("¿Qué hizo Pedro al ver el arresto?","Cortó la oreja de un siervo",["Huyó al instante", "Se escondió", "Gritó a los soldados según los escribas"],"El Deseado de todas las gentes, cap. 74","Cristo lo reprendió y sanó al herido.","Paráfrasis del capítulo 74: Pedro desenvainó la espada en defensa del Maestro, pero ese no era el camino de Cristo. Jesús sanó la oreja del siervo y entregó su vida por propia voluntad.",0),
+  ou("Une cada escena de Getsemaní con su detalle:",[["La carga de Jesús", "La culpabilidad de la humanidad"], ["Su temor", "Quedar separado del amor del Padre"], ["La señal de Judas", "Un beso"], ["Los discípulos", "Lo dejaron y huyeron"]],"El Deseado de todas las gentes, cap. 74","Jesús llevó solo la culpa del mundo.","Paráfrasis del capítulo 74: En Getsemaní Cristo cargó la culpa humana, sus amigos durmieron, Judas lo besó y todos huyeron tras el arresto.",0),
   op("Según Juan 18:10, ¿cómo se llamaba el siervo herido?","Malco",["Barrabás", "Simón", "Anás"],"Juan 18:10","Era siervo del sumo sacerdote.","Entonces Simón Pedro, que tenía espada, sacóla, é hirió al siervo del pontífice, y le cortó la oreja derecha. Y el siervo se llamaba Malco.",1),
   od("Ordena el arresto:",["Judas guía a la turba", "Se acerca y besa a Jesús", "Pedro hiere a Malco", "Jesús sana la oreja"],"El Deseado de todas las gentes, cap. 74","Jesús se entregó por propia voluntad.","Paráfrasis del capítulo 74: No necesitaba escapar ni resistir. Podía haber pedido legiones de ángeles, pero eligió el camino de la entrega, sabiendo que solo así se cumplirían las Escrituras.",0)]},
  {n:"NIVEL 4 · MAESTRO",

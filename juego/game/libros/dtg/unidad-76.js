@@ -1,6 +1,6 @@
 // dtg · unidad 76: Judas
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:76,n:"JUDAS",ally:"",piece:"Treinta Piezas",pi:"piedra",pt:"Yo he pecado entregando la sangre inocente.",pr:"Mateo 27:4",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El amor al dinero",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:76,n:"JUDAS",ally:"",piece:"Treinta Piezas",pi:"piedr
   items:[
   op("¿Qué creía Judas que ocurriría al entregarlo?","Que Jesús escaparía y sería proclamado rey",["Que sería ejecutado", "Que huiría a Egipto", "Que reconciliaría a los sacerdotes según los escribas"],"El Deseado de todas las gentes, cap. 76","Quería obligarlo a mostrar su poder.","Paráfrasis del capítulo 76: Judas pensaba que Jesús había escapado de tantas trampas que escaparía otra vez. Si el pueblo lo proclamaba rey, él habría puesto al rey en el trono y se aseguraría el primer puesto.",0),
   oc("Completa el versículo (Mateo 27:3):\n«Judas tornó las treinta piezas de plata a los príncipes de los sacerdotes y a los ____.»","ancianos",["fariseos", "escribas", "levitas"],"Mateo 27:3","Al ver que Jesús era condenado.","Entonces Judas, el que le había entregado, viendo que era condenado, volvió arrepentido las treinta piezas de plata á los príncipes de los sacerdotes y á los ancianos,",1),
-  op("¿Qué reveló la confesión de Judas?","La perfidia de los sacerdotes",["La inocencia de los sacerdotes", "El poder de Roma", "La culpa de Pedro"],"El Deseado de todas las gentes, cap. 76","Era evidente que lo habían comprado.","Paráfrasis del capítulo 76: Judas corrió ante Caifás, tiró las monedas y gritó que había entregado sangre inocente. El sumo sacerdote respondió con desprecio, y su doblez quedó expuesta ante todos.",0),
+  ou("Une cada elemento del capítulo 76 con su detalle:",[["El precio", "Treinta piezas de plata"], ["El espíritu dominante", "La avaricia fomentada"], ["Lo que esperaba Judas", "Que Jesús reinara en Jerusalén"], ["Su confesión", "Reveló la perfidia de los sacerdotes"]],"El Deseado de todas las gentes, cap. 76","A Judas le faltó verdadero arrepentimiento.","Paráfrasis del capítulo 76: Judas, dominado por la avaricia, entregó a Jesús esperando verlo rey; su confesión no fue arrepentimiento verdadero.",0),
   op("Según Mateo 27:7, ¿qué compraron con las piezas?","El campo del alfarero",["Un cordero según los escribas", "Una viña", "Una torre"],"Mateo 27:7","Para sepultura de los extranjeros.","Mas habido consejo, compraron con ellas el campo del alfarero, por sepultura para los extranjeros.",1),
   od("Ordena el desengaño:",["Judas cree que Jesús escapará", "Ve que se deja atar", "Confiesa que entregó sangre inocente", "Los sacerdotes lo rechazan"],"El Deseado de todas las gentes, cap. 76","Jesús no le dirigió una palabra de condenación.","Paráfrasis del capítulo 76: Judas se echó a los pies de Cristo y lo reconoció como Hijo de Dios, pero su confesión fue arrancada por el miedo al juicio, no por dolor genuino de haber entregado al Inmaculado.",0)]},
  {n:"NIVEL 4 · MAESTRO",

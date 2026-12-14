@@ -1,6 +1,6 @@
 // dtg · unidad 80: En la tumba de José
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:80,n:"EN LA TUMBA DE JOSÉ",ally:"",piece:"Tumba Nueva",pi:"tumba",pt:"Y lo puso en su sepulcro nuevo, que había labrado en la peña.",pr:"Mateo 27:60",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Descanso en la tumba",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:80,n:"EN LA TUMBA DE JOSÉ",ally:"",piece:"Tumba Nuev
   items:[
   op("¿Qué pidieron los sacerdotes a Pilato?","Una guardia para la tumba",["Que abriera la tumba", "Que liberara a Barrabás", "Que expulsara a los discípulos"],"El Deseado de todas las gentes, cap. 80","Temían un robo del cuerpo.","Paráfrasis del capítulo 80: Recordaron que aquel engañador había dicho que resucitaría al tercer día. Pidieron seguridad en el sepulcro hasta ese día, para que no se dijera que había resucitado.",0),
   oc("Completa el versículo (Mateo 27:66):\n«Y ellos fueron, y aseguraron el sepulcro, sellando la piedra y poniendo la ____.»","guardia",["señal", "cadena ya", "trampa"],"Mateo 27:66","Un sello romano y soldados.","Y yendo ellos, aseguraron el sepulcro, sellando la piedra, con la guardia.",1),
-  op("¿De qué se acordaron los sacerdotes?","De que dijo que resucitaría al tercer día",["De que volvería en tres años según los escribas", "De que se escondería", "De que pagaría un rescate"],"El Deseado de todas las gentes, cap. 80","Judas les había repetido sus palabras.","Paráfrasis del capítulo 80: Habían ridiculizado esas palabras antes, pero ahora recordaban que todas sus predicciones se habían cumplido. Se preguntaban si también esta se cumpliría.",0),
+  ou("Une cada hecho del capítulo 80 con su dato:",[["José y Nicodemo", "Bajaron el cuerpo de Jesús"], ["La tumba", "Nueva, de José de Arimatea"], ["El sábado", "Jesús descansó en la tumba"], ["Los sacerdotes", "Pidieron a Pilato una guardia"]],"El Deseado de todas las gentes, cap. 80","Los sacerdotes temían más al Cristo muerto que al vivo.","Paráfrasis del capítulo 80: Jesús fue sepultado en una tumba nueva y descansó el sábado; los sacerdotes recordaron su promesa de resucitar y pidieron guardia.",0),
   op("Según Mateo 27:63, ¿cómo llamaron a Jesús los sacerdotes?","Aquel engañador",["El Mesías", "El rey", "El profeta allí"],"Mateo 27:63","Pidieron guardia hasta el tercer día.","Diciendo: Señor, nos acordamos que aquel engañador dijo, viviendo aún: Después de tres días resucitaré.",1),
   od("Ordena la custodia:",["Los sacerdotes recuerdan la promesa", "Piden guardia a Pilato", "Sellan la piedra", "Los soldados velan la tumba"],"El Deseado de todas las gentes, cap. 80","La guardia que debía impedir la resurrección fue testigo de ella.","Paráfrasis del capítulo 80: Los cuidados humanos para impedir la resurrección sirvieron luego para confirmar el milagro. La tumba sellada fue el escenario de la mayor victoria de la historia.",0)]},
  {n:"NIVEL 4 · MAESTRO",

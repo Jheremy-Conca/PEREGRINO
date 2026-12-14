@@ -1,6 +1,6 @@
 // dtg · unidad 81: «El Señor ha resucitado»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:81,n:"EL SEÑOR HA RESUCITADO",ally:"",piece:"Piedra Rodada",pi:"llave",pt:"No está aquí, pues ha resucitado, como dijo.",pr:"Mateo 28:6",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"La hora más oscura",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:81,n:"EL SEÑOR HA RESUCITADO",ally:"",piece:"Piedra 
   items:[
   op("¿Qué hicieron los soldados después de la resurrección?","Informaron a los sacerdotes",["Huyeron de Roma", "Se unieron a los discípulos", "Callaron todo"],"El Deseado de todas las gentes, cap. 81","Contaron lo que habían visto.","Paráfrasis del capítulo 81: Algunos fueron a los príncipes de los sacerdotes y contaron lo ocurrido. Los sacerdotes comprendieron que no tenían salida, pero endurecieron aún más su corazón.",0),
   oc("Completa el versículo (Mateo 28:13):\n«Decid: Sus discípulos vinieron de noche, y le hurtaron, durmiendo ____.»","nosotros",["ellos", "todos", "juntos ya"],"Mateo 28:13","La mentira que inventaron.","Diciendo: Decid: Sus discípulos vinieron de noche, y le hurtaron, durmiendo nosotros.",1),
-  op("¿Qué se pagó a los soldados?","Mucho dinero para que mintieran",["Una tumba nueva en un campo", "Un campo de labranza en Judea ya", "Un cargo alto en el templo"],"El Deseado de todas las gentes, cap. 81","Les prometieron cubrirlos ante Pilato.","Paráfrasis del capítulo 81: Los sacerdotes sobornaron a los soldados para propagar una mentira. Pero había testigos que no podían ser acallados: muchos oyeron a los soldados y a los resucitados.",0),
+  ou("Une cada elemento del capítulo 81 con su detalle:",[["Los ángeles", "Rodeaban la tumba esa noche"], ["Los guardias", "Quedaron como muertos"], ["Los soldados", "Se les pagó mucho dinero para mentir"], ["Los santos", "Salieron de las tumbas con Cristo"]],"El Deseado de todas las gentes, cap. 81","La resurrección de Cristo garantiza la de los justos.","Paráfrasis del capítulo 81: Cristo resucitó con poder propio, los guardias cayeron y los sacerdotes pagaron para ocultar el hecho.",0),
   op("Según 1 Corintios 15:20, ¿qué es Cristo resucitado?","Primicias de los que durmieron",["Un testigo", "Un ejemplo vano según los escribas", "Un ángel"],"1 Corintios 15:20","Símbolo y garantía de la resurrección de los justos.","Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.",1),
   od("Ordena el soborno:",["Los soldados informan", "Los sacerdotes se reúnen", "Pagan mucho dinero", "Inventan que robaron el cuerpo"],"El Deseado de todas las gentes, cap. 81","Ya no podían escapar del recuerdo.","Paráfrasis del capítulo 81: Día y noche los sacerdotes temían encontrarse con Cristo. Los cerrojos y las trancas ofrecían poca protección, y nunca volvió a sus almohadas el sueño apacible.",0)]},
  {n:"NIVEL 4 · MAESTRO",

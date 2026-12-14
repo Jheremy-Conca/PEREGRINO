@@ -1,6 +1,6 @@
 // dtg · unidad 72: «Haced esto en memoria de mí»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:72,n:"HACED ESTO EN MEMORIA DE MÍ",ally:"",piece:"Pan y Copa",pi:"mesa",pt:"Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí.",pr:"Lucas 22:19",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Entre dos sistemas",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:72,n:"HACED ESTO EN MEMORIA DE MÍ",ally:"",piece:"Pa
   items:[
   op("¿Qué preguntaron los discípulos al oír que uno lo entregaría?","¿Soy yo, Señor?",["¿Quién es el mayor?", "¿Dónde iremos?", "¿Quién nos defenderá?"],"El Deseado de todas las gentes, cap. 72","Escudriñaron su propio corazón.","Paráfrasis del capítulo 72: El asombro y la desconfianza propia se apoderaron de ellos. Uno tras otro, con dolorosa emoción, se examinaron a sí mismos y preguntaron si alguno albergaba un pensamiento contra su Maestro.",0),
   oc("Completa el versículo (Juan 13:27):\n«Lo que haces, hazlo más ____.»","presto",["tarde", "callado", "lejos"],"Juan 13:27","Dicho a Judas.","Y tras el bocado Satanás entró en él. Entonces Jesús le dice: Lo que haces, haz lo más presto.",1),
-  op("¿Qué significó la salida de Judas?","Cruzó el límite de su decisión",["Fue a buscar pan", "Volvió con los otros según los escribas", "Pidió perdón"],"El Deseado de todas las gentes, cap. 72","Era noche para el traidor.","Paráfrasis del capítulo 72: Hasta ese paso, Judas no había traspasado la posibilidad de arrepentirse. Al apartarse de Cristo y penetrar en las tinieblas de afuera, había tomado la decisión final.",0),
+  ou("Une cada elemento de la última cena con su sentido:",[["La Pascua", "Conmemoraba la liberación de Egipto"], ["El pan y el vino sin fermentar", "Representaban al Cordero sin mancha"], ["El rito", "Se celebra hasta que él venga"], ["La salida de Judas", "Cruzó el límite de su decisión"]],"El Deseado de todas las gentes, cap. 72","La cena conmemora la muerte del Cordero.","Paráfrasis del capítulo 72: Jesús instituyó la cena como memorial; la muerte de Cristo puso fin al sistema de figuras y Judas se alejó.",0),
   op("Según Juan 13:30, ¿qué hora era cuando Judas salió?","Era ya noche",["Amanecía", "Mediodía", "Atardecer ya"],"Juan 13:30","Salió luego de tomar el bocado.","Como él pues hubo tomado el bocado, luego salió: y era ya noche.",1),
   od("Ordena la denuncia:",["Jesús anuncia la traición", "Los discípulos preguntan: ¿Soy yo?", "Juan pregunta quién es", "Judas sale en la noche"],"El Deseado de todas las gentes, cap. 72","Jesús no escatimó ninguna súplica.","Paráfrasis del capítulo 72: Las olas de la misericordia, rechazadas por el orgullo obstinado, volvían en mayor reflujo de amor. Cristo dio a Judas la evidencia final de su divinidad: el último llamamiento al arrepentimiento.",0)]},
  {n:"NIVEL 4 · MAESTRO",

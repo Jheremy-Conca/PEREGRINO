@@ -1,6 +1,6 @@
 // dtg · unidad 69: En el Monte de las Olivas
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:69,n:"EN EL MONTE DE LAS OLIVAS",ally:"",piece:"Señal de la Venida",pi:"trompeta",pt:"Como el relámpago que sale del oriente y se muestra hasta el occidente, así será también la venida del Hijo del hombre.",pr:"Mateo 24:27",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Piedra sobre piedra",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:69,n:"EN EL MONTE DE LAS OLIVAS",ally:"",piece:"Seña
   items:[
   op("¿Qué señal anunció la ruina de Jerusalén?","Verla cercada de ejércitos",["Un eclipse", "Un templo vacío según los escribas", "Un terremoto"],"El Deseado de todas las gentes, cap. 69","Quien estuviera en Judea debía huir a los montes.","Paráfrasis del capítulo 69: Cristo dio una señal clara para que los discípulos recordaran la advertencia cuarenta años más tarde. Cuando llegó el momento, los cristianos que obedecieron escaparon.",0),
   oc("Completa el versículo (Mateo 24:20):\n«Orad, pues, que vuestra huida no sea en invierno ni en ____.»","sábado",["fiesta", "ayuno", "viaje"],"Mateo 24:20","Cuarenta años después de la cruz seguiría siendo sagrado.","Orad, pues, que vuestra huída no sea en invierno ni en sábado;",1),
-  op("¿Qué ocurrió con los cristianos cuando cayó la ciudad?","Ninguno pereció",["Todos fueron presos", "La mitad murió", "Se quedaron dentro"],"El Deseado de todas las gentes, cap. 69","Habían obedecido la amonestación.","Paráfrasis del capítulo 69: El Señor dio una vía de escape, y los suyos la tomaron sin dudar. Que el sábado siga siendo sagrado cuarenta años después de la cruz muestra que no fue anulado por la muerte de Cristo.",0),
+  ou("Une cada anuncio del capítulo 69 con su detalle:",[["El templo", "No quedaría piedra sobre piedra"], ["Los falsos mesías", "Muchos vendrían en su nombre"], ["Jerusalén cercada", "Señal de su ruina inminente"], ["El día de su venida", "Nadie lo conoce; será como el relámpago"]],"El Deseado de todas las gentes, cap. 69","Los cristianos de Jerusalén no perecieron.","Paráfrasis del capítulo 69: En el Monte de las Olivas Jesús anunció la ruina de Jerusalén y su venida, advirtiendo contra falsos mesías.",0),
   op("Según Lucas 21:20, ¿qué significa ver a Jerusalén cercada de ejércitos?","Que su destrucción ha llegado",["Que la paz se acerca según los escribas", "Que el Mesías llega", "Que vendrá el verano"],"Lucas 21:20","Entonces los de Judea debían huir.","Y cuando viereis á Jerusalem cercada de ejércitos, sabed entonces que su destrucción ha llegado.",1),
   od("Ordena el escape:",["Cristo da la advertencia", "Pasan cuarenta años", "Ven Jerusalén cercada", "Huyen a los montes"],"El Deseado de todas las gentes, cap. 69","La obediencia salvó la vida.","Paráfrasis del capítulo 69: Jesús pasó de la destrucción de Jerusalén al acontecimiento mayor: su venida. Entre ambos veía siglos de tinieblas para su iglesia, pero prometió acortar aquellos días por causa de los escogidos.",0)]},
  {n:"NIVEL 4 · MAESTRO",

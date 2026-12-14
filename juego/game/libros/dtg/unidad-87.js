@@ -1,6 +1,6 @@
 // dtg · unidad 87: «A mi padre y a vuestro padre»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:87,n:"A MI PADRE",ally:"",piece:"Nube de Gloria",pi:"trono",pt:"Y habiendo dicho estas cosas, viéndolo ellos, fué alzado; y una nube le recibió y le quitó de sus ojos.",pr:"Hechos 1:9",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Rumbo al monte",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:87,n:"A MI PADRE",ally:"",piece:"Nube de Gloria",pi:"
   items:[
   op("¿Qué prometieron los dos ángeles sobre Jesús?","Que vendría otra vez como había ascendido",["Que no volvería nunca", "Que volvería en secreto", "Que enviaría a otro en su lugar según los escribas"],"El Deseado de todas las gentes, cap. 87","Se quedaron a consolar a los discípulos.","Paráfrasis del capítulo 87: Los ángeles pertenecían al grupo más exaltado y habían estado con Cristo toda su vida en la tierra. Pudieron irse con la hueste, pero se quedaron por simpatía hacia los discípulos.",0),
   oc("Completa el versículo (Hechos 1:11):\n«Varones Galileos, ¿qué estáis mirando al ____?»","cielo",["monte", "templo", "camino"],"Hechos 1:11","El mismo Jesús vendrá otra vez.","Los cuales también les dijeron: Varones Galileos, ¿qué estáis mirando al cielo? este mismo Jesús que ha sido tomado desde vosotros arriba en el cielo, así vendrá como le habéis visto ir al cielo.",1),
-  op("¿Con qué actitud regresaron los discípulos a Jerusalén?","Con gozo y alabanza a Dios",["Con miedo y tristeza según los escribas", "Con vergüenza", "Con dudas"],"El Deseado de todas las gentes, cap. 87","Sus enemigos esperaban verlos derrotados.","Paráfrasis del capítulo 87: En vez de pesar y derrota, mostraban rostros brillantes de felicidad no terrenal. Contaban la historia de la resurrección y la ascensión, y muchos recibían su testimonio.",0),
+  ou("Une cada detalle de la ascensión con su sentido:",[["El monte", "Las Olivas, santificado por su presencia"], ["La ascensión", "Lenta, con las manos extendidas"], ["Los dos ángeles", "Prometieron que volvería como se fue"], ["Los discípulos", "Regresaron con gozo y alabanza"]],"El Deseado de todas las gentes, cap. 87","Jesús intercede ante el Padre con sus heridas.","Paráfrasis del capítulo 87: Jesús ascendió desde las Olivas mientras los bendecía; los ángeles prometieron su regreso y los discípulos volvieron gozosos.",0),
   op("Según Lucas 24:52, ¿con qué regresaron a Jerusalén tras adorarle?","Con gran gozo",["Con temor", "Con prisa", "Con tristeza ya"],"Lucas 24:52","Después de adorarle.","Y ellos, después de haberle adorado, se volvieron á Jerusalem con gran gozo;",1),
   od("Ordena el regreso:",["Dos ángeles les hablan", "Vuelven a Jerusalén", "Cuentan la historia con gozo", "Esperan el Pentecostés"],"El Deseado de todas las gentes, cap. 87","La esperanza cambió su ánimo.","Paráfrasis del capítulo 87: Sabían que tenían un amigo cerca del trono de Dios y anhelaban presentar sus peticiones al Padre en el nombre de Jesús.",0)]},
  {n:"NIVEL 4 · MAESTRO",

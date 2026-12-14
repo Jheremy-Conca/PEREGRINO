@@ -1,6 +1,6 @@
 // dtg · unidad 86: Id, doctrinad a todas las naciones
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:86,n:"ID A LAS NACIONES",ally:"",piece:"Mandato a las Naciones",pi:"trompeta",pt:"Por tanto, id, y doctrinad a todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo.",pr:"Mateo 28:19",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Cita en el monte",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:86,n:"ID A LAS NACIONES",ally:"",piece:"Mandato a las
   items:[
   op("¿Qué problema había hecho del pueblo judío un pueblo exclusivista?","El farisaísmo",["La falta de templo", "La dominación griega", "La falta de maestros"],"El Deseado de todas las gentes, cap. 86","Se miraban a sí mismos como el mundo.","Paráfrasis del capítulo 86: Los atavíos, costumbres y tradiciones los incapacitaban para ser luz del mundo. Cristo comisionó una fe que no encerrase idea de casta ni de país.",0),
   oc("Completa el versículo (Isaías 52:7):\n«¡Cuán ____ son sobre los montes los pies del que trae buenas nuevas!»","hermosos",["rápidos", "cansados", "firmes"],"Isaías 52:7","El mensajero es honrado por Dios.","¡Cuán hermosos son sobre los montes los pies del que trae alegres nuevas, del que publica la paz, del que trae nuevas del bien, del que publica salud, del que dice á Sión: Tu Dios reina!",1),
-  op("¿Quiénes debían recibir el evangelio, según el mandato?","Todas las naciones y clases de hombres",["Solo los judíos dispersos según los escribas", "Solo los de Jerusalén", "Solo los sacerdotes"],"El Deseado de todas las gentes, cap. 86","Una fe que se adapta a todos.","Paráfrasis del capítulo 86: Los discípulos eran colaboradores de su Redentor en la obra de salvar al mundo. La luz debía resplandecer con rayos claros sobre encumbrados y humildes, ricos y pobres.",0),
+  ou("Une cada elemento del capítulo 86 con su dato:",[["El monte de Galilea", "Unos quinientos creyentes reunidos"], ["Su declaración", "Toda potestad le era dada"], ["El mandato", "Ir a todas las naciones y clases"], ["La promesa", "Su presencia con ellos siempre"]],"El Deseado de todas las gentes, cap. 86","El Evangelio es para todas las naciones.","Paráfrasis del capítulo 86: Jesús reunió a quinientos creyentes, declaró su autoridad y encargó llevar el Evangelio a todo el mundo con su presencia prometida.",0),
   op("Según Mateo 24:14, ¿qué sucederá cuando el evangelio sea predicado en todo el mundo?","Entonces vendrá el fin",["Terminará la persecución", "Se restaurará el templo", "Volverá el maná"],"Mateo 24:14","Es testimonio a todas las gentes.","Y será predicado este evangelio del reino en todo el mundo, por testimonio á todos los Gentiles; y entonces vendrá el fin.",1),
   od("Ordena el alcance:",["Jerusalén", "Judea", "Samaria", "Hasta lo último de la tierra"],"El Deseado de todas las gentes, cap. 86","El círculo se amplía.","Paráfrasis del capítulo 86: Cristo enseña a mirar a toda alma menesterosa como a un hermano, y al mundo como el campo de trabajo, entre amigos y enemigos.",0)]},
  {n:"NIVEL 4 · MAESTRO",

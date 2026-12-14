@@ -237,17 +237,29 @@
               "explicacion": "Jesús vivió la ley con gozo, desde adentro: así nos muestra que obedecer es posible."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo 1, ¿qué hace Cristo ahora con su humanidad?",
-              "respuestaCorrecta": "La conserva para siempre y sigue unido a nosotros como hermano",
-              "distractores": [
-                "La dejó en la tumba y volvió a su gloria anterior",
-                "La mantiene velada hasta la segunda venida, y luego la abandona",
-                "La cambió por una naturaleza angelical al subir al cielo"
+              "tipo": "unir",
+              "enunciado": "Une cada símbolo del capítulo 1 con lo que muestra:",
+              "pares": [
+                [
+                  "La zarza y la nube",
+                  "Dios velaba su gloria en símbolos"
+                ],
+                [
+                  "La ley del universo",
+                  "Recibir de Dios para dar"
+                ],
+                [
+                  "La humanidad de Cristo",
+                  "La conserva para siempre"
+                ],
+                [
+                  "Los redimidos",
+                  "Testimonio eterno de la gracia"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 1",
-              "explicacion": "Dios dio a su Hijo a la especie caída: Cristo retiene para siempre su naturaleza humana, garantía de que Dios cumplirá su promesa.",
-              "pergamino": "Paráfrasis del capítulo 1: Al hacerse hombre, el Salvador se vinculó con la humanidad con un lazo que nunca se romperá. Dios adoptó la naturaleza humana en la persona de su Hijo y la llevó al más alto cielo: es el Hijo del hombre quien comparte el trono del universo, nuestro hermano glorificado."
+              "explicacion": "La gloria se veló para que pudiéramos contemplarla.",
+              "pergamino": "Paráfrasis del capítulo 1: El capítulo muestra la gloria velada en símbolos, la ley del amor que da, la humanidad que Cristo conserva y el testimonio eterno de los redimidos."
             },
             {
               "tipo": "opcion",
@@ -626,17 +638,29 @@
               "explicacion": "El pueblo de Dios debía llevar bendición a las naciones como el rocío al campo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué parte de las profecías pasaron por alto los judíos, según el capítulo 2?",
-              "respuestaCorrecta": "Las que anunciaban la humillación del Mesías en su primera venida",
-              "distractores": [
-                "Las que ordenaban guardar el sábado y las fiestas",
-                "Las que predecían la destrucción de Jerusalén",
-                "Las que hablaban del juicio de las naciones paganas sin excepción"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 2 con su desvío:",
+              "pares": [
+                [
+                  "Israel",
+                  "Fue elegido para guardar la ley y las profecías"
+                ],
+                [
+                  "La expectativa",
+                  "Un conquistador que los librara de Roma"
+                ],
+                [
+                  "Los sacrificios",
+                  "Perdieron su vida espiritual y quedó la forma"
+                ],
+                [
+                  "Sacerdotes y rabinos",
+                  "Multiplicaron requisitos propios"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 2",
-              "explicacion": "Aplicaban mal las que hablaban de la gloria de su segunda venida, porque el orgullo oscurecía su visión.",
-              "pergamino": "Paráfrasis del capítulo 2: Los judíos estudiaron las profecías sin percepción espiritual: pasaron por alto los pasajes que señalaban la humillación de Cristo en su primera venida y aplicaron mal los que describían la gloria de su segunda. Interpretaron todo según sus deseos egoístas."
+              "explicacion": "Se confió en las formas y se perdió el propósito.",
+              "pergamino": "Paráfrasis del capítulo 2: Israel fue llamado a ser fuente de luz, pero esperó un conquistador, vació el ritual y llenó la religión de normas humanas."
             },
             {
               "tipo": "opcion",
@@ -1015,17 +1039,29 @@
               "explicacion": "La promesa del Edén anunciaba a un Descendiente que vencería a la serpiente."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué principio pagano había pasado a la religión judía, según el capítulo 3?",
-              "respuestaCorrecta": "Que el hombre puede salvarse por sus propias obras",
-              "distractores": [
-                "Que los dioses exigen sacrificios de personas",
-                "Que la salvación es solo para el pueblo elegido ya",
-                "Que el alma es inmortal por naturaleza propia"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 3 con su explicación:",
+              "pares": [
+                [
+                  "La promesa del Edén",
+                  "Repetida por patriarcas y profetas"
+                ],
+                [
+                  "Roma y la Providencia",
+                  "Un gobierno, un idioma y judíos dispersos"
+                ],
+                [
+                  "Mayor triunfo de Satanás",
+                  "Pervertir la fe de Israel"
+                ],
+                [
+                  "La obra de Cristo",
+                  "Restaurar la imagen de Dios en el hombre"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 3",
-              "explicacion": "Satanás implantó ese principio, y donde se adopta los hombres no tienen defensa contra el pecado.",
-              "pergamino": "Paráfrasis del capítulo 3: El principio de que el hombre puede salvarse por sus obras, base de toda religión pagana, ya era principio de la religión judía. Satanás lo había implantado, y doquiera se lo adopte, los hombres quedan sin defensa contra el pecado."
+              "explicacion": "Dios preparó el mundo para la llegada del Salvador.",
+              "pergamino": "Paráfrasis del capítulo 3: Dios no tiene prisa ni demora: preparó caminos, permitió el avance del mal sin destruir el mundo y envió a Cristo a rehacer el carácter."
             },
             {
               "tipo": "opcion",
@@ -1404,17 +1440,29 @@
               "explicacion": "Cristo compartió nuestra condición para vencer por la muerte al que tenía su imperio."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Para qué aceptó Cristo los efectos de la herencia humana?",
-              "respuestaCorrecta": "Para compartir nuestras tentaciones y darnos ejemplo",
-              "distractores": [
-                "Para quedar libre de ellos por su origen divino",
-                "Para heredar el trono de David por derecho de sangre",
-                "Para probar que la ley de la herencia es injusta"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle del nacimiento con su sentido:",
+              "pares": [
+                [
+                  "La señal del pesebre",
+                  "Preparaba a reconocerlo humilde y pobre"
+                ],
+                [
+                  "La humanidad aceptada",
+                  "La de una raza debilitada por el pecado"
+                ],
+                [
+                  "Los ángeles",
+                  "Se asombraban; Jerusalén no se preparaba"
+                ],
+                [
+                  "Cristo rehuyó la ostentación",
+                  "Solo la verdad celestial debía atraer"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 4",
-              "explicacion": "La historia de sus antepasados terrenales muestra qué efectos traía esa herencia; él la asumió para acompañarnos.",
-              "pergamino": "Paráfrasis del capítulo 4: Como cualquier hijo de Adán, Jesús aceptó los efectos de la gran ley de la herencia. La historia de sus antepasados demuestra cuáles eran. Vino con tal herencia para compartir nuestras penas y tentaciones y darnos el ejemplo de una vida sin pecado."
+              "explicacion": "El Rey nació en humildad para compartir nuestra suerte.",
+              "pergamino": "Paráfrasis del capítulo 4: Cristo tomó nuestra humanidad debilitada, evitó el brillo exterior y dio a los pastores una señal humilde, mientras Jerusalén no se enteraba."
             },
             {
               "tipo": "opcion",
@@ -1793,17 +1841,29 @@
               "explicacion": "Cristo divide: unos caen al rechazarlo; otros se levantan al recibirlo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué distinguió a Simeón y a Ana de los dirigentes de Israel?",
-              "respuestaCorrecta": "Habían estudiado las profecías y veían la Luz",
-              "distractores": [
-                "Tenían un alto cargo y entrada al lugar santísimo",
-                "Recibieron la visita de un ángel en el templo",
-                "Eran los sacerdotes de turno aquella semana"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 5 con su lección:",
+              "pares": [
+                [
+                  "Las tórtolas",
+                  "La ofrenda de los pobres"
+                ],
+                [
+                  "Simeón y Ana",
+                  "Estudiaron las profecías y vieron la Luz"
+                ],
+                [
+                  "El sacerdote",
+                  "Vio una pareja pobre, no el misterio"
+                ],
+                [
+                  "El Calvario",
+                  "Amor y egoísmo cara a cara"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 5",
-              "explicacion": "Los dirigentes tenían delante los oráculos, pero no andaban en el camino del Señor.",
-              "pergamino": "Paráfrasis del capítulo 5: Estos humildes adoradores no habían estudiado las profecías en vano. En cambio, gobernantes y sacerdotes, aunque tenían delante los preciosos oráculos, no andaban en el camino del Señor y sus ojos no estaban abiertos para contemplar la Luz de la vida."
+              "explicacion": "Reconoce a Cristo quien estudia y espera.",
+              "pergamino": "Paráfrasis del capítulo 5: José y María ofrecieron lo de los pobres; Simeón y Ana lo reconocieron por su estudio, mientras el sacerdote no vio el misterio."
             },
             {
               "tipo": "opcion",
@@ -2182,17 +2242,29 @@
               "explicacion": "Los magos trajeron lo mejor de su tierra para honrar al Rey."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo usó Dios los regalos de los magos?",
-              "respuestaCorrecta": "Proveyeron los medios para el viaje a Egipto y la estada allí",
-              "distractores": [
-                "Se entregaron al templo para el rescate del niño",
-                "María los guardó como reliquia familiar",
-                "Sirvieron para sobornar a los soldados de Herodes en la práctica"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 6 con su reacción:",
+              "pares": [
+                [
+                  "Los magos",
+                  "Vieron la divinidad bajo el disfraz"
+                ],
+                [
+                  "Herodes",
+                  "Temió un rival con derecho superior"
+                ],
+                [
+                  "Los sacerdotes",
+                  "Desdeñaron el informe y no fueron a Belén"
+                ],
+                [
+                  "José",
+                  "Se estableció en Nazaret por temor a Arquelao"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 6",
-              "explicacion": "El Señor proveyó, mediante regalos de un país pagano, un refugio para María y el niño.",
-              "pergamino": "Paráfrasis del capítulo 6: Quien dio maná a Israel y alimentó a Elías proveyó en tierra pagana un refugio para María y Jesús. Mediante los regalos de los magos, Dios suministró los medios para el viaje a Egipto y la estada en esa tierra extraña. El presente de los magos fue el primero depositado a sus pies."
+              "explicacion": "Unos adoraron, otros se turbaron y otros no se movieron.",
+              "pergamino": "Paráfrasis del capítulo 6: Los magos siguieron la luz y adoraron; Herodes temió perder el trono y los sacerdotes ignoraron la noticia pese a conocer las profecías."
             },
             {
               "tipo": "opcion",
@@ -2571,17 +2643,29 @@
               "explicacion": "Jesús vivió con fervor y constancia, aprovechando el día para la obra de su Padre."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué lección da que Jesús viviera sin pecar entre los perversos de Nazaret?",
-              "respuestaCorrecta": "Que nadie depende del lugar o la fortuna para vivir sin mácula",
-              "distractores": [
-                "Que Dios solo protege a quienes viven en lugares piadosos allí",
-                "Que es mejor huir de las malas compañías por completo",
-                "Que la tentación no puede alcanzar a quien es muy sabio"
+              "tipo": "unir",
+              "enunciado": "Une cada aspecto de la niñez de Jesús con su sentido:",
+              "pares": [
+                [
+                  "Nazaret",
+                  "Una aldea humilde, lejos de cortes y mansiones"
+                ],
+                [
+                  "Su pobreza",
+                  "Una salvaguardia: sin horas ociosas"
+                ],
+                [
+                  "La enseñanza rabínica",
+                  "Formalismo: la tradición suplantó la Escritura"
+                ],
+                [
+                  "Su vida sin pecado",
+                  "Nadie depende del lugar para vivir limpio"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 7",
-              "explicacion": "Es una reprensión para quienes creen que su pureza depende del ambiente; la prueba y la adversidad forman firmeza.",
-              "pergamino": "Paráfrasis del capítulo 7: Cristo fue el único ser que vivió sin pecar en la tierra, y sin embargo moró casi treinta años entre los habitantes de Nazaret, conocidos por su maldad. Esto reprende a quienes creen que el lugar, la fortuna o la prosperidad deciden si se puede vivir una vida limpia."
+              "explicacion": "Jesús creció en un lugar común, pero sin pecado.",
+              "pergamino": "Paráfrasis del capítulo 7: En el ambiente humilde de Nazaret, Jesús creció trabajando, libre del formalismo rabínico y probado donde estaba."
             },
             {
               "tipo": "opcion",
@@ -2960,17 +3044,29 @@
               "explicacion": "Tres días de búsqueda ansiosa: María y José descubrieron lo que habían descuidado."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué lección ve el capítulo en la negligencia de un día de sus padres?",
-              "respuestaCorrecta": "Un día de descuido puede costar muchos de búsqueda",
-              "distractores": [
-                "Que los hijos nunca deben viajar con la familia ya",
-                "Que la Pascua no era una fiesta para niños",
-                "Que Dios los castigó por no ir a Jerusalén"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 8 con su significado:",
+              "pares": [
+                [
+                  "Los doce años",
+                  "Límite entre niñez y edad adulta"
+                ],
+                [
+                  "Cordero y pan sin levadura",
+                  "Figuras de la obra de Cristo"
+                ],
+                [
+                  "Los rabinos",
+                  "Los escuchaban ante sus preguntas modestas"
+                ],
+                [
+                  "Un día de descuido",
+                  "Puede costar muchos días de búsqueda"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 8",
-              "explicacion": "Por la conversación ociosa, la maledicencia o el descuido de la oración podemos perder en un día la presencia del Salvador.",
-              "pergamino": "Paráfrasis del capítulo 8: Por la negligencia de un día perdieron de vista al Salvador; hallarlo les costó tres días de ansiosa búsqueda. Del mismo modo, la conversación ociosa, la maledicencia o el descuido de la oración pueden hacernos perder la presencia de Cristo, y recobrar la paz puede requerir muchos días."
+              "explicacion": "La visita de Pascua mostró su misión y su obediencia.",
+              "pergamino": "Paráfrasis del capítulo 8: A los doce años Jesús vio el significado del templo, preguntó con modestia a los rabinos y volvió con sus padres, que aprendieron de la búsqueda."
             },
             {
               "tipo": "opcion",
@@ -3349,17 +3445,29 @@
               "explicacion": "Los formalistas pagaban el diezmo de la menta y el eneldo, pero omitían lo esencial."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué reprendía a los fariseos en el modo de ayudar de Jesús?",
-              "respuestaCorrecta": "Que la religión no consiste en egoísmo ni en interés propio",
-              "distractores": [
-                "Que él ayudaba solamente a los ricos y poderosos en la práctica",
-                "Que él se aislaba en una celda para orar",
-                "Que él cobraba por sus servicios"
+              "tipo": "unir",
+              "enunciado": "Une cada principio del capítulo 9 con su explicación:",
+              "pares": [
+                [
+                  "La autoridad de Jesús",
+                  "Exigía apoyo de la Santa Escritura"
+                ],
+                [
+                  "Los rabinos",
+                  "Se airaban: no hallaban apoyo bíblico"
+                ],
+                [
+                  "Los hermanos de Jesús",
+                  "Estimaban más los preceptos humanos"
+                ],
+                [
+                  "La soledad de Jesús",
+                  "Pisó solo el lagar"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 9",
-              "explicacion": "Su devoción mórbida al interés personal distaba mucho de la verdadera piedad.",
-              "pergamino": "Paráfrasis del capítulo 9: En vez de aislarse como un ermitaño para mostrar su carácter celestial, Jesús trabajaba fervientemente por la humanidad. Enseñaba que la religión de la Biblia no consiste en mortificar el cuerpo ni se limita a horas fijas. Con ello reprendía a los fariseos y despertaba su enemistad."
+              "explicacion": "Jesús vivió conforme a la Palabra, incluso en soledad.",
+              "pergamino": "Paráfrasis del capítulo 9: Jesús rechazaba las máximas sin respaldo bíblico, lo que lo dejó solo frente a rabinos y familiares, pero siempre respondió con la Palabra."
             },
             {
               "tipo": "opcion",
@@ -3738,17 +3846,29 @@
               "explicacion": "Juan pedía pruebas visibles de un cambio real, no solo palabras o ceremonias."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué trataba Juan con dureza a los fariseos que pedían el bautismo?",
-              "respuestaCorrecta": "Eran oportunistas sin convicción de pecado",
-              "distractores": [
-                "Porque eran extranjeros y no podían ser bautizados",
-                "Porque ya habían sido bautizados antes",
-                "Porque dudaban de que Dios existiera"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 10 con su enseñanza:",
+              "pares": [
+                [
+                  "Zacarías",
+                  "Pidió una señal: dudó de la misericordia"
+                ],
+                [
+                  "María",
+                  "Respondió con dulce sumisión"
+                ],
+                [
+                  "Juan el Bautista",
+                  "Fue formado en la naturaleza, no en escuelas"
+                ],
+                [
+                  "Los fariseos",
+                  "Oportunistas sin convicción de pecado"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 10",
-              "explicacion": "Esperaban hallar favor ante el Príncipe venidero y fortalecer su influencia con el pueblo.",
-              "pergamino": "Paráfrasis del capítulo 10: Entre los escribas y fariseos que acudían a Juan, el Espíritu Santo le hizo comprender que muchos no tenían verdadera convicción de pecado: eran oportunistas que esperaban hallar favor ante el Príncipe venidero y fortalecer su influencia sobre el pueblo recibiendo el bautismo de este joven maestro popular."
+              "explicacion": "Preparó el camino quien no dependía de los rabinos.",
+              "pergamino": "Paráfrasis del capítulo 10: El capítulo contrasta la duda de Zacarías con la fe de María y muestra cómo Dios formó a Juan en el desierto para reprender a los hipócritas."
             },
             {
               "tipo": "opcion",
@@ -4127,17 +4247,29 @@
               "explicacion": "Juan señaló a Jesús con estas palabras, aunque nadie discernió entonces todo su significado."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué error cometían muchos con los sacrificios?",
-              "respuestaCorrecta": "Como dones para aplacar a Dios, igual que los paganos",
-              "distractores": [
-                "Los consideraban demasiado costosos para el pueblo ya",
-                "Los ofrecían solo en los días de fiesta",
-                "Los reservaban solo para los pecados de los reyes"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del bautismo de Jesús con su sentido:",
+              "pares": [
+                [
+                  "El carnero de Abrahán",
+                  "Símbolo de quien moriría por los pecadores"
+                ],
+                [
+                  "La resistencia de Juan",
+                  "Un pecador no podía bautizar al sin pecado"
+                ],
+                [
+                  "La voz del Padre",
+                  "Hablaba a Jesús como nuestro representante"
+                ],
+                [
+                  "La oración de Jesús",
+                  "Pedía que el Padre aceptara a la humanidad"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 11",
-              "explicacion": "Dios quería enseñarles que el don que los reconcilia con él proviene de su amor.",
-              "pergamino": "Paráfrasis del capítulo 11: Muchos israelitas consideraban los sacrificios de manera muy parecida a como los paganos miraban los suyos: como dones con que propiciar a la Divinidad. Dios deseaba enseñarles que el don que los reconcilia con él proviene de su propio amor."
+              "explicacion": "En Jesús, Dios acepta a la humanidad caída.",
+              "pergamino": "Paráfrasis del capítulo 11: En el bautismo, el Padre aceptó a Cristo en lugar nuestro; Jesús oró por la humanidad y Juan reconoció su pureza única."
             },
             {
               "tipo": "opcion",
@@ -4516,17 +4648,29 @@
               "explicacion": "Jesús repitió a Satanás lo que Dios había dicho a Israel en el desierto."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué Cristo se negó a hacer un milagro para sí mismo?",
-              "respuestaCorrecta": "Vino a soportar la prueba como nosotros, sin poder propio",
-              "distractores": [
-                "Porque no tenía poder para convertir piedras",
-                "Porque el milagro habría asustado a los ángeles en la práctica",
-                "Porque Satanás ya había visto uno en el cielo"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de la tentación con su lección:",
+              "pares": [
+                [
+                  "El Espíritu",
+                  "Lo condujo al desierto a contemplar su misión"
+                ],
+                [
+                  "Cristo y Adán",
+                  "Adán estaba fuerte; Cristo débil"
+                ],
+                [
+                  "«Si eres Hijo de Dios»",
+                  "Delató el carácter del tentador"
+                ],
+                [
+                  "Moisés y Elías",
+                  "Satanás ataca en la hora de debilidad"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 12",
-              "explicacion": "Ni entonces ni nunca realizó un milagro en favor suyo: sus obras fueron todas en beneficio de otros.",
-              "pergamino": "Paráfrasis del capítulo 12: Cristo no había de ejercer el poder divino para su propio beneficio. Había venido para soportar la prueba como debemos soportarla nosotros, dejándonos un ejemplo de fe y sumisión. Ni en esta ocasión ni en ninguna otra de su vida realizó un milagro en favor suyo; sus obras admirables fueron todas hechas para beneficio de otros."
+              "explicacion": "Jesús venció donde Adán cayó, sin usar poder propio.",
+              "pergamino": "Paráfrasis del capítulo 12: En el desierto, Cristo asumió nuestra debilidad, rechazó el milagro para sí mismo y respondió con la Palabra al tentador."
             },
             {
               "tipo": "opcion",
@@ -4905,17 +5049,29 @@
               "explicacion": "Con estas palabras Jesús despidió al tentador."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué habría significado para Cristo aceptar la oferta de Satanás?",
-              "respuestaCorrecta": "Renunciar a la victoria del gran conflicto",
-              "distractores": [
-                "Ahorrarle sufrimiento al mundo entero",
-                "Fundar un reino de justicia sin oposición ya",
-                "Recibir un trono por mérito propio"
+              "tipo": "unir",
+              "enunciado": "Une cada tentación del capítulo 13 con su lección:",
+              "pares": [
+                [
+                  "La presunción",
+                  "Falsificación satánica de la fe"
+                ],
+                [
+                  "Satanás citó la promesa",
+                  "Omitió «en todos tus caminos»"
+                ],
+                [
+                  "Los israelitas sedientos",
+                  "Exigieron a Moisés una prueba"
+                ],
+                [
+                  "La oferta del reino",
+                  "Integridad a cambio del mundo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 13",
-              "explicacion": "Si Satanás prevalecía, significaría el triunfo de la rebelión que comenzó en el cielo.",
-              "pergamino": "Paráfrasis del capítulo 13: La misión de Cristo solo podía cumplirse por medio de padecimientos. Aceptar la oferta lo habría librado del espantoso porvenir, pero habría sido renunciar a la victoria del gran conflicto. Satanás había pecado en el cielo tratando de ensalzarse sobre el Hijo de Dios; si prevalecía ahora, la rebelión habría triunfado."
+              "explicacion": "Solo se vence por sumisión a Dios y fe en él.",
+              "pergamino": "Paráfrasis del capítulo 13: Satanás citó a medias la Escritura, ofreció lo que había arrebatado a Adán y Cristo rechazó atajos que habrían frustrado el plan de salvación."
             },
             {
               "tipo": "opcion",
@@ -5294,17 +5450,29 @@
               "explicacion": "Jesús los invitó a conocerlo de cerca, sin presionarlos."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo reaccionó Natanael al saber que Jesús era de Nazaret?",
-              "respuestaCorrecta": "Con prejuicio: «¿De Nazaret puede haber algo de bueno?»",
-              "distractores": [
-                "Con alegría inmediata y adoración",
-                "Con indiferencia total ante el anuncio",
-                "Con la certeza de que era el rey de Israel según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 14 con su respuesta:",
+              "pares": [
+                [
+                  "El Sanedrín",
+                  "Debía aprobar o rechazar la obra de Juan"
+                ],
+                [
+                  "Juan el Bautista",
+                  "«No soy yo el Cristo»"
+                ],
+                [
+                  "Natanael",
+                  "Prejuicio: «¿De Nazaret algo bueno?»"
+                ],
+                [
+                  "Los primeros discípulos",
+                  "Vinieron a aprender de Jesús"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 14",
-              "explicacion": "Felipe no entró en controversia; le dijo simplemente: «Ven y ve».",
-              "pergamino": "Paráfrasis del capítulo 14: Natanael había estado orando bajo la higuera y las palabras de Felipe parecieron la respuesta a su oración, pero al oír «de Nazaret» volvieron los prejuicios. Felipe no discutió; respondió: «Ven y ve». Cuando Jesús lo recibió diciendo que era un verdadero israelita sin engaño, Natanael confesó que era el Hijo de Dios y el Rey de Israel."
+              "explicacion": "Unos vinieron a aprender; otros a juzgar.",
+              "pergamino": "Paráfrasis del capítulo 14: Juan negó ser el Cristo, el Sanedrín lo investigó y los primeros discípulos, a diferencia de los gobernantes, vinieron con ganas de aprender."
             },
             {
               "tipo": "opcion",
@@ -5683,17 +5851,29 @@
               "explicacion": "Los siervos obedecieron sin entender y el agua se convirtió en vino."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué simbolizaban el agua y el vino del milagro?",
-              "respuestaCorrecta": "El bautismo en su muerte y el derramamiento de su sangre",
-              "distractores": [
-                "La ley de Moisés y la gracia",
-                "El Antiguo y el Nuevo Pacto sin relación entre sí en la práctica",
-                "La alegría del mundo y la tristeza del cielo"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle de las bodas de Caná con su sentido:",
+              "pares": [
+                [
+                  "La respuesta a María",
+                  "Cortesía oriental, no frialdad"
+                ],
+                [
+                  "El maestresala",
+                  "Los hombres sirven lo bueno primero; Jesús, lo mejor"
+                ],
+                [
+                  "Agua y vino",
+                  "El bautismo en su muerte y su sangre"
+                ],
+                [
+                  "La fiesta de bodas",
+                  "Primer lugar donde Jesús mostró su poder"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 15",
-              "explicacion": "El agua fue traída por manos humanas, pero solo la palabra de Cristo le dio virtud de dar vida.",
-              "pergamino": "Paráfrasis del capítulo 15: El don de Cristo en el festín fue un símbolo: el agua representaba el bautismo en su muerte, y el vino, el derramamiento de su sangre por los pecados del mundo. El agua la llevaron manos humanas, pero solo la palabra de Cristo podía darle virtud. Así sucedería con los ritos que señalaran su muerte: solo tienen eficacia por el poder de Cristo, obrando por la fe."
+              "explicacion": "Jesús comparte la vida social sin sancionar el pecado.",
+              "pergamino": "Paráfrasis del capítulo 15: En Caná Jesús actuó en una fiesta sencilla, dio lo mejor y mostró que el cristiano no debe ser lóbrego."
             },
             {
               "tipo": "opcion",
@@ -6072,17 +6252,29 @@
               "explicacion": "Así anunció su resurrección al tercer día."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué doble sentido tenían las palabras sobre el templo?",
-              "respuestaCorrecta": "El templo de Jerusalén y el templo de su cuerpo",
-              "distractores": [
-                "El santuario de Silo y el de Betel según los escribas",
-                "La ciudad y sus murallas",
-                "El altar y la mesa de los panes"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 16 con su significado:",
+              "pares": [
+                [
+                  "El atrio exterior",
+                  "Negocio de animales y cambio de moneda"
+                ],
+                [
+                  "Los sacerdotes",
+                  "Responsables de corregir la profanación"
+                ],
+                [
+                  "«Destruid este templo»",
+                  "El templo de Jerusalén y el de su cuerpo"
+                ],
+                [
+                  "La limpieza del templo",
+                  "Limpiar el corazón de contaminación"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 16",
-              "explicacion": "Los judíos ya maquinaban su muerte, pero entendieron solo el edificio.",
-              "pergamino": "Paráfrasis del capítulo 16: Jesús aludía a la destrucción del templo y del culto judaico, pero también a su propia muerte, la destrucción del templo de su cuerpo. Los dirigentes ya la estaban planeando, pero solo pensaron en el edificio y respondieron con indignación que había costado cuarenta y seis años levantarlo."
+              "explicacion": "Solo Cristo echa lo malo del corazón, y no fuerza la entrada.",
+              "pergamino": "Paráfrasis del capítulo 16: Al limpiar el templo Jesús mostró su misión de purificar el corazón, y sus palabras tuvieron un doble sentido."
             },
             {
               "tipo": "opcion",
@@ -6461,17 +6653,29 @@
               "explicacion": "Jesús anunció así su crucifixión: sería alzado para dar vida."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo, ¿qué papel tiene la fe en la salvación?",
-              "respuestaCorrecta": "Es la mano con que nos asimos de Cristo, no nuestro salvador",
-              "distractores": [
-                "Es un mérito que gana la salvación",
-                "Es un sentimiento sin relación con Cristo según los escribas",
-                "Es innecesaria si hay obediencia perfecta"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 17 con su significado:",
+              "pares": [
+                [
+                  "Nicodemo",
+                  "Miembro del concilio que visitaba de noche"
+                ],
+                [
+                  "El viento",
+                  "El Espíritu obra invisible, con efectos visibles"
+                ],
+                [
+                  "La serpiente de bronce",
+                  "Cristo levantado: el que mira con fe, vive"
+                ],
+                [
+                  "La fe",
+                  "La mano con que nos asimos de Cristo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 17",
-              "explicacion": "La fe no nos gana nada: por ella recibimos la gracia y nos apropiamos los méritos de Cristo.",
-              "pergamino": "Paráfrasis del capítulo 17: Por la fe recibimos la gracia de Dios, pero la fe no es nuestro Salvador ni nos gana nada. Es la mano por la cual nos asimos de Cristo y nos apropiamos sus méritos, el remedio para el pecado. Ni siquiera podemos arrepentirnos sin la ayuda del Espíritu: el arrepentimiento viene de Cristo, igual que el perdón."
+              "explicacion": "El nuevo nacimiento viene del Espíritu, no del linaje.",
+              "pergamino": "Paráfrasis del capítulo 17: Nicodemo aprendió que ser israelita no basta: el nuevo nacimiento es obra del Espíritu y se recibe por la fe en Cristo levantado."
             },
             {
               "tipo": "opcion",
@@ -6850,17 +7054,29 @@
               "explicacion": "El que acepta el testimonio de Cristo pone su sello a que Dios es veraz."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué valor tiene el bautismo separado de Cristo, según el capítulo?",
-              "respuestaCorrecta": "Es una forma sin valor, como cualquier rito sin Cristo",
-              "distractores": [
-                "Es suficiente para salvar aunque falte por completo la fe",
-                "Vale más que cualquier otro rito de toda la iglesia",
-                "Sustituye al arrepentimiento y a la conversión del alma"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 18 con su lección:",
+              "pares": [
+                [
+                  "Los discípulos de Juan",
+                  "Lamentaron que todos fueran a Jesús"
+                ],
+                [
+                  "El amigo del esposo",
+                  "Prepara la unión y se regocija"
+                ],
+                [
+                  "Juan, una voz",
+                  "Aceptó con gozo el silencio"
+                ],
+                [
+                  "El bautismo sin Cristo",
+                  "Es una forma sin valor"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 18",
-              "explicacion": "No hacía falta disputar cuál bautismo purificaba: la gracia de Cristo da vida al alma.",
-              "pergamino": "Paráfrasis del capítulo 18: Los discípulos de Juan disputaban sobre si el bautismo de Cristo o el de Juan limpiaba del pecado. El capítulo responde que no hacía falta discutirlo: es la gracia de Cristo la que da vida al alma, y fuera de Cristo el bautismo, como cualquier otro rito, es una forma sin valor."
+              "explicacion": "Cristo debe crecer; el siervo, menguar.",
+              "pergamino": "Paráfrasis del capítulo 18: Juan aceptó disminuir para que Cristo creciera, y la obra no debía centrarse en el hombre sino en lo divino."
             },
             {
               "tipo": "opcion",
@@ -7239,17 +7455,29 @@
               "explicacion": "La verdadera adoración no se limita a un lugar ni a ceremonias externas."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué verdad enseñó Jesús con «ni en este monte ni en Jerusalén adoraréis al Padre»?",
-              "respuestaCorrecta": "Que la comunión con Dios no depende de un monte ni de un templo",
-              "distractores": [
-                "Que el templo de Jerusalén sería reemplazado por otro a la larga",
-                "Que los samaritanos tenían la única adoración válida",
-                "Que ya no era necesario adorar"
+              "tipo": "unir",
+              "enunciado": "Une cada tema del pozo de Jacob con su enseñanza:",
+              "pares": [
+                [
+                  "Pedir de beber",
+                  "La confianza despierta confianza"
+                ],
+                [
+                  "Las fuentes del mundo",
+                  "Nada satisface la necesidad del alma"
+                ],
+                [
+                  "«Ni en este monte»",
+                  "La comunión con Dios no depende de un lugar"
+                ],
+                [
+                  "El cántaro dejado",
+                  "Fue a dar a otros la luz recibida"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 19",
-              "explicacion": "Para servirle debidamente hay que nacer del Espíritu divino, que purifica el corazón.",
-              "pergamino": "Paráfrasis del capítulo 19: Jesús elevó los pensamientos de la mujer por encima de formas, ceremonias y controversias. Los hombres no se ponen en comunión con el cielo visitando una montaña santa; la religión no se limita a formas externas. La religión que viene de Dios es la que conduce a Dios, y para servirle hay que nacer del Espíritu, que da obediencia voluntaria."
+              "explicacion": "El agua viva satisface; quien la prueba comparte.",
+              "pergamino": "Paráfrasis del capítulo 19: Junto al pozo Jesús ganó la confianza de la mujer, le ofreció agua viva y le enseñó a adorar en espíritu y verdad."
             },
             {
               "tipo": "opcion",
@@ -7628,17 +7856,29 @@
               "explicacion": "La fe del oficial se apoyó solo en la palabra de Cristo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué ocurrió con el niño en el mismo momento de la palabra de Jesús?",
-              "respuestaCorrecta": "La fiebre lo dejó y recobró la salud sin dejar rastro",
-              "distractores": [
-                "Mejoró poco a poco durante una semana según los escribas",
-                "Quedó débil por varios meses",
-                "Sanó cuando su padre llegó a casa"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 20 con su enseñanza:",
+              "pares": [
+                [
+                  "Nazaret",
+                  "No creía en Jesús"
+                ],
+                [
+                  "«Si no viereis señales»",
+                  "Condición egoísta para creer"
+                ],
+                [
+                  "«Ve, tu hijo vive»",
+                  "Aceptó la palabra sin ver el cumplimiento"
+                ],
+                [
+                  "La dilación del Salvador",
+                  "Muestra el mal del corazón y nuestra necesidad"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 20",
-              "explicacion": "El amor divino tocó al niño moribundo cuando la fe del padre aceptó el aserto.",
-              "pergamino": "Paráfrasis del capítulo 20: A la misma hora, los que velaban al niño vieron una mejora repentina: la sombra de la muerte se apartó, la fiebre fue reemplazada por la salud y no quedó ningún rastro de la enfermedad. Los siervos dijeron después que la fiebre lo dejó «ayer a las siete», justo cuando Jesús dijo «tu hijo vive»."
+              "explicacion": "Creer es recibir la palabra antes de ver el resultado.",
+              "pergamino": "Paráfrasis del capítulo 20: El oficial creyó la palabra de Jesús y su hijo sanó; Jesús quería darle salvación a toda su casa."
             },
             {
               "tipo": "opcion",
@@ -8017,17 +8257,29 @@
               "explicacion": "El mandamiento prohíbe el trabajo secular, no las obras de misericordia."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué trabajo prohíbe el sábado según el capítulo?",
-              "respuestaCorrecta": "El trabajo para ganarse la vida o por placer y provecho mundano",
-              "distractores": [
-                "Toda actividad sin excepción, aun cuidar de un enfermo grave ya",
-                "Solamente el trabajo agrícola de los campos de cultivo",
-                "Ninguna labor, ni de culto ni de caridad ni de descanso"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de Betesda con su significado:",
+              "pares": [
+                [
+                  "El enfermo del estanque",
+                  "Otros más fuertes entraban primero"
+                ],
+                [
+                  "Los fariseos y el sábado",
+                  "Lo habían cargado de restricciones sin sentido"
+                ],
+                [
+                  "«Mi Padre obra»",
+                  "Dios no detiene en sábado la obra que sostiene la vida"
+                ],
+                [
+                  "El Sanedrín",
+                  "Estudiaban las Escrituras para sostener sus ambiciones"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 21",
-              "explicacion": "El sábado es para el descanso sano, el culto y las obras santas.",
-              "pergamino": "Paráfrasis del capítulo 21: La ley prohíbe el trabajo secular en el día de reposo: debe cesar el trabajo con que nos ganamos la vida y toda labor con fin de placer mundanal o provecho. Como Dios descansó y bendijo el día, el hombre debe dejar sus ocupaciones y consagrar esas horas al descanso sano, al culto y a las obras santas, incluso atender necesidades y cuidar a los enfermos."
+              "explicacion": "El sábado es para hacer el bien, no para cargas humanas.",
+              "pergamino": "Paráfrasis del capítulo 21: Jesús sanó en sábado para levantar la cuestión de lo lícito y mostró que obraba con la autoridad del Padre."
             },
             {
               "tipo": "opcion",
@@ -8406,17 +8658,29 @@
               "explicacion": "Jesús honró públicamente a su siervo encarcelado."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo, ¿qué constituye la verdadera grandeza ante el cielo?",
-              "respuestaCorrecta": "El valor moral: el amor y la pureza, no la riqueza ni el linaje",
-              "distractores": [
-                "La capacidad intelectual puesta al servicio del yo en la práctica",
-                "El rango social y el prestigio religioso",
-                "El número de milagros realizados"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 22 con su sentido:",
+              "pares": [
+                [
+                  "La duda de Juan",
+                  "Sembrada por sus discípulos y su cárcel"
+                ],
+                [
+                  "Elías en el desierto",
+                  "Dios obra con voz queda, no con fuego"
+                ],
+                [
+                  "Las cañas agitadas",
+                  "Rabinos movidos por la opinión popular"
+                ],
+                [
+                  "La grandeza verdadera",
+                  "Valor moral: amor y pureza"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 22",
-              "explicacion": "Si la grandeza intelectual bastara, deberíamos rendir homenaje a Satanás.",
-              "pergamino": "Paráfrasis del capítulo 22: No es la riqueza, la jerarquía, el linaje noble o las dotes intelectuales por sí solas. Si el intelecto sin más fuera digno de honor, habría que honrar a Satanás, cuyo poder intelectual nadie ha igualado. Dios aprecia el valor moral: el amor y la pureza son los atributos que más estima."
+              "explicacion": "Juan murió fiel; Dios obra en silencio.",
+              "pergamino": "Paráfrasis del capítulo 22: Durante la cárcel, Juan dudó; Jesús lo animó con obras y habló de la grandeza moral mientras Herodías lo mató por una estratagema."
             },
             {
               "tipo": "quien",
@@ -8795,17 +9059,29 @@
               "explicacion": "Dios no deja a su pueblo a oscuras sobre lo que ha de venir."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿En qué se parecen el primer y el segundo mensaje del advenimiento?",
-              "respuestaCorrecta": "Ambos se basan en profecías: gracia primero, gloria luego",
-              "distractores": [
-                "Ambos fueron dados solo a los sacerdotes y levitas del templo",
-                "Ambos fueron proclamados sin ninguna base escrita en la ley",
-                "Ambos anuncian el mismo reino terrenal de poder y de gloria"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 23 con su explicación:",
+              "pares": [
+                [
+                  "Galilea",
+                  "Gente más sincera, menos dominada por el fanatismo"
+                ],
+                [
+                  "El tiempo cumplido",
+                  "El período profético de las setenta semanas"
+                ],
+                [
+                  "Los primeros mensajes",
+                  "Gracia primero y gloria después"
+                ],
+                [
+                  "La hora de su venida",
+                  "No la sabemos, pero podemos saber que está cerca"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 23",
-              "explicacion": "El primero anunciaba el reino de su gracia, el segundo anuncia el reino de su gloria.",
-              "pergamino": "Paráfrasis del capítulo 23: Así como el mensaje del primer advenimiento proclamaba el reino de su gracia, el mensaje de su segundo advenimiento anuncia el reino de su gloria. Ambos están basados en las profecías. Las palabras del ángel a Daniel sobre los últimos días serán comprendidas en el tiempo del fin."
+              "explicacion": "Las profecías se estudian porque son para nosotros.",
+              "pergamino": "Paráfrasis del capítulo 23: Cuando comenzó su ministerio, Jesús declaró cumplido el tiempo; los judíos no lo reconocieron por sus ambiciones terrenales."
             },
             {
               "tipo": "quien",
@@ -9184,17 +9460,29 @@
               "explicacion": "Es la promesa que cumplieron los ángeles en Nazaret."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué otros casos de protección angélica evoca el capítulo?",
-              "respuestaCorrecta": "Lot sacado de Sodoma y Eliseo rodeado de carros de fuego",
-              "distractores": [
-                "Daniel en el foso y Jonás en el pez",
-                "Pedro en la cárcel y Pablo en el naufragio según los escribas",
-                "Moisés en el Nilo y David ante Goliat"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 24 con su enseñanza:",
+              "pares": [
+                [
+                  "La lectura de Isaías",
+                  "El pasaje de Isaías sobre el Ungido"
+                ],
+                [
+                  "Sarepta y Naamán",
+                  "Dios favorece a quienes siguen la luz"
+                ],
+                [
+                  "La multitud en el monte",
+                  "Jesús desapareció protegido por ángeles"
+                ],
+                [
+                  "Lot y Eliseo",
+                  "Otros casos de protección angélica"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 24",
-              "explicacion": "Los ángeles han estado cerca de los fieles en todas las edades.",
-              "pergamino": "Paráfrasis del capítulo 24: Los ángeles condujeron a Lot a salvo de Sodoma y protegieron a Eliseo cuando los ejércitos de Siria rodeaban la ciudad: él vio las laderas cubiertas de caballos y carros de fuego. Así, en todas las edades, ejércitos celestiales han acampado alrededor de los que aman a Dios."
+              "explicacion": "Nuestra situación depende del uso de la luz recibida.",
+              "pergamino": "Paráfrasis del capítulo 24: En Nazaret el pueblo pasó de la admiración al recelo; Jesús mostró que Dios favorece a los que usan la luz y fue protegido por ángeles."
             },
             {
               "tipo": "opcion",
@@ -9573,17 +9861,29 @@
               "explicacion": "Los discípulos se sentaron a los pies del Maestro divino."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo, ¿cuál es la obra más elevada de la educación?",
-              "respuestaCorrecta": "Impartir la energía vivificadora que se recibe de alma a alma",
-              "distractores": [
-                "Comunicar solamente conocimientos",
-                "Formar a los hombres para el éxito en el mundo según los escribas",
-                "Enseñar de memoria las tradiciones"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 25 con su lección:",
+              "pares": [
+                [
+                  "El barco de Pedro",
+                  "Jesús escapó de la presión de la multitud"
+                ],
+                [
+                  "Echar la red de día",
+                  "Obediencia tras una noche sin pescar"
+                ],
+                [
+                  "«Apártate de mí»",
+                  "Pedro sintió su impureza ante la pureza de Cristo"
+                ],
+                [
+                  "Los pescadores",
+                  "Eran humildes; no confiaban en sí mismos"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 25",
-              "explicacion": "Únicamente la vida puede engendrar vida.",
-              "pergamino": "Paráfrasis del capítulo 25: No es la obra más alta de la educación comunicar meros conocimientos, sino impartir esa energía vivificadora que se recibe por el contacto de la mente con la mente y del alma con el alma. Los discípulos, tras tres años junto a Jesús, llegaron a ser como él en mente y carácter, y los hombres notaron que habían estado con él."
+              "explicacion": "Cristo llama a los dispuestos a aprender.",
+              "pergamino": "Paráfrasis del capítulo 25: Pedro obedeció, vio su pecado ante la pureza de Jesús y fue enviado; Jesús escogió a hombres sin letras que querían aprender."
             },
             {
               "tipo": "quien",
@@ -9962,17 +10262,29 @@
               "explicacion": "Jesús impuso silencio al demonio y lo expulsó."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo, ¿cómo llegó este hombre a ser dominado por Satanás?",
-              "respuestaCorrecta": "Se entregó a los placeres hasta perder el dominio propio",
-              "distractores": [
-                "Heredó la posesión de su familia desde varias generaciones",
-                "Fue castigado por los fariseos por creer en Jesús y su obra",
-                "Nunca tuvo conciencia de lo que hacía ni de su estado real"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de Capernaúm con su descripción:",
+              "pares": [
+                [
+                  "Capernaúm",
+                  "Centro de mucho tránsito entre naciones"
+                ],
+                [
+                  "Los escribas",
+                  "Enseñaban fría y formalmente"
+                ],
+                [
+                  "Las ilustraciones de Jesús",
+                  "Tomadas de la vida diaria"
+                ],
+                [
+                  "El endemoniado",
+                  "Se entregó al placer y perdió el dominio propio"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 26",
-              "explicacion": "El placer fascinante de los comienzos termina en la desesperación.",
-              "pergamino": "Paráfrasis del capítulo 26: Fascinado por los placeres del pecado, quiso hacer de su vida una diversión y no pensó que se volvería un terror para el mundo. La intemperancia y la frivolidad pervirtieron sus nobles atributos y Satanás lo dominó. Cuando quiso recuperar su virilidad, ya era tarde y se hallaba impotente en las garras del maligno."
+              "explicacion": "La Palabra de Dios vence al maligno.",
+              "pergamino": "Paráfrasis del capítulo 26: En Capernaúm Jesús enseñó con claridad y venció al espíritu inmundo con el poder de la Palabra."
             },
             {
               "tipo": "quien",
@@ -10351,17 +10663,29 @@
               "explicacion": "Jesús sanó primero el alma antes que el cuerpo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué hicieron los amigos al no poder entrar por la multitud?",
-              "respuestaCorrecta": "Abrieron un boquete en el techo y lo bajaron a Jesús",
-              "distractores": [
-                "Esperaron fuera hasta que terminó la reunión de Jesús",
-                "Pidieron a Jesús que saliera a la calle a atenderlos allí",
-                "Regresaron al día siguiente cuando hubiera menos gente"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 27 con su sentido:",
+              "pares": [
+                [
+                  "La lepra",
+                  "Símbolo del pecado: incurable por el hombre"
+                ],
+                [
+                  "Las obligaciones del leproso",
+                  "Aislarse y gritar «¡Inmundo!»"
+                ],
+                [
+                  "El toque de Jesús",
+                  "No se contaminó; impartió poder vivificador"
+                ],
+                [
+                  "El boquete en el techo",
+                  "Los amigos bajaron al paralítico hasta Jesús"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 27",
-              "explicacion": "La fe sencilla halló un camino donde parecía no haberlo.",
-              "pergamino": "Paráfrasis del capítulo 27: Tan densa era la muchedumbre que no podían llegar siquiera al alcance de la voz de Jesús. Por indicación del enfermo, sus amigos lo llevaron al techo de la casa de Pedro, abrieron un boquete y lo bajaron a los pies de Cristo. El discurso quedó interrumpido y Jesús miró el rostro entristecido."
+              "explicacion": "Solo Cristo limpia al que acude a él.",
+              "pergamino": "Paráfrasis del capítulo 27: Jesús limpió al leproso sin contaminarse y perdonó al paralítico, mostrando que el perdón del pecado es la mayor necesidad."
             },
             {
               "tipo": "quien",
@@ -10740,17 +11064,29 @@
               "explicacion": "El ayuno verdadero libera a otros."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "Según el capítulo, ¿qué es el verdadero espíritu de devoción?",
-              "respuestaCorrecta": "La entrega del yo a un servicio voluntario a Dios y al hombre",
-              "distractores": [
-                "La humillación corporal y los múltiples sacrificios sin excepción",
-                "Los lamentos prolongados en solitario según la costumbre",
-                "La rigurosa observancia de las formas como muchos creían"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 28 con su sentido:",
+              "pares": [
+                [
+                  "Los publicanos",
+                  "Cobraban para Roma y se enriquecían"
+                ],
+                [
+                  "El banquete de Mateo",
+                  "Quería llevar a Jesús a sus antiguos amigos"
+                ],
+                [
+                  "La imagen del médico",
+                  "Lo necesitan los enfermos, no los sanos"
+                ],
+                [
+                  "Los odres viejos",
+                  "Los dirigentes no contenían la verdad viva"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 28",
-              "explicacion": "Toda la vida de Cristo fue un sacrificio de sí mismo por la salvación del mundo.",
-              "pergamino": "Paráfrasis del capítulo 28: El verdadero espíritu de devoción no se manifiesta en ociosos lamentos ni en la mera humillación corporal y los múltiples sacrificios, sino en la entrega del yo a un servicio voluntario a Dios y al hombre. Jesús ayunase en el desierto o comiese con publicanos, daba su vida para la redención de los perdidos."
+              "explicacion": "La religión legalista busca mérito; Cristo, al pecador.",
+              "pergamino": "Paráfrasis del capítulo 28: Mateo lo dejó todo, ofreció un banquete a sus amigos y Jesús respondió a los críticos con la imagen del médico."
             },
             {
               "tipo": "opcion",
@@ -11129,17 +11465,29 @@
               "explicacion": "Jesús confrontó a los fariseos con sus propios malos deseos."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué ilustra el cuidado de los rabinos por un animal más que por una persona?",
-              "respuestaCorrecta": "Que las religiones falsas degradan al hombre bajo los brutos",
-              "distractores": [
-                "La bondad de los sacerdotes en aquellos días según la costumbre",
-                "La sencillez de la ley ritual según la costumbre en la práctica",
-                "La necesidad del trabajo del campo como muchos creían a la larga"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 29 con su explicación:",
+              "pares": [
+                [
+                  "Origen del sábado",
+                  "En la creación, antes del Sinaí"
+                ],
+                [
+                  "El sábado y Cristo",
+                  "Señal de que Cristo creó todas las cosas"
+                ],
+                [
+                  "Las espigas",
+                  "Los espías acusaron de segar en sábado"
+                ],
+                [
+                  "La mano seca",
+                  "«¿Es lícito hacer bien en sábado?»"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 29",
-              "explicacion": "Toda religión falsa enseña a descuidar las necesidades de los hombres.",
-              "pergamino": "Paráfrasis del capítulo 29: Las religiones falsas nacen del deseo del hombre de exaltarse por encima de Dios, pero acaban degradándolo. Los espías cuidaban de un animal por la pérdida del dueño, pero dejaban sufrir a un hombre hecho a la imagen de Dios. El Evangelio, en cambio, valora a la humanidad como adquisición hecha por la sangre de Cristo."
+              "explicacion": "El sábado seguirá siendo la señal del Creador.",
+              "pergamino": "Paráfrasis del capítulo 29: El sábado nació en la creación; Jesús lo defendió con David y los sacerdotes, y sanó en sábado a un hombre con la mano seca."
             },
             {
               "tipo": "opcion",
@@ -11518,17 +11866,29 @@
               "explicacion": "Con esta respuesta Jesús desvaneció las ambiciones de Judas."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo era Juan, «el discípulo amado», antes de ser transformado?",
-              "respuestaCorrecta": "De mal genio, vengativo, crítico y ambicioso de ser el primero",
-              "distractores": [
-                "Callado y temeroso en aquellos días según la costumbre a la larga",
-                "Indiferente a todo según la costumbre como muchos creían",
-                "Siempre manso y sumiso como muchos creían desde el principio"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 30 con su descripción:",
+              "pares": [
+                [
+                  "Felipe",
+                  "Calculó denarios en vez de confiar"
+                ],
+                [
+                  "Judas",
+                  "Jesús leyó su corazón y quiso cambiarlo"
+                ],
+                [
+                  "Juan",
+                  "Antes: vengativo, crítico y ambicioso"
+                ],
+                [
+                  "Los doce",
+                  "Elegidos tras una noche de oración"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 30",
-              "explicacion": "Contemplando la ternura de Jesús, abrió su corazón y llegó a ser hacedor de sus obras.",
-              "pergamino": "Paráfrasis del capítulo 30: Juan y su hermano eran llamados «hijos del trueno»: cualquier desprecio a Jesús despertaba su indignación. Tenía mal genio, espíritu vengativo y crítico, y ambicionaba el primer lugar. Pero día tras día contempló la ternura y tolerancia de Jesús, oyó sus lecciones de humildad y paciencia, y se dejó transformar."
+              "explicacion": "Dios obra con hombres imperfectos transformados.",
+              "pergamino": "Paráfrasis del capítulo 30: Jesús pasó la noche orando antes de ordenar a los doce, hombres limitados a quienes el Espíritu cambió."
             },
             {
               "tipo": "opcion",
@@ -11907,17 +12267,29 @@
               "explicacion": "Cristo vino a vindicar los derechos de la ley."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué los fariseos pensaban que Jesús despreciaba la ley?",
-              "respuestaCorrecta": "Conocían poco la ley por la práctica diaria",
-              "distractores": [
-                "Porque había quebrantado el sábado ante la multitud",
-                "Porque no citaba a Moisés cuando enseñaba al pueblo",
-                "Porque no visitaba el templo de Jerusalén en las fiestas"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del sermón del monte con su sentido:",
+              "pares": [
+                [
+                  "La multitud",
+                  "Esperaba un reino terrenal de gloria"
+                ],
+                [
+                  "Los orgullosos espirituales",
+                  "No sienten necesidad de redención"
+                ],
+                [
+                  "Los de limpio corazón",
+                  "Libres de egoísmo, verán a Dios"
+                ],
+                [
+                  "La sal de la tierra",
+                  "Preservan a los hombres con el amor"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 31",
-              "explicacion": "Jesús barría las inmundicias bajo las cuales la verdad estaba enterrada.",
-              "pergamino": "Paráfrasis del capítulo 31: Los fariseos se jactaban de obedecer, pero conocían tan poco sus principios por la práctica diaria que las palabras de Cristo les sonaban como herejía. Mientras él barría la inmundicia de las tradiciones bajo la cual la verdad había estado enterrada, ellos pensaban que barría la verdad misma."
+              "explicacion": "El sermón muestra un reino de justicia interior.",
+              "pergamino": "Paráfrasis del capítulo 31: Jesús contradijo expectativas de gloria externa, mostró la justicia que supera la de los fariseos y pidió sinceridad al dar, orar y ayunar."
             },
             {
               "tipo": "opcion",
@@ -12296,17 +12668,29 @@
               "explicacion": "Jesús vio a las naciones congregarse en su reino."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué advertencia dio Jesús a los hijos del reino?",
-              "respuestaCorrecta": "Serían echados a las tinieblas si rechazaban la gracia",
-              "distractores": [
-                "Serían perdonados por herencia de Abrahán y de sus padres",
-                "Serían los primeros en entrar al reino de los cielos, sin duda",
-                "No tendrían nada que temer por ser hijos del reino de Dios"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 32 con su sentido:",
+              "pares": [
+                [
+                  "El centurión",
+                  "Amaba tiernamente a su siervo"
+                ],
+                [
+                  "Los ancianos judíos",
+                  "Alababan sus méritos"
+                ],
+                [
+                  "Su comparación militar",
+                  "Autoridad sobre soldados que obedecen"
+                ],
+                [
+                  "El hijo de la viuda",
+                  "Jesús se compadeció y lo resucitó"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 32",
-              "explicacion": "Con profunda tristeza describió lo que acarreaba rechazar la gracia.",
-              "pergamino": "Paráfrasis del capítulo 32: Jesús anticipó con gozo a las almas de todas las naciones en su reino, pero con tristeza dijo a los judíos que muchos del oriente y occidente se sentarían con Abraham, Isaac y Jacob mientras los hijos del reino serían echados a las tinieblas de afuera. Hoy hay quienes preparan la misma fatal desilusión al rechazar la luz."
+              "explicacion": "La fe del gentil contrastó con la incredulidad.",
+              "pergamino": "Paráfrasis del capítulo 32: El centurión apeló a su necesidad, no a sus méritos; Jesús lo elogió y advirtió a los hijos del reino que rechazaban la gracia."
             },
             {
               "tipo": "opcion",
@@ -12685,17 +13069,29 @@
               "explicacion": "Las palabras reaccionan sobre el carácter."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué es peligrosa la costumbre de criticar e irreverenciar la verdad?",
-              "respuestaCorrecta": "Reacciona sobre el carácter y fomenta la incredulidad",
-              "distractores": [
-                "Porque ofende a los demás y les resta el ánimo y la fe",
-                "Porque cuesta amigos y reputación entre los hermanos de fe",
-                "Porque es sinónimo de mal gusto entre personas educadas"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 33 con su explicación:",
+              "pares": [
+                [
+                  "Los hermanos de Jesús",
+                  "Les avergonzaba su relación con él"
+                ],
+                [
+                  "Los fariseos",
+                  "Atribuyeron su obra a Satanás"
+                ],
+                [
+                  "El espíritu inmundo",
+                  "Vuelve si el corazón queda vacío"
+                ],
+                [
+                  "El pariente redentor",
+                  "Cristo se hizo pariente nuestro"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 33",
-              "explicacion": "Los hombres sienten la influencia de sus propias palabras.",
-              "pergamino": "Paráfrasis del capítulo 33: Las palabras no solo indican el carácter, sino que reaccionan sobre él. Una expresión dicha por impulso de Satanás puede llegar a creerse verdad por orgullo de retractarse. La costumbre de críticas descuidadas fomenta la irreverencia y la incredulidad, hasta que se llega a criticar y rechazar la obra del Espíritu Santo."
+              "explicacion": "Rechazar la luz endurece poco a poco el corazón.",
+              "pergamino": "Paráfrasis del capítulo 33: Jesús mostró quiénes son su verdadera familia y advirtió que rechazar la luz y criticar la verdad endurece el corazón."
             },
             {
               "tipo": "opcion",
@@ -13074,17 +13470,29 @@
               "explicacion": "Su corazón vivía en perfecta armonía con Dios."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué muchos creyentes tienen un corazón angustiado?",
-              "respuestaCorrecta": "Temen entregarse del todo a Dios",
-              "distractores": [
-                "Piensan que Dios los ha olvidado por completo",
-                "No conocen las Escrituras ni sus promesas",
-                "Creen que la ley de Dios es demasiado pesada"
+              "tipo": "unir",
+              "enunciado": "Une cada imagen del capítulo 34 con su significado:",
+              "pares": [
+                [
+                  "«Venid a mí»",
+                  "Invitación a todos los cansados y cargados"
+                ],
+                [
+                  "La carga más pesada",
+                  "La del pecado"
+                ],
+                [
+                  "El yugo",
+                  "Servicio a Dios por su ley de amor"
+                ],
+                [
+                  "La escuela de Cristo",
+                  "Aprender mansedumbre y humildad"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 34",
-              "explicacion": "El amor a sí mismo es lo que trae inquietud.",
-              "pergamino": "Paráfrasis del capítulo 34: Cristo, en perfecta armonía con Dios, tenía perfecta paz: no lo halagaban los aplausos ni lo deprimían las censuras. Muchos que profesan seguirle tienen corazón ansioso porque rehúyen las consecuencias de una entrega total. A menos que se rindan así, no podrán hallar paz."
+              "explicacion": "Cristo ofrece descanso al que se entrega por completo.",
+              "pergamino": "Paráfrasis del capítulo 34: La invitación alcanza a todos los cargados; su yugo es suave porque es servicio de amor, y muchos sufren por no entregarse del todo."
             },
             {
               "tipo": "opcion",
@@ -13463,17 +13871,29 @@
               "explicacion": "El poder del mal es grande, pero no vence a Cristo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué lección da el capítulo sobre las profundidades de la degradación?",
-              "respuestaCorrecta": "Muestran lo que la humanidad llegaría a ser bajo Satanás",
-              "distractores": [
-                "Muestran el castigo de Dios sobre algunos según los escribas",
-                "Muestran una enfermedad común y curable",
-                "Muestran un caso sin esperanza"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 35 con su lección:",
+              "pares": [
+                [
+                  "La tempestad",
+                  "Los discípulos lucharon solos y olvidaron a Jesús"
+                ],
+                [
+                  "Jesús dormido",
+                  "Descansaba en la fe del cuidado del Padre"
+                ],
+                [
+                  "Los endemoniados",
+                  "Mostraban a qué degrada Satanás"
+                ],
+                [
+                  "Los gadarenos",
+                  "Temieron perder sus intereses terrenales"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 35",
-              "explicacion": "Cristo vino a librar a los hombres del poder de Satanás.",
-              "pergamino": "Paráfrasis del capítulo 35: Aquellos míseros seres de los sepulcros, esclavos de pasiones indomables, representan lo que la humanidad llegaría a ser entregada a la jurisdicción satánica. Satanás enajena los sentidos, debilita el cuerpo, oscurece el intelecto y degrada el alma. Los hombres se entregan a él al rechazar la invitación del Salvador."
+              "explicacion": "Cristo calma la tormenta y detiene a los demonios.",
+              "pergamino": "Paráfrasis del capítulo 35: Jesús calmó la tempestad y liberó a los endemoniados; los gadarenos lo rechazaron por sus bienes."
             },
             {
               "tipo": "opcion",
@@ -13852,17 +14272,29 @@
               "explicacion": "Nuestra confesión revela a Cristo al mundo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué diferencia hay entre creer acerca de Cristo y creer en él?",
-              "respuestaCorrecta": "Creer en él es aceptarlo como Salvador personal",
-              "distractores": [
-                "Creer acerca de él es suficiente según los escribas",
-                "Creer en él es solo estudiarlo",
-                "No hay ninguna diferencia"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 36 con su caso:",
+              "pares": [
+                [
+                  "Jairo",
+                  "Pidió que Jesús pusiera las manos sobre su hija"
+                ],
+                [
+                  "La mujer enferma",
+                  "Doce años sin hallar cura en los médicos"
+                ],
+                [
+                  "Los diez leprosos",
+                  "Muchos olvidan al Señor que los sanó"
+                ],
+                [
+                  "Creer en Cristo",
+                  "Aceptarlo como Salvador personal"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 36",
-              "explicacion": "La fe salvadora es una transacción: nos une a Dios en un pacto.",
-              "pergamino": "Paráfrasis del capítulo 36: La fe salvadora no es un mero asentimiento intelectual. El que aguarda hasta tener conocimiento completo antes de ejercer fe no puede recibir bendición. No basta creer acerca de Cristo: debemos creer en él, aceptándolo como Salvador personal, lo cual nos pone en posesión de sus méritos. La fe genuina es vida."
+              "explicacion": "La sanidad vino por la fe, no por el contacto.",
+              "pergamino": "Paráfrasis del capítulo 36: Jairo y la mujer actuaron con fe; Jesús pidió confesión pública porque los dones del Evangelio no se disfrutan en secreto."
             },
             {
               "tipo": "opcion",
@@ -14241,17 +14673,29 @@
               "explicacion": "Prudencia y sencillez van juntas."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿De dónde procede la cólera y la acusación, según el capítulo?",
-              "respuestaCorrecta": "Del espíritu de Satanás, que es quien se aíra",
-              "distractores": [
-                "Del celo santo por la verdad según los escribas",
-                "De la fe verdadera en Cristo",
-                "De la sabiduría del Espíritu"
+              "tipo": "unir",
+              "enunciado": "Une cada instrucción del capítulo 37 con su sentido:",
+              "pares": [
+                [
+                  "Enviados de dos en dos",
+                  "Por pueblos y aldeas"
+                ],
+                [
+                  "Su primera jira",
+                  "Solo a las ovejas perdidas de Israel"
+                ],
+                [
+                  "Entre lobos",
+                  "Prudentes como serpientes, sencillos como palomas"
+                ],
+                [
+                  "Ante los tribunales",
+                  "Atesorar la Palabra cada día"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 37",
-              "explicacion": "El espíritu amable bajo provocación convence más que un argumento.",
-              "pergamino": "Paráfrasis del capítulo 37: Es el dragón el que se aíra: la cólera y las acusaciones revelan el espíritu de Satanás. Los siervos de Dios deben comerciar con la moneda del cielo, la verdad con su imagen e inscripción. Su gloria es su fuerza; con los ojos en su hermosura presentarán el Evangelio con tacto y amabilidad divina."
+              "explicacion": "El Evangelio se esparcirá incluso con persecución.",
+              "pergamino": "Paráfrasis del capítulo 37: Jesús envió a los doce con las mismas obras de misericordia y los preparó para hablar con la Palabra guardada en el corazón."
             },
             {
               "tipo": "opcion",
@@ -14630,17 +15074,29 @@
               "explicacion": "Jesús se retiraba a orar, aun en su vida más ocupada."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué buscaba Jesús en los lugares apartados?",
-              "respuestaCorrecta": "Comunión con el Padre y fuerza divina para sus deberes",
-              "distractores": [
-                "Evitar a los escribas",
-                "Descanso del cuerpo solamente",
-                "Tiempo para planear su ministerio como pensaban muchos"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 38 con su idea:",
+              "pares": [
+                [
+                  "Al volver de la jira",
+                  "Contaron todo lo hecho y enseñado"
+                ],
+                [
+                  "El peligro del éxito",
+                  "Atribuirse el mérito"
+                ],
+                [
+                  "El retiro",
+                  "Comunión con el Padre y fuerza divina"
+                ],
+                [
+                  "Más actividad",
+                  "Confiar en planes humanos y orar menos"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 38",
-              "explicacion": "En la oración se descargaba de los pesares que le abrumaban.",
-              "pergamino": "Paráfrasis del capítulo 38: Ninguna vida estuvo tan llena de trabajo y responsabilidad como la de Jesús, y cuán a menudo se le encontraba en oración. Como uno de nosotros, dependía enteramente de Dios, y en el lugar secreto buscaba fuerza divina para salir fortalecido a los deberes y pruebas. Por la comunión recibía vida para impartirla al mundo."
+              "explicacion": "La eficacia viene de descansar en Dios.",
+              "pergamino": "Paráfrasis del capítulo 38: Tras la jira, Jesús llevó a los discípulos aparte; el activismo sin comunión con Dios es un riesgo."
             },
             {
               "tipo": "opcion",
@@ -15019,17 +15475,29 @@
               "explicacion": "Los doce canastos se repartieron por la región."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué reveló Jesús sobre el mundo natural al alimentar a los cinco mil?",
-              "respuestaCorrecta": "Que Dios obra un milagro cada día en la producción de las mieses",
-              "distractores": [
-                "Que la tierra produce sola sin intervención",
-                "Que los milagros solo suceden en el desierto como pensaban muchos",
-                "Que Dios se desentiende del trabajo humano"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 39 con su significado:",
+              "pares": [
+                [
+                  "La multitud",
+                  "Jesús los atendió con compasión"
+                ],
+                [
+                  "«Dadles vosotros»",
+                  "Cristo da a los discípulos y ellos a la gente"
+                ],
+                [
+                  "«Recoged los pedazos»",
+                  "Nada debe desperdiciarse"
+                ],
+                [
+                  "Cada cosecha",
+                  "Dios obra un milagro cada día"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 39",
-              "explicacion": "Es la vida de Dios la que hace germinar la simiente.",
-              "pergamino": "Paráfrasis del capítulo 39: Jesús alzó el velo del mundo natural: los hombres preparan el suelo y siembran, pero es la vida de Dios la que hace germinar la semilla; la lluvia, el aire y el sol son de Dios. Es Dios quien alimenta cada día los millones con las mieses de esta tierra, pero los hombres pierden de vista su intervención."
+              "explicacion": "Dios multiplica lo poco que se pone en sus manos.",
+              "pergamino": "Paráfrasis del capítulo 39: Jesús alimentó a los cinco mil por medio de los discípulos y mostró el milagro diario de la producción de la tierra."
             },
             {
               "tipo": "opcion",
@@ -15408,17 +15876,29 @@
               "explicacion": "Su voz aquietó el espanto."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué enseñó Jesús al velar a sus discípulos durante la tormenta?",
-              "respuestaCorrecta": "Que nunca los perdió de vista, aunque no lo vieran",
-              "distractores": [
-                "Que los dejó solos para probarlos",
-                "Que no podía ayudarlos en la noche según los escribas",
-                "Que debían salvarse por sí solos"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 40 con su enseñanza:",
+              "pares": [
+                [
+                  "La multitud",
+                  "Quiso proclamarlo rey por la fuerza"
+                ],
+                [
+                  "Los discípulos",
+                  "Descontentos, murmuraban contra su orden"
+                ],
+                [
+                  "Jesús sobre el agua",
+                  "Creyeron que era un fantasma"
+                ],
+                [
+                  "Pedro hundiéndose",
+                  "Apartó la vista de Jesús"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 40",
-              "explicacion": "Los vigilaba como una madre a su hijo.",
-              "pergamino": "Paráfrasis del capítulo 40: El que velaba en la orilla vio a aquellos hombres luchar con la tempestad. Ni por un momento los perdió de vista: con la más profunda solicitud sus ojos siguieron al barco agitado con su preciosa carga, porque esos hombres habían de ser la luz del mundo. Cuando sus corazones fueron subyugados y oraron, les fue concedida ayuda."
+              "explicacion": "Jesús nunca los perdió de vista en la tormenta.",
+              "pergamino": "Paráfrasis del capítulo 40: Jesús frenó el movimiento por hacerlo rey, oró por ellos y los alcanzó en el lago, mostrando a Pedro su necesidad de depender de él."
             },
             {
               "tipo": "opcion",
@@ -15797,17 +16277,29 @@
               "explicacion": "Sus palabras son espíritu y son vida."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué lección da el capítulo sobre la Palabra de Dios?",
-              "respuestaCorrecta": "Cada uno debe recibir vida de ella por sí mismo",
-              "distractores": [
-                "Basta que otros nos la expliquen",
-                "Solo los sacerdotes pueden entenderla",
-                "Es suficiente conocer algunos versículos según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 41 con su explicación:",
+              "pares": [
+                [
+                  "Los que lo seguían",
+                  "Esperaban más beneficios temporales"
+                ],
+                [
+                  "«La obra de Dios»",
+                  "Creer en el que él ha enviado"
+                ],
+                [
+                  "Comer su carne",
+                  "Recibirlo como Salvador personal"
+                ],
+                [
+                  "Pedro",
+                  "«Tú tienes palabras de vida eterna»"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 41",
-              "explicacion": "Debemos tomar un versículo y meditar el pensamiento que Dios puso en él.",
-              "pergamino": "Paráfrasis del capítulo 41: Como debemos comer por nosotros mismos para recibir alimento, así hemos de recibir la Palabra por nosotros mismos, no solo por medio de otra mente. Debemos estudiar cuidadosamente la Biblia pidiendo ayuda al Espíritu Santo, y espaciarnos en el pensamiento hasta que sea nuestro. Las promesas y amonestaciones son para mí."
+              "explicacion": "Muchos se fueron porque la verdad exigía renunciar a sus ambiciones.",
+              "pergamino": "Paráfrasis del capítulo 41: En la crisis de Galilea, Jesús presentó el pan de vida y muchos se alejaron, pero Pedro respondió con fe."
             },
             {
               "tipo": "opcion",
@@ -16186,17 +16678,29 @@
               "explicacion": "Las palabras revelan el corazón."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo reaccionaron los discípulos ante la ira de los fariseos?",
-              "respuestaCorrecta": "Le dijeron a Jesús que los fariseos se habían ofendido",
-              "distractores": [
-                "Se alegraron por la derrota de los espías según los escribas",
-                "Pidieron perdón a los fariseos",
-                "Se fueron sin decir nada"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 42 con su sentido:",
+              "pares": [
+                [
+                  "Los escribas",
+                  "Acusaron por no lavarse las manos"
+                ],
+                [
+                  "El Corbán",
+                  "Invalidaba el quinto mandamiento"
+                ],
+                [
+                  "Lo que contamina",
+                  "Lo que sale del corazón"
+                ],
+                [
+                  "Satanás ante la verdad",
+                  "Excita disputas sobre cuestiones menores"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 42",
-              "explicacion": "Esperaban que Jesús los conciliara.",
-              "pergamino": "Paráfrasis del capítulo 42: Vieron las miradas airadas de los espías y oyeron sus murmuraciones de venganza. Olvidando que Cristo leía el corazón, le dijeron que los fariseos se habían ofendido, esperando que los aplacara. Él respondió: «Toda planta que no plantó mi Padre celestial, será desarraigada»."
+              "explicacion": "Dios exige un corazón limpio, no ritos humanos.",
+              "pergamino": "Paráfrasis del capítulo 42: Jesús mostró cómo la tradición anulaba el mandamiento y que lo que contamina es la maldad del corazón."
             },
             {
               "tipo": "opcion",
@@ -16575,17 +17079,29 @@
               "explicacion": "Pidió el privilegio más pequeño."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué vio la mujer bajo la aparente negativa de Jesús?",
-              "respuestaCorrecta": "Una compasión que él no podía ocultar",
-              "distractores": [
-                "Un rechazo definitivo",
-                "Una prueba para los discípulos nada más",
-                "Un cansancio de largo viaje"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle del capítulo 43 con su sentido:",
+              "pares": [
+                [
+                  "Tiro y Sidón",
+                  "A donde Jesús se retiró tras el choque"
+                ],
+                [
+                  "La mujer cananea",
+                  "Pagana, de raza idólatra"
+                ],
+                [
+                  "Pan de los hijos",
+                  "No parecía justo darlo a extranjeros"
+                ],
+                [
+                  "«Grande es tu fe»",
+                  "Respuesta a su insistencia humilde"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 43",
-              "explicacion": "Sin orgullo nacional ni religioso, lo reconoció como Redentor.",
-              "pergamino": "Paráfrasis del capítulo 43: Los hijos comen en la mesa del padre, pero los perros no quedan sin alimento: hay migajas para ellos. Si aquellos recibían tantas bendiciones, ¿no habría alguna para ella? Si la tenían por perro, estaba dispuesta a recibir el privilegio de un perro. No tenía prejuicio ni orgullo que estorbara su fe."
+              "explicacion": "El amor de Cristo no se limita a una raza ni nación.",
+              "pergamino": "Paráfrasis del capítulo 43: Aunque Jesús pareció rechazarla, la mujer vio su compasión; así enseñó a los discípulos que su amor derriba las barreras."
             },
             {
               "tipo": "quien",
@@ -16964,17 +17480,29 @@
               "explicacion": "Leían el clima pero no la obra de Dios."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cuál era la mayor evidencia de que Jesús venía de Dios?",
-              "respuestaCorrecta": "Una vida que revelaba el carácter de Dios",
-              "distractores": [
-                "Un prodigio en el cielo a su orden según los escribas",
-                "Su fama entre las multitudes",
-                "Su linaje de la casa de David"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 44 con su sentido:",
+              "pares": [
+                [
+                  "El sordo de Decápolis",
+                  "Jesús lo apartó y tocó oídos y lengua"
+                ],
+                [
+                  "Fariseos y saduceos",
+                  "Enemigos entre sí, unidos para pedir señal"
+                ],
+                [
+                  "La mayor evidencia",
+                  "Una vida que revelaba el carácter de Dios"
+                ],
+                [
+                  "La levadura",
+                  "Hipocresía que obra sin notarse"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 44",
-              "explicacion": "Su vida entera era el mayor de los milagros.",
-              "pergamino": "Paráfrasis del capítulo 44: Sus milagros eran para bendición de la gente, y eso mismo ofendía a quienes habían causado con su egoísmo la aflicción que él aliviaba. Hoy también el cambio de un corazón humano, el amor a Dios donde antes había obstinación, es la señal que el Evangelio da de su origen divino."
+              "explicacion": "La verdadera señal es el carácter de Cristo.",
+              "pergamino": "Paráfrasis del capítulo 44: Jesús sanó, alimentó a los gentiles y negó la señal pedida; su vida misma era la evidencia, y advirtió de la levadura de la hipocresía."
             },
             {
               "tipo": "opcion",
@@ -17353,17 +17881,29 @@
               "explicacion": "Pedro no quería ver la cruz en la obra de Cristo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Quién estaba detrás del pensamiento que Pedro expresó?",
-              "respuestaCorrecta": "Satanás, que repetía la tentación del desierto",
-              "distractores": [
-                "Los escribas de Jerusalén",
-                "Los otros discípulos, en secreto según los escribas",
-                "El mismo Jesús, que lo probaba"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 45 con su significado:",
+              "pares": [
+                [
+                  "Cesarea de Filipos",
+                  "Donde Jesús preguntó quién decían que era"
+                ],
+                [
+                  "La Roca viva",
+                  "Sobre sí mismo fundó su iglesia"
+                ],
+                [
+                  "Las llaves del reino",
+                  "Palabras de Cristo que abren y cierran"
+                ],
+                [
+                  "El pensamiento de Pedro",
+                  "Satanás repetía la tentación del desierto"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 45",
-              "explicacion": "Le ofrecía de nuevo gloria sin sacrificio.",
-              "pergamino": "Paráfrasis del capítulo 45: En el desierto Satanás ofreció a Cristo el dominio del mundo sin humillación ni sacrificio. Ahora presentaba la misma tentación por medio del discípulo, intentando fijar la mirada de Pedro en la gloria terrenal para que no viera la cruz."
+              "explicacion": "Seguir a Cristo exige negarse y tomar la cruz.",
+              "pergamino": "Paráfrasis del capítulo 45: Pedro confesó al Mesías, pero rechazó la cruz; Jesús anunció su muerte y pidió negarse a sí mismo."
             },
             {
               "tipo": "opcion",
@@ -17742,17 +18282,29 @@
               "explicacion": "Pedro quería prolongar la gloria sin pasar por la cruz."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué envió el cielo a hombres y no a ángeles para consolar a Jesús?",
-              "respuestaCorrecta": "Habían sufrido y podían simpatizar con su prueba",
-              "distractores": [
-                "Porque los ángeles no podían subir al monte allí",
-                "Porque Moisés y Elías eran sus familiares",
-                "Porque los ángeles estaban ocupados"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de la transfiguración con su sentido:",
+              "pares": [
+                [
+                  "Pedro, Santiago y Juan",
+                  "Los tres llevados a la montaña"
+                ],
+                [
+                  "Moisés",
+                  "Representaba a los resucitados"
+                ],
+                [
+                  "Elías",
+                  "Representaba a los trasladados vivos"
+                ],
+                [
+                  "La voz de la nube",
+                  "«Este es mi Hijo amado: a él oíd»"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 46",
-              "explicacion": "Fueron colaboradores suyos en el anhelo de salvar.",
-              "pergamino": "Paráfrasis del capítulo 46: Jesús caminó solo entre los hombres, incomprendido aun por sus amados discípulos. Ahora el cielo enviaba a quienes habían soportado tristezas: Moisés, que rogó por Israel, y Elías, que conoció la soledad del Carmelo y del desierto."
+              "explicacion": "El cielo envió a hombres que habían sufrido.",
+              "pergamino": "Paráfrasis del capítulo 46: En el monte Cristo mostró su gloria; Moisés y Elías hablaron de su muerte y el Padre confirmó a su Hijo."
             },
             {
               "tipo": "opcion",
@@ -18131,17 +18683,29 @@
               "explicacion": "La fe nos une con el cielo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué exclamó el padre, llorando y consciente de su debilidad?",
-              "respuestaCorrecta": "«Creo, ayuda mi incredulidad»",
-              "distractores": [
-                "«Ya no creo en nada, Señor»",
-                "«Sana a mi hijo y lo seguiremos»",
-                "«Llévame en su lugar»"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 47 con su idea:",
+              "pares": [
+                [
+                  "Los tres al bajar",
+                  "No debían contar la visión hasta la resurrección"
+                ],
+                [
+                  "Los nueve discípulos",
+                  "No pudieron por su incredulidad"
+                ],
+                [
+                  "El padre del muchacho",
+                  "«Creo, ayuda mi incredulidad»"
+                ],
+                [
+                  "La semilla de mostaza",
+                  "Contiene el principio de vida"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 47",
-              "explicacion": "Se confió por completo a la misericordia de Cristo.",
-              "pergamino": "Paráfrasis del capítulo 47: Estallando en lágrimas, entendió su propia flaqueza y se entregó a la misericordia de Cristo. Esa es la oración de todo el que se sabe cargado de pecado: no mirarse a sí mismo, sino al Salvador, el mismo Redentor poderoso de hoy."
+              "explicacion": "Nada es imposible al que cree.",
+              "pergamino": "Paráfrasis del capítulo 47: Al pie del monte los nueve fracasaron; Jesús sanó al muchacho y enseñó el poder de una fe viva, por pequeña que sea."
             },
             {
               "tipo": "opcion",
@@ -18520,17 +19084,29 @@
               "explicacion": "El humilde es el grande en el reino."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué señal pone Dios sobre las personas, según el capítulo?",
-              "respuestaCorrecta": "Su unión con Cristo, no su rango ni su riqueza",
-              "distractores": [
-                "Su inteligencia y su educación según los escribas",
-                "Su linaje y su cargo",
-                "Su éxito entre las multitudes"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 48 con su explicación:",
+              "pares": [
+                [
+                  "El tributo del templo",
+                  "Jesús era Hijo, y el templo, casa de su Padre"
+                ],
+                [
+                  "La disputa en el camino",
+                  "Quién sería el mayor en el reino"
+                ],
+                [
+                  "El niñito",
+                  "Modelo de humildad en medio de ellos"
+                ],
+                [
+                  "El hermano que yerra",
+                  "Primero a solas, con mansedumbre"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 48",
-              "explicacion": "A los pies de Jesús se olvidan las distinciones.",
-              "pergamino": "Paráfrasis del capítulo 48: Allí se ve a ricos y pobres, sabios e ignorantes, sin pensar en casta ni en preeminencia. Todos son almas compradas por la sangre de Jesús y dependen del mismo Redentor. El Señor se agrada de los mansos y humildes de corazón."
+              "explicacion": "La unión con Cristo, no el rango, es lo que cuenta.",
+              "pergamino": "Paráfrasis del capítulo 48: Jesús puso a un niño como ejemplo y enseñó el orden para tratar con el hermano que falla."
             },
             {
               "tipo": "opcion",
@@ -18909,17 +19485,29 @@
               "explicacion": "Entró en plena fiesta, cuando nadie lo esperaba."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué se asombraba la gente de su enseñanza?",
-              "respuestaCorrecta": "No había estudiado en la escuela de los rabinos",
-              "distractores": [
-                "Hablaba en un idioma extranjero según los escribas",
-                "Era un sacerdote de Jerusalén",
-                "Citaba a los filósofos griegos"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de la fiesta de las cabañas con su sentido:",
+              "pares": [
+                [
+                  "La fiesta",
+                  "Por la cosecha y la vida en el desierto"
+                ],
+                [
+                  "Los hermanos de Jesús",
+                  "Querían que se mostrara con ostentación"
+                ],
+                [
+                  "La llegada de Jesús",
+                  "Solo, en silencio y por ruta poco frecuentada"
+                ],
+                [
+                  "El agua del Cedrón",
+                  "Recordaba la roca golpeada en el desierto"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 49",
-              "explicacion": "Su Maestro era el Dios del cielo.",
-              "pergamino": "Paráfrasis del capítulo 49: Nadie era considerado apto para enseñar si no había estudiado con los rabinos, y Jesús, como Juan el Bautista, era visto como ignorante. Pero había recibido la más alta sabiduría directamente de Dios, y sus palabras superaban en conocimiento a los sacerdotes."
+              "explicacion": "Jesús es quien sacia la sed del alma.",
+              "pergamino": "Paráfrasis del capítulo 49: La fiesta mostró la pompa externa; Jesús llegó en silencio y ofreció agua que satisface el alma."
             },
             {
               "tipo": "opcion",
@@ -19298,17 +19886,29 @@
               "explicacion": "Sus palabras fueron perdón y llamado a una nueva vida."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué hizo Jesús al principio, sin responder?",
-              "respuestaCorrecta": "Escribió en el polvo sus secretos",
-              "distractores": [
-                "Se alejó sin decir palabra a nadie ahí",
-                "Pidió testigos de la acusación formal",
-                "Llamó a un sacerdote del templo mayor"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 50 con su enseñanza:",
+              "pares": [
+                [
+                  "Los gobernantes",
+                  "Preguntaron con qué autoridad enseñaba"
+                ],
+                [
+                  "Comprender la verdad",
+                  "Depende de un corazón dispuesto a obedecer"
+                ],
+                [
+                  "La mujer acusada",
+                  "Jesús escribió en el polvo sus secretos"
+                ],
+                [
+                  "La mujer perdonada",
+                  "Lloró a sus pies y fue discípula fiel"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 50",
-              "explicacion": "Los acusadores se estremecieron al ver su propia vida escrita.",
-              "pergamino": "Paráfrasis del capítulo 50: Cuando los acusadores, impacientes, siguieron los ojos de Jesús hasta el suelo, la expresión de su rostro cambió: allí estaban trazados los secretos culpables de sus vidas. Temían que la iniquidad oculta fuera revelada a la multitud."
+              "explicacion": "Jesús rechaza el pecado, pero ama al pecador.",
+              "pergamino": "Paráfrasis del capítulo 50: Entre trampas, Jesús desarmó a los acusadores y levantó a la mujer, mostrando perdón y justicia."
             },
             {
               "tipo": "opcion",
@@ -19687,17 +20287,29 @@
               "explicacion": "Reclamó el nombre eterno de Dios."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo reaccionaron los dirigentes ante esa declaración?",
-              "respuestaCorrecta": "Tomaron piedras; Jesús salió",
-              "distractores": [
-                "Lo adoraron y le dieron mucha honra",
-                "Lo llevaron ante el gobernador romano",
-                "Se retiraron todos en completo silencio"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 51 con su explicación:",
+              "pares": [
+                [
+                  "Las lámparas del templo",
+                  "Dos columnas encendidas en el atrio"
+                ],
+                [
+                  "«Luz del mundo»",
+                  "Se declaraba el Mesías prometido"
+                ],
+                [
+                  "El hijo de Abrahán",
+                  "Se prueba por carácter y obras"
+                ],
+                [
+                  "El ciego de nacimiento",
+                  "Los fariseos lo ultrajaron y excomulgaron"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 51",
-              "explicacion": "Para ellos, reclamar ser uno con Dios era blasfemia.",
-              "pergamino": "Paráfrasis del capítulo 51: Había caído el silencio sobre la multitud: el nombre dado a Moisés para expresar la presencia eterna era reclamado por aquel rabino galileo. Los sacerdotes y el pueblo clamaron blasfemia; Jesús se escondió y pasó por en medio de ellos."
+              "explicacion": "La verdad libera; el linaje no salva.",
+              "pergamino": "Paráfrasis del capítulo 51: Jesús se declaró la luz, los dirigentes tomaron piedras y el ciego fue expulsado, pero creyó en Cristo."
             },
             {
               "tipo": "opcion",
@@ -20076,17 +20688,29 @@
               "explicacion": "David cantó lo que había vivido como pastor."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué dijo Jesús que el Padre lo ama?",
-              "respuestaCorrecta": "Porque pone su vida para volver a tomarla",
-              "distractores": [
-                "Porque obedeció a los sacerdotes según los escribas",
-                "Porque fundó una gran iglesia",
-                "Porque derrotó a Roma"
+              "tipo": "unir",
+              "enunciado": "Une cada figura del buen pastor con su significado:",
+              "pares": [
+                [
+                  "La puerta del redil",
+                  "Cristo, único acceso a la salvación"
+                ],
+                [
+                  "Ladrón y robador",
+                  "El que entra al redil por otro camino"
+                ],
+                [
+                  "Llamar por nombre",
+                  "Conoce a cada persona como única"
+                ],
+                [
+                  "El asalariado",
+                  "Huye al peligro; el pastor da su vida"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 52",
-              "explicacion": "Nadie le quitaba la vida: la entregó por voluntad propia.",
-              "pergamino": "Paráfrasis del capítulo 52: Al hacerse fiador del hombre, tomando sus transgresiones, se encarece el amor del Padre hacia él. Como Dios, Jesús era fuente de vida y pudo resistir a la muerte; pero voluntariamente puso su vida para sacar a luz la vida y la inmortalidad."
+              "explicacion": "El buen pastor da su vida por las ovejas.",
+              "pergamino": "Paráfrasis del capítulo 52: Después de la excomunión del ciego, Jesús se presentó como buen pastor y prometió reunir otras ovejas en un solo rebaño."
             },
             {
               "tipo": "opcion",
@@ -20465,17 +21089,29 @@
               "explicacion": "Los envió con una instrucción clara."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué Jesús dijo «¡Ay de ti, Corazín!»?",
-              "respuestaCorrecta": "Habían visto sus maravillas y no se arrepintieron",
-              "distractores": [
-                "Porque no tenían templo",
-                "Porque lo expulsaron a pedradas según los escribas",
-                "Porque no pagaban impuestos"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 53 con su detalle:",
+              "pares": [
+                [
+                  "El último viaje",
+                  "Público y anunciado"
+                ],
+                [
+                  "Los samaritanos",
+                  "No lo recibieron: iba a Jerusalén"
+                ],
+                [
+                  "Santiago y Juan",
+                  "Propusieron pedir fuego del cielo"
+                ],
+                [
+                  "Los setenta",
+                  "Se gozaron al saber sus nombres en el cielo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 53",
-              "explicacion": "Tiro y Sidón se habrían arrepentido en cilicio y ceniza.",
-              "pergamino": "Paráfrasis del capítulo 53: Las mejores bendiciones del cielo se habían ofrecido a esos pueblos junto al mar de Galilea, pero creyeron más a los rabinos que a la Palabra. Cada llamado desoído debilita la inclinación a abrir; el juicio no será por el error, sino por descuidar la oportunidad."
+              "explicacion": "Gozaos más de tener el nombre escrito en el cielo.",
+              "pergamino": "Paráfrasis del capítulo 53: En su último viaje a Jerusalén, Jesús reprendió a Santiago y Juan, envió a los setenta y los hizo gozarse en lo eterno."
             },
             {
               "tipo": "opcion",
@@ -20854,17 +21490,29 @@
               "explicacion": "No vaciló."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo completó su ayuda el samaritano en el mesón?",
-              "respuestaCorrecta": "Pagó y prometió cubrir lo que faltara",
-              "distractores": [
-                "Dejó al herido sin pagar nada",
-                "Pidió a otros que lo cuidaran gratis ya",
-                "Cobró por haberlo llevado al mesón"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del buen samaritano con su papel:",
+              "pares": [
+                [
+                  "El doctor de la ley",
+                  "Preguntó cómo heredar la vida eterna"
+                ],
+                [
+                  "El sacerdote y el levita",
+                  "El fanatismo los volvió egoístas"
+                ],
+                [
+                  "El samaritano",
+                  "Se compadeció sin preguntar quién era"
+                ],
+                [
+                  "El mesón",
+                  "Pagó y prometió cubrir lo que faltara"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 54",
-              "explicacion": "Dijo al mesonero: «Cuídamele».",
-              "pergamino": "Paráfrasis del capítulo 54: Lo cuidó toda la noche y por la mañana lo encomendó al huésped, dejó un depósito y prometió pagar lo que de más gastara cuando volviera. Su ayuda no fue parcial sino completa, sin esperar nada a cambio."
+              "explicacion": "La verdadera religión es amor activo al prójimo.",
+              "pergamino": "Paráfrasis del capítulo 54: La parábola muestra que la religión consiste en actos de bondad genuina, y el samaritano es retrato de Cristo."
             },
             {
               "tipo": "opcion",
@@ -21243,17 +21891,29 @@
               "explicacion": "Lo dijo ante Pilato."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué Jesús no intentó reformas civiles?",
-              "respuestaCorrecta": "Había que regenerar el corazón",
-              "distractores": [
-                "Porque era indiferente al dolor",
-                "Porque temía a los romanos",
-                "Porque no conocía los abusos"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 55 con su explicación:",
+              "pares": [
+                [
+                  "Los fariseos",
+                  "Insinuaban que su misión había fracasado"
+                ],
+                [
+                  "El reino de Dios",
+                  "Principia en el corazón"
+                ],
+                [
+                  "Los judíos",
+                  "Esperaban dominio temporal sobre las naciones"
+                ],
+                [
+                  "Pablo en Corinto",
+                  "Se propuso predicar a Cristo crucificado"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 55",
-              "explicacion": "El gobierno de su tiempo era corrupto y opresivo.",
-              "pergamino": "Paráfrasis del capítulo 55: Había extorsión, intolerancia y crueldad, pero Jesús no atacó los abusos nacionales ni condenó a los enemigos de la nación. No por indiferencia, sino porque el remedio no estaba en medidas externas, sino en un corazón renovado."
+              "explicacion": "El reino de Dios comienza en el corazón regenerado.",
+              "pergamino": "Paráfrasis del capítulo 55: Jesús no buscó reformas civiles ni manifestación exterior: su obra era regenerar el corazón."
             },
             {
               "tipo": "opcion",
@@ -21632,17 +22292,29 @@
               "explicacion": "La enseñanza del hogar da fruto con los años."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué hay tantos adultos de corazón duro, según el capítulo?",
-              "respuestaCorrecta": "Su afecto fue reprimido",
-              "distractores": [
-                "Porque no tuvieron riquezas",
-                "Porque estudiaron demasiado",
-                "Porque nacieron endurecidos"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 56 con su lección:",
+              "pares": [
+                [
+                  "Los discípulos",
+                  "Creían a Jesús muy ocupado"
+                ],
+                [
+                  "Los niños",
+                  "Jesús los tomó en brazos y los bendijo"
+                ],
+                [
+                  "Las madres",
+                  "Pueden poner sus cargas a los pies del Salvador"
+                ],
+                [
+                  "El jardinero paciente",
+                  "Ejemplo para los padres"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 56",
-              "explicacion": "La luz del amor divino debe derretir su frío egoísmo.",
-              "pergamino": "Paráfrasis del capítulo 56: Cuando el afecto sincero se considera debilidad y se reprime, la mejor naturaleza se ahoga desde la infancia. Para que los hijos tengan el tierno espíritu de Jesús es necesario estimular sus impulsos generosos y amantes."
+              "explicacion": "La religión del niño debe ser alegre, no lóbrega.",
+              "pergamino": "Paráfrasis del capítulo 56: Jesús recibió a los niños, consoló a las madres y pidió que se les enseñe con paciencia y gozo."
             },
             {
               "tipo": "opcion",
@@ -22021,17 +22693,29 @@
               "explicacion": "Le fue dejada la decisión."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué demostró su decisión sobre su aserto de haber guardado la ley?",
-              "respuestaCorrecta": "Que era falso: las riquezas eran su ídolo",
-              "distractores": [
-                "Que era verdadero",
-                "Que la ley era imposible según los escribas",
-                "Que Jesús se equivocó"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle del joven rico con su significado:",
+              "pares": [
+                [
+                  "El joven",
+                  "Un gobernante con grandes posesiones"
+                ],
+                [
+                  "Los mandamientos",
+                  "Dijo haberlos guardado desde joven"
+                ],
+                [
+                  "Lo que le faltaba",
+                  "El amor de Dios en su alma"
+                ],
+                [
+                  "Su partida",
+                  "Se fue triste: las riquezas eran su ídolo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 57",
-              "explicacion": "No podía guardar los mandamientos con el mundo en primer lugar.",
-              "pergamino": "Paráfrasis del capítulo 57: Amaba los dones de Dios más que al Dador. El Salvador no significaba tanto para él como sus bienes y su fama entre los hombres. Rechazó la vida eterna y desde entonces el mundo recibió su culto."
+              "explicacion": "Cristo pide entregarle todo lo que se tiene y se es.",
+              "pergamino": "Paráfrasis del capítulo 57: El joven creyó cumplir la ley, pero se fue triste: sus riquezas eran su ídolo."
             },
             {
               "tipo": "opcion",
@@ -22410,17 +23094,29 @@
               "explicacion": "El versículo más corto de la Biblia."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué lloró Jesús ante la tumba?",
-              "respuestaCorrecta": "Muchos de ellos lo matarían pronto",
-              "distractores": [
-                "Porque no podía resucitarlo según los escribas",
-                "Porque se sentía culpable",
-                "Porque Marta lo regañó"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle del capítulo 58 con su sentido:",
+              "pares": [
+                [
+                  "Betania",
+                  "Hogar de descanso y amistad sincera"
+                ],
+                [
+                  "La demora de dos días",
+                  "Para afirmar la fe de todos"
+                ],
+                [
+                  "Las lágrimas de Jesús",
+                  "Muchos de ellos lo matarían pronto"
+                ],
+                [
+                  "«Desatadle y dejadle ir»",
+                  "Orden tras el milagro"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 58",
-              "explicacion": "No lloraba por Lázaro, a quien iba a sacar de la tumba.",
-              "pergamino": "Paráfrasis del capítulo 58: En sus lágrimas había un dolor que superaba al humano, como el cielo supera a la tierra. Lloraba también con los que lloran y se compadecía de los dolientes, y veía la dureza de los que pronto maquinarían su muerte."
+              "explicacion": "Cristo es la resurrección y la vida.",
+              "pergamino": "Paráfrasis del capítulo 58: Jesús esperó dos días, lloró ante la tumba y resucitó a Lázaro, mostrando su poder sobre la muerte."
             },
             {
               "tipo": "opcion",
@@ -22799,17 +23495,29 @@
               "explicacion": "Dijo más de lo que sabía."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿De qué principio pagano partía el razonamiento de Caifás?",
-              "respuestaCorrecta": "De sacrificar a un hombre por todos",
-              "distractores": [
-                "De la ley de Moisés",
-                "De los salmos de David",
-                "De los profetas menores según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 59 con su detalle:",
+              "pares": [
+                [
+                  "Los saduceos",
+                  "Su teoría contra la resurrección cayó"
+                ],
+                [
+                  "Los fariseos",
+                  "Odiaban a Jesús: desenmascaró su hipocresía"
+                ],
+                [
+                  "Caifás",
+                  "Propuso que Jesús muriera por la nación"
+                ],
+                [
+                  "El decreto del concilio",
+                  "Expulsar de la sinagoga a quien creyera"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 59",
-              "explicacion": "Pretendía salvar a la nación en su pecado, no de él.",
-              "pergamino": "Paráfrasis del capítulo 59: Entre los paganos, el confuso conocimiento de que uno debía morir por la raza humana los llevaba a los sacrificios humanos. Caifás proponía el sacrificio de Cristo para que la nación continuara en la transgresión."
+              "explicacion": "El concilio razonó con un principio pagano.",
+              "pergamino": "Paráfrasis del capítulo 59: Tras la resurrección de Lázaro el Sanedrín se reunió; Caifás propuso sacrificar a Jesús por la nación y Jesús se retiró para no precipitar la crisis."
             },
             {
               "tipo": "opcion",
@@ -23188,17 +23896,29 @@
               "explicacion": "El que quiera ser el primero será siervo de todos."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo funcionaban los reinos del mundo, según el capítulo?",
-              "respuestaCorrecta": "Los de arriba mandaban y los otros servían",
-              "distractores": [
-                "Todos decidían por igual según los escribas",
-                "Los pobres mandaban",
-                "No había autoridades"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 60 con su idea:",
+              "pares": [
+                [
+                  "Los discípulos",
+                  "Esperaban un reino glorioso inmediato"
+                ],
+                [
+                  "Santiago y Juan",
+                  "Pidieron sentarse junto a Jesús"
+                ],
+                [
+                  "Los reinos del mundo",
+                  "Los de arriba mandaban, los demás servían"
+                ],
+                [
+                  "El Hijo del hombre",
+                  "Vino a servir y dar su vida en rescate"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 60",
-              "explicacion": "El pueblo existía para beneficio de los gobernantes.",
-              "pergamino": "Paráfrasis del capítulo 60: La influencia, la riqueza y la educación eran medios de dominar al vulgo para que sirviera a los dirigentes. La religión misma era asunto de autoridad y se desconocía el derecho del hombre de pensar y obrar por sí mismo."
+              "explicacion": "En el reino de Cristo, la grandeza es servir.",
+              "pergamino": "Paráfrasis del capítulo 60: Jesús avanzó en paz hacia Jerusalén y corrigió la ambición de sus discípulos con la ley del servicio."
             },
             {
               "tipo": "opcion",
@@ -23577,17 +24297,29 @@
               "explicacion": "La declaró Jesús ante la multitud."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Quién fue bendecido junto con Zaqueo?",
-              "respuestaCorrecta": "Toda su familia",
-              "distractores": [
-                "Solo los pobres",
-                "Los rabinos",
-                "Los soldados"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle del capítulo 61 con su sentido:",
+              "pares": [
+                [
+                  "Zaqueo",
+                  "Principal de los publicanos en Jericó"
+                ],
+                [
+                  "Su esperanza",
+                  "Despertada por lo que oyó de Jesús"
+                ],
+                [
+                  "Su arrepentimiento",
+                  "Devolver lo defraudado"
+                ],
+                [
+                  "La bendición",
+                  "Alcanzó a toda su familia"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 61",
-              "explicacion": "Cristo fue a su casa para instruir a los suyos en las cosas del reino.",
-              "pergamino": "Paráfrasis del capítulo 61: Zaqueo y su familia habían sido expulsados de la sinagoga por el desprecio de los adoradores. Ahora su hogar era el más favorecido de Jericó: acogían al divino Maestro y oían por sí mismos las palabras de vida."
+              "explicacion": "El arrepentimiento genuino reforma la vida.",
+              "pergamino": "Paráfrasis del capítulo 61: Zaqueo, rico publicano, recibió a Jesús con alegría y su conversión cambió su vida y su casa."
             },
             {
               "tipo": "opcion",
@@ -23966,17 +24698,29 @@
               "explicacion": "Por mucho menos de lo que costó el ungüento de María."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué dejó Jesús sin acusar públicamente a Judas?",
-              "respuestaCorrecta": "Para no darle excusa de traición",
-              "distractores": [
-                "Porque no lo conocía",
-                "Porque temía a Judas",
-                "Porque Judas era inocente según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 62 con su papel:",
+              "pares": [
+                [
+                  "Simón de Betania",
+                  "Fariseo curado de lepra"
+                ],
+                [
+                  "María",
+                  "Quebró el vaso y ungió a Jesús"
+                ],
+                [
+                  "Judas",
+                  "Tomaba dinero en secreto de la bolsa"
+                ],
+                [
+                  "Los dos deudores",
+                  "Ambos debían sin poder pagar"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 62",
-              "explicacion": "Una acusación abierta se habría tomado como motivo de la traición.",
-              "pergamino": "Paráfrasis del capítulo 62: Cristo podría haber abierto ante todos los capítulos oscuros de la vida de Judas, pero guardó silencio. Su mirada convenció a Judas de que el Salvador leía su hipocresía, y al elogiar a María lo reprendió sin palabras."
+              "explicacion": "La gratitud por el perdón mueve a dar lo mejor.",
+              "pergamino": "Paráfrasis del capítulo 62: En la fiesta, María ungió a Jesús por gratitud; Judas criticó y Jesús no lo acusó públicamente, para no darle excusa para traicionar."
             },
             {
               "tipo": "opcion",
@@ -24355,17 +25099,29 @@
               "explicacion": "Fue la respuesta de Jesús a los fariseos."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué permitió Jesús esta demostración?",
-              "respuestaCorrecta": "Para atraer la atención a su sacrificio",
-              "distractores": [
-                "Para ser coronado",
-                "Para enfrentar a Roma",
-                "Para impresionar al Sanedrín según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle de la entrada triunfal con su dato:",
+              "pares": [
+                [
+                  "La profecía",
+                  "La predijo Zacarías"
+                ],
+                [
+                  "El animal",
+                  "Un pollino nunca montado"
+                ],
+                [
+                  "La multitud",
+                  "Extendía mantos, ramas y palmas"
+                ],
+                [
+                  "Las lágrimas de Jesús",
+                  "Lloró por Jerusalén y su ruina"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 63",
-              "explicacion": "Previó claramente que le llevaría a la cruz.",
-              "pergamino": "Paráfrasis del capítulo 63: Él, el verdadero Cordero de Dios, se puso aparte como una oblación mientras el pueblo estaba reunido para la Pascua. Quería que los ojos de todos siguieran su avance hacia la escena final."
+              "explicacion": "Jesús aceptó la demostración para atraer la atención a su sacrificio.",
+              "pergamino": "Paráfrasis del capítulo 63: El Rey entró humilde y aclamado, pero lloró por una ciudad que vería cerco, hambre y ruina total."
             },
             {
               "tipo": "opcion",
@@ -24744,17 +25500,29 @@
               "explicacion": "Dios desea que el impío se vuelva y viva."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo califica el capítulo la obra de condenar, para Dios?",
-              "respuestaCorrecta": "Una extraña obra",
-              "distractores": [
-                "Su mayor deleite",
-                "Su tarea habitual",
-                "Un acto inmediato"
+              "tipo": "unir",
+              "enunciado": "Une cada símbolo del capítulo 64 con su significado:",
+              "pares": [
+                [
+                  "La higuera con hojas",
+                  "La nación judía"
+                ],
+                [
+                  "Los árboles sin hojas",
+                  "Los gentiles"
+                ],
+                [
+                  "Condenar",
+                  "Para Dios, una extraña obra"
+                ],
+                [
+                  "Los profetas",
+                  "Eran aborrecidos por revelar pecados secretos"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 64",
-              "explicacion": "Dios es amador de misericordia.",
-              "pergamino": "Paráfrasis del capítulo 64: Dios no se complace en destruir. Con misericordia alza el velo del futuro y muestra a los hombres los resultados de su conducta, para que se vuelvan antes de que sea tarde y puedan escapar de la ruina."
+              "explicacion": "Quien endurece el corazón deja de responder al Espíritu.",
+              "pergamino": "Paráfrasis del capítulo 64: La higuera estéril representó a Israel con apariencia de piedad pero sin fruto; condenar es para Dios una extraña obra."
             },
             {
               "tipo": "opcion",
@@ -25133,17 +25901,29 @@
               "explicacion": "Los sacerdotes no sabían qué responder."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué no pudieron responder con franqueza?",
-              "respuestaCorrecta": "Cualquier respuesta los comprometía",
-              "distractores": [
-                "No conocían a Juan",
-                "Jesús los amenazó",
-                "La multitud los aplaudía según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 65 con su detalle:",
+              "pares": [
+                [
+                  "El atrio exterior",
+                  "Parecía un amplio corral de ganado"
+                ],
+                [
+                  "Los hosannas",
+                  "Los repetían los niños"
+                ],
+                [
+                  "El bautismo de Juan",
+                  "Los gobernantes no pudieron responder con franqueza"
+                ],
+                [
+                  "El segundo hijo",
+                  "Representa a los dirigentes de la nación"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 65",
-              "explicacion": "Decir «del cielo» revelaba su inconsecuencia; «de los hombres» enojaba al pueblo.",
-              "pergamino": "Paráfrasis del capítulo 65: Si reconocían a Juan como enviado de Dios, tendrían que creer su testimonio sobre el Cordero. Si lo negaban, provocarían la ira del pueblo. Optaron por simular ignorancia y perdieron el respeto de la gente."
+              "explicacion": "El que dice no y luego obedece hace la voluntad del Padre.",
+              "pergamino": "Paráfrasis del capítulo 65: Jesús purificó otra vez el templo, sanó a los enfermos y confundió a los gobernantes con preguntas y una parábola."
             },
             {
               "tipo": "opcion",
@@ -25522,17 +26302,29 @@
               "explicacion": "El primero y grande mandamiento."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué le faltaba a quien exaltaba solo los primeros cuatro mandamientos?",
-              "respuestaCorrecta": "Piedad práctica",
-              "distractores": [
-                "Conocimiento de la ley",
-                "Fe en Roma",
-                "Celo por el templo"
+              "tipo": "unir",
+              "enunciado": "Une cada controversia del capítulo 66 con su tema:",
+              "pares": [
+                [
+                  "La pregunta del tributo",
+                  "Cualquier respuesta lo acusaba"
+                ],
+                [
+                  "Los saduceos",
+                  "Negaban la resurrección y los ángeles"
+                ],
+                [
+                  "Los resucitados",
+                  "Serán como los ángeles de Dios"
+                ],
+                [
+                  "El mandamiento mayor",
+                  "Amar a Dios y al prójimo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 66",
-              "explicacion": "Jesús había mostrado antes esa deficiencia.",
-              "pergamino": "Paráfrasis del capítulo 66: Dividir los mandamientos entre importantes y menores deja la religión coja. El amor a Dios y el amor al prójimo son un solo principio que se manifiesta en la obediencia a toda la ley."
+              "explicacion": "Nadie se atrevió a preguntarle más.",
+              "pergamino": "Paráfrasis del capítulo 66: Jesús desarmó las trampas del tributo, la resurrección y el gran mandamiento, y planteó a los fariseos de quién es hijo el Cristo."
             },
             {
               "tipo": "opcion",
@@ -25911,17 +26703,29 @@
               "explicacion": "Se privó de alimento para dar."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué da verdadero valor a un donativo?",
-              "respuestaCorrecta": "El motivo y el amor",
-              "distractores": [
-                "Su monto en monedas",
-                "Que alguien lo vea",
-                "El día de entrega"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 67 con su sentido:",
+              "pares": [
+                [
+                  "Las filacterias",
+                  "Servían para llamar la atención"
+                ],
+                [
+                  "Los escribas",
+                  "Hacer lo que enseñan, no lo que hacen"
+                ],
+                [
+                  "Los fariseos y las viudas",
+                  "Se apropiaban de sus bienes"
+                ],
+                [
+                  "La viuda de las dos blancas",
+                  "El motivo y el amor dan valor a la ofrenda"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 67",
-              "explicacion": "No son las cosas grandes lo más precioso para Dios.",
-              "pergamino": "Paráfrasis del capítulo 67: Los ricos dieron de su abundancia y no se privaron ni de un lujo. La viuda dio con fe, creyendo que su Padre no pasaría por alto su necesidad, y su ofrenda tuvo más valor porque el corazón acompañó al don."
+              "explicacion": "Dios mira el motivo del corazón.",
+              "pergamino": "Paráfrasis del capítulo 67: Jesús pronunció ayes sobre la hipocresía y elogió a la viuda que echó dos blancas por amor."
             },
             {
               "tipo": "opcion",
@@ -26300,17 +27104,29 @@
               "explicacion": "Pero para esto había venido."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo terminó su oración?",
-              "respuestaCorrecta": "Se sometió: Padre, glorifica tu nombre",
-              "distractores": [
-                "Pidió legiones de ángeles según los escribas",
-                "Calló y se retiró",
-                "Maldijo aquella hora"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 68 con su significado:",
+              "pares": [
+                [
+                  "Los griegos",
+                  "Pidieron ver a Jesús"
+                ],
+                [
+                  "El grano de trigo",
+                  "Su muerte daría fruto"
+                ],
+                [
+                  "Su alma turbada",
+                  "Contemplaba su hora y se sometió al Padre"
+                ],
+                [
+                  "Los gobernantes",
+                  "Amaban la gloria de los hombres"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 68",
-              "explicacion": "Aceptó el sacrificio.",
-              "pergamino": "Paráfrasis del capítulo 68: Solo por la muerte de Cristo podía ser derribado el reino de Satanás, redimido el hombre y glorificado Dios. Jesús consintió en la agonía y en sufrir como portador del pecado."
+              "explicacion": "Levantado de la tierra, atraerá a todos a sí.",
+              "pergamino": "Paráfrasis del capítulo 68: Cuando griegos buscaron a Jesús, él habló de su muerte con la imagen del grano de trigo y se sometió a la voluntad del Padre."
             },
             {
               "tipo": "opcion",
@@ -26689,17 +27505,29 @@
               "explicacion": "Cuarenta años después de la cruz seguiría siendo sagrado."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué ocurrió con los cristianos cuando cayó la ciudad?",
-              "respuestaCorrecta": "Ninguno pereció",
-              "distractores": [
-                "Todos fueron presos",
-                "La mitad murió",
-                "Se quedaron dentro"
+              "tipo": "unir",
+              "enunciado": "Une cada anuncio del capítulo 69 con su detalle:",
+              "pares": [
+                [
+                  "El templo",
+                  "No quedaría piedra sobre piedra"
+                ],
+                [
+                  "Los falsos mesías",
+                  "Muchos vendrían en su nombre"
+                ],
+                [
+                  "Jerusalén cercada",
+                  "Señal de su ruina inminente"
+                ],
+                [
+                  "El día de su venida",
+                  "Nadie lo conoce; será como el relámpago"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 69",
-              "explicacion": "Habían obedecido la amonestación.",
-              "pergamino": "Paráfrasis del capítulo 69: El Señor dio una vía de escape, y los suyos la tomaron sin dudar. Que el sábado siga siendo sagrado cuarenta años después de la cruz muestra que no fue anulado por la muerte de Cristo."
+              "explicacion": "Los cristianos de Jerusalén no perecieron.",
+              "pergamino": "Paráfrasis del capítulo 69: En el Monte de las Olivas Jesús anunció la ruina de Jerusalén y su venida, advirtiendo contra falsos mesías."
             },
             {
               "tipo": "opcion",
@@ -27078,17 +27906,29 @@
               "explicacion": "Así Cristo se identifica con el forastero."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué hace el rico indiferente, según el capítulo?",
-              "respuestaCorrecta": "Se encierra lejos de los pobres",
-              "distractores": [
-                "Comparte su mesa",
-                "Visita a los enfermos según los escribas",
-                "Funda escuelas"
+              "tipo": "unir",
+              "enunciado": "Une cada idea del capítulo 70 con su explicación:",
+              "pares": [
+                [
+                  "La decisión del juicio",
+                  "Lo hecho por los necesitados"
+                ],
+                [
+                  "Los justos",
+                  "No sabían que servían a Cristo"
+                ],
+                [
+                  "Los de la izquierda",
+                  "Descuidaron a los necesitados"
+                ],
+                [
+                  "Las huellas de Jesús",
+                  "Se hallan junto al enfermo y al pobre"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 70",
-              "explicacion": "Gasta en orgullo y egoísmo.",
-              "pergamino": "Paráfrasis del capítulo 70: No se pone en el lugar del indigente ni comprende sus tentaciones y luchas, y la misericordia muere en su corazón. Mientras se banquetea, Cristo sufre hambre en la calle vacía."
+              "explicacion": "Servir al necesitado es servir a Cristo.",
+              "pergamino": "Paráfrasis del capítulo 70: El juicio se centra en el amor práctico hacia los «hermanos pequeñitos»: los justos servían sin saberlo."
             },
             {
               "tipo": "opcion",
@@ -27467,17 +28307,29 @@
               "explicacion": "Pedro cedió de inmediato."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué representaba el lavamiento de los pies?",
-              "respuestaCorrecta": "Una purificación superior",
-              "distractores": [
-                "Un rito de higiene",
-                "Una costumbre griega allí",
-                "El pago de una deuda"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del lavamiento de pies con su sentido:",
+              "pares": [
+                [
+                  "La disputa en el aposento",
+                  "Quién era el mayor"
+                ],
+                [
+                  "El siervo ausente",
+                  "Nadie lavaba los pies"
+                ],
+                [
+                  "Pedro",
+                  "«No me lavarás los pies jamás»"
+                ],
+                [
+                  "Judas",
+                  "Sintió impulso de confesar su pecado"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 71",
-              "explicacion": "Cristo vino a lavar el corazón del pecado.",
-              "pergamino": "Paráfrasis del capítulo 71: Rechazar el servicio era rechazar la purificación del alma. La verdadera humildad consiste en recibir con agradecimiento lo que Dios provee a nuestro favor y servir con fervor."
+              "explicacion": "Jesús sirvió incluso a Judas.",
+              "pergamino": "Paráfrasis del capítulo 71: Ante la disputa por el primer lugar, Jesús lavó los pies a todos y enseñó que el amor sirve, sin apartarse de quien yerra."
             },
             {
               "tipo": "opcion",
@@ -27856,17 +28708,29 @@
               "explicacion": "Dicho a Judas."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué significó la salida de Judas?",
-              "respuestaCorrecta": "Cruzó el límite de su decisión",
-              "distractores": [
-                "Fue a buscar pan",
-                "Volvió con los otros según los escribas",
-                "Pidió perdón"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento de la última cena con su sentido:",
+              "pares": [
+                [
+                  "La Pascua",
+                  "Conmemoraba la liberación de Egipto"
+                ],
+                [
+                  "El pan y el vino sin fermentar",
+                  "Representaban al Cordero sin mancha"
+                ],
+                [
+                  "El rito",
+                  "Se celebra hasta que él venga"
+                ],
+                [
+                  "La salida de Judas",
+                  "Cruzó el límite de su decisión"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 72",
-              "explicacion": "Era noche para el traidor.",
-              "pergamino": "Paráfrasis del capítulo 72: Hasta ese paso, Judas no había traspasado la posibilidad de arrepentirse. Al apartarse de Cristo y penetrar en las tinieblas de afuera, había tomado la decisión final."
+              "explicacion": "La cena conmemora la muerte del Cordero.",
+              "pergamino": "Paráfrasis del capítulo 72: Jesús instituyó la cena como memorial; la muerte de Cristo puso fin al sistema de figuras y Judas se alejó."
             },
             {
               "tipo": "opcion",
@@ -28245,17 +29109,29 @@
               "explicacion": "Una promesa para toda circunstancia."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Por qué convenía que Cristo se fuera?",
-              "respuestaCorrecta": "El Espíritu lo haría accesible a todos",
-              "distractores": [
-                "Para evitar la cruz",
-                "Para descansar",
-                "Para hallar otra nación según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada declaración del capítulo 73 con su sentido:",
+              "pares": [
+                [
+                  "Preparar lugar",
+                  "Jesús lo haría al partir"
+                ],
+                [
+                  "Camino, verdad y vida",
+                  "Lo que dijo ser Jesús"
+                ],
+                [
+                  "El Espíritu de verdad",
+                  "Lo haría accesible a todos"
+                ],
+                [
+                  "La vid verdadera",
+                  "Imagen que usó para sí mismo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 73",
-              "explicacion": "Nadie tendría ventaja por contacto personal con él.",
-              "pergamino": "Paráfrasis del capítulo 73: Estorbado por la humanidad, Cristo no podía estar en todo lugar. El Espíritu como su sucesor haría que nadie tuviera ventaja por su situación geográfica o su cercanía física con él."
+              "explicacion": "Convenía que Cristo se fuera para enviar al Espíritu.",
+              "pergamino": "Paráfrasis del capítulo 73: Jesús consoló a los discípulos: se iba a preparar lugar, enviaría al Espíritu y los advirtió de la negación de Pedro."
             },
             {
               "tipo": "opcion",
@@ -28634,17 +29510,29 @@
               "explicacion": "Jesús lo miró a los ojos."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué hizo Pedro al ver el arresto?",
-              "respuestaCorrecta": "Cortó la oreja de un siervo",
-              "distractores": [
-                "Huyó al instante",
-                "Se escondió",
-                "Gritó a los soldados según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada escena de Getsemaní con su detalle:",
+              "pares": [
+                [
+                  "La carga de Jesús",
+                  "La culpabilidad de la humanidad"
+                ],
+                [
+                  "Su temor",
+                  "Quedar separado del amor del Padre"
+                ],
+                [
+                  "La señal de Judas",
+                  "Un beso"
+                ],
+                [
+                  "Los discípulos",
+                  "Lo dejaron y huyeron"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 74",
-              "explicacion": "Cristo lo reprendió y sanó al herido.",
-              "pergamino": "Paráfrasis del capítulo 74: Pedro desenvainó la espada en defensa del Maestro, pero ese no era el camino de Cristo. Jesús sanó la oreja del siervo y entregó su vida por propia voluntad."
+              "explicacion": "Jesús llevó solo la culpa del mundo.",
+              "pergamino": "Paráfrasis del capítulo 74: En Getsemaní Cristo cargó la culpa humana, sus amigos durmieron, Judas lo besó y todos huyeron tras el arresto."
             },
             {
               "tipo": "opcion",
@@ -29023,17 +29911,29 @@
               "explicacion": "Y viniendo en las nubes del cielo."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué hizo Caifás ante esas palabras?",
-              "respuestaCorrecta": "Rasgó su manto",
-              "distractores": [
-                "Se arrodilló",
-                "Se retiró",
-                "Oró en silencio"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 75 con su detalle:",
+              "pares": [
+                [
+                  "El interrogatorio de Annás",
+                  "Buscaba probar sedición o blasfemia"
+                ],
+                [
+                  "Los testimonios",
+                  "Se contradecían"
+                ],
+                [
+                  "«Destruid este templo»",
+                  "Hablaba de su propio cuerpo"
+                ],
+                [
+                  "Pedro",
+                  "Negó tres veces y recordó la palabra"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 75",
-              "explicacion": "Pidió que lo condenaran por blasfemia.",
-              "pergamino": "Paráfrasis del capítulo 75: La advertencia del juicio final hirió al saduceo, que negaba la resurrección. Rasgó su manto para simular horror y exigió que condenaran al preso sin más trámite."
+              "explicacion": "Caifás rasgó su manto ante la respuesta de Jesús.",
+              "pergamino": "Paráfrasis del capítulo 75: Jesús fue llevado a Annás y Caifás; los testimonios falsos no concordaron y Pedro lo negó tres veces."
             },
             {
               "tipo": "opcion",
@@ -29412,17 +30312,29 @@
               "explicacion": "Al ver que Jesús era condenado."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué reveló la confesión de Judas?",
-              "respuestaCorrecta": "La perfidia de los sacerdotes",
-              "distractores": [
-                "La inocencia de los sacerdotes",
-                "El poder de Roma",
-                "La culpa de Pedro"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 76 con su detalle:",
+              "pares": [
+                [
+                  "El precio",
+                  "Treinta piezas de plata"
+                ],
+                [
+                  "El espíritu dominante",
+                  "La avaricia fomentada"
+                ],
+                [
+                  "Lo que esperaba Judas",
+                  "Que Jesús reinara en Jerusalén"
+                ],
+                [
+                  "Su confesión",
+                  "Reveló la perfidia de los sacerdotes"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 76",
-              "explicacion": "Era evidente que lo habían comprado.",
-              "pergamino": "Paráfrasis del capítulo 76: Judas corrió ante Caifás, tiró las monedas y gritó que había entregado sangre inocente. El sumo sacerdote respondió con desprecio, y su doblez quedó expuesta ante todos."
+              "explicacion": "A Judas le faltó verdadero arrepentimiento.",
+              "pergamino": "Paráfrasis del capítulo 76: Judas, dominado por la avaricia, entregó a Jesús esperando verlo rey; su confesión no fue arrepentimiento verdadero."
             },
             {
               "tipo": "opcion",
@@ -29801,17 +30713,29 @@
               "explicacion": "La turba rugió como demonios."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué le advirtió la esposa de Pilato?",
-              "respuestaCorrecta": "No tengas que ver con aquel justo",
-              "distractores": [
-                "Que lo condenara pronto según los escribas",
-                "Que huyera de Judea",
-                "Que lo enviara a Roma"
+              "tipo": "unir",
+              "enunciado": "Une cada personaje del capítulo 77 con su acción:",
+              "pares": [
+                [
+                  "Los sacerdotes",
+                  "No entraron por no contaminarse"
+                ],
+                [
+                  "Herodes",
+                  "Esperaba ver alguna señal"
+                ],
+                [
+                  "La esposa de Pilato",
+                  "«No tengas que ver con aquel justo»"
+                ],
+                [
+                  "La turba",
+                  "Pidió soltar a Barrabás"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 77",
-              "explicacion": "Había sufrido mucho en sueños por causa de él.",
-              "pergamino": "Paráfrasis del capítulo 77: Un mensajero se abrió paso entre la multitud y le entregó la carta de su esposa. El rostro de Pilato palideció, pero seguía dividido entre su conciencia y su miedo."
+              "explicacion": "Pilato sabía que Jesús era justo y cedió.",
+              "pergamino": "Paráfrasis del capítulo 77: Ante Pilato y Herodes, Jesús calló ante la luz despreciada; Pilato cedió bajo presión aunque reconoció su bondad."
             },
             {
               "tipo": "opcion",
@@ -30190,17 +31114,29 @@
               "explicacion": "Una fe expresada en el último instante."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué promesa recibió?",
-              "respuestaCorrecta": "Estarás conmigo en el paraíso",
-              "distractores": [
-                "Serás libre mañana",
-                "Serás rico",
-                "Serás sumo sacerdote según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada hecho del Calvario con su detalle:",
+              "pares": [
+                [
+                  "El lugar",
+                  "Fuera de la puerta de la ciudad"
+                ],
+                [
+                  "La cruz",
+                  "La preparada para Barrabás"
+                ],
+                [
+                  "El ladrón arrepentido",
+                  "Pidió que se acordara de él"
+                ],
+                [
+                  "Las tinieblas",
+                  "Velaron la agonía del Hijo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 78",
-              "explicacion": "La respuesta fue suave y llena de poder.",
-              "pergamino": "Paráfrasis del capítulo 78: En medio de las burlas de los dirigentes y de la duda de sus discípulos, un ladrón llamó a Jesús Señor. Esa expresión de fe fue una gran alegría para el Salvador moribundo."
+              "explicacion": "Aun en la cruz Jesús perdonó y prometió.",
+              "pergamino": "Paráfrasis del capítulo 78: En el Calvario Jesús pidió perdón por sus verdugos, prometió el paraíso al ladrón arrepentido y la naturaleza veló su agonía."
             },
             {
               "tipo": "opcion",
@@ -30579,17 +31515,29 @@
               "explicacion": "Y la tierra tembló."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué significaba el velo roto?",
-              "respuestaCorrecta": "Que el sistema de sacrificios terminaba",
-              "distractores": [
-                "Que Dios dejaba el mundo",
-                "Que el templo se ampliaría",
-                "Que el sacerdocio se renovaría según los escribas"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 79 con su sentido:",
+              "pares": [
+                [
+                  "«Consumado es»",
+                  "Exclamación antes de morir"
+                ],
+                [
+                  "La ley de Dios",
+                  "Satanás decía que no podía obedecerse"
+                ],
+                [
+                  "El velo del templo",
+                  "Se rasgó: terminaba el sistema de sacrificios"
+                ],
+                [
+                  "La redención",
+                  "También para los mundos no caídos"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 79",
-              "explicacion": "La figura había encontrado su realidad.",
-              "pergamino": "Paráfrasis del capítulo 79: Los ritos que durante siglos habían señalado a Cristo quedaban cumplidos. El Cordero verdadero había sido ofrecido, y los sacrificios del templo ya no tenían valor."
+              "explicacion": "La cruz reveló el verdadero carácter de Satanás.",
+              "pergamino": "Paráfrasis del capítulo 79: La muerte de Cristo satisfizo la ley, rasgó el velo y aseguró la destrucción del pecado y de Satanás."
             },
             {
               "tipo": "opcion",
@@ -30968,17 +31916,29 @@
               "explicacion": "Un sello romano y soldados."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿De qué se acordaron los sacerdotes?",
-              "respuestaCorrecta": "De que dijo que resucitaría al tercer día",
-              "distractores": [
-                "De que volvería en tres años según los escribas",
-                "De que se escondería",
-                "De que pagaría un rescate"
+              "tipo": "unir",
+              "enunciado": "Une cada hecho del capítulo 80 con su dato:",
+              "pares": [
+                [
+                  "José y Nicodemo",
+                  "Bajaron el cuerpo de Jesús"
+                ],
+                [
+                  "La tumba",
+                  "Nueva, de José de Arimatea"
+                ],
+                [
+                  "El sábado",
+                  "Jesús descansó en la tumba"
+                ],
+                [
+                  "Los sacerdotes",
+                  "Pidieron a Pilato una guardia"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 80",
-              "explicacion": "Judas les había repetido sus palabras.",
-              "pergamino": "Paráfrasis del capítulo 80: Habían ridiculizado esas palabras antes, pero ahora recordaban que todas sus predicciones se habían cumplido. Se preguntaban si también esta se cumpliría."
+              "explicacion": "Los sacerdotes temían más al Cristo muerto que al vivo.",
+              "pergamino": "Paráfrasis del capítulo 80: Jesús fue sepultado en una tumba nueva y descansó el sábado; los sacerdotes recordaron su promesa de resucitar y pidieron guardia."
             },
             {
               "tipo": "opcion",
@@ -31357,17 +32317,29 @@
               "explicacion": "La mentira que inventaron."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué se pagó a los soldados?",
-              "respuestaCorrecta": "Mucho dinero para que mintieran",
-              "distractores": [
-                "Una tumba nueva en un campo",
-                "Un campo de labranza en Judea ya",
-                "Un cargo alto en el templo"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 81 con su detalle:",
+              "pares": [
+                [
+                  "Los ángeles",
+                  "Rodeaban la tumba esa noche"
+                ],
+                [
+                  "Los guardias",
+                  "Quedaron como muertos"
+                ],
+                [
+                  "Los soldados",
+                  "Se les pagó mucho dinero para mentir"
+                ],
+                [
+                  "Los santos",
+                  "Salieron de las tumbas con Cristo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 81",
-              "explicacion": "Les prometieron cubrirlos ante Pilato.",
-              "pergamino": "Paráfrasis del capítulo 81: Los sacerdotes sobornaron a los soldados para propagar una mentira. Pero había testigos que no podían ser acallados: muchos oyeron a los soldados y a los resucitados."
+              "explicacion": "La resurrección de Cristo garantiza la de los justos.",
+              "pergamino": "Paráfrasis del capítulo 81: Cristo resucitó con poder propio, los guardias cayeron y los sacerdotes pagaron para ocultar el hecho."
             },
             {
               "tipo": "opcion",
@@ -31746,17 +32718,29 @@
               "explicacion": "Jesús le habló sin revelarse."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo la reconoció?",
-              "respuestaCorrecta": "Por su nombre dicho con ternura",
-              "distractores": [
-                "Por su túnica según los escribas",
-                "Por sus manos",
-                "Por su sombra"
+              "tipo": "unir",
+              "enunciado": "Une cada hecho del capítulo 82 con su sentido:",
+              "pares": [
+                [
+                  "Las mujeres",
+                  "Iban a ungir el cuerpo con especias"
+                ],
+                [
+                  "Los lienzos",
+                  "Doblados cuidadosamente"
+                ],
+                [
+                  "María Magdalena",
+                  "Creyó que era el hortelano"
+                ],
+                [
+                  "Su nombre",
+                  "Con ternura la reconoció"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 82",
-              "explicacion": "Fue una sola palabra.",
-              "pergamino": "Paráfrasis del capítulo 82: Cuando él pronunció su nombre, María reconoció la voz de su Maestro. Se volvió, y la tristeza se convirtió en un gozo que ya no podía contener."
+              "explicacion": "Jesús se revela al corazón que lo busca.",
+              "pergamino": "Paráfrasis del capítulo 82: Las mujeres encontraron la tumba vacía y María reconoció a Jesús cuando la llamó por su nombre."
             },
             {
               "tipo": "opcion",
@@ -32135,17 +33119,29 @@
               "explicacion": "Una invitación sincera."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Cómo lo reconocieron?",
-              "respuestaCorrecta": "Por sus manos al bendecir el pan",
-              "distractores": [
-                "Por su voz en el camino según los escribas",
-                "Por su túnica",
-                "Por su nombre"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del viaje a Emaús con su detalle:",
+              "pares": [
+                [
+                  "El destino",
+                  "Hacia Emaús"
+                ],
+                [
+                  "Por qué no lo reconocían",
+                  "Estaban absortos en su desaliento"
+                ],
+                [
+                  "La explicación",
+                  "Desde Moisés y todos los profetas"
+                ],
+                [
+                  "El reconocimiento",
+                  "Por sus manos al bendecir el pan"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 83",
-              "explicacion": "Vieron las marcas de los clavos.",
-              "pergamino": "Paráfrasis del capítulo 83: Al alzar las manos para bendecir el alimento, extendiéndolas como solía hacerlo su Maestro, vieron en ellas las marcas de los clavos y exclamaron: ¡Es el Señor!"
+              "explicacion": "Las Escrituras ardían en sus corazones.",
+              "pergamino": "Paráfrasis del capítulo 83: Jesús caminó con los dos, les explicó el plan desde Moisés y se dio a conocer al partir el pan."
             },
             {
               "tipo": "opcion",
@@ -32524,17 +33520,29 @@
               "explicacion": "La misión continuaba."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué recibieron al soplar sobre ellos?",
-              "respuestaCorrecta": "El Espíritu Santo",
-              "distractores": [
-                "Un libro nuevo ya",
-                "Un cargo",
-                "Una espada"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 84 con su detalle:",
+              "pares": [
+                [
+                  "El aposento",
+                  "Con las puertas cerradas"
+                ],
+                [
+                  "Jesús comió",
+                  "Pescado asado y un panal de miel"
+                ],
+                [
+                  "Tomás",
+                  "Exigió ver y tocar las heridas"
+                ],
+                [
+                  "El soplo de Jesús",
+                  "Recibieron el Espíritu Santo"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 84",
-              "explicacion": "Una anticipación de Pentecostés.",
-              "pergamino": "Paráfrasis del capítulo 84: Los dotó con el Espíritu para su obra. La remisión de los pecados se obtiene únicamente por los méritos de Cristo, a quien nadie puede sustituir."
+              "explicacion": "Dichosos los que no vieron y creyeron.",
+              "pergamino": "Paráfrasis del capítulo 84: Jesús se presentó a los once en el aposento, comió delante de ellos y venció la duda de Tomás."
             },
             {
               "tipo": "opcion",
@@ -32913,17 +33921,29 @@
               "explicacion": "Una confesión humilde, sin comparaciones."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Qué tarea le encargó Jesús a Pedro tras restaurarlo?",
-              "respuestaCorrecta": "Apacentar corderos y ovejas",
-              "distractores": [
-                "Dirigir la reunión en Jerusalén",
-                "Dejar la pesca y callar",
-                "Cobrar los diezmos"
+              "tipo": "unir",
+              "enunciado": "Une cada escena del capítulo 85 con su detalle:",
+              "pares": [
+                [
+                  "La pesca nocturna",
+                  "Siete discípulos salieron a pescar"
+                ],
+                [
+                  "La red a la derecha",
+                  "La orden del extraño"
+                ],
+                [
+                  "«El Señor es»",
+                  "Lo dijo Juan al reconocerlo"
+                ],
+                [
+                  "Apacentar",
+                  "Tarea que Pedro recibió al ser restaurado"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 85",
-              "explicacion": "Fue restaurado y comisionado a la vez.",
-              "pergamino": "Paráfrasis del capítulo 85: El Pedro convertido seguía siendo fervoroso, pero la gracia regía su celo. Ya no era impetuoso ni vanidoso, sino sereno y dócil, capaz de alimentar al rebaño."
+              "explicacion": "Jesús restauró a Pedro junto al fuego.",
+              "pergamino": "Paráfrasis del capítulo 85: En la orilla de Galilea, Jesús mostró su poder en la pesca y restauró a Pedro con la tarea de apacentar sus ovejas."
             },
             {
               "tipo": "opcion",
@@ -33302,17 +34322,29 @@
               "explicacion": "El mensajero es honrado por Dios."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Quiénes debían recibir el evangelio, según el mandato?",
-              "respuestaCorrecta": "Todas las naciones y clases de hombres",
-              "distractores": [
-                "Solo los judíos dispersos según los escribas",
-                "Solo los de Jerusalén",
-                "Solo los sacerdotes"
+              "tipo": "unir",
+              "enunciado": "Une cada elemento del capítulo 86 con su dato:",
+              "pares": [
+                [
+                  "El monte de Galilea",
+                  "Unos quinientos creyentes reunidos"
+                ],
+                [
+                  "Su declaración",
+                  "Toda potestad le era dada"
+                ],
+                [
+                  "El mandato",
+                  "Ir a todas las naciones y clases"
+                ],
+                [
+                  "La promesa",
+                  "Su presencia con ellos siempre"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 86",
-              "explicacion": "Una fe que se adapta a todos.",
-              "pergamino": "Paráfrasis del capítulo 86: Los discípulos eran colaboradores de su Redentor en la obra de salvar al mundo. La luz debía resplandecer con rayos claros sobre encumbrados y humildes, ricos y pobres."
+              "explicacion": "El Evangelio es para todas las naciones.",
+              "pergamino": "Paráfrasis del capítulo 86: Jesús reunió a quinientos creyentes, declaró su autoridad y encargó llevar el Evangelio a todo el mundo con su presencia prometida."
             },
             {
               "tipo": "opcion",
@@ -33691,17 +34723,29 @@
               "explicacion": "El mismo Jesús vendrá otra vez."
             },
             {
-              "tipo": "opcion",
-              "enunciado": "¿Con qué actitud regresaron los discípulos a Jerusalén?",
-              "respuestaCorrecta": "Con gozo y alabanza a Dios",
-              "distractores": [
-                "Con miedo y tristeza según los escribas",
-                "Con vergüenza",
-                "Con dudas"
+              "tipo": "unir",
+              "enunciado": "Une cada detalle de la ascensión con su sentido:",
+              "pares": [
+                [
+                  "El monte",
+                  "Las Olivas, santificado por su presencia"
+                ],
+                [
+                  "La ascensión",
+                  "Lenta, con las manos extendidas"
+                ],
+                [
+                  "Los dos ángeles",
+                  "Prometieron que volvería como se fue"
+                ],
+                [
+                  "Los discípulos",
+                  "Regresaron con gozo y alabanza"
+                ]
               ],
               "referencia": "El Deseado de todas las gentes, cap. 87",
-              "explicacion": "Sus enemigos esperaban verlos derrotados.",
-              "pergamino": "Paráfrasis del capítulo 87: En vez de pesar y derrota, mostraban rostros brillantes de felicidad no terrenal. Contaban la historia de la resurrección y la ascensión, y muchos recibían su testimonio."
+              "explicacion": "Jesús intercede ante el Padre con sus heridas.",
+              "pergamino": "Paráfrasis del capítulo 87: Jesús ascendió desde las Olivas mientras los bendecía; los ángeles prometieron su regreso y los discípulos volvieron gozosos."
             },
             {
               "tipo": "opcion",

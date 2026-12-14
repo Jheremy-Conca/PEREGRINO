@@ -1,6 +1,6 @@
 // dtg · unidad 75: Ante Annás y Caifás
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:75,n:"ANTE ANNÁS Y CAIFÁS",ally:"",piece:"Mirada del Maestro",pi:"ventana",pt:"Y vuelto el Señor, miró a Pedro.",pr:"Lucas 22:61",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Ante Annás",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:75,n:"ANTE ANNÁS Y CAIFÁS",ally:"",piece:"Mirada de
   items:[
   op("¿Qué respondió Jesús al sumo sacerdote?","Tú lo has dicho",["No lo sé", "Es lo que dicen", "Pregunta a Pilato"],"El Deseado de todas las gentes, cap. 75","Reconoció su identidad con autoridad.","Paráfrasis del capítulo 75: No podía callar ante una pregunta hecha en nombre del Altísimo. Aun sabiendo que su respuesta aseguraría su muerte, confesó claramente su carácter y misión.",0),
   oc("Completa el versículo (Mateo 26:64):\n«Habéis de ver al Hijo del hombre sentado a la diestra de la ____ de Dios.»","potencia",["gloria ya", "casa", "ley"],"Mateo 26:64","Y viniendo en las nubes del cielo.","Jesús le dijo: Tú lo has dicho: y aun os digo, que desde ahora habéis de ver al Hijo del hombre sentado á la diestra de la potencia de Dios, y que viene en las nubes del cielo.",1),
-  op("¿Qué hizo Caifás ante esas palabras?","Rasgó su manto",["Se arrodilló", "Se retiró", "Oró en silencio"],"El Deseado de todas las gentes, cap. 75","Pidió que lo condenaran por blasfemia.","Paráfrasis del capítulo 75: La advertencia del juicio final hirió al saduceo, que negaba la resurrección. Rasgó su manto para simular horror y exigió que condenaran al preso sin más trámite.",0),
+  ou("Une cada escena del capítulo 75 con su detalle:",[["El interrogatorio de Annás", "Buscaba probar sedición o blasfemia"], ["Los testimonios", "Se contradecían"], ["«Destruid este templo»", "Hablaba de su propio cuerpo"], ["Pedro", "Negó tres veces y recordó la palabra"]],"El Deseado de todas las gentes, cap. 75","Caifás rasgó su manto ante la respuesta de Jesús.","Paráfrasis del capítulo 75: Jesús fue llevado a Annás y Caifás; los testimonios falsos no concordaron y Pedro lo negó tres veces.",0),
   op("Según Mateo 26:66, ¿qué sentencia dieron?","Es reo de muerte",["Es inocente", "Pena de azotes ya", "Destierro"],"Mateo 26:66","Todos lo condenaron.","¿Qué os parece? Y respondiendo ellos, dijeron: Culpado es de muerte.",1),
   od("Ordena la condena:",["Caifás lo conjura", "Jesús confiesa que es el Hijo de Dios", "Caifás rasga sus vestiduras", "El concilio lo condena por blasfemia"],"El Deseado de todas las gentes, cap. 75","Nunca olvidó aquella mirada.","Paráfrasis del capítulo 75: Por un momento la divinidad de Cristo fulguró a través de su aspecto humano. El sumo sacerdote vaciló bajo la mirada que parecía leer sus pensamientos ocultos.",0)]},
  {n:"NIVEL 4 · MAESTRO",

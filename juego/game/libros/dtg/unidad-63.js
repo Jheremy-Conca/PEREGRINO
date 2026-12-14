@@ -1,6 +1,6 @@
 // dtg · unidad 63: Tu rey viene
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:63,n:"TU REY VIENE",ally:"",piece:"Palma del Rey Humilde",pi:"arbol",pt:"He aquí tu rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno.",pr:"Zacarías 9:9",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"La profecía del asno",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:63,n:"TU REY VIENE",ally:"",piece:"Palma del Rey Humi
   items:[
   op("¿Qué se dijeron alarmados los gobernantes?","«El mundo se va tras él»",["«Pronto se irá»", "«Nadie lo sigue»", "«Roma lo detendrá» según los escribas"],"El Deseado de todas las gentes, cap. 63","Los sacerdotes tocaron la trompeta del templo, pero pocos respondieron.","Paráfrasis del capítulo 63: Miles salieron de la ciudad a dar la bienvenida a Jesús, saludándolo con palmas y cantos sagrados. Los gobernantes, alarmados, comprendieron que su influencia sobre el pueblo se desvanecía.",0),
   oc("Completa el versículo (Lucas 19:40):\n«Os digo que si éstos callaren, las ____ clamarán.»","piedras",["aguas", "nubes", "montañas"],"Lucas 19:40","Fue la respuesta de Jesús a los fariseos.","Y él respondiendo, les dijo: Os digo que si éstos callaren, las piedras clamarán.",1),
-  op("¿Por qué permitió Jesús esta demostración?","Para atraer la atención a su sacrificio",["Para ser coronado", "Para enfrentar a Roma", "Para impresionar al Sanedrín según los escribas"],"El Deseado de todas las gentes, cap. 63","Previó claramente que le llevaría a la cruz.","Paráfrasis del capítulo 63: Él, el verdadero Cordero de Dios, se puso aparte como una oblación mientras el pueblo estaba reunido para la Pascua. Quería que los ojos de todos siguieran su avance hacia la escena final.",0),
+  ou("Une cada detalle de la entrada triunfal con su dato:",[["La profecía", "La predijo Zacarías"], ["El animal", "Un pollino nunca montado"], ["La multitud", "Extendía mantos, ramas y palmas"], ["Las lágrimas de Jesús", "Lloró por Jerusalén y su ruina"]],"El Deseado de todas las gentes, cap. 63","Jesús aceptó la demostración para atraer la atención a su sacrificio.","Paráfrasis del capítulo 63: El Rey entró humilde y aclamado, pero lloró por una ciudad que vería cerco, hambre y ruina total.",0),
   op("Según Lucas 19:39, ¿qué pidieron algunos fariseos a Jesús?","Que reprendiera a sus discípulos",["Que se marchara", "Que se coronara rey", "Que sanara a un ciego según los escribas"],"Lucas 19:39","Pero él respondió que las piedras clamarían.","Entonces algunos de los Fariseos de la compañía, le dijeron: Maestro, reprende á tus discípulos.",1),
   od("Ordena el choque:",["Los fariseos exigen silencio", "Jesús dice que las piedras clamarían", "Los fariseos se apartan callados", "La multitud repite la profecía de Zacarías"],"El Deseado de todas las gentes, cap. 63","El triunfo estaba determinado por Dios mismo.","Paráfrasis del capítulo 63: Había sido predicho por el profeta y el hombre era incapaz de desviar el propósito divino. Si los hombres callaban, Dios habría dado voz a las piedras inanimadas para saludar a su Hijo.",0)]},
  {n:"NIVEL 4 · MAESTRO",

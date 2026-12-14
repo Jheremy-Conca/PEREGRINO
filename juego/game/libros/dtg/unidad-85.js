@@ -1,6 +1,6 @@
 // dtg · unidad 85: De nuevo a orillas del mar
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:85,n:"A ORILLAS DEL MAR",ally:"",piece:"Brasas de la Ribera",pi:"mesa",pt:"Díceles Jesús: Venid, comed.",pr:"Juan 21:12",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Una noche sin pesca",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:85,n:"A ORILLAS DEL MAR",ally:"",piece:"Brasas de la 
   items:[
   op("¿Qué le preguntó Jesús a Pedro junto al fuego?","Si le amaba",["Si volvería a negarle", "Si conocía el camino", "Si tenía miedo"],"El Deseado de todas las gentes, cap. 85","El amor es la condición para servir.","Paráfrasis del capítulo 85: Pedro lo había negado tres veces, y tres veces se le dio la oportunidad de confesar su amor. El Salvador señaló una sola condición esencial para ser discípulo y pastor.",0),
   oc("Completa el versículo (Juan 21:15):\n«Dícele: Sí, Señor: tú sabes que te ____. Dícele: Apacienta mis corderos.»","amo",["sigo", "temo", "admiro"],"Juan 21:15","Una confesión humilde, sin comparaciones.","Y cuando hubieron comido, Jesús dijo á Simón Pedro: Simón, hijo de Jonás, ¿me amas más que éstos? Dícele: Sí, Señor: tú sabes que te amo. Dícele: Apacienta mis corderos.",1),
-  op("¿Qué tarea le encargó Jesús a Pedro tras restaurarlo?","Apacentar corderos y ovejas",["Dirigir la reunión en Jerusalén", "Dejar la pesca y callar", "Cobrar los diezmos"],"El Deseado de todas las gentes, cap. 85","Fue restaurado y comisionado a la vez.","Paráfrasis del capítulo 85: El Pedro convertido seguía siendo fervoroso, pero la gracia regía su celo. Ya no era impetuoso ni vanidoso, sino sereno y dócil, capaz de alimentar al rebaño.",0),
+  ou("Une cada escena del capítulo 85 con su detalle:",[["La pesca nocturna", "Siete discípulos salieron a pescar"], ["La red a la derecha", "La orden del extraño"], ["«El Señor es»", "Lo dijo Juan al reconocerlo"], ["Apacentar", "Tarea que Pedro recibió al ser restaurado"]],"El Deseado de todas las gentes, cap. 85","Jesús restauró a Pedro junto al fuego.","Paráfrasis del capítulo 85: En la orilla de Galilea, Jesús mostró su poder en la pesca y restauró a Pedro con la tarea de apacentar sus ovejas.",0),
   op("Según Juan 21:17, ¿cómo se sintió Pedro ante la tercera pregunta?","Se entristeció",["Se enojó según los escribas", "Se rió", "Se fue"],"Juan 21:17","Entonces apeló al conocimiento de Cristo.","Dícele la tercera vez: Simón, hijo de Jonás, ¿me amas? Entristecióse Pedro de que le dijese la tercera vez: ¿Me amas? y dícele: Señor, tú sabes todas las cosas; tú sabes que te amo. Dícele Jesús: Apacienta mis ovejas.",1),
   od("Ordena la restauración:",["Jesús pregunta: ¿me amas?", "Pedro confiesa su amor", "Jesús dice: apacienta mis corderos", "Pedro se entristece a la tercera vez"],"El Deseado de todas las gentes, cap. 85","Tres negaciones, tres oportunidades.","Paráfrasis del capítulo 85: El Señor enseñó a sus discípulos a tratar al transgresor con paciencia y amor perdonador. Su amor hacia Pedro nunca vaciló, y así debe ser el del subpastor.",0)]},
  {n:"NIVEL 4 · MAESTRO",

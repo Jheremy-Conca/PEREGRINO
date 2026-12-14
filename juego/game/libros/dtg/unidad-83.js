@@ -1,6 +1,6 @@
 // dtg · unidad 83: El viaje a Emaús
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:83,n:"EL VIAJE A EMAÚS",ally:"",piece:"Corazón Ardiente",pi:"antorcha",pt:"¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino?",pr:"Lucas 24:32",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"En el camino",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:83,n:"EL VIAJE A EMAÚS",ally:"",piece:"Corazón Ardi
   items:[
   op("¿Qué le pidieron al llegar a Emaús?","Que se quedara con ellos",["Que siguiera su camino ya", "Que predicara", "Que cenara solo"],"El Deseado de todas las gentes, cap. 83","Cristo aparentó seguir adelante.","Paráfrasis del capítulo 83: Su corazón ardía mientras les hablaba. Cuando él hizo ademán de continuar, ellos lo instaron: Quédate con nosotros, porque se hace tarde. Aceptó la invitación y entró a la casa.",0),
   oc("Completa el versículo (Lucas 24:29):\n«Quédate con nosotros, porque se hace tarde, y el día ya ha ____.»","declinado",["terminado", "caído", "pasado"],"Lucas 24:29","Una invitación sincera.","Mas ellos le detuvieron por fuerza, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró pues á estarse con ellos.",1),
-  op("¿Cómo lo reconocieron?","Por sus manos al bendecir el pan",["Por su voz en el camino según los escribas", "Por su túnica", "Por su nombre"],"El Deseado de todas las gentes, cap. 83","Vieron las marcas de los clavos.","Paráfrasis del capítulo 83: Al alzar las manos para bendecir el alimento, extendiéndolas como solía hacerlo su Maestro, vieron en ellas las marcas de los clavos y exclamaron: ¡Es el Señor!",0),
+  ou("Une cada elemento del viaje a Emaús con su detalle:",[["El destino", "Hacia Emaús"], ["Por qué no lo reconocían", "Estaban absortos en su desaliento"], ["La explicación", "Desde Moisés y todos los profetas"], ["El reconocimiento", "Por sus manos al bendecir el pan"]],"El Deseado de todas las gentes, cap. 83","Las Escrituras ardían en sus corazones.","Paráfrasis del capítulo 83: Jesús caminó con los dos, les explicó el plan desde Moisés y se dio a conocer al partir el pan.",0),
   op("Según Lucas 24:31, ¿qué se les abrió?","Los ojos",["Las puertas", "Los libros", "Los cielos"],"Lucas 24:31","Y desapareció de su vista.","Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.",1),
   od("Ordena la cena:",["Llegan a Emaús", "Lo invitan a quedarse", "Parte el pan", "Lo reconocen y desaparece"],"El Deseado de todas las gentes, cap. 83","Su corazón ardía.","Paráfrasis del capítulo 83: Reconocer al Maestro en la mesa los llenó de alegría. Desapareció su cansancio y su hambre, y dejaron sin probar la cena para correr a contar la noticia.",0)]},
  {n:"NIVEL 4 · MAESTRO",

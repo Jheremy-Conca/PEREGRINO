@@ -1,6 +1,6 @@
 // dtg · unidad 79: «Consumado es»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:79,n:"CONSUMADO ES",ally:"",piece:"Estandarte de la Victoria",pi:"muralla",pt:"Consumado es.",pr:"Juan 19:30",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"La batalla ganada",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:79,n:"CONSUMADO ES",ally:"",piece:"Estandarte de la V
   items:[
   op("¿Qué pasó con el velo del templo al morir Jesús?","Se rasgó de arriba abajo",["Se quemó", "Fue retirado", "Quedó intacto según los escribas"],"El Deseado de todas las gentes, cap. 79","Una mano invisible lo desgarró.","Paráfrasis del capítulo 79: El velo que separaba el Lugar Santísimo se rompió en dos. Era la señal de que el sistema de sacrificios había llegado a su fin: el camino a Dios quedaba abierto para todos.",0),
   oc("Completa el versículo (Mateo 27:51):\n«Y he aquí el velo del templo se rompió en dos, de alto a ____.»","bajo",["lado", "fondo", "centro"],"Mateo 27:51","Y la tierra tembló.","Y he aquí, el velo del templo se rompió en dos, de alto á bajo: y la tierra tembló, y las piedras se hendieron;",1),
-  op("¿Qué significaba el velo roto?","Que el sistema de sacrificios terminaba",["Que Dios dejaba el mundo", "Que el templo se ampliaría", "Que el sacerdocio se renovaría según los escribas"],"El Deseado de todas las gentes, cap. 79","La figura había encontrado su realidad.","Paráfrasis del capítulo 79: Los ritos que durante siglos habían señalado a Cristo quedaban cumplidos. El Cordero verdadero había sido ofrecido, y los sacrificios del templo ya no tenían valor.",0),
+  ou("Une cada elemento del capítulo 79 con su sentido:",[["«Consumado es»", "Exclamación antes de morir"], ["La ley de Dios", "Satanás decía que no podía obedecerse"], ["El velo del templo", "Se rasgó: terminaba el sistema de sacrificios"], ["La redención", "También para los mundos no caídos"]],"El Deseado de todas las gentes, cap. 79","La cruz reveló el verdadero carácter de Satanás.","Paráfrasis del capítulo 79: La muerte de Cristo satisfizo la ley, rasgó el velo y aseguró la destrucción del pecado y de Satanás.",0),
   op("Según Mateo 27:54, ¿qué dijo el centurión?","Verdaderamente éste era Hijo de Dios",["Era solamente un profeta según los escribas", "Era un simple rebelde", "Era un mago engañoso"],"Mateo 27:54","Al ver el terremoto y lo que pasaba.","Y el centurión, y los que estaban con él guardando á Jesús, visto el terremoto, y las cosas que habían sido hechas, temieron en gran manera, diciendo: Verdaderamente Hijo de Dios era éste.",1),
   od("Ordena las señales:",["Jesús clama y expira", "El velo se rasga", "Tiembla la tierra", "El centurión reconoce al Hijo de Dios"],"El Deseado de todas las gentes, cap. 79","Aun la naturaleza dio testimonio.","Paráfrasis del capítulo 79: Las rocas se partieron y las tumbas se abrieron. Los que habían visto sufrir a Cristo quedaron convencidos de su divinidad.",0)]},
  {n:"NIVEL 4 · MAESTRO",

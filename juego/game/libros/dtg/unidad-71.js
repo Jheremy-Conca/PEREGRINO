@@ -1,6 +1,6 @@
 // dtg · unidad 71: Un siervo de siervos
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:71,n:"UN SIERVO DE SIERVOS",ally:"",piece:"Toalla del Siervo",pi:"fuente",pt:"Si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavaros los pies los unos a los otros.",pr:"Juan 13:14",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El aposento alto",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:71,n:"UN SIERVO DE SIERVOS",ally:"",piece:"Toalla del
   items:[
   op("¿Qué exclamó Pedro cuando Jesús llegó a él?","No me lavarás los pies jamás",["Lávame todo el cuerpo según los escribas", "Lávame al final", "Lava primero a Judas"],"El Deseado de todas las gentes, cap. 71","No comprendía que para eso había venido Cristo.","Paráfrasis del capítulo 71: Pedro no soportaba ver a su Señor desempeñar un papel de siervo. Toda su alma se rebelaba contra aquella humillación, aunque no entendía todavía lo que Jesús hacía.",0),
   oc("Completa el versículo (Juan 13:8):\n«Si no te lavare, no tendrás parte ____.»","conmigo",["contigo", "aquí", "en el reino"],"Juan 13:8","Pedro cedió de inmediato.","Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.",1),
-  op("¿Qué representaba el lavamiento de los pies?","Una purificación superior",["Un rito de higiene", "Una costumbre griega allí", "El pago de una deuda"],"El Deseado de todas las gentes, cap. 71","Cristo vino a lavar el corazón del pecado.","Paráfrasis del capítulo 71: Rechazar el servicio era rechazar la purificación del alma. La verdadera humildad consiste en recibir con agradecimiento lo que Dios provee a nuestro favor y servir con fervor.",0),
+  ou("Une cada elemento del lavamiento de pies con su sentido:",[["La disputa en el aposento", "Quién era el mayor"], ["El siervo ausente", "Nadie lavaba los pies"], ["Pedro", "«No me lavarás los pies jamás»"], ["Judas", "Sintió impulso de confesar su pecado"]],"El Deseado de todas las gentes, cap. 71","Jesús sirvió incluso a Judas.","Paráfrasis del capítulo 71: Ante la disputa por el primer lugar, Jesús lavó los pies a todos y enseñó que el amor sirve, sin apartarse de quien yerra.",0),
   op("Según Juan 13:10, ¿qué necesita el que está lavado?","Lavarse los pies",["Nada más", "Otro baño", "Una ofrenda allí"],"Juan 13:10","Y está todo limpio.","Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.",1),
   od("Ordena el diálogo con Pedro:",["Pedro se asombra", "Rechaza que le laven los pies", "Jesús: no tendrás parte conmigo", "Pedro pide manos y cabeza"],"El Deseado de todas las gentes, cap. 71","El corazón debía ser limpiado antes de la cena.","Paráfrasis del capítulo 71: Los discípulos habían sido lavados en la gran fuente abierta para el pecado, pero la tentación los había ensuciado otra vez. Antes de participar del rito que Jesús iba a instituir, necesitaban humildad y amor.",0)]},
  {n:"NIVEL 4 · MAESTRO",

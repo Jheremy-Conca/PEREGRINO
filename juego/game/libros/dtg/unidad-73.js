@@ -1,6 +1,6 @@
 // dtg · unidad 73: «No se turbe vuestro corazón»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:73,n:"NO SE TURBE VUESTRO CORAZÓN",ally:"",piece:"Casa de Muchas Moradas",pi:"templo",pt:"En la casa de mi Padre muchas moradas hay; voy, pues, a preparar lugar para vosotros.",pr:"Juan 14:2",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Muchas moradas",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:73,n:"NO SE TURBE VUESTRO CORAZÓN",ally:"",piece:"Ca
   items:[
   op("¿A quién prometió enviar?","Al Espíritu de verdad",["A un ejército de ángeles", "A un nuevo profeta", "A un sumo sacerdote"],"El Deseado de todas las gentes, cap. 73","Estaría con ellos para siempre.","Paráfrasis del capítulo 73: El Espíritu Santo es el representante de Cristo, libre de la limitación de la personalidad humana. Por él, el Salvador sería accesible a todos, aun más cerca que si no hubiese ascendido.",0),
   oc("Completa el versículo (Juan 14:18):\n«No os dejaré ____; vendré a vosotros.»","huérfanos",["solos", "tristes ya", "presos"],"Juan 14:18","Una promesa para toda circunstancia.","No os dejaré huérfanos: vendré á vosotros.",1),
-  op("¿Por qué convenía que Cristo se fuera?","El Espíritu lo haría accesible a todos",["Para evitar la cruz", "Para descansar", "Para hallar otra nación según los escribas"],"El Deseado de todas las gentes, cap. 73","Nadie tendría ventaja por contacto personal con él.","Paráfrasis del capítulo 73: Estorbado por la humanidad, Cristo no podía estar en todo lugar. El Espíritu como su sucesor haría que nadie tuviera ventaja por su situación geográfica o su cercanía física con él.",0),
+  ou("Une cada declaración del capítulo 73 con su sentido:",[["Preparar lugar", "Jesús lo haría al partir"], ["Camino, verdad y vida", "Lo que dijo ser Jesús"], ["El Espíritu de verdad", "Lo haría accesible a todos"], ["La vid verdadera", "Imagen que usó para sí mismo"]],"El Deseado de todas las gentes, cap. 73","Convenía que Cristo se fuera para enviar al Espíritu.","Paráfrasis del capítulo 73: Jesús consoló a los discípulos: se iba a preparar lugar, enviaría al Espíritu y los advirtió de la negación de Pedro.",0),
   op("Según Juan 16:13, ¿a dónde guiaría el Espíritu de verdad?","A toda la verdad",["A los reinos terrenales", "A las riquezas", "Al templo"],"Juan 16:13","No hablaría de sí mismo.","Pero cuando viniere aquel Espíritu de verdad, él os guiará á toda verdad; porque no hablará de sí mismo, sino que hablará todo lo que oyere, y os hará saber las cosas que han de venir.",1),
   od("Ordena la obra del Consolador:",["Cristo ruega al Padre", "El Padre envía al Consolador", "El Espíritu recuerda lo enseñado", "Los discípulos testifican a los pueblos"],"El Deseado de todas las gentes, cap. 73","Ninguna distancia nos separa del Consolador.","Paráfrasis del capítulo 73: En toda tristeza y aflicción, cuando el futuro parece sombrío, el Consolador se envía en respuesta a la oración de fe. Está siempre a nuestra diestra para apoyarnos y animarnos.",0)]},
  {n:"NIVEL 4 · MAESTRO",

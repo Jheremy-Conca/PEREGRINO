@@ -1,6 +1,6 @@
 // dtg · unidad 68: En el atrio exterior
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:68,n:"EN EL ATRIO EXTERIOR",ally:"",piece:"Grano de Trigo",pi:"manantial",pt:"Si el grano de trigo no cae en la tierra y muere, él solo queda; mas si muriere, mucho fruto lleva.",pr:"Juan 12:24",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Querríamos ver a Jesús",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:68,n:"EN EL ATRIO EXTERIOR",ally:"",piece:"Grano de T
   items:[
   op("¿Qué sintió Jesús al contemplar su hora?","Su alma se turbó",["Gozo sin sombra ya", "Indiferencia", "Ira contra Roma"],"El Deseado de todas las gentes, cap. 68","Rehuía el desamparo y la muerte ignominiosa.","Paráfrasis del capítulo 68: Una nube misteriosa lo rodeó. Su humanidad rehuía la hora del desamparo, el ser tratado como el peor de los criminales; un presentimiento de la carga del pecado hizo que la palidez de la muerte cubriera su rostro.",0),
   oc("Completa el versículo (Juan 12:27):\n«Ahora está turbada mi alma; ¿y qué diré? Padre, sálvame de esta ____.»","hora",["copa", "cruz", "noche"],"Juan 12:27","Pero para esto había venido.","Ahora está turbada mi alma; ¿y qué diré? Padre, sálvame de esta hora. Mas por esto he venido en esta hora.",1),
-  op("¿Cómo terminó su oración?","Se sometió: Padre, glorifica tu nombre",["Pidió legiones de ángeles según los escribas", "Calló y se retiró", "Maldijo aquella hora"],"El Deseado de todas las gentes, cap. 68","Aceptó el sacrificio.","Paráfrasis del capítulo 68: Solo por la muerte de Cristo podía ser derribado el reino de Satanás, redimido el hombre y glorificado Dios. Jesús consintió en la agonía y en sufrir como portador del pecado.",0),
+  ou("Une cada elemento del capítulo 68 con su significado:",[["Los griegos", "Pidieron ver a Jesús"], ["El grano de trigo", "Su muerte daría fruto"], ["Su alma turbada", "Contemplaba su hora y se sometió al Padre"], ["Los gobernantes", "Amaban la gloria de los hombres"]],"El Deseado de todas las gentes, cap. 68","Levantado de la tierra, atraerá a todos a sí.","Paráfrasis del capítulo 68: Cuando griegos buscaron a Jesús, él habló de su muerte con la imagen del grano de trigo y se sometió a la voluntad del Padre.",0),
   op("Según Juan 12:29, ¿qué decía la gente que había sido la voz?","Que había sido un trueno",["Que era un eco", "Que era un cántico", "Que era un terremoto así"],"Juan 12:29","Otros decían que un ángel le había hablado.","Y la gente que estaba presente, y había oído, decía que había sido trueno. Otros decían: Angel le ha hablado.",1),
   od("Ordena la hora de Jesús:",["Siente el peso de la cruz", "Pide ser librado de la hora", "Se somete a la voluntad del Padre", "El Padre responde desde la nube"],"El Deseado de todas las gentes, cap. 68","Una luz lo rodeó como una muralla de fuego.","Paráfrasis del capítulo 68: Al oírse la voz, una luz brotó de la nube y rodeó a Cristo. La gente miró con terror y asombro; los griegos, en cambio, vieron la nube, oyeron la voz y discernieron al Enviado de Dios.",0)]},
  {n:"NIVEL 4 · MAESTRO",

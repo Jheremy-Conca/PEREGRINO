@@ -1,6 +1,6 @@
 // dtg · unidad 82: «¿Por qué lloras?»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:82,n:"POR QUÉ LLORAS",ally:"",piece:"Voz de María",pi:"manantial",pt:"Jesús le dice: María. Volviéndose ella, le dice: ¡Raboni!",pr:"Juan 20:16",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Al amanecer",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:82,n:"POR QUÉ LLORAS",ally:"",piece:"Voz de María",
   items:[
   op("¿Qué creyó María al ver a Jesús?","Que era el hortelano",["Que era un ángel", "Que era un soldado ya", "Que era Pedro"],"El Deseado de todas las gentes, cap. 82","Sus ojos estaban cegados por las lágrimas.","Paráfrasis del capítulo 82: María había estado llorando cuando Jesús estaba cerca. Sus ojos estaban tan cegados por las lágrimas que no le reconoció, y le preguntó dónde se habían llevado el cuerpo.",0),
   oc("Completa el versículo (Juan 20:15):\n«Mujer, ¿por qué lloras? ¿A quién ____?»","buscas",["esperas", "llamas", "sigues"],"Juan 20:15","Jesús le habló sin revelarse.","Dícele Jesús: Mujer, ¿por qué lloras? ¿á quién buscas? Ella, pensando que era el hortelano, dícele: Señor, si tú lo has llevado, dime dónde lo has puesto, y yo lo llevaré.",1),
-  op("¿Cómo la reconoció?","Por su nombre dicho con ternura",["Por su túnica según los escribas", "Por sus manos", "Por su sombra"],"El Deseado de todas las gentes, cap. 82","Fue una sola palabra.","Paráfrasis del capítulo 82: Cuando él pronunció su nombre, María reconoció la voz de su Maestro. Se volvió, y la tristeza se convirtió en un gozo que ya no podía contener.",0),
+  ou("Une cada hecho del capítulo 82 con su sentido:",[["Las mujeres", "Iban a ungir el cuerpo con especias"], ["Los lienzos", "Doblados cuidadosamente"], ["María Magdalena", "Creyó que era el hortelano"], ["Su nombre", "Con ternura la reconoció"]],"El Deseado de todas las gentes, cap. 82","Jesús se revela al corazón que lo busca.","Paráfrasis del capítulo 82: Las mujeres encontraron la tumba vacía y María reconoció a Jesús cuando la llamó por su nombre.",0),
   op("Según Juan 20:17, ¿qué le dijo Jesús que no hiciera?","No me toques",["No temas", "No hables ya", "No huyas"],"Juan 20:17","Porque aún no había subido a su Padre.","Dícele Jesús: No me toques: porque aun no he subido á mi Padre: mas ve á mis hermanos, y diles: Subo á mi Padre y á vuestro Padre, á mi Dios y á vuestro Dios.",1),
   od("Ordena el encuentro:",["María llora junto a la tumba", "Cree que es el hortelano", "Jesús dice su nombre", "Ella lo reconoce: ¡Raboni!"],"El Deseado de todas las gentes, cap. 82","Cristo nos conoce por nombre.","Paráfrasis del capítulo 82: Cuántos repiten el clamor de María: se han llevado al Señor y no sabemos dónde. Pero Cristo está cerca, aun cuando nuestras lágrimas nos impiden reconocerlo.",0)]},
  {n:"NIVEL 4 · MAESTRO",

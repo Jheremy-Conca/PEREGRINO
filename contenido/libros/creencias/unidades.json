@@ -226,16 +226,28 @@
        "explicacion": "Vale la enseñanza que viene de los apóstoles, la misma que hoy se lee en sus cartas; no cualquier costumbre humana."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 1:8-9).\nAun si un ángel del cielo lo anunciara, ¿según qué regla juzga Pablo «otro evangelio»?",
-       "respuestaCorrecta": "El evangelio que ya habían recibido",
-       "distractores": [
-        "La opinión de la mayoría de los creyentes",
-        "El prestigio de quien lo anuncia",
-        "Lo que cada uno sienta como verdadero"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de Gálatas 1:8-9 con su sentido:",
+       "pares": [
+        [
+         "¿Quiénes podrían desviarse?",
+         "Aun Pablo o un ángel del cielo"
+        ],
+        [
+         "La regla de juicio",
+         "El evangelio que ya habíais recibido"
+        ],
+        [
+         "«Como antes hemos dicho»",
+         "Pablo lo repite: «también ahora lo repito»"
+        ],
+        [
+         "El que anuncia otro evangelio",
+         "Sea anatema"
+        ]
        ],
        "referencia": "Gálatas 1:8-9",
-       "explicacion": "Ni un ángel está por encima de lo ya revelado: el mensaje se mide con la Palabra, no la Palabra con el mensajero."
+       "explicacion": "La Escritura es la regla para juzgar todo mensaje."
       },
       {
        "tipo": "opcion",
@@ -599,16 +611,28 @@
        "explicacion": "Jesús habla del Padre, de sí mismo y del Espíritu a la vez. No habla de una persona con tres caras."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Corintios 13:14).\n¿Qué atribuye Pablo a cada Persona en su bendición?",
-       "respuestaCorrecta": "Gracia al Señor Jesucristo, amor a Dios y comunión al Espíritu",
-       "distractores": [
-        "Gracia, amor y comunión, todo de la misma Persona sin distinción",
-        "Amor al Señor Jesucristo y gracia a Dios por medio del Espíritu",
-        "Paz a Dios, misericordia al Hijo y comunión de los ángeles"
+       "tipo": "unir",
+       "enunciado": "Une cada Persona de 2 Corintios 13:14 con lo que se le atribuye:",
+       "pares": [
+        [
+         "El Señor Jesucristo",
+         "La gracia"
+        ],
+        [
+         "Dios (el Padre)",
+         "El amor"
+        ],
+        [
+         "El Espíritu Santo",
+         "La comunión"
+        ],
+        [
+         "La bendición",
+         "Menciona a las tres Personas"
+        ]
        ],
        "referencia": "2 Corintios 13:14",
-       "explicacion": "Tres Personas, una sola bendición. Pablo no las confunde: a cada una le asigna su dádiva."
+       "explicacion": "Pablo nombra a las tres Personas en una sola bendición."
       },
       {
        "tipo": "ordenar",
@@ -972,16 +996,28 @@
        "explicacion": "No hay un Padre duro detrás de un Hijo amable: es uno solo el rostro de Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Lucas 15:20-24).\nCuando el hijo aún estaba lejos, ¿qué hizo el padre?",
-       "respuestaCorrecta": "Corrió, se echó sobre su cuello y lo besó",
-       "distractores": [
-        "Esperó sentado en la casa hasta que pidiera perdón",
-        "Mandó a sus siervos a su encuentro con un vestido",
-        "Lo recibió y le puso una condición para volver"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de Lucas 15:20-24 con lo que hizo el padre:",
+       "pares": [
+        [
+         "Lo vio de lejos",
+         "Fue movido a misericordia"
+        ],
+        [
+         "Corrió",
+         "Se echó sobre su cuello y lo besó"
+        ],
+        [
+         "El hijo confiesa",
+         "«Ya no soy digno de ser llamado tu hijo»"
+        ],
+        [
+         "El padre ordena",
+         "La mejor ropa, anillo, calzado y fiesta"
+        ]
        ],
        "referencia": "Lucas 15:20-24",
-       "explicacion": "El Padre no espera con los brazos cruzados: corre. Y antes de oír la confesión, ya lo abraza."
+       "explicacion": "El Padre recibe con gozo al que vuelve."
       },
       {
        "tipo": "ordenar",
@@ -1345,16 +1381,28 @@
        "explicacion": "Un niño que crece en edad y sabiduría no es un fantasma: Jesús vivió la infancia humana."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Hebreos 4:15).\n¿Cómo fue tentado Jesús y con qué resultado?",
-       "respuestaCorrecta": "En todo como nosotros, sin pecado",
-       "distractores": [
-        "Solo en lo espiritual, y venció con ayuda de ángeles",
-        "En todo como nosotros, y venció usando su poder divino",
-        "Como nosotros, pero cayó una vez y se arrepintió"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Hebreos 4:15 con su explicación:",
+       "pares": [
+        [
+         "Nuestro pontífice",
+         "Sumo sacerdote que se compadece de nosotros"
+        ],
+        [
+         "Nuestras flaquezas",
+         "Cristo puede compadecerse de ellas"
+        ],
+        [
+         "Su tentación",
+         "En todo, a nuestra semejanza"
+        ],
+        [
+         "Su resultado",
+         "Sin pecado"
+        ]
        ],
        "referencia": "Hebreos 4:15",
-       "explicacion": "Él conoce cada debilidad humana desde dentro, y por eso puede compadecerse de ti."
+       "explicacion": "Cristo fue tentado en todo, pero venció."
       },
       {
        "tipo": "ordenar",
@@ -1718,16 +1766,28 @@
        "explicacion": "El Espíritu estuvo en la creación desde el principio, no llegó después."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Romanos 8:11).\n¿Qué hará el Espíritu que levantó a Jesús?",
-       "respuestaCorrecta": "Vivificará nuestros cuerpos mortales",
-       "distractores": [
-        "Nos dará un cuerpo nuevo sin pasar por la muerte",
-        "Quitará de inmediato todo pecado de nuestros cuerpos",
-        "Resucitará solo a quienes no hayan muerto en pecado"
+       "tipo": "unir",
+       "enunciado": "Une cada sujeto de Romanos 8:11 con su acción:",
+       "pares": [
+        [
+         "El Espíritu del Padre",
+         "Mora en nosotros"
+        ],
+        [
+         "El Padre",
+         "Levantó de los muertos a Jesús"
+        ],
+        [
+         "Nuestros cuerpos mortales",
+         "Serán vivificados"
+        ],
+        [
+         "El medio",
+         "Su Espíritu que mora en vosotros"
+        ]
        ],
        "referencia": "Romanos 8:11",
-       "explicacion": "El Espíritu es la garantía de nuestra resurrección: el mismo poder que levantó a Cristo."
+       "explicacion": "El Espíritu que resucitó a Cristo vivificará a los suyos."
       },
       {
        "tipo": "ordenar",
@@ -2091,16 +2151,28 @@
        "explicacion": "La adoración nace del reconocimiento: el Creador merece ser adorado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Isaías 45:18).\n¿Para qué creó Dios la tierra, según este versículo?",
-       "respuestaCorrecta": "No la creó en vano; la creó para ser habitada",
-       "distractores": [
-        "La creó en vano, para que él mismo la gobernara",
-        "No la creó en vano; la creó para ser un desierto",
-        "La creó para ser su estrado, sin habitantes"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Isaías 45:18 con lo que enseña:",
+       "pares": [
+        [
+         "Quien habla",
+         "Jehová, que creó los cielos"
+        ],
+        [
+         "La tierra",
+         "Formada y compuesta por Dios"
+        ],
+        [
+         "Su propósito",
+         "Ser habitada, no creada en vano"
+        ],
+        [
+         "Su declaración",
+         "«Yo soy Jehová, y no hay otro»"
+        ]
        ],
        "referencia": "Isaías 45:18",
-       "explicacion": "La vida tiene propósito: la tierra fue hecha para ser habitada, no por casualidad."
+       "explicacion": "Dios creó la tierra con un propósito."
       },
       {
        "tipo": "ordenar",
@@ -2476,16 +2548,28 @@
        "explicacion": "Lo primero que trajo el pecado fue vergüenza y deseo de esconderse de Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Génesis 3:9-13).\nCuando Dios le preguntó, ¿qué hizo Adán?",
-       "respuestaCorrecta": "Culpó a la mujer que Dios le dio",
-       "distractores": [
-        "Confesó su pecado y pidió perdón",
-        "Culpó a la serpiente que lo engañó",
-        "Negó haber comido del árbol prohibido"
+       "tipo": "unir",
+       "enunciado": "Une cada personaje de Génesis 3:9-13 con su reacción:",
+       "pares": [
+        [
+         "Dios",
+         "Llama: «¿Dónde estás tú?»"
+        ],
+        [
+         "Adán",
+         "Se escondió, con miedo"
+        ],
+        [
+         "La excusa de Adán",
+         "Culpó a la mujer que Dios le dio"
+        ],
+        [
+         "La excusa de Eva",
+         "Culpó a la serpiente que la engañó"
+        ]
        ],
        "referencia": "Génesis 3:9-13",
-       "explicacion": "El primer reflejo humano ante el pecado es excusarse y culpar a otro, incluso a Dios."
+       "explicacion": "Tras la caída, nadie asumió su culpa."
       },
       {
        "tipo": "opcion",
@@ -2837,16 +2921,28 @@
        "explicacion": "El pecado no es un error técnico: es obra del diablo, y Cristo vino a deshacerla."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Reyes 18:21).\n¿Qué le reprochó Elías al pueblo?",
-       "respuestaCorrecta": "Claudicar entre dos pensamientos",
-       "distractores": [
-        "Haber abandonado el templo de Jerusalén",
-        "Haber seguido a un solo rey que servía a Baal",
-        "Haber dejado de ofrecer el sacrificio de la tarde"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de 1 Reyes 18:21 con su sentido:",
+       "pares": [
+        [
+         "Elías",
+         "Pregunta: «¿hasta cuándo claudicaréis?»"
+        ],
+        [
+         "Si Jehová es Dios",
+         "Seguidle"
+        ],
+        [
+         "Si Baal",
+         "Id en pos de él"
+        ],
+        [
+         "El pueblo",
+         "No respondió palabra"
+        ]
        ],
        "referencia": "1 Reyes 18:21",
-       "explicacion": "No hay término medio con Dios: servir a Dios y a Baal a la vez es no servir a ninguno."
+       "explicacion": "Elías exige una decisión entre dos pensamientos."
       },
       {
        "tipo": "ordenar",
@@ -3210,16 +3306,28 @@
        "explicacion": "El Rey vino como siervo, y su vida fue el precio del rescate."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Pedro 1:18-19).\n¿Con qué no fuimos rescatados y con qué sí?",
-       "respuestaCorrecta": "No con oro ni plata, sino con la sangre preciosa de Cristo",
-       "distractores": [
-        "No con la ley ni los ritos, sino con las obras de Cristo",
-        "No con oro ni plata, sino con la sabiduría del evangelio",
-        "No con sangre de animales, sino con el sacrificio de los santos"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento de 1 Pedro 1:18-19 con su sentido:",
+       "pares": [
+        [
+         "Lo que nos rescató",
+         "La preciosa sangre de Cristo"
+        ],
+        [
+         "Oro y plata",
+         "Cosas corruptibles que no rescatan"
+        ],
+        [
+         "Cristo",
+         "Cordero sin mancha y sin contaminación"
+        ],
+        [
+         "De qué fuimos rescatados",
+         "De la vana conversación heredada"
+        ]
        ],
        "referencia": "1 Pedro 1:18-19",
-       "explicacion": "El precio fue infinitamente mayor que oro o plata: la vida del Cordero sin mancha."
+       "explicacion": "El precio de nuestro rescate fue la sangre de Cristo."
       },
       {
        "tipo": "ordenar",
@@ -3583,16 +3691,28 @@
        "explicacion": "El fruto del Espíritu no sustituye a la ley: nace de un corazón cambiado, que cumple su espíritu."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Filipenses 3:7-9).\n¿Qué hizo Pablo con sus ganancias religiosas?",
-       "respuestaCorrecta": "Las estimó pérdida para ganar a Cristo",
-       "distractores": [
-        "Las conservó, pero añadió la fe de Cristo",
-        "Las estimó útiles para ganar a Cristo y a los demás",
-        "Las abandonó para ser hallado en su propia justicia"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Filipenses 3:7-9 con su sentido:",
+       "pares": [
+        [
+         "Sus ganancias",
+         "Pablo las estimó pérdida por Cristo"
+        ],
+        [
+         "Su meta",
+         "Ganar a Cristo y ser hallado en él"
+        ],
+        [
+         "La justicia por la ley",
+         "Justicia propia, que desechó"
+        ],
+        [
+         "La justicia por la fe",
+         "La de Dios, por la fe de Cristo"
+        ]
        ],
        "referencia": "Filipenses 3:7-9",
-       "explicacion": "Pablo cambió la justicia que viene de la ley por la que viene de la fe en Cristo."
+       "explicacion": "La salvación no se gana: se recibe por la fe."
       },
       {
        "tipo": "ordenar",
@@ -3990,16 +4110,28 @@
        "explicacion": "Orar y leer no son rituales: son permanecer en la vid. Sin eso, no hay fruto."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Filipenses 1:6).\n¿Quién termina la obra que comenzó en nosotros?",
-       "respuestaCorrecta": "El que la comenzó, hasta el día de Jesucristo",
-       "distractores": [
-        "Nosotros, con su ayuda, hasta el día de Jesucristo",
-        "La iglesia, por medio de sus ministros",
-        "El Espíritu, pero solo si no se interrumpe"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Filipenses 1:6 con su sentido:",
+       "pares": [
+        [
+         "La buena obra",
+         "Dios la comenzó en nosotros"
+        ],
+        [
+         "Quien la perfecciona",
+         "El mismo que la comenzó"
+        ],
+        [
+         "Hasta cuándo",
+         "Hasta el día de Jesucristo"
+        ],
+        [
+         "Pablo",
+         "Está persuadido de esta promesa"
+        ]
        ],
        "referencia": "Filipenses 1:6",
-       "explicacion": "La obra no depende de nuestra constancia, sino de quien la empezó."
+       "explicacion": "Dios termina la obra que empezó."
       },
       {
        "tipo": "ordenar",
@@ -4363,16 +4495,28 @@
        "explicacion": "La iglesia sostiene la verdad: no la fabrica, no la monopoliza."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 28:18-20).\n¿Qué manda Jesús después de decir que tiene toda potestad?",
-       "respuestaCorrecta": "Haced discípulos y enseñad; yo estoy con vosotros",
-       "distractores": [
-        "Id, haced discípulos y esperad; yo estaré con vosotros",
-        "Quedaos en Jerusalén; yo estaré con vosotros",
-        "Id, haced discípulos y bautizad solo a los judíos"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de Mateo 28:18-20 con su sentido:",
+       "pares": [
+        [
+         "Toda potestad",
+         "Le es dada en el cielo y en la tierra"
+        ],
+        [
+         "Id",
+         "Y haced discípulos a todas las naciones"
+        ],
+        [
+         "Bautizándolos",
+         "En el nombre del Padre, del Hijo y del Espíritu"
+        ],
+        [
+         "La promesa",
+         "«Yo estoy con vosotros todos los días»"
+        ]
        ],
        "referencia": "Mateo 28:18-20",
-       "explicacion": "La misión no es opcional ni exclusiva de unos pocos: es el encargo de toda la iglesia."
+       "explicacion": "La iglesia sale a hacer discípulos con la presencia de Cristo."
       },
       {
        "tipo": "ordenar",
@@ -4736,16 +4880,28 @@
        "explicacion": "Un verdadero mensajero no recibe adoración: señala siempre a Dios y a Jesús."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 13:11-14).\n¿Cómo era la segunda bestia y con qué engañaba?",
-       "respuestaCorrecta": "Con cuernos de cordero, hablaba como dragón; con señales",
-       "distractores": [
-        "Con cuernos de dragón, hablaba como cordero; con discursos",
-        "Con cuernos de cordero, hablaba como cordero; con milagros",
-        "Con cuernos de dragón, hablaba como dragón; con la espada"
+       "tipo": "unir",
+       "enunciado": "Une cada rasgo de Apocalipsis 13:11-14 con su descripción:",
+       "pares": [
+        [
+         "La segunda bestia",
+         "Subía de la tierra"
+        ],
+        [
+         "Sus cuernos",
+         "Dos, semejantes a los de un cordero"
+        ],
+        [
+         "Su hablar",
+         "Como dragón"
+        ],
+        [
+         "Su engaño",
+         "Señales e imagen de la primera bestia"
+        ]
        ],
        "referencia": "Apocalipsis 13:11-14",
-       "explicacion": "Parece manso, pero habla como dragón, y sus señales buscan hacer adorar a la primera bestia."
+       "explicacion": "Parece cordero, pero habla como dragón."
       },
       {
        "tipo": "ordenar",
@@ -5109,16 +5265,28 @@
        "explicacion": "Seguir a un líder en lugar de a Cristo es dividir lo que Cristo une."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Samuel 15:10).\n¿Qué mandó hacer Absalón?",
-       "respuestaCorrecta": "Enviar espías: «Absalón reina en Hebrón»",
-       "distractores": [
-        "Enviar mensajeros a Hebrón a pedir paz con su padre",
-        "Enviar soldados a Jerusalén a proclamar a su hermano",
-        "Enviar espías a Hebrón a pedir ayuda a David"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de 2 Samuel 15:10 con su sentido:",
+       "pares": [
+        [
+         "Absalón",
+         "Envió espías por todas las tribus"
+        ],
+        [
+         "La señal",
+         "El sonido de la trompeta"
+        ],
+        [
+         "El mensaje",
+         "«Absalón reina en Hebrón»"
+        ],
+        [
+         "Su intención",
+         "Quitar el reino a David"
+        ]
        ],
        "referencia": "2 Samuel 15:10",
-       "explicacion": "Una conspiración que empieza con mensajeros: la unidad se destruye en secreto."
+       "explicacion": "La división nace de la rebelión y el engaño."
       },
       {
        "tipo": "ordenar",
@@ -5482,16 +5650,28 @@
        "explicacion": "El orgullo casi lo priva de la sanidad. La obediencia sencilla lo salvó."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 3:7-8).\n¿Qué exigió Juan a los fariseos que venían a su bautismo?",
-       "respuestaCorrecta": "Frutos de arrepentimiento",
-       "distractores": [
-        "Un diezmo digno de la ley",
-        "Una ofrenda digna del templo",
-        "Un ayuno digno de los profetas"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de Mateo 3:7-8 con su sentido:",
+       "pares": [
+        [
+         "Fariseos y saduceos",
+         "Venían al bautismo de Juan"
+        ],
+        [
+         "La reprensión de Juan",
+         "«Generación de víboras»"
+        ],
+        [
+         "La ira venidera",
+         "De la que advertía Juan"
+        ],
+        [
+         "Lo que exigió",
+         "Frutos dignos de arrepentimiento"
+        ]
        ],
        "referencia": "Mateo 3:7-8",
-       "explicacion": "El bautismo no es un trámite: exige un cambio visible de vida."
+       "explicacion": "El bautismo exige un cambio real de vida."
       },
       {
        "tipo": "opcion",
@@ -5872,16 +6052,28 @@
        "explicacion": "La Cena pide examen personal: no se participa a la ligera."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 10:16-17).\n¿Qué representan la copa y el pan?",
-       "respuestaCorrecta": "La comunión de su sangre y su cuerpo; somos un cuerpo",
-       "distractores": [
-        "La comunión de su sangre y de su iglesia; somos un templo",
-        "La comunión de su ley y su cuerpo; somos un pueblo",
-        "La comunión de sus apóstoles y su cuerpo; somos uno"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento de 1 Corintios 10:16-17 con su sentido:",
+       "pares": [
+        [
+         "La copa de bendición",
+         "Comunión de la sangre de Cristo"
+        ],
+        [
+         "El pan que partimos",
+         "Comunión del cuerpo del Señor"
+        ],
+        [
+         "Un solo pan",
+         "Muchos somos un solo cuerpo"
+        ],
+        [
+         "Todos participamos",
+         "De aquel mismo pan"
+        ]
        ],
        "referencia": "1 Corintios 10:16-17",
-       "explicacion": "Un solo pan, un solo cuerpo: compartir la Cena nos une."
+       "explicacion": "La Cena une a los creyentes en un solo cuerpo."
       },
       {
        "tipo": "ordenar",
@@ -6245,16 +6437,28 @@
        "explicacion": "Los dones sin amor son ruido. El amor es lo que les da sentido."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Corintios 13:4-7).\n¿Qué dice Pablo que no hace el amor?",
-       "respuestaCorrecta": "No tiene envidia, no se envanece, no busca lo suyo",
-       "distractores": [
-        "No tiene paciencia, no se alegra, no busca lo ajeno",
-        "No tiene límites, no se enfada, no busca fama",
-        "No tiene envidia, pero sí se jacta de lo suyo"
+       "tipo": "unir",
+       "enunciado": "Une cada rasgo del amor en 1 Corintios 13:4-7 con su sentido:",
+       "pares": [
+        [
+         "Lo que el amor no tiene",
+         "Envidia ni se envanece"
+        ],
+        [
+         "Lo que no busca",
+         "Lo suyo"
+        ],
+        [
+         "Lo que todo lo hace",
+         "Sufre, cree y espera"
+        ],
+        [
+         "De qué se goza",
+         "De la verdad, no de la injusticia"
+        ]
        ],
        "referencia": "1 Corintios 13:4-7",
-       "explicacion": "El amor se mide en lo que renuncia: envidia, orgullo y egoísmo."
+       "explicacion": "El amor es el mejor camino para los dones."
       },
       {
        "tipo": "ordenar",
@@ -6606,16 +6810,28 @@
        "explicacion": "Hananías prometió paz rápida. Era agradable, pero no venía de Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Deuteronomio 18:21-22).\n¿Cómo se conoce la palabra que Jehová no habló?",
-       "respuestaCorrecta": "Si lo que dice no sucede ni se cumple",
-       "distractores": [
-        "Si lo que dice el profeta resulta incómodo",
-        "Si lo que dice el profeta es dicho en voz baja",
-        "Si lo que dice el profeta es de otro pueblo"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Deuteronomio 18:21-22 con su sentido:",
+       "pares": [
+        [
+         "La pregunta del pueblo",
+         "¿Cómo conoceremos la palabra no hablada por Jehová?"
+        ],
+        [
+         "La prueba",
+         "Lo dicho no sucede ni se cumple"
+        ],
+        [
+         "La conclusión",
+         "Jehová no habló esa palabra"
+        ],
+        [
+         "El profeta falso",
+         "Habló con soberbia; no le temáis"
+        ]
        ],
        "referencia": "Deuteronomio 18:21-22",
-       "explicacion": "La prueba incluye el cumplimiento: una profecía de Dios no falla."
+       "explicacion": "La profecía verdadera se comprueba por su cumplimiento."
       },
       {
        "tipo": "ordenar",
@@ -6991,16 +7207,28 @@
        "explicacion": "La fe no cancela la ley: la pone en su lugar correcto."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 27:50-51).\n¿Qué sucedió con el velo del templo cuando murió Jesús?",
-       "respuestaCorrecta": "Se rasgó en dos, de arriba abajo",
-       "distractores": [
-        "Se rasgó en tres partes, de abajo arriba",
-        "Se quemó con fuego del cielo, de arriba abajo",
-        "Se cayó entero, sin rasgarse, al lado del altar"
+       "tipo": "unir",
+       "enunciado": "Une cada hecho de Mateo 27:50-51 con su significado:",
+       "pares": [
+        [
+         "Jesús",
+         "Clamó a gran voz y entregó el espíritu"
+        ],
+        [
+         "El velo del templo",
+         "Se rasgó en dos, de arriba abajo"
+        ],
+        [
+         "La tierra",
+         "Tembló y las rocas se partieron"
+        ],
+        [
+         "La señal del velo",
+         "El ritual de sacrificios terminaba"
+        ]
        ],
        "referencia": "Mateo 27:50-51",
-       "explicacion": "Lo que terminó fue el sistema de sacrificios del santuario, no los diez mandamientos."
+       "explicacion": "La muerte de Cristo cumplió la ley ceremonial."
       },
       {
        "tipo": "ordenar",
@@ -7364,16 +7592,28 @@
        "explicacion": "Los fariseos callaron: guardar el sábado no era dejar que alguien sufriera."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Juan 9:14-16).\n¿Por qué algunos fariseos decían que Jesús no era de Dios?",
-       "respuestaCorrecta": "Porque no guardaba el sábado, decían",
-       "distractores": [
-        "Porque hacía milagros sin pedir permiso",
-        "Porque curaba a un hombre sin ayuda de médicos",
-        "Porque no usaba el lodo según la ley"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de Juan 9:14-16 con su sentido:",
+       "pares": [
+        [
+         "El día del milagro",
+         "Era sábado"
+        ],
+        [
+         "Algunos fariseos",
+         "«No es de Dios, porque no guarda el sábado»"
+        ],
+        [
+         "Otros fariseos",
+         "¿Cómo puede un pecador hacer tales señales?"
+        ],
+        [
+         "El resultado",
+         "División entre ellos"
+        ]
        ],
        "referencia": "Juan 9:14-16",
-       "explicacion": "Jesús no violó el sábado: violó sus reglas añadidas. Otros fariseos dudaban."
+       "explicacion": "Los fariseos juzgaban el sábado con tradiciones humanas."
       },
       {
        "tipo": "ordenar",
@@ -7737,16 +7977,28 @@
        "explicacion": "Bernabé fue lo opuesto al saco roto: soltó lo que tenía y se volvió «hijo de consolación»."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Marcos 12:41-44).\n¿Por qué dijo Jesús que la viuda echó más que todos?",
-       "respuestaCorrecta": "Los otros dieron de lo que les sobra; ella, todo su sustento",
-       "distractores": [
-        "Echó más monedas de las que se veían caer en el arca",
-        "Dio con más ruido y delante de más gente que todos",
-        "Dio sin pensarlo mucho, aunque tenía bastante guardado en casa"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento de Marcos 12:41-44 con su sentido:",
+       "pares": [
+        [
+         "Los ricos",
+         "Echaban mucho"
+        ],
+        [
+         "La viuda",
+         "Echó dos blancas"
+        ],
+        [
+         "Lo que dieron los otros",
+         "De lo que les sobraba"
+        ],
+        [
+         "Lo que dio ella",
+         "Todo su sustento"
+        ]
        ],
        "referencia": "Marcos 12:41-44",
-       "explicacion": "Jesús no mide la ofrenda por el monto, sino por lo que queda después de darla."
+       "explicacion": "Dios valora la entrega, no la cantidad."
       },
       {
        "tipo": "ordenar",
@@ -8110,16 +8362,28 @@
        "explicacion": "La mente se llena de lo que mira: contra la codicia de los ojos, un pensamiento alimentado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Juan 2:15-17).\n¿Qué tres cosas hay en el mundo, según Juan?",
-       "respuestaCorrecta": "Deseo de la carne, deseo de los ojos y soberbia de la vida",
-       "distractores": [
-        "Poder del rey, oro del mercader y orgullo del sabio de la ciudad",
-        "Deseo del cuerpo, amor al dinero y miedo a la muerte",
-        "Deseo de la carne, amor del Padre y soberbia de la vida"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de 1 Juan 2:15-17 con su sentido:",
+       "pares": [
+        [
+         "Amar al mundo",
+         "Excluye el amor del Padre"
+        ],
+        [
+         "Las cosas del mundo",
+         "Carne, ojos y soberbia de la vida"
+        ],
+        [
+         "El mundo",
+         "Pasa, con su concupiscencia"
+        ],
+        [
+         "Quien hace la voluntad de Dios",
+         "Permanece para siempre"
+        ]
        ],
        "referencia": "1 Juan 2:15-17",
-       "explicacion": "El mundo pasa y su concupiscencia; el que hace la voluntad de Dios permanece."
+       "explicacion": "Lo pasajero no puede ocupar el lugar de Dios."
       },
       {
        "tipo": "ordenar",
@@ -8483,16 +8747,28 @@
        "explicacion": "Tres imágenes —buey, loco, ave— de alguien que cree elegir mientras es llevado."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 5:27-28).\n¿Cuándo comete adulterio quien mira a una mujer?",
-       "respuestaCorrecta": "Cuando la mira para codiciarla: ya adulteró en su corazón",
-       "distractores": [
-        "Cuando la mira y luego se queda a solas hablando con ella",
-        "Cuando la mira y ella consiente",
-        "Cuando la mira por segunda vez a propósito"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Mateo 5:27-28 con su sentido:",
+       "pares": [
+        [
+         "«No cometerás adulterio»",
+         "Mandamiento antiguo de la ley"
+        ],
+        [
+         "Mirar para codiciar",
+         "Ya adulteró en su corazón"
+        ],
+        [
+         "Quien lo dice",
+         "Jesús, que amplía el sentido de la ley"
+        ],
+        [
+         "Dónde empieza el pecado",
+         "En el corazón"
+        ]
        ],
        "referencia": "Mateo 5:27-28",
-       "explicacion": "Jesús lleva el séptimo mandamiento al corazón: la mirada que codicia ya es el primer paso."
+       "explicacion": "Jesús extiende la ley a los pensamientos."
       },
       {
        "tipo": "opcion",
@@ -8868,16 +9144,28 @@
        "explicacion": "La profecía termina en un santuario purificado: el día de las expiaciones del cielo."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee los pergaminos (Números 14:34 y Ezequiel 4:6).\n¿Qué principio de tiempo muestran?",
-       "respuestaCorrecta": "Un día equivale a un año",
-       "distractores": [
-        "Un día equivale a mil años",
-        "Un día equivale a un mes",
-        "Un día equivale a siete años"
+       "tipo": "unir",
+       "enunciado": "Une cada pasaje con el principio que enseña:",
+       "pares": [
+        [
+         "Números 14:34",
+         "Un día por cada año de peregrinación"
+        ],
+        [
+         "Ezequiel 4:6",
+         "Un día por cada año de iniquidad"
+        ],
+        [
+         "El principio",
+         "Un día profético equivale a un año"
+        ],
+        [
+         "Su uso en Daniel",
+         "Las 2300 tardes y mañanas son años"
+        ]
        ],
        "referencia": "Números 14:34; Ezequiel 4:6",
-       "explicacion": "Cuarenta días, cuarenta años; cuarenta días, cuarenta años de Judá: «día por año»."
+       "explicacion": "El principio día-año permite entender las profecías de tiempo."
       },
       {
        "tipo": "opcion",
@@ -9241,16 +9529,28 @@
        "explicacion": "La reunión de los escogidos viene después de las señales, no antes de ellas."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 6:12-14).\n¿Cómo se pusieron el sol y la luna al abrir el sexto sello?",
-       "respuestaCorrecta": "El sol negro como saco de cilicio; la luna como sangre",
-       "distractores": [
-        "El sol rojo como el fuego; la luna como plata derretida",
-        "El sol apagado por la noche; la luna como un carbón",
-        "El sol como oro; la luna como un velo de lino"
+       "tipo": "unir",
+       "enunciado": "Une cada señal de Apocalipsis 6:12-14 con su descripción:",
+       "pares": [
+        [
+         "El sol",
+         "Negro como saco de cilicio"
+        ],
+        [
+         "La luna",
+         "Como sangre"
+        ],
+        [
+         "Las estrellas",
+         "Cayeron sobre la tierra"
+        ],
+        [
+         "El cielo",
+         "Se apartó como un libro que se enrolla"
+        ]
        ],
        "referencia": "Apocalipsis 6:12-14",
-       "explicacion": "Estrellas cayendo, cielo que se enrolla: señales que no pasan inadvertidas."
+       "explicacion": "El sexto sello anuncia señales en el cielo."
       },
       {
        "tipo": "opcion",
@@ -9602,16 +9902,28 @@
        "explicacion": "Saúl rompió su propia ley: él mismo había expulsado a los adivinos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (1 Samuel 28:16-19).\n¿Qué dijo Samuel que pasaría «mañana» a Saúl y sus hijos?",
-       "respuestaCorrecta": "Estarían con él, y Israel sería entregado a los filisteos",
-       "distractores": [
-        "Reinarían en Israel tras vencer a los filisteos en batalla",
-        "Serían perdonados si se arrepentían de lo hecho",
-        "Serían entregados a David con el campo de Israel"
+       "tipo": "unir",
+       "enunciado": "Une cada parte de 1 Samuel 28:16-19 con su sentido:",
+       "pares": [
+        [
+         "Jehová se apartó",
+         "Saúl no obedeció contra Amalec"
+        ],
+        [
+         "El reino",
+         "Fue dado a David"
+        ],
+        [
+         "«Mañana»",
+         "Saúl y sus hijos estarían con él"
+        ],
+        [
+         "Israel",
+         "Sería entregado a los filisteos"
+        ]
        ],
        "referencia": "1 Samuel 28:16-19",
-       "explicacion": "Hasta lo que dice el espíritu confirma la sentencia; Saúl no recibe consuelo, sino su fin."
+       "explicacion": "El mensaje anunció el fin de Saúl."
       },
       {
        "tipo": "ordenar",
@@ -9975,16 +10287,28 @@
        "explicacion": "Los libros abiertos muestran la justicia de Dios: nadie es condenado sin que se vea por qué."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Apocalipsis 20:14-15).\n¿Qué es lanzado al lago de fuego, además de los no inscritos en el libro?",
-       "respuestaCorrecta": "La muerte y el infierno",
-       "distractores": [
-        "El mar y la tierra",
-        "El dragón y el hombre de pecado",
-        "El tiempo y el juicio"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento de Apocalipsis 20:14-15 con su destino:",
+       "pares": [
+        [
+         "La muerte y el infierno",
+         "Lanzados al lago de fuego"
+        ],
+        [
+         "El lago de fuego",
+         "La muerte segunda"
+        ],
+        [
+         "Los no inscritos",
+         "Lanzados también al lago de fuego"
+        ],
+        [
+         "El libro",
+         "El libro de la vida"
+        ]
        ],
        "referencia": "Apocalipsis 20:14-15",
-       "explicacion": "La muerte misma muere: «esta es la muerte segunda»."
+       "explicacion": "El mal y la muerte son destruidos definitivamente."
       },
       {
        "tipo": "opcion",
@@ -10348,16 +10672,28 @@
        "explicacion": "Hasta la naturaleza se sanará: ya no se harán mal ni dañarán."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 22:29-30).\n¿Cómo serán los resucitados, respecto al matrimonio?",
-       "respuestaCorrecta": "Ni tomarán mujeres ni maridos; serán como los ángeles",
-       "distractores": [
-        "Estarán casados otra vez con sus esposos y esposas de antes",
-        "Tendrán hijos, pero sin dolor ni muerte",
-        "Serán solteros, pero sin recuerdo de su vida pasada"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de Mateo 22:29-30 con su sentido:",
+       "pares": [
+        [
+         "Los saduceos",
+         "Negaban la resurrección"
+        ],
+        [
+         "Su error",
+         "No saber las Escrituras ni el poder de Dios"
+        ],
+        [
+         "En la resurrección",
+         "Ni se casan ni se dan en casamiento"
+        ],
+        [
+         "Los resucitados",
+         "Serán como los ángeles de Dios"
+        ]
        ],
        "referencia": "Mateo 22:29-30",
-       "explicacion": "Los saduceos imaginaban lo mismo de aquí en el cielo: Jesús dice que será distinto."
+       "explicacion": "Cristo corrige a los saduceos con las Escrituras."
       },
       {
        "tipo": "ordenar",

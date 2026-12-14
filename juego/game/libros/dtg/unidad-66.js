@@ -1,6 +1,6 @@
 // dtg · unidad 66: Controversias
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:66,n:"CONTROVERSIAS",ally:"",piece:"Moneda del César",pi:"piedra",pt:"Dad a César lo que es de César; y lo que es de Dios, a Dios.",pr:"Marcos 12:17",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"¿Es lícito dar tributo?",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:66,n:"CONTROVERSIAS",ally:"",piece:"Moneda del César
   items:[
   op("¿Qué pregunta hizo el escriba a Jesús?","Cuál mandamiento era el mayor",["Cuándo vendría el reino según los escribas", "Quién era su prójimo", "Cómo debía ayunar"],"El Deseado de todas las gentes, cap. 66","Los fariseos lo habían persuadido a interrogarlo.","Paráfrasis del capítulo 66: Los fariseos exaltaban los cuatro primeros mandamientos, sobre el deber hacia Dios, por encima de los otros seis, sobre el deber hacia los semejantes. Así se produjo una religión que carecía de piedad práctica.",0),
   oc("Completa el versículo (Mateo 22:37):\n«Amarás al Señor tu Dios de todo tu ____, y de toda tu alma, y de toda tu mente.»","corazón",["ser", "poder", "espíritu"],"Mateo 22:37","El primero y grande mandamiento.","Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.",1),
-  op("¿Qué le faltaba a quien exaltaba solo los primeros cuatro mandamientos?","Piedad práctica",["Conocimiento de la ley", "Fe en Roma", "Celo por el templo"],"El Deseado de todas las gentes, cap. 66","Jesús había mostrado antes esa deficiencia.","Paráfrasis del capítulo 66: Dividir los mandamientos entre importantes y menores deja la religión coja. El amor a Dios y el amor al prójimo son un solo principio que se manifiesta en la obediencia a toda la ley.",0),
+  ou("Une cada controversia del capítulo 66 con su tema:",[["La pregunta del tributo", "Cualquier respuesta lo acusaba"], ["Los saduceos", "Negaban la resurrección y los ángeles"], ["Los resucitados", "Serán como los ángeles de Dios"], ["El mandamiento mayor", "Amar a Dios y al prójimo"]],"El Deseado de todas las gentes, cap. 66","Nadie se atrevió a preguntarle más.","Paráfrasis del capítulo 66: Jesús desarmó las trampas del tributo, la resurrección y el gran mandamiento, y planteó a los fariseos de quién es hijo el Cristo.",0),
   op("Según Mateo 22:39, ¿cuál es el segundo mandamiento semejante al primero?","Amarás a tu prójimo como a ti mismo",["No tendrás dioses ajenos según los escribas", "Honra a tu padre", "Santificarás el sábado"],"Mateo 22:39","De estos dos dependen la ley y los profetas.","Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.",1),
   od("Ordena el diálogo con el escriba:",["Pregunta por el mayor mandamiento", "Jesús cita el amor a Dios", "Añade el amor al prójimo", "Le dice: No estás lejos del reino"],"El Deseado de todas las gentes, cap. 66","Cristo reconoció la sinceridad del escriba.","Paráfrasis del capítulo 66: El escriba respondió con acierto y Jesús vio que su corazón estaba cerca de la verdad. Quien comprende que amar a Dios y al prójimo vale más que todos los sacrificios, está a un paso del reino de Dios.",0)]},
  {n:"NIVEL 4 · MAESTRO",

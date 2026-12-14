@@ -1,6 +1,6 @@
 // dtg · unidad 61: Zaqueo
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:61,n:"ZAQUEO",ally:"",piece:"Casa Salvada",pi:"puerta",pt:"Porque el Hijo del hombre vino a buscar y a salvar lo que se había perdido.",pr:"Lucas 19:10",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Jericó, ciudad de palmeras",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:61,n:"ZAQUEO",ally:"",piece:"Casa Salvada",pi:"puerta
   items:[
   op("¿De qué se quejaron los rabinos?","De que posara con un pecador",["De que sanara en sábado", "De que hablara con Pilato ya", "De que cobrara impuestos"],"El Deseado de todas las gentes, cap. 61","Murmuraron con descontento y desdén.","Paráfrasis del capítulo 61: Mientras Zaqueo, abrumado por el amor de Cristo, caminaba como en sueño hacia su casa, los rabinos miraban con rostros ceñudos. Nunca entendieron que Jesús vino precisamente a los que se saben enfermos.",0),
   oc("Completa el versículo (Lucas 19:9):\n«Hoy ha venido la ____ a esta casa; por cuanto él también es hijo de Abraham.»","salvación",["paz", "bendición", "gracia"],"Lucas 19:9","La declaró Jesús ante la multitud.","Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.",1),
-  op("¿Quién fue bendecido junto con Zaqueo?","Toda su familia",["Solo los pobres", "Los rabinos", "Los soldados"],"El Deseado de todas las gentes, cap. 61","Cristo fue a su casa para instruir a los suyos en las cosas del reino.","Paráfrasis del capítulo 61: Zaqueo y su familia habían sido expulsados de la sinagoga por el desprecio de los adoradores. Ahora su hogar era el más favorecido de Jericó: acogían al divino Maestro y oían por sí mismos las palabras de vida.",0),
+  ou("Une cada detalle del capítulo 61 con su sentido:",[["Zaqueo", "Principal de los publicanos en Jericó"], ["Su esperanza", "Despertada por lo que oyó de Jesús"], ["Su arrepentimiento", "Devolver lo defraudado"], ["La bendición", "Alcanzó a toda su familia"]],"El Deseado de todas las gentes, cap. 61","El arrepentimiento genuino reforma la vida.","Paráfrasis del capítulo 61: Zaqueo, rico publicano, recibió a Jesús con alegría y su conversión cambió su vida y su casa.",0),
   op("Según Gálatas 3:7, ¿quiénes son hijos de Abraham?","Los que son de fe",["Los de sangre", "Los circuncidados", "Los fariseos"],"Gálatas 3:7","Por eso Cristo llamó hijo de Abrahán a Zaqueo.","Sabéis por tanto, que los que son de fe, los tales son hijos de Abraham.",1),
   od("Ordena el día en Jericó:",["Jesús se detiene bajo el sicómoro", "Zaqueo recibe a Jesús en su casa", "Los rabinos murmuran", "Jesús declara que hoy llegó la salvación"],"El Deseado de todas las gentes, cap. 61","Cuando Cristo es recibido como Salvador, la salvación viene al alma.","Paráfrasis del capítulo 61: Zaqueo no recibió a Jesús como a un forastero cualquiera, sino como al que mora en el templo del alma. Los escribas y fariseos murmuraron, pero el Señor lo reconoció como hijo de Abrahán.",0)]},
  {n:"NIVEL 4 · MAESTRO",

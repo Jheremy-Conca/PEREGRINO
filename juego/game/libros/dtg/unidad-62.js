@@ -1,6 +1,6 @@
 // dtg · unidad 62: La fiesta en casa de Simón
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:62,n:"LA FIESTA EN CASA DE SIMÓN",ally:"",piece:"Vaso de Alabastro",pi:"vasija",pt:"Dejadla; ¿por qué la fatigáis? Buena obra me ha hecho.",pr:"Marcos 14:6",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Betania, seis días antes",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:62,n:"LA FIESTA EN CASA DE SIMÓN",ally:"",piece:"Vas
   items:[
   op("¿Qué hacía Judas con la bolsa de los discípulos?","Tomaba dinero en secreto",["La guardaba bajo llave", "La repartía a los pobres", "La entregaba a Pedro"],"El Deseado de todas las gentes, cap. 62","Estaba ansioso de poner en su bolsa todo lo que pudiera.","Paráfrasis del capítulo 62: Judas, tesorero del grupo, había sacado a escondidas dinero para su propio uso. Su supuesta simpatía por los pobres engañaba a los discípulos, que confiaban en su capacidad para las finanzas.",0),
   oc("Completa el versículo (Mateo 26:15):\n«Y ellos le asignaron treinta ____ de plata.»","piezas",["talentos", "denarios", "minas"],"Mateo 26:15","Por mucho menos de lo que costó el ungüento de María.","Y les dijo: ¿Qué me queréis dar, y yo os lo entregaré? Y ellos le señalaron treinta piezas de plata.",1),
-  op("¿Por qué dejó Jesús sin acusar públicamente a Judas?","Para no darle excusa de traición",["Porque no lo conocía", "Porque temía a Judas", "Porque Judas era inocente según los escribas"],"El Deseado de todas las gentes, cap. 62","Una acusación abierta se habría tomado como motivo de la traición.","Paráfrasis del capítulo 62: Cristo podría haber abierto ante todos los capítulos oscuros de la vida de Judas, pero guardó silencio. Su mirada convenció a Judas de que el Salvador leía su hipocresía, y al elogiar a María lo reprendió sin palabras.",0),
+  ou("Une cada personaje del capítulo 62 con su papel:",[["Simón de Betania", "Fariseo curado de lepra"], ["María", "Quebró el vaso y ungió a Jesús"], ["Judas", "Tomaba dinero en secreto de la bolsa"], ["Los dos deudores", "Ambos debían sin poder pagar"]],"El Deseado de todas las gentes, cap. 62","La gratitud por el perdón mueve a dar lo mejor.","Paráfrasis del capítulo 62: En la fiesta, María ungió a Jesús por gratitud; Judas criticó y Jesús no lo acusó públicamente, para no darle excusa para traicionar.",0),
   op("Según Mateo 26:14, ¿a quién fue Judas a ofrecer su ayuda?","A los principales sacerdotes",["A los romanos según los escribas", "A Herodes", "A Pilato"],"Mateo 26:14","Se fue de la cena directamente al palacio del sumo sacerdote.","Entonces uno de los doce, que se llamaba Judas Iscariote, fué á los príncipes de los sacerdotes,",1),
   od("Ordena el camino de Judas:",["Judas critica el acto de María", "Jesús elogia a María", "Judas va a los sacerdotes", "Se le asignan treinta piezas de plata"],"El Deseado de todas las gentes, cap. 62","La avaricia había subyugado todo buen rasgo de su carácter.","Paráfrasis del capítulo 62: Judas envidiaba la ofrenda hecha a Jesús y su corazón se llenó de celos. Por una cantidad muy inferior a la que costaba el vaso de ungüento, entregó a su Señor.",0)]},
  {n:"NIVEL 4 · MAESTRO",

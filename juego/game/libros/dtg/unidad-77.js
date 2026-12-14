@@ -1,6 +1,6 @@
 // dtg · unidad 77: En el tribunal de Pilato
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:77,n:"EN EL TRIBUNAL DE PILATO",ally:"",piece:"Manto de Púrpura",pi:"vestidura",pt:"Ninguna culpa hallo en este hombre.",pr:"Lucas 23:4",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Ante el gobernador",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:77,n:"EN EL TRIBUNAL DE PILATO",ally:"",piece:"Manto 
   items:[
   op("¿A quién pidió la turba que soltaran?","A Barrabás",["A Jesús", "A los dos ya", "A ninguno"],"El Deseado de todas las gentes, cap. 77","Era un hombre bajo sentencia de muerte.","Paráfrasis del capítulo 77: Barrabás había provocado sedición y vivido del robo con un manto de entusiasmo religioso. Pilato esperaba que el pueblo, comparándolo con Jesús, sintiera simpatía por el inocente.",0),
   oc("Completa el versículo (Mateo 27:22):\n«¿Qué, pues, haré de Jesús, llamado el Cristo? Dícenle todos: Sea ____.»","crucificado",["castigado", "desterrado ya", "azotado"],"Mateo 27:22","La turba rugió como demonios.","Pilato les dijo: ¿Qué pues haré de Jesús que se dice el Cristo? Dícenle todos: Sea crucificado.",1),
-  op("¿Qué le advirtió la esposa de Pilato?","No tengas que ver con aquel justo",["Que lo condenara pronto según los escribas", "Que huyera de Judea", "Que lo enviara a Roma"],"El Deseado de todas las gentes, cap. 77","Había sufrido mucho en sueños por causa de él.","Paráfrasis del capítulo 77: Un mensajero se abrió paso entre la multitud y le entregó la carta de su esposa. El rostro de Pilato palideció, pero seguía dividido entre su conciencia y su miedo.",0),
+  ou("Une cada personaje del capítulo 77 con su acción:",[["Los sacerdotes", "No entraron por no contaminarse"], ["Herodes", "Esperaba ver alguna señal"], ["La esposa de Pilato", "«No tengas que ver con aquel justo»"], ["La turba", "Pidió soltar a Barrabás"]],"El Deseado de todas las gentes, cap. 77","Pilato sabía que Jesús era justo y cedió.","Paráfrasis del capítulo 77: Ante Pilato y Herodes, Jesús calló ante la luz despreciada; Pilato cedió bajo presión aunque reconoció su bondad.",0),
   op("Según Mateo 27:24, ¿qué hizo Pilato con sus manos?","Las lavó delante del pueblo",["Las alzó", "Las ató", "Las escondió según los escribas"],"Mateo 27:24","Dijo: Inocente soy de la sangre de este justo.","Y viendo Pilato que nada adelantaba, antes se hacía más alboroto, tomando agua se lavó las manos delante del pueblo, diciendo: Inocente soy yo de la sangre de este justo: veréis lo vosotros.",1),
   od("Ordena la elección:",["Pilato ofrece escoger entre dos", "La turba pide a Barrabás", "Pilato lava sus manos", "Entrega a Jesús para ser crucificado"],"El Deseado de todas las gentes, cap. 77","Lavarse las manos no lo libró de su responsabilidad.","Paráfrasis del capítulo 77: Era demasiado tarde para razonar: la turba no quería pruebas de inocencia, sino una condena. Pilato cedió a la presión en contra de su conciencia y de la justicia.",0)]},
  {n:"NIVEL 4 · MAESTRO",

@@ -1,6 +1,6 @@
 // dtg · unidad 58: «Lázaro, ven fuera»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:58,n:"LÁZARO, VEN FUERA",ally:"",piece:"Llave de la Muerte",pi:"tumba",pt:"Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.",pr:"Juan 11:25",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El hogar de Betania",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:58,n:"LÁZARO, VEN FUERA",ally:"",piece:"Llave de la 
   items:[
   op("¿Qué respondió Marta cuando Jesús dijo «Resucitará tu hermano»?","Que resucitaría en el día postrero",["Que ya había resucitado", "Que era imposible", "Que lo viera ahora mismo según los escribas"],"El Deseado de todas las gentes, cap. 58","Pensaba solo en la resurrección final.","Paráfrasis del capítulo 58: Jesús quiso que Marta viera en la resurrección de Lázaro una garantía de la resurrección de todos los justos. Declaró que él mismo es la resurrección y la vida, y que quien cree en él no morirá eternamente.",0),
   oc("Completa el versículo (Juan 11:35):\n«Y ____ Jesús.»","lloró",["calló", "oró", "partió"],"Juan 11:35","El versículo más corto de la Biblia.","Y lloró Jesús.",1),
-  op("¿Por qué lloró Jesús ante la tumba?","Muchos de ellos lo matarían pronto",["Porque no podía resucitarlo según los escribas", "Porque se sentía culpable", "Porque Marta lo regañó"],"El Deseado de todas las gentes, cap. 58","No lloraba por Lázaro, a quien iba a sacar de la tumba.","Paráfrasis del capítulo 58: En sus lágrimas había un dolor que superaba al humano, como el cielo supera a la tierra. Lloraba también con los que lloran y se compadecía de los dolientes, y veía la dureza de los que pronto maquinarían su muerte.",0),
+  ou("Une cada detalle del capítulo 58 con su sentido:",[["Betania", "Hogar de descanso y amistad sincera"], ["La demora de dos días", "Para afirmar la fe de todos"], ["Las lágrimas de Jesús", "Muchos de ellos lo matarían pronto"], ["«Desatadle y dejadle ir»", "Orden tras el milagro"]],"El Deseado de todas las gentes, cap. 58","Cristo es la resurrección y la vida.","Paráfrasis del capítulo 58: Jesús esperó dos días, lloró ante la tumba y resucitó a Lázaro, mostrando su poder sobre la muerte.",0),
   op("Según Juan 11:40, ¿qué dijo Jesús que verían los que creyeren?","La gloria de Dios",["Un gran ejército ya", "La caída de Roma", "Un nuevo templo"],"Juan 11:40","Con tono amable reprendió la duda de Marta.","Jesús le dice: ¿No te he dicho que, si creyeres, verás la gloria de Dios?",1),
   od("Ordena la fe de Marta:",["Marta sale al encuentro de Jesús", "Dice: «Si hubieses estado aquí»", "Jesús declara que él es la resurrección y la vida", "Marta confiesa que él es el Cristo, el Hijo de Dios"],"El Deseado de todas las gentes, cap. 58","Aún no entendía todo, pero confesó su fe.","Paráfrasis del capítulo 58: La creencia implícita en la palabra de Cristo es verdadera humildad: el escepticismo no lo es. Su palabra es suficiente: si queréis creer, veréis la gloria de Dios aunque la naturaleza parezca imponer límites.",0)]},
  {n:"NIVEL 4 · MAESTRO",

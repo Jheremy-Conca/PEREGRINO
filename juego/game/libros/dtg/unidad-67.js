@@ -1,6 +1,6 @@
 // dtg · unidad 67: Ayes sobre los fariseos
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:67,n:"AYES SOBRE LOS FARISEOS",ally:"",piece:"Dos Blancas",pi:"perla",pt:"De verdad os digo, que esta pobre viuda echó más que todos.",pr:"Marcos 12:43",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Sobre la cátedra de Moisés",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:67,n:"AYES SOBRE LOS FARISEOS",ally:"",piece:"Dos Bla
   items:[
   op("¿Cuánto echó la viuda en la tesorería?","Dos blancas",["Una moneda de plata", "Diez denarios", "Un cordero"],"El Deseado de todas las gentes, cap. 67","Era todo lo que tenía.","Paráfrasis del capítulo 67: Mientras los ricos pasaban con grandes sumas, ella vacilaba, como temerosa de ser observada. Echó apresuradamente sus dos blancas y se volvió para irse, sin imaginar que la mirada del Salvador estaba fija en ella.",0),
   oc("Completa el versículo (Lucas 21:4):\n«De su pobreza echó todo el ____ que tenía.»","sustento",["tesoro ya", "oro", "pan"],"Lucas 21:4","Se privó de alimento para dar.","Porque todos estos, de lo que les sobra echaron para las ofrendas de Dios; mas ésta de su pobreza echó todo el sustento que tenía.",1),
-  op("¿Qué da verdadero valor a un donativo?","El motivo y el amor",["Su monto en monedas", "Que alguien lo vea", "El día de entrega"],"El Deseado de todas las gentes, cap. 67","No son las cosas grandes lo más precioso para Dios.","Paráfrasis del capítulo 67: Los ricos dieron de su abundancia y no se privaron ni de un lujo. La viuda dio con fe, creyendo que su Padre no pasaría por alto su necesidad, y su ofrenda tuvo más valor porque el corazón acompañó al don.",0),
+  ou("Une cada elemento del capítulo 67 con su sentido:",[["Las filacterias", "Servían para llamar la atención"], ["Los escribas", "Hacer lo que enseñan, no lo que hacen"], ["Los fariseos y las viudas", "Se apropiaban de sus bienes"], ["La viuda de las dos blancas", "El motivo y el amor dan valor a la ofrenda"]],"El Deseado de todas las gentes, cap. 67","Dios mira el motivo del corazón.","Paráfrasis del capítulo 67: Jesús pronunció ayes sobre la hipocresía y elogió a la viuda que echó dos blancas por amor.",0),
   op("Según 2 Corintios 9:7, ¿a quién ama Dios?","Al dador alegre",["Al que da más", "Al que da en público", "Al que da a la fuerza"],"2 Corintios 9:7","Cada uno según lo que propuso en su corazón.","Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre.",1),
   od("Ordena la escena de la viuda:",["Los ricos echan grandes sumas", "La viuda vacila y se acerca", "Echa sus dos blancas", "Jesús declara que echó más que todos"],"El Deseado de todas las gentes, cap. 67","Su ejemplo ha obrado en miles de corazones.","Paráfrasis del capítulo 67: Aquel pequeño donativo ha sido como un arroyo que se ensancha en el transcurso de los siglos. Cada don dado con sincero deseo de glorificar a Dios se vincula con los propósitos de la Omnipotencia.",0)]},
  {n:"NIVEL 4 · MAESTRO",

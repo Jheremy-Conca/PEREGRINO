@@ -1,6 +1,6 @@
 // dtg · unidad 70: «Estos mis hermanos pequeñitos»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:70,n:"ESTOS MIS HERMANOS PEQUEÑITOS",ally:"",piece:"Copa de Agua Fría",pi:"vasija",pt:"En cuanto lo hicisteis a uno de estos mis hermanos pequeñitos, a mí lo hicisteis.",pr:"Mateo 25:40",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El gran día del juicio",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:70,n:"ESTOS MIS HERMANOS PEQUEÑITOS",ally:"",piece:"
   items:[
   op("¿Por qué fueron condenados los de la izquierda?","Descuidaron a los necesitados",["Persiguieron a los pobres así", "Blasfemaron", "Ignoraron el templo"],"El Deseado de todas las gentes, cap. 70","No se dieron cuenta de su culpabilidad.","Paráfrasis del capítulo 70: Satanás los cegó. Absortos en sí mismos, no percibieron lo que debían a sus hermanos. Con frecuencia los ricos son indiferentes a las necesidades ajenas y olvidan que Dios les dio riquezas para aliviar a sus hijos dolientes.",0),
   oc("Completa el versículo (Mateo 25:43):\n«Fui huésped, y no me ____.»","recogisteis",["visitasteis", "vestisteis", "alimentasteis"],"Mateo 25:43","Así Cristo se identifica con el forastero.","Fuí huésped, y no me recogisteis; desnudo, y no me cubristeis; enfermo, y en la cárcel, y no me visitasteis.",1),
-  op("¿Qué hace el rico indiferente, según el capítulo?","Se encierra lejos de los pobres",["Comparte su mesa", "Visita a los enfermos según los escribas", "Funda escuelas"],"El Deseado de todas las gentes, cap. 70","Gasta en orgullo y egoísmo.","Paráfrasis del capítulo 70: No se pone en el lugar del indigente ni comprende sus tentaciones y luchas, y la misericordia muere en su corazón. Mientras se banquetea, Cristo sufre hambre en la calle vacía.",0),
+  ou("Une cada idea del capítulo 70 con su explicación:",[["La decisión del juicio", "Lo hecho por los necesitados"], ["Los justos", "No sabían que servían a Cristo"], ["Los de la izquierda", "Descuidaron a los necesitados"], ["Las huellas de Jesús", "Se hallan junto al enfermo y al pobre"]],"El Deseado de todas las gentes, cap. 70","Servir al necesitado es servir a Cristo.","Paráfrasis del capítulo 70: El juicio se centra en el amor práctico hacia los «hermanos pequeñitos»: los justos servían sin saberlo.",0),
   op("Según Mateo 7:12, ¿cómo debemos tratar a los demás?","Como queremos ser tratados",["Como ellos nos tratan allí", "Según su rango", "Con reserva"],"Mateo 7:12","Es la regla de vida de Cristo.","Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.",1),
   od("Ordena el descuido:",["Dios da riquezas", "El rico se cree superior", "Se encierra lejos del pobre", "Gasta en orgullo y egoísmo"],"El Deseado de todas las gentes, cap. 70","Cristo lo ve todo y dice: Yo fui quien tuvo hambre.","Paráfrasis del capítulo 70: Cuando alguien da pan al hambriento o ropa al desabrigado, ¿recuerda que está dando al Señor de la gloria? Cristo estuvo cerca de ellos todos los días en la persona de los afligidos.",0)]},
  {n:"NIVEL 4 · MAESTRO",

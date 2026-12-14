@@ -1,6 +1,6 @@
 // dtg · unidad 84: «Paz a vosotros»
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:84,n:"PAZ A VOSOTROS",ally:"",piece:"Heridas Mostradas",pi:"arca",pt:"Mete aquí tu dedo, y ve mis manos; y alarga acá tu mano, y métela en mi costado; y no seas incrédulo, sino fiel.",pr:"Juan 20:27",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"El aposento cerrado",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:84,n:"PAZ A VOSOTROS",ally:"",piece:"Heridas Mostrada
   items:[
   op("¿Qué les dijo Jesús al enviarlos?","Como me envió el Padre, así os envío",["Quedaos en el aposento según los escribas", "Escribid mi historia", "Reunid un ejército"],"El Deseado de todas las gentes, cap. 84","Los comisionó con autoridad.","Paráfrasis del capítulo 84: Los discípulos habían de predicar el perdón de los pecados en su nombre entre todas las naciones, pero ellos mismos no recibieron poder para quitar una sola mancha de pecado.",0),
   oc("Completa el versículo (Juan 20:21):\n«Como me envió el Padre, así también yo os ____.»","envío",["guío", "llamo", "dejo"],"Juan 20:21","La misión continuaba.","Entonces les dijo Jesús otra vez: Paz á vosotros; como me envió el Padre, así también yo os envío.",1),
-  op("¿Qué recibieron al soplar sobre ellos?","El Espíritu Santo",["Un libro nuevo ya", "Un cargo", "Una espada"],"El Deseado de todas las gentes, cap. 84","Una anticipación de Pentecostés.","Paráfrasis del capítulo 84: Los dotó con el Espíritu para su obra. La remisión de los pecados se obtiene únicamente por los méritos de Cristo, a quien nadie puede sustituir.",0),
+  ou("Une cada elemento del capítulo 84 con su detalle:",[["El aposento", "Con las puertas cerradas"], ["Jesús comió", "Pescado asado y un panal de miel"], ["Tomás", "Exigió ver y tocar las heridas"], ["El soplo de Jesús", "Recibieron el Espíritu Santo"]],"El Deseado de todas las gentes, cap. 84","Dichosos los que no vieron y creyeron.","Paráfrasis del capítulo 84: Jesús se presentó a los once en el aposento, comió delante de ellos y venció la duda de Tomás.",0),
   op("Según Hechos 1:8, ¿qué recibirían cuando viniera sobre ellos el Espíritu Santo?","Poder",["Riquezas", "Un cargo", "Un reino"],"Hechos 1:8","Y serían testigos hasta lo último de la tierra.","Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.",1),
   od("Ordena la comisión:",["Jesús desea paz a sus discípulos", "Los envía como el Padre lo envió", "Sopla sobre ellos", "Les da el Espíritu Santo"],"El Deseado de todas las gentes, cap. 84","La iglesia anuncia, no concede el perdón.","Paráfrasis del capítulo 84: Los pastores han de hablar a los que yerran de la misericordia perdonadora del Salvador y conducir al arrepentido de la incredulidad a la fe, colocando su mano temblorosa en la de Jesús.",0)]},
  {n:"NIVEL 4 · MAESTRO",

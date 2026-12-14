@@ -1,6 +1,6 @@
 // dtg · unidad 78: El Calvario
 // Generado con herramientas/generar_unidades.py desde contenido/libros/dtg/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("dtg",{num:78,n:"EL CALVARIO",ally:"",piece:"Paraíso Prometido",pi:"arbol2",pt:"De cierto te digo que hoy estarás conmigo en el paraíso.",pr:"Lucas 23:43",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Fuera de la puerta",
@@ -83,7 +83,7 @@ registrarUnidad("dtg",{num:78,n:"EL CALVARIO",ally:"",piece:"Paraíso Prometido"
   items:[
   op("¿Qué pidió el ladrón arrepentido?","Que se acordara de él",["Que lo bajara", "Que lo sanara", "Que lo vengara según los escribas"],"El Deseado de todas las gentes, cap. 78","Reconoció su culpa y la inocencia de Jesús.","Paráfrasis del capítulo 78: El Espíritu Santo iluminó su mente. En Jesús magullado y escarnecido vio al Cordero de Dios que quita el pecado del mundo, y su alma desamparada se aferró a un Salvador moribundo.",0),
   oc("Completa el versículo (Lucas 23:42):\n«Señor, acuérdate de mí cuando vinieres en tu ____.»","reino",["gloria", "templo", "trono"],"Lucas 23:42","Una fe expresada en el último instante.","Y dijo á Jesús: Acuérdate de mí cuando vinieres á tu reino.",1),
-  op("¿Qué promesa recibió?","Estarás conmigo en el paraíso",["Serás libre mañana", "Serás rico", "Serás sumo sacerdote según los escribas"],"El Deseado de todas las gentes, cap. 78","La respuesta fue suave y llena de poder.","Paráfrasis del capítulo 78: En medio de las burlas de los dirigentes y de la duda de sus discípulos, un ladrón llamó a Jesús Señor. Esa expresión de fe fue una gran alegría para el Salvador moribundo.",0),
+  ou("Une cada hecho del Calvario con su detalle:",[["El lugar", "Fuera de la puerta de la ciudad"], ["La cruz", "La preparada para Barrabás"], ["El ladrón arrepentido", "Pidió que se acordara de él"], ["Las tinieblas", "Velaron la agonía del Hijo"]],"El Deseado de todas las gentes, cap. 78","Aun en la cruz Jesús perdonó y prometió.","Paráfrasis del capítulo 78: En el Calvario Jesús pidió perdón por sus verdugos, prometió el paraíso al ladrón arrepentido y la naturaleza veló su agonía.",0),
   op("Según Lucas 23:40, ¿qué preguntó el ladrón a su compañero?","Si no temía a Dios",["Dónde estaba el rey", "Quién era Jesús", "Cuánto faltaba"],"Lucas 23:40","Estaba en la misma condenación.","Y respondiendo el otro, reprendióle, diciendo: ¿Ni aun tú temes á Dios, estando en la misma condenación?",1),
   od("Ordena el diálogo:",["Los dos ladrones insultan", "Uno recapacita y teme a Dios", "Pide acordarse de él", "Jesús le promete el paraíso"],"El Deseado de todas las gentes, cap. 78","Se salvó a la undécima hora.","Paráfrasis del capítulo 78: Nadie le reconoció como Señor mientras pendía de la cruz, excepto aquel hombre. Así se cumplió que la salvación está al alcance del que cree, aun en el último momento.",0)]},
  {n:"NIVEL 4 · MAESTRO",

@@ -220,9 +220,9 @@ export class Batalla extends Phaser.Scene{
   const c=P.ovl=P.add.container(0,0).setDepth(40);
   const bg=P.add.rectangle(W/2,H/2,W,H,0x000000,.93).setInteractive();
   const pa=P.add.rectangle(180,280,320,380,0xf4e4bc).setStrokeStyle(4,0x8a5a2b);
-  const im=P.add.image(180,140,P.tex(P.tier())).setScale(.8);
-  const t1=T(P,180,196,'JEFE · '+t.e,{fontSize:'9px',color:'#8a2b2b',wordWrap:{width:290}});
-  const t2=T(P,180,214,t.ef||'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:290},lineSpacing:6}).setOrigin(.5,0);
+  const im=P.add.image(180,142,P.tex(P.tier()));im.setScale(Math.min(.8,100/im.height));
+  const t1=T(P,180,204,'JEFE · '+t.e,{fontSize:'9px',color:'#8a2b2b',wordWrap:{width:290}});
+  const t2=T(P,180,236,t.ef||'',{fontSize:'8px',color:'#1b1630',wordWrap:{width:290},lineSpacing:6}).setOrigin(.5,0);
   const cb=btn(P,180,436,160,40,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null});
   c.add([bg,pa,im,t1,t2,cb.r,cb.t]);sfx.click()
  }

@@ -31508,6 +31508,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 82,
+      "nombre": "«¿Por qué lloras?»",
+      "nombreCorto": "POR QUÉ LLORAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Voz de María",
+      "fuente": "Capítulo 82 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "manantial",
+      "piezaTexto": "Jesús le dice: María. Volviéndose ella, le dice: ¡Raboni!",
+      "piezaReferencia": "Juan 20:16",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Al amanecer",
+          "jefe": "LA PIEDRA QUE PREOCUPABA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una roca enorme en el camino de unas mujeres con frascos de especias.",
+            "mentira": "«No podréis mover la piedra; volved a casa.»",
+            "comoVencerlo": "Cristo ya ha removido el obstáculo antes de que lleguen (cap. 82)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué iban a hacer las mujeres a la tumba?",
+              "respuestaCorrecta": "Ungir el cuerpo con especias",
+              "distractores": [
+                "Rezar con los sacerdotes así",
+                "Sellar la piedra",
+                "Recoger el sudario"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "No pensaban que resucitaría.",
+              "pergamino": "Paráfrasis del capítulo 82: El sol de su esperanza se había puesto. Caminaban relatando las obras de misericordia de Cristo, sin recordar su promesa de volver a verlas, con el corazón lleno de duelo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 16:3):\n«Y decían entre sí: ¿Quién nos revolverá la ____ de la puerta del sepulcro?»",
+              "respuestaCorrecta": "piedra",
+              "distractores": [
+                "losa",
+                "cubierta",
+                "puerta"
+              ],
+              "referencia": "Marcos 16:3",
+              "explicacion": "Sabían que no podrían moverla, pero seguían adelante."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué encontraron al llegar?",
+              "respuestaCorrecta": "La piedra apartada y el sepulcro vacío",
+              "distractores": [
+                "Soldados custodiando según los escribas",
+                "La tumba sellada",
+                "A los sacerdotes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Los cielos resplandecieron con una gloria que no era del sol.",
+              "pergamino": "Paráfrasis del capítulo 82: La tierra tembló y vieron que la gran piedra había sido apartada. Una luz resplandecía alrededor de la tumba, pero el cuerpo de Jesús no estaba allí."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Marcos 16:2, ¿a qué hora fueron al sepulcro?",
+              "respuestaCorrecta": "Muy de mañana, al salir el sol",
+              "distractores": [
+                "Al mediodía",
+                "De noche",
+                "A la puesta del sol según los escribas"
+              ],
+              "referencia": "Marcos 16:2",
+              "explicacion": "El primer día de la semana."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la mañana:",
+              "secuenciaCorrecta": [
+                "Las mujeres esperan el sábado",
+                "Van con especias a la tumba",
+                "Ven la piedra apartada",
+                "Hallan la tumba vacía"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "El obstáculo ya estaba resuelto.",
+              "pergamino": "Paráfrasis del capítulo 82: Muchas veces nos preocupan piedras que Dios ya ha quitado. Las mujeres siguieron aunque sabían que no podrían moverla, y encontraron el camino abierto."
+            }
+          ],
+          "dibujo": [
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".NNNNNNNNNNNNNNNN.",
+            "..NNNNNNNNNNNNNN..",
+            "...NNNNNNNNNNNN...",
+            "....NNNNNNNNNN...."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "No está aquí",
+          "jefe": "EL TEMOR DE LAS MUJERES",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Mujeres que retroceden ante un resplandor, con frascos temblando en las manos.",
+            "mentira": "«Esto es demasiado; huyamos antes de que nos vean.»",
+            "comoVencerlo": "Un ángel disipa el temor y anuncia la resurrección (cap. 82)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijeron los ángeles a las mujeres?",
+              "respuestaCorrecta": "Ha resucitado, como dijo",
+              "distractores": [
+                "Está en Galilea durmiendo",
+                "Ya subió al cielo",
+                "Fue trasladado a otra tumba"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "No temáis.",
+              "pergamino": "Paráfrasis del capítulo 82: Un joven de ropas resplandecientes les mostró el lugar donde yacía el Señor. Las mujeres repitieron una y otra vez: ¡Ha resucitado! Ya no necesitaban las especias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:5):\n«¿Por qué buscáis entre los ____ al que vive?»",
+              "respuestaCorrecta": "muertos",
+              "distractores": [
+                "sepulcros",
+                "hombres",
+                "ángeles"
+              ],
+              "referencia": "Lucas 24:5",
+              "explicacion": "Les recordaron lo que había anunciado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo encontraron los lienzos?",
+              "respuestaCorrecta": "Doblados cuidadosamente",
+              "distractores": [
+                "Tirados al suelo según los escribas",
+                "Quemados",
+                "Rotos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Un testimonio de que no fue robado.",
+              "pergamino": "Paráfrasis del capítulo 82: Los lienzos mortuorios no estaban arrojados con negligencia, sino cuidadosamente doblados, cada uno en su lugar. Allí había una evidencia de que Cristo había resucitado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:8, ¿qué hicieron ellas al oír?",
+              "respuestaCorrecta": "Se acordaron de sus palabras",
+              "distractores": [
+                "Huyeron sin hablar según los escribas",
+                "Rezaron",
+                "Fueron al templo"
+              ],
+              "referencia": "Lucas 24:8",
+              "explicacion": "Y volvieron a anunciarlo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el mensaje:",
+              "secuenciaCorrecta": [
+                "Los ángeles hablan",
+                "Recuerdan sus palabras",
+                "Corren a dar la noticia",
+                "Los discípulos no creen"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Sus corazones estaban llenos de pesar.",
+              "pergamino": "Paráfrasis del capítulo 82: Los discípulos pensaron que era pura ilusión. Con el corazón lleno de pesar, no creyeron el mensaje de los ángeles ni las palabras de las mujeres."
+            }
+          ],
+          "dibujo": [
+            ".....VVVVVVVV.....",
+            "....VVVVVVVVVV....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...VVVVVVVVVVVV...",
+            "..VVVVVVVVVVVVVV..",
+            ".VVVVVVVVVVVVVVVV.",
+            "SVVVVVVVVVVVVVVVVS",
+            "SVVVVVVVVVVVVVVVVS",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "María en el huerto",
+          "jefe": "EL LLANTO CIEGO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una mujer de manto oscuro que llora de espaldas a una figura luminosa.",
+            "mentira": "«Se llevaron a mi Señor y no sé dónde.»",
+            "comoVencerlo": "Cristo llama por su nombre a quien lo busca llorando (cap. 82)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué creyó María al ver a Jesús?",
+              "respuestaCorrecta": "Que era el hortelano",
+              "distractores": [
+                "Que era un ángel",
+                "Que era un soldado ya",
+                "Que era Pedro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Sus ojos estaban cegados por las lágrimas.",
+              "pergamino": "Paráfrasis del capítulo 82: María había estado llorando cuando Jesús estaba cerca. Sus ojos estaban tan cegados por las lágrimas que no le reconoció, y le preguntó dónde se habían llevado el cuerpo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 20:15):\n«Mujer, ¿por qué lloras? ¿A quién ____?»",
+              "respuestaCorrecta": "buscas",
+              "distractores": [
+                "esperas",
+                "llamas",
+                "sigues"
+              ],
+              "referencia": "Juan 20:15",
+              "explicacion": "Jesús le habló sin revelarse."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo la reconoció?",
+              "respuestaCorrecta": "Por su nombre dicho con ternura",
+              "distractores": [
+                "Por su túnica según los escribas",
+                "Por sus manos",
+                "Por su sombra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Fue una sola palabra.",
+              "pergamino": "Paráfrasis del capítulo 82: Cuando él pronunció su nombre, María reconoció la voz de su Maestro. Se volvió, y la tristeza se convirtió en un gozo que ya no podía contener."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 20:17, ¿qué le dijo Jesús que no hiciera?",
+              "respuestaCorrecta": "No me toques",
+              "distractores": [
+                "No temas",
+                "No hables ya",
+                "No huyas"
+              ],
+              "referencia": "Juan 20:17",
+              "explicacion": "Porque aún no había subido a su Padre."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el encuentro:",
+              "secuenciaCorrecta": [
+                "María llora junto a la tumba",
+                "Cree que es el hortelano",
+                "Jesús dice su nombre",
+                "Ella lo reconoce: ¡Raboni!"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Cristo nos conoce por nombre.",
+              "pergamino": "Paráfrasis del capítulo 82: Cuántos repiten el clamor de María: se han llevado al Señor y no sabemos dónde. Pero Cristo está cerca, aun cuando nuestras lágrimas nos impiden reconocerlo."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SBBSKKSBBS....",
+            "....SSSSSSSSSS....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Id a mis hermanos",
+          "jefe": "LA DUDA DE LOS ONCE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Once puertas cerradas con cerrojos y una sola ventana por donde entra luz.",
+            "mentira": "«Eso es una ilusión; mejor ocultarnos.»",
+            "comoVencerlo": "Cristo reafirma su amor a sus discípulos y los convoca (cap. 82)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué mensaje dio Jesús a María?",
+              "respuestaCorrecta": "Id a mis hermanos",
+              "distractores": [
+                "Quédate aquí allí",
+                "Calla",
+                "Ve al templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "No los había desechado.",
+              "pergamino": "Paráfrasis del capítulo 82: Les llamó hermanos a pesar de su abandono. Su primer acto tras resucitar fue convencerlos de su amor sin disminuir y de su tierna consideración por ellos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:10):\n«Id, dad las nuevas a mis hermanos, para que vayan a ____.»",
+              "respuestaCorrecta": "Galilea",
+              "distractores": [
+                "Betania",
+                "Jerusalén",
+                "Nazaret"
+              ],
+              "referencia": "Mateo 28:10",
+              "explicacion": "Allí lo verían."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo reaccionaron los discípulos al informe?",
+              "respuestaCorrecta": "Pensaron que era una ilusión",
+              "distractores": [
+                "Corrieron a adorar",
+                "Prepararon un banquete según los escribas",
+                "Viajaron a Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Temían la ira de los sacerdotes.",
+              "pergamino": "Paráfrasis del capítulo 82: Estaban solitarios y abatidos, y cerraron y atrancaron las puertas del aposento alto. Podrían haberse regocijado en un Salvador resucitado, pero el pesar los cegó."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:12, ¿qué hizo Pedro tras oír el informe?",
+              "respuestaCorrecta": "Corrió al sepulcro",
+              "distractores": [
+                "Se escondió",
+                "Fue a pescar",
+                "Fue al templo allí"
+              ],
+              "referencia": "Lucas 24:12",
+              "explicacion": "Y se maravilló de lo que había pasado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la noticia:",
+              "secuenciaCorrecta": [
+                "María avisa a Pedro y Juan",
+                "Ven los lienzos doblados",
+                "Juan ve y cree",
+                "Cristo repite la cita en Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 82",
+              "explicacion": "Cristo les envió el mensaje tres veces.",
+              "pergamino": "Paráfrasis del capítulo 82: Una y otra vez el Señor les hizo llegar la invitación a encontrarlo en Galilea. Su amor no se había enfriado; los esperaba con los brazos abiertos."
+            }
+          ],
+          "dibujo": [
+            "KKKKKKKKKKKKKKKKKK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KNKNKNKNKKNKNKNKNK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KNKNKNKYKKYKNKNKNK",
+            "KNKNKNKYKKYKNKNKNK",
+            "KNKNKNKYKKYKNKNKNK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 83,
+      "nombre": "El viaje a Emaús",
+      "nombreCorto": "EL VIAJE A EMAÚS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Corazón Ardiente",
+      "fuente": "Capítulo 83 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "antorcha",
+      "piezaTexto": "¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino?",
+      "piezaReferencia": "Lucas 24:32",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "En el camino",
+          "jefe": "LA TRISTEZA DEL CAMINO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Dos caminantes encorvados bajo una sombra, con un tercero al lado que apenas se nota.",
+            "mentira": "«Esperábamos otra cosa; todo ha terminado.»",
+            "comoVencerlo": "Cristo se une a los caminantes desalentados y los consuela (cap. 83)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Hacia dónde iban los dos discípulos?",
+              "respuestaCorrecta": "Hacia Emaús",
+              "distractores": [
+                "Hacia Betania",
+                "Hacia Galilea",
+                "Hacia Jericó"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "A unos doce kilómetros de Jerusalén.",
+              "pergamino": "Paráfrasis del capítulo 83: No eran de los más destacados, pero creían fervientemente en él. Volvían a casa a meditar y orar, descorazonados como nunca, caminando en la sombra de la cruz."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:21):\n«Nosotros esperábamos que él era el que había de redimir a ____.»",
+              "respuestaCorrecta": "Israel",
+              "distractores": [
+                "Judea",
+                "Roma",
+                "Jerusalén"
+              ],
+              "referencia": "Lucas 24:21",
+              "explicacion": "Confesión de su desilusión."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué no lo reconocieron?",
+              "respuestaCorrecta": "Estaban absortos en su desaliento",
+              "distractores": [
+                "Usaba un disfraz según los escribas",
+                "Era de noche",
+                "Iba cubierto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Su corazón estaba lleno de lobreguez.",
+              "pergamino": "Paráfrasis del capítulo 83: Jesús los vio llorar y anhelaba enjugar sus lágrimas, pero primero debía darles lecciones que nunca olvidarían. Se unió a ellos como un extraño."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:18, ¿cómo se llamaba uno de ellos?",
+              "respuestaCorrecta": "Cleofas",
+              "distractores": [
+                "Simón",
+                "Nicodemo",
+                "Felipe"
+              ],
+              "referencia": "Lucas 24:18",
+              "explicacion": "Le preguntó si era el único peregrino que no sabía."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino:",
+              "secuenciaCorrecta": [
+                "Salen de Jerusalén",
+                "Hablan de lo sucedido",
+                "Un extraño se une a ellos",
+                "Les pregunta por su tristeza"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Jesús los escuchó con paciencia.",
+              "pergamino": "Paráfrasis del capítulo 83: Les preguntó qué conversaban, y ellos le contaron su desencanto. Con paciencia, el Maestro dejó que sacaran lo que había en su corazón antes de abrir su boca."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            ".K.KKKKKKKKKKKK.K.",
+            ".K.KKKKKKKKKKKK.K.",
+            ".K.KKKKKKKKKKKK.K."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Las Escrituras",
+          "jefe": "EL OLVIDO DE LAS PROFECÍAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un pergamino con letras que se desvanecen en una neblina sobre una mesa vacía.",
+            "mentira": "«Eso ya no importa; las profecías no se entienden.»",
+            "comoVencerlo": "Cristo abre las Escrituras desde Moisés y todos los profetas (cap. 83)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué les reprochó Jesús?",
+              "respuestaCorrecta": "Ser tardos de corazón para creer",
+              "distractores": [
+                "Ser demasiado jóvenes según los escribas",
+                "Hablar mucho",
+                "Haber ido a Emaús"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Los profetas habían dicho todo lo ocurrido.",
+              "pergamino": "Paráfrasis del capítulo 83: No habían recordado que él mismo había predicho tanto su sufrimiento como su resurrección. Los sacerdotes sí se acordaron de la promesa, pero ellos no."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:26):\n«¿No era necesario que el Cristo padeciese estas cosas, y que ____ en su gloria?»",
+              "respuestaCorrecta": "entrase",
+              "distractores": [
+                "volviese",
+                "reinase",
+                "subiese"
+              ],
+              "referencia": "Lucas 24:26",
+              "explicacion": "La cruz era parte del plan."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo les explicó el plan?",
+              "respuestaCorrecta": "Desde Moisés y todos los profetas",
+              "distractores": [
+                "Con una señal del cielo según los escribas",
+                "Con un milagro",
+                "Con una parábola nueva"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Recorrió el Antiguo Testamento.",
+              "pergamino": "Paráfrasis del capítulo 83: Comenzando por Moisés y siguiendo con todos los profetas, les mostró lo que de él decían las Escrituras, para que su fe se asentara en la Palabra y no en la vista."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:19, ¿cómo describieron a Jesús los discípulos?",
+              "respuestaCorrecta": "Profeta poderoso en obra y palabra",
+              "distractores": [
+                "Rey de Israel",
+                "Sacerdote del templo según los escribas",
+                "Maestro de Roma"
+              ],
+              "referencia": "Lucas 24:19",
+              "explicacion": "Lo veían aún como un profeta caído."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la enseñanza:",
+              "secuenciaCorrecta": [
+                "Los discípulos cuentan su desencanto",
+                "Jesús los llama tardos de corazón",
+                "Les abre las Escrituras",
+                "Les muestra que Cristo debía padecer"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "El Espíritu abre la mente a la Palabra.",
+              "pergamino": "Paráfrasis del capítulo 83: Cristo mismo fue el intérprete. Sus palabras les dieron un nuevo entendimiento de las profecías, aunque aún no sabían quién era el que hablaba."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW",
+            "WKKKKWKKWWKKWKKKKW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WKKKKKKWWWWKKKKKKW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WKKWKKKWWWWKKKWKKW",
+            "WWWWWWWWWWWWWWWWWW",
+            "WKKKKKWWWWWWKKKKKW",
+            "WWWWWWWWWWWWWWWWWW",
+            ".WWWWWWWWWWWWWWWW.",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Quédate con nosotros",
+          "jefe": "EL ANOCHECER SIN HUÉSPED",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una mesa preparada con dos sillas y una sombra que se aleja por el camino.",
+            "mentira": "«Ya es tarde; sigamos solos.»",
+            "comoVencerlo": "Cristo entra donde es invitado y se da a conocer (cap. 83)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le pidieron al llegar a Emaús?",
+              "respuestaCorrecta": "Que se quedara con ellos",
+              "distractores": [
+                "Que siguiera su camino ya",
+                "Que predicara",
+                "Que cenara solo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Cristo aparentó seguir adelante.",
+              "pergamino": "Paráfrasis del capítulo 83: Su corazón ardía mientras les hablaba. Cuando él hizo ademán de continuar, ellos lo instaron: Quédate con nosotros, porque se hace tarde. Aceptó la invitación y entró a la casa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:29):\n«Quédate con nosotros, porque se hace tarde, y el día ya ha ____.»",
+              "respuestaCorrecta": "declinado",
+              "distractores": [
+                "terminado",
+                "caído",
+                "pasado"
+              ],
+              "referencia": "Lucas 24:29",
+              "explicacion": "Una invitación sincera."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo lo reconocieron?",
+              "respuestaCorrecta": "Por sus manos al bendecir el pan",
+              "distractores": [
+                "Por su voz en el camino según los escribas",
+                "Por su túnica",
+                "Por su nombre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Vieron las marcas de los clavos.",
+              "pergamino": "Paráfrasis del capítulo 83: Al alzar las manos para bendecir el alimento, extendiéndolas como solía hacerlo su Maestro, vieron en ellas las marcas de los clavos y exclamaron: ¡Es el Señor!"
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:31, ¿qué se les abrió?",
+              "respuestaCorrecta": "Los ojos",
+              "distractores": [
+                "Las puertas",
+                "Los libros",
+                "Los cielos"
+              ],
+              "referencia": "Lucas 24:31",
+              "explicacion": "Y desapareció de su vista."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la cena:",
+              "secuenciaCorrecta": [
+                "Llegan a Emaús",
+                "Lo invitan a quedarse",
+                "Parte el pan",
+                "Lo reconocen y desaparece"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Su corazón ardía.",
+              "pergamino": "Paráfrasis del capítulo 83: Reconocer al Maestro en la mesa los llenó de alegría. Desapareció su cansancio y su hambre, y dejaron sin probar la cena para correr a contar la noticia."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNNNNNNNNNNNNN",
+            "NYYYNNNNNNNNNNYYYN",
+            "NYYYNNNNNNNNNNYYYN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "De vuelta a Jerusalén",
+          "jefe": "EL DESALIENTO DEL ATARDECER",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un par de sandalias gastadas junto a una vela apagada.",
+            "mentira": "«Es tarde y estamos cansados; que se lo cuente otro.»",
+            "comoVencerlo": "El gozo de un Salvador vivo da fuerzas para volver a Jerusalén (cap. 83)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hicieron al reconocerlo?",
+              "respuestaCorrecta": "Volvieron enseguida a Jerusalén",
+              "distractores": [
+                "Cenaron tranquilos según los escribas",
+                "Se durmieron",
+                "Fueron a Galilea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "A pesar de la noche y del camino.",
+              "pergamino": "Paráfrasis del capítulo 83: A veces corriendo, a veces tropezando, trepando por los lugares escabrosos, seguían adelante con su compañero invisible a su lado. La noche era oscura, pero el Sol de justicia resplandecía sobre ellos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:33):\n«Y levantándose en la misma hora, tornaron a ____.»",
+              "respuestaCorrecta": "Jerusalén",
+              "distractores": [
+                "Emaús",
+                "Galilea ya",
+                "Betania"
+              ],
+              "referencia": "Lucas 24:33",
+              "explicacion": "Con una gran noticia que contar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué encontraron en Jerusalén?",
+              "respuestaCorrecta": "A los once reunidos",
+              "distractores": [
+                "La casa vacía",
+                "A los sacerdotes ya",
+                "A Pilato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Todos hablaban de la resurrección.",
+              "pergamino": "Paráfrasis del capítulo 83: Los once y los que estaban con ellos ya decían que el Señor había resucitado. La noticia de los dos de Emaús se sumó al testimonio del grupo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:34, ¿a quién había aparecido el Señor?",
+              "respuestaCorrecta": "A Simón",
+              "distractores": [
+                "A Juan",
+                "A Tomás",
+                "A Mateo"
+              ],
+              "referencia": "Lucas 24:34",
+              "explicacion": "El grupo ya lo sabía."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la vuelta:",
+              "secuenciaCorrecta": [
+                "Dejan la cena",
+                "Corren a Jerusalén",
+                "Cuentan lo vivido",
+                "Los once confirman: ha resucitado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 83",
+              "explicacion": "Llevaban el mayor mensaje jamás dado al mundo.",
+              "pergamino": "Paráfrasis del capítulo 83: Un mensaje de alegres nuevas del cual dependen las esperanzas de la familia humana para este tiempo y la eternidad. Cristo es un Salvador vivo."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "......YY..YY......",
+            ".....YYYYYYYY.....",
+            "......YY..YY......",
+            "......YY..YY......",
+            "......NN..NN......",
+            ".....NNNNNNNN.....",
+            "....NNNNNNNNNN....",
+            "..................",
+            ".NNNN.NNNNNN.NNNN.",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".NNNN.NNNNNN.NNNN."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 84,
+      "nombre": "«Paz a vosotros»",
+      "nombreCorto": "PAZ A VOSOTROS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Heridas Mostradas",
+      "fuente": "Capítulo 84 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arca",
+      "piezaTexto": "Mete aquí tu dedo, y ve mis manos; y alarga acá tu mano, y métela en mi costado; y no seas incrédulo, sino fiel.",
+      "piezaReferencia": "Juan 20:27",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El aposento cerrado",
+          "jefe": "EL TEMOR A LOS JUDÍOS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una puerta atrancada con tres cerrojos y una luz tenue tras las rendijas.",
+            "mentira": "«Cerrad la puerta; si nos ven, nos matarán.»",
+            "comoVencerlo": "Cristo entra por las puertas cerradas y trae su paz (cap. 84)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo estaba el aposento donde se reunían?",
+              "respuestaCorrecta": "Con las puertas cerradas",
+              "distractores": [
+                "Con la puerta abierta ya",
+                "Lleno de gente",
+                "Vacío y a oscuras"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Por miedo a los judíos.",
+              "pergamino": "Paráfrasis del capítulo 84: La puerta se abrió cautelosamente para los dos viajeros de Emaús y se volvió a cerrar para impedir la entrada de espías. Otro, invisible, entró con ellos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 20:19):\n«Vino Jesús, y púsose en medio, y les dijo: ____ a vosotros.»",
+              "respuestaCorrecta": "Paz",
+              "distractores": [
+                "Gloria",
+                "Salud",
+                "Gracia"
+              ],
+              "referencia": "Juan 20:19",
+              "explicacion": "El saludo del Resucitado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pensaron al verlo?",
+              "respuestaCorrecta": "Que veían un espíritu",
+              "distractores": [
+                "Que era un soldado ya",
+                "Que era Pedro",
+                "Que era un sueño"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Estaban espantados y asombrados.",
+              "pergamino": "Paráfrasis del capítulo 84: Nadie había llamado ni se habían oído pisadas. Un instante antes no había nadie, y de repente estaba delante de ellos. Reconocieron su voz, que era como ninguna otra."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:39, ¿qué dijo Jesús que un espíritu no tiene?",
+              "respuestaCorrecta": "Carne ni huesos",
+              "distractores": [
+                "Voz ni palabras",
+                "Manos ni pies",
+                "Luz ni calor"
+              ],
+              "referencia": "Lucas 24:39",
+              "explicacion": "Para tranquilizarlos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la aparición:",
+              "secuenciaCorrecta": [
+                "Se reúnen a puertas cerradas",
+                "Jesús aparece en medio",
+                "Les dice: Paz a vosotros",
+                "Les muestra manos y pies"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "La paz del cielo es lo primero que ofrece.",
+              "pergamino": "Paráfrasis del capítulo 84: En el nacimiento, el ángel anunció paz en la tierra. Ahora, en la primera aparición, el Salvador impartió paz a las almas cargadas de dudas y temores."
+            }
+          ],
+          "dibujo": [
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKRKKKKKKKKRKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNKKKKKKKKKKKKKKNN",
+            "NNNNNNNNNNNNNNNNNN"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La prueba",
+          "jefe": "LA INCREDULIDAD POR LA VISTA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una mano que se acerca a una herida brillante y otra que se aparta.",
+            "mentira": "«Solo creeré lo que pueda tocar.»",
+            "comoVencerlo": "Cristo ofrece pruebas para fortalecer la fe de sus discípulos (cap. 84)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué comió Jesús delante de ellos?",
+              "respuestaCorrecta": "Pescado asado y un panal de miel",
+              "distractores": [
+                "Pan y vino",
+                "Uvas y almendras según los escribas",
+                "Cordero asado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Para probar que no era un espíritu.",
+              "pergamino": "Paráfrasis del capítulo 84: Les preguntó si tenían algo de comer. Le presentaron un pez asado y un panal de miel y comió delante de ellos, y así probó que su cuerpo era real."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 24:38):\n«¿Por qué estáis turbados, y suben pensamientos a vuestros ____?»",
+              "respuestaCorrecta": "corazones",
+              "distractores": [
+                "ojos",
+                "labios ya",
+                "oídos"
+              ],
+              "referencia": "Lucas 24:38",
+              "explicacion": "Quería que lo comprobaran."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué reemplazó a la incredulidad?",
+              "respuestaCorrecta": "La fe y el gozo",
+              "distractores": [
+                "El temor y la duda",
+                "El enojo",
+                "La indiferencia"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Reconocieron a su Salvador resucitado.",
+              "pergamino": "Paráfrasis del capítulo 84: Con sentimientos que no podían expresarse en palabras, reconocieron a su resucitado Salvador. El gozo era tan grande que casi no podían creerlo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 24:43, ¿qué hizo Jesús con el pescado?",
+              "respuestaCorrecta": "Lo comió delante de ellos",
+              "distractores": [
+                "Lo bendijo y se lo llevó ya",
+                "Lo repartió sin comer",
+                "Lo devolvió"
+              ],
+              "referencia": "Lucas 24:43",
+              "explicacion": "Una prueba tangible."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la prueba:",
+              "secuenciaCorrecta": [
+                "Jesús muestra sus heridas",
+                "Dudan de alegría",
+                "Les pide algo de comer",
+                "Come delante de ellos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Su cuerpo tenía carne y huesos.",
+              "pergamino": "Paráfrasis del capítulo 84: Contemplaron las manos y los pies heridos por los clavos. La fe y el gozo reemplazaron a la incredulidad, y con ellos la capacidad de dar testimonio."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..SSS........SSS..",
+            ".SSSSS......SSSSS.",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSSSSSSSSSSSSSSS.",
+            "..SSSSSSSSSSSSSS..",
+            "...SSSSSRRSSSSS...",
+            "....SSSRRRRSSS....",
+            ".....SRRRRRRS.....",
+            ".....SRRRRRRS.....",
+            "......SRRRRS......",
+            ".......SSSS.......",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La comisión",
+          "jefe": "EL PODER USURPADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un trono pequeño sobre una nube con una mano que quiere atrapar la corona de otro.",
+            "mentira": "«La iglesia puede librar al alma de su culpa.»",
+            "comoVencerlo": "Cristo comisiona a sus discípulos a predicar el perdón en su nombre (cap. 84)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué les dijo Jesús al enviarlos?",
+              "respuestaCorrecta": "Como me envió el Padre, así os envío",
+              "distractores": [
+                "Quedaos en el aposento según los escribas",
+                "Escribid mi historia",
+                "Reunid un ejército"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Los comisionó con autoridad.",
+              "pergamino": "Paráfrasis del capítulo 84: Los discípulos habían de predicar el perdón de los pecados en su nombre entre todas las naciones, pero ellos mismos no recibieron poder para quitar una sola mancha de pecado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 20:21):\n«Como me envió el Padre, así también yo os ____.»",
+              "respuestaCorrecta": "envío",
+              "distractores": [
+                "guío",
+                "llamo",
+                "dejo"
+              ],
+              "referencia": "Juan 20:21",
+              "explicacion": "La misión continuaba."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué recibieron al soplar sobre ellos?",
+              "respuestaCorrecta": "El Espíritu Santo",
+              "distractores": [
+                "Un libro nuevo ya",
+                "Un cargo",
+                "Una espada"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Una anticipación de Pentecostés.",
+              "pergamino": "Paráfrasis del capítulo 84: Los dotó con el Espíritu para su obra. La remisión de los pecados se obtiene únicamente por los méritos de Cristo, a quien nadie puede sustituir."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Hechos 1:8, ¿qué recibirían cuando viniera sobre ellos el Espíritu Santo?",
+              "respuestaCorrecta": "Poder",
+              "distractores": [
+                "Riquezas",
+                "Un cargo",
+                "Un reino"
+              ],
+              "referencia": "Hechos 1:8",
+              "explicacion": "Y serían testigos hasta lo último de la tierra."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la comisión:",
+              "secuenciaCorrecta": [
+                "Jesús desea paz a sus discípulos",
+                "Los envía como el Padre lo envió",
+                "Sopla sobre ellos",
+                "Les da el Espíritu Santo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "La iglesia anuncia, no concede el perdón.",
+              "pergamino": "Paráfrasis del capítulo 84: Los pastores han de hablar a los que yerran de la misericordia perdonadora del Salvador y conducir al arrepentido de la incredulidad a la fe, colocando su mano temblorosa en la de Jesús."
+            }
+          ],
+          "dibujo": [
+            "....YYYYYYYYYY....",
+            "...YYYYYYYYYYYY...",
+            "..YYYYYYYYYYYYYY..",
+            "..YYKKKKKKKKKKYY..",
+            "...YYYYYYYYYYYY...",
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".NNNNNNNNNNNNNNNN.",
+            ".NNNNNNNNNNNNNNNN."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Tomás",
+          "jefe": "LA NEGATIVA DE TOMÁS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre con los brazos cruzados y el ceño fruncido que mira una herida con desconfianza.",
+            "mentira": "«Si no lo veo, no creeré.»",
+            "comoVencerlo": "Cristo se muestra al incrédulo y bendice a los que creen sin ver (cap. 84)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué exigió Tomás para creer?",
+              "respuestaCorrecta": "Ver y tocar las heridas",
+              "distractores": [
+                "Una señal del cielo así",
+                "Un testigo romano",
+                "Un milagro público"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "No quiso creer por el testimonio de los demás.",
+              "pergamino": "Paráfrasis del capítulo 84: Amaba a su Señor, pero permitía que los celos y la incredulidad dominaran su mente. Durante una semana entera reflexionó en su condición mientras los otros gozaban de esperanza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 20:28):\n«Respondió Tomás, y le dijo: ¡Señor mío, y Dios ____!»",
+              "respuestaCorrecta": "mío",
+              "distractores": [
+                "santo",
+                "vivo",
+                "fuerte"
+              ],
+              "referencia": "Juan 20:28",
+              "explicacion": "Su confesión de fe."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué bendición pronunció Jesús?",
+              "respuestaCorrecta": "Bienaventurados los que no vieron y creyeron",
+              "distractores": [
+                "Bienaventurados los que dudan según los escribas",
+                "Bienaventurados los fuertes",
+                "Bienaventurados los curiosos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Una bendición para todos los que vendrían después.",
+              "pergamino": "Paráfrasis del capítulo 84: La fe que se basa en la palabra es más rica que la que requiere ver. Cristo extendió su bendición a todos los que creerían por el testimonio de los apóstoles."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 20:26, ¿cuántos días después apareció de nuevo?",
+              "respuestaCorrecta": "Ocho",
+              "distractores": [
+                "Tres",
+                "Cuarenta",
+                "Diez"
+              ],
+              "referencia": "Juan 20:26",
+              "explicacion": "Esta vez Tomás estaba presente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el caso de Tomás:",
+              "secuenciaCorrecta": [
+                "Tomás no está presente",
+                "Rehúsa creer sin ver",
+                "Jesús vuelve y se le muestra",
+                "Tomás confiesa: Señor mío y Dios mío"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 84",
+              "explicacion": "Cristo busca al que duda.",
+              "pergamino": "Paráfrasis del capítulo 84: El Salvador volvió una semana después, con las puertas cerradas, y se presentó ante Tomás con las heridas a la vista. No lo reprendió con dureza: lo llevó a la fe con ternura."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...GGGGGGGGGGGG...",
+            "..GGGGGGGGGGGGGG..",
+            "SSSSSSSSSSSSSSSSSS",
+            "SSSSSSSSSSSSSSSSSS",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG.",
+            ".GGGGGGGGGGGGGGGG."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

@@ -140,6 +140,9 @@ export const HEROES=[
   {k:'vct',n:'VENCEDOR DEL CALVARIO',t:'golpe',why:"Proclamó «Consumado es»: su golpe cierra el combate.",u:{libro:'dtg',b:78,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'larga',c1:0xa8302a,c2:0xe9e4d6,c3:0xe0b84a,item:'lanza'}},
   {k:'jsa',n:'JOSÉ DE ARIMATEA',t:'abierto',why:"Abrió su propia tumba para el Maestro: abre puertas que parecen cerradas.",u:{libro:'dtg',b:79,lv:3},v:{sk:'clara',hair:'corto',hc:0x9a9a9a,beard:'larga',bc:0x9a9a9a,body:'larga',c1:0x5a3a6a,c2:0xe9e4d6,c3:0xe0b84a,item:'tela'}},
   {k:'rst',n:'RESUCITADO',t:'segunda',why:"La tumba no pudo retenerlo: te da una segunda vida.",u:{libro:'dtg',b:80,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'larga',c1:0xe9e4d6,c2:0xe0b84a,c3:0xa8302a,item:'paloma'}},
+  {k:'mgd',n:'MAGDALENA',t:'luzx',why:"Reconoció al Maestro cuando dijo su nombre: su luz ilumina lo oculto.",u:{libro:'dtg',b:81,lv:3},v:{sk:'media',hair:'largo',hc:0x3a1a0e,head:'velo',hd:0x8a2a2a,body:'vestido',c1:0x8a2a2a,c2:0xe9e4d6,c3:0xe0b84a,item:'vasija'}},
+  {k:'emu',n:'CAMINANTE DE EMAÚS',t:'pista',why:"Sintió arder su corazón en el camino: te señala la ruta correcta.",u:{libro:'dtg',b:82,lv:3},v:{sk:'clara',hair:'corto',hc:0x6a4a2a,beard:'corta',bc:0x6a4a2a,body:'tunica',c1:0x8a6a3a,c2:0xe9e4d6,c3:0x5a3a1a,item:'baculo'}},
+  {k:'tms',n:'TOMÁS CREYENTE',t:'escudo',why:"Tocó las heridas y creyó: su fe te protege de la duda.",u:{libro:'dtg',b:83,lv:3},v:{sk:'oscura',hair:'rizado',hc:0x1a1008,beard:'corta',bc:0x1a1008,body:'tunica',c1:0x2e5f8a,c2:0xe9e4d6,c3:0xe0b84a,item:'pergamino'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

@@ -270,6 +270,7 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - Jefes-persona nuevos (Fariseo, Joven rico, Siervo perezoso y los 4 transformados) definidos en `JEFEV` (`arte_jefes.js`).
 - Al desbloquear un personaje, `Batalla.celebrar()` (antes `desbloqueo`) muestra una animación (rayos, héroe, nombre, habilidad) antes de los resultados.
 - Ahora hay 129 preguntas del libro en cc (ver más abajo la ronda de habilidades y preguntas).
+- **Ronda de «ordenar» del libro (14 dic 2026):** los 26 «ordenar» de los niveles 2 y 3 de las 13 unidades pasaron de ordenar versículos a ordenar el argumento o la escena del capítulo (`referencia: "El camino a Cristo, cap. N"`, con pergamino de paráfrasis propia). Ahora hay 155 preguntas del libro en cc de 260; los «ordenar» de los niveles 1 y 4 siguen siendo bíblicos (RV1909). Builder en el scratchpad (`ccn/ord.py`, no está en el repo).
 
 ## Ronda de mejoras (10 dic 2026)
 - **PWA arreglada de verdad:** faltaba `<NuxtPwaAssets />` en `app.vue` (sin él no hay `<link rel=manifest>`) y el service worker fallaba al instalarse porque precacheaba `200.html`/`404.html` (en `nuxt.config.js` ahora `globIgnores`). Se registra desde `juego/plugins/sw.client.js`. Verificado en local con Playwright: SW activo, controla la página y el juego abre sin conexión.

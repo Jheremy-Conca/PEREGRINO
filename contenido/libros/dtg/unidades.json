@@ -25673,6 +25673,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 67,
+      "nombre": "Ayes sobre los fariseos",
+      "nombreCorto": "AYES SOBRE LOS FARISEOS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Dos Blancas",
+      "fuente": "Capítulo 67 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "perla",
+      "piezaTexto": "De verdad os digo, que esta pobre viuda echó más que todos.",
+      "piezaReferencia": "Marcos 12:43",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Sobre la cátedra de Moisés",
+          "jefe": "EL ESCRIBA DE FILACTERIAS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un escriba de frente cargada de tiras de pergamino que mira de reojo si alguien lo admira.",
+            "mentira": "«Que me vean; la piedad se mide por el aplauso.»",
+            "comoVencerlo": "Cristo desenmascara la ostentación y llama a la verdadera humildad (cap. 67)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús sobre lo que enseñaban los escribas?",
+              "respuestaCorrecta": "Hacer lo que enseñan, no lo que hacen",
+              "distractores": [
+                "Rechazar todo lo que digan",
+                "Seguirlos en palabras y obras según los escribas",
+                "Callar ante ellos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Dicen y no hacen.",
+              "pergamino": "Paráfrasis del capítulo 67: Los rabinos se creían herederos de la autoridad de Moisés y exigían obediencia absoluta. Jesús reconoció lo que enseñaban conforme a la ley, pero advirtió que su ejemplo no era digno de imitar, pues no practicaban sus propias palabras."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 23:3):\n«Todo lo que os dijeren que guardéis, guardadlo; mas no hagáis conforme a sus obras, porque dicen y no ____.»",
+              "respuestaCorrecta": "hacen",
+              "distractores": [
+                "creen",
+                "oyen",
+                "dan"
+              ],
+              "referencia": "Mateo 23:3",
+              "explicacion": "Su vida contradecía su enseñanza."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Para qué servían las filacterias de los fariseos?",
+              "respuestaCorrecta": "Para llamar la atención",
+              "distractores": [
+                "Para recordar la ley en secreto",
+                "Para protegerse del mal",
+                "Para pagar el diezmo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Eran insignias de aire devoto.",
+              "pergamino": "Paráfrasis del capítulo 67: La orden de atar la ley en la mano y entre los ojos hablaba de una obediencia interior. Los fariseos la redujeron a tiras de pergamino ostentosas que no daban a la ley más dominio sobre la mente ni el corazón."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 23:12, ¿qué le sucede al que se ensalza?",
+              "respuestaCorrecta": "Será humillado",
+              "distractores": [
+                "Será bendecido",
+                "Será olvidado",
+                "Será sacerdote"
+              ],
+              "referencia": "Mateo 23:12",
+              "explicacion": "El que se humilla será ensalzado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la denuncia de la ostentación:",
+              "secuenciaCorrecta": [
+                "Ensanchan sus filacterias",
+                "Extienden los flecos de sus mantos",
+                "Buscan los primeros asientos",
+                "Aman que los llamen Rabbí"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Todo lo hacían para ser vistos.",
+              "pergamino": "Paráfrasis del capítulo 67: Jesús enseñó que uno solo es el Maestro y que todos son hermanos. El mayor entre ellos debía ser el servidor, porque la verdadera grandeza se mide por el valor moral y el servicio a los demás."
+            }
+          ],
+          "dibujo": [
+            "......WWWWWW......",
+            ".....WWWWWWWW.....",
+            ".....SSSSSSSS.....",
+            ".....SKSKKSKS.....",
+            ".....SSSSSSSS.....",
+            "....WWWWWWWWWW....",
+            "...WWYWWWWWWYWW...",
+            "..WWWYWWWWWWYWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWYWWWWWWYWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Ayes y más ayes",
+          "jefe": "EL REINO CERRADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una puerta enorme atrancada desde dentro por hombres de manto bordado que bloquean a quienes quieren pasar.",
+            "mentira": "«Si no entramos nosotros, que nadie entre.»",
+            "comoVencerlo": "Cristo abre el reino a los que lo buscan con corazón sincero (cap. 67)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hacían los fariseos con el reino de los cielos?",
+              "respuestaCorrecta": "Lo cerraban delante de los hombres",
+              "distractores": [
+                "Lo abrían a los gentiles",
+                "Lo vendían",
+                "Lo escondían en el templo según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Ni entraban ellos ni dejaban entrar a otros.",
+              "pergamino": "Paráfrasis del capítulo 67: Pervirtiendo las Escrituras, los doctores de la ley cegaban la mente de quienes de otra manera habrían conocido el reino de Cristo y la vida interior y divina, tan necesaria para la verdadera santidad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 23:27):\n«Sois semejantes a sepulcros ____, que de fuera, a la verdad, se muestran hermosos.»",
+              "respuestaCorrecta": "blanqueados",
+              "distractores": [
+                "dorados",
+                "antiguos ya",
+                "sellados"
+              ],
+              "referencia": "Mateo 23:27",
+              "explicacion": "Por dentro estaban llenos de huesos de muertos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hacían los fariseos con las viudas piadosas?",
+              "respuestaCorrecta": "Se apropiaban de sus bienes",
+              "distractores": [
+                "Les daban limosnas según los escribas",
+                "Las sanaban",
+                "Las casaban"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Cubrían su avaricia con largas oraciones.",
+              "pergamino": "Paráfrasis del capítulo 67: Aprovechando su influencia, ganaban la confianza de viudas piadosas y les decían que debían dedicar sus propiedades a fines religiosos. Después usaban el dinero en provecho propio, con largas oraciones para cubrir su falta de honradez."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 23:25, ¿qué limpiaban los fariseos del vaso y del plato?",
+              "respuestaCorrecta": "Lo de fuera",
+              "distractores": [
+                "Lo de dentro",
+                "Solo el fondo",
+                "Nada en absoluto"
+              ],
+              "referencia": "Mateo 23:25",
+              "explicacion": "Por dentro estaban llenos de robo y desenfreno."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la hipocresía de los fariseos:",
+              "secuenciaCorrecta": [
+                "Ganan la confianza de las viudas",
+                "Les dicen que dediquen sus bienes",
+                "Toman el dinero para sí",
+                "Cubren todo con largas oraciones"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Dios lee todo propósito del corazón.",
+              "pergamino": "Paráfrasis del capítulo 67: La misma reprensión alcanza a quienes hoy hacen alta profesión de piedad y tienen la vida manchada de egoísmo y avaricia. Pueden engañar un tiempo a los hombres, pero no a Dios, que juzga según las obras."
+            }
+          ],
+          "dibujo": [
+            "...BBBBBBBBBBBB...",
+            "..BBBBBBBBBBBBBB..",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBYBBBBYBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            ".BBBBBBBBBBBBBBBB.",
+            "KKKKKKKKKKKKKKKKKK"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La ofrenda de la viuda",
+          "jefe": "EL DONANTE OSTENTOSO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre rico de túnica brillante que deja caer monedas con estruendo mientras mira a su alrededor.",
+            "mentira": "«Mi ofrenda debe oírse hasta la puerta.»",
+            "comoVencerlo": "Cristo mide la ofrenda por el amor y el sacrificio, no por la cantidad (cap. 67)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cuánto echó la viuda en la tesorería?",
+              "respuestaCorrecta": "Dos blancas",
+              "distractores": [
+                "Una moneda de plata",
+                "Diez denarios",
+                "Un cordero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Era todo lo que tenía.",
+              "pergamino": "Paráfrasis del capítulo 67: Mientras los ricos pasaban con grandes sumas, ella vacilaba, como temerosa de ser observada. Echó apresuradamente sus dos blancas y se volvió para irse, sin imaginar que la mirada del Salvador estaba fija en ella."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 21:4):\n«De su pobreza echó todo el ____ que tenía.»",
+              "respuestaCorrecta": "sustento",
+              "distractores": [
+                "tesoro ya",
+                "oro",
+                "pan"
+              ],
+              "referencia": "Lucas 21:4",
+              "explicacion": "Se privó de alimento para dar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué da verdadero valor a un donativo?",
+              "respuestaCorrecta": "El motivo y el amor",
+              "distractores": [
+                "Su monto en monedas",
+                "Que alguien lo vea",
+                "El día de entrega"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "No son las cosas grandes lo más precioso para Dios.",
+              "pergamino": "Paráfrasis del capítulo 67: Los ricos dieron de su abundancia y no se privaron ni de un lujo. La viuda dio con fe, creyendo que su Padre no pasaría por alto su necesidad, y su ofrenda tuvo más valor porque el corazón acompañó al don."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 2 Corintios 9:7, ¿a quién ama Dios?",
+              "respuestaCorrecta": "Al dador alegre",
+              "distractores": [
+                "Al que da más",
+                "Al que da en público",
+                "Al que da a la fuerza"
+              ],
+              "referencia": "2 Corintios 9:7",
+              "explicacion": "Cada uno según lo que propuso en su corazón."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena de la viuda:",
+              "secuenciaCorrecta": [
+                "Los ricos echan grandes sumas",
+                "La viuda vacila y se acerca",
+                "Echa sus dos blancas",
+                "Jesús declara que echó más que todos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Su ejemplo ha obrado en miles de corazones.",
+              "pergamino": "Paráfrasis del capítulo 67: Aquel pequeño donativo ha sido como un arroyo que se ensancha en el transcurso de los siglos. Cada don dado con sincero deseo de glorificar a Dios se vincula con los propósitos de la Omnipotencia."
+            }
+          ],
+          "dibujo": [
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            ".....SSSSSSSS.....",
+            ".....SKSKKSKS.....",
+            ".....SSSSSSSS.....",
+            "....RRRRRRRRRR....",
+            "...RRRRRRRRRRRR...",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".SRRRRRRRRRRRRRRS.",
+            ".SYYRRRRRRRRRRYYS.",
+            "..YYRRRRRRRRRRYY..",
+            "...RRRRRRRRRRRR...",
+            "...RRRRRRRRRRRR..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Guías ciegos",
+          "jefe": "LA CEGUERA DE LOS GUÍAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un hombre de ojos vendados con un bastón dorado que guía a otros hacia un barranco.",
+            "mentira": "«Mi distinción sutil vale más que la ley entera.»",
+            "comoVencerlo": "Cristo exige coherencia y lamenta sobre Jerusalén con amor (cap. 67)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo llamó Jesús a los que distinguían entre jurar por el oro o por el templo?",
+              "respuestaCorrecta": "Guías ciegos",
+              "distractores": [
+                "Maestros sabios",
+                "Fieles siervos",
+                "Hijos de Abrahán"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Daban más valor al oro que al templo que lo santifica.",
+              "pergamino": "Paráfrasis del capítulo 67: Los sacerdotes interpretaban los requerimientos de Dios con su propia norma estrecha. Hacían delicadas distinciones entre pecados mayores y menores, pasando por alto lo que más pesa delante de Dios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 23:24):\n«Guías ciegos, que coláis el ____, y tragáis el camello.»",
+              "respuestaCorrecta": "mosquito",
+              "distractores": [
+                "grano ya",
+                "polvo",
+                "rocío"
+              ],
+              "referencia": "Mateo 23:24",
+              "explicacion": "Se fijaban en lo pequeño y desatendían lo grande."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué santifica a la ofrenda sobre el altar?",
+              "respuestaCorrecta": "El altar mismo",
+              "distractores": [
+                "La palabra del sacerdote",
+                "El peso del metal",
+                "La fiesta del día"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "El altar es mayor que el presente.",
+              "pergamino": "Paráfrasis del capítulo 67: Jesús mostró la insensatez de su razonamiento: el oro no santifica al templo, sino al contrario. El orden verdadero es el de Dios, y quien lo invierte pierde de vista lo que de veras importa."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 23:37, ¿con qué comparó Jesús su deseo de juntar a Jerusalén?",
+              "respuestaCorrecta": "Una gallina con sus pollos",
+              "distractores": [
+                "Un pastor con su rebaño ya",
+                "Un sembrador",
+                "Un rey en su trono"
+              ],
+              "referencia": "Mateo 23:37",
+              "explicacion": "Pero ellos no quisieron."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el lamento final:",
+              "secuenciaCorrecta": [
+                "Jesús denuncia a los guías ciegos",
+                "Anuncia su casa desierta",
+                "Lamenta sobre Jerusalén",
+                "Dice que no lo verán hasta el Bendito"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 67",
+              "explicacion": "Su lamento era de amor, no de odio.",
+              "pergamino": "Paráfrasis del capítulo 67: Cristo no escatimó la condenación de los abusos, pero tampoco redujo las obligaciones. Sus ayes terminaron con una queja amorosa: quiso reunir a Jerusalén como una gallina a sus pollos, pero ellos no quisieron."
+            }
+          ],
+          "dibujo": [
+            "......KKKKKK......",
+            ".....KKKKKKKK.....",
+            ".....SSSSSSSS.....",
+            "....WWWWWWWWWW....",
+            ".....SSSSSSSS.....",
+            "....VVVVVVVVVV....",
+            "...VVVVVVVVVVVV...",
+            "..VVVVVVVVVVVVVV..",
+            ".YVVVVVVVVVVVVVVY.",
+            ".YVVVVVVVVVVVVVVY.",
+            ".YVVVVVVVVVVVVVVY.",
+            ".YVVVVVVVVVVVVVVY.",
+            ".Y.VVVVVVVVVVVV.Y.",
+            ".Y.VVVVVVVVVVVV.Y."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 68,
+      "nombre": "En el atrio exterior",
+      "nombreCorto": "EN EL ATRIO EXTERIOR",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Grano de Trigo",
+      "fuente": "Capítulo 68 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "manantial",
+      "piezaTexto": "Si el grano de trigo no cae en la tierra y muere, él solo queda; mas si muriere, mucho fruto lleva.",
+      "piezaReferencia": "Juan 12:24",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Querríamos ver a Jesús",
+          "jefe": "LA BARRERA DEL TEMPLO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un muro de piedra con una puerta estrecha donde unos extranjeros esperan ser admitidos.",
+            "mentira": "«Este lugar es solo para unos pocos.»",
+            "comoVencerlo": "Cristo sale al atrio exterior y recibe a quienes lo buscan (cap. 68)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidieron los griegos a Felipe?",
+              "respuestaCorrecta": "Ver a Jesús",
+              "distractores": [
+                "Un lugar en la fiesta",
+                "Hablar con Pilato",
+                "Una señal del cielo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Venían de la fiesta para adorar.",
+              "pergamino": "Paráfrasis del capítulo 68: Estos extranjeros llegaron del Occidente como los magos del Oriente. Su ruego repercutió en Jesús como el clamor de un mundo hambriento, y su rostro se iluminó al ver en ellos el fruto del sacrificio que iba a realizar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:21):\n«Señor, querríamos ____ a Jesús.»",
+              "respuestaCorrecta": "ver",
+              "distractores": [
+                "oír",
+                "hallar",
+                "seguir"
+              ],
+              "referencia": "Juan 12:21",
+              "explicacion": "Su petición cruzó de Felipe a Andrés."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué vio Jesús en la petición de los griegos?",
+              "respuestaCorrecta": "Una prenda de la gran siega",
+              "distractores": [
+                "Una amenaza de Roma según los escribas",
+                "Una distracción",
+                "Un rival del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Anunció que había llegado su hora de ser glorificado.",
+              "pergamino": "Paráfrasis del capítulo 68: En esos extranjeros vio la garantía de que el muro de separación entre judíos y gentiles sería derribado, y de que gentes de toda nación, lengua y pueblo oirían el mensaje de salvación."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:22, ¿a quién se lo dijo Felipe antes de ir a Jesús?",
+              "respuestaCorrecta": "A Andrés",
+              "distractores": [
+                "A Pedro ya",
+                "A Juan",
+                "A Tomás"
+              ],
+              "referencia": "Juan 12:22",
+              "explicacion": "Después ambos lo dijeron a Jesús."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la petición de los griegos:",
+              "secuenciaCorrecta": [
+                "Llegan griegos a la fiesta",
+                "Piden a Felipe ver a Jesús",
+                "Felipe lo dice a Andrés",
+                "Ambos lo comunican a Jesús"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Jesús salió a su encuentro.",
+              "pergamino": "Paráfrasis del capítulo 68: Jesús estaba en una parte del templo vedada a los gentiles, pero salió al atrio exterior donde estaban los griegos y tuvo una entrevista con ellos, mostrando que la salvación era para todas las naciones."
+            }
+          ],
+          "dibujo": [
+            ".....SSSSSSSS.....",
+            "....SSSSSSSSSS....",
+            "...SSSSSSSSSSSS...",
+            "..SSSSSSSSSSSSSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "..SSKKKKKKKKKKSS..",
+            "SSSSSSSSSSSSSSSSSS",
+            "SSSSSSSSSSSSSSSSSS"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "El grano de trigo",
+          "jefe": "EL GRANO QUE SE GUARDA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un grano dorado encerrado en una caja fuerte que nunca llega a germinar.",
+            "mentira": "«Si guardo mi vida, no perderé nada.»",
+            "comoVencerlo": "Cristo enseña que dar es vivir: el grano muere para dar fruto (cap. 68)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ilustró Jesús con el grano de trigo?",
+              "respuestaCorrecta": "Que su muerte daría fruto",
+              "distractores": [
+                "Que la cosecha sería escasa",
+                "Que el templo sería sembrado",
+                "Que la ley debía guardarse"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Debía caer en tierra y morir.",
+              "pergamino": "Paráfrasis del capítulo 68: El labrador entierra su mejor grano aparentemente perdido, y de él brota la hoja, la espiga y el grano. Así, la muerte de Cristo en el Calvario produciría fruto para la vida eterna: una multitud redimida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:25):\n«El que ama su vida, la ____.»",
+              "respuestaCorrecta": "perderá",
+              "distractores": [
+                "guardará",
+                "dará",
+                "hallará"
+              ],
+              "referencia": "Juan 12:25",
+              "explicacion": "Una ley del reino."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ocurre con el grano que conserva su vida?",
+              "respuestaCorrecta": "Permanece solo",
+              "distractores": [
+                "Da el doble",
+                "Se pierde en el mar",
+                "Brota más rápido"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Cristo habría permanecido solo si se hubiese salvado.",
+              "pergamino": "Paráfrasis del capítulo 68: Podría haberse librado de la muerte, pero entonces no habría podido conducir hijos e hijas a Dios. Únicamente entregando su vida podía impartir vida a la humanidad: dar es vivir."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:26, ¿qué hará el Padre con quien sirve a Jesús?",
+              "respuestaCorrecta": "Lo honrará",
+              "distractores": [
+                "Lo esconderá",
+                "Lo probará",
+                "Lo enviará lejos"
+              ],
+              "referencia": "Juan 12:26",
+              "explicacion": "Donde Jesús esté, allí estará su servidor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la ley de la semilla:",
+              "secuenciaCorrecta": [
+                "El grano cae en la tierra",
+                "Queda oculto y parece perdido",
+                "Brotan la hoja y la espiga",
+                "La cosecha se multiplica"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "La vida dedicada al yo es como el grano que se come.",
+              "pergamino": "Paráfrasis del capítulo 68: Quien vive, piensa y hace planes solo para sí ve pasar su vida sin que le quede nada. La ley del servicio propio es la ley de la destrucción propia; la vida dada al servicio de Dios y del hombre es la que se conserva."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "....YYYYYYYYYY....",
+            "....YYYYYYYYYY....",
+            ".....YYYYYYYY.....",
+            "......YYYYYY......",
+            ".......YYYY.......",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KRRRRRRRRRRRRRRK.",
+            ".KRRRRRRRRRRRRRRK.",
+            ".KRRRRRRRRRRRRRRK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Ahora está turbada mi alma",
+          "jefe": "EL TEMOR DEL CALVARIO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra en forma de cruz que cubre un rostro pálido en el atrio.",
+            "mentira": "«Aparta de ti esta hora: nadie debe sufrir tanto.»",
+            "comoVencerlo": "Cristo se somete a la voluntad del Padre y el Padre responde desde la nube (cap. 68)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué sintió Jesús al contemplar su hora?",
+              "respuestaCorrecta": "Su alma se turbó",
+              "distractores": [
+                "Gozo sin sombra ya",
+                "Indiferencia",
+                "Ira contra Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Rehuía el desamparo y la muerte ignominiosa.",
+              "pergamino": "Paráfrasis del capítulo 68: Una nube misteriosa lo rodeó. Su humanidad rehuía la hora del desamparo, el ser tratado como el peor de los criminales; un presentimiento de la carga del pecado hizo que la palidez de la muerte cubriera su rostro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:27):\n«Ahora está turbada mi alma; ¿y qué diré? Padre, sálvame de esta ____.»",
+              "respuestaCorrecta": "hora",
+              "distractores": [
+                "copa",
+                "cruz",
+                "noche"
+              ],
+              "referencia": "Juan 12:27",
+              "explicacion": "Pero para esto había venido."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo terminó su oración?",
+              "respuestaCorrecta": "Se sometió: Padre, glorifica tu nombre",
+              "distractores": [
+                "Pidió legiones de ángeles según los escribas",
+                "Calló y se retiró",
+                "Maldijo aquella hora"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Aceptó el sacrificio.",
+              "pergamino": "Paráfrasis del capítulo 68: Solo por la muerte de Cristo podía ser derribado el reino de Satanás, redimido el hombre y glorificado Dios. Jesús consintió en la agonía y en sufrir como portador del pecado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:29, ¿qué decía la gente que había sido la voz?",
+              "respuestaCorrecta": "Que había sido un trueno",
+              "distractores": [
+                "Que era un eco",
+                "Que era un cántico",
+                "Que era un terremoto así"
+              ],
+              "referencia": "Juan 12:29",
+              "explicacion": "Otros decían que un ángel le había hablado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la hora de Jesús:",
+              "secuenciaCorrecta": [
+                "Siente el peso de la cruz",
+                "Pide ser librado de la hora",
+                "Se somete a la voluntad del Padre",
+                "El Padre responde desde la nube"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Una luz lo rodeó como una muralla de fuego.",
+              "pergamino": "Paráfrasis del capítulo 68: Al oírse la voz, una luz brotó de la nube y rodeó a Cristo. La gente miró con terror y asombro; los griegos, en cambio, vieron la nube, oyeron la voz y discernieron al Enviado de Dios."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Andad mientras tenéis luz",
+          "jefe": "LA OSCURIDAD VOLUNTARIA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un hombre que cierra los ojos ante un haz de luz que cae sobre él.",
+            "mentira": "«Prefiero el aplauso de los hombres a la luz.»",
+            "comoVencerlo": "Cristo ofrece su luz mientras se puede recibir y atrae a todos a sí (cap. 68)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús que haría si fuera levantado de la tierra?",
+              "respuestaCorrecta": "Atraería a todos a sí",
+              "distractores": [
+                "Juzgaría a Jerusalén",
+                "Tomaría el trono",
+                "Callaría para siempre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Señalaba la muerte que iba a morir.",
+              "pergamino": "Paráfrasis del capítulo 68: Su cruz atraería a gente de todas las tierras y las edades. El sacrificio que parecía derrota sería el mayor imán del mundo, y por él vendrían muchos del oriente y del occidente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 12:35):\n«Andad entre tanto que tenéis ____, porque no os sorprendan las tinieblas.»",
+              "respuestaCorrecta": "luz",
+              "distractores": [
+                "tiempo",
+                "fuerza",
+                "vida"
+              ],
+              "referencia": "Juan 12:35",
+              "explicacion": "La luz estaba entre ellos por poco tiempo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué muchos gobernantes no confesaban a Jesús?",
+              "respuestaCorrecta": "Amaban la gloria de los hombres",
+              "distractores": [
+                "No lo conocían",
+                "Temían a los romanos según los escribas",
+                "Creían que era falso"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "Temían ser expulsados de la sinagoga.",
+              "pergamino": "Paráfrasis del capítulo 68: Aun viendo tantas señales, muchos prefirieron la aprobación humana al reconocimiento de Dios. Eligieron las tinieblas antes que la luz, pero con peligro de su propia alma."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 12:37, ¿qué había hecho Jesús delante de ellos?",
+              "respuestaCorrecta": "Muchas señales",
+              "distractores": [
+                "Una gran fiesta",
+                "Un censo",
+                "Un tratado"
+              ],
+              "referencia": "Juan 12:37",
+              "explicacion": "Aun así no creían en él."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el testimonio de los griegos:",
+              "secuenciaCorrecta": [
+                "Piden ver a Jesús",
+                "Jesús habla de su glorificación",
+                "Se oye la voz del Padre",
+                "Reconocen al Enviado de Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 68",
+              "explicacion": "La verdad dio fruto en corazones sinceros.",
+              "pergamino": "Paráfrasis del capítulo 68: La voz de Dios se había oído en el bautismo, en la transfiguración y ahora en el atrio. Los griegos investigadores comprendieron su significado mientras otros solo oyeron un trueno."
+            }
+          ],
+          "dibujo": [
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKSSSSSSSSSSKKKK",
+            "KKKSSSSSSSSSSSSKKK",
+            "KKKSSKSSKKSSKSSKKK",
+            "KKKSSSSSSSSSSSSKKK",
+            "KKKKSSSSSSSSSSKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "....KKKKKKKKKK...."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 69,
+      "nombre": "En el Monte de las Olivas",
+      "nombreCorto": "EN EL MONTE DE LAS OLIVAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Señal de la Venida",
+      "fuente": "Capítulo 69 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "trompeta",
+      "piezaTexto": "Como el relámpago que sale del oriente y se muestra hasta el occidente, así será también la venida del Hijo del hombre.",
+      "piezaReferencia": "Mateo 24:27",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Piedra sobre piedra",
+          "jefe": "EL TEMPLO DE MÁRMOL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un templo blanco de muros altísimos que se resquebraja desde la base.",
+            "mentira": "«Estas piedras jamás caerán.»",
+            "comoVencerlo": "Cristo anuncia la caída de Jerusalén y enseña a velar (cap. 69)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué predijo Jesús del magnífico templo?",
+              "respuestaCorrecta": "Que no quedaría piedra sobre piedra",
+              "distractores": [
+                "Que sería ampliado",
+                "Que sería trasladado",
+                "Que sería rebautizado según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Los discípulos no podían concebirlo.",
+              "pergamino": "Paráfrasis del capítulo 69: Las piedras del templo eran del mármol más blanco, y parte de su muralla había resistido el asedio de Nabucodonosor. Jesús, que veía más allá, anunció el día en que sería destruido por completo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 23:38):\n«He aquí vuestra casa os es dejada ____.»",
+              "respuestaCorrecta": "desierta",
+              "distractores": [
+                "en pie",
+                "en paz",
+                "sellada ya"
+              ],
+              "referencia": "Mateo 23:38",
+              "explicacion": "Estas palabras llenaron de terror a los gobernantes."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes le preguntaron a solas en el monte de las Olivas?",
+              "respuestaCorrecta": "Pedro, Juan, Santiago y Andrés",
+              "distractores": [
+                "Los doce",
+                "Los fariseos según los escribas",
+                "Los griegos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Querían saber la señal de su venida.",
+              "pergamino": "Paráfrasis del capítulo 69: Cuando Jesús se sentó en el monte, cuatro discípulos se le acercaron y le preguntaron por el tiempo de estas cosas, por la señal de su venida y por el fin del mundo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 21:5, ¿de qué hablaban algunos acerca del templo?",
+              "respuestaCorrecta": "De sus hermosas piedras",
+              "distractores": [
+                "De su antigüedad",
+                "De sus sacerdotes según los escribas",
+                "De sus tesoros"
+              ],
+              "referencia": "Lucas 21:5",
+              "explicacion": "Los discípulos admiraban el edificio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la profecía del templo:",
+              "secuenciaCorrecta": [
+                "Los discípulos admiran el edificio",
+                "Jesús anuncia su destrucción",
+                "Cuatro discípulos preguntan a solas",
+                "Jesús describe las señales"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Mezcló dos grandes acontecimientos.",
+              "pergamino": "Paráfrasis del capítulo 69: Por misericordia, Cristo fusionó la descripción de la destrucción de Jerusalén y la del gran día de su venida. Los discípulos no habrían soportado ver las escenas futuras tal como él las contemplaba."
+            }
+          ],
+          "dibujo": [
+            ".......WWWW.......",
+            "......WWWWWW......",
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWKWWWWKWWWW..",
+            ".WWWWKKWWWWKKWWWW.",
+            ".WWWWWKWWWWKWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWKKWWKKWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            "WWWWWWWWWWWWWWWWWW"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Falsos cristos",
+          "jefe": "EL ENGAÑADOR",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de capa vistosa que levanta las manos y promete prodigios a una multitud confusa.",
+            "mentira": "«Yo soy el Cristo; seguidme al desierto.»",
+            "comoVencerlo": "Cristo advierte que no seamos engañados ni turbados por las señales (cap. 69)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué advirtió Jesús sobre los falsos mesías?",
+              "respuestaCorrecta": "Muchos vendrían en su nombre",
+              "distractores": [
+                "Nadie vendría",
+                "Solo uno",
+                "Vendrían del templo según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "A muchos engañarían.",
+              "pergamino": "Paráfrasis del capítulo 69: Entre su muerte y el sitio de Jerusalén aparecieron muchos falsos mesías con milagros y promesas de liberación. La advertencia también vale para esta época, pues los mismos engaños se repiten a través de los siglos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 24:4):\n«Mirad que nadie os ____.»",
+              "respuestaCorrecta": "engañe",
+              "distractores": [
+                "toque ya",
+                "acuse",
+                "guíe"
+              ],
+              "referencia": "Mateo 24:4",
+              "explicacion": "La primera advertencia de Cristo en el monte."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo de las guerras y rumores de guerras?",
+              "respuestaCorrecta": "Aún no es el fin",
+              "distractores": [
+                "Es el fin",
+                "Dios las detendrá",
+                "Roma desaparecerá"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Es menester que acontezcan.",
+              "pergamino": "Paráfrasis del capítulo 69: Antes de la caída de Jerusalén los hombres contendían por la supremacía, se mataban emperadores y había guerras. Jesús lo llamó principio de dolores, no el final."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 24:7, ¿qué habría por los lugares?",
+              "respuestaCorrecta": "Hambres y terremotos",
+              "distractores": [
+                "Solo sequías",
+                "Plagas de langostas ya",
+                "Inundaciones"
+              ],
+              "referencia": "Mateo 24:7",
+              "explicacion": "Y nación se levantaría contra nación."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el principio de dolores:",
+              "secuenciaCorrecta": [
+                "Surgen falsos mesías",
+                "Hay guerras y rumores de guerras",
+                "Nación se levanta contra nación",
+                "Vienen hambres y terremotos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Era el comienzo, no el final.",
+              "pergamino": "Paráfrasis del capítulo 69: Los rabinos presentarían estas señales como indicios de su liberación, pero Jesús declaró que eran señales de su destrucción. Los cristianos serían aborrecidos, entregados y perseguidos por causa del nombre de Jesús."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPPPPPPPPPPPPP.",
+            "SSPPPPPPPPPPPPPPSS",
+            "S.PPPPPPPPPPPPPP.S",
+            "..PPPPPPPPPPPPPP..",
+            "..PPPPPPPPPPPPPP..",
+            "..PPPPPPPPPPPPPP.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Huid a los montes",
+          "jefe": "EL CERCO DE JERUSALÉN",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una ciudad rodeada de lanzas y estandartes mientras una pequeña fila de gente huye hacia las montañas.",
+            "mentira": "«No hay salida; esperaremos dentro.»",
+            "comoVencerlo": "Cristo da una señal clara para escapar; los fieles obedecen y se salvan (cap. 69)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué señal anunció la ruina de Jerusalén?",
+              "respuestaCorrecta": "Verla cercada de ejércitos",
+              "distractores": [
+                "Un eclipse",
+                "Un templo vacío según los escribas",
+                "Un terremoto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Quien estuviera en Judea debía huir a los montes.",
+              "pergamino": "Paráfrasis del capítulo 69: Cristo dio una señal clara para que los discípulos recordaran la advertencia cuarenta años más tarde. Cuando llegó el momento, los cristianos que obedecieron escaparon."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 24:20):\n«Orad, pues, que vuestra huida no sea en invierno ni en ____.»",
+              "respuestaCorrecta": "sábado",
+              "distractores": [
+                "fiesta",
+                "ayuno",
+                "viaje"
+              ],
+              "referencia": "Mateo 24:20",
+              "explicacion": "Cuarenta años después de la cruz seguiría siendo sagrado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ocurrió con los cristianos cuando cayó la ciudad?",
+              "respuestaCorrecta": "Ninguno pereció",
+              "distractores": [
+                "Todos fueron presos",
+                "La mitad murió",
+                "Se quedaron dentro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Habían obedecido la amonestación.",
+              "pergamino": "Paráfrasis del capítulo 69: El Señor dio una vía de escape, y los suyos la tomaron sin dudar. Que el sábado siga siendo sagrado cuarenta años después de la cruz muestra que no fue anulado por la muerte de Cristo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 21:20, ¿qué significa ver a Jerusalén cercada de ejércitos?",
+              "respuestaCorrecta": "Que su destrucción ha llegado",
+              "distractores": [
+                "Que la paz se acerca según los escribas",
+                "Que el Mesías llega",
+                "Que vendrá el verano"
+              ],
+              "referencia": "Lucas 21:20",
+              "explicacion": "Entonces los de Judea debían huir."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el escape:",
+              "secuenciaCorrecta": [
+                "Cristo da la advertencia",
+                "Pasan cuarenta años",
+                "Ven Jerusalén cercada",
+                "Huyen a los montes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "La obediencia salvó la vida.",
+              "pergamino": "Paráfrasis del capítulo 69: Jesús pasó de la destrucción de Jerusalén al acontecimiento mayor: su venida. Entre ambos veía siglos de tinieblas para su iglesia, pero prometió acortar aquellos días por causa de los escogidos."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".....R......R.....",
+            ".....RR....RR.....",
+            ".....R......R.....",
+            ".....R......R.....",
+            ".R...R..RR..R...R.",
+            ".R...R..RR..R...R.",
+            "RRR..R.RRRR.R..RRR",
+            "RRR.RRRRRRRRRR.RRR",
+            "RRRRRRRRRRRRRRRRRR",
+            "RWRWRWRWRRWRWRWRWR",
+            "RRRRRRRRRRRRRRRRRR",
+            "RWRWRWRWRRWRWRWRWR",
+            "RRRRRRRRRRRRRRRRRR"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La señal de su venida",
+          "jefe": "LA VOZ DEL DESIERTO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una voz sin cuerpo que susurra desde una cámara oscura y atrae con luces falsas.",
+            "mentira": "«Está aquí, en el desierto; está allí, en la cámara.»",
+            "comoVencerlo": "Cristo viene de manera visible como el relámpago; velad y levantad la cabeza (cap. 69)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo será la venida del Hijo del hombre?",
+              "respuestaCorrecta": "Como el relámpago",
+              "distractores": [
+                "En secreto, en una cámara",
+                "En el desierto",
+                "Sin que nadie lo vea"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Se verá de oriente a occidente.",
+              "pergamino": "Paráfrasis del capítulo 69: Los falsos cristos arrastrarían a la gente al desierto o a las cámaras. Cristo aseguró que su venida no sería un secreto: sería visible, de un cabo del cielo al otro, y toda tribu lo vería."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 24:30):\n«Verán al Hijo del hombre que vendrá sobre las ____ del cielo.»",
+              "respuestaCorrecta": "nubes",
+              "distractores": [
+                "montañas",
+                "aguas",
+                "puertas"
+              ],
+              "referencia": "Mateo 24:30",
+              "explicacion": "Vendrá con poder y gloria."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué reveló Jesús acerca del día de su venida?",
+              "respuestaCorrecta": "Que nadie conoce día ni hora",
+              "distractores": [
+                "La fecha exacta",
+                "El año de la fiesta",
+                "Solo se lo dijo a Pedro allí"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Es un misterio de Dios.",
+              "pergamino": "Paráfrasis del capítulo 69: Si Cristo hubiese tenido libertad para revelar la fecha, no habría exhortado a una espera constante. Quienes trazan mapas del futuro se desvían del terreno del que el Señor nos amonestó."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 21:28, ¿qué debían hacer al comenzar estas cosas?",
+              "respuestaCorrecta": "Levantar sus cabezas",
+              "distractores": [
+                "Cerrar las puertas ya",
+                "Ayunar",
+                "Huir al mar"
+              ],
+              "referencia": "Lucas 21:28",
+              "explicacion": "Porque su redención estaba cerca."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena las señales de su venida:",
+              "secuenciaCorrecta": [
+                "Gran tribulación",
+                "El sol se oscurece",
+                "Aparece la señal del Hijo del hombre",
+                "Los ángeles reúnen a los escogidos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 69",
+              "explicacion": "Estas señales son para velar, no para temer.",
+              "pergamino": "Paráfrasis del capítulo 69: Los santos resucitarán incorruptibles y los vivos serán transformados. Un poco más y veremos al Rey en su hermosura: por eso Cristo dijo que miremos y levantemos la cabeza, porque nuestra redención está cerca."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            "..WWKKWWWWWWKKWW..",
+            "..WWKKWWWWWWKKWW..",
+            "..WWWWWWWWWWWWWW..",
+            "...WWWWWWWWWWWW...",
+            "....WWWWWWWWWW....",
+            ".....WWWWWWWW.....",
+            "......WWWWWW......",
+            ".......WWWW.......",
+            "........WW........",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

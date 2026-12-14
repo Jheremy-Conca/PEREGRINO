@@ -7,6 +7,12 @@ import {PG} from './ui.js'
 // tr = se desbloquea al transformarse un jefe (no al completar la creencia).
 export const AB={pista:'PISTA GRATIS',golpe:'GOLPE FUERTE',escudo:'ESCUDO',segunda:'SEGUNDA CHANCE',doble:'DOBLE PISTA',estrella:'ESTRELLA SEGURA',abierto:'LEER GRATIS',luzx:'LUZ EXTRA',paz:'MI PAZ'};
 export const ABD={pista:'una pista gratis',golpe:'tu próximo acierto es crítico: +10 de Luz',escudo:'te cubre del próximo error',segunda:'si fallas, vuelves a elegir sin que cuente como error',doble:'descartas dos respuestas malas',estrella:'tu primer error del nivel no te quita estrella',abierto:'se abre el pergamino y ganas +2 de Luz',luzx:'cada acierto del nivel da +3 de Luz extra',paz:'te cubre del próximo error y recuperas 1 vida'};
+// Otros dos aspectos de Jesús (no son jugables): en los capítulos de la pasión (74-80) y de la resurrección y ascensión (81-87) de El Deseado.
+// Solo cambian el dibujo: túnica sencilla y sobria en la pasión; túnica blanca con ceñidor dorado (y marco luminoso en la tarjeta) tras la resurrección.
+export const JESUS_ASPECTOS=[
+ {k:'jes_p',n:'JESÚS',v:{sk:'media',hair:'largo',hc:0x5a3b22,beard:'corta',bc:0x5a3b22,body:'larga',c1:0xb9ad94,c2:0x8a7a5a,c3:0x6b5a3a}},
+ {k:'jes_r',n:'JESÚS',v:{sk:'media',hair:'largo',hc:0x5a3b22,beard:'corta',bc:0x5a3b22,body:'larga',c1:0xfffbf0,c2:0xf2b632,c3:0xf2b632}}
+];
 export const HEROES=[
  {k:'jes',n:'JESÚS',t:'paz',why:"El Buen Pastor, el protagonista de toda la historia: «He aquí yo estoy con vosotros todos los días» (Mt 28:20).",v:{sk:'media',hair:'largo',hc:0x5a3b22,beard:'corta',bc:0x5a3b22,body:'larga',c1:0xf4f0e6,c2:0xc8323c,c3:0x2d4f9c,item:'cayado'}},
  {k:'moi',n:'MOISÉS',t:'pista',why:'Habló con Dios cara a cara (Éx 33:11).',v:{sk:'media',hair:'corto',hc:0xe9e4d6,head:'tela',hd:0xe8d9a8,hd2:0x8a5a2b,beard:'larga',bc:0xe9e4d6,body:'larga',c1:0x8a5a2b,c2:0x6b4a2b,c3:0x4a3220,item:'baculo'}},

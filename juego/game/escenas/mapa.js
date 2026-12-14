@@ -2,7 +2,7 @@
 import Phaser from 'phaser'
 import {BIBLIOTECA,ETQ,JK,music,sfx} from '../base.js'
 import {AJ,PG,T,btn,stars} from '../ui.js'
-import {jesusDtg,jesusVictoria,tarjetaJesus} from '../jesus_ui.js'
+import {aspectoJesus,jesusDtg,jesusVictoria,tarjetaJesus} from '../jesus_ui.js'
 // Escena Mapa: el camino con los 4 niveles de una creencia.
 export class Mapa extends Phaser.Scene{
  constructor(){super('Mapa')}
@@ -28,12 +28,12 @@ export class Mapa extends Phaser.Scene{
   const st=Math.max(0,S.findIndex(v=>v===0)),p0=P.pos[st<0?3:st];
   // Jesús espera al final del camino; al tocarlo, repite su palabra para esta unidad
   if(d.hero.k!=='jes'){
-   const j=P.add.image(326,150,'jes').setScale(.8).setDepth(4),jr=P.add.circle(326,150,30,0xf2b632,.1).setStrokeStyle(2,0xf2b632,.6).setDepth(3);
+   const asp=aspectoJesus(P.LB,d.b),j=P.add.image(326,150,asp.tex).setScale(.8).setDepth(4),jr=P.add.circle(326,150,30,asp.ring,.1).setStrokeStyle(2,asp.ring,.6).setDepth(3);
    T(P,326,188,'JESÚS',{fontSize:'7px',color:'#f2b632'});
    P.tweens.add({targets:jr,alpha:.4,scale:1.12,duration:900,yoyo:true,repeat:-1});
    P.tweens.add({targets:j,y:147,duration:900,yoyo:true,repeat:-1,ease:'Sine.easeInOut'});
    jr.setInteractive({useHandCursor:true}).on('pointerdown',()=>{if(P.jv)return;P.jv=true;sfx.click();
-    tarjetaJesus(P,(P.LB==='dtg'?jesusDtg(d.b):null)||jesusVictoria(P.LB,d.b,false),'mapa',()=>{P.jv=false})})
+    tarjetaJesus(P,(P.LB==='dtg'?jesusDtg(d.b):null)||jesusVictoria(P.LB,d.b,false),'mapa',()=>{P.jv=false},asp)})
   }
   P.hero=P.add.image(p0[0]-52,p0[1]+10,d.hero.k).setScale(.7).setDepth(5);
   P.tweens.add({targets:P.hero,scaleY:.74,duration:500,yoyo:true,repeat:-1});

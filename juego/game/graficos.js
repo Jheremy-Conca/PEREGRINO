@@ -1,6 +1,6 @@
 // Migrado de prototipo/js/graficos.js (módulo ES). No cambia la lógica del juego.
 import {F,R,W} from './base.js'
-import {HEROES} from './personajes.js'
+import {HEROES,JESUS_ASPECTOS} from './personajes.js'
 import {HH,HW,dibujarHeroe} from './arte_heroes.js'
 import {mkBosses} from './arte_jefes.js'
 // graficos.js: dibujos hechos en código (personajes y jefes).
@@ -23,7 +23,7 @@ export function pix(sc,key,rows){
 // mkBosses (los dibujos de los jefes) está en arte_jefes.js
 export function mkHeroes(sc){
  // Cada héroe se dibuja en 16 x 20 píxeles de 3 (48 x 60), ver arte_heroes.js
- HEROES.forEach(h=>{
+ HEROES.concat(JESUS_ASPECTOS).forEach(h=>{
   if(sc.textures.exists(h.k))return;
   const G=dibujarHeroe(h),g=sc.make.graphics({x:0,y:0,add:false});
   G.forEach((r,y)=>r.forEach((c,x)=>{if(c!=null){g.fillStyle(c,1);g.fillRect(x*3,y*3,3,3)}}));

@@ -5,7 +5,7 @@ import {HEROES,howUnlock,unlocked} from '../personajes.js'
 import {mkHeroes} from '../graficos.js'
 import {T,btn,recordarNav,stars} from '../ui.js'
 import {crearExamen} from './examen.js'
-import {jesusDtg,tarjetaJesus,yaVisto} from '../jesus_ui.js'
+import {aspectoJesus,jesusDtg,tarjetaJesus,yaVisto} from '../jesus_ui.js'
 import {CATALOGO} from './biblioteca.js'
 // Escena Preparación: elegir personaje y modo antes de jugar una unidad (o El Juicio).
 // SEL recuerda el personaje y el modo elegidos mientras dura la sesión.
@@ -60,7 +60,7 @@ export class Preparacion extends Phaser.Scene{
    music(true,d.libro||'creencias');
    if(P.EXM)P.scene.start('Batalla',{hero:SEL.hero,studio:SEL.studio,exam:crearExamen(d.libro)});
    else{const sig=()=>P.scene.start('Mapa',{hero:SEL.hero,libro:d.libro||'creencias',b:d.b,studio:SEL.studio}),j=d.libro==='dtg'?jesusDtg(d.b):null,k='dtg'+d.b;
-    if(j&&!yaVisto(k))tarjetaJesus(P,j,k,sig);else sig()}},'11px');
+    if(j&&!yaVisto(k))tarjetaJesus(P,j,k,sig,aspectoJesus('dtg',d.b));else sig()}},'11px');
   P.go.t.setColor('#1b1630');
   drawH()
  }

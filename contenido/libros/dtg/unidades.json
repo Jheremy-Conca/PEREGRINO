@@ -29174,6 +29174,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 76,
+      "nombre": "Judas",
+      "nombreCorto": "JUDAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Treinta Piezas",
+      "fuente": "Capítulo 76 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "piedra",
+      "piezaTexto": "Yo he pecado entregando la sangre inocente.",
+      "piezaReferencia": "Mateo 27:4",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El amor al dinero",
+          "jefe": "EL LADRÓN DE LA BOLSA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de capa oscura que cuenta monedas a escondidas mientras mira a sus compañeros.",
+            "mentira": "«Unas pocas monedas del fondo común no se echarán de menos.»",
+            "comoVencerlo": "Cristo advierte contra la avaricia que lleva a traicionar lo sagrado (cap. 76)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por cuánto entregó Judas a Jesús?",
+              "respuestaCorrecta": "Treinta piezas de plata",
+              "distractores": [
+                "Cien denarios",
+                "Diez talentos",
+                "Una bolsa de oro según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Era el precio de un esclavo.",
+              "pergamino": "Paráfrasis del capítulo 76: Por esa suma entregó al Señor de la gloria a la ignominia y a la muerte. Judas no había sido siempre bastante corrupto para algo así, pero había fomentado la avaricia hasta que dominó su vida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:16):\n«Y desde entonces buscaba ____ para entregarle.»",
+              "respuestaCorrecta": "oportunidad",
+              "distractores": [
+                "momento así",
+                "manera",
+                "excusa"
+              ],
+              "referencia": "Mateo 26:16",
+              "explicacion": "El pacto se hizo antes de la Pascua."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué había fomentado Judas hasta dominarlo?",
+              "respuestaCorrecta": "El espíritu de avaricia",
+              "distractores": [
+                "La ira",
+                "La envidia del cargo ya",
+                "La pereza"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "El amor al dinero superó su amor por Cristo.",
+              "pergamino": "Paráfrasis del capítulo 76: Al hacerse esclavo de un vicio, se entregó a Satanás para ser arrastrado a cualquier bajeza. Las pequeñas sumas que pasaban por sus manos como tesorero eran una continua tentación."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 13:29, ¿qué tenía Judas a su cargo?",
+              "respuestaCorrecta": "La bolsa",
+              "distractores": [
+                "El cordero",
+                "Las llaves",
+                "La copa"
+              ],
+              "referencia": "Juan 13:29",
+              "explicacion": "Por eso nadie sospechó su propósito."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino de Judas:",
+              "secuenciaCorrecta": [
+                "Se une a los discípulos",
+                "Recibe el cargo de tesorero",
+                "Se cobra del fondo común",
+                "Pacta la entrega con los sacerdotes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Cada paso fue dado a conciencia.",
+              "pergamino": "Paráfrasis del capítulo 76: Cristo lo puso donde pudiera ver y corregir su debilidad. Servir a otros podría haber desarrollado en él un espíritu desinteresado, pero alimentó su disposición avara."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKYYYYYYKKKKK.",
+            ".KKKKYYYYYYYYKKKK.",
+            ".KKKKYYYYYYYYKKKK.",
+            ".KKKKKYYYYYYKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Una ambición mal dirigida",
+          "jefe": "LA SOBERBIA DEL ADMINISTRADOR",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un hombre erguido sobre un taburete que mira a sus compañeros desde arriba.",
+            "mentira": "«Sin mí, esta obra no prosperaría.»",
+            "comoVencerlo": "Cristo llama a la entrega total, no a una ambición que critica y acusa (cap. 76)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo se veía Judas a sí mismo?",
+              "respuestaCorrecta": "El más capaz entre los doce",
+              "distractores": [
+                "El menos digno",
+                "Un siervo humilde",
+                "El discípulo amado según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Consideraba inferiores a sus hermanos.",
+              "pergamino": "Paráfrasis del capítulo 76: Pensaba que Pedro era impetuoso, Juan mal financista y Mateo demasiado meticuloso. Se lisonjeaba creyendo que la iglesia sufriría sin sus dotes, ciego a su propia debilidad."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 16:13):\n«No podéis servir a Dios y a las ____.»",
+              "respuestaCorrecta": "riquezas",
+              "distractores": [
+                "tradiciones",
+                "leyes",
+                "autoridades"
+              ],
+              "referencia": "Lucas 16:13",
+              "explicacion": "Un solo señor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué esperaba Judas de Jesús?",
+              "respuestaCorrecta": "Que reinara como rey en Jerusalén",
+              "distractores": [
+                "Que huyera",
+                "Que fundara un monasterio según los escribas",
+                "Que pagara impuestos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "La perspectiva de un puesto elevado lo había atraído.",
+              "pergamino": "Paráfrasis del capítulo 76: Le ofendía que Cristo repitiera que su reino no era de este mundo. Quería una guerra más agresiva y se sentía frustrado ante las pruebas que Jesús anunciaba."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Colosenses 3:5, ¿cómo llama Pablo a la avaricia?",
+              "respuestaCorrecta": "Idolatría",
+              "distractores": [
+                "Prudencia",
+                "Ahorro",
+                "Sabiduría"
+              ],
+              "referencia": "Colosenses 3:5",
+              "explicacion": "Hay que hacer morir lo terrenal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la caída interior:",
+              "secuenciaCorrecta": [
+                "Judas ve las obras de Cristo",
+                "Espera un reino terrenal",
+                "Se frustran sus esperanzas",
+                "Cultiva la crítica y la duda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "El corazón abierto a la duda fue presa del enemigo.",
+              "pergamino": "Paráfrasis del capítulo 76: Judas no llegó a negar que Jesús fuera el Hijo de Dios, pero dudaba y buscaba explicaciones. El enemigo le proporcionó motivos para la rebelión."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "....SSSSSSSSSS....",
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El plan de Judas",
+          "jefe": "EL CÁLCULO DEL TRAIDOR",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un tablero de piezas con una mano que mueve todas hacia un rey que no se defiende.",
+            "mentira": "«Lo obligaré a mostrar su poder y yo seré el primero en su reino.»",
+            "comoVencerlo": "Cristo revela que la traición no puede forzar su plan (cap. 76)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué creía Judas que ocurriría al entregarlo?",
+              "respuestaCorrecta": "Que Jesús escaparía y sería proclamado rey",
+              "distractores": [
+                "Que sería ejecutado",
+                "Que huiría a Egipto",
+                "Que reconciliaría a los sacerdotes según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Quería obligarlo a mostrar su poder.",
+              "pergamino": "Paráfrasis del capítulo 76: Judas pensaba que Jesús había escapado de tantas trampas que escaparía otra vez. Si el pueblo lo proclamaba rey, él habría puesto al rey en el trono y se aseguraría el primer puesto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 27:3):\n«Judas tornó las treinta piezas de plata a los príncipes de los sacerdotes y a los ____.»",
+              "respuestaCorrecta": "ancianos",
+              "distractores": [
+                "fariseos",
+                "escribas",
+                "levitas"
+              ],
+              "referencia": "Mateo 27:3",
+              "explicacion": "Al ver que Jesús era condenado."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué reveló la confesión de Judas?",
+              "respuestaCorrecta": "La perfidia de los sacerdotes",
+              "distractores": [
+                "La inocencia de los sacerdotes",
+                "El poder de Roma",
+                "La culpa de Pedro"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Era evidente que lo habían comprado.",
+              "pergamino": "Paráfrasis del capítulo 76: Judas corrió ante Caifás, tiró las monedas y gritó que había entregado sangre inocente. El sumo sacerdote respondió con desprecio, y su doblez quedó expuesta ante todos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 27:7, ¿qué compraron con las piezas?",
+              "respuestaCorrecta": "El campo del alfarero",
+              "distractores": [
+                "Un cordero según los escribas",
+                "Una viña",
+                "Una torre"
+              ],
+              "referencia": "Mateo 27:7",
+              "explicacion": "Para sepultura de los extranjeros."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el desengaño:",
+              "secuenciaCorrecta": [
+                "Judas cree que Jesús escapará",
+                "Ve que se deja atar",
+                "Confiesa que entregó sangre inocente",
+                "Los sacerdotes lo rechazan"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Jesús no le dirigió una palabra de condenación.",
+              "pergamino": "Paráfrasis del capítulo 76: Judas se echó a los pies de Cristo y lo reconoció como Hijo de Dios, pero su confesión fue arrancada por el miedo al juicio, no por dolor genuino de haber entregado al Inmaculado."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "KKKKKKKKKKKKKKKKKK",
+            "KWKWKWKWKKWKWKWKWK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KWKWKWKWKKWKWKWKWK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KWKWKWKWKKWKWKWKWK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KWKWKWKWKKWKWKWKWK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KWKWKRKWKKWKRKWKWK",
+            "KKKKKKKKKKKKKKKKKK",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Remordimiento sin arrepentimiento",
+          "jefe": "EL REMORDIMIENTO ESTÉRIL",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una sombra de manos vacías que cierra una puerta por dentro y no deja entrar la luz.",
+            "mentira": "«Ya es tarde: nadie podrá perdonarme.»",
+            "comoVencerlo": "Cristo ofrece misericordia al que confiesa y se aparta del pecado (cap. 76)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué faltó en Judas?",
+              "respuestaCorrecta": "Verdadero arrepentimiento",
+              "distractores": [
+                "Dinero según los escribas",
+                "Valor",
+                "Tiempo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Sintió remordimiento, no pesar por haber ofendido a Dios.",
+              "pergamino": "Paráfrasis del capítulo 76: Su confesión nació de una conciencia culpable, no de un dolor desgarrador por haber entregado al Santo. Quedó sin esperanza porque no se apoyó en la misericordia de quien podía perdonarlo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Proverbios 28:13):\n«El que los confiesa y se aparta, alcanzará ____.»",
+              "respuestaCorrecta": "misericordia",
+              "distractores": [
+                "riquezas así",
+                "honra",
+                "descanso"
+              ],
+              "referencia": "Proverbios 28:13",
+              "explicacion": "El que encubre sus pecados no prosperará."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué advertencia deja la historia de Judas?",
+              "respuestaCorrecta": "Los cometidos sagrados no se traicionan",
+              "distractores": [
+                "Evitar a los ricos",
+                "Callar siempre",
+                "Desconfiar de los discípulos según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Su carácter fue expuesto con un propósito.",
+              "pergamino": "Paráfrasis del capítulo 76: Su desenmascaramiento al mundo sirve de advertencia a todos los que, como él, traicionen cometidos sagrados. Pudo haber sido honrado entre los doce; eligió otro camino."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según el Salmo 41:9, ¿quién alzó el calcañar contra el ungido?",
+              "respuestaCorrecta": "El que comía de su pan",
+              "distractores": [
+                "Un rey extranjero allí",
+                "Un juez injusto",
+                "Un falso profeta"
+              ],
+              "referencia": "Salmo 41:9",
+              "explicacion": "Una profecía cumplida en el aposento alto."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el final de Judas:",
+              "secuenciaCorrecta": [
+                "Pide perdón a los sacerdotes",
+                "Es rechazado con desdén",
+                "Arroja las monedas en el templo",
+                "Se aparta sin hallar salida"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 76",
+              "explicacion": "Cristo no lo había abandonado hasta el final.",
+              "pergamino": "Paráfrasis del capítulo 76: Hasta el último momento tuvo oportunidades: el lavamiento de los pies, la cena, el beso en el huerto. Rechazó cada una, y la puerta del arrepentimiento se cerró por su propia decisión."
+            }
+          ],
+          "dibujo": [
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKSSSSSSSSSSKKK.",
+            ".KKSSSSSSSSSSSSKK.",
+            ".KKSSKSSKKSSKSSKK.",
+            ".KKSSSSSSSSSSSSKK.",
+            ".KKKSSSSSSSSSSKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 77,
+      "nombre": "En el tribunal de Pilato",
+      "nombreCorto": "EN EL TRIBUNAL DE PILATO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Manto de Púrpura",
+      "fuente": "Capítulo 77 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "vestidura",
+      "piezaTexto": "Ninguna culpa hallo en este hombre.",
+      "piezaReferencia": "Lucas 23:4",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Ante el gobernador",
+          "jefe": "LA CONTAMINACIÓN CEREMONIAL",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un grupo de sacerdotes de manto impecable que se detiene en el umbral de un tribunal con las manos manchadas.",
+            "mentira": "«No entraremos para no contaminarnos; el crimen es otra cosa.»",
+            "comoVencerlo": "Cristo, el verdadero Cordero, comparece ante un juez que no halla culpa (cap. 77)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué los sacerdotes no entraron al tribunal?",
+              "respuestaCorrecta": "Por no contaminarse antes de la Pascua",
+              "distractores": [
+                "Por temor a Roma",
+                "Por falta de permiso según los escribas",
+                "Por la hora temprana"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "No veían que el odio había contaminado sus corazones.",
+              "pergamino": "Paráfrasis del capítulo 77: Según su ley ceremonial, entrar al tribunal romano les impediría tomar parte en la fiesta. En su ceguera, no veían que Cristo era el verdadero Cordero pascual y que lo estaban rechazando."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 18:38):\n«Yo no hallo en él ningún ____.»",
+              "respuestaCorrecta": "crimen",
+              "distractores": [
+                "indicio",
+                "cargo",
+                "testigo"
+              ],
+              "referencia": "Juan 18:38",
+              "explicacion": "Pilato lo dijo a los judíos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué vio Pilato en Jesús?",
+              "respuestaCorrecta": "Bondad y nobleza",
+              "distractores": [
+                "Miedo",
+                "Desafío según los escribas",
+                "Culpa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Nunca había visto un criminal así.",
+              "pergamino": "Paráfrasis del capítulo 77: Había tratado con toda clase de criminales, pero nunca con un hombre de tanta serenidad y dignidad. En su rostro no había rastro de culpa: llevaba la firma del cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 23:2, ¿qué decían los acusadores que Jesús se hacía?",
+              "respuestaCorrecta": "Rey",
+              "distractores": [
+                "Sacerdote",
+                "Juez",
+                "Emperador"
+              ],
+              "referencia": "Lucas 23:2",
+              "explicacion": "Y que prohibía dar tributo a César."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el comienzo del proceso:",
+              "secuenciaCorrecta": [
+                "Los judíos traen a Jesús a Pilato",
+                "Pilato pide la acusación",
+                "Responden: si no fuera malhechor",
+                "Pilato examina al preso"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "La justicia exigía liberarlo de inmediato.",
+              "pergamino": "Paráfrasis del capítulo 77: Pilato sabía que los judíos acusaban por odio y prejuicio. Pero temió el tumulto y buscó una salida que no exigiera un acto de justicia valiente."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWRRWWWWWWWWRRWW.",
+            ".WWRRRWWWWWWRRRWW.",
+            ".WWWRRWWWWWWRRWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Ante Herodes",
+          "jefe": "LA CURIOSIDAD DE HERODES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un rey de corona torcida que mira a un preso mudo con ojos ansiosos de espectáculo.",
+            "mentira": "«Haz un milagro y te soltaré.»",
+            "comoVencerlo": "Cristo calla ante quien despreció la luz y manchó sus manos de sangre (cap. 77)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué esperaba Herodes de Jesús?",
+              "respuestaCorrecta": "Ver alguna señal",
+              "distractores": [
+                "Una confesión ya",
+                "Una defensa",
+                "Un pago"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Hacía mucho que deseaba verle.",
+              "pergamino": "Paráfrasis del capítulo 77: Había oído de él muchas cosas y esperaba presenciar un milagro. También quería olvidar la cabeza de Juan el Bautista, aquel recuerdo que lo atormentaba."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 23:9):\n«Y le interrogaba con muchas palabras; mas él nada le ____.»",
+              "respuestaCorrecta": "respondió",
+              "distractores": [
+                "negó",
+                "pidió así",
+                "dijo"
+              ],
+              "referencia": "Lucas 23:9",
+              "explicacion": "El silencio de Jesús fue total."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué calló Jesús ante Herodes?",
+              "respuestaCorrecta": "Herodes había despreciado la luz",
+              "distractores": [
+                "No entendía su idioma según los escribas",
+                "Estaba enfermo",
+                "Esperaba a Pilato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Ya había matado al mensajero que lo llamaba al arrepentimiento.",
+              "pergamino": "Paráfrasis del capítulo 77: El Salvador no tenía una palabra para quien había endurecido su corazón. Permaneció como quien no oyese ni viese nada, y Herodes, frustrado, se burló de él."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 23:11, ¿qué hizo Herodes con sus soldados?",
+              "respuestaCorrecta": "Lo despreciaron y escarnecieron",
+              "distractores": [
+                "Lo honraron",
+                "Lo liberaron según los escribas",
+                "Lo adoraron"
+              ],
+              "referencia": "Lucas 23:11",
+              "explicacion": "Y lo devolvieron a Pilato."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el viaje:",
+              "secuenciaCorrecta": [
+                "Pilato envía a Jesús a Herodes",
+                "Herodes pide un milagro",
+                "Jesús guarda silencio",
+                "Lo devuelven a Pilato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Dos enemigos se hicieron amigos ese día.",
+              "pergamino": "Paráfrasis del capítulo 77: Pilato y Herodes, enemistados antes, se reconciliaron con motivo del juicio. Ninguno de los dos halló culpa en Jesús, y ninguno se atrevió a liberarlo."
+            }
+          ],
+          "dibujo": [
+            ".....Y.Y..Y.Y.....",
+            "....YYYYYYYYYY....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...RRRRRRRRRRRR...",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRYRRRRRRRRYRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Barrabás",
+          "jefe": "LA ELECCIÓN DE LA TURBA",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Una multitud que levanta los brazos y un hombre encadenado que sonríe en medio de ella.",
+            "mentira": "«Suelta a uno de los nuestros; el justo que calle.»",
+            "comoVencerlo": "Cristo carga la elección de los hombres y sufre en lugar del culpable (cap. 77)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién pidió la turba que soltaran?",
+              "respuestaCorrecta": "A Barrabás",
+              "distractores": [
+                "A Jesús",
+                "A los dos ya",
+                "A ninguno"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Era un hombre bajo sentencia de muerte.",
+              "pergamino": "Paráfrasis del capítulo 77: Barrabás había provocado sedición y vivido del robo con un manto de entusiasmo religioso. Pilato esperaba que el pueblo, comparándolo con Jesús, sintiera simpatía por el inocente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 27:22):\n«¿Qué, pues, haré de Jesús, llamado el Cristo? Dícenle todos: Sea ____.»",
+              "respuestaCorrecta": "crucificado",
+              "distractores": [
+                "castigado",
+                "desterrado ya",
+                "azotado"
+              ],
+              "referencia": "Mateo 27:22",
+              "explicacion": "La turba rugió como demonios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le advirtió la esposa de Pilato?",
+              "respuestaCorrecta": "No tengas que ver con aquel justo",
+              "distractores": [
+                "Que lo condenara pronto según los escribas",
+                "Que huyera de Judea",
+                "Que lo enviara a Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Había sufrido mucho en sueños por causa de él.",
+              "pergamino": "Paráfrasis del capítulo 77: Un mensajero se abrió paso entre la multitud y le entregó la carta de su esposa. El rostro de Pilato palideció, pero seguía dividido entre su conciencia y su miedo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 27:24, ¿qué hizo Pilato con sus manos?",
+              "respuestaCorrecta": "Las lavó delante del pueblo",
+              "distractores": [
+                "Las alzó",
+                "Las ató",
+                "Las escondió según los escribas"
+              ],
+              "referencia": "Mateo 27:24",
+              "explicacion": "Dijo: Inocente soy de la sangre de este justo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la elección:",
+              "secuenciaCorrecta": [
+                "Pilato ofrece escoger entre dos",
+                "La turba pide a Barrabás",
+                "Pilato lava sus manos",
+                "Entrega a Jesús para ser crucificado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Lavarse las manos no lo libró de su responsabilidad.",
+              "pergamino": "Paráfrasis del capítulo 77: Era demasiado tarde para razonar: la turba no quería pruebas de inocencia, sino una condena. Pilato cedió a la presión en contra de su conciencia y de la justicia."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            ".S.S.S.S..S.S.S.S.",
+            ".S.S.S.S..S.S.S.S.",
+            ".S.S.S.S..S.S.S.S.",
+            "SSSSSSSSSSSSSSSSSS",
+            "SSSSSSSSSSSSSSSSSS",
+            ".RRRRRRR..RRRRRRR.",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRR..RRRRRRR.",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRR..RRRRRRR.",
+            "RRRRRRRRRRRRRRRRRR"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "¡He aquí el hombre!",
+          "jefe": "LA FIDELIDAD FINGIDA A CÉSAR",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un sacerdote con una corona rota de César sobre el pecho que ríe en voz baja.",
+            "mentira": "«No tenemos más rey que César.»",
+            "comoVencerlo": "Cristo, coronado de espinas, sigue siendo Rey y Juez de toda la tierra (cap. 77)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le dijeron a Pilato para forzarlo a condenar a Jesús?",
+              "respuestaCorrecta": "Que no era amigo de César",
+              "distractores": [
+                "Que habría una rebelión armada",
+                "Que escribirían a Herodes",
+                "Que quemarían el pretorio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Tocaron su punto más débil.",
+              "pergamino": "Paráfrasis del capítulo 77: Pilato sabía que su puesto peligraba y que un informe así lo arruinaría. Los judíos, que odiaban a Roma, fingían lealtad solo para lograr su propósito cruel."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 19:5):\n«Y salió Jesús, llevando la corona de espinas y el vestido de ____.»",
+              "respuestaCorrecta": "púrpura",
+              "distractores": [
+                "oro",
+                "seda ya",
+                "luto"
+              ],
+              "referencia": "Juan 19:5",
+              "explicacion": "Pilato dijo: ¡He aquí el hombre!"
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo Jesús acerca de la potestad de Pilato?",
+              "respuestaCorrecta": "Le fue dada de arriba",
+              "distractores": [
+                "Era absoluta",
+                "Venía de César según los escribas",
+                "No existía"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Mayor pecado tenía quien lo había entregado.",
+              "pergamino": "Paráfrasis del capítulo 77: Aun en medio de su dolor, el Salvador disculpó en lo posible el acto del gobernador. La mayor culpabilidad era de quienes habían recibido más luz: los dirigentes de Israel."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 19:15, ¿qué dijeron los sacerdotes?",
+              "respuestaCorrecta": "No tenemos rey sino a César",
+              "distractores": [
+                "Nuestro rey es Jehová según los escribas",
+                "Soltad al Rey",
+                "Que reine Barrabás"
+              ],
+              "referencia": "Juan 19:15",
+              "explicacion": "Renunciaron a la esperanza de Israel."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el final del juicio:",
+              "secuenciaCorrecta": [
+                "Flagelan a Jesús",
+                "Lo visten de manto y corona de espinas",
+                "Pilato lo muestra a la turba",
+                "Los sacerdotes claman: ¡Crucifícale!"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 77",
+              "explicacion": "Cristo sufrió en silencio.",
+              "pergamino": "Paráfrasis del capítulo 77: Después de ser azotado, extenuado y cubierto de heridas, fue vestido con un manto de burla. La turba no se conmovió; la sentencia ya estaba decidida en sus corazones."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....Y.Y.YY.Y.Y....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 78,
+      "nombre": "El Calvario",
+      "nombreCorto": "EL CALVARIO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Paraíso Prometido",
+      "fuente": "Capítulo 78 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol2",
+      "piezaTexto": "De cierto te digo que hoy estarás conmigo en el paraíso.",
+      "piezaReferencia": "Lucas 23:43",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Fuera de la puerta",
+          "jefe": "LA CRUZ DE BARRABÁS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una cruz de madera tosca sobre un camino polvoriento, con una sombra más grande detrás.",
+            "mentira": "«Esa cruz era para otro.»",
+            "comoVencerlo": "Cristo carga la maldición de la ley fuera de la puerta (cap. 78)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Dónde fue crucificado Jesús?",
+              "respuestaCorrecta": "Fuera de la puerta de la ciudad",
+              "distractores": [
+                "En el templo",
+                "En el pretorio",
+                "Dentro de las murallas según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Murió donde eran ejecutados los criminales.",
+              "pergamino": "Paráfrasis del capítulo 78: Así como Adán y Eva fueron desterrados del Edén, Cristo, como nuestro sustituto, sufrió fuera de los límites de Jerusalén. Se hizo maldición por nosotros para redimirnos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Hebreos 13:12):\n«Jesús, para santificar al pueblo por su propia sangre, padeció fuera de la ____.»",
+              "respuestaCorrecta": "puerta",
+              "distractores": [
+                "ciudad",
+                "fiesta",
+                "ley"
+              ],
+              "referencia": "Hebreos 13:12",
+              "explicacion": "Un lugar de ejecución."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué cruz le pusieron a Jesús?",
+              "respuestaCorrecta": "La preparada para Barrabás",
+              "distractores": [
+                "Una nueva",
+                "La del ladrón arrepentido ya",
+                "Una de olivo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Cayó desfallecido bajo su peso.",
+              "pergamino": "Paráfrasis del capítulo 78: Después de la cena de Pascua no había tomado alimento ni bebida, había pasado la noche en agonía y había sido azotado dos veces. La naturaleza humana no pudo más, y cayó bajo la carga."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 23:26, ¿quién llevó la cruz tras Jesús?",
+              "respuestaCorrecta": "Simón de Cirene",
+              "distractores": [
+                "Pedro",
+                "José de Arimatea",
+                "Barrabás"
+              ],
+              "referencia": "Lucas 23:26",
+              "explicacion": "Un forastero que volvía del campo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino:",
+              "secuenciaCorrecta": [
+                "Lo sacan del pretorio con la cruz",
+                "Cae desfallecido bajo el peso",
+                "Obligan a Simón cireneo a llevarla",
+                "Llegan al lugar de la Calavera"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Nadie quería cargar la humillante carga.",
+              "pergamino": "Paráfrasis del capítulo 78: Los judíos no podían hacerlo sin contaminarse para la Pascua, y entre la turba nadie quiso rebajarse. Un forastero fue tomado para llevarla."
+            }
+          ],
+          "dibujo": [
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            "....NNNNNNNNNN...."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Perdónalos",
+          "jefe": "LA BURLA DE LOS SACERDOTES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un grupo de sacerdotes con la cabeza echada atrás que se ríen al pie de una cruz.",
+            "mentira": "«A otros salvó; que se salve a sí mismo.»",
+            "comoVencerlo": "Cristo ora por sus verdugos y abre el perdón a todos (cap. 78)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió Jesús por sus verdugos?",
+              "respuestaCorrecta": "Que los perdonaran",
+              "distractores": [
+                "Que los castigaran",
+                "Que los olvidaran",
+                "Que lo salvaran"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "No invocó maldición ni venganza.",
+              "pergamino": "Paráfrasis del capítulo 78: Se compadeció de ellos en su ignorancia y culpa. Esa oración abarcaba al mundo: a todo pecador que hubiera vivido o fuera a vivir hasta el fin del tiempo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 23:34):\n«Padre, perdónalos, porque no saben lo que ____.»",
+              "respuestaCorrecta": "hacen",
+              "distractores": [
+                "dicen",
+                "piden",
+                "oyen"
+              ],
+              "referencia": "Lucas 23:34",
+              "explicacion": "Una oración por sus enemigos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué decía la inscripción sobre la cruz?",
+              "respuestaCorrecta": "Jesús Nazareno, Rey de los Judíos",
+              "distractores": [
+                "Jesús, Hijo de David según los escribas",
+                "El Mesías de Israel",
+                "Jesús, el Profeta"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Pilato la escribió y no la cambió.",
+              "pergamino": "Paráfrasis del capítulo 78: Los sacerdotes pidieron que se cambiara, pero Pilato respondió: Lo que he escrito, he escrito. Un poder superior dirigió esa inscripción para que miles de visitantes la leyeran."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 19:20, ¿en qué idiomas estaba escrita?",
+              "respuestaCorrecta": "Hebreo, griego y latín",
+              "distractores": [
+                "Solo arameo",
+                "Arameo y persa",
+                "Egipcio y fenicio allí"
+              ],
+              "referencia": "Juan 19:20",
+              "explicacion": "Para que todos pudieran leerla."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la crucifixión:",
+              "secuenciaCorrecta": [
+                "Clavan a Jesús en la cruz",
+                "Él ora por sus verdugos",
+                "Pilato escribe el título",
+                "Los soldados echan suertes sobre su ropa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Todo se cumplió según las Escrituras.",
+              "pergamino": "Paráfrasis del capítulo 78: Los soldados se repartieron las ropas del Salvador, como había profetizado el salmista. Los sacerdotes, ciegos de odio, se burlaron mientras él oraba por su perdón."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SRRRSSRRRS....",
+            "....SSSSSSSSSS....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "SWWWWWWWWWWWWWWWWS",
+            "SWWWWWWWWWWWWWWWWS",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El ladrón arrepentido",
+          "jefe": "EL ESCARNIO DEL CRUCIFICADO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Una figura que sacude la cabeza y saca la lengua ante una cruz silenciosa.",
+            "mentira": "«Si eres el Cristo, sálvate y sálvanos.»",
+            "comoVencerlo": "Cristo recibe al ladrón que cree en el último momento (cap. 78)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidió el ladrón arrepentido?",
+              "respuestaCorrecta": "Que se acordara de él",
+              "distractores": [
+                "Que lo bajara",
+                "Que lo sanara",
+                "Que lo vengara según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Reconoció su culpa y la inocencia de Jesús.",
+              "pergamino": "Paráfrasis del capítulo 78: El Espíritu Santo iluminó su mente. En Jesús magullado y escarnecido vio al Cordero de Dios que quita el pecado del mundo, y su alma desamparada se aferró a un Salvador moribundo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 23:42):\n«Señor, acuérdate de mí cuando vinieres en tu ____.»",
+              "respuestaCorrecta": "reino",
+              "distractores": [
+                "gloria",
+                "templo",
+                "trono"
+              ],
+              "referencia": "Lucas 23:42",
+              "explicacion": "Una fe expresada en el último instante."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué promesa recibió?",
+              "respuestaCorrecta": "Estarás conmigo en el paraíso",
+              "distractores": [
+                "Serás libre mañana",
+                "Serás rico",
+                "Serás sumo sacerdote según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "La respuesta fue suave y llena de poder.",
+              "pergamino": "Paráfrasis del capítulo 78: En medio de las burlas de los dirigentes y de la duda de sus discípulos, un ladrón llamó a Jesús Señor. Esa expresión de fe fue una gran alegría para el Salvador moribundo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 23:40, ¿qué preguntó el ladrón a su compañero?",
+              "respuestaCorrecta": "Si no temía a Dios",
+              "distractores": [
+                "Dónde estaba el rey",
+                "Quién era Jesús",
+                "Cuánto faltaba"
+              ],
+              "referencia": "Lucas 23:40",
+              "explicacion": "Estaba en la misma condenación."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo:",
+              "secuenciaCorrecta": [
+                "Los dos ladrones insultan",
+                "Uno recapacita y teme a Dios",
+                "Pide acordarse de él",
+                "Jesús le promete el paraíso"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Se salvó a la undécima hora.",
+              "pergamino": "Paráfrasis del capítulo 78: Nadie le reconoció como Señor mientras pendía de la cruz, excepto aquel hombre. Así se cumplió que la salvación está al alcance del que cree, aun en el último momento."
+            }
+          ],
+          "dibujo": [
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "...KSSSSSSSSSSK...",
+            "...KSKSSKKSSKSK...",
+            "...KSSSSSSSSSSK...",
+            "...KSRRSSSSRRSK...",
+            "....KSSSSSSSSK....",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Las tinieblas sobre la tierra",
+          "jefe": "EL ABANDONO APARENTE",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una nube negra con un rayo que cae sobre una cruz solitaria.",
+            "mentira": "«Aun el Padre lo ha dejado: no hay esperanza.»",
+            "comoVencerlo": "Cristo bebe la copa hasta el fondo y el Padre vela su agonía (cap. 78)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué ocurrió al mediodía?",
+              "respuestaCorrecta": "Tinieblas sobre toda la tierra",
+              "distractores": [
+                "Un gran terremoto",
+                "Una lluvia de fuego según los escribas",
+                "Una luna roja"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "No era un eclipse ni causa natural.",
+              "pergamino": "Paráfrasis del capítulo 78: Una oscuridad profunda rodeó la cruz, como medianoche sin luna ni estrellas. Fue un testimonio milagroso para confirmar la fe de generaciones futuras, y los enemigos callaron aterrados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 27:46):\n«Dios mío, Dios mío, ¿por qué me has ____?»",
+              "respuestaCorrecta": "desamparado",
+              "distractores": [
+                "olvidado",
+                "negado",
+                "rechazado ya"
+              ],
+              "referencia": "Mateo 27:46",
+              "explicacion": "Su clamor en medio de las tinieblas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué se ocultó la presencia de Dios?",
+              "respuestaCorrecta": "Para velar la agonía de su Hijo",
+              "distractores": [
+                "Por ira contra los judíos según los escribas",
+                "Porque se retiró",
+                "Para castigar a Roma"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "Si hubiera fulgurado, habría destruido a los espectadores.",
+              "pergamino": "Paráfrasis del capítulo 78: El Padre estaba con su Hijo, pero su presencia no se reveló. Cristo pisó solo el lagar. Con esa oscuridad, Dios veló misericordiosamente la última agonía de su Hijo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 19:26, ¿a quién encargó Jesús el cuidado de su madre?",
+              "respuestaCorrecta": "Al discípulo amado",
+              "distractores": [
+                "A Pedro según los escribas",
+                "A José",
+                "A Tomás"
+              ],
+              "referencia": "Juan 19:26",
+              "explicacion": "Aun en la cruz pensó en los suyos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la agonía:",
+              "secuenciaCorrecta": [
+                "Cuelga en la cruz",
+                "Cae oscuridad sobre la tierra",
+                "Clama: ¿Por qué me has desamparado?",
+                "Entrega su vida al Padre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 78",
+              "explicacion": "El pecado de todos pesó sobre él.",
+              "pergamino": "Paráfrasis del capítulo 78: El sentido del pecado, que atraía la ira del Padre sobre él como sustituto del hombre, hizo tan amarga la copa que bebía. Las huestes del cielo velaron sus rostros ante aquel espectáculo."
+            }
+          ],
+          "dibujo": [
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKYYYYKKKKKKK",
+            "KKKKKKYYKKYYKKKKKK",
+            "KKKKKYYYKKYYYKKKKK",
+            "KKKKKKYKKKKYKKKKKK",
+            ".....KKKKKKKK.....",
+            ".....KKKKKKKK.....",
+            "NNNNNNNNNNNNNNNNNN",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN....."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

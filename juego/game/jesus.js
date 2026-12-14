@@ -407,5 +407,35 @@ export const JESUS={
  "gran": {
   "r": "Mateo 25:23",
   "t": "Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor."
- }
+ },
+ "yosoy": [
+  {
+   "r": "Juan 6:35",
+   "t": "Yo soy el pan de vida."
+  },
+  {
+   "r": "Juan 8:12",
+   "t": "Yo soy la luz del mundo."
+  },
+  {
+   "r": "Juan 10:9",
+   "t": "Yo soy la puerta."
+  },
+  {
+   "r": "Juan 10:11",
+   "t": "Yo soy el buen pastor."
+  },
+  {
+   "r": "Juan 11:25",
+   "t": "Yo soy la resurrección y la vida."
+  },
+  {
+   "r": "Juan 14:6",
+   "t": "Yo soy el camino, y la verdad, y la vida."
+  },
+  {
+   "r": "Juan 15:1",
+   "t": "Yo soy la vid verdadera."
+  }
+ ]
 }

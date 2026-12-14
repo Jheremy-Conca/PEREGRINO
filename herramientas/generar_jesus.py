@@ -21,6 +21,10 @@ DTG = ["Juan 14:9", "Juan 5:39", "Mateo 5:17", "Juan 3:17", "Marcos 10:45", "Apo
 # al ganar una unidad (se reparten según el número de la unidad)
 VICT = ["Juan 16:33", "Mateo 25:21", "Juan 14:27", "Juan 15:11", "Juan 10:10", "Lucas 12:32", "Apocalipsis 3:21", "Juan 15:9",
  "Juan 12:26", "Mateo 28:20", "Juan 6:37", "Juan 14:6"]
+# los siete «Yo soy» del evangelio de Juan (para el pergamino de Jesús en el Libro del Peregrino)
+YOSOY = [("Juan 6:35", "Yo soy el pan de vida"), ("Juan 8:12", "Yo soy la luz del mundo"), ("Juan 10:9", "Yo soy la puerta"),
+ ("Juan 10:11", "Yo soy el buen pastor"), ("Juan 11:25", "Yo soy la resurrección y la vida"),
+ ("Juan 14:6", "Yo soy el camino, y la verdad, y la vida"), ("Juan 15:1", "Yo soy la vid verdadera")]
 JUICIO = "Juan 8:32"
 GRAN = "Mateo 25:23"
 
@@ -72,8 +76,13 @@ def p(ref):
     if len(t) > 260: sys.exit("demasiado larga (%d): %s" % (len(t), ref))
     return {"r": ref, "t": t}
 
+def yo(ref, frase):
+    t = re.sub(r"\s+", " ", pasaje(ref) or "")
+    if frase not in t: sys.exit("«Yo soy» no está en " + ref)
+    return {"r": ref, "t": frase + "."}
+
 assert len(DTG) == 87, len(DTG)
-datos = {"dtg": [p(r) for r in DTG], "vict": [p(r) for r in VICT], "juicio": p(JUICIO), "gran": p(GRAN)}
+datos = {"dtg": [p(r) for r in DTG], "vict": [p(r) for r in VICT], "juicio": p(JUICIO), "gran": p(GRAN), "yosoy": [yo(r, f) for r, f in YOSOY]}
 js = "// Generado por herramientas/generar_jesus.py (texto: Reina-Valera 1909). No editar a mano.\nexport const JESUS=" + json.dumps(datos, ensure_ascii=False, indent=1) + "\n"
 (Path(__file__).resolve().parent.parent / "juego" / "game" / "jesus.js").write_text(js, encoding="utf-8")
 print("ok", max(len(x["t"]) for x in datos["dtg"]), "caracteres máx.")

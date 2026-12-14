@@ -4,6 +4,7 @@ import {BIBLIOTECA,ETQ,H,JK,W,sfx} from '../base.js'
 import {ABD,HEROES,howUnlock,unlocked} from '../personajes.js'
 import {mkHeroes} from '../graficos.js'
 import {PG,T,btn,stars} from '../ui.js'
+import {JESUS} from '../jesus.js'
 // Escena Libro: «El Libro del Peregrino». Guarda el pergamino de cada figura ya descubierta:
 // héroes desbloqueados, jefes transformados y jefes derrotados, por secciones.
 // Un jefe se descubre al vencer su nivel; un héroe, al desbloquearlo.
@@ -84,9 +85,9 @@ export class Libro extends Phaser.Scene{
   it.push(P.add.rectangle(180,316,336,592,0xf4e4bc).setStrokeStyle(4,0x8a5a2b));
   let nm,sub,body;
   if(e.tipo==='heroe'){const h=e.h;
-   it.push(P.add.image(180,90,h.k).setScale(1.9));
-   nm=h.n;sub='HÉROE · '+h.ab.replace('\n',' ');
-   body=h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BIBLIOTECA[h.u.libro||'creencias'][h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
+   it.push(P.add.image(180,84,h.k).setScale(1.7));
+   nm=h.n;sub=h.k==='jes'?'EL PROTAGONISTA · HABILIDAD: '+h.ab.replace('\n',' '):'HÉROE · '+h.ab.replace('\n',' ');
+   body=h.k==='jes'?h.why+'\n\nSiete veces dijo «Yo soy» en el evangelio de Juan:\n'+JESUS.yosoy.map(x=>'· '+x.t.replace('.','')+' ('+x.r+')').join('\n')+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\nTe acompaña desde el inicio del camino.':h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BIBLIOTECA[h.u.libro||'creencias'][h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
   else{const t=e.t;
    if(t.tr){it.push(P.add.image(110,88,e.id).setScale(.75),P.add.image(250,88,e.id+'t').setScale(.75));
     it.push(T(P,180,88,'>',{fontSize:'14px',color:'#8a5a2b'}))}

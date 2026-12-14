@@ -85,20 +85,20 @@ export class Libro extends Phaser.Scene{
   it.push(P.add.rectangle(180,316,336,592,0xf4e4bc).setStrokeStyle(4,0x8a5a2b));
   let nm,sub,body;
   if(e.tipo==='heroe'){const h=e.h;
-   it.push(P.add.image(180,84,h.k).setScale(1.7));
+   it.push(P.add.image(180,80,h.k).setScale(1.5));
    nm=h.n;sub=h.k==='jes'?'EL PROTAGONISTA · HABILIDAD: '+h.ab.replace('\n',' '):'HÉROE · '+h.ab.replace('\n',' ');
    body=h.k==='jes'?h.why+'\n\nSiete veces dijo «Yo soy» en el evangelio de Juan:\n'+JESUS.yosoy.map(x=>'· '+x.t.replace('.','')+' ('+x.r+')').join('\n')+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\nTe acompaña desde el inicio del camino.':h.why+'\n\nHabilidad: '+ABD[h.t]+' (una vez por nivel).\n\n'+(h.u?'Se une a ti al completar la creencia '+(h.u.b+1)+' ('+BIBLIOTECA[h.u.libro||'creencias'][h.u.b].n+').':'Te acompaña desde el inicio del camino.')}
   else{const t=e.t;
-   const ajusta=im=>im.setScale(Math.min(.9,90/im.height));
-   if(t.tr){it.push(ajusta(P.add.image(110,84,e.id)).setScale(Math.min(.75,90/P.textures.get(e.id).getSourceImage().height)),ajusta(P.add.image(250,84,e.id+'t')).setScale(Math.min(.75,90/P.textures.get(e.id+'t').getSourceImage().height)));
-    it.push(T(P,180,84,'>',{fontSize:'14px',color:'#8a5a2b'}))}
-   else it.push(ajusta(P.add.image(180,84,e.id)));
+   const ajusta=im=>im.setScale(Math.min(.9,80/im.height));
+   if(t.tr){it.push(ajusta(P.add.image(110,80,e.id)).setScale(Math.min(.75,80/P.textures.get(e.id).getSourceImage().height)),ajusta(P.add.image(250,80,e.id+'t')).setScale(Math.min(.75,80/P.textures.get(e.id+'t').getSourceImage().height)));
+    it.push(T(P,180,80,'>',{fontSize:'14px',color:'#8a5a2b'}))}
+   else it.push(ajusta(P.add.image(180,80,e.id)));
    nm=t.e;sub=(ETQ[e.L]||'unidad').toUpperCase()+' '+(e.bi+1)+' · NIVEL '+(e.lv+1)+' · '+t.s.toUpperCase();
    body=t.ef+(t.tr?'\n\n'+t.tr+(e.h?' Ahora juega contigo: '+e.h.n+' ('+e.h.ab.replace('\n',' ')+').':''):'')}
-  it.push(T(P,180,142,nm,{fontSize:'10px',color:'#8a2b2b',wordWrap:{width:300},lineSpacing:4}));
-  it.push(T(P,180,166,sub,{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:300},lineSpacing:4}).setOrigin(.5,0));
+  it.push(T(P,180,150,nm,{fontSize:'10px',color:'#8a2b2b',wordWrap:{width:300},lineSpacing:4}));
+  it.push(T(P,180,176,sub,{fontSize:'7px',color:'#6b4a2b',wordWrap:{width:300},lineSpacing:4}).setOrigin(.5,0));
   const tb=T(P,180,0,body,{fontSize:'8px',color:'#1b1630',wordWrap:{width:300},lineSpacing:7,align:'left'}).setOrigin(.5,0);
-  tb.y=Math.max(196,174+it[it.length-1].height);it.push(tb);
+  tb.y=Math.max(204,184+it[it.length-1].height);it.push(tb);
   const cb=btn(P,180,580,160,38,'CERRAR',0x1b1630,()=>{c.destroy();P.ovl=null;P.draw()});
   it.push(cb.r,cb.t);c.add(it)
  }

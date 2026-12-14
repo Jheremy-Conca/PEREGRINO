@@ -1,6 +1,6 @@
 // cc · unidad 7: Cómo lograr una magnífica renovación
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("cc",{num:7,n:"DISCIPULADO",ally:"",piece:"Viña de los Frutos",pi:"arbol",pt:"El que permanece en la vid lleva mucho fruto.",pr:"Juan 15:5",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Nueva criatura",
@@ -101,7 +101,7 @@ registrarUnidad("cc",{num:7,n:"DISCIPULADO",ally:"",piece:"Viña de los Frutos",
   oc("Completa el versículo (Juan 14:15):\n«Si me amáis, guardad mis ____»","mandamientos",["instrucciones", "enseñanzas", "consejos"],"Juan 14:15","La obediencia no es para ganar el amor de Cristo: es la respuesta al amor que ya recibimos.","Si me amáis, guardad mis mandamientos;",1),
   op("¿Por qué el capítulo 7 dice que una buena conducta externa no basta como prueba de conversión?","Puede nacer del orgullo; importa quién posee el corazón",["A Dios le importa solo la doctrina correcta y no la conducta", "Es imposible tener buena conducta sin haber sido bautizado", "Solo cuentan los actos de crisis, no los hábitos de cada día"],"El camino a Cristo, cap. 7","El libro no desprecia la buena conducta; advierte que puede imitarse por motivos egoístas. Por eso propone preguntas sobre el corazón: dónde están los pensamientos, de quién nos gusta hablar.","Paráfrasis del capítulo 7: Puede haber una conducta correcta sin el poder renovador de Cristo: el amor a la influencia y el deseo de estima pueden producir una vida ordenada, y un corazón egoísta puede hacer actos generosos. La prueba es a quién pertenece el corazón, con quién están nuestros pensamientos y para quién son nuestros afectos.",0),
   od("Ordena el razonamiento sobre la ley y la gracia (cap. 7):",["Dios pide perfecta obediencia a su ley", "Por la caída no podemos hacernos justos solos", "Cristo vivió bajo pruebas como las nuestras", "Por la fe su justicia cubre al creyente"],"El camino a Cristo, cap. 7","La fe no anula la obediencia, la hace posible.","Paráfrasis del capítulo 7: El libro distingue la fe verdadera de la presunción: la gracia no excusa de obedecer, sino que nos da la justicia que no tenemos.",0),
-  op("Lee el pergamino (Gálatas 5:6).\n¿Qué vale en Cristo Jesús?","La fe que obra por el amor",["La circuncisión si se mantiene constante", "La ley bien guardada ante los hombres", "La tradición de los padres sin cambios"],"Gálatas 5:6","Ni los ritos ni el estatus: solo la fe que se muestra en amor.","Porque en Cristo Jesús ni la circuncisión vale algo, ni la incircuncisión; sino la fe que obra por la caridad.",1)]},
+  ou("Une cada imagen del capítulo 7 con lo que enseña:",[["El viento", "Obra invisible del Espíritu, con efectos visibles"], ["El carácter", "Se revela en los hábitos, no en actos sueltos"], ["La fe sin obras", "Es presunción, no verdadera fe"], ["La justicia de Cristo", "Cubre al creyente que no tiene justicia propia"]],"El camino a Cristo, cap. 7","La gracia produce una vida cambiada.","Paráfrasis del capítulo 7: El capítulo une la acción del Espíritu, el carácter, la fe y la justicia de Cristo para mostrar cómo es la conversión verdadera.",0)]},
  {n:"NIVEL 4 · MAESTRO",
   s:"Gracia y obediencia",
   e:"LA MÁSCARA DEL SEÑOR, SEÑOR",

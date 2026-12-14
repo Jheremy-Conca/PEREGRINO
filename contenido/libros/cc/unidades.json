@@ -247,16 +247,29 @@
        "explicacion": "Ser llamados hijos de Dios es obra de su amor, no un premio por nuestras obras."
       },
       {
-       "tipo": "quien",
-       "enunciado": "Lee el pergamino (Job 1:9-11).\n¿Quién insinúa que Job teme a Dios solo por lo que recibe?",
-       "respuestaCorrecta": "Satanás",
-       "distractores": [
-        "Elifaz, uno de sus amigos",
-        "Un ángel enviado por Dios",
-        "El mismo Job"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con lo que muestra del amor de Dios:",
+       "pares": [
+        [
+         "La naturaleza",
+         "Habla del amor y el cuidado del Creador"
+        ],
+        [
+         "El pecado",
+         "Trajo dolor, pero no apagó su amor"
+        ],
+        [
+         "Satanás",
+         "Pintó a Dios como un juez duro y severo"
+        ],
+        [
+         "Cristo",
+         "Vino a mostrar al mundo cómo es el Padre"
+        ]
        ],
-       "referencia": "Job 1:9-11",
-       "explicacion": "El acusador siembra la duda: ¿ama Job a Dios, o a sus bendiciones? Es la misma táctica contra el amor de Dios: torcer sus motivos."
+       "referencia": "El camino a Cristo, cap. 1",
+       "explicacion": "El amor del Padre es anterior al sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 1: El libro recorre cuatro testigos del amor de Dios: la naturaleza, la realidad del pecado, la mentira del enemigo y la revelación que trajo Cristo."
       },
       {
        "tipo": "ordenar",
@@ -630,17 +643,29 @@
        "pergamino": "Paráfrasis del capítulo 2: Pensar que solo hay que cultivar lo bueno que existe por naturaleza es un engaño fatal. Jesús dijo que es necesario nacer de nuevo: recibir un corazón nuevo, deseos nuevos y motivos nuevos que guíen a otra vida. El hombre natural no capta las cosas del Espíritu."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "La educación, la cultura y el esfuerzo de la voluntad, ¿qué pueden lograr según el capítulo 2?",
-       "respuestaCorrecta": "Corregir la conducta externa, pero no cambiar el corazón",
-       "distractores": [
-        "Cambiar el corazón poco a poco si se mantienen con constancia",
-        "Nada: ni siquiera mejoran la conducta que ven los demás",
-        "Salvar al hombre si se acompañan de buenas obras cada día"
+       "tipo": "unir",
+       "enunciado": "Une cada símbolo del capítulo 2 con su significado:",
+       "pares": [
+        [
+         "La escalera de Jacob",
+         "Cristo, el único puente entre Dios y el hombre"
+        ],
+        [
+         "El abismo del pecado",
+         "Separó la tierra del cielo"
+        ],
+        [
+         "Educación y cultura",
+         "Corrigen lo externo, no cambian el corazón"
+        ],
+        [
+         "Nacer de nuevo",
+         "Recibir un corazón y deseos nuevos"
+        ]
        ],
        "referencia": "El camino a Cristo, cap. 2",
-       "explicacion": "El libro les reconoce una esfera propia, pero el problema está en el interior: hace falta una vida nueva de lo alto, y ese poder es Cristo.",
-       "pergamino": "Paráfrasis del capítulo 2: La educación, la cultura, el ejercicio de la voluntad y el esfuerzo humano producen una corrección externa, pero no cambian el corazón. Debe haber un poder que obre desde dentro, y ese poder es Cristo."
+       "explicacion": "Hace falta un poder que obre desde dentro.",
+       "pergamino": "Paráfrasis del capítulo 2: El hombre no puede salvarse solo: lo externo se corrige, pero el corazón necesita una vida nueva que solo Cristo da."
       },
       {
        "tipo": "ordenar",
@@ -1046,16 +1071,29 @@
        "pergamino": "Paráfrasis del capítulo 3: El libro insiste en no esperar a mejorar solos: se va a Cristo tal como se está, y el amor visto en la cruz quebranta el corazón."
       },
       {
-       "tipo": "quien",
-       "enunciado": "Lee el pergamino (Génesis 4:13).\n¿Quién dice: «Grande es mi iniquidad para ser perdonada»?",
-       "respuestaCorrecta": "Caín",
-       "distractores": [
-        "Adán, al ser expulsado",
-        "Esaú, tras perder la bendición",
-        "Faraón, tras la última plaga"
+       "tipo": "unir",
+       "enunciado": "Une cada personaje con su falso arrepentimiento:",
+       "pares": [
+        [
+         "Esaú",
+         "Lamentó perder la primogenitura, no su pecado"
+        ],
+        [
+         "Balaam",
+         "Reconoció su culpa por miedo a perder la vida"
+        ],
+        [
+         "Judas",
+         "Confesó, pero sin quebrantamiento del corazón"
+        ],
+        [
+         "El faraón",
+         "Confesaba bajo las plagas y volvía a desafiar a Dios"
+        ]
        ],
-       "referencia": "Génesis 4:13",
-       "explicacion": "Caín sintió el peso de su pecado pero no creyó que hubiera perdón. Es una forma de desesperanza que Dios no aprueba."
+       "referencia": "El camino a Cristo, cap. 3",
+       "explicacion": "Lamentaban las consecuencias, no el pecado.",
+       "pergamino": "Paráfrasis del capítulo 3: Los cuatro sintieron los resultados del pecado, pero ninguno lo aborreció ni cambió de propósito, y por eso su pesar no fue arrepentimiento verdadero."
       }
      ],
      "dibujo": [
@@ -1429,17 +1467,29 @@
        "pergamino": "Paráfrasis del capítulo 4: El libro pone a Adán y Eva como ejemplo de confesión falsa: cada uno busca excusas en lugar de reconocer su culpa."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "¿Qué tuvieron que confesar los israelitas, en tiempo de Samuel, antes de hallar paz?",
-       "respuestaCorrecta": "El pecado concreto de pedir un rey en lugar de Dios",
-       "distractores": [
-        "Que habían dejado de ofrecer sacrificios en el santuario",
-        "Que habían sido derrotados por no preparar mejor su ejército",
-        "Que habían desobedecido la ley de manera general y reiterada"
+       "tipo": "unir",
+       "enunciado": "Une cada confesión con su carácter, según el capítulo 4:",
+       "pares": [
+        [
+         "Confesión verdadera",
+         "Sincera, voluntaria y sin excusas"
+        ],
+        [
+         "Adán",
+         "Culpó a su compañera y en parte a Dios"
+        ],
+        [
+         "El publicano",
+         "Dijo: «Dios, ten misericordia de mí, pecador»"
+        ],
+        [
+         "Pablo",
+         "Se declaró el primero de los pecadores"
+        ]
        ],
        "referencia": "El camino a Cristo, cap. 4",
-       "explicacion": "La confesión debe ser específica: debieron nombrar su pecado preciso, la ingratitud de querer un rey como las demás naciones.",
-       "pergamino": "Paráfrasis del capítulo 4: Los israelitas se habían alejado de Dios y sufrían las consecuencias. Para encontrar paz tuvieron que hacer una confesión explícita: añadieron a todos sus pecados el de pedir un rey. Debían reconocer el pecado exacto del que eran culpables, pues su ingratitud los separaba de Dios."
+       "explicacion": "La confesión sincera no busca excusas.",
+       "pergamino": "Paráfrasis del capítulo 4: El libro contrasta la justificación propia de Adán con la confesión humilde del publicano y de Pablo, que no atenuaron su culpa."
       }
      ],
      "dibujo": [
@@ -1815,16 +1865,29 @@
        "pergamino": "Paráfrasis del capítulo 5: Aunque seamos débiles, podemos dar nuestra voluntad a Dios. Al hacerlo nos unimos a un poder superior a todo lo que nos domina."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 2:20).\n¿Qué dice Pablo de su vida vieja?",
-       "respuestaCorrecta": "Está crucificada con Cristo, y ahora Cristo vive en él",
-       "distractores": [
-        "Quedó atrás y ahora vive más tranquilo que antes de conocerlo",
-        "Se mejoró con la ley y la disciplina",
-        "Se mantiene igual, aunque ahora con otros motivos distintos"
+       "tipo": "unir",
+       "enunciado": "Une cada idea de la consagración con su explicación:",
+       "pares": [
+        [
+         "La voluntad",
+         "El poder de decidir o escoger"
+        ],
+        [
+         "La entrega",
+         "Total, pero Dios no la fuerza"
+        ],
+        [
+         "Las riquezas",
+         "Son el ídolo de muchos y deben dejarse"
+        ],
+        [
+         "Resoluciones propias",
+         "Tan frágiles como telarañas"
+        ]
        ],
-       "referencia": "Gálatas 2:20",
-       "explicacion": "La consagración no es mejorar el yo, sino morir al yo y dejar que Cristo viva en nosotros."
+       "referencia": "El camino a Cristo, cap. 5",
+       "explicacion": "Podemos escoger entregar nuestra voluntad.",
+       "pergamino": "Paráfrasis del capítulo 5: Dios no fuerza la voluntad: pide que la entreguemos. Lo que aleja el corazón debe dejarse, y la fuerza no está en nuestras promesas."
       }
      ],
      "dibujo": [
@@ -2200,16 +2263,29 @@
        "pergamino": "Paráfrasis del capítulo 6: El caso del paralítico muestra cómo Jesús usó una curación visible para que creyeran en su potestad de perdonar."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 8:13).\n¿Qué le dice Jesús al centurión?",
-       "respuestaCorrecta": "Ve, y como creíste te sea hecho",
-       "distractores": [
-        "Ve, y cuando pase el tiempo se verá si fue cierto",
-        "Ve, y trae a tu criado para que yo lo vea",
-        "Ve, y espera la respuesta del cielo con paciencia"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 6 con su lección:",
+       "pares": [
+        [
+         "El paralítico",
+         "Cristo lo curó para mostrar su poder de perdonar"
+        ],
+        [
+         "Perdón y paz",
+         "Un don que no se compra: «sin dinero»"
+        ],
+        [
+         "Creer",
+         "Recibir lo que Dios promete y poseerlo"
+        ],
+        [
+         "Satanás",
+         "Quiere quitarnos la seguridad de las promesas"
+        ]
        ],
-       "referencia": "Mateo 8:13",
-       "explicacion": "El centurión confió en la palabra de Jesús sin necesidad de ver. Jesús honró esa fe."
+       "referencia": "El camino a Cristo, cap. 6",
+       "explicacion": "La fe toma el don que Dios ofrece.",
+       "pergamino": "Paráfrasis del capítulo 6: El capítulo muestra que el perdón es un don, que se recibe creyendo, y que el enemigo intenta robarnos esa seguridad."
       }
      ],
      "dibujo": [
@@ -2602,16 +2678,29 @@
        "pergamino": "Paráfrasis del capítulo 7: El libro distingue la fe verdadera de la presunción: la gracia no excusa de obedecer, sino que nos da la justicia que no tenemos."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Gálatas 5:6).\n¿Qué vale en Cristo Jesús?",
-       "respuestaCorrecta": "La fe que obra por el amor",
-       "distractores": [
-        "La circuncisión si se mantiene constante",
-        "La ley bien guardada ante los hombres",
-        "La tradición de los padres sin cambios"
+       "tipo": "unir",
+       "enunciado": "Une cada imagen del capítulo 7 con lo que enseña:",
+       "pares": [
+        [
+         "El viento",
+         "Obra invisible del Espíritu, con efectos visibles"
+        ],
+        [
+         "El carácter",
+         "Se revela en los hábitos, no en actos sueltos"
+        ],
+        [
+         "La fe sin obras",
+         "Es presunción, no verdadera fe"
+        ],
+        [
+         "La justicia de Cristo",
+         "Cubre al creyente que no tiene justicia propia"
+        ]
        ],
-       "referencia": "Gálatas 5:6",
-       "explicacion": "Ni los ritos ni el estatus: solo la fe que se muestra en amor."
+       "referencia": "El camino a Cristo, cap. 7",
+       "explicacion": "La gracia produce una vida cambiada.",
+       "pergamino": "Paráfrasis del capítulo 7: El capítulo une la acción del Espíritu, el carácter, la fe y la justicia de Cristo para mostrar cómo es la conversión verdadera."
       }
      ],
      "dibujo": [
@@ -2987,16 +3076,29 @@
        "pergamino": "Paráfrasis del capítulo 8: El enemigo usa nuestros propios defectos para separarnos de Cristo. El remedio es confiar la custodia del alma a Dios."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (2 Pedro 1:5-7).\n¿Qué pide Pedro añadir primero a nuestra fe?",
-       "respuestaCorrecta": "Virtud",
-       "distractores": [
-        "Ciencia, antes que cualquier otra cosa más",
-        "Paciencia, antes de ser probados en la fe",
-        "Amor fraternal, antes que todo lo demás"
+       "tipo": "unir",
+       "enunciado": "Une cada imagen del capítulo 8 con su lección:",
+       "pares": [
+        [
+         "La semilla",
+         "Dios da la vida y el crecimiento"
+        ],
+        [
+         "Plantas y niños",
+         "Crecen recibiendo, no por su propio afán"
+        ],
+        [
+         "Mirar el yo",
+         "Aparta el alma de Cristo, fuente de fuerza"
+        ],
+        [
+         "Ojos fijos en Cristo",
+         "Nos preserva: nada nos arrebata de su mano"
+        ]
        ],
-       "referencia": "2 Pedro 1:5-7",
-       "explicacion": "Una cadena de virtudes crece a partir de la fe, paso a paso."
+       "referencia": "El camino a Cristo, cap. 8",
+       "explicacion": "El crecimiento viene de Cristo, no del esfuerzo propio.",
+       "pergamino": "Paráfrasis del capítulo 8: Como la planta recibe aire, sol y alimento, el creyente crece al recibir a Cristo, y se preserva mirándolo a él y no a sus defectos."
       }
      ],
      "dibujo": [
@@ -3372,16 +3474,29 @@
        "pergamino": "Paráfrasis del capítulo 9: Un cristiano pasivo, que solo recibe bendiciones sin servir, degenera; el servicio mantiene viva la vida espiritual."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 3:23).\n¿Cómo debemos hacer todo lo que hagamos?",
-       "respuestaCorrecta": "De ánimo, como al Señor y no a los hombres",
-       "distractores": [
-        "Con rapidez, para tener tiempo libre después",
-        "Con esmero, para recibir el reconocimiento ajeno",
-        "Con cuidado, para no cometer errores graves"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su papel en el servicio (cap. 9):",
+       "pares": [
+        [
+         "Dios",
+         "Fuente de vida, luz y gozo para todos"
+        ],
+        [
+         "Los ángeles",
+         "Se gozan sirviendo a otros"
+        ],
+        [
+         "La iglesia",
+         "Intermediaria elegida para llevar el Evangelio"
+        ],
+        [
+         "El ejercicio",
+         "Desarrolla la fuerza; sin él hay decadencia"
+        ]
        ],
-       "referencia": "Colosenses 3:23",
-       "explicacion": "Todo trabajo se hace «como al Señor»: la vida diaria es servicio."
+       "referencia": "El camino a Cristo, cap. 9",
+       "explicacion": "Servir mantiene viva la vida espiritual.",
+       "pergamino": "Paráfrasis del capítulo 9: El gozo de servir fluye de Dios y de su reino; quien solo recibe sin trabajar pierde fuerza."
       }
      ],
      "dibujo": [
@@ -3757,16 +3872,29 @@
        "pergamino": "Paráfrasis del capítulo 10: El libro enseña a no estudiar la Escritura sin oración, a buscar sus tesoros con perseverancia y a meditar lo que se lee."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Mateo 11:27).\n¿Quién puede revelar al Padre?",
-       "respuestaCorrecta": "El Hijo, a quien él quisiere",
-       "distractores": [
-        "Cualquier persona que estudie lo suficiente",
-        "Los ángeles, enviados desde el cielo",
-        "Los sacerdotes, que han sido ungidos por Dios"
+       "tipo": "unir",
+       "enunciado": "Une cada medio con lo que enseña, según el capítulo 10:",
+       "pares": [
+        [
+         "La naturaleza",
+         "Cristo ató sus lecciones a flores y pájaros"
+        ],
+        [
+         "La Palabra de Dios",
+         "Se estudia con oración y perseverancia"
+        ],
+        [
+         "El Espíritu Santo",
+         "Glorifica a Cristo y enseña la verdad"
+        ],
+        [
+         "La meditación",
+         "Da tono y vigor a la vida espiritual"
+        ]
        ],
-       "referencia": "Mateo 11:27",
-       "explicacion": "Conocemos al Padre porque el Hijo lo revela."
+       "referencia": "El camino a Cristo, cap. 10",
+       "explicacion": "Dios nos habla de varias maneras.",
+       "pergamino": "Paráfrasis del capítulo 10: El capítulo muestra cómo Dios habla por la naturaleza y por su Palabra, con la ayuda del Espíritu, y cómo la meditación alimenta la fe."
       }
      ],
      "dibujo": [
@@ -4159,16 +4287,29 @@
        "pergamino": "Paráfrasis del capítulo 11: El libro vincula la oración con el perdón, la perseverancia y la fe, y explica que orar en su nombre es orar con su espíritu."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 4:3).\n¿Por qué no reciben algunos lo que piden?",
-       "respuestaCorrecta": "Porque piden mal, para gastar en sus deleites",
-       "distractores": [
-        "Porque piden muy poco y sin constancia",
-        "Porque piden sin haber orado antes por los demás hermanos",
-        "Porque piden a una hora poco apropiada"
+       "tipo": "unir",
+       "enunciado": "Une cada elemento de la oración con su sentido (cap. 11):",
+       "pares": [
+        [
+         "Orar",
+         "Abrir el corazón a Dios como a un amigo"
+        ],
+        [
+         "El perdón",
+         "Perdonar como esperamos ser perdonados"
+        ],
+        [
+         "La perseverancia",
+         "Orar siempre para crecer en fe"
+        ],
+        [
+         "Orar en su nombre",
+         "Orar con su espíritu y confiar en sus promesas"
+        ]
        ],
-       "referencia": "Santiago 4:3",
-       "explicacion": "Pedir para satisfacer el yo no armoniza con el propósito de Dios."
+       "referencia": "El camino a Cristo, cap. 11",
+       "explicacion": "Orar es comunicarse con Dios, no informarle.",
+       "pergamino": "Paráfrasis del capítulo 11: El capítulo une la oración con el perdón, la constancia y la confianza en Cristo."
       }
      ],
      "dibujo": [
@@ -4544,16 +4685,29 @@
        "pergamino": "Paráfrasis del capítulo 12: Cristo dijo que quien quiera hacer su voluntad conocerá la enseñanza. La luz se recibe obedeciendo la que ya se tiene."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Santiago 1:2-4).\n¿Qué obra la prueba de nuestra fe?",
-       "respuestaCorrecta": "Paciencia",
-       "distractores": [
-        "Resentimiento hacia quienes nos hacen daño",
-        "Tristeza prolongada ante los problemas",
-        "Fuerza propia para vencer sin ayuda de Dios"
+       "tipo": "unir",
+       "enunciado": "Une cada idea del capítulo 12 con lo que enseña:",
+       "pares": [
+        [
+         "La evidencia",
+         "Dios da suficiente, pero no quita toda duda"
+        ],
+        [
+         "Los misterios",
+         "La mente finita no abarca lo infinito"
+        ],
+        [
+         "La causa real",
+         "En general, el amor al pecado"
+        ],
+        [
+         "El remedio",
+         "Obedecer la luz que ya se tiene"
+        ]
        ],
-       "referencia": "Santiago 1:2-4",
-       "explicacion": "La paciencia perfecta nos hace íntegros y cabales."
+       "referencia": "El camino a Cristo, cap. 12",
+       "explicacion": "La duda se vence obedeciendo la luz recibida.",
+       "pergamino": "Paráfrasis del capítulo 12: El capítulo explica por qué hay dudas, dónde suele estar su causa real y cómo avanzar: cumpliendo lo que ya se entiende."
       }
      ],
      "dibujo": [
@@ -4946,16 +5100,29 @@
        "pergamino": "Paráfrasis del capítulo 13: No es sabio reunir recuerdos desagradables para llorarlos; conviene recordar las promesas y animar a otros."
       },
       {
-       "tipo": "opcion",
-       "enunciado": "Lee el pergamino (Colosenses 3:16).\n¿Cómo debe habitar en nosotros la palabra de Cristo?",
-       "respuestaCorrecta": "En abundancia, con toda sabiduría",
-       "distractores": [
-        "En secreto, para no ser juzgados",
-        "Con rigor, para evitar toda falta",
-        "En silencio, para no distraer a otros"
+       "tipo": "unir",
+       "enunciado": "Une cada idea del capítulo 13 con su enseñanza:",
+       "pares": [
+        [
+         "Cartas de Cristo",
+         "Cada creyente es leído por quienes lo rodean"
+        ],
+        [
+         "Queja y amargura",
+         "Dan falso testimonio de Dios"
+        ],
+        [
+         "Espinas y flores",
+         "Recoger las promesas, no los desengaños"
+        ],
+        [
+         "Palabras de ánimo",
+         "Alientan a quien está por desmayar"
+        ]
        ],
-       "referencia": "Colosenses 3:16",
-       "explicacion": "Una vida llena de la Palabra desborda en enseñanza, canto y gratitud."
+       "referencia": "El camino a Cristo, cap. 13",
+       "explicacion": "Nuestra vida habla de Dios.",
+       "pergamino": "Paráfrasis del capítulo 13: El capítulo pide reflejar a Cristo con alegría, elegir qué recordar y hablar palabras de esperanza a los demás."
       }
      ],
      "dibujo": [

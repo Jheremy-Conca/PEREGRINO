@@ -56,7 +56,7 @@ export class Batalla extends Phaser.Scene{
  cur(){
   const P=this;if(P.cq&&P.cqn===P.n)return P.cq;
   const q=P.Q[P.n];P.cqn=P.n;P.cq=q;
-  if(q&&q.bad&&q.t!=='orden'&&q.t!=='completa'&&q.t!=='quien'&&P.esRelampago()){
+  if(q&&q.bad&&q.t!=='orden'&&q.t!=='unir'&&q.t!=='completa'&&q.t!=='quien'&&P.esRelampago()){
    const buena=Math.random()<.5,o=buena?q.ok:Phaser.Utils.Array.GetRandom(q.bad);
    P.cq=Object.assign({},q,{t:'vf',a:q.a+'\n\n«'+o+'»\n¿Es la respuesta correcta?',ok:buena?'SÍ':'NO',bad:[buena?'NO':'SÍ']})}
   return P.cq}
@@ -110,20 +110,22 @@ export class Batalla extends Phaser.Scene{
  shatter(x,y,n,cols,big){const P=this;for(let i=0;i<n;i++){const s=R(6,big?20:12),r=P.add.rectangle(x+R(-30,30),y+R(-20,20),s,s,Phaser.Utils.Array.GetRandom(cols)).setDepth(15);
   P.tweens.add({targets:r,x:r.x+R(-170,170),y:r.y+R(-120,200),angle:R(-360,360),alpha:0,duration:R(600,1100),ease:'Quad.easeOut',onComplete:()=>r.destroy()})}}
  ring(x,y,c){const r=this.add.circle(x,y,10).setStrokeStyle(4,c).setFillStyle(c,0).setDepth(15);this.tweens.add({targets:r,scale:11,alpha:0,duration:700,onComplete:()=>r.destroy()})}
+ // «Unir pares»: enunciado + lista de los elementos de la izquierda; el marcado con > es el que toca unir
+ unirTxt(q,pos){return q.a+'\n\n'+q.pares.map((x,i)=>(i<pos?'OK ':i===pos?'> ':'   ')+x[0]).join('\n')}
  ask(){
   const P=this;
   if(P.embiste()&&P.dodN!==P.n){P.esquiva(()=>P.ask());return}
   const q=P.cur();
-  P.cierraExpl();P.speech.setText(q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='vf'?'RELÁMPAGO: ¿sí o no? ¡Rápido!':q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
-  const o=q.t==='vf'?['SÍ','NO']:Phaser.Utils.Array.Shuffle(q.t==='orden'?q.seq.slice():[q.ok].concat(q.bad));
+  P.cierraExpl();P.speech.setText(q.t==='unir'?P.unirTxt(q,0):q.a);P.hintB.set(P.fails>=2?'PISTA GRATIS':'PISTA -'+P.hc);P.msg(q.t==='vf'?'RELÁMPAGO: ¿sí o no? ¡Rápido!':q.t==='unir'?'Toca lo que corresponde al marcado con >':q.t==='orden'?'Toca los pasos en el orden correcto':q.t==='completa'?'Completa el versículo: elige lo que falta':q.t==='quien'?'¿Quién habla? Elige a la persona':'Elige la mejor respuesta');P.hinted=false;P.lock=false;P.pos=0;P.read=false;
+  const o=q.t==='vf'?['SÍ','NO']:Phaser.Utils.Array.Shuffle((q.t==='orden'||q.t==='unir')?q.seq.slice():[q.ok].concat(q.bad));
   P.btns.forEach((b,i)=>{const v=i<o.length;b.show(v);b.dis=!v;b.ref=v?o[i]:null;if(v){b.set(o[i]);b.color(0x2e2552);b.t.setAlpha(1)}});
   if(q.t==='vf')P.startT(9000);else P.stopT();
   P.tweens.add({targets:P.enemy,scale:P.enemy.scale*1.1,duration:140,yoyo:true})
  }
  answer(b){
   const P=this,q=P.cur();if(P.lock||b.dis)return;sfx.click();P.stopT();
-  if(q.t==='orden'){
-   if(b.ref===q.seq[P.pos]){b.dis=true;b.color(COL.ok);P.pos++;b.set(P.pos+'. '+b.ref);
+  if((q.t==='orden'||q.t==='unir')){
+   if(b.ref===q.seq[P.pos]){b.dis=true;b.color(COL.ok);P.pos++;b.set(q.t==='unir'?'OK '+b.ref:P.pos+'. '+b.ref);if(q.t==='unir')P.speech.setText(P.unirTxt(q,P.pos));
     if(P.pos<q.seq.length){P.msg('Bien, sigue...');return}
     P.lock=true;P.right()}
    else if(P.second){P.second=false;b.color(COL.mal);P.msg('Segunda chance: sigue, ese paso no era','#7fb7ff')}
@@ -164,7 +166,7 @@ export class Batalla extends Phaser.Scene{
   const h=T(P,180,388,ok?'¡CORRECTO!':'REVISA ESTO',{fontSize:'9px',color:css}).setDepth(13);
   const rf=T(P,180,402,q.ref||'',{fontSize:'7px',color:'#c9b98f',wordWrap:{width:316}}).setOrigin(.5,0).setDepth(13);
   const by=402+(rf.height-rf.padding.top)+8;
-  const cor=ok||q.t==='orden'?'':'\n\nRespuesta correcta:\n'+q.ok;
+  const cor=q.t==='unir'?'\n\n'+q.pares.map(x=>x[0]+' = '+x[1]).join('\n'):ok||q.t==='orden'?'':'\n\nRespuesta correcta:\n'+q.ok;
   const bd=T(P,180,by,(q.ex||'')+cor,{fontSize:fz(8),color:'#f4e4bc',wordWrap:{width:316},lineSpacing:5}).setOrigin(.5,0).setDepth(13);
   let fs=AJ.letra?10:8;while(by+bd.height-bd.padding.top>538&&fs>6){fs--;bd.setFontSize(fs+'px')}
   const tp=T(P,180,550,'TOCA PARA SEGUIR',{fontSize:'6px',color:'#a79bd6'}).setDepth(13);
@@ -207,9 +209,9 @@ export class Batalla extends Phaser.Scene{
  hint(free){
   const P=this,q=P.cur();free=free||P.fails>=2;if(P.lock||P.hinted)return false;
   if(!free&&P.coins<P.hc){P.msg('No tienes Luz suficiente','#ff8a7a');return false}
-  const t=q.t==='orden'?P.btns.find(b=>b.ref===q.seq[P.pos]&&!b.dis):P.btns.find(b=>b.ref!==q.ok&&!b.dis);
+  const t=(q.t==='orden'||q.t==='unir')?P.btns.find(b=>b.ref===q.seq[P.pos]&&!b.dis):P.btns.find(b=>b.ref!==q.ok&&!b.dis);
   if(!t)return false;
-  if(q.t==='orden')t.color(0x2d4f9c);else{t.dis=true;t.color(0x1b1630);t.t.setAlpha(.3)}
+  if((q.t==='orden'||q.t==='unir'))t.color(0x2d4f9c);else{t.dis=true;t.color(0x1b1630);t.t.setAlpha(.3)}
   if(!free)P.coins-=P.hc;P.hinted=true;P.hintsUsed=true;sfx.click();P.msg('Pista usada','#a79bd6');P.upd();return true
  }
  bossInfo(){
@@ -250,7 +252,7 @@ export class Batalla extends Phaser.Scene{
   const P=this;if(P.abUsed||P.lock)return;const k=P.H.t;
   if(k==='pista'){if(!P.hint(true))return}
   else if(k==='doble'){const q=P.cur();
-   if(q.t==='orden'){if(!P.hint(true))return}
+   if((q.t==='orden'||q.t==='unir')){if(!P.hint(true))return}
    else{const malas=P.btns.filter(b=>b.ref!==q.ok&&!b.dis);if(!malas.length)return;
     Phaser.Utils.Array.Shuffle(malas).slice(0,2).forEach(t=>{t.dis=true;t.color(0x1b1630);t.t.setAlpha(.3)});P.hinted=true;P.hintsUsed=true;P.msg('Dos respuestas descartadas','#a79bd6')}}
   else if(k==='golpe'){P.streak=Math.max(P.streak,2);P.upd();P.msg('¡Golpe fuerte! Tu próximo acierto es crítico: +10 de Luz','#f2b632');P.ring(P.hero.x,P.hero.y,0xf2b632)}

@@ -1,6 +1,6 @@
 // cc · unidad 9: El gozo de la colaboración
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("cc",{num:9,n:"OBRA Y VIDA",ally:"",piece:"Taller de los Siervos",pi:"taller",pt:"Servir es dejar que la luz de Cristo alumbre a otros.",pr:"Mateo 5:16",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Testigos de Cristo",
@@ -85,7 +85,7 @@ registrarUnidad("cc",{num:9,n:"OBRA Y VIDA",ally:"",piece:"Taller de los Siervos
   oc("Completa el versículo (Gálatas 6:2):\n«Sobrellevad los unos las ____ de los otros; y cumplid así la ley de Cristo»","cargas",["penas", "luchas", "obras"],"Gálatas 6:2","Cumplir la ley de Cristo es compartir el peso de los demás.","Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.",1),
   op("¿Qué relación establece el capítulo 9 entre servir a otros y crecer espiritualmente?","Servir da hambre de Dios y fortalece; quien solo recibe, decae",["Servir es opcional: crece quien recibe los medios de gracia", "Servir sustituye la necesidad de orar y estudiar la Palabra", "Solo crecen en la gracia quienes poseen dones muy especiales ya"],"El camino a Cristo, cap. 9","El libro usa una comparación: quien come y no trabaja degenera. La fuerza se desarrolla con el ejercicio y la actividad es la condición de la vida.","Paráfrasis del capítulo 9: Quien trabaja como Cristo quiere sentirá la necesidad de una experiencia más profunda, intercederá y su fe se robustecerá. Hallar oposición lleva a leer la Escritura y orar. Quien se limita a recibir pasivamente los medios de gracia sin hacer nada por Cristo pierde la fuerza que tenía.",0),
   od("Ordena lo que enseña el capítulo 9 sobre el ejercicio:",["La fuerza se desarrolla con el ejercicio", "Quien solo recibe y no trabaja decae", "El que no ejercita sus facultades pierde su fuerza", "Cada cristiano cumple el mandato según sus talentos"],"El camino a Cristo, cap. 9","La actividad es condición de la vida.","Paráfrasis del capítulo 9: Un cristiano pasivo, que solo recibe bendiciones sin servir, degenera; el servicio mantiene viva la vida espiritual.",0),
-  op("Lee el pergamino (Colosenses 3:23).\n¿Cómo debemos hacer todo lo que hagamos?","De ánimo, como al Señor y no a los hombres",["Con rapidez, para tener tiempo libre después", "Con esmero, para recibir el reconocimiento ajeno", "Con cuidado, para no cometer errores graves"],"Colosenses 3:23","Todo trabajo se hace «como al Señor»: la vida diaria es servicio.","Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres;",1)]},
+  ou("Une cada elemento con su papel en el servicio (cap. 9):",[["Dios", "Fuente de vida, luz y gozo para todos"], ["Los ángeles", "Se gozan sirviendo a otros"], ["La iglesia", "Intermediaria elegida para llevar el Evangelio"], ["El ejercicio", "Desarrolla la fuerza; sin él hay decadencia"]],"El camino a Cristo, cap. 9","Servir mantiene viva la vida espiritual.","Paráfrasis del capítulo 9: El gozo de servir fluye de Dios y de su reino; quien solo recibe sin trabajar pierde fuerza.",0)]},
  {n:"NIVEL 4 · MAESTRO",
   s:"Luz sin miedo",
   e:"EL MIEDO A HABLAR",

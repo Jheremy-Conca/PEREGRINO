@@ -6,7 +6,7 @@ Uso:  python3 herramientas/revisar_unidad.py creencias 5   (una unidad de un lib
 
 Reglas que comprueba:
   - 4 niveles de 5 retos; un solo «ordenar» por nivel.
-  - Tipos: opcion, ordenar (uno por nivel), completar (completa el versículo) y quien (¿quién habla?).
+  - Tipos: opcion, ordenar (uno por nivel), completar (completa el versículo), quien (¿quién habla?) y unir (4 pares; como máximo uno por nivel).
   - Enunciado de hasta 120 caracteres (150 en «completar»); cada opción de hasta 65; 3 distractores.
   - La respuesta correcta nunca es la única opción más larga.
   - «Alguien dice» solo en el nivel 4.
@@ -45,12 +45,20 @@ for c in datos:
         if nv["costoPistaLuz"] != [10, 15, 20, 30][i]: errs.append(L + ": costo de pista %s" % nv["costoPistaLuz"])
         nodos = nv["nodos"]
         if len(nodos) != 5: errs.append(L + ": %d retos" % len(nodos))
+        if sum(x["tipo"] == "unir" for x in nodos) > 1: errs.append(L + ": más de un unir")
         if sum(x["tipo"] == "ordenar" for x in nodos) != 1: errs.append(L + ": debe haber un solo ordenar")
         for j, x in enumerate(nodos):
             R = "%s R%d" % (L, j + 1)
             if len(x["enunciado"]) > (150 if x["tipo"] == "completar" else 120): errs.append(R + ": enunciado de %d caracteres" % len(x["enunciado"]))
             if "Alguien dice" in x["enunciado"] and i != 3: errs.append(R + ": «Alguien dice» fuera del nivel 4")
-            if x["tipo"] != "ordenar":
+            if x["tipo"] == "unir":
+                pr = x.get("pares", [])
+                if len(pr) != 4: errs.append(R + ": unir con %d pares (deben ser 4)" % len(pr))
+                if any(len(a) > 30 for a, b in pr): errs.append(R + ": elemento izquierdo de más de 30 caracteres")
+                if any(len(b) > 55 for a, b in pr): errs.append(R + ": elemento derecho de más de 55 caracteres")
+                if len({b for a, b in pr}) != len(pr) or len({a for a, b in pr}) != len(pr): errs.append(R + ": unir con elementos repetidos")
+                if len(x["enunciado"]) > 70: errs.append(R + ": enunciado de unir de más de 70 caracteres")
+            elif x["tipo"] != "ordenar":
                 ops = [x["respuestaCorrecta"]] + x["distractores"]
                 if len(x["distractores"]) != 3: errs.append(R + ": %d distractores" % len(x["distractores"]))
                 for o in ops:

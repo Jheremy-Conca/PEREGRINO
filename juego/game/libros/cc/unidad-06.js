@@ -1,6 +1,6 @@
 // cc · unidad 6: Maravillas obradas por la fe
 // Generado con herramientas/generar_unidades.py desde contenido/libros/cc/unidades.json. No editar a mano.
-import {registrarUnidad,op,oc,oq,od} from '../../base.js'
+import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'
 registrarUnidad("cc",{num:6,n:"FE Y ACEPTACIÓN",ally:"",piece:"Puente de la Fe",pi:"rio",pt:"Se cruza por la fe: la gracia sostiene el puente.",pr:"Romanos 5:2",tiers:[
  {n:"NIVEL 1 · BÁSICO",
   s:"Creer es confiar",
@@ -85,7 +85,7 @@ registrarUnidad("cc",{num:6,n:"FE Y ACEPTACIÓN",ally:"",piece:"Puente de la Fe"
   oc("Completa el versículo (Habacuc 2:4):\n«mas el justo en su ____ vivirá»","fe",["oración", "obediencia", "sabiduría"],"Habacuc 2:4","La vida del justo se sostiene por confiar en Dios, no por sí mismo.","He aquí se enorgullece aquel cuya alma no es derecha en él: mas el justo en su fe vivirá.",1),
   op("¿Qué condición acompaña, en el capítulo 6, la promesa de recibir lo que se pide con fe?","Pedir conforme a la voluntad de Dios: limpiarnos del pecado",["Haber pasado antes un tiempo de prueba con vida ya reformada", "Sentir plena confianza antes de formular cada petición", "Ofrecer a cambio obras que compensen lo que se pide a Dios"],"El camino a Cristo, cap. 6","La fe del libro se apoya en la promesa, no en el estado de ánimo; y la condición se cumple de antemano, porque lo que pedimos (perdón y limpieza) es justo lo que Dios quiere dar.","Paráfrasis del capítulo 6: La promesa de recibir lo que se pide en oración tiene una condición: pedir conforme a la voluntad de Dios. Y es su voluntad limpiarnos del pecado, hacernos hijos suyos y habilitarnos para una vida santa. Por eso podemos creer que lo recibimos y agradecerlo, no porque lo sintamos, sino porque lo prometió.",0),
   od("Ordena cómo inspiraba fe Cristo, según el capítulo 6:",["Sanaba a los enfermos que confiaban en su poder", "Los ayudaba con lo que podían ver", "Así inspiraba confianza en lo que no veían", "Los llevaba a creer que podía perdonar pecados"],"El camino a Cristo, cap. 6","Lo visible apoya la fe en lo invisible.","Paráfrasis del capítulo 6: El caso del paralítico muestra cómo Jesús usó una curación visible para que creyeran en su potestad de perdonar.",0),
-  op("Lee el pergamino (Mateo 8:13).\n¿Qué le dice Jesús al centurión?","Ve, y como creíste te sea hecho",["Ve, y cuando pase el tiempo se verá si fue cierto", "Ve, y trae a tu criado para que yo lo vea", "Ve, y espera la respuesta del cielo con paciencia"],"Mateo 8:13","El centurión confió en la palabra de Jesús sin necesidad de ver. Jesús honró esa fe.","Entonces Jesús dijo al centurión: Ve, y como creiste te sea hecho. Y su mozo fué sano en el mismo momento.",1)]},
+  ou("Une cada elemento del capítulo 6 con su lección:",[["El paralítico", "Cristo lo curó para mostrar su poder de perdonar"], ["Perdón y paz", "Un don que no se compra: «sin dinero»"], ["Creer", "Recibir lo que Dios promete y poseerlo"], ["Satanás", "Quiere quitarnos la seguridad de las promesas"]],"El camino a Cristo, cap. 6","La fe toma el don que Dios ofrece.","Paráfrasis del capítulo 6: El capítulo muestra que el perdón es un don, que se recibe creyendo, y que el enemigo intenta robarnos esa seguridad.",0)]},
  {n:"NIVEL 4 · MAESTRO",
   s:"Seguro en Cristo",
   e:"EL LEGALISTA",

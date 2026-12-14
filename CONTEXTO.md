@@ -165,6 +165,7 @@ Ficha del jefe: en la batalla, al tocar al jefe o su nombre (lleva «[?]») se a
 }
 ```
 Tipo `ordenar` usa `secuenciaCorrecta` (4 pasos) en lugar de respuesta y distractores.
+Tipo `unir` (unir pares, 14 dic 2026) usa `pares`: 4 parejas `[izquierda, derecha]` (izquierda ≤ 30 caracteres, derecha ≤ 55, enunciado ≤ 70, sin repetidos, máximo un `unir` por nivel; no cuenta como el «ordenar» del nivel). En el juego (`escenas/batalla.js`, `ou` en `base.js`) funciona como ordenar: el enunciado lista los elementos de la izquierda (`>` marca el actual, `OK` los unidos) y las 4 respuestas son los elementos de la derecha mezclados; hay que tocar el que corresponde a cada uno, en orden. Un error cuenta como fallo (igual que ordenar); las pistas y la «doble pista» señalan el siguiente par; al terminar, la tarjeta de explicación muestra los 4 pares. Los jefes no lo embisten como relámpago. Hoy hay un `unir` en el nivel 3 de cada capítulo de *El camino a Cristo* (13). Test: `unir_shot.js` (scratchpad).
 
 Tipos `completar` (completa el versículo: el enunciado trae la cita con «____») y `quien` (¿quién habla?) usan los mismos campos que `opcion` (respuestaCorrecta y 3 distractores). Reemplazan un reto de nivel 1 o 2 sobre el mismo versículo, así no se repite ninguno. El generador los convierte en `oc(...)` y `oq(...)` (base.js) y la Batalla ya sabe mostrarlos; en `completar` el enunciado puede llegar a 150 caracteres.
 

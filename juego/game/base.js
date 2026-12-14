@@ -34,7 +34,7 @@ let libroMusica='creencias';
 export function music(on,libro){clearInterval(mt);if(libro)libroMusica=libro;if(!on||muted)return;const m=MELS[libroMusica]||mel;let i=0;mt=setInterval(()=>{const n=m[i++%m.length];if(n)beep(n,.18,'triangle',.035)},libroMusica==='gc'?290:230)}
 
 // r = 1 si el pergamino es el texto bíblico real (Reina-Valera 1909); 0 si es paráfrasis
-export const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),oc=(a,ok,bad,ref,ex,p,r)=>({t:'completa',a,ok,bad,ref,ex,p,r}),oq=(a,ok,bad,ref,ex,p,r)=>({t:'quien',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r});
+export const op=(a,ok,bad,ref,ex,p,r)=>({t:'op',a,ok,bad,ref,ex,p,r}),oc=(a,ok,bad,ref,ex,p,r)=>({t:'completa',a,ok,bad,ref,ex,p,r}),oq=(a,ok,bad,ref,ex,p,r)=>({t:'quien',a,ok,bad,ref,ex,p,r}),od=(a,seq,ref,ex,p,r)=>({t:'orden',a,seq,ref,ex,p,r}),ou=(a,pares,ref,ex,p,r)=>({t:'unir',a,pares,seq:pares.map(x=>x[1]),ref,ex,p,r});
 
 // Registro de unidades por libro. Cada archivo de js/libros/<libro>/ llama a registrarUnidad(libro, {...}).
 // Esos archivos se generan con herramientas/generar_unidades.py a partir de contenido/libros/<libro>/unidades.json.

@@ -42,6 +42,9 @@ def reto(x):
         SIN_TEXTO.append(x["referencia"])
     perg = real or x.get("pergamino")
     r = 1 if real else 0
+    if x["tipo"] == "unir":  # unir pares: cada elemento de la izquierda con el de la derecha
+        args = [x["enunciado"], x["pares"], x["referencia"], x["explicacion"], perg, r]
+        return "  ou(" + ",".join(js(a) for a in args) + ")"
     if x["tipo"] != "ordenar":  # opcion, completar (completa el versículo) o quien (¿quién habla?)
         args = [x["enunciado"], x["respuestaCorrecta"], x["distractores"], x["referencia"], x["explicacion"], perg, r]
         return "  " + {"opcion": "op", "completar": "oc", "quien": "oq"}[x["tipo"]] + "(" + ",".join(js(a) for a in args) + ")"
@@ -79,7 +82,7 @@ def archivo(libro, c):
     return (
         f"// {libro} · unidad {n}: {c['nombre']}\n"
         "// Generado con herramientas/generar_unidades.py desde contenido/libros/%s/unidades.json. No editar a mano.\n"
-        "import {registrarUnidad,op,oc,oq,od} from '../../base.js'\n"
+        "import {registrarUnidad,op,oc,oq,od,ou} from '../../base.js'\n"
         "registrarUnidad(%s,{num:%d,n:%s,ally:%s,piece:%s,pi:%s,pt:%s,pr:%s,tiers:[\n%s]});\n"
         % (libro, js(libro), n, js(c["nombreCorto"]), js(c["aliadoQueDesbloquea"]), js(c["piezaDeSion"]), js(c.get("piezaIcono", "muralla")), js(c.get("piezaTexto", "")), js(c.get("piezaReferencia", "")), niveles)
     )

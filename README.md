@@ -37,7 +37,7 @@ Biblioteca → Libro → Unidad → Nivel → 5 retos y un jefe.
 
 ### Variedad de retos
 
-Opción múltiple, **ordenar** los pasos de un argumento, **completar** un versículo, **¿quién lo dijo?** y el **relámpago** (una afirmación, SÍ o NO en 9 segundos). Los jefes embisten a mitad del combate y hay que esquivarlos. Todo esto se puede desactivar en Ajustes.
+Opción múltiple, **ordenar** los pasos de un argumento, **unir pares** (4 elementos con su significado), **completar** un versículo, **¿quién lo dijo?** y el **relámpago** (una afirmación, SÍ o NO en 9 segundos). Los jefes embisten a mitad del combate y hay que esquivarlos. Todo esto se puede desactivar en Ajustes.
 
 ### Ciudad de Sion y defensa
 
@@ -104,7 +104,7 @@ npx eslint game                                   # revisar el código
 ## Añadir o cambiar contenido
 
 1. Edita `contenido/libros/<libro>/unidades.json`.
-2. Revisa las reglas de calidad (4 niveles × 5 retos, un solo reto de ordenar por nivel, respuestas y enunciados con límite de largo, referencias bíblicas reales y sin repetir):
+2. Revisa las reglas de calidad (4 niveles × 5 retos, un solo reto de ordenar por nivel y como máximo un unir pares, respuestas y enunciados con límite de largo, referencias bíblicas reales y sin repetir):
 
    ```bash
    python3 herramientas/revisar_unidad.py dtg

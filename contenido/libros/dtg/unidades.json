@@ -30341,6 +30341,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 79,
+      "nombre": "«Consumado es»",
+      "nombreCorto": "CONSUMADO ES",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Estandarte de la Victoria",
+      "fuente": "Capítulo 79 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "muralla",
+      "piezaTexto": "Consumado es.",
+      "piezaReferencia": "Juan 19:30",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La batalla ganada",
+          "jefe": "EL ENGAÑO DE LUCIFER",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un ángel de alas oscuras con una corona de luz falsa que sonríe con encanto.",
+            "mentira": "«Si me ven brillar, nadie sospechará de mí.»",
+            "comoVencerlo": "Cristo desenmascara el engaño y gana la batalla (cap. 79)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué exclamó Cristo antes de morir?",
+              "respuestaCorrecta": "Consumado es",
+              "distractores": [
+                "Eloi, Eloi",
+                "Hágase tu voluntad",
+                "Padre, perdónalos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "La batalla había sido ganada.",
+              "pergamino": "Paráfrasis del capítulo 79: Cristo no entregó su vida hasta cumplir la obra que había venido a hacer. Con su último aliento proclamó la victoria, y todo el cielo se asoció a su triunfo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 23:46):\n«Padre, en tus manos encomiendo mi ____.»",
+              "respuestaCorrecta": "espíritu",
+              "distractores": [
+                "alma",
+                "vida",
+                "cuerpo ya"
+              ],
+              "referencia": "Lucas 23:46",
+              "explicacion": "Su última oración."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué había ocultado Satanás hasta la cruz?",
+              "respuestaCorrecta": "Su verdadero carácter",
+              "distractores": [
+                "Su nombre según los escribas",
+                "Su poder",
+                "Su lugar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "Aun los seres santos no comprendían sus principios.",
+              "pergamino": "Paráfrasis del capítulo 79: El gran apóstata se había revestido de tal engaño que ni los ángeles percibían claramente la naturaleza de su rebelión. Cuanto más elevada había sido su posición, más difícil era desenmascararlo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Ezequiel 28:12, ¿cómo se describe a Lucifer?",
+              "respuestaCorrecta": "Lleno de sabiduría y acabado de hermosura",
+              "distractores": [
+                "Humilde, callado y siempre sumiso",
+                "Pobre, débil y sin mayor poder",
+                "Torpe, vil y sin lugar en el cielo según los escribas"
+              ],
+              "referencia": "Ezequiel 28:12",
+              "explicacion": "Era el querubín cubridor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la gran controversia:",
+              "secuenciaCorrecta": [
+                "Satanás se rebela en el cielo",
+                "Engaña al hombre",
+                "Cristo vive sin pecado",
+                "Exclama en la cruz: Consumado es"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "La rebelión no se vence por la fuerza.",
+              "pergamino": "Paráfrasis del capítulo 79: Dios no recurrió al poder compulsorio, propio del gobierno satánico. Su autoridad descansa en la bondad, la misericordia y el amor, y la verdad y el amor son la fuerza que hace prevalecer su gobierno."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....Y.Y.YY.Y.Y....",
+            "....KKKKKKKKKK....",
+            "....KRKRKKRKRK....",
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KK.KKKKKKKKKKKK.KK",
+            "K..KKKKKKKKKKKK..K",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Misericordia y justicia",
+          "jefe": "LA MENTIRA DE LA LEY IMPOSIBLE",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un libro de reglas con una cadena que oprime las manos de quien intenta abrirlo.",
+            "mentira": "«La ley no se puede cumplir y el perdón es injusto.»",
+            "comoVencerlo": "Cristo cumple la ley y ofrece su justicia como don (cap. 79)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué sostenía Satanás acerca de la ley de Dios?",
+              "respuestaCorrecta": "Que no podía ser obedecida",
+              "distractores": [
+                "Que era demasiado suave ya",
+                "Que era eterna",
+                "Que era inútil"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "Decía que el perdón era injusto.",
+              "pergamino": "Paráfrasis del capítulo 79: Aseguraba que Dios no podía ser justo y misericordioso a la vez. Cada pecado de los hombres le parecía una prueba de que la ley era imposible de cumplir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Romanos 3:26):\n«Para que él sea el justo y el que justifica al que es de la fe de ____.»",
+              "respuestaCorrecta": "Jesús",
+              "distractores": [
+                "Abrahán",
+                "Moisés",
+                "Israel"
+              ],
+              "referencia": "Romanos 3:26",
+              "explicacion": "La justicia de Dios y su misericordia se unen."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo satisfizo Dios las exigencias de la ley?",
+              "respuestaCorrecta": "Cristo vivió la justicia por nosotros",
+              "distractores": [
+                "Rebajó los requisitos según los escribas",
+                "Abolió la ley",
+                "Ignoró el pecado"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "No se cambió una jota ni un tilde.",
+              "pergamino": "Paráfrasis del capítulo 79: Cristo vivió una vida santa y desarrolló un carácter perfecto, y lo ofrece como don gratuito. Su vida reemplaza la de los hombres, y así se cumple la justicia de la ley en el que cree."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según el Salmo 85:10, ¿qué se encontraron?",
+              "respuestaCorrecta": "La misericordia y la verdad",
+              "distractores": [
+                "La ley y la gracia",
+                "El cielo y la tierra según los escribas",
+                "La fe y las obras"
+              ],
+              "referencia": "Salmo 85:10",
+              "explicacion": "La justicia y la paz se besaron."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la respuesta de Dios:",
+              "secuenciaCorrecta": [
+                "Satanás acusa a Dios de injusto",
+                "El hombre peca",
+                "Cristo vive y muere en su lugar",
+                "La misericordia y la justicia se encuentran"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "La cruz muestra el amor y la justicia de Dios.",
+              "pergamino": "Paráfrasis del capítulo 79: El amor de Dios se expresa tanto en su justicia como en su misericordia. La justicia es el fundamento de su trono y el fruto de su amor."
+            }
+          ],
+          "dibujo": [
+            ".NNNNNNNNNNNNNNNN.",
+            "NNWWWWWWWWWWWWWWNN",
+            "NNWKKKKKWWKKKKKWNN",
+            "NNWWWWWWWWWWWWWWNN",
+            "NNWKKKKKWWKKKKKWNN",
+            "NNWWWWWWWWWWWWWWNN",
+            "NNWKKKKKWWKKKKKWNN",
+            "NNWWWWWWWWWWWWWWNN",
+            ".NNNNNNNNNNNNNNNN.",
+            "...C.C.C..C.C.C...",
+            "..C.C.C.CC.C.C.C..",
+            "...C.C.C..C.C.C...",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El velo rasgado",
+          "jefe": "EL VELO DEL TEMPLO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un velo de púrpura rasgado de arriba abajo con una luz que sale por la rotura.",
+            "mentira": "«El Lugar Santísimo debe seguir cerrado.»",
+            "comoVencerlo": "Cristo abre el camino directo a Dios al romper el velo (cap. 79)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pasó con el velo del templo al morir Jesús?",
+              "respuestaCorrecta": "Se rasgó de arriba abajo",
+              "distractores": [
+                "Se quemó",
+                "Fue retirado",
+                "Quedó intacto según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "Una mano invisible lo desgarró.",
+              "pergamino": "Paráfrasis del capítulo 79: El velo que separaba el Lugar Santísimo se rompió en dos. Era la señal de que el sistema de sacrificios había llegado a su fin: el camino a Dios quedaba abierto para todos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 27:51):\n«Y he aquí el velo del templo se rompió en dos, de alto a ____.»",
+              "respuestaCorrecta": "bajo",
+              "distractores": [
+                "lado",
+                "fondo",
+                "centro"
+              ],
+              "referencia": "Mateo 27:51",
+              "explicacion": "Y la tierra tembló."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué significaba el velo roto?",
+              "respuestaCorrecta": "Que el sistema de sacrificios terminaba",
+              "distractores": [
+                "Que Dios dejaba el mundo",
+                "Que el templo se ampliaría",
+                "Que el sacerdocio se renovaría según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "La figura había encontrado su realidad.",
+              "pergamino": "Paráfrasis del capítulo 79: Los ritos que durante siglos habían señalado a Cristo quedaban cumplidos. El Cordero verdadero había sido ofrecido, y los sacrificios del templo ya no tenían valor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 27:54, ¿qué dijo el centurión?",
+              "respuestaCorrecta": "Verdaderamente éste era Hijo de Dios",
+              "distractores": [
+                "Era solamente un profeta según los escribas",
+                "Era un simple rebelde",
+                "Era un mago engañoso"
+              ],
+              "referencia": "Mateo 27:54",
+              "explicacion": "Al ver el terremoto y lo que pasaba."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena las señales:",
+              "secuenciaCorrecta": [
+                "Jesús clama y expira",
+                "El velo se rasga",
+                "Tiembla la tierra",
+                "El centurión reconoce al Hijo de Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "Aun la naturaleza dio testimonio.",
+              "pergamino": "Paráfrasis del capítulo 79: Las rocas se partieron y las tumbas se abrieron. Los que habían visto sufrir a Cristo quedaron convencidos de su divinidad."
+            }
+          ],
+          "dibujo": [
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPYYPPPPPPPP",
+            "PPPPPPPYYYYPPPPPPP",
+            "PPPPPPYYYYYYPPPPPP",
+            "PPPPPYYYYYYYYPPPPP",
+            "PPPPPYYYYYYYYPPPPP",
+            "PPPPPPYYYYYYPPPPPP",
+            "PPPPPPPYYYYPPPPPPP",
+            "PPPPPPPPYYPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP",
+            "PPPPPPPPPPPPPPPPPP"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "La victoria",
+          "jefe": "EL ACUSADOR DEL CIELO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura de ojos rojos que señala con un dedo largo hacia un trono vacío.",
+            "mentira": "«Dios no puede ser justo y perdonar.»",
+            "comoVencerlo": "Cristo triunfa y asegura la destrucción del acusador (cap. 79)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué quedó asegurado con la muerte de Cristo?",
+              "respuestaCorrecta": "La destrucción de Satanás y del pecado",
+              "distractores": [
+                "El triunfo de Roma como pensaban muchos",
+                "La paz inmediata",
+                "El fin del tiempo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "El universo quedó eternamente seguro.",
+              "pergamino": "Paráfrasis del capítulo 79: Aunque los ángeles no lo comprendían todo, sabían que la destrucción del pecado y de Satanás estaba asegurada para siempre, así como la redención del hombre."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Apocalipsis 12:10):\n«Ha sido lanzado fuera el acusador, el que los ____ delante de nuestro Dios día y noche.»",
+              "respuestaCorrecta": "acusaba",
+              "distractores": [
+                "servía",
+                "guardaba",
+                "llamaba"
+              ],
+              "referencia": "Apocalipsis 12:10",
+              "explicacion": "Un clamor de victoria en el cielo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Para quién se realizó la redención además de los hombres?",
+              "respuestaCorrecta": "Para los mundos no caídos",
+              "distractores": [
+                "Solo para Israel",
+                "Solo para los ángeles caídos",
+                "Para nadie más"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "Ellos comparten los frutos de la victoria.",
+              "pergamino": "Paráfrasis del capítulo 79: El clamor Consumado es tuvo profundo significado para los ángeles y los mundos que no habían caído. La obra de redención se hizo tanto para ellos como para nosotros."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Colosenses 2:15, ¿qué hizo Cristo en la cruz con los principados y potestades?",
+              "respuestaCorrecta": "Los despojó y triunfó",
+              "distractores": [
+                "Los honró con respeto",
+                "Los ignoró por completo",
+                "Los dejó libres de nuevo"
+              ],
+              "referencia": "Colosenses 2:15",
+              "explicacion": "Los exhibió públicamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la victoria:",
+              "secuenciaCorrecta": [
+                "Satanás es expuesto como acusador",
+                "Cristo triunfa en la cruz",
+                "El cielo celebra la victoria",
+                "El pecado será destruido para siempre"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 79",
+              "explicacion": "El amor de Dios quedará vindicado.",
+              "pergamino": "Paráfrasis del capítulo 79: Entonces el exterminio del pecado rehabilitará el honor de Dios ante un universo de seres que se deleitarán en hacer su voluntad, con su ley en el corazón."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....KRKRKKRKRK....",
+            "....KKKKKKKKKK....",
+            ".....KKKKKKKK.....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKK.KKKKKKKK.KKKK",
+            "KKKK.KKKKKKKK.KKKK",
+            "KKK..KKKKKKKK..KKK",
+            "KK...KKKKKKKK...KK"
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 80,
+      "nombre": "En la tumba de José",
+      "nombreCorto": "EN LA TUMBA DE JOSÉ",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Tumba Nueva",
+      "fuente": "Capítulo 80 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "tumba",
+      "piezaTexto": "Y lo puso en su sepulcro nuevo, que había labrado en la peña.",
+      "piezaReferencia": "Mateo 27:60",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Descanso en la tumba",
+          "jefe": "EL PRETEXTO DEL SÁBADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un sacerdote que señala el reloj con dedo severo mientras tres cruces siguen en pie.",
+            "mentira": "«No se puede profanar el sábado; apresurad la muerte.»",
+            "comoVencerlo": "Cristo descansa en la tumba el sábado y completa su obra (cap. 80)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús durante el sábado?",
+              "respuestaCorrecta": "Descansó en la tumba",
+              "distractores": [
+                "Resucitó",
+                "Predicó en el templo",
+                "Apareció a los discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Descansó de la obra de redención.",
+              "pergamino": "Paráfrasis del capítulo 80: Terminada su obra, con las manos cruzadas en paz, descansó en la tumba durante las horas sagradas. Así como el Padre y el Hijo descansaron tras la creación, ahora descansaban tras la redención."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Éxodo 20:11):\n«Reposó en el séptimo día; por tanto Jehová bendijo el día de ____ y lo santificó.»",
+              "respuestaCorrecta": "reposo",
+              "distractores": [
+                "fiesta",
+                "gloria",
+                "paz"
+              ],
+              "referencia": "Éxodo 20:11",
+              "explicacion": "El sábado de la creación."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidieron los sacerdotes sobre los cuerpos?",
+              "respuestaCorrecta": "Quitarlos antes del sábado",
+              "distractores": [
+                "Dejarlos allí",
+                "Quemarlos",
+                "Enterrarlos ellos según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Usaron el pretexto de la santidad del día.",
+              "pergamino": "Paráfrasis del capítulo 80: Querían que el cuerpo de Jesús no permaneciera en la cruz durante el sábado. Pilato accedió a que se acelerara la muerte, pero los soldados vieron que Jesús ya había muerto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 19:36, ¿qué no fue quebrantado?",
+              "respuestaCorrecta": "Ni un hueso de él",
+              "distractores": [
+                "La cruz",
+                "El sello según los escribas",
+                "La lanza"
+              ],
+              "referencia": "Juan 19:36",
+              "explicacion": "Así se cumplió la ley de la Pascua."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el final del viernes:",
+              "secuenciaCorrecta": [
+                "Jesús expira en la cruz",
+                "Los soldados no quiebran sus piernas",
+                "La lanza hiere su costado",
+                "Sale sangre y agua"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Todo se cumplió según la Escritura.",
+              "pergamino": "Paráfrasis del capítulo 80: Los soldados, enternecidos por lo visto y oído, no quebraron sus piernas. Así se cumplió que ningún hueso del Cordero pascual sería roto."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            "SWWWWWWWWWWWWWWWWS",
+            "SWWWWWWWWWWWWWWWWS",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "José y Nicodemo",
+          "jefe": "EL TEMOR A LOS SACERDOTES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Dos hombres de capas finas que cargan un cuerpo cubierto en la oscuridad.",
+            "mentira": "«Si me ven con él, perderé mi lugar.»",
+            "comoVencerlo": "Cristo recibe valientes seguidores cuando los discípulos huyeron (cap. 80)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes bajaron el cuerpo de Jesús?",
+              "respuestaCorrecta": "José de Arimatea y Nicodemo",
+              "distractores": [
+                "Pedro y Juan",
+                "Los soldados",
+                "Los discípulos galileos así"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Eran hombres ricos y honrados.",
+              "pergamino": "Paráfrasis del capítulo 80: Mientras los discípulos temían manifestarse, estos dos hombres acudieron osadamente. Su riqueza e influencia los protegía de la malicia de los sacerdotes, y bajaron el cuerpo con sus propias manos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 19:39):\n«Nicodemo trajo un compuesto de ____ y de áloes.»",
+              "respuestaCorrecta": "mirra",
+              "distractores": [
+                "incienso",
+                "aceite",
+                "miel"
+              ],
+              "referencia": "Juan 19:39",
+              "explicacion": "Para preparar el cuerpo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Dónde lo sepultaron?",
+              "respuestaCorrecta": "En una tumba nueva de José",
+              "distractores": [
+                "En la tumba de David según los escribas",
+                "En una cueva abierta",
+                "En un campo común"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "José la había tallado para sí mismo.",
+              "pergamino": "Paráfrasis del capítulo 80: Estaba cerca del Calvario y era una tumba nueva, tallada en la roca. El cuerpo fue envuelto en un sudario con las especias de Nicodemo, y los tres hicieron rodar la piedra."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 23:55, ¿quiénes miraron cómo fue puesto el cuerpo?",
+              "respuestaCorrecta": "Las mujeres que venían de Galilea",
+              "distractores": [
+                "Los fariseos como pensaban muchos",
+                "Los soldados",
+                "Los escribas"
+              ],
+              "referencia": "Lucas 23:55",
+              "explicacion": "Volvieron para preparar especias."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el sepelio:",
+              "secuenciaCorrecta": [
+                "José pide el cuerpo a Pilato",
+                "Lo bajan con Nicodemo",
+                "Lo envuelven con especias",
+                "Hacen rodar la piedra"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Las mujeres fueron las últimas en irse.",
+              "pergamino": "Paráfrasis del capítulo 80: Las mujeres galileas fueron las últimas que quedaron al lado de la cruz y de la tumba. Reposaron el sábado conforme al mandamiento, con el corazón entristecido."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "La guardia",
+          "jefe": "EL SELLO DE ROMA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un sello de cera sobre una piedra enorme, con lanzas cruzadas ante ella.",
+            "mentira": "«Con sello y guardia, la tumba quedará cerrada para siempre.»",
+            "comoVencerlo": "Cristo permanece sellado hasta el tiempo señalado por el Padre (cap. 80)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pidieron los sacerdotes a Pilato?",
+              "respuestaCorrecta": "Una guardia para la tumba",
+              "distractores": [
+                "Que abriera la tumba",
+                "Que liberara a Barrabás",
+                "Que expulsara a los discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Temían un robo del cuerpo.",
+              "pergamino": "Paráfrasis del capítulo 80: Recordaron que aquel engañador había dicho que resucitaría al tercer día. Pidieron seguridad en el sepulcro hasta ese día, para que no se dijera que había resucitado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 27:66):\n«Y ellos fueron, y aseguraron el sepulcro, sellando la piedra y poniendo la ____.»",
+              "respuestaCorrecta": "guardia",
+              "distractores": [
+                "señal",
+                "cadena ya",
+                "trampa"
+              ],
+              "referencia": "Mateo 27:66",
+              "explicacion": "Un sello romano y soldados."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿De qué se acordaron los sacerdotes?",
+              "respuestaCorrecta": "De que dijo que resucitaría al tercer día",
+              "distractores": [
+                "De que volvería en tres años según los escribas",
+                "De que se escondería",
+                "De que pagaría un rescate"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Judas les había repetido sus palabras.",
+              "pergamino": "Paráfrasis del capítulo 80: Habían ridiculizado esas palabras antes, pero ahora recordaban que todas sus predicciones se habían cumplido. Se preguntaban si también esta se cumpliría."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 27:63, ¿cómo llamaron a Jesús los sacerdotes?",
+              "respuestaCorrecta": "Aquel engañador",
+              "distractores": [
+                "El Mesías",
+                "El rey",
+                "El profeta allí"
+              ],
+              "referencia": "Mateo 27:63",
+              "explicacion": "Pidieron guardia hasta el tercer día."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la custodia:",
+              "secuenciaCorrecta": [
+                "Los sacerdotes recuerdan la promesa",
+                "Piden guardia a Pilato",
+                "Sellan la piedra",
+                "Los soldados velan la tumba"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "La guardia que debía impedir la resurrección fue testigo de ella.",
+              "pergamino": "Paráfrasis del capítulo 80: Los cuidados humanos para impedir la resurrección sirvieron luego para confirmar el milagro. La tumba sellada fue el escenario de la mayor victoria de la historia."
+            }
+          ],
+          "dibujo": [
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            "NNNNNNRRRRRRNNNNNN",
+            "NNNNNRRRRRRRRNNNNN",
+            "NNNNNRRRRRRRRNNNNN",
+            "NNNNNNRRRRRRNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            ".NNNNNNNNNNNNNNNN.",
+            "..NNNNNNNNNNNNNN..",
+            "...NNNNNNNNNNNN...",
+            "....NNNNNNNNNN....",
+            ".....NNNNNNNN....."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "El miedo de los sacerdotes",
+          "jefe": "EL MIEDO DEL CRISTO MUERTO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Sacerdotes pálidos que cierran puertas con mil cerrojos, temblando sin saber de qué huyen.",
+            "mentira": "«Ya lo matamos; ¿por qué no podemos dormir?»",
+            "comoVencerlo": "Cristo sigue siendo temido por quienes lo rechazaron (cap. 80)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué temían más los sacerdotes?",
+              "respuestaCorrecta": "Al Cristo muerto más que al vivo",
+              "distractores": [
+                "A Roma",
+                "A Pilato",
+                "A discípulos armados según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Su conciencia los acusaba.",
+              "pergamino": "Paráfrasis del capítulo 80: No tenían el sentimiento de victoria esperado. Habían oído el clamor de la cruz, sentido el terremoto y visto partirse las rocas, y estaban agitados e intranquilos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Santiago 2:19):\n«Los demonios creen, y ____.»",
+              "respuestaCorrecta": "tiemblan",
+              "distractores": [
+                "huyen",
+                "callan ya",
+                "oran"
+              ],
+              "referencia": "Santiago 2:19",
+              "explicacion": "Una creencia que no transforma."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué no podían explicar los sacerdotes al pueblo?",
+              "respuestaCorrecta": "Las profecías sobre el Mesías",
+              "distractores": [
+                "Las leyes de Roma según los escribas",
+                "El calendario",
+                "El censo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "La gente exigía respuestas.",
+              "pergamino": "Paráfrasis del capítulo 80: Hombres de intelecto les pedían que explicaran las profecías del Antiguo Testamento sobre el Mesías, y mientras intentaban fabricar mentiras parecían enloquecer."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 11:44, ¿quién salió de la tumba atado con vendas?",
+              "respuestaCorrecta": "Lázaro",
+              "distractores": [
+                "Jairo",
+                "Simeón",
+                "Malco"
+              ],
+              "referencia": "Juan 11:44",
+              "explicacion": "Algunos sacerdotes lo habían presenciado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la inquietud:",
+              "secuenciaCorrecta": [
+                "Los sacerdotes oyen el clamor de Cristo",
+                "Sienten el terremoto",
+                "Recuerdan sus promesas",
+                "Temen que resucite"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 80",
+              "explicacion": "Creían y temblaban.",
+              "pergamino": "Paráfrasis del capítulo 80: Recordaban todos los acontecimientos del juicio y la crucifixión con una abrumadora convicción de que era el Hijo de Dios. Temían que se presentara ante ellos como acusador."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....WKKKWWKKKW....",
+            "....WWWWWWWWWW....",
+            "....WKKKWWKKKW....",
+            ".....WWWWWWWW.....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWKWWWWWWWWKWWW.",
+            ".WWWKWWWWWWWWKWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 81,
+      "nombre": "«El Señor ha resucitado»",
+      "nombreCorto": "EL SEÑOR HA RESUCITADO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Piedra Rodada",
+      "fuente": "Capítulo 81 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "llave",
+      "piezaTexto": "No está aquí, pues ha resucitado, como dijo.",
+      "piezaReferencia": "Mateo 28:6",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "La hora más oscura",
+          "jefe": "LA GUARDIA DE LAS TINIEBLAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un círculo de sombras con garras que rodea una roca sellada bajo un cielo sin estrellas.",
+            "mentira": "«Si la tumba permanece sellada, la victoria es nuestra.»",
+            "comoVencerlo": "Un ejército celestial custodia la tumba y recibe al Príncipe de la vida (cap. 81)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes rodeaban la tumba esa noche?",
+              "respuestaCorrecta": "Ángeles de Dios y ángeles malos",
+              "distractores": [
+                "Solo soldados según los escribas",
+                "Una multitud",
+                "Nadie"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "La hora más sombría, justo antes del amanecer.",
+              "pergamino": "Paráfrasis del capítulo 81: Huestes de malos ángeles se cernían sobre el lugar, deseando que la tumba quedara cerrada para siempre. Pero un ejército celestial la rodeaba, esperando dar la bienvenida al Príncipe de la vida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:2):\n«Y he aquí fue hecho un gran ____; porque un ángel del Señor descendió del cielo.»",
+              "respuestaCorrecta": "terremoto",
+              "distractores": [
+                "trueno",
+                "relámpago",
+                "silencio"
+              ],
+              "referencia": "Mateo 28:2",
+              "explicacion": "El mismo que anunció el nacimiento de Cristo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué les pasó a los guardias?",
+              "respuestaCorrecta": "Quedaron como muertos",
+              "distractores": [
+                "Huyeron",
+                "Pelearon según los escribas",
+                "Adoraron"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "El poder humano no pudo con la gloria del ángel.",
+              "pergamino": "Paráfrasis del capítulo 81: Soldados valientes que nunca temieron a hombres cayeron como cautivos sin espada ni lanza. El rostro del ángel no era el de un guerrero mortal sino de la hueste del Señor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 28:3, ¿cómo era el vestido del ángel?",
+              "respuestaCorrecta": "Blanco como la nieve",
+              "distractores": [
+                "Rojo como la sangre ya",
+                "Negro como la noche",
+                "Dorado como el sol"
+              ],
+              "referencia": "Mateo 28:3",
+              "explicacion": "Y su aspecto como un relámpago."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la madrugada:",
+              "secuenciaCorrecta": [
+                "Cae la hora más oscura",
+                "Desciende el ángel",
+                "Tiembla la tierra",
+                "La piedra rueda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "La victoria de Cristo hizo temblar la tierra.",
+              "pergamino": "Paráfrasis del capítulo 81: Un terremoto marcó la hora en que Cristo entregó su vida, y otro el momento en que la volvió a tomar. Salió con paso de vencedor entre el relámpago y el trueno."
+            }
+          ],
+          "dibujo": [
+            "K.K.K.K.KK.K.K.K.K",
+            ".K.K.K.K..K.K.K.K.",
+            "K.K.K.K.KK.K.K.K.K",
+            "..................",
+            ".KKKKKKK..KKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKNNNNNKKKKNNNNNKK",
+            "KKNNNNNKKKKNNNNNKK",
+            "KKNNNNNKKKKNNNNNKK",
+            "KKNNNNNKKKKNNNNNKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKK..KKKKKKK.",
+            "..................",
+            "K.K.K.K.KK.K.K.K.K"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Yo soy la resurrección",
+          "jefe": "EL SEPULCRO SELLADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una tumba de piedra con un sello de cera roto y una luz que sale de dentro.",
+            "mentira": "«Lo que está sellado, permanece cerrado.»",
+            "comoVencerlo": "Cristo sale de la tumba por el poder de su propia vida (cap. 81)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué dijo el ángel a Jesús junto a la tumba?",
+              "respuestaCorrecta": "Hijo de Dios, sal fuera; tu Padre te llama",
+              "distractores": [
+                "Descansa aún un poco más, Señor según los escribas",
+                "Espera aquí hasta el tercer día",
+                "Entra ya en la gloria del cielo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Jesús salió por la vida que había en él.",
+              "pergamino": "Paráfrasis del capítulo 81: El ángel quitó la piedra como si fuera un canto rodado y clamó la voz del Padre. Entonces Cristo salió de la tumba proclamando que él es la resurrección y la vida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 11:25):\n«Yo soy la resurrección y la ____.»",
+              "respuestaCorrecta": "vida",
+              "distractores": [
+                "luz",
+                "paz",
+                "verdad"
+              ],
+              "referencia": "Juan 11:25",
+              "explicacion": "Solo la divinidad puede decirlo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué poder demostró Cristo?",
+              "respuestaCorrecta": "Poder para deponer y volver a tomar su vida",
+              "distractores": [
+                "El poder prestado por Roma",
+                "El poder concedido por el templo",
+                "El poder delegado por los ángeles según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Nadie se la quita; él la pone.",
+              "pergamino": "Paráfrasis del capítulo 81: Su resurrección no dependió de otro poder más que el suyo propio, unido al del Padre. Como el que es uno con Dios, tenía poder para ponerla y para volverla a tomar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 10:18, ¿quién le quita la vida a Cristo?",
+              "respuestaCorrecta": "Nadie; él la pone de sí mismo",
+              "distractores": [
+                "Los sacerdotes con Pilato así",
+                "Los soldados romanos",
+                "El pueblo de Jerusalén"
+              ],
+              "referencia": "Juan 10:18",
+              "explicacion": "Tiene poder para ponerla y para volverla a tomar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la resurrección:",
+              "secuenciaCorrecta": [
+                "Los guardias miran aterrados",
+                "El ángel llama a Jesús",
+                "Cristo sale glorioso",
+                "Los ángeles lo adoran"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "La hueste angélica se postró ante el Redentor.",
+              "pergamino": "Paráfrasis del capítulo 81: Al salir con majestad y gloria, la hueste de ángeles se postró en adoración y le dio la bienvenida con cantos de alabanza. Había vencido a Satanás y a la muerte."
+            }
+          ],
+          "dibujo": [
+            "...NNNNNNNNNNNN...",
+            "..NNNNNNNNNNNNNN..",
+            ".NNNNNNNNNNNNNNNN.",
+            ".NNYYYYYYYYYYYYNN.",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNYYYYYYYYYYYYNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN",
+            "NNNNNNNNNNNNNNNNNN"
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El soborno",
+          "jefe": "EL SOBORNO DEL SILENCIO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un sacerdote que entrega una bolsa a un soldado con la mano oculta bajo el manto.",
+            "mentira": "«Dirán que sus discípulos robaron el cuerpo.»",
+            "comoVencerlo": "Cristo triunfa aun sobre la mentira organizada (cap. 81)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hicieron los soldados después de la resurrección?",
+              "respuestaCorrecta": "Informaron a los sacerdotes",
+              "distractores": [
+                "Huyeron de Roma",
+                "Se unieron a los discípulos",
+                "Callaron todo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Contaron lo que habían visto.",
+              "pergamino": "Paráfrasis del capítulo 81: Algunos fueron a los príncipes de los sacerdotes y contaron lo ocurrido. Los sacerdotes comprendieron que no tenían salida, pero endurecieron aún más su corazón."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 28:13):\n«Decid: Sus discípulos vinieron de noche, y le hurtaron, durmiendo ____.»",
+              "respuestaCorrecta": "nosotros",
+              "distractores": [
+                "ellos",
+                "todos",
+                "juntos ya"
+              ],
+              "referencia": "Mateo 28:13",
+              "explicacion": "La mentira que inventaron."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué se pagó a los soldados?",
+              "respuestaCorrecta": "Mucho dinero para que mintieran",
+              "distractores": [
+                "Una tumba nueva en un campo",
+                "Un campo de labranza en Judea ya",
+                "Un cargo alto en el templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Les prometieron cubrirlos ante Pilato.",
+              "pergamino": "Paráfrasis del capítulo 81: Los sacerdotes sobornaron a los soldados para propagar una mentira. Pero había testigos que no podían ser acallados: muchos oyeron a los soldados y a los resucitados."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Corintios 15:20, ¿qué es Cristo resucitado?",
+              "respuestaCorrecta": "Primicias de los que durmieron",
+              "distractores": [
+                "Un testigo",
+                "Un ejemplo vano según los escribas",
+                "Un ángel"
+              ],
+              "referencia": "1 Corintios 15:20",
+              "explicacion": "Símbolo y garantía de la resurrección de los justos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el soborno:",
+              "secuenciaCorrecta": [
+                "Los soldados informan",
+                "Los sacerdotes se reúnen",
+                "Pagan mucho dinero",
+                "Inventan que robaron el cuerpo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Ya no podían escapar del recuerdo.",
+              "pergamino": "Paráfrasis del capítulo 81: Día y noche los sacerdotes temían encontrarse con Cristo. Los cerrojos y las trancas ofrecían poca protección, y nunca volvió a sus almohadas el sueño apacible."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWWWYYYYYYWWWWW.",
+            ".WWWWYYYYYYYYWWWW.",
+            ".WWWWYYYYYYYYWWWW.",
+            ".WWWWWYYYYYYWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Los que salieron con él",
+          "jefe": "LA MUERTE ETERNA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una puerta de piedra con una sombra de hombre que intenta mantenerla cerrada con ambos brazos.",
+            "mentira": "«De la muerte no se vuelve.»",
+            "comoVencerlo": "Cristo, primicias de los que durmieron, garantiza la resurrección de los justos (cap. 81)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes salieron de la tumba con Cristo?",
+              "respuestaCorrecta": "Muchos santos que dormían",
+              "distractores": [
+                "Los soldados",
+                "Los sacerdotes según los escribas",
+                "Los ladrones"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Eran colaboradores de Dios que dieron testimonio de la verdad.",
+              "pergamino": "Paráfrasis del capítulo 81: El terremoto de su muerte abrió sus tumbas y salieron con él. Ahora iban a ser testigos de Aquel que los resucitó, como prenda de la resurrección final de los justos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (1 Tesalonicenses 4:14):\n«Si creemos que Jesús murió y resucitó, así también traerá Dios con él a los que durmieron en ____.»",
+              "respuestaCorrecta": "Jesús",
+              "distractores": [
+                "Israel",
+                "paz",
+                "tierra"
+              ],
+              "referencia": "1 Tesalonicenses 4:14",
+              "explicacion": "Una promesa para quienes lloran a sus muertos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué garantiza su resurrección?",
+              "respuestaCorrecta": "La resurrección de los justos",
+              "distractores": [
+                "La caída de Roma",
+                "La paz inmediata",
+                "El fin del pecado en un día ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "Era la gavilla de primicias.",
+              "pergamino": "Paráfrasis del capítulo 81: Como la gavilla agitada delante del Señor representaba toda la cosecha, Cristo resucitado, las primicias, representa la gran mies espiritual que será juntada para el reino de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Isaías 26:19, ¿qué harán los que moran en el polvo?",
+              "respuestaCorrecta": "Despertarán y cantarán",
+              "distractores": [
+                "Callarán",
+                "Huirán",
+                "Dormirán más según los escribas"
+              ],
+              "referencia": "Isaías 26:19",
+              "explicacion": "Tus muertos vivirán."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la esperanza:",
+              "secuenciaCorrecta": [
+                "Cristo muere y la tierra tiembla",
+                "Se abren tumbas de santos",
+                "Cristo resucita",
+                "Los santos salen con él"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 81",
+              "explicacion": "La voz de Cristo abrirá las tumbas de nuevo.",
+              "pergamino": "Paráfrasis del capítulo 81: En su segunda venida, todos los preciosos muertos oirán su voz y surgirán a una vida gloriosa e inmortal. El mismo poder que lo levantó resucitará a su iglesia."
+            }
+          ],
+          "dibujo": [
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKWWKKKKKKKKKKWWKK",
+            "KKWWWKKKKKKKKWWWKK",
+            "KKWWKKKKKKKKKKWWKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKWWWWWWWWWWKKKK",
+            "KKKKWKWKWWKWKWKKKK",
+            "KKKKWWWWWWWWWWKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "....KKKKKKKKKK...."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

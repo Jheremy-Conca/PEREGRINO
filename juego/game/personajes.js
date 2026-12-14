@@ -137,6 +137,9 @@ export const HEROES=[
   {k:'mnd',n:'MONEDA DEVUELTA',t:'golpe',why:"Aprendió que la avaricia traiciona: su golpe rompe cualquier apego.",u:{libro:'dtg',b:75,lv:3},v:{sk:'media',hair:'corto',hc:0x2a1a0e,body:'tunica',c1:0x3a3a3a,c2:0xe0b84a,c3:0xe9e4d6,item:'moneda'}},
   {k:'jst',n:'JUSTO INOCENTE',t:'escudo',why:"Soportó el juicio injusto sin quebrarse: su inocencia te protege.",u:{libro:'dtg',b:76,lv:3},v:{sk:'clara',hair:'largo',hc:0x3a2a1a,beard:'corta',bc:0x3a2a1a,body:'larga',c1:0xe9e4d6,c2:0x8a2a6a,c3:0xe0b84a,item:'pergamino'}},
   {k:'lcr',n:'LADRÓN CREYENTE',t:'estrella',why:"Creyó en el último instante y recibió el paraíso: nunca es tarde para ti.",u:{libro:'dtg',b:77,lv:3},v:{sk:'oscura',hair:'corto',hc:0x1a1008,beard:'corta',bc:0x1a1008,body:'tunica',c1:0x8a6a3a,c2:0xe9e4d6,c3:0x5a3a1a,item:'tela'}},
+  {k:'vct',n:'VENCEDOR DEL CALVARIO',t:'golpe',why:"Proclamó «Consumado es»: su golpe cierra el combate.",u:{libro:'dtg',b:78,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'larga',c1:0xa8302a,c2:0xe9e4d6,c3:0xe0b84a,item:'lanza'}},
+  {k:'jsa',n:'JOSÉ DE ARIMATEA',t:'abierto',why:"Abrió su propia tumba para el Maestro: abre puertas que parecen cerradas.",u:{libro:'dtg',b:79,lv:3},v:{sk:'clara',hair:'corto',hc:0x9a9a9a,beard:'larga',bc:0x9a9a9a,body:'larga',c1:0x5a3a6a,c2:0xe9e4d6,c3:0xe0b84a,item:'tela'}},
+  {k:'rst',n:'RESUCITADO',t:'segunda',why:"La tumba no pudo retenerlo: te da una segunda vida.",u:{libro:'dtg',b:80,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'larga',c1:0xe9e4d6,c2:0xe0b84a,c3:0xa8302a,item:'paloma'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

@@ -24506,6 +24506,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 64,
+      "nombre": "Un pueblo condenado",
+      "nombreCorto": "UN PUEBLO CONDENADO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Higuera Estéril",
+      "fuente": "Capítulo 64 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "arbol2",
+      "piezaTexto": "Nunca más para siempre nazca de ti fruto. Y luego se secó la higuera.",
+      "piezaReferencia": "Mateo 21:19",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Una lección en acción",
+          "jefe": "EL FOLLAJE ENGAÑOSO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un árbol frondoso de hojas brillantes y ramas desnudas de fruto, con un rostro hueco entre el follaje.",
+            "mentira": "«Con tantas hojas, nadie notará que no hay fruto.»",
+            "comoVencerlo": "Cristo mira más allá de la apariencia y busca el fruto de una vida entregada (cap. 64)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué buscó Jesús en la higuera de la mañana?",
+              "respuestaCorrecta": "Fruto para su hambre",
+              "distractores": [
+                "Sombra para descansar",
+                "Agua para los discípulos",
+                "Un lugar para orar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Tenía hambre y vio de lejos un árbol con hojas.",
+              "pergamino": "Paráfrasis del capítulo 64: Después de pasar la noche en oración, Jesús se acercó a un árbol que, por estar cubierto de follaje, prometía higos tempranos. Pero al revisar sus ramas de arriba abajo no halló sino hojas: una apariencia vistosa y engañosa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Marcos 11:13):\n«Se acercó, si quizá hallaría en ella algo; y como vino a ella, nada halló sino ____.»",
+              "respuestaCorrecta": "hojas",
+              "distractores": [
+                "ramas",
+                "flores",
+                "espinas"
+              ],
+              "referencia": "Marcos 11:13",
+              "explicacion": "Porque no era tiempo de higos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué ese árbol prometía fruto más que los otros?",
+              "respuestaCorrecta": "Estaba cubierto de hojas",
+              "distractores": [
+                "Tenía las ramas más gruesas",
+                "Crecía junto al agua",
+                "Era el más antiguo del huerto"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Lo natural es que el fruto aparezca antes que las hojas.",
+              "pergamino": "Paráfrasis del capítulo 64: Un árbol ya vestido de hojas daba a entender que traía fruto desarrollado. Su aspecto era una promesa falsa, y por eso fue el que Cristo eligió como parábola viva para la lección de sus discípulos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 21:18, ¿qué sintió Jesús al volver a la ciudad por la mañana?",
+              "respuestaCorrecta": "Hambre",
+              "distractores": [
+                "Cansancio",
+                "Sed",
+                "Tristeza"
+              ],
+              "referencia": "Mateo 21:18",
+              "explicacion": "Allí se acercó a la higuera del camino."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección de la higuera:",
+              "secuenciaCorrecta": [
+                "Jesús ve el árbol cubierto de hojas",
+                "Se acerca y no halla fruto",
+                "Pronuncia sentencia sobre el árbol",
+                "Al día siguiente lo ven seco"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "La apariencia sin fruto fue condenada.",
+              "pergamino": "Paráfrasis del capítulo 64: Pedro fue el primero en notar que el árbol se había secado. Los discípulos se sorprendieron, pues Jesús solo había sido conocido como Restaurador y Sanador; este acto único pedía una explicación profunda."
+            }
+          ],
+          "dibujo": [
+            "...ggggGGGGgggg...",
+            "..gggGGGGGGGGggg..",
+            ".ggGGGGGGGGGGGGgg.",
+            "gGGGGGGGGGGGGGGGGg",
+            "GGGGKGGGGGGGGKGGGG",
+            "GGGKKKGGGGGGKKKGGG",
+            "GGGGKGGGGGGGGKGGGG",
+            ".GGGGGGGGGGGGGGGG.",
+            "..gGGGGGGGGGGGGg..",
+            "...ggGGGGGGGGgg...",
+            ".....NNNNNNNN.....",
+            ".....NNNNNNNN.....",
+            "....NNNNNNNNNN....",
+            "...NNNNNNNNNNNN..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Símbolo de una nación",
+          "jefe": "EL SACERDOTE MITRADO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un sumo sacerdote de tiara reluciente y manos vacías, con ramas de hojas secas a sus pies.",
+            "mentira": "«Mi templo, mi ritual y mi apellido me salvarán.»",
+            "comoVencerlo": "Cristo muestra que los privilegios sin frutos aumentan la responsabilidad (cap. 64)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién representaba la higuera cubierta de hojas?",
+              "respuestaCorrecta": "A la nación judía",
+              "distractores": [
+                "A los gentiles",
+                "A los romanos",
+                "A los discípulos ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Profesaba obedecer a Dios, pero carecía de fruto.",
+              "pergamino": "Paráfrasis del capítulo 64: Israel extendía sus ramas ostentosas: templo magnífico, altares y sacerdotes mitrados. Pero bajo la apariencia faltaban humildad, amor y benevolencia, que son el fruto que Dios esperaba de su pueblo escogido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Oseas 13:9):\n«Te perdiste, oh Israel, mas en mí está tu ____.»",
+              "respuestaCorrecta": "ayuda",
+              "distractores": [
+                "refugio",
+                "reposo",
+                "consuelo"
+              ],
+              "referencia": "Oseas 13:9",
+              "explicacion": "La esperanza seguía dependiendo de Dios."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quiénes representaban los árboles sin hojas?",
+              "respuestaCorrecta": "A los gentiles",
+              "distractores": [
+                "A los fariseos",
+                "A los esenios",
+                "A los levitas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "No presumían de buenos ni afirmaban servir a Dios.",
+              "pergamino": "Paráfrasis del capítulo 64: Los árboles sin follaje no despertaban expectativa ni defraudaban esperanzas. Los gentiles aún esperaban el día que les traería luz; su tiempo de frutos no había llegado, mientras que Israel tenía más luz y más responsabilidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 13:7, ¿qué dijo el dueño de la higuera de la parábola?",
+              "respuestaCorrecta": "Córtala",
+              "distractores": [
+                "Riégala más",
+                "Trasplántala",
+                "Déjala crecer"
+              ],
+              "referencia": "Lucas 13:7",
+              "explicacion": "Hacía tres años que buscaba fruto sin hallarlo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la parábola de la higuera:",
+              "secuenciaCorrecta": [
+                "El dueño busca fruto tres años",
+                "No lo halla",
+                "El viñero pide un año más",
+                "Si no da fruto, la cortarán"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Dependía de Israel decidir su destino.",
+              "pergamino": "Paráfrasis del capítulo 64: El jardinero intercedió: más cuidado y todas las ventajas posibles. Pero si seguía infructuoso, nada podría salvarlo. En la parábola no se dice el resultado; la higuera seca mostró la respuesta de aquel pueblo."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            "......YWWWWY......",
+            "......SSSSSS......",
+            "......SKSSKS......",
+            "......SSSSSS......",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWYYWWWWWW..",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWYWWWWWWWWYWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El día de la gracia",
+          "jefe": "EL CORAZÓN ENDURECIDO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una nube de ceniza con un puño de piedra que cierra los oídos de quien pasa.",
+            "mentira": "«Ya oí suficiente; no necesito más advertencias.»",
+            "comoVencerlo": "Cristo ruega mientras dura la gracia; el que oye hoy no endurece su corazón (cap. 64)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué sucede cuando el corazón se endurece por completo?",
+              "respuestaCorrecta": "Cesa de responder al Espíritu",
+              "distractores": [
+                "Aumenta su sabiduría",
+                "Se vuelve más piadoso",
+                "Recibe más reprensiones según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "La voz suave deja de suplicar.",
+              "pergamino": "Paráfrasis del capítulo 64: La misericordia puede interceder durante años y ser despreciada. Llega un momento en que hace su última súplica: el corazón no responde más, y la voz que atraía y amonestaba ya no habla al pecador."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Ezequiel 33:11):\n«Vivo yo, dice el Señor Jehová, que no quiero la ____ del impío.»",
+              "respuestaCorrecta": "muerte",
+              "distractores": [
+                "ruina ya",
+                "caída",
+                "huida"
+              ],
+              "referencia": "Ezequiel 33:11",
+              "explicacion": "Dios desea que el impío se vuelva y viva."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo califica el capítulo la obra de condenar, para Dios?",
+              "respuestaCorrecta": "Una extraña obra",
+              "distractores": [
+                "Su mayor deleite",
+                "Su tarea habitual",
+                "Un acto inmediato"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Dios es amador de misericordia.",
+              "pergamino": "Paráfrasis del capítulo 64: Dios no se complace en destruir. Con misericordia alza el velo del futuro y muestra a los hombres los resultados de su conducta, para que se vuelvan antes de que sea tarde y puedan escapar de la ruina."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Proverbios 29:1, ¿qué le espera al que endurece la cerviz tras ser reprendido?",
+              "respuestaCorrecta": "Quebranto sin remedio",
+              "distractores": [
+                "Un año más de gracia ya",
+                "Honra del pueblo",
+                "Descanso seguro"
+              ],
+              "referencia": "Proverbios 29:1",
+              "explicacion": "El quebranto llega de repente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el camino del endurecimiento:",
+              "secuenciaCorrecta": [
+                "Dios envía amonestaciones",
+                "El pecador las desprecia",
+                "El corazón deja de responder",
+                "La voz de súplica cesa"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "La gracia tiene un límite.",
+              "pergamino": "Paráfrasis del capítulo 64: Las lágrimas de Jesús sobre la ciudad condenada mostraron que había agotado todo recurso. Al rechazar la voz del Espíritu, Israel rechazó su única ayuda; no había otro poder por el cual pudiese ser libertado."
+            }
+          ],
+          "dibujo": [
+            "..KKKKKKKKKKKKKK..",
+            ".KKSSSSSSSSSSSSKK.",
+            "KKSSSSSSSSSSSSSSKK",
+            "KSSSKSSSSSSSSKSSSK",
+            "KSSSSSSSSSSSSSSSSK",
+            "KSSSKSSSSSSSSKSSSK",
+            "KKSSSSSSSSSSSSSSKK",
+            ".KKSSSSSSSSSSSSKK.",
+            "..KKKKSSSSSSKKKK..",
+            "....KKKSSSSKKK....",
+            ".....KKKSSKKK.....",
+            ".....KKKKKKKK.....",
+            "......KKKKKK......",
+            ".......KKKK......."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Las lágrimas de todos los tiempos",
+          "jefe": "EL RECHAZO DE LA LUZ",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un faro apagado entre ruinas con una multitud que mira hacia el otro lado.",
+            "mentira": "«La luz me incomoda: prefiero mi propio criterio.»",
+            "comoVencerlo": "Cristo advierte a toda generación: el fruto, no la apariencia, revela quién sirve a Dios (cap. 64)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién representa la nación judía en este capítulo?",
+              "respuestaCorrecta": "A quienes desprecian el amor infinito",
+              "distractores": [
+                "A los que temen solo a Roma según los escribas",
+                "A los pueblos paganos",
+                "A los que no conocen la ley"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Las lágrimas de Jesús fueron por los pecados de todos los tiempos.",
+              "pergamino": "Paráfrasis del capítulo 64: La historia de Israel es un espejo para toda época. Quien rechaza las reprensiones y amonestaciones del Espíritu puede leer su propia condenación en los juicios que cayeron sobre aquella nación privilegiada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 7:16):\n«Por sus ____ los conoceréis.»",
+              "respuestaCorrecta": "frutos",
+              "distractores": [
+                "hojas",
+                "años",
+                "rostros"
+              ],
+              "referencia": "Mateo 7:16",
+              "explicacion": "El árbol se reconoce por lo que da."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué eran aborrecidos los profetas en Israel?",
+              "respuestaCorrecta": "Revelaban pecados secretos",
+              "distractores": [
+                "Cobraban por sus visiones ya",
+                "Servían a Roma",
+                "Callaban ante los reyes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Acab veía a Elías como su enemigo.",
+              "pergamino": "Paráfrasis del capítulo 64: Los profetas fieles señalaban las iniquidades ocultas del pueblo y del rey, y por eso encontraban desprecio. Hoy sucede igual con quienes reprenden el pecado: la verdad choca con las inclinaciones naturales del corazón."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Santiago 4:17, ¿qué comete quien sabe hacer lo bueno y no lo hace?",
+              "respuestaCorrecta": "Pecado",
+              "distractores": [
+                "Una torpeza",
+                "Una imprudencia",
+                "Una falta menor"
+              ],
+              "referencia": "Santiago 4:17",
+              "explicacion": "La omisión también cuenta delante de Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la advertencia de la higuera:",
+              "secuenciaCorrecta": [
+                "Cristo da dones a Israel",
+                "Israel muestra solo apariencia",
+                "Cristo maldice la higuera estéril",
+                "La advertencia sirve a todo tiempo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 64",
+              "explicacion": "Nadie puede vivir la ley sin servir a otros.",
+              "pergamino": "Paráfrasis del capítulo 64: Quienes viven para sí, observan las formas de culto y dicen sin hacer, son como la higuera de hojas. Cristo mostró cuán abominable le es esa vana pretensión: el que peca abiertamente es menos culpable que el que profesa sin dar fruto."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".......YYYY.......",
+            "......WWWWWW......",
+            ".....WWWWWWWW.....",
+            ".....WWWWWWWW.....",
+            ".....KKKKKKKK.....",
+            ".....WWWWWWWW.....",
+            "......KKKKKK......",
+            "......KKKKKK......",
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK.."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 65,
+      "nombre": "Cristo purifica de nuevo el templo",
+      "nombreCorto": "CRISTO PURIFICA DE NUEVO EL TEMPLO",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Casa de Oración",
+      "fuente": "Capítulo 65 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "templo",
+      "piezaTexto": "Mi casa, casa de oración será llamada de todas las gentes.",
+      "piezaReferencia": "Marcos 11:17",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Un atrio convertido en corral",
+          "jefe": "EL RUIDO DEL MERCADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un tumulto de balidos, monedas y gritos que sube desde un patio de columnas.",
+            "mentira": "«Aquí se negocia; la oración puede esperar afuera.»",
+            "comoVencerlo": "Cristo declara que el templo es casa de oración y restaura su santidad (cap. 65)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo parecía el atrio exterior del templo?",
+              "respuestaCorrecta": "Un amplio corral de ganado",
+              "distractores": [
+                "Un jardín tranquilo",
+                "Una sala de estudio",
+                "Un campamento romano según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Entre los mugidos y el ruido de las monedas se oían los oficios sagrados.",
+              "pergamino": "Paráfrasis del capítulo 65: Peor que tres años antes, el atrio estaba lleno de animales, cambistas y discusiones. Los mismos dignatarios compraban, vendían y cambiaban dinero, dominados por el afán de lucro, y a los ojos de Dios eran como ladrones."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Jeremías 7:11):\n«¿Es cueva de ladrones delante de vuestros ojos esta casa sobre la cual es invocado mi ____?»",
+              "respuestaCorrecta": "nombre",
+              "distractores": [
+                "templo",
+                "trono",
+                "pueblo"
+              ],
+              "referencia": "Jeremías 7:11",
+              "explicacion": "El profeta ya había denunciado la profanación."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué debía recordar el ritual de los sacrificios?",
+              "respuestaCorrecta": "El pecado y al Cordero venidero",
+              "distractores": [
+                "La cosecha del año",
+                "La victoria de David",
+                "La fiesta de los tabernáculos ya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Los judíos habían perdido de vista este significado.",
+              "pergamino": "Paráfrasis del capítulo 65: La sangre de los animales señalaba la sangre del Hijo de Dios que sería derramada por el mundo. De tanto repetirla, los sacerdotes olvidaron que el pecado la hacía necesaria y la convirtieron en un negocio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Samuel 15:22, ¿qué es mejor que los sacrificios?",
+              "respuestaCorrecta": "Obedecer",
+              "distractores": [
+                "Ayunar",
+                "Cantar",
+                "Ofrendar más"
+              ],
+              "referencia": "1 Samuel 15:22",
+              "explicacion": "Dios busca un corazón sumiso, no multitud de ofrendas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la purificación:",
+              "secuenciaCorrecta": [
+                "Jesús recorre el atrio con la mirada",
+                "Cita: Mi casa, casa de oración",
+                "Ordena: Quitad de aquí esto",
+                "Sacerdotes y traficantes huyen"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Su sola presencia hizo huir a los mercaderes.",
+              "pergamino": "Paráfrasis del capítulo 65: El rostro de Cristo parecía fuego consumidor, y su voz resonó como trompeta. Nadie se atrevió a discutir su autoridad: los que habían huido tres años antes obedecieron aún más aprisa, arreando su ganado."
+            }
+          ],
+          "dibujo": [
+            "........RR........",
+            "......RR..RR......",
+            "....RR..RR..RR....",
+            "..R..RRR..RRR..R..",
+            ".RRRRRRRRRRRRRRRR.",
+            "RRRRRYRRRRRRYRRRRR",
+            ".RRRYYRRRRRRYYRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "..RRRRRRRRRRRRRR..",
+            ".R.RRRR.RR.RRRR.R.",
+            "R..RRRRRRRRRRRR..R",
+            "...RRRR....RRRR...",
+            "...RR.RR..RR.RR...",
+            "..RR...RRRR...RR.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Los niños alaban",
+          "jefe": "LA INDIGNACIÓN DE LOS GOBERNANTES",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un anciano de túnica bordada que señala con ira hacia un grupo de niños con palmas.",
+            "mentira": "«Que callen esas voces; el templo debe estar en silencio.»",
+            "comoVencerlo": "Cristo recibe la alabanza de los niños y sana a los enfermos en su casa (cap. 65)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes repetían los hosannas en el templo?",
+              "respuestaCorrecta": "Los niños",
+              "distractores": [
+                "Los levitas",
+                "Los soldados",
+                "Los ancianos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Agitaban palmas ante el Salvador.",
+              "pergamino": "Paráfrasis del capítulo 65: Jesús los había sanado y estrechado en sus brazos; algunos se habían dormido sobre su pecho mientras enseñaba. Ahora, con voces alegres, los niños pregonaban sus alabanzas y repetían el hosanna del día anterior."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 21:16):\n«De la boca de los niños y de los que maman perfeccionaste la ____.»",
+              "respuestaCorrecta": "alabanza",
+              "distractores": [
+                "fortaleza",
+                "música",
+                "gloria"
+              ],
+              "referencia": "Mateo 21:16",
+              "explicacion": "Respuesta de Jesús a los gobernantes ofendidos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús con los enfermos que llegaron al templo?",
+              "respuestaCorrecta": "Los sanó a todos",
+              "distractores": [
+                "Los envió a Betesda",
+                "Los dejó para después",
+                "Los entregó a los sacerdotes"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Los atrios se llenaron otra vez de enfermos e inválidos.",
+              "pergamino": "Paráfrasis del capítulo 65: Cuando la multitud huyó, muchos quedaron y se unieron a los que llegaban con sus enfermos. Los ciegos vieron, los sordos oyeron y los tullidos saltaron de gozo, y el templo volvió a ser lugar de alabanza."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según el Salmo 8:2, ¿para qué fundó Dios la fortaleza de la boca de los niños?",
+              "respuestaCorrecta": "Para hacer callar al enemigo",
+              "distractores": [
+                "Para guardar la ley",
+                "Para llenar el templo según los escribas",
+                "Para señalar al rey"
+              ],
+              "referencia": "Salmo 8:2",
+              "explicacion": "La alabanza infantil confunde a los adversarios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena del templo:",
+              "secuenciaCorrecta": [
+                "Llegan ciegos y cojos a Jesús",
+                "Él los sana a todos",
+                "Los niños aclaman al Hijo de David",
+                "Los gobernantes piden que callen"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Dios hizo de los niños sus testigos.",
+              "pergamino": "Paráfrasis del capítulo 65: Si las voces de los niños hubiesen sido acalladas, las mismas columnas del templo habrían pregonado las alabanzas del Salvador. Los sacerdotes rehusaron proclamar su gloria, y Dios usó a los pequeños."
+            }
+          ],
+          "dibujo": [
+            "......PPPPPP......",
+            ".....PPPPPPPP.....",
+            ".....SSSSSSSS.....",
+            ".....SKSKKSKS.....",
+            ".....SSSSSSSS.....",
+            "....RRRRRRRRRR....",
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPPYPPPPYPPPPP.",
+            ".SPPPPPPPPPPPPPPS.",
+            "SS.PPPPPPPPPPPP.SS",
+            ".S.PPPPPPPPPPPP.S.",
+            "...PPPPPPPPPPPP...",
+            "...PPPPPPPPPPPP..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "¿Con qué autoridad?",
+          "jefe": "LA PREGUNTA TRAMPA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una red tendida con una pregunta escrita en la malla y un dilema en cada hilo.",
+            "mentira": "«Si no puede probar su autoridad, lo acusaremos.»",
+            "comoVencerlo": "Cristo responde con una pregunta que revela la cobardía de sus acusadores (cap. 65)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pregunta hizo Jesús a los gobernantes?",
+              "respuestaCorrecta": "De dónde era el bautismo de Juan",
+              "distractores": [
+                "Quién edificó el templo",
+                "Cuántos años tenía el rey según los escribas",
+                "Si pagaban el diezmo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Su respuesta dependía de la de ellos.",
+              "pergamino": "Paráfrasis del capítulo 65: Esperaban que Jesús dijera que su autoridad venía de Dios para negarlo. Él les devolvió una pregunta sobre Juan el Bautista, y al contestarla se vieron en un dilema del cual ningún sofisma los podía sacar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 21:25):\n«El bautismo de Juan, ¿de dónde era? ¿del ____, o de los hombres?»",
+              "respuestaCorrecta": "cielo",
+              "distractores": [
+                "templo",
+                "monte",
+                "Padre"
+              ],
+              "referencia": "Mateo 21:25",
+              "explicacion": "Los sacerdotes no sabían qué responder."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué no pudieron responder con franqueza?",
+              "respuestaCorrecta": "Cualquier respuesta los comprometía",
+              "distractores": [
+                "No conocían a Juan",
+                "Jesús los amenazó",
+                "La multitud los aplaudía según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Decir «del cielo» revelaba su inconsecuencia; «de los hombres» enojaba al pueblo.",
+              "pergamino": "Paráfrasis del capítulo 65: Si reconocían a Juan como enviado de Dios, tendrían que creer su testimonio sobre el Cordero. Si lo negaban, provocarían la ira del pueblo. Optaron por simular ignorancia y perdieron el respeto de la gente."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 21:26, ¿por qué temían a la multitud?",
+              "respuestaCorrecta": "Todos tenían a Juan por profeta",
+              "distractores": [
+                "Era un pueblo armado",
+                "Estaba allí el procurador según los escribas",
+                "Eran muy numerosos"
+              ],
+              "referencia": "Mateo 21:26",
+              "explicacion": "Su cobardía quedó a la vista de todos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el dilema:",
+              "secuenciaCorrecta": [
+                "Preguntan por su autoridad",
+                "Jesús pregunta por el bautismo de Juan",
+                "Ellos deliberan en secreto",
+                "Responden: No sabemos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Su silencio mostró su falta de sinceridad.",
+              "pergamino": "Paráfrasis del capítulo 65: Cristo no se alegró de verlos en aprietos: tenía una lección que enseñar. Al reconocer su ignorancia sobre Juan, le dieron oportunidad de hablarles de su verdadera condición con nuevas amonestaciones."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....W...WW...W....",
+            "...W..W.WW.W..W...",
+            "..W..W..WW..W..W..",
+            ".W..W..WWWW..W..W.",
+            "W..W..WW..WW..W..W",
+            "W.W..WW....WW..W.W",
+            "WW..WW......WW..WW",
+            "W..WW...WW...WW..W",
+            "..WW...W..W...WW..",
+            ".WW...W....W...WW.",
+            "WW...W......W...WW",
+            "W...W........W...W",
+            "...W..........W..."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Dos hijos y una viña",
+          "jefe": "LA OBEDIENCIA FINGIDA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura de túnica pulcra que dice «sí» con la boca mientras sus pies se alejan de la viña.",
+            "mentira": "«Prometo ir; que otros hagan el trabajo.»",
+            "comoVencerlo": "Cristo premia la obediencia del que se arrepiente y desenmascara la profesión sin hechos (cap. 65)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "En la parábola de los dos hijos, ¿quién hizo la voluntad del padre?",
+              "respuestaCorrecta": "El que dijo no y luego fue",
+              "distractores": [
+                "El que dijo sí y no fue ya",
+                "Ambos por igual",
+                "Ninguno de los dos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Los mismos gobernantes dieron la respuesta correcta.",
+              "pergamino": "Paráfrasis del capítulo 65: El primer hijo rechazó el llamado, pero después se arrepintió y fue a la viña. Representaba a los publicanos, que despreciaron la ley pero creyeron el mensaje de Juan y fueron bautizados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 21:31):\n«Los publicanos y las rameras van delante de vosotros al ____ de Dios.»",
+              "respuestaCorrecta": "reino",
+              "distractores": [
+                "templo",
+                "trono",
+                "pacto"
+              ],
+              "referencia": "Mateo 21:31",
+              "explicacion": "Jesús habló con acento severo y solemne."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién representaba el segundo hijo?",
+              "respuestaCorrecta": "A los dirigentes de la nación",
+              "distractores": [
+                "A los publicanos según los escribas",
+                "A los gentiles",
+                "A los discípulos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Decían «yo, señor, voy», pero no fueron.",
+              "pergamino": "Paráfrasis del capítulo 65: Los sacerdotes y gobernantes profesaban obediencia y hacían grande ostentación de piedad, pero prestaban solo una falsa obediencia. Sus obras no correspondían a la luz que habían recibido."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 21:42, ¿qué vino a ser la piedra que desecharon los edificadores?",
+              "respuestaCorrecta": "La cabeza del ángulo",
+              "distractores": [
+                "El umbral del templo",
+                "La base del altar",
+                "La puerta del lagar"
+              ],
+              "referencia": "Mateo 21:42",
+              "explicacion": "Cristo cerró la parábola de la viña con esta cita."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la parábola de la viña:",
+              "secuenciaCorrecta": [
+                "Un hombre planta una viña y la arrienda",
+                "Envía siervos por el fruto",
+                "Los labradores los maltratan",
+                "Matan al hijo heredero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 65",
+              "explicacion": "Los oyentes pronunciaron su propia sentencia.",
+              "pergamino": "Paráfrasis del capítulo 65: La viña era Israel, los siervos eran los profetas y el hijo era Cristo mismo. Los dirigentes, al responder lo que haría el dueño, firmaron sin saberlo la sentencia contra su propia conducta."
+            }
+          ],
+          "dibujo": [
+            "......BBBBBB......",
+            ".....BBBBBBBB.....",
+            ".....SSSSSSSS.....",
+            ".....SSKSSKSS.....",
+            ".....SSSSSSSS.....",
+            "....BBBBBBBBBB....",
+            "...BBBBBBBBBBBB...",
+            "..BBBBBBBBBBBBBB..",
+            ".WBBBBBBBBBBBBBBW.",
+            "WW.BBBBBBBBBBBB.WW",
+            "W..BBBBBBBBBBBB..W",
+            "...BBBBBBBBBBBB...",
+            "...BB.BBBBBB.BB...",
+            "...BB.BBBBBB.BB..."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 66,
+      "nombre": "Controversias",
+      "nombreCorto": "CONTROVERSIAS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Moneda del César",
+      "fuente": "Capítulo 66 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "piedra",
+      "piezaTexto": "Dad a César lo que es de César; y lo que es de Dios, a Dios.",
+      "piezaReferencia": "Marcos 12:17",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "¿Es lícito dar tributo?",
+          "jefe": "LOS ESPÍAS FINGIDOS",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Jóvenes de túnicas finas que sonríen con halagos y esconden una cuerda en la manga.",
+            "mentira": "«Un halago bien puesto lo hará caer en la trampa.»",
+            "comoVencerlo": "Cristo discierne el propósito oculto y define el deber con Dios y con el gobierno (cap. 66)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué clase de hombres enviaron los sacerdotes a Jesús?",
+              "respuestaCorrecta": "Jóvenes celosos con herodianos",
+              "distractores": [
+                "Ancianos fariseos veteranos ya",
+                "Soldados romanos",
+                "Levitas del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Pensaban que Cristo no los conocía.",
+              "pergamino": "Paráfrasis del capítulo 66: No mandaron a los viejos fariseos que ya lo habían enfrentado, sino a jóvenes ardientes, acompañados de herodianos que podrían testificar contra él en su juicio. Fariseos y herodianos, enemigos entre sí, se unían contra Jesús."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 22:18):\n«Conociendo Jesús la malicia de ellos, dijo: ¿Por qué me ____, hipócritas?»",
+              "respuestaCorrecta": "tentáis",
+              "distractores": [
+                "probáis",
+                "acusáis",
+                "engañáis"
+              ],
+              "referencia": "Mateo 22:18",
+              "explicacion": "Leyó su corazón como un libro abierto."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué la pregunta del tributo era una trampa?",
+              "respuestaCorrecta": "Cualquier respuesta lo acusaba",
+              "distractores": [
+                "Nadie conocía la ley",
+                "Jesús no tenía moneda",
+                "Roma ya lo había juzgado según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Si decía que no, Roma lo arrestaría; si decía que sí, el pueblo lo acusaría.",
+              "pergamino": "Paráfrasis del capítulo 66: Los espías esperaban una respuesta directa en cualquier sentido: o rebelión contra Roma, o traición a la ley de Dios a ojos del pueblo. Pero Jesús les tomó una moneda y los dejó sin argumentos."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 20:24, ¿de quién era la imagen de la moneda?",
+              "respuestaCorrecta": "De César",
+              "distractores": [
+                "De Herodes",
+                "De Moisés",
+                "De David"
+              ],
+              "referencia": "Lucas 20:24",
+              "explicacion": "Así se definían los límites del deber civil."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la trampa del tributo:",
+              "secuenciaCorrecta": [
+                "Llegan los espías con halagos",
+                "Preguntan por el tributo",
+                "Jesús pide una moneda",
+                "Declara el deber con César y con Dios"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Un principio claro para el deber civil y el religioso.",
+              "pergamino": "Paráfrasis del capítulo 66: Mientras no choquen con un deber superior, las leyes del país merecen apoyo; pero la primera fidelidad es para Dios. Con una sola frase, Cristo definió los límites del deber del hombre hacia el gobierno civil."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...VVVVVVVVVVVV...",
+            "..VVVVVVVVVVVVVV..",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVYYVVVVVVV.",
+            ".VVVVVVVYYVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV.",
+            ".VVVVVVVVVVVVVVVV."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "La pregunta de los saduceos",
+          "jefe": "EL ESCEPTICISMO DE LOS SADUCEOS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un grupo de hombres ricos de ceño frío que cierran un libro sobre una tumba vacía.",
+            "mentira": "«Si no lo puedo medir, no puede ser.»",
+            "comoVencerlo": "Cristo desmonta la incredulidad con la Escritura y el poder de Dios (cap. 66)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué negaban los saduceos?",
+              "respuestaCorrecta": "La resurrección y los ángeles",
+              "distractores": [
+                "La existencia de Dios según los escribas",
+                "La ley de Moisés",
+                "El templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Creían que el hombre era dueño de su propio destino.",
+              "pergamino": "Paráfrasis del capítulo 66: Aunque profesaban aceptar casi toda la Escritura, en la práctica eran escépticos y materialistas. Negaban la vida futura con sus recompensas y castigos, y vivían encerrados en sí mismos, sin compasión por los demás."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 22:29):\n«Erráis, ignorando las ____ y el poder de Dios.»",
+              "respuestaCorrecta": "Escrituras",
+              "distractores": [
+                "promesas",
+                "señales",
+                "tradiciones"
+              ],
+              "referencia": "Mateo 22:29",
+              "explicacion": "Jesús los acusó de error, no de hipocresía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo serán los resucitados, según Jesús?",
+              "respuestaCorrecta": "Como los ángeles de Dios",
+              "distractores": [
+                "Iguales que en la tierra",
+                "Sin conciencia alguna",
+                "Con matrimonios renovados"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "No se casarán ni se darán en casamiento.",
+              "pergamino": "Paráfrasis del capítulo 66: Los saduceos imaginaban que la vida eterna repetiría las fragilidades de esta vida. Jesús alzó el velo del futuro y mostró que la existencia de los resucitados es de un orden superior, sin las pasiones terrenales."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 22:32, ¿de quiénes no es Dios?",
+              "respuestaCorrecta": "De los muertos",
+              "distractores": [
+                "De los vivos",
+                "De los gentiles",
+                "De los ancianos"
+              ],
+              "referencia": "Mateo 22:32",
+              "explicacion": "Para Dios, los que duermen en él viven."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el debate con los saduceos:",
+              "secuenciaCorrecta": [
+                "Presentan el caso de los siete hermanos",
+                "Jesús dice que ignoran las Escrituras",
+                "Cita al Dios de Abraham, Isaac y Jacob",
+                "Los saduceos quedan en silencio"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Dios ve el fin desde el principio.",
+              "pergamino": "Paráfrasis del capítulo 66: Dios cuenta las cosas que no son como si fuesen. Desde Adán hasta el último santo, los muertos oirán la voz del Hijo de Dios y saldrán a la vida inmortal; para el Señor ya viven, y tendrá con ellos una relación íntima."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "El gran mandamiento",
+          "jefe": "EL ESCRIBA SABIO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un escriba de rollo en mano que sopesa una balanza con diez piedras desiguales.",
+            "mentira": "«Los primeros mandamientos pesan más; los demás, mucho menos.»",
+            "comoVencerlo": "Cristo une el amor a Dios con el amor al prójimo como cumplimiento de la ley (cap. 66)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pregunta hizo el escriba a Jesús?",
+              "respuestaCorrecta": "Cuál mandamiento era el mayor",
+              "distractores": [
+                "Cuándo vendría el reino según los escribas",
+                "Quién era su prójimo",
+                "Cómo debía ayunar"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Los fariseos lo habían persuadido a interrogarlo.",
+              "pergamino": "Paráfrasis del capítulo 66: Los fariseos exaltaban los cuatro primeros mandamientos, sobre el deber hacia Dios, por encima de los otros seis, sobre el deber hacia los semejantes. Así se produjo una religión que carecía de piedad práctica."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 22:37):\n«Amarás al Señor tu Dios de todo tu ____, y de toda tu alma, y de toda tu mente.»",
+              "respuestaCorrecta": "corazón",
+              "distractores": [
+                "ser",
+                "poder",
+                "espíritu"
+              ],
+              "referencia": "Mateo 22:37",
+              "explicacion": "El primero y grande mandamiento."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué le faltaba a quien exaltaba solo los primeros cuatro mandamientos?",
+              "respuestaCorrecta": "Piedad práctica",
+              "distractores": [
+                "Conocimiento de la ley",
+                "Fe en Roma",
+                "Celo por el templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Jesús había mostrado antes esa deficiencia.",
+              "pergamino": "Paráfrasis del capítulo 66: Dividir los mandamientos entre importantes y menores deja la religión coja. El amor a Dios y el amor al prójimo son un solo principio que se manifiesta en la obediencia a toda la ley."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 22:39, ¿cuál es el segundo mandamiento semejante al primero?",
+              "respuestaCorrecta": "Amarás a tu prójimo como a ti mismo",
+              "distractores": [
+                "No tendrás dioses ajenos según los escribas",
+                "Honra a tu padre",
+                "Santificarás el sábado"
+              ],
+              "referencia": "Mateo 22:39",
+              "explicacion": "De estos dos dependen la ley y los profetas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo con el escriba:",
+              "secuenciaCorrecta": [
+                "Pregunta por el mayor mandamiento",
+                "Jesús cita el amor a Dios",
+                "Añade el amor al prójimo",
+                "Le dice: No estás lejos del reino"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Cristo reconoció la sinceridad del escriba.",
+              "pergamino": "Paráfrasis del capítulo 66: El escriba respondió con acierto y Jesús vio que su corazón estaba cerca de la verdad. Quien comprende que amar a Dios y al prójimo vale más que todos los sacrificios, está a un paso del reino de Dios."
+            }
+          ],
+          "dibujo": [
+            "......WWWWWW......",
+            ".....WWWWWWWW.....",
+            ".....SSSSSSSS.....",
+            ".....SKSKKSKS.....",
+            ".....SSSSSSSS.....",
+            "....WWWWWWWWWW....",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            ".WWWYYYWWWWYYYWWW.",
+            ".WWWYYYWWWWYYYWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW.",
+            ".WWWWWWWWWWWWWWWW."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "¿De quién es hijo el Cristo?",
+          "jefe": "LA PREGUNTA SIN RESPUESTA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un muro de preguntas sin puerta ante un grupo de hombres mudos con la boca abierta.",
+            "mentira": "«Si no me contestan, nadie podrá exigirme que crea.»",
+            "comoVencerlo": "Cristo muestra su divinidad desde la Escritura y silencia a quienes lo tentaban (cap. 66)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué pregunta hizo Jesús a los fariseos al final?",
+              "respuestaCorrecta": "De quién es hijo el Cristo",
+              "distractores": [
+                "Quién es su prójimo",
+                "Cuál es el mayor mandamiento",
+                "De dónde viene el tributo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Citó un salmo de David.",
+              "pergamino": "Paráfrasis del capítulo 66: Después de sus preguntas insidiosas, Cristo les hizo una sola, sobre el Mesías, y los llevó al salmo de David. Si el Cristo es hijo de David, ¿cómo lo llamaba David su Señor?"
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Salmo 110:1):\n«Dijo Jehová a mi Señor: Siéntate a mi ____, hasta que ponga a tus enemigos por estrado de tus pies.»",
+              "respuestaCorrecta": "diestra",
+              "distractores": [
+                "trono",
+                "lado",
+                "sombra ya"
+              ],
+              "referencia": "Salmo 110:1",
+              "explicacion": "David lo llamó Señor en el Espíritu."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Cómo terminó la jornada de controversias?",
+              "respuestaCorrecta": "Nadie se atrevió a preguntarle más",
+              "distractores": [
+                "Con un decreto del Sanedrín según los escribas",
+                "Con su arresto inmediato",
+                "Con una señal del cielo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Los adversarios habían ganado solo el desprecio del pueblo.",
+              "pergamino": "Paráfrasis del capítulo 66: Fariseos, saduceos y escribas fueron reducidos al silencio. Ninguno halló una sola palabra con qué condenarlo, y su maestría ante las trampas fue otra evidencia de su divinidad."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 22:46, ¿qué no pudo hacer nadie ante Jesús?",
+              "respuestaCorrecta": "Responderle palabra",
+              "distractores": [
+                "Seguirlo",
+                "Tocarlo",
+                "Acusarlo ante César"
+              ],
+              "referencia": "Mateo 22:46",
+              "explicacion": "Desde ese día no osaron preguntarle más."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el final de las controversias:",
+              "secuenciaCorrecta": [
+                "Los fariseos tienden la trampa del tributo",
+                "Los saduceos fracasan con la resurrección",
+                "El escriba oye el gran mandamiento",
+                "Nadie se atreve a preguntarle más"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 66",
+              "explicacion": "Cada trampa terminó revelando su divinidad.",
+              "pergamino": "Paráfrasis del capítulo 66: Tributo, resurrección, mandamiento y Cristo: cuatro preguntas, cuatro respuestas que no dejaron resquicio. Sus enemigos solo ganaron más odio, y Jesús dejó claro que el reino se construye sobre el amor a Dios y al prójimo."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "...WWKKKWWKKKWW...",
+            "...WWWWKWWKWWWW...",
+            "....WWWKWWKWWW....",
+            ".......WWWW.......",
+            "......WW..WW......",
+            ".....WW....WW.....",
+            ".....WW....WW.....",
+            "..................",
+            ".....WW....WW.....",
+            ".....WW....WW.....",
+            "..................",
+            ".................."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

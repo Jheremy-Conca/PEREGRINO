@@ -122,6 +122,9 @@ export const HEROES=[
   {k:'zqp',n:'ZAQUEO RESTITUIDO',t:'segunda',why:"Devolvió lo defraudado y recibió la salvación en su casa: por eso te da una segunda oportunidad.",u:{libro:'dtg',b:60,lv:3},v:{sk:'media',hair:'corto',hc:0x2a1a0e,body:'tunica',c1:0x5a7a3a,c2:0xe0b84a,c3:0x4a3220,item:'bolsa'}},
   {k:'mrn',n:'MARÍA DEL NARDO',t:'luzx',why:"Quebró el vaso de alabastro por amor: su ofrenda ilumina el camino.",u:{libro:'dtg',b:61,lv:3},v:{sk:'clara',hair:'largo',hc:0x2a1a0e,head:'velo',hd:0xe9e4d6,body:'vestido',c1:0xb05a7a,c2:0xe9e4d6,c3:0x6a2a4a,item:'vasija'}},
   {k:'rhm',n:'REY HUMILDE',t:'escudo',why:"Entró cabalgando un pollino entre palmas: su humildad te protege.",u:{libro:'dtg',b:62,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'tunica',c1:0xe9e4d6,c2:0xa8302a,c3:0xe0b84a,item:'hoja'}},
+  {k:'hqs',n:'HIGUERA FRUCTÍFERA',t:'pista',why:"Aprendió que el fruto vale más que las hojas: te señala lo que de verdad importa.",u:{libro:'dtg',b:63,lv:3},v:{sk:'media',hair:'corto',hc:0x2a1a0e,body:'tunica',c1:0x5a7a3a,c2:0x8a5a2a,c3:0xe0b84a,item:'hoja'}},
+  {k:'tpl',n:'GUARDIÁN DEL TEMPLO',t:'golpe',why:"Vio al Rey limpiar la casa de oración: su celo abre paso entre el ruido.",u:{libro:'dtg',b:64,lv:3},v:{sk:'clara',hair:'corto',hc:0x6a4a2a,beard:'corta',bc:0x6a4a2a,body:'larga',c1:0x2e5f8a,c2:0xe9e4d6,c3:0xe0b84a,item:'libro'}},
+  {k:'dos',n:'DOBLE MANDAMIENTO',t:'doble',why:"Amó a Dios y al prójimo: tu esfuerzo cuenta por dos.",u:{libro:'dtg',b:65,lv:3},v:{sk:'oscura',hair:'rizado',hc:0x1a1008,body:'tunica',c1:0xa8302a,c2:0xe9e4d6,c3:0x2a1a0e,item:'pergamino'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

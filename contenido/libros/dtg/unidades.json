@@ -26840,6 +26840,1173 @@
           "_gen": true
         }
       ]
+    },
+    {
+      "numero": 70,
+      "nombre": "«Estos mis hermanos pequeñitos»",
+      "nombreCorto": "ESTOS MIS HERMANOS PEQUEÑITOS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Copa de Agua Fría",
+      "fuente": "Capítulo 70 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "vasija",
+      "piezaTexto": "En cuanto lo hicisteis a uno de estos mis hermanos pequeñitos, a mí lo hicisteis.",
+      "piezaReferencia": "Mateo 25:40",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El gran día del juicio",
+          "jefe": "EL JUICIO APLAZADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un trono vacío entre nubes, con una balanza que nadie quiere mirar.",
+            "mentira": "«Hay tiempo; ya serviré a los pobres después.»",
+            "comoVencerlo": "Cristo juzga según lo hecho por los pobres y dolientes (cap. 70)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Sobre qué punto girará la decisión del juicio?",
+              "respuestaCorrecta": "Lo hecho por los necesitados",
+              "distractores": [
+                "La riqueza acumulada",
+                "La fama de cada nación según los escribas",
+                "Los años de vida"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Solo habrá dos clases de personas.",
+              "pergamino": "Paráfrasis del capítulo 70: En aquel día Cristo no recordará la obra que hizo por los hombres al dar su vida. Presentará la obra fiel que ellos hicieron por él en la persona de los pobres y dolientes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 25:35):\n«Porque tuve hambre, y me disteis de ____.»",
+              "respuestaCorrecta": "comer",
+              "distractores": [
+                "beber",
+                "vestir",
+                "orar"
+              ],
+              "referencia": "Mateo 25:35",
+              "explicacion": "Palabras a los de la diestra."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué presentará Cristo a los hombres ese día?",
+              "respuestaCorrecta": "La obra fiel que hicieron por él",
+              "distractores": [
+                "Su propia obra de redención allí",
+                "Los diezmos entregados",
+                "Los templos construidos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Los de la diestra no sabían que le servían.",
+              "pergamino": "Paráfrasis del capítulo 70: Los elogiados preguntan, perplejos, cuándo le dieron de comer o le visitaron. Cristo responde que lo que hicieron por uno de sus hermanos pequeñitos, a él lo hicieron."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 25:31, ¿con quiénes vendrá el Hijo del hombre en su gloria?",
+              "respuestaCorrecta": "Con los santos ángeles",
+              "distractores": [
+                "Con los doce apóstoles",
+                "Con los profetas",
+                "Con los patriarcas"
+              ],
+              "referencia": "Mateo 25:31",
+              "explicacion": "Se sentará en el trono de su gloria."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la escena del juicio:",
+              "secuenciaCorrecta": [
+                "Viene el Hijo del hombre en gloria",
+                "Se reúnen delante de él todas las gentes",
+                "Los separa unos de otros",
+                "Los de la diestra heredan el reino"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Solo dos clases de personas delante del trono.",
+              "pergamino": "Paráfrasis del capítulo 70: Cristo se identifica con cada hijo de la humanidad. Es Hijo del hombre y hermano de cada hijo e hija de Adán, y cada acto de misericordia para elevar a un alma caída lo acepta como hecho a él."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....YYYYYYYY.....",
+            ".....YKKKKKKY.....",
+            ".....YKKKKKKY.....",
+            ".....YYYYYYYY.....",
+            "......YYYYYY......",
+            ".......YYYY.......",
+            "...WWWWWWWWWWWW...",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            ".NNNNNNNNNNNNNNNN.",
+            ".NNNNNNNNNNNNNNNN."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Sin saberlo",
+          "jefe": "EL ORGULLO DE LA TEOLOGÍA",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Un libro enorme que cierra la puerta a un mendigo que golpea.",
+            "mentira": "«Entiendo la doctrina; no necesito entender el dolor.»",
+            "comoVencerlo": "Cristo premia el amor práctico y reconoce a sus hijos por su amor (cap. 70)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué sorprendió a los justos en el juicio?",
+              "respuestaCorrecta": "No sabían que servían a Cristo",
+              "distractores": [
+                "Que los ángeles aplaudieran ya",
+                "Que se les negara el reino",
+                "Que el juicio fuera público"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Tenían poca teología, pero sí sus principios.",
+              "pergamino": "Paráfrasis del capítulo 70: Quienes recibieron elogio quizá supieron poco de teología, pero albergaron sus principios. Por la influencia del Espíritu fueron una bendición para quienes los rodeaban, aun sin saberlo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 25:36):\n«Estuve enfermo, y me ____.»",
+              "respuestaCorrecta": "visitasteis",
+              "distractores": [
+                "sanasteis",
+                "alimentasteis",
+                "vestisteis"
+              ],
+              "referencia": "Mateo 25:36",
+              "explicacion": "También: desnudo, y me cubristeis."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué evidencia da el capítulo de ser hijo de Dios?",
+              "respuestaCorrecta": "El amor manifestado",
+              "distractores": [
+                "La teología aprendida",
+                "El rango eclesiástico",
+                "La ciudad de origen"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "El amor de Cristo une a los miembros de su familia.",
+              "pergamino": "Paráfrasis del capítulo 70: Dondequiera que se manifiesta ese amor se revela la filiación divina. Aun entre quienes nunca oyeron la ley escrita, hay quienes escucharon la voz de Dios en la naturaleza y obraron conforme a ella."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Juan 4:7, ¿de quién es nacido el que ama?",
+              "respuestaCorrecta": "De Dios",
+              "distractores": [
+                "De Abrahán",
+                "De Israel",
+                "Del mundo"
+              ],
+              "referencia": "1 Juan 4:7",
+              "explicacion": "Y conoce a Dios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el servicio a los pequeñitos:",
+              "secuenciaCorrecta": [
+                "Hay hambre y sed",
+                "Alguien da de comer y beber",
+                "Cristo lo recibe como hecho a él",
+                "Los justos preguntan cuándo lo vieron"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Los ángeles acompañan al que abre su puerta.",
+              "pergamino": "Paráfrasis del capítulo 70: Al abrir la puerta a los menesterosos, damos la bienvenida a ángeles invisibles. Cada acto de misericordia produce música en el cielo, y el Padre cuenta entre sus tesoros a los que trabajan con abnegación."
+            }
+          ],
+          "dibujo": [
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRYYYYYYYYYYYYRR.",
+            ".RRYWWWWWWWWWWYRR.",
+            ".RRYWKWKWWKWKWYRR.",
+            ".RRYWWWWWWWWWWYRR.",
+            ".RRYWKWKWWKWKWYRR.",
+            ".RRYWWWWWWWWWWYRR.",
+            ".RRYYYYYYYYYYYYRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "..RRRRRRRRRRRRRR..",
+            ".....SSSSSSSS.....",
+            "....SSSSSSSSSS....",
+            "....S........S...."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Los de la izquierda",
+          "jefe": "LA INDIFERENCIA DEL RICO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de manto fino tras una puerta cerrada, con un pobre que llama afuera.",
+            "mentira": "«Mi casa es mía; los pobres que busquen su suerte.»",
+            "comoVencerlo": "Cristo reconoce al necesitado y nos llama a ponernos en su lugar (cap. 70)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué fueron condenados los de la izquierda?",
+              "respuestaCorrecta": "Descuidaron a los necesitados",
+              "distractores": [
+                "Persiguieron a los pobres así",
+                "Blasfemaron",
+                "Ignoraron el templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "No se dieron cuenta de su culpabilidad.",
+              "pergamino": "Paráfrasis del capítulo 70: Satanás los cegó. Absortos en sí mismos, no percibieron lo que debían a sus hermanos. Con frecuencia los ricos son indiferentes a las necesidades ajenas y olvidan que Dios les dio riquezas para aliviar a sus hijos dolientes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 25:43):\n«Fui huésped, y no me ____.»",
+              "respuestaCorrecta": "recogisteis",
+              "distractores": [
+                "visitasteis",
+                "vestisteis",
+                "alimentasteis"
+              ],
+              "referencia": "Mateo 25:43",
+              "explicacion": "Así Cristo se identifica con el forastero."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hace el rico indiferente, según el capítulo?",
+              "respuestaCorrecta": "Se encierra lejos de los pobres",
+              "distractores": [
+                "Comparte su mesa",
+                "Visita a los enfermos según los escribas",
+                "Funda escuelas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Gasta en orgullo y egoísmo.",
+              "pergamino": "Paráfrasis del capítulo 70: No se pone en el lugar del indigente ni comprende sus tentaciones y luchas, y la misericordia muere en su corazón. Mientras se banquetea, Cristo sufre hambre en la calle vacía."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 7:12, ¿cómo debemos tratar a los demás?",
+              "respuestaCorrecta": "Como queremos ser tratados",
+              "distractores": [
+                "Como ellos nos tratan allí",
+                "Según su rango",
+                "Con reserva"
+              ],
+              "referencia": "Mateo 7:12",
+              "explicacion": "Es la regla de vida de Cristo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el descuido:",
+              "secuenciaCorrecta": [
+                "Dios da riquezas",
+                "El rico se cree superior",
+                "Se encierra lejos del pobre",
+                "Gasta en orgullo y egoísmo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Cristo lo ve todo y dice: Yo fui quien tuvo hambre.",
+              "pergamino": "Paráfrasis del capítulo 70: Cuando alguien da pan al hambriento o ropa al desabrigado, ¿recuerda que está dando al Señor de la gloria? Cristo estuvo cerca de ellos todos los días en la persona de los afligidos."
+            }
+          ],
+          "dibujo": [
+            ".....YYYYYYYY.....",
+            "....YYYYYYYYYY....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...PPPPPPPPPPPP...",
+            "..PPPPPPPPPPPPPP..",
+            ".PPPPYPPPPPPYPPPP.",
+            ".PPPPYPPPPPPYPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP.",
+            ".PPPPPPPPPPPPPPPP."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Las huellas de Jesús",
+          "jefe": "LA EXCUSA DE LOS CÓMODOS",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Un sillón con cojines que se hunde en una nube de humo, de espaldas a la calle.",
+            "mentira": "«No hay nada que yo pueda hacer.»",
+            "comoVencerlo": "Cristo nos manda seguir sus pasos junto al enfermo y el pobre (cap. 70)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Dónde hallaremos las huellas de Jesús, según el capítulo?",
+              "respuestaCorrecta": "Junto al enfermo y al pobre",
+              "distractores": [
+                "Solo en las ruinas de Nazaret",
+                "En las grandes y lujosas iglesias",
+                "Únicamente en la aldea de Betania"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "No hace falta viajar a Palestina.",
+              "pergamino": "Paráfrasis del capítulo 70: Muchos creen que sería un privilegio visitar los lugares de la vida de Cristo. Pero sus huellas están donde hay corazones que necesitan consuelo: en las callejuelas de la ciudad y en los tugurios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Gálatas 6:2):\n«Sobrellevad los unos las cargas de los otros, y cumplid así la ____ de Cristo.»",
+              "respuestaCorrecta": "ley",
+              "distractores": [
+                "obra",
+                "gloria",
+                "orden"
+              ],
+              "referencia": "Gálatas 6:2",
+              "explicacion": "El amor al prójimo cumple la ley."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Para qué dio Cristo su vida, según el capítulo?",
+              "respuestaCorrecta": "Para establecer una iglesia que cuide almas",
+              "distractores": [
+                "Para fundar un reino terrenal según los escribas",
+                "Para abolir el templo",
+                "Para premiar a los ricos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Un grupo pobre y desconocido puede hacer mucho.",
+              "pergamino": "Paráfrasis del capítulo 70: Aunque sea pobre y sin educación, un grupo de creyentes en Cristo puede hacer una obra enorme en el hogar, el vecindario, la iglesia y aun en regiones lejanas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Proverbios 19:17, ¿a quién presta el que da al pobre?",
+              "respuestaCorrecta": "A Jehová",
+              "distractores": [
+                "Al sacerdote",
+                "A los ángeles",
+                "Al rey"
+              ],
+              "referencia": "Proverbios 19:17",
+              "explicacion": "Y él le recompensará su buena obra."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el servicio cristiano:",
+              "secuenciaCorrecta": [
+                "Ver la necesidad",
+                "Ponerse en lugar del necesitado",
+                "Actuar con misericordia",
+                "Oír el elogio del Rey"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 70",
+              "explicacion": "Todos pueden hallar algo que hacer.",
+              "pergamino": "Paráfrasis del capítulo 70: Millones de almas a punto de perecer no han oído del amor de Cristo. Si nuestra condición fuera la suya, desearíamos que alguien hiciera por nosotros lo que ahora podemos hacer por ellos."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..................",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRYYYRRRRRRYYYRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            "RRRRRRRRRRRRRRRRRR",
+            ".RRRRRRRRRRRRRRRR.",
+            ".NNNNNNNNNNNNNNNN.",
+            ".N.....NNNN.....N.",
+            ".N.....NNNN.....N."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 71,
+      "nombre": "Un siervo de siervos",
+      "nombreCorto": "UN SIERVO DE SIERVOS",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Toalla del Siervo",
+      "fuente": "Capítulo 71 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "fuente",
+      "piezaTexto": "Si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavaros los pies los unos a los otros.",
+      "piezaReferencia": "Juan 13:14",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "El aposento alto",
+          "jefe": "LA CONTIENDA POR EL PRIMER LUGAR",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Doce sillas en círculo, cada una con una corona pequeña y nadie que sirva.",
+            "mentira": "«Yo merezco el lugar más alto.»",
+            "comoVencerlo": "Cristo, en la última Pascua, corrige el orgullo con su ejemplo (cap. 71)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué discutían los discípulos en el aposento alto?",
+              "respuestaCorrecta": "Quién era el mayor",
+              "distractores": [
+                "Quién traicionaría",
+                "Dónde comerían",
+                "Cómo huir de Jerusalén"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Su idea favorita era un trono terrenal.",
+              "pergamino": "Paráfrasis del capítulo 71: Cada uno anhelaba el puesto más alto en el reino. Las miradas hablaban de celos y rencillas, y la contienda continuada en presencia de Cristo le apenaba y le hería."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Lucas 22:24):\n«Hubo también entre ellos una contienda, quién de ellos parecía ser el ____.»",
+              "respuestaCorrecta": "mayor",
+              "distractores": [
+                "primero",
+                "mejor",
+                "más fiel"
+              ],
+              "referencia": "Lucas 22:24",
+              "explicacion": "Mientras él hablaba de su dolor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué faltaba en la mesa para el lavamiento de los pies?",
+              "respuestaCorrecta": "Un siervo que los lavase",
+              "distractores": [
+                "El pan sin levadura allí",
+                "La copa",
+                "El cordero"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "La jarra, el lebrillo y la toalla estaban listos.",
+              "pergamino": "Paráfrasis del capítulo 71: Era costumbre que un criado lavara los pies de los huéspedes. Aquella noche no había siervo, y les tocaba a los discípulos. Cada uno, herido en su orgullo, decidió no hacer papel de siervo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 22:15, ¿qué había deseado Jesús en gran manera?",
+              "respuestaCorrecta": "Comer esta pascua con ellos",
+              "distractores": [
+                "Predicar en el templo según los escribas",
+                "Huir a Betania",
+                "Hablar con Pilato"
+              ],
+              "referencia": "Lucas 22:15",
+              "explicacion": "Antes de padecer."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el aposento alto:",
+              "secuenciaCorrecta": [
+                "Los discípulos entran resentidos",
+                "Cada uno rehúsa ser siervo",
+                "Jesús se levanta de la mesa",
+                "Se ciñe una toalla"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "El Maestro tomó el lugar de siervo.",
+              "pergamino": "Paráfrasis del capítulo 71: Poniendo a un lado su manto exterior, tomó una toalla y se ciñó. Había puesto a un lado su corona y vestiduras reales; uno de los últimos actos de su vida fue cumplir la tarea de un siervo."
+            }
+          ],
+          "dibujo": [
+            ".......YYYY.......",
+            "......YYYYYY......",
+            ".....Y.YYYY.Y.....",
+            ".....YYYYYYYY.....",
+            "..Y............Y..",
+            ".YYY..........YYY.",
+            ".YYYY........YYYY.",
+            ".WWWWW......WWWWW.",
+            ".WWWWWW....WWWWWW.",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW..",
+            "..WWWWWWWWWWWWWW.."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Lava los pies",
+          "jefe": "EL ORGULLO HERIDO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una figura erguida con la nariz en alto y una venda sobre sus propios pies.",
+            "mentira": "«Que otro se humille; yo no lavaré a nadie.»",
+            "comoVencerlo": "Cristo enseña con el ejemplo que la verdadera grandeza es servir (cap. 71)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué hizo Jesús al ver el egoísmo de los discípulos?",
+              "respuestaCorrecta": "Les lavó los pies",
+              "distractores": [
+                "Los reprendió en público",
+                "Se retiró",
+                "Calló y cenó"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "No entró en controversia con ellos.",
+              "pergamino": "Paráfrasis del capítulo 71: En vez de discutir, les dio un ejemplo que nunca olvidarían. La acción abrió los ojos de los discípulos: amarga vergüenza llenó su corazón al comprender el mudo reproche."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 13:1):\n«Habiendo amado a los suyos que estaban en el mundo, los amó hasta el ____.»",
+              "respuestaCorrecta": "fin",
+              "distractores": [
+                "extremo",
+                "tiempo",
+                "cielo"
+              ],
+              "referencia": "Juan 13:1",
+              "explicacion": "Estaba ya en la sombra de la cruz."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿A quién sirvió Jesús primero?",
+              "respuestaCorrecta": "A Judas",
+              "distractores": [
+                "A Pedro",
+                "A Juan",
+                "A Santiago"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Judas había tomado el lugar más alto.",
+              "pergamino": "Paráfrasis del capítulo 71: Judas había tratado de colocarse en primer lugar y Cristo, como siervo, le sirvió a él primero. Juan, hacia quien Judas sentía amargura, fue dejado para el final y no lo tomó como desprecio."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Lucas 22:27, ¿cómo se describió Jesús entre los discípulos?",
+              "respuestaCorrecta": "Como el que sirve",
+              "distractores": [
+                "Como el que reina",
+                "Como el que juzga",
+                "Como el que enseña"
+              ],
+              "referencia": "Lucas 22:27",
+              "explicacion": "Estaba entre ellos como quien sirve."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la lección:",
+              "secuenciaCorrecta": [
+                "Ven la jarra y la toalla",
+                "Nadie quiere ser siervo",
+                "Cristo lava los pies de todos",
+                "Los discípulos ven su orgullo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Su amor no se apagaba fácilmente.",
+              "pergamino": "Paráfrasis del capítulo 71: Sabía que el Padre había puesto todas las cosas en sus manos y tenía plena conciencia de su divinidad, pero eligió servir. Así mostró que el servicio amante y la verdadera humildad constituyen la verdadera grandeza."
+            }
+          ],
+          "dibujo": [
+            ".....WWWWWWWW.....",
+            "....WWWWWWWWWW....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "....RRRRRRRRRR....",
+            "...RRRRRRRRRRRR...",
+            "..RRRRRRRRRRRRRR..",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR.",
+            ".RRRRRRRRRRRRRRRR."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "Pedro y la purificación",
+          "jefe": "LA NEGATIVA DE PEDRO",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de brazos cruzados ante un lebrillo, con los pies escondidos tras su manto.",
+            "mentira": "«Tú no me lavarás los pies jamás.»",
+            "comoVencerlo": "Cristo muestra que debemos recibir su obra de purificación con gratitud (cap. 71)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué exclamó Pedro cuando Jesús llegó a él?",
+              "respuestaCorrecta": "No me lavarás los pies jamás",
+              "distractores": [
+                "Lávame todo el cuerpo según los escribas",
+                "Lávame al final",
+                "Lava primero a Judas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "No comprendía que para eso había venido Cristo.",
+              "pergamino": "Paráfrasis del capítulo 71: Pedro no soportaba ver a su Señor desempeñar un papel de siervo. Toda su alma se rebelaba contra aquella humillación, aunque no entendía todavía lo que Jesús hacía."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 13:8):\n«Si no te lavare, no tendrás parte ____.»",
+              "respuestaCorrecta": "conmigo",
+              "distractores": [
+                "contigo",
+                "aquí",
+                "en el reino"
+              ],
+              "referencia": "Juan 13:8",
+              "explicacion": "Pedro cedió de inmediato."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué representaba el lavamiento de los pies?",
+              "respuestaCorrecta": "Una purificación superior",
+              "distractores": [
+                "Un rito de higiene",
+                "Una costumbre griega allí",
+                "El pago de una deuda"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Cristo vino a lavar el corazón del pecado.",
+              "pergamino": "Paráfrasis del capítulo 71: Rechazar el servicio era rechazar la purificación del alma. La verdadera humildad consiste en recibir con agradecimiento lo que Dios provee a nuestro favor y servir con fervor."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 13:10, ¿qué necesita el que está lavado?",
+              "respuestaCorrecta": "Lavarse los pies",
+              "distractores": [
+                "Nada más",
+                "Otro baño",
+                "Una ofrenda allí"
+              ],
+              "referencia": "Juan 13:10",
+              "explicacion": "Y está todo limpio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el diálogo con Pedro:",
+              "secuenciaCorrecta": [
+                "Pedro se asombra",
+                "Rechaza que le laven los pies",
+                "Jesús: no tendrás parte conmigo",
+                "Pedro pide manos y cabeza"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "El corazón debía ser limpiado antes de la cena.",
+              "pergamino": "Paráfrasis del capítulo 71: Los discípulos habían sido lavados en la gran fuente abierta para el pecado, pero la tentación los había ensuciado otra vez. Antes de participar del rito que Jesús iba a instituir, necesitaban humildad y amor."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            "....SSSSSSSSSS....",
+            "...BBBBBBBBBBBB...",
+            ".SSBBBBBBBBBBBBSS.",
+            ".SSBBBBBBBBBBBBSS.",
+            ".SSBBBBBBBBBBBBSS.",
+            "..BBBBBBBBBBBBBB..",
+            "..BBBBBBBBBBBBBB..",
+            ".BBBBBBBBBBBBBBBB.",
+            ".CCCCCCCCCCCCCCCC."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "El ejemplo y el traidor",
+          "jefe": "EL IMPULSO SOFOCADO",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una mano que empieza a abrirse y vuelve a cerrarse sobre una bolsa de monedas.",
+            "mentira": "«Estuve a punto de confesar... pero me falta humillarme.»",
+            "comoVencerlo": "Cristo trata con paciencia al que yerra y nos manda hacer lo mismo (cap. 71)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué sintió Judas mientras Jesús le lavaba los pies?",
+              "respuestaCorrecta": "Impulso de confesar su pecado",
+              "distractores": [
+                "Gran alegría",
+                "Indiferencia total según los escribas",
+                "Gratitud inmediata"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Pero no quiso humillarse.",
+              "pergamino": "Paráfrasis del capítulo 71: Cristo sentía anhelo por su alma. El poder de aquel amor se hizo sentir y Judas casi confesó, pero endureció su corazón contra el arrepentimiento y los antiguos impulsos volvieron a dominarlo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 13:15):\n«Porque ejemplo os he dado, para que como yo os he ____, vosotros también hagáis.»",
+              "respuestaCorrecta": "hecho",
+              "distractores": [
+                "dicho",
+                "amado",
+                "pedido"
+              ],
+              "referencia": "Juan 13:15",
+              "explicacion": "Un ejemplo para siempre."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué enseña el ejemplo de Cristo con Judas?",
+              "respuestaCorrecta": "No apartarnos de quien yerra",
+              "distractores": [
+                "Expulsar al pecador según los escribas",
+                "Callar siempre",
+                "Desconfiar de todos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "Cristo no impulsó a Judas al campo de Satanás.",
+              "pergamino": "Paráfrasis del capítulo 71: Cuando supongamos que alguien está en error, no debemos dejarlo presa de la tentación por un apartamiento negligente. Cristo lavó los pies de todos, y todos menos uno fueron traídos al arrepentimiento."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Mateo 20:28, ¿para qué vino el Hijo del hombre?",
+              "respuestaCorrecta": "Para servir",
+              "distractores": [
+                "Para ser servido",
+                "Para reinar en Jerusalén",
+                "Para juzgar"
+              ],
+              "referencia": "Mateo 20:28",
+              "explicacion": "Y para dar su vida en rescate."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el servicio de Cristo a Judas:",
+              "secuenciaCorrecta": [
+                "Judas elige el primer lugar",
+                "Cristo le sirve primero",
+                "Judas siente el impulso de confesar",
+                "Endurece su corazón"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 71",
+              "explicacion": "La misericordia no fuerza al corazón.",
+              "pergamino": "Paráfrasis del capítulo 71: Tras ser lavado, Judas se ofendió de que un rey se humillara así y se afirmó en su propósito. Le sirvió el amor más grande y, sin embargo, escogió traicionar."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "..SSSSSSSSSSSSSS..",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSSSSSSSSSSSSSSS.",
+            ".SSSSSSSSSSSSSSSS.",
+            "..SSSSSSSSSSSSSS..",
+            "...SSSSSSSSSSSS...",
+            "..YYYYYYYYYYYYYY..",
+            ".YYYYYYYYYYYYYYYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            ".YYYYYYYYYYYYYYYY.",
+            "..YYYYYYYYYYYYYY..",
+            "...YYYYYYYYYYYY..."
+          ],
+          "_gen": true
+        }
+      ]
+    },
+    {
+      "numero": 72,
+      "nombre": "«Haced esto en memoria de mí»",
+      "nombreCorto": "HACED ESTO EN MEMORIA DE MÍ",
+      "aliadoQueDesbloquea": "",
+      "piezaDeSion": "Pan y Copa",
+      "fuente": "Capítulo 72 de El Deseado de todas las gentes. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+      "piezaIcono": "mesa",
+      "piezaTexto": "Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí.",
+      "piezaReferencia": "Lucas 22:19",
+      "niveles": [
+        {
+          "nombre": "NIVEL 1 · BÁSICO",
+          "subtitulo": "Entre dos sistemas",
+          "jefe": "LA SOMBRA DE LAS FIGURAS",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una sombra de cordero proyectada sobre una pared que se desmorona.",
+            "mentira": "«Basta repetir el rito; no importa lo que significa.»",
+            "comoVencerlo": "Cristo reemplaza la Pascua con un rito que recuerda su sacrificio (cap. 72)."
+          },
+          "costoPistaLuz": 10,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué terminó con la muerte de Cristo?",
+              "respuestaCorrecta": "El sistema de figuras y ceremonias",
+              "distractores": [
+                "La ley de Dios",
+                "El sábado",
+                "La fe de Abrahán según los escribas"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Había anunciado su muerte durante cuatro mil años.",
+              "pergamino": "Paráfrasis del capítulo 72: El Cordero inmaculado estaba por presentarse como ofrenda por el pecado. Mientras comía la Pascua con sus discípulos, instituyó en su lugar el rito que conmemoraría su gran sacrificio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (1 Corintios 5:7):\n«Nuestra pascua, que es Cristo, es ____ por nosotros.»",
+              "respuestaCorrecta": "sacrificada",
+              "distractores": [
+                "entregada ya",
+                "vendida",
+                "comida"
+              ],
+              "referencia": "1 Corintios 5:7",
+              "explicacion": "Pablo lo resumió así."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué conmemoraba la Pascua?",
+              "respuestaCorrecta": "La liberación de Egipto",
+              "distractores": [
+                "La entrega de la ley",
+                "El cruce del Jordán",
+                "La dedicación del templo"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Cada año se contaba la historia a los hijos.",
+              "pergamino": "Paráfrasis del capítulo 72: Los hijos de Israel la comieron de pie, con los lomos ceñidos, listos para el viaje. En tiempos de Cristo, en reposo, se comía recostados, apoyados en el brazo izquierdo."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Corintios 11:26, ¿qué se anuncia al comer el pan y beber la copa?",
+              "respuestaCorrecta": "La muerte del Señor",
+              "distractores": [
+                "Su nacimiento",
+                "Su bautismo",
+                "Su transfiguración ya"
+              ],
+              "referencia": "1 Corintios 11:26",
+              "explicacion": "Hasta que él venga."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el rito:",
+              "secuenciaCorrecta": [
+                "Cristo come la Pascua con los doce",
+                "Toma el pan sin levadura",
+                "Da la copa del nuevo pacto",
+                "Manda hacerlo en memoria suya"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "La fiesta nacional iba a desaparecer.",
+              "pergamino": "Paráfrasis del capítulo 72: El servicio que Cristo estableció debía ser observado por sus discípulos en todos los países y siglos, como medio de mantener fresco en la memoria el recuerdo de su gran obra a nuestro favor."
+            }
+          ],
+          "dibujo": [
+            "....KKKKKKKKKK....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".K.KKKKKKKKKKKK.K.",
+            ".K.KKKKKKKKKKKK.K.",
+            ".K.KK.KKKKKK.KK.K.",
+            ".K.KK.KKKKKK.KK.K."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 2 · INTERMEDIO",
+          "subtitulo": "Emblemas sin mancha",
+          "jefe": "LA LEVADURA DEL PECADO",
+          "tipoJefe": "idea",
+          "jefeFicha": {
+            "aspecto": "Una masa hinchada de burbujas oscuras junto a un pan plano y blanco.",
+            "mentira": "«Cualquier pan y cualquier copa sirven.»",
+            "comoVencerlo": "Cristo usa pan y vino sin fermentar para señalar su sacrificio sin mancha (cap. 72)."
+          },
+          "costoPistaLuz": 15,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Por qué usó pan y vino sin fermentar?",
+              "respuestaCorrecta": "Representaban al Cordero sin mancha",
+              "distractores": [
+                "Era costumbre griega",
+                "No había otros alimentos según los escribas",
+                "Eran más baratos"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "La fermentación simboliza pecado y muerte.",
+              "pergamino": "Paráfrasis del capítulo 72: Nada corrompido por la fermentación podía representar al Cordero sin mancha ni contaminación. Los panes sin levadura de la Pascua y el vino sin fermentar fueron los emblemas escogidos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Mateo 26:28):\n«Esto es mi sangre del nuevo pacto, la cual es derramada por muchos para ____ de los pecados.»",
+              "respuestaCorrecta": "remisión",
+              "distractores": [
+                "perdón",
+                "olvido",
+                "expiación"
+              ],
+              "referencia": "Mateo 26:28",
+              "explicacion": "Palabras dichas con la copa."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Hasta cuándo se celebraría el rito?",
+              "respuestaCorrecta": "Hasta que él venga",
+              "distractores": [
+                "Hasta el sábado",
+                "En cada Pascua judía",
+                "Por cuarenta años"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Para todos los países y siglos.",
+              "pergamino": "Paráfrasis del capítulo 72: La cena del Señor ha de celebrarse hasta su segunda venida con poder y gloria. Mantiene fresco en nuestra mente el recuerdo de la gran liberación obrada por su muerte."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según 1 Pedro 1:19, ¿con quién se compara la sangre de Cristo?",
+              "respuestaCorrecta": "Con un cordero sin mancha",
+              "distractores": [
+                "Con aceite de unción allí",
+                "Con agua del Jordán",
+                "Con vino nuevo"
+              ],
+              "referencia": "1 Pedro 1:19",
+              "explicacion": "Cordero sin contaminación."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el significado:",
+              "secuenciaCorrecta": [
+                "Israel come la Pascua de pie",
+                "Llega la liberación de Egipto",
+                "Cristo instituye la cena",
+                "La cena anuncia su muerte hasta su venida"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Un rito que mira atrás y adelante.",
+              "pergamino": "Paráfrasis del capítulo 72: Así como la Pascua recordaba un libramiento, la cena recuerda otro mayor. Los dos ritos conectan al pueblo de Dios con la salvación obrada por Cristo y con la esperanza de su regreso."
+            }
+          ],
+          "dibujo": [
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            "KKKKKKKKKKKKKKKKKK",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            "..KKKKKKKKKKKKKK..",
+            "...KKKKKKKKKKKK...",
+            "....KKKKKKKKKK....",
+            ".................."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 3 · PROFUNDO",
+          "subtitulo": "¿Soy yo, Señor?",
+          "jefe": "EL BOCADO DE LA TRAICIÓN",
+          "tipoJefe": "persona",
+          "jefeFicha": {
+            "aspecto": "Un hombre de capa oscura con un bocado en la mano que sale hacia la noche.",
+            "mentira": "«Que nadie lo note; saldré antes de la oración.»",
+            "comoVencerlo": "Cristo da una última oportunidad al traidor y fortalece a los fieles (cap. 72)."
+          },
+          "costoPistaLuz": 20,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué preguntaron los discípulos al oír que uno lo entregaría?",
+              "respuestaCorrecta": "¿Soy yo, Señor?",
+              "distractores": [
+                "¿Quién es el mayor?",
+                "¿Dónde iremos?",
+                "¿Quién nos defenderá?"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Escudriñaron su propio corazón.",
+              "pergamino": "Paráfrasis del capítulo 72: El asombro y la desconfianza propia se apoderaron de ellos. Uno tras otro, con dolorosa emoción, se examinaron a sí mismos y preguntaron si alguno albergaba un pensamiento contra su Maestro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (Juan 13:27):\n«Lo que haces, hazlo más ____.»",
+              "respuestaCorrecta": "presto",
+              "distractores": [
+                "tarde",
+                "callado",
+                "lejos"
+              ],
+              "referencia": "Juan 13:27",
+              "explicacion": "Dicho a Judas."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué significó la salida de Judas?",
+              "respuestaCorrecta": "Cruzó el límite de su decisión",
+              "distractores": [
+                "Fue a buscar pan",
+                "Volvió con los otros según los escribas",
+                "Pidió perdón"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Era noche para el traidor.",
+              "pergamino": "Paráfrasis del capítulo 72: Hasta ese paso, Judas no había traspasado la posibilidad de arrepentirse. Al apartarse de Cristo y penetrar en las tinieblas de afuera, había tomado la decisión final."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 13:30, ¿qué hora era cuando Judas salió?",
+              "respuestaCorrecta": "Era ya noche",
+              "distractores": [
+                "Amanecía",
+                "Mediodía",
+                "Atardecer ya"
+              ],
+              "referencia": "Juan 13:30",
+              "explicacion": "Salió luego de tomar el bocado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena la denuncia:",
+              "secuenciaCorrecta": [
+                "Jesús anuncia la traición",
+                "Los discípulos preguntan: ¿Soy yo?",
+                "Juan pregunta quién es",
+                "Judas sale en la noche"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Jesús no escatimó ninguna súplica.",
+              "pergamino": "Paráfrasis del capítulo 72: Las olas de la misericordia, rechazadas por el orgullo obstinado, volvían en mayor reflujo de amor. Cristo dio a Judas la evidencia final de su divinidad: el último llamamiento al arrepentimiento."
+            }
+          ],
+          "dibujo": [
+            ".....KKKKKKKK.....",
+            "....KKKKKKKKKK....",
+            "....SSSSSSSSSS....",
+            "....SKSSKKSSKS....",
+            "....SSSSSSSSSS....",
+            ".....SSSSSSSS.....",
+            "...KKKKKKKKKKKK...",
+            "..KKKKKKKKKKKKKK..",
+            ".KKKKKKKKKKKKKKKK.",
+            "SKKKKKKKKKKKKKKKKS",
+            "SYKKKKKKKKKKKKKKYS",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK.",
+            ".KKKKKKKKKKKKKKKK."
+          ],
+          "_gen": true
+        },
+        {
+          "nombre": "NIVEL 4 · MAESTRO",
+          "subtitulo": "Examínese cada uno",
+          "jefe": "LA CENA INDIGNA",
+          "tipoJefe": "espiritu",
+          "jefeFicha": {
+            "aspecto": "Una copa rota de la que sale humo oscuro y un pan sin migas.",
+            "mentira": "«Participaré por costumbre, sin examinar mi corazón.»",
+            "comoVencerlo": "Cristo ofrece la cena para el arrepentido y señala la presencia de ángeles (cap. 72)."
+          },
+          "costoPistaLuz": 30,
+          "nodos": [
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Qué enseña el ejemplo de Cristo sobre la cena?",
+              "respuestaCorrecta": "No excluir por nuestro propio juicio",
+              "distractores": [
+                "Excluir a cualquier dudoso según los escribas",
+                "Celebrarla en privado",
+                "Hacerla a diario"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Dios no ha dejado a los hombres decir quiénes participan.",
+              "pergamino": "Paráfrasis del capítulo 72: El pecado abierto excluye a los culpables, como enseña el Espíritu Santo. Fuera de eso, nadie ha de pronunciar juicio, pues ¿quién puede leer el corazón y distinguir la cizaña del trigo?"
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Completa el versículo (1 Corintios 11:28):\n«Pruébese cada uno a sí mismo, y coma así de aquel ____.»",
+              "respuestaCorrecta": "pan",
+              "distractores": [
+                "fruto",
+                "cordero",
+                "vino"
+              ],
+              "referencia": "1 Corintios 11:28",
+              "explicacion": "Un examen personal antes de participar."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "¿Quiénes están presentes en la cena, según el capítulo?",
+              "respuestaCorrecta": "Mensajeros invisibles, buenos y malos",
+              "distractores": [
+                "Solo los presentes según los escribas",
+                "Solo los ancianos",
+                "Nadie más"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Cristo está allí por el Espíritu para sellar su rito.",
+              "pergamino": "Paráfrasis del capítulo 72: Hay ojos más que humanos que contemplan la escena. Ángeles del cielo acompañan, y donde hay un Judas, también acuden los mensajeros de las tinieblas; Cristo aguarda al arrepentido."
+            },
+            {
+              "tipo": "opcion",
+              "enunciado": "Según Juan 13:19, ¿para qué lo dijo Jesús antes de que sucediera?",
+              "respuestaCorrecta": "Para que creyeran que él es",
+              "distractores": [
+                "Para avisar a Pedro",
+                "Para huir",
+                "Para detener la traición ya"
+              ],
+              "referencia": "Juan 13:19",
+              "explicacion": "Así fortalecería su fe."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Ordena el servicio:",
+              "secuenciaCorrecta": [
+                "Cristo lava los pies",
+                "Se parte el pan",
+                "Se bebe la copa",
+                "Se recuerda hasta que él venga"
+              ],
+              "referencia": "El Deseado de todas las gentes, cap. 72",
+              "explicacion": "Un rito de humildad, memoria y esperanza.",
+              "pergamino": "Paráfrasis del capítulo 72: Antes de participar, el corazón debe ser limpiado de orgullo y egoísmo. Luego, con humildad, se recuerda su cuerpo partido y su sangre derramada, mirando adelante hacia su regreso."
+            }
+          ],
+          "dibujo": [
+            "..................",
+            "...CCCCCCCCCCCC...",
+            "..CCCCCCCCCCCCCC..",
+            "..CCKKKKKKKKKKCC..",
+            "..CCKKKKKKKKKKCC..",
+            "...CCCCCCCCCCCC...",
+            "....CCCCCCCCCC....",
+            ".....CCCCCCCC.....",
+            "......CCCCCC......",
+            "......CCCCCC......",
+            "......CCCCCC......",
+            ".....CCCCCCCC.....",
+            "...CCCCCCCCCCCC...",
+            "..CCCCCCCCCCCCCC.."
+          ],
+          "_gen": true
+        }
+      ]
     }
   ]
 }

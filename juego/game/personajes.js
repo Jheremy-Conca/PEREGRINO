@@ -128,6 +128,9 @@ export const HEROES=[
   {k:'dpv',n:'DOS BLANCAS',t:'estrella',why:"Dio todo lo que tenía con amor: lo pequeño ofrecido de corazón brilla más que lo grande.",u:{libro:'dtg',b:66,lv:3},v:{sk:'clara',hair:'largo',hc:0x3a2a1a,head:'velo',hd:0x5a3a6a,body:'vestido',c1:0x5a3a6a,c2:0xe9e4d6,c3:0xe0b84a,item:'moneda'}},
   {k:'gdt',n:'GRIEGO BUSCADOR',t:'abierto',why:"Cruzó el atrio para ver a Jesús: abre puertas a quien busca la verdad.",u:{libro:'dtg',b:67,lv:3},v:{sk:'media',hair:'rizado',hc:0x2a1a0e,beard:'corta',bc:0x2a1a0e,body:'tunica',c1:0x2e5f8a,c2:0xe9e4d6,c3:0xe0b84a,item:'pergamino'}},
   {k:'vgl',n:'VIGILANTE DEL MONTE',t:'luzx',why:"Vela en el monte de las Olivas esperando la señal: su luz ilumina el camino.",u:{libro:'dtg',b:68,lv:3},v:{sk:'media',hair:'corto',hc:0x2a1a0e,body:'larga',c1:0x3a3a5a,c2:0xe9e4d6,c3:0xe0b84a,item:'lampara'}},
+  {k:'msr',n:'MISERICORDIOSO',t:'escudo',why:"Abrió su puerta al necesitado sin saber a quién servía: su bondad te cubre.",u:{libro:'dtg',b:69,lv:3},v:{sk:'media',hair:'corto',hc:0x3a2a1a,beard:'corta',bc:0x3a2a1a,body:'tunica',c1:0x5a7a3a,c2:0xe9e4d6,c3:0xe0b84a,item:'vasija'}},
+  {k:'sdp',n:'SIERVO DE SIERVOS',t:'segunda',why:"Se ciñó la toalla y lavó los pies: quien se humilla recibe otra oportunidad.",u:{libro:'dtg',b:70,lv:3},v:{sk:'media',hair:'largo',hc:0x2a1a0e,beard:'larga',bc:0x2a1a0e,body:'larga',c1:0xe9e4d6,c2:0x2e5f8a,c3:0xa8302a,item:'tela'}},
+  {k:'cna',n:'COMENSAL DE LA CENA',t:'pista',why:"Participó del pan y de la copa con corazón limpio: ve el camino con claridad.",u:{libro:'dtg',b:71,lv:3},v:{sk:'clara',hair:'rizado',hc:0x4a2a1a,body:'tunica',c1:0x8a2a2a,c2:0xe9e4d6,c3:0xe0b84a,item:'copa'}},
 ];
 HEROES.forEach(h=>{h.ab=AB[h.t];h.d=AB[h.t].replace(' ','\n');h.info=h.n.charAt(0)+h.n.slice(1).toLowerCase()+': '+ABD[h.t]+' (una vez por nivel). '+h.why});
 export function unlocked(h){return !h.u||((PG(h.u.libro||'creencias')[h.u.b]||[])[h.u.lv]>0)}

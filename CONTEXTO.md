@@ -307,9 +307,11 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 ## Cuentas y progreso en la nube (14 dic 2026)
 
 - Supabase opcional, sin dependencias nuevas (API REST). `juego/game/nube.js` (sesión, fusión, sincronización), `nube_ui.js` (panel de cuenta en HTML sobre el juego), `nube_config.js` (lee `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` al compilar). Sin esas variables no aparece el botón CUENTA y todo sigue local.
-- Se sincroniza `pgs2` (progreso), `pgx*` (notas del Juicio), `pgd` y `pgl`; no `pga` ni `pgn`. Fusión: máximo por nivel, nunca se pierde progreso. Al entrar con otra cuenta en un dispositivo con progreso ajeno se pregunta (usar solo el de la cuenta nueva o unir). Sube solo 4 s después de `guardarProg()` (gancho `alGuardar` en `ui.js`), al entrar y con SINCRONIZAR AHORA.
+- Se sincroniza `pgs2` (progreso), `pgx*` (notas del Juicio), `pgd` y `pgl`; no `pga` ni `pgn`. Fusión: máximo por nivel, nunca se pierde progreso. Una cuenta nueva empieza de cero y, al entrar con una cuenta distinta a la última del dispositivo, solo cuenta el progreso de esa cuenta (sin preguntar); con la misma cuenta se unen ambos. Sube solo 4 s después de `guardarProg()` (gancho `alGuardar` en `ui.js`), al entrar y con SINCRONIZAR AHORA.
 - Tabla `public.progreso` (una fila por usuario, RLS). SQL y pasos en `docs/nube-supabase.md`; el flujo `publicar.yml` pasa las variables `SUPABASE_URL` y `SUPABASE_ANON_KEY` de GitHub (Settings > Variables).
-- Probado con un Supabase simulado en el navegador (scratchpad `nube_test.js`: crear cuenta, entrar, contraseña mala, fusión entre dos dispositivos, cambio de cuenta, sin conexión). **No se ha probado contra un proyecto Supabase real**: el autor debe crearlo y definir las variables.
+- Probado con un Supabase simulado (scratchpad `nube_test.js`) y **contra el proyecto real (15 dic 2026)**: crear cuenta con correo de confirmación, entrar con el enlace, sincronizar, recuperar contraseña y borrar la propia cuenta (función SQL `borrar_mi_cuenta`).
+- Correo propio por SMTP (Brevo) con plantillas «Confirm sign up» y «Reset password» en español y con `img/portada.png`; detalles y límites en `docs/nube-supabase.md`.
+- Al abrir el enlace del correo (`#access_token=…`), `leerEnlace()` en `nube.js` guarda la sesión y limpia la dirección; con `type=recovery` abre el panel de contraseña nueva.
 - Ojo: el panel es HTML y detiene los eventos de ratón/táctiles para que Phaser (que escucha en `window`) no pulse los botones de detrás.
 
 ## El conflicto de los siglos (gc) — completo (15 dic 2026)

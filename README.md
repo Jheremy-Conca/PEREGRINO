@@ -76,7 +76,7 @@ Hoy hay 182 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea 
 - **Nuxt 3** (`ssr: false`, sitio estático) + **Phaser 3.80** + **PWA** (`@vite-pwa/nuxt`).
 - JavaScript puro, sin TypeScript. Los dibujos de héroes y jefes se pintan por código (`arte_heroes.js`, `arte_jefes.js`); la música y los efectos se generan con WebAudio.
 - Letra *Press Start 2P* con una variante propia que dibuja las mayúsculas con tilde (`herramientas/fuente_tildes.py`).
-- Progreso guardado en el navegador (`localStorage`); aún no hay cuentas ni nube.
+- Progreso guardado en el navegador (`localStorage`); con cuenta opcional se sincroniza en la nube (Supabase).
 - Publicación automática en GitHub Pages con `.github/workflows/publicar.yml`.
 
 ## Estructura

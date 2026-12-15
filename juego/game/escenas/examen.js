@@ -22,8 +22,18 @@ function crearGranJuicio(){
   const pool=sh(unidadesCompletas(lb)).map(i=>sh(L[i].Q.filter(q=>q.tier===3)).map(q=>Object.assign({},q,{cn:i+1,lb})));
   const m=[];while(pool.some(p=>p.length))pool.forEach(p=>{if(p.length)m.push(p.pop())});return m});
  const Q=[];
- while(Q.length<20&&libros.some(l=>l.length))libros.forEach(l=>{if(l.length&&Q.length<20)Q.push(l.shift())});
- return Q}
+ while(Q.length<28&&libros.some(l=>l.length))libros.forEach(l=>{if(l.length&&Q.length<28)Q.push(l.shift())});
+ // «Unir pares»: una por ronda (4), de libros distintos si se puede, de cualquier nivel de las unidades completas
+ const U=[];
+ sh(libroDeJuicio()).forEach(lb=>{const L=lb==='creencias'?BEL:unidades(lb);
+  sh(unidadesCompletas(lb)).forEach(i=>sh(L[i].Q.filter(q=>q.t==='unir')).forEach(q=>U.push(Object.assign({},q,{cn:i+1,lb}))))});
+ const un=[],vistos={};
+ U.forEach(q=>{if(un.length<4&&!vistos[q.lb]){vistos[q.lb]=1;un.push(q)}});
+ U.forEach(q=>{if(un.length<4&&!un.includes(q))un.push(q)});
+ const resto=sh(Q.filter(q=>q.t!=='unir'&&!un.some(u=>u.a===q.a)));
+ const out=[];
+ for(let r=0;r<4;r++){const g=resto.splice(0,4);const u=un[r];if(u)g.splice(3,0,u);else if(resto.length)g.push(resto.shift());out.push(...g)}
+ return out}
 export function crearExamen(libro){
  libro=libro||'creencias';const L=libro==='creencias'?BEL:unidades(libro);
  const sh=a=>Phaser.Utils.Array.Shuffle(a.slice());
@@ -39,5 +49,5 @@ export function crearExamen(libro){
   {n:'RONDA 2',s:'«Se disfraza de ángel de luz»',e:'EL ENGAÑADOR',ef:'Un ángel falso, hermoso por fuera.\n\nSu mentira: «Es solo otra interpretación; todas valen igual.»\n\nCómo vencerlo: «A la ley y al testimonio» (Is 8:20).',hc:15,tex:'b23_3'},
   {n:'RONDA 3',s:'«El acusador de nuestros hermanos»',e:'EL ACUSADOR',ef:'Un fiscal de ojos rojos con un rollo de culpas.\n\nSu mentira: «Nunca serás digno; la gracia no alcanza para ti.»\n\nCómo vencerlo: «Ninguna condenación hay para los que están en Cristo» (Ro 8:1).',hc:20,tex:'b26_3'},
   {n:'RONDA 4',s:'«Anda como león rugiente»',e:'EL ADVERSARIO',ef:'El que lo engaña todo, vencido en la cruz, pero aún furioso.\n\nSu mentira: «Todavía puedo contigo.»\n\nCómo vencerlo: «Resistid al diablo, y de vosotros huirá» (Stg 4:7).',hc:30,tex:'b27_3'}];
- return {n:'EL JUICIO',tiers:R4,Q:sh(Q).slice(0,20),exam:1,libro}
+ return {n:'EL JUICIO',tiers:R4,Q:(libro===GRAN?Q:sh(Q)).slice(0,20),exam:1,libro}
 }

@@ -14328,6 +14328,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 37,
+   "nombre": "El conflicto inminente",
+   "nombreCorto": "CONFLICTO FINAL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Tablas de la Ley",
+   "fuente": "Capítulo 37 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Satanás ha buscado desde el principio destruir la ley de Dios; el último conflicto se librará en torno a ella.",
+   "piezaReferencia": "Romanos 7:12",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La ley, blanco de Satanás",
+     "jefe": "EL ENEMIGO DE LA LEY",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura que borra con una esponja negra las tablas de piedra.",
+      "mentira": "«La ley de Dios es un yugo pasado de moda.»",
+      "comoVencerlo": "La ley es santa, justa y buena."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál ha sido el propósito de Satanás desde el origen de la controversia?",
+       "respuestaCorrecta": "Destruir la ley de Dios",
+       "distractores": [
+        "Fundar una nueva religión",
+        "Ganar la amistad del hombre",
+        "Convertir la tierra en cielo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Se rebeló contra el Creador y siguió la lucha en la tierra.",
+       "pergamino": "Paráfrasis del capítulo 37: Desde el origen de la gran controversia en el cielo, el propósito de Satanás ha sido destruir la ley de Dios, y para ello engaña a los hombres para que la desprecien."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 7:12):\n«...la ley á la verdad es ____, y el mandamiento santo, y justo, y bueno»",
+       "respuestaCorrecta": "santa",
+       "distractores": [
+        "vieja",
+        "dura",
+        "nueva"
+       ],
+       "referencia": "Romanos 7:12",
+       "explicacion": "La ley refleja el carácter de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo desacredita Satanás los preceptos divinos, según el capítulo?",
+       "respuestaCorrecta": "Pervierte las doctrinas bíblicas y siembra errores",
+       "distractores": [
+        "Prohíbe la lectura de la Biblia según los escribas",
+        "Elimina las iglesias",
+        "Quema las leyes civiles"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Muchos creyentes tienen errores incorporados a su fe.",
+       "pergamino": "Paráfrasis del capítulo 37: Satanás pervirtió las doctrinas de la Biblia de modo que muchos errores se incorporaron a la fe de miles que dicen creer en las Escrituras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Santiago 2:10, ¿en qué queda culpado quien ofende en un punto de la ley?",
+       "respuestaCorrecta": "En todos los puntos",
+       "distractores": [
+        "En ninguno",
+        "En el menor según los escribas",
+        "En el mayor"
+       ],
+       "referencia": "Santiago 2:10",
+       "explicacion": "La ley es un todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la estrategia de Satanás contra la ley:",
+       "secuenciaCorrecta": [
+        "Se rebela contra el Creador",
+        "Es expulsado del cielo",
+        "Engaña a los hombres para que desprecien la ley",
+        "Pervierte las doctrinas de la Biblia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "El ataque a la ley es persistente.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo traza la estrategia: rebelión, expulsión, engaño y corrupción de la doctrina, todo para desacreditar la ley."
+      }
+     ],
+     "dibujo": [
+      "G...G...GG...G...G",
+      "GG.GGG.GGGG.GGG.GG",
+      "GYGGYGGYGGYGGYGGYG",
+      "GYYGYYGYYYYGYYGYYG",
+      "GYYYYYYYYYYYYYYYYG",
+      "GGGGGGGGGGGGGGGGGG",
+      ".FFFFFFFFFFFFFFFF.",
+      "FFKFFKFFKKFFKFFKFF",
+      "FFFFFFFFFFFFFFFFFF",
+      ".FFFFFFFFFFFFFFFF.",
+      ".bbbbbbbbbbbbbbbb.",
+      "bbbbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbbbb",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El Dios que se parece a Baal",
+     "jefe": "EL DIOS A LA MEDIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un ídolo hecho de papel que cambia de forma según quien lo mira.",
+      "mentira": "«Cada uno tiene su propio Dios: ninguno es mejor.»",
+      "comoVencerlo": "Elías llamó a elegir entre Jehová y Baal."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con quién compara el capítulo al dios de muchos círculos ilustrados?",
+       "respuestaCorrecta": "Con Baal, el dios de los falsos profetas",
+       "distractores": [
+        "Con el Dios de Israel",
+        "Con Jehová de los ejércitos según los escribas",
+        "Con el ángel de Jehová"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "No es mejor que Baal.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo dice que el dios de muchos círculos selectos, colegios y centros de teología no es mejor que Baal, y que esos ídolos se levantan al representar falsamente a Dios."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Baal",
+         "Dios falso del tiempo de Elías"
+        ],
+        [
+         "Ídolo moderno",
+         "Falsa doctrina sobre Dios"
+        ],
+        [
+         "Ley de Dios",
+         "Norma del gobierno divino"
+        ],
+        [
+         "Escepticismo",
+         "Duda sembrada en la Biblia"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Cada elemento apunta a un engaño o a la verdad.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo une la idolatría antigua con las falsas doctrinas modernas que desfiguran el carácter de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lleva a hacer ídolos de las falsas doctrinas, según el capítulo?",
+       "respuestaCorrecta": "Representar falsamente los atributos de Dios",
+       "distractores": [
+        "Estudiar la Biblia con oración según los escribas",
+        "Obedecer los mandamientos",
+        "Meditar en la creación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Es tan fácil hacer un ídolo de una teoría como de madera.",
+       "pergamino": "Paráfrasis del capítulo 37: Es tan fácil hacer un ídolo de falsas doctrinas como tallar un ídolo de madera o piedra; Satanás induce a formar falsos conceptos de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Reyes 18:21, ¿qué dijo Elías al pueblo?",
+       "respuestaCorrecta": "Si Jehová es Dios, seguidle",
+       "distractores": [
+        "Haced vuestro altar",
+        "Callad ante Baal",
+        "Esperad otro profeta según los escribas"
+       ],
+       "referencia": "1 Reyes 18:21",
+       "explicacion": "Hay que decidir entre Jehová y Baal."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desafío de Elías:",
+       "secuenciaCorrecta": [
+        "El pueblo claudica entre dos pensamientos",
+        "Elías lo llama a decidir",
+        "Se prueba quién responde con fuego",
+        "El pueblo reconoce a Jehová"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "La decisión debe ser clara.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo recuerda a Elías para mostrar que hoy también se debe escoger entre el Dios verdadero y los falsos conceptos."
+      }
+     ],
+     "dibujo": [
+      "......WWWWWW......",
+      ".....WWWWWWWW.....",
+      "....WWKWWWWKWW....",
+      "....WWWWWWWWWW....",
+      "....WWWWWWWWWW....",
+      ".RR.WWWWWWWWWW.RR.",
+      "RRRR.WWWWWWWW.RRRR",
+      "RRRRR.WWWWWW.RRRRR",
+      "RRRRRR.WWWW.RRRRRR",
+      ".RRRRRR.WW.RRRRRR.",
+      "..rrrrrr..rrrrrr..",
+      "...rrrrr..rrrrr...",
+      "....rrrrrrrrrr....",
+      ".....rrrrrrrr....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sin ley, sin orden",
+     "jefe": "LA ANARQUÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ciudad en llamas sin policías ni jueces.",
+      "mentira": "«Sin ley, todos serán más libres.»",
+      "comoVencerlo": "Sin la ley de Dios se pierde el fundamento de toda ley."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasaría si se anulara la ley de Dios, según el capítulo?",
+       "respuestaCorrecta": "Se despreciarían las leyes humanas y reinaría la injusticia",
+       "distractores": [
+        "Habría más libertad y paz",
+        "Los hombres serían más santos según los dirigentes de la época",
+        "Se uniría el mundo en armonía"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Ningún gobierno subsiste sin leyes.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo argumenta que, sin la ley de Dios, se despreciarían también las leyes humanas: la vida, el matrimonio y la propiedad quedarían sin protección."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:18):\n«...ni una jota ni un ____ perecerá de la ley, hasta que todas las cosas sean hechas»",
+       "respuestaCorrecta": "tilde",
+       "distractores": [
+        "libro",
+        "signo",
+        "verso"
+       ],
+       "referencia": "Mateo 5:18",
+       "explicacion": "La ley de Dios es inmutable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto dice el capítulo que produce la prensa que publica los detalles del vicio?",
+       "respuestaCorrecta": "Inicia a otros en el fraude, el robo y el asesinato",
+       "distractores": [
+        "Educa a los jóvenes",
+        "Previene los delitos según los dirigentes de la época",
+        "Fortalece la moral"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "La publicidad del crimen lo propaga.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo observa que la prensa, al publicar detalles escandalosos del vicio, inicia a otros en la práctica del fraude, el robo y el asesinato."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 8:7, ¿qué es la intención de la carne?",
+       "respuestaCorrecta": "Enemistad contra Dios",
+       "distractores": [
+        "Amistad con Dios",
+        "Obediencia a su ley ya",
+        "Gozo en su ley"
+       ],
+       "referencia": "Romanos 8:7",
+       "explicacion": "No se sujeta a la ley de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de rechazar la ley divina:",
+       "secuenciaCorrecta": [
+        "Se rechazan los límites de la ley",
+        "El pecado deja de parecer culpa",
+        "Se desprecian las leyes humanas",
+        "La corrupción inunda el mundo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "La falta de ley produce desorden.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo describe la cadena: cuando se rechaza la ley divina, el pecado deja de parecer culpa y se debilita todo orden humano."
+      }
+     ],
+     "dibujo": [
+      "....KKKKKKKKKK....",
+      "...KKKKKKKKKKKK...",
+      "..KKKKKKKKKKKKKK..",
+      "..KKKKKKKKKKKKKK..",
+      "..KKKKKKKKKKKKKK..",
+      "...KKKKKKKKKKKK...",
+      "....KKKKKKKKKK....",
+      ".....KKKKKKKK.....",
+      ".....KKKKKKKK.....",
+      "....KKKKKKKKKK....",
+      "...KKKKKKKKKKKK...",
+      "..KKKKKKKKKKKKKK..",
+      ".KKKKKKKKKKKKKKKK.",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los dos errores capitales",
+     "jefe": "EL ÁNGEL DE LUZ MODERNO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura resplandeciente que extiende dos cadenas doradas.",
+      "mentira": "«La ley de Dios ya no está en vigencia.»",
+      "comoVencerlo": "El último engaño se apoya en la inmortalidad del alma y en el domingo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La ley de Dios ya no está en vigencia». ¿Qué advierte el capítulo?",
+       "respuestaCorrecta": "Que así se rechaza la ley y también el sábado",
+       "distractores": [
+        "Que es una verdad liberadora según los escribas",
+        "Que fortalece la gracia",
+        "Que no afecta a nadie"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "El sábado se vuelve el punto de la prueba.",
+       "pergamino": "Paráfrasis del capítulo 37: Al declarar que la ley ya no rige, se rechazan al mismo tiempo la ley y el sábado; este rechazo se volverá casi universal conforme avance la reforma del sábado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:4):\n«...el pecado es transgresión de la ____»",
+       "respuestaCorrecta": "ley",
+       "distractores": [
+        "fe",
+        "ciudad",
+        "carne"
+       ],
+       "referencia": "1 Juan 3:4",
+       "explicacion": "Sin ley no habría pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dos errores capitales usará Satanás para prender a los hombres?",
+       "respuestaCorrecta": "La inmortalidad del alma y la santidad del domingo",
+       "distractores": [
+        "La Biblia sola y la fe según los dirigentes de la época",
+        "La gracia y la ley",
+        "La oración y el ayuno"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "Uno prepara el espiritismo; el otro, la imposición del domingo.",
+       "pergamino": "Paráfrasis del capítulo 37: Merced a los errores capitales de la inmortalidad del alma y la santidad del domingo, Satanás prenderá a los hombres en sus redes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Eclesiastés 8:11, ¿qué hace que el corazón esté lleno de maldad?",
+       "respuestaCorrecta": "Que no se ejecuta luego la sentencia sobre la mala obra",
+       "distractores": [
+        "La falta de libros como lo exigía la costumbre de entonces",
+        "El exceso de leyes",
+        "La pobreza"
+       ],
+       "referencia": "Eclesiastés 8:11",
+       "explicacion": "La tardanza del juicio anima el mal."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el último gran conflicto:",
+       "secuenciaCorrecta": [
+        "Satanás pervierte las doctrinas",
+        "Se rechaza la ley y el sábado",
+        "Se une el mundo bajo el espiritismo",
+        "Todos deben decidir entre Dios y los hombres"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 37",
+       "explicacion": "El conflicto final enfrenta la ley de Dios y las leyes humanas.",
+       "pergamino": "Paráfrasis del capítulo 37: El capítulo describe un engaño creciente que culmina con una decisión: obedecer a Dios o a los hombres."
+      }
+     ],
+     "dibujo": [
+      "FF..............FF",
+      "FFF............FFF",
+      ".FFF..........FFF.",
+      "..FFF.FFFFFF.FFF..",
+      "...FFFFFFFFFFFF...",
+      "....FFKFFFFKFF....",
+      "....FFFFFFFFFF....",
+      "...rrrrrrrrrrrr...",
+      ".rrrrrrrrrrrrrrrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      "...rrrrrrrrrrrr...",
+      "...rr.rrrrrr.rr...",
+      "...bb.bbbbbb.bb..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "nombre": "Nuestra única salvaguardia",
+   "nombreCorto": "SALVAGUARDIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Espada de la Palabra",
+   "fuente": "Capítulo 38 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Ante la ley y el testimonio se prueba toda doctrina: la Biblia sola es la salvaguardia del pueblo de Dios.",
+   "piezaReferencia": "Salmos 119:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La ley y el testimonio",
+     "jefe": "EL MAESTRO SIN BIBLIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con un libro cerrado que habla con voz suave.",
+      "mentira": "«Basta con lo que dice tu pastor.»",
+      "comoVencerlo": "Prueba toda enseñanza con la Escritura."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde indica Dios a su pueblo buscar su salvaguardia contra el engaño?",
+       "respuestaCorrecta": "En las Sagradas Escrituras",
+       "distractores": [
+        "En la tradición",
+        "En el consejo de los sabios",
+        "En los milagros"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "La Palabra es el único juez seguro.",
+       "pergamino": "Paráfrasis del capítulo 38: A su pueblo, Dios le indica buscar en las Escrituras su salvaguardia contra los falsos maestros y los espíritus de las tinieblas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 19:7):\n«La ley de Jehová es ____, que vuelve el alma»",
+       "respuestaCorrecta": "perfecta",
+       "distractores": [
+        "antigua ya",
+        "severa",
+        "oculta"
+       ],
+       "referencia": "Salmos 19:7",
+       "explicacion": "La ley revive el alma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hará posible distinguir un milagro verdadero de uno falso?",
+       "respuestaCorrecta": "Las Escrituras, que deben atestiguar toda declaración",
+       "distractores": [
+        "La fama del que obra",
+        "El número de testigos según los dirigentes de la época",
+        "La belleza del acto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Sin ellas el contrahacimiento será imposible de distinguir.",
+       "pergamino": "Paráfrasis del capítulo 38: El contrahacimiento será tan parecido a la realidad que solo las Santas Escrituras permitirán distinguirlo: ellas deben atestiguar en favor o en contra de toda declaración."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:11, ¿para qué guardó el salmista los dichos de Dios?",
+       "respuestaCorrecta": "Para no pecar contra Dios",
+       "distractores": [
+        "Para ser famoso",
+        "Para enseñar a otros allí",
+        "Para ganar batallas"
+       ],
+       "referencia": "Salmos 119:11",
+       "explicacion": "La Palabra en el corazón protege."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el uso de la Palabra como salvaguardia:",
+       "secuenciaCorrecta": [
+        "Surge una doctrina o un milagro",
+        "Se compara con la Biblia",
+        "Se descarta si no concuerda",
+        "Se afirma el pie en la Palabra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "La Escritura es el criterio final.",
+       "pergamino": "Paráfrasis del capítulo 38: El capítulo enseña a probar toda doctrina y todo milagro con la Palabra de Dios y a rechazar lo que la contradiga."
+      }
+     ],
+     "dibujo": [
+      ".......FFFF.......",
+      "......FFFFFF......",
+      ".....FFKFFKFF.....",
+      "......FFFFFF......",
+      ".....FFFFFFFF.....",
+      "...FFFFFFFFFFFF...",
+      "..FFFFFFFFFFFFFF..",
+      ".FFFFFFFFFFFFFFFF.",
+      "FFFFFFFFFFFFFFFFFF",
+      "FFFFFFFWWWWFFFFFFF",
+      "FFFFFFWWWWWWFFFFFF",
+      ".FFFFFFWWWWFFFFFF.",
+      "..FFFFFFFFFFFFFF..",
+      "...FF.FFFFFF.FF..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La Biblia y la Biblia sola",
+     "jefe": "EL CREDO DE LOS HOMBRES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una pila de decretos que aplasta un libro pequeño.",
+      "mentira": "«Lo que dicen los concilios vale más que la Biblia.»",
+      "comoVencerlo": "La Biblia sola es la regla de fe y de reforma."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe sostener el pueblo de Dios como piedra de toque de todas las doctrinas?",
+       "respuestaCorrecta": "La Biblia y la Biblia sola",
+       "distractores": [
+        "Las opiniones de los sabios",
+        "Las decisiones de los concilios",
+        "La mayoría de los fieles"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Ni los credos ni los concilios sustituyen a la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 38: Dios tendrá en la tierra un pueblo que sostendrá la Biblia y la Biblia sola como piedra de toque de todas las doctrinas y base de toda reforma."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "La Biblia sola",
+         "Base de toda doctrina y reforma"
+        ],
+        [
+         "Credos humanos",
+         "No son regla de fe"
+        ],
+        [
+         "Salvaguardia",
+         "Estudiar por uno mismo la Escritura"
+        ],
+        [
+         "Falsos maestros",
+         "Quieren que no se escudriñe"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "La Escritura es la autoridad suprema.",
+       "pergamino": "Paráfrasis del capítulo 38: El capítulo enseña que cada cual debe estudiar por sí mismo la Palabra y no depender solo de líderes o de credos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían muchos judíos al rechazar a Jesús, según el capítulo?",
+       "respuestaCorrecta": "Seguir a sus gobernantes en lugar de escudriñar por sí mismos",
+       "distractores": [
+        "Pedir una señal del cielo en aquellos días de tanta confusión",
+        "Esperar otro Mesías",
+        "Estudiar en secreto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Se preguntaban: «¿cómo es posible que nuestros sabios no crean en él?»",
+       "pergamino": "Paráfrasis del capítulo 38: Los judíos habían aprendido a reverenciar a sus gobernantes y se sometían a su autoridad sin examinar la Palabra, y así rechazaron al Mesías."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Pedro 1:19, ¿a qué se compara la palabra profética?",
+       "respuestaCorrecta": "A una antorcha que alumbra en lugar oscuro",
+       "distractores": [
+        "A un río de agua viva como pensaban muchos",
+        "A un monte alto",
+        "A una puerta cerrada"
+       ],
+       "referencia": "2 Pedro 1:19",
+       "explicacion": "Es una luz que guía hasta el amanecer."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la responsabilidad personal ante la Palabra:",
+       "secuenciaCorrecta": [
+        "Dios entrega su Palabra al pueblo",
+        "Cada uno la estudia por sí mismo",
+        "Se prueban las enseñanzas recibidas",
+        "Se responde ante Dios por la decisión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Cada uno responderá a Dios por sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 38: El capítulo señala que la salvación del alma está en juego y que cada uno debe escudriñar por sí mismo las Escrituras."
+      }
+     ],
+     "dibujo": [
+      ".....GGGGGGGG.....",
+      "....GYYYYYYYYG....",
+      "...GY........YG...",
+      "...GY.YYYYYY.YG...",
+      "...GY.Y....Y.YG...",
+      "...GYGG....GGYG...",
+      "....GY......YG....",
+      "....GY......YG....",
+      "....GY......YG....",
+      "....GY......YG....",
+      "....GY......YG....",
+      "....GY......YG....",
+      "...GGY......YGG...",
+      "..GGGGG....GGGGG.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Quién guía tu fe",
+     "jefe": "LA DELEGACIÓN DE LA CONCIENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que lleva de la mano a un ciego con los ojos vendados.",
+      "mentira": "«No pienses por tu cuenta: otros ya lo hicieron por ti.»",
+      "comoVencerlo": "Cada uno debe responder a Dios por sus propias opiniones."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no basta creer lo que diga el pastor, según el capítulo?",
+       "respuestaCorrecta": "Porque cada uno responderá a Dios por sus propias opiniones",
+       "distractores": [
+        "Porque los pastores nunca saben según los dirigentes de la época",
+        "Porque basta sentir sinceridad",
+        "Porque la fe es un asunto privado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Los guías no son infalibles.",
+       "pergamino": "Paráfrasis del capítulo 38: No basta aceptar lo que dicen los ministros: nadie es infalible, y la salvación del alma está en juego. Cada uno debe escudriñar por sí mismo la Escritura."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 1:8):\n«El libro de esta ley nunca se apartará de tu ____»",
+       "respuestaCorrecta": "boca",
+       "distractores": [
+        "casa",
+        "mano",
+        "mesa"
+       ],
+       "referencia": "Josué 1:8",
+       "explicacion": "La Palabra debe estar siempre presente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué compara el capítulo la necesidad de usar la Biblia como guía?",
+       "respuestaCorrecta": "Con un viajero ante un poste con varios caminos",
+       "distractores": [
+        "Con un barco sin timón",
+        "Con un árbol sin raíz",
+        "Con una casa sin puertas como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Quien no mira el poste puede errar el rumbo aunque sea sincero.",
+       "pergamino": "Paráfrasis del capítulo 38: La Palabra de Dios es como el poste de un cruce de caminos: si el viajero lo ignora y escoge a su gusto, es probable que se extravíe aunque sea sincero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Deuteronomio 6:6, ¿dónde deben estar las palabras de Dios?",
+       "respuestaCorrecta": "Sobre nuestro corazón",
+       "distractores": [
+        "En los libros del templo",
+        "Solo en los labios",
+        "En la memoria de los sabios"
+       ],
+       "referencia": "Deuteronomio 6:6",
+       "explicacion": "La Palabra debe habitar en el corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la decisión sabia de fe:",
+       "secuenciaCorrecta": [
+        "Se escucha una enseñanza",
+        "Se va a la Biblia para comprobarla",
+        "Se ora para entender",
+        "Se acepta lo que concuerda con la Escritura"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Un corazón dócil recibe la luz.",
+       "pergamino": "Paráfrasis del capítulo 38: El capítulo recomienda comprobar toda enseñanza con la Biblia y pedir luz a Dios antes de aceptarla."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...............WW.",
+      "..............WWWW",
+      ".............WWWWW",
+      "............WWWWW.",
+      "...........WWWWW..",
+      "..........WWWWW...",
+      ".........PWWWW....",
+      "........PPWWW.....",
+      ".......PPPW.......",
+      "......PPP.........",
+      ".....KP...........",
+      "...KKK............",
+      "..KKK............."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Las raíces de la verdad",
+     "jefe": "EL ENGAÑO DE LA SINCERIDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una flor sin raíces que crece en un vaso de agua turbia.",
+      "mentira": "«Lo importante es creer con sinceridad, no lo que se cree.»",
+      "comoVencerlo": "La verdad se prueba con la Palabra, no con la sinceridad."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «No importa lo que uno crea, siempre que sea sincero». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que la verdad y la gloria de Dios son inseparables",
+       "distractores": [
+        "Que Dios acepta toda creencia",
+        "Que la sinceridad basta siempre según los escribas",
+        "Que el error no daña a nadie"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "No se honra a Dios con opiniones erróneas teniendo la Biblia al alcance.",
+       "pergamino": "Paráfrasis del capítulo 38: La verdad y la gloria de Dios son inseparables: no podemos honrarle con opiniones erróneas si tenemos la Biblia al alcance."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 4:18):\n«...la senda de los justos es como la luz de la ____»",
+       "respuestaCorrecta": "aurora",
+       "distractores": [
+        "noche",
+        "lluvia",
+        "estrella"
+       ],
+       "referencia": "Proverbios 4:18",
+       "explicacion": "La luz va en aumento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prueba decidirá el último conflicto, según el capítulo?",
+       "respuestaCorrecta": "Si se obedece a Dios antes que a los hombres",
+       "distractores": [
+        "Quién es más sabio",
+        "Quién tiene más poder como se pensaba entonces",
+        "Quién habla mejor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "Cada alma pasará la prueba decisiva.",
+       "pergamino": "Paráfrasis del capítulo 38: Toda alma pasará por una prueba decisiva: obedecer a Dios antes que a los hombres. La hora crítica se acerca y se necesita estar firmes en la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:9, ¿qué hace la luz verdadera?",
+       "respuestaCorrecta": "Alumbra a todo hombre que viene al mundo",
+       "distractores": [
+        "Ilumina solo a Israel según los escribas",
+        "Brilla solo de noche",
+        "Se oculta al pecador"
+       ],
+       "referencia": "Juan 1:9",
+       "explicacion": "Cristo es la luz de toda persona."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la fidelidad:",
+       "secuenciaCorrecta": [
+        "Se estudian las profecías",
+        "Se afirma el pie en la Palabra",
+        "Llega la prueba",
+        "Se obedece a Dios antes que a los hombres"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 38",
+       "explicacion": "La preparación precede a la prueba.",
+       "pergamino": "Paráfrasis del capítulo 38: El capítulo anima a estudiar las profecías ahora para estar firmes en la prueba y obedecer a Dios por encima de las presiones humanas."
+      }
+     ],
+     "dibujo": [
+      ".....PPPPPPPP.....",
+      "....PPPPPPPPPP....",
+      "....PPPKPPKPPP....",
+      "....PPPPPPPPPP....",
+      "....PPPPPPPPPP....",
+      "...PPPPPbbPPPPP...",
+      "..PPPPbbbbbbPPPP..",
+      ".PPPPbbBBBBbbPPPP.",
+      "PPPbbBBBBBBBBbbPPP",
+      "PPbbBBBBBBBBBBbbPP",
+      ".bbBBBBBBBBBBBBbb.",
+      ".bBBBBB....BBBBBb.",
+      "..BBB........BBB..",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "nombre": "El mensaje final de Dios",
+   "nombreCorto": "MENSAJE FINAL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Trompeta del Último Ángel",
+   "fuente": "Capítulo 39 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Un ángel con grande potencia alumbra la tierra y llama al pueblo de Dios a salir de Babilonia antes de que caigan las plagas.",
+   "piezaReferencia": "Apocalipsis 18:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El ángel de Apocalipsis 18",
+     "jefe": "BABILONIA CAÍDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ciudad dorada que se desmorona por dentro mientras sus luces siguen encendidas.",
+      "mentira": "«Babilonia no cayó: sigue en pie y no hay problema.»",
+      "comoVencerlo": "El ángel anuncia la caída y llama a salir."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anuncia el ángel poderoso que desciende del cielo?",
+       "respuestaCorrecta": "La caída de Babilonia",
+       "distractores": [
+        "La llegada del milenio",
+        "El fin de los siglos",
+        "La victoria de Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Su gloria alumbra la tierra.",
+       "pergamino": "Paráfrasis del capítulo 39: El ángel de Apocalipsis 18 desciende con gran potencia y proclama la caída de Babilonia, repitiendo el mensaje del segundo ángel con nuevos detalles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 18:2):\n«Caída es, caída es la grande ____»",
+       "respuestaCorrecta": "Babilonia",
+       "distractores": [
+        "Jerusalén",
+        "Nínive",
+        "Tiro"
+       ],
+       "referencia": "Apocalipsis 18:2",
+       "explicacion": "Babilonia simboliza la apostasía religiosa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué agrega este mensaje al anuncio del segundo ángel?",
+       "respuestaCorrecta": "Las corrupciones que se introdujeron después de 1844",
+       "distractores": [
+        "Una nueva fecha",
+        "Una lista de santos según los dirigentes de la época",
+        "Una promesa de paz"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "La caída es progresiva y se profundiza.",
+       "pergamino": "Paráfrasis del capítulo 39: Este mensaje repite el del segundo ángel con la mención adicional de las corrupciones introducidas en las organizaciones religiosas desde el verano de 1844."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 18:1, ¿qué fue alumbrado por la gloria del ángel?",
+       "respuestaCorrecta": "La tierra",
+       "distractores": [
+        "El templo",
+        "El desierto",
+        "El mar"
+       ],
+       "referencia": "Apocalipsis 18:1",
+       "explicacion": "El mensaje alcanza a todo el mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el mensaje de Apocalipsis 18:",
+       "secuenciaCorrecta": [
+        "Desciende otro ángel con gran potencia",
+        "La tierra es alumbrada",
+        "Anuncia la caída de Babilonia",
+        "Llama al pueblo a salir"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "El mensaje final ilumina toda la tierra.",
+       "pergamino": "Paráfrasis del capítulo 39: El capítulo presenta el mensaje del ángel de Apocalipsis 18 como parte de la amonestación final que se da a los habitantes de la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....C........C....",
+      "...CCC......CCC...",
+      "....C........C....",
+      ".....Y......Y.....",
+      ".....Y......Y.....",
+      "...YYYYY..YYYYY...",
+      "..YYYYYYYYYYYYYY..",
+      "..YYYYYYYYYYYYYY..",
+      "...YYYYYYYYYYYY...",
+      "....YYYYYYYYYY....",
+      ".....YYYYYYYY.....",
+      ".....YYYYYYYY.....",
+      "......YYYYYY......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje unido",
+     "jefe": "LA FRÍA INDIFERENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un viento helado que apaga las lámparas de una gran sala.",
+      "mentira": "«Todo esto no es urgente: ya habrá tiempo.»",
+      "comoVencerlo": "Los mensajes de los ángeles forman una sola amonestación final."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué relación tiene este mensaje con el del tercer ángel?",
+       "respuestaCorrecta": "Se unen y forman la amonestación final al mundo",
+       "distractores": [
+        "Lo reemplaza",
+        "Lo contradice a juicio de la mayoría de la gente",
+        "Lo anula"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Es una amonestación en dos voces.",
+       "pergamino": "Paráfrasis del capítulo 39: El mensaje del ángel de Apocalipsis 18, junto con el del tercer ángel, constituye la amonestación final que debe darse a los habitantes de la tierra."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Segundo ángel",
+         "Anuncia la caída de Babilonia"
+        ],
+        [
+         "Tercer ángel",
+         "Advierte contra la bestia y su marca"
+        ],
+        [
+         "Voz del cielo",
+         "«Salid de ella, pueblo mío»"
+        ],
+        [
+         "Amonestación final",
+         "Mensaje unido de los ángeles"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Los mensajes se complementan.",
+       "pergamino": "Paráfrasis del capítulo 39: El capítulo une los anuncios de Apocalipsis 14 y 18 como una proclamación final del evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo será presentada la verdad antes de que nadie sufra la ira de Dios?",
+       "respuestaCorrecta": "Será presentada a su mente y a su conciencia",
+       "distractores": [
+        "Será ocultada",
+        "Será impuesta por ley",
+        "Será reservada a los sabios según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Nadie será juzgado sin luz suficiente.",
+       "pergamino": "Paráfrasis del capítulo 39: Nadie sufrirá la ira de Dios antes de que la verdad haya sido presentada a su espíritu y a su conciencia: cada uno tendrá la luz necesaria para decidir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Joel 2:28, ¿qué derramará Dios sobre toda carne?",
+       "respuestaCorrecta": "Su Espíritu",
+       "distractores": [
+        "Su ira",
+        "Su tesoro ya",
+        "Su espada"
+       ],
+       "referencia": "Joel 2:28",
+       "explicacion": "El Espíritu acompaña el mensaje."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la proclamación del mensaje final:",
+       "secuenciaCorrecta": [
+        "Se proclama la caída de Babilonia",
+        "Se llama a salir de ella",
+        "Se presenta la verdad a toda conciencia",
+        "Cada uno decide con luz suficiente"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "El mensaje se da con claridad para decidir.",
+       "pergamino": "Paráfrasis del capítulo 39: El capítulo describe un mensaje que ilumina todas las conciencias para que cada cual decida con pleno conocimiento."
+      }
+     ],
+     "dibujo": [
+      ".......Y..Y.......",
+      ".......YYYY.......",
+      "......YYYYYY......",
+      "......YYYYYY......",
+      ".....YFFYYFFY.....",
+      ".....FFFFFFFF.....",
+      "....FFFFFFFFFF....",
+      "....FFFFFFFFFF....",
+      "...FFFFFFFFFFFF...",
+      "...FFFFFFFFFFFF...",
+      "..FFFFFFFFFFFFFF..",
+      ".FFbbbbbbbbbbbbFF.",
+      ".bbbbbbbbbbbbbbbb.",
+      "bbbbbbbbbbbbbbbbbb"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Salid de ella",
+     "jefe": "LA CADENA DE BABILONIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un carcelero que ofrece cómodas cadenas doradas.",
+      "mentira": "«Quédate: aquí estás cómodo y no te pasará nada.»",
+      "comoVencerlo": "Dios llama a salir antes de compartir los pecados y las plagas."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes se dirige el llamamiento «Salid de ella»?",
+       "respuestaCorrecta": "Al pueblo de Dios que está en Babilonia",
+       "distractores": [
+        "A los incrédulos del mundo según los escribas",
+        "Solo a los sacerdotes",
+        "Solo a los reyes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Dios tiene hijos aun en las iglesias que se han apartado.",
+       "pergamino": "Paráfrasis del capítulo 39: El llamamiento «Salid de ella, pueblo mío» se dirige a los hijos de Dios que aún están en Babilonia, para que no participen de sus pecados ni reciban sus plagas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 18:4):\n«Salid de ella, pueblo ____, porque no seáis participantes de sus pecados»",
+       "respuestaCorrecta": "mío",
+       "distractores": [
+        "santo",
+        "fiel",
+        "justo"
+       ],
+       "referencia": "Apocalipsis 18:4",
+       "explicacion": "Dios llama a los suyos con amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hará cada uno ante el decreto que obligue a violar el cuarto mandamiento?",
+       "respuestaCorrecta": "Mantener la lealtad al Creador guardando su sábado",
+       "distractores": [
+        "Obedecer al estado sin dudar según muchos de ellos",
+        "Quedarse callado",
+        "Cambiar de día"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "El sábado será señal de lealtad al Creador.",
+       "pergamino": "Paráfrasis del capítulo 39: Observar el sábado en obediencia a la ley de Dios será la señal evidente de lealtad al Creador, frente a quienes acepten la señal de sumisión a un poder opuesto a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 14:15, ¿qué dice el ángel al que está sentado sobre la nube?",
+       "respuestaCorrecta": "Mete tu hoz, porque la mies está madura",
+       "distractores": [
+        "Espera, falta tiempo",
+        "Cierra el libro",
+        "Desciende a la tierra según los escribas"
+       ],
+       "referencia": "Apocalipsis 14:15",
+       "explicacion": "La siega llega cuando el mensaje se completa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamamiento final:",
+       "secuenciaCorrecta": [
+        "Babilonia llena la medida de sus culpas",
+        "Se oye «Salid de ella»",
+        "Los fieles obedecen la voz",
+        "Quedan firmes ante la prueba"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Salir de Babilonia es una decisión de lealtad.",
+       "pergamino": "Paráfrasis del capítulo 39: El capítulo muestra que el llamamiento divino es una invitación a separarse del error antes de que caiga el juicio."
+      }
+     ],
+     "dibujo": [
+      "...WWWWWWWWWWWW...",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "..................",
+      "..................",
+      "..bb.bbbbbbbb.bb..",
+      ".bbbbbbbbbbbbbbbb.",
+      ".bbbbbbbbbbbbbbbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La gran piedra de toque",
+     "jefe": "EL SELLO DE LA OBEDIENCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sello de cera partido en dos que muestra dos marcas opuestas.",
+      "mentira": "«Es un asunto menor: un día vale lo mismo que otro.»",
+      "comoVencerlo": "El sábado es la gran prueba de lealtad al Creador."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El tercer ángel solo asusta con amenazas imaginarias». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que fueron llamadas absurdas",
+       "distractores": [
+        "Que se cumplieron todas ya",
+        "Que son falsas por completo",
+        "Que nadie las predijo ni ahora"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Se anunció que la intolerancia religiosa dominaría y fue considerado absurdo.",
+       "pergamino": "Paráfrasis del capítulo 39: Los que proclaman el mensaje del tercer ángel han sido tachados de alarmistas, y sus predicciones sobre la unión de la iglesia y el estado fueron declaradas absurdas antes de cumplirse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 22:17):\n«...el que quiere, tome del agua de la ____ de balde»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "fuente",
+        "roca",
+        "paz"
+       ],
+       "referencia": "Apocalipsis 22:17",
+       "explicacion": "La invitación sigue abierta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué será la gran piedra de toque de la lealtad, según el capítulo?",
+       "respuestaCorrecta": "El sábado",
+       "distractores": [
+        "El bautismo",
+        "El diezmo",
+        "La cena"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Es el punto especial de controversia.",
+       "pergamino": "Paráfrasis del capítulo 39: El sábado será la gran piedra de toque de la lealtad, porque es el punto de la verdad que se discute de modo especial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Habacuc 2:14, ¿de qué será llena la tierra?",
+       "respuestaCorrecta": "Del conocimiento de la gloria de Jehová",
+       "distractores": [
+        "De ejércitos y banderas según los escribas",
+        "De oro y plata",
+        "De templos de piedra"
+       ],
+       "referencia": "Habacuc 2:14",
+       "explicacion": "El mensaje alcanzará todo el mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la prueba:",
+       "secuenciaCorrecta": [
+        "El decreto exige adorar a la bestia",
+        "Los fieles guardan el sábado",
+        "El mundo se divide en dos bandos",
+        "Dios libra a su pueblo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 39",
+       "explicacion": "Cada uno decide de qué lado está.",
+       "pergamino": "Paráfrasis del capítulo 39: El capítulo muestra al mundo dividido ante el decreto: unos aceptan la señal de sumisión y otros guardan el sábado en lealtad a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...LLLLLLLLLLLL...",
+      "..LLLLLLLLLLLLLL..",
+      ".LLLBBBBBBBBBBLLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLLBBBBBBBBBBLLL.",
+      "..LLLLLLLLLLLLLL..",
+      "...LLLLLLLLLLLL...",
+      "..................",
+      ".....L......L.....",
+      "....LLL....LLL....",
+      "...LLLLL..LLLLL..."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -66,6 +66,7 @@ El correo integrado de Supabase permite muy pocos envíos por hora y devuelve «
 - No activar en Brevo el bloqueo de IP no autorizadas: las IP de Supabase cambian.
 - Plantilla **Confirm sign up** en español, con la imagen `https://jheremy-conca.github.io/PEREGRINO/img/portada.png` y el enlace `{{ .ConfirmationURL }}`.
 - Al abrir el enlace, el juego entra solo a la cuenta y limpia la dirección (`leerEnlace()` en `nube.js`).
+- **Recuperar contraseña**: el botón «¿OLVIDASTE TU CONTRASEÑA?» (panel CUENTA) pide el correo y Supabase manda la plantilla **Reset password**. El enlace vuelve al juego con `type=recovery`, se entra a la cuenta y se abre el panel para escribir la contraseña nueva (`recuperar()` y `cambiarClave()` en `nube.js`). Conviene poner esa plantilla en español, igual que la de confirmación.
 - Las claves caducan tras 90 días sin uso en Brevo: si dejan de salir correos, generar otra clave SMTP.
 
 ## Cómo funciona (para quien mantenga el código)

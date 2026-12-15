@@ -50,6 +50,7 @@ const msgErr=j=>{
  if(/already registered|already been registered/i.test(m))return 'Ese correo ya tiene cuenta: usa ENTRAR.';
  if(/email not confirmed/i.test(m))return 'Falta confirmar el correo: revisa tu bandeja.';
  if(/password/i.test(m)&&/6|short|weak/i.test(m))return 'La contraseña debe tener al menos 6 caracteres.';
+ if(/same password|different from the old/i.test(m))return 'La contraseña nueva debe ser distinta de la anterior.';
  if(/rate limit|too many/i.test(m))return 'Demasiados intentos: espera un momento.';
  return m||'No se pudo completar la operación.'};
 async function pedir(url,op){
@@ -65,6 +66,13 @@ export async function registrar(email,pass){
 export async function entrar(email,pass){
  const j=await pedir(NUBE.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:H(),body:JSON.stringify({email,password:pass})});
  guardaSes(aSes(j))}
+// Recuperar contraseña: Supabase manda un correo (plantilla «Reset password») cuyo enlace vuelve al juego con type=recovery
+export async function recuperar(email){
+ const volver=encodeURIComponent(new window.URL('./',document.baseURI).href);
+ await pedir(NUBE.url+'/auth/v1/recover?redirect_to='+volver,{method:'POST',headers:H(),body:JSON.stringify({email})})}
+export async function cambiarClave(pass){
+ const s=await token();
+ await pedir(NUBE.url+'/auth/v1/user',{method:'PUT',headers:H(s.tok),body:JSON.stringify({password:pass})})}
 export function salir(){guardaSes(null)}
 // Borra la cuenta y su progreso en la nube (función borrar_mi_cuenta de docs/nube-supabase.md). El progreso de este dispositivo se conserva.
 export async function borrarCuenta(){
@@ -117,6 +125,7 @@ function leerEnlace(){
   if(!nubeActiva()||!p.get('access_token')||!p.get('refresh_token'))return;
   const c=JSON.parse(decodeURIComponent(escape(window.atob(p.get('access_token').split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))));
   guardaSes({tok:p.get('access_token'),ref:p.get('refresh_token'),exp:+p.get('expires_at')||ahora()+(+p.get('expires_in')||3600),id:c.sub,email:c.email||''});
+  if(p.get('type')==='recovery'){setTimeout(()=>{import('./nube_ui.js').then(m=>m.abrirCuenta('clave'))},1500);return}
   setTimeout(()=>{sincronizar({reemplazar:otraCuenta()})},1500)}
  catch(e){/* enlace no válido: se ignora */}}
 leerEnlace();

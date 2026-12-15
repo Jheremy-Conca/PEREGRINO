@@ -58,7 +58,8 @@ async function pedir(url,op){
  if(!r.ok)throw new Error(msgErr(j));return j}
 const aSes=j=>({tok:j.access_token,ref:j.refresh_token,exp:j.expires_at||ahora()+(j.expires_in||3600),id:j.user.id,email:j.user.email});
 export async function registrar(email,pass){
- const j=await pedir(NUBE.url+'/auth/v1/signup',{method:'POST',headers:H(),body:JSON.stringify({email,password:pass})});
+ const volver=encodeURIComponent(new URL('./',document.baseURI).href);
+ const j=await pedir(NUBE.url+'/auth/v1/signup?redirect_to='+volver,{method:'POST',headers:H(),body:JSON.stringify({email,password:pass})});
  if(j&&j.access_token){guardaSes(aSes(j));return {sesion:true}}
  return {sesion:false}}   // con confirmación por correo activada no hay sesión hasta confirmar
 export async function entrar(email,pass){

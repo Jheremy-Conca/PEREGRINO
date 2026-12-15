@@ -16318,6 +16318,802 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 42,
+   "nombre": "La desolación de la tierra",
+   "nombreCorto": "EL MILENIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cadena del Abismo",
+   "fuente": "Capítulo 42 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre2",
+   "piezaTexto": "Durante mil años la tierra queda desolada con Satanás atado, mientras los justos reinan con Cristo en el cielo.",
+   "piezaReferencia": "Apocalipsis 20:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los mil años",
+     "jefe": "EL SATANÁS ATADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ser encadenado a un peñasco en una tierra gris y vacía.",
+      "mentira": "«Nunca será encadenado: gobierna libre.»",
+      "comoVencerlo": "Satanás queda atado, sin nadie a quién tentar."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con Satanás al comienzo de los mil años?",
+       "respuestaCorrecta": "Queda atado en una tierra desolada, sin nadie a quién engañar",
+       "distractores": [
+        "Reina sobre toda la tierra a juicio de la mayoría de la gente",
+        "Se arrepiente",
+        "Es llevado al cielo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "La tierra queda desordenada y vacía.",
+       "pergamino": "Paráfrasis del capítulo 42: Al comenzar los mil años Satanás queda atado en una tierra desolada y sin habitantes humanos, sin nadie a quién engañar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 4:23):\n«Miré la tierra, y he aquí que estaba asolada y ____»",
+       "respuestaCorrecta": "vacía",
+       "distractores": [
+        "fértil",
+        "llena",
+        "santa"
+       ],
+       "referencia": "Jeremías 4:23",
+       "explicacion": "La tierra queda en desolación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el abismo en que es atado, según el capítulo?",
+       "respuestaCorrecta": "La tierra desolada y desordenada",
+       "distractores": [
+        "Un lugar en el cielo según los escribas",
+        "Una isla del mar",
+        "Un fuego eterno"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "El abismo es un lugar de caos.",
+       "pergamino": "Paráfrasis del capítulo 42: El abismo simboliza la tierra desolada y desordenada, sin ningún ser humano vivo, donde Satanás queda recluido durante mil años."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 20:2, ¿por cuánto tiempo fue atado el dragón?",
+       "respuestaCorrecta": "Por mil años",
+       "distractores": [
+        "Por siete años",
+        "Por cuarenta años",
+        "Por mil días"
+       ],
+       "referencia": "Apocalipsis 20:2",
+       "explicacion": "El milenio es un período determinado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo del milenio:",
+       "secuenciaCorrecta": [
+        "Cristo viene en gloria",
+        "Los justos resucitan y suben",
+        "Los impíos caen muertos",
+        "Satanás queda atado en la tierra desolada"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "El milenio comienza con la venida de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 42: El capítulo traza el desenlace inmediato de la segunda venida: los justos son llevados al cielo, los impíos mueren y Satanás queda atado."
+      }
+     ],
+     "dibujo": [
+      ".WWWWWWWWWWWWWWWW.",
+      "WWWKKKKWWWWKKKKWWW",
+      "WWWWWKWWWWWWKWWWWW",
+      "WWWWKKWWWWWWKKWWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      ".WWWWWWWWWWWWWWWW.",
+      "..W.....WW.....W..",
+      "..WW...WWWW...WW..",
+      ".....WWWWWWWW.....",
+      "....WWKWWWWKWW....",
+      "....WWWWWWWWWW....",
+      "...WWWKKWWKKWWW...",
+      "....WWWWWWWWWW....",
+      ".....WW....WW....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La tierra desolada",
+     "jefe": "LA SOLEDAD DE SATANÁS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura solitaria en un paisaje de ruinas bajo un cielo sin estrellas.",
+      "mentira": "«No pasa nada: la tierra sigue igual de poblada.»",
+      "comoVencerlo": "Satanás contempla el resultado de su obra."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién queda en la tierra durante los mil años, según el capítulo?",
+       "respuestaCorrecta": "Solo Satanás y sus ángeles caídos",
+       "distractores": [
+        "Los justos y los impíos juntos ya",
+        "Solo los ángeles de Dios",
+        "Nadie, ni siquiera él"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "No hay seres humanos con vida.",
+       "pergamino": "Paráfrasis del capítulo 42: Durante los mil años, la tierra queda solitaria: solo Satanás y sus ángeles malos permanecen allí, sin poder engañar a nadie."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Milenio",
+         "Mil años entre las dos resurrecciones"
+        ],
+        [
+         "Abismo",
+         "Tierra desolada y sin vida humana"
+        ],
+        [
+         "Primera resurrección",
+         "Resurrección de los justos"
+        ],
+        [
+         "Segunda resurrección",
+         "Resurrección de los impíos al final"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "El milenio separa dos resurrecciones.",
+       "pergamino": "Paráfrasis del capítulo 42: El capítulo une las dos resurrecciones y el período de desolación como partes del desenlace del conflicto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Satanás durante ese tiempo, según el capítulo?",
+       "respuestaCorrecta": "Contempla el resultado de su rebelión",
+       "distractores": [
+        "Gobierna en paz",
+        "Predica a las naciones según los escribas",
+        "Planea con los justos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Su obra de destrucción está a la vista.",
+       "pergamino": "Paráfrasis del capítulo 42: Satanás pasa los mil años contemplando los resultados de su rebelión y preparando su último esfuerzo, sin poder dañar a nadie."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 20:3, ¿por qué fue encerrado el dragón?",
+       "respuestaCorrecta": "Para que no engañe más a las naciones",
+       "distractores": [
+        "Para castigarlo en seguida",
+        "Para que descanse",
+        "Para que enseñe a los ángeles según los escribas"
+       ],
+       "referencia": "Apocalipsis 20:3",
+       "explicacion": "El engaño queda detenido por mil años."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el estado de la tierra en el milenio:",
+       "secuenciaCorrecta": [
+        "Los impíos mueren a la venida de Cristo",
+        "La tierra queda desolada",
+        "Satanás queda sin nadie a quién tentar",
+        "Los justos reinan con Cristo en el cielo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "El milenio es un tiempo de espera para el juicio final.",
+       "pergamino": "Paráfrasis del capítulo 42: El capítulo describe la tierra como una escena de ruina y desolación mientras los redimidos están en el cielo."
+      }
+     ],
+     "dibujo": [
+      "..O..O..OO..O..O..",
+      "..OO.O.OOOO.O.OO..",
+      "..OOOOOOOOOOOOOO..",
+      ".rrrrrrrrrrrrrrrr.",
+      "rrKKKKKKKKKKKKKKrr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rKKOKOKOKKOKOKOKKr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rKKKKKKKKKKKKKKKKr",
+      "rrrrrrrrrrrrrrrrrr",
+      "RRRRRRRRRRRRRRRRRR"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El reino en el cielo",
+     "jefe": "EL REINO TERRENAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ciudad celeste con puertas abiertas bajo un cielo claro.",
+      "mentira": "«El milenio será un reino en la tierra con los pecadores.»",
+      "comoVencerlo": "Los justos reinan con Cristo en el cielo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen los justos durante los mil años, según el capítulo?",
+       "respuestaCorrecta": "Reinan con Cristo y participan en el juicio",
+       "distractores": [
+        "Predican a los impíos",
+        "Descansan sin saber nada según los escribas",
+        "Cultivan la tierra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Examinan los juicios de Dios.",
+       "pergamino": "Paráfrasis del capítulo 42: Durante los mil años los redimidos reinan con Cristo en el cielo y participan en el juicio de los impíos, revisando los registros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 20:5):\n«...Esta es la primera ____»",
+       "respuestaCorrecta": "resurrección",
+       "distractores": [
+        "revelación ya",
+        "creación",
+        "nube"
+       ],
+       "referencia": "Apocalipsis 20:5",
+       "explicacion": "Los justos resucitan al venir Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo resucitan los demás muertos, según Apocalipsis 20?",
+       "respuestaCorrecta": "Cuando se cumplen los mil años",
+       "distractores": [
+        "Al comienzo del milenio según los escribas",
+        "A mitad del milenio",
+        "Nunca"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Esa es la segunda resurrección.",
+       "pergamino": "Paráfrasis del capítulo 42: Los otros muertos no vuelven a vivir hasta que se cumplen los mil años. Esta es la segunda resurrección, la de los impíos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 20:6, ¿qué se dice de quien tiene parte en la primera resurrección?",
+       "respuestaCorrecta": "La segunda muerte no tiene potestad sobre él",
+       "distractores": [
+        "Volverá a morir",
+        "Dormirá otra vez",
+        "Será probado de nuevo como se pensaba entonces"
+       ],
+       "referencia": "Apocalipsis 20:6",
+       "explicacion": "Quienes resucitan primero serán sacerdotes de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las dos resurrecciones:",
+       "secuenciaCorrecta": [
+        "Cristo viene",
+        "Resucitan los justos",
+        "Pasan mil años",
+        "Resucitan los impíos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Las resurrecciones están separadas por mil años.",
+       "pergamino": "Paráfrasis del capítulo 42: El capítulo recuerda que los justos y los impíos no resucitan juntos: entre ambas resurrecciones pasan mil años."
+      }
+     ],
+     "dibujo": [
+      "....EEEEEEEEEE....",
+      "...EEEEEEEEEEEE...",
+      "...EEKEEKKEEKEE...",
+      "...EEEEEEEEEEEE...",
+      "....EEEEEEEEEE....",
+      ".....EEEEEEEE.....",
+      "....EEEE..EEEE....",
+      "...EEEE....EEEE...",
+      "..EEEE......EEEE..",
+      "..EEEE......EEEE..",
+      "...EEEEE..EEEEE...",
+      "....EEEEEEEEEE....",
+      "..R..EEEEEEEE..R..",
+      ".RR.EEEE..EEEE.RR."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El examen de los impíos",
+     "jefe": "LA ÚLTIMA ESPERANZA DEL ENEMIGO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un juez con una balanza ante un expediente interminable.",
+      "mentira": "«Dios condenará sin explicar nada.»",
+      "comoVencerlo": "Dios revela sus juicios a todo el universo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios condenará sin explicar nada». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que durante el milenio los justos examinan los juicios de Dios",
+       "distractores": [
+        "Que Dios no necesita explicar según los dirigentes de la época",
+        "Que todo será oculto",
+        "Que nadie lo verá"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Dios quiere que se entienda su justicia.",
+       "pergamino": "Paráfrasis del capítulo 42: Dios no esconde sus juicios: durante el milenio los redimidos revisan los registros y comprenden la justicia de las decisiones divinas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 12:2):\n«...unos para vida eterna, y otros para vergüenza y ____ perpetua»",
+       "respuestaCorrecta": "confusión",
+       "distractores": [
+        "alegría ya",
+        "dolor",
+        "burla"
+       ],
+       "referencia": "Daniel 12:2",
+       "explicacion": "Hay dos destinos finales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué se mantiene atado a Satanás, según el capítulo?",
+       "respuestaCorrecta": "Para mostrar su obra y su naturaleza ante el universo",
+       "distractores": [
+        "Para que rinda culto",
+        "Para que enseñe a los justos como se pensaba entonces",
+        "Para dejarlo en libertad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Se hace evidente lo que el pecado produce.",
+       "pergamino": "Paráfrasis del capítulo 42: La prisión de Satanás y la desolación de la tierra muestran ante el universo los frutos de su rebelión y su verdadero carácter."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 20:7, ¿qué ocurre al cumplirse los mil años?",
+       "respuestaCorrecta": "Satanás es suelto de su prisión",
+       "distractores": [
+        "Termina el universo",
+        "Cristo regresa otra vez según los escribas",
+        "Se cierra el cielo"
+       ],
+       "referencia": "Apocalipsis 20:7",
+       "explicacion": "Se prepara el último engaño."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fin del milenio:",
+       "secuenciaCorrecta": [
+        "Los justos juzgan durante mil años",
+        "Termina el milenio",
+        "Satanás es suelto",
+        "Se prepara el juicio final"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 42",
+       "explicacion": "Todo se cumple en orden.",
+       "pergamino": "Paráfrasis del capítulo 42: El capítulo describe el final del milenio y el momento en que se suelta a Satanás y se enfrentan los resultados del juicio."
+      }
+     ],
+     "dibujo": [
+      ".....BBBBBBBB.....",
+      ".....BBBBBBBB.....",
+      ".....BBBBBBBB.....",
+      ".....BBBBBBBB.....",
+      "BBBBBBBBBBBBBBBBBB",
+      "BWWWWWWWWWWWWWWWWB",
+      "BWWWWWWWWWWWWWWWWB",
+      ".BWWWWWWWWWWWWWWB.",
+      ".....BWWWWWWB.....",
+      ".....BWWWWWWB.....",
+      ".....BWWWWWWB.....",
+      "....BWWWWWWWWB....",
+      "....BWWWWWWWWB....",
+      "....bbbbbbbbbb...."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 43,
+   "nombre": "El fin del conflicto",
+   "nombreCorto": "EL FIN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Tierra Nueva",
+   "fuente": "Capítulo 43 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "Dios renueva todas las cosas: el pecado desaparece y los redimidos habitan con él en la tierra nueva.",
+   "piezaReferencia": "Apocalipsis 21:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El gran trono blanco",
+     "jefe": "EL ÚLTIMO ENGAÑO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ser que seduce a una multitud ante los muros de una ciudad dorada.",
+      "mentira": "«Todavía puedes ganar: ataca la ciudad.»",
+      "comoVencerlo": "Satanás engaña una vez más y es vencido para siempre."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Satanás al ser suelto tras el milenio?",
+       "respuestaCorrecta": "Engaña a los impíos resucitados para atacar la ciudad",
+       "distractores": [
+        "Pide perdón a Dios",
+        "Huye al desierto",
+        "Se une a los justos a juicio de la mayoría de la gente"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "Es su último esfuerzo.",
+       "pergamino": "Paráfrasis del capítulo 43: Al terminar los mil años, Satanás engaña a los impíos resucitados y los lleva a rodear la ciudad santa en un último ataque."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 20:11):\n«Y vi un gran trono ____, y al que estaba sentado sobre él»",
+       "respuestaCorrecta": "blanco",
+       "distractores": [
+        "rojo",
+        "negro",
+        "dorado"
+       ],
+       "referencia": "Apocalipsis 20:11",
+       "explicacion": "Es el juicio final."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reconocen todos ante el trono del juicio, según el capítulo?",
+       "respuestaCorrecta": "La justicia de Dios y de su ley",
+       "distractores": [
+        "Su propia justicia",
+        "Que Satanás tenía razón según los escribas",
+        "Que Dios fue injusto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "Todos ven la verdad.",
+       "pergamino": "Paráfrasis del capítulo 43: Ante el gran trono blanco, hasta los impíos reconocen la justicia de Dios y de su ley, y que la sentencia es merecida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 14:11, ¿qué hará toda rodilla?",
+       "respuestaCorrecta": "Se doblará ante Dios",
+       "distractores": [
+        "Se levantará contra él",
+        "Se esconderá",
+        "Se dará a la fuga"
+       ],
+       "referencia": "Romanos 14:11",
+       "explicacion": "Toda lengua confesará a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio final:",
+       "secuenciaCorrecta": [
+        "La ciudad desciende con Cristo",
+        "Los impíos resucitan",
+        "Satanás los engaña para un último ataque",
+        "Dios juzga en el gran trono blanco"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El juicio final cierra el conflicto.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo describe el descenso de la ciudad, el último engaño y el juicio ante el gran trono blanco."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".....LL....LL.....",
+      "....LLLL..LLLL....",
+      "...LLLLLLLLLLLL...",
+      "...LLLLLLLLLLLL...",
+      "..LLLLLLLLLLLLLL..",
+      "..LLbLLLLLLLLbLL..",
+      ".LLbbLLLLLLLLbbLL.",
+      ".LbbbbLLLLLLbbbbL.",
+      "LLbbbbbLLLLbbbbbLL",
+      "LbbbbbbbLLbbbbbbbL",
+      "bbbbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbbbb"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Toda rodilla se doblará",
+     "jefe": "EL ORGULLO DEL REBELDE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ser caído que alza la cabeza mientras sus rodillas tiemblan.",
+      "mentira": "«Nunca me inclinaré ante él.»",
+      "comoVencerlo": "Aun el rebelde reconoce la justicia de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué confiesan incluso los impíos y Satanás ante Cristo?",
+       "respuestaCorrecta": "Que la sentencia de Dios es justa",
+       "distractores": [
+        "Que fueron engañados por Dios así",
+        "Que no tenían oportunidad",
+        "Que Dios es cruel"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "Todo el universo ve el carácter de Dios.",
+       "pergamino": "Paráfrasis del capítulo 43: Aun los impíos y Satanás confiesan que la justicia de Dios es perfecta y que ellos mismos son responsables de su elección."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Gran trono blanco",
+         "Juicio final de los impíos"
+        ],
+        [
+         "Rodilla doblada",
+         "Reconocimiento del Señor"
+        ],
+        [
+         "Fuego de Dios",
+         "Fin del pecado y de los pecadores"
+        ],
+        [
+         "Ciudad santa",
+         "Hogar de los redimidos"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El conflicto termina con la vindicación de Dios.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo une el juicio, el reconocimiento y la destrucción del pecado como pasos del final."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se demuestra sobre el carácter de Dios al final, según el capítulo?",
+       "respuestaCorrecta": "Que su gobierno es justo y su amor, perfecto",
+       "distractores": [
+        "Que fue duro",
+        "Que fue indiferente como se pensaba entonces",
+        "Que fue injusto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "Toda criatura lo reconoce.",
+       "pergamino": "Paráfrasis del capítulo 43: Al fin del conflicto todo el universo reconoce que el gobierno de Dios es justo y que su amor es perfecto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Filipenses 2:10, ¿ante quién se dobla toda rodilla?",
+       "respuestaCorrecta": "Ante el nombre de Jesús",
+       "distractores": [
+        "Ante los reyes de la tierra",
+        "Ante el sol y la luna",
+        "Ante los ángeles"
+       ],
+       "referencia": "Filipenses 2:10",
+       "explicacion": "Toda criatura reconoce a Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reconocimiento universal:",
+       "secuenciaCorrecta": [
+        "Cristo se presenta en gloria",
+        "Se abren los libros",
+        "Todos reconocen la justicia de Dios",
+        "Cae el fuego sobre los rebeldes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El universo entero es testigo.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo muestra el reconocimiento universal de la justicia de Dios antes de la destrucción final del pecado."
+      }
+     ],
+     "dibujo": [
+      "..N.....NN.....N..",
+      ".NNN...NNNN...NNN.",
+      ".NNNN.NNNNNN.NNNN.",
+      ".NNKKNKKNNKKNKKNN.",
+      ".NNKKNKKNNKKNKKNN.",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNWWWW..WWWWNN..",
+      "..NNWKKW..WKKWNN..",
+      "...NWWWW..WWWWN...",
+      "..NNNNNN..NNNNNN..",
+      ".NNN.NNN..NNN.NNN.",
+      "NNN...NNNNNN...NNN",
+      "NN.....NNNN.....NN",
+      "N.......NN.......N"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Fuego que purifica",
+     "jefe": "EL FUEGO ETERNO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una llama que se agranda y consume una ciudad de sombras.",
+      "mentira": "«El fuego quemará a los impíos por siempre.»",
+      "comoVencerlo": "El fuego consume el pecado y termina con él."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el fuego de Dios, según el capítulo?",
+       "respuestaCorrecta": "Consume el pecado y a los pecadores hasta destruirlos",
+       "distractores": [
+        "Los atormenta sin fin",
+        "Solo destruye la tierra",
+        "Los purifica y los salva según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El pecado no durará para siempre.",
+       "pergamino": "Paráfrasis del capítulo 43: El fuego de Dios consume a Satanás, al pecado y a los pecadores: es una destrucción completa y definitiva, no un tormento eterno."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Malaquías 4:3):\n«...los cuales serán ____ bajo las plantas de vuestros pies»",
+       "respuestaCorrecta": "ceniza",
+       "distractores": [
+        "polvo vivo",
+        "sombra",
+        "sal"
+       ],
+       "referencia": "Malaquías 4:3",
+       "explicacion": "Los malos desaparecerán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la naturaleza de ese castigo final?",
+       "respuestaCorrecta": "Una destrucción completa y definitiva",
+       "distractores": [
+        "Un tormento consciente sin fin según los escribas",
+        "Una vida sin sufrimiento",
+        "Un olvido temporal"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "La paga del pecado es muerte.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo enseña que el castigo final no es una agonía eterna sino la destrucción completa de los impíos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Pedro 3:10, ¿cómo vendrá el día del Señor?",
+       "respuestaCorrecta": "Como ladrón en la noche",
+       "distractores": [
+        "Como un fuego lento",
+        "Como una lluvia suave",
+        "Como una voz en el mar ya"
+       ],
+       "referencia": "2 Pedro 3:10",
+       "explicacion": "Los elementos serán deshechos por el fuego."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la purificación de la tierra:",
+       "secuenciaCorrecta": [
+        "Cae fuego del cielo",
+        "Se consumen los impíos",
+        "Se purifica la tierra",
+        "Surge la tierra nueva"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El fuego prepara la tierra nueva.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo describe cómo el fuego purifica la tierra y prepara la creación de nuevos cielos y nueva tierra."
+      }
+     ],
+     "dibujo": [
+      ".......YYYY.......",
+      "......YYYYYY......",
+      ".....YYYYYYYY.....",
+      "....GYYYGGYYYG....",
+      "....GGGGGGGGGG....",
+      "...WWWWWWWWWWWW...",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      "WWWWWWWWWWWWWWWWWW",
+      "..................",
+      ".WWWWWWWWWWWWWWWW.",
+      "..................",
+      "...BBBBBBBBBBBB...",
+      "..BBBBBBBBBBBBBB.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Cielos nuevos y tierra nueva",
+     "jefe": "LA LÁGRIMA Y EL DOLOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube de lágrimas que cae sobre un campo de espinos.",
+      "mentira": "«El dolor y la muerte nunca tendrán fin.»",
+      "comoVencerlo": "Dios limpiará toda lágrima y renovará todas las cosas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El mal nunca terminará». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que el pecado desaparecerá y reinará la paz",
+       "distractores": [
+        "Que el mal será eterno",
+        "Que el cielo estará dividido según los escribas",
+        "Que Dios cesará de gobernar"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El conflicto termina para siempre.",
+       "pergamino": "Paráfrasis del capítulo 43: El pecado y el dolor serán destruidos: no habrá más muerte, llanto ni clamor, y la paz reinará en todo el universo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 21:4):\n«Y limpiará Dios toda ____ de los ojos de ellos»",
+       "respuestaCorrecta": "lágrima",
+       "distractores": [
+        "tristeza",
+        "sombra",
+        "carga"
+       ],
+       "referencia": "Apocalipsis 21:4",
+       "explicacion": "No habrá más dolor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibirán los redimidos en la tierra nueva?",
+       "respuestaCorrecta": "La herencia prometida, libres de la muerte y del dolor",
+       "distractores": [
+        "Un reino temporal",
+        "Un exilio digno",
+        "Un lugar entre las estrellas según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "La tierra será su herencia eterna.",
+       "pergamino": "Paráfrasis del capítulo 43: Los redimidos heredarán la tierra restaurada, libre de pecado y de muerte, y vivirán en ella para siempre en presencia de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Pedro 3:13, ¿qué mora en los cielos nuevos y la tierra nueva?",
+       "respuestaCorrecta": "La justicia",
+       "distractores": [
+        "La guerra ya",
+        "La noche",
+        "El temor"
+       ],
+       "referencia": "2 Pedro 3:13",
+       "explicacion": "Es la promesa para los que esperan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fin del conflicto:",
+       "secuenciaCorrecta": [
+        "Satanás y el pecado son destruidos",
+        "Se crea la tierra nueva",
+        "Dios habita con los hombres",
+        "Reina el amor para siempre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 43",
+       "explicacion": "El final de la historia es el triunfo del amor.",
+       "pergamino": "Paráfrasis del capítulo 43: El capítulo cierra el libro con la visión de una tierra nueva donde Dios habita con los hombres y reina el amor."
+      }
+     ],
+     "dibujo": [
+      ".......L..L.......",
+      "......LLLLLL......",
+      ".....LLLLLLLL.....",
+      "....LLLLLLLLLL....",
+      "...LLLLLLLLLLLL...",
+      "..LLLLLLLLLLLLLL..",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLBBKKKKKKKKBBLL.",
+      ".LLBBKKKKKKKKBBLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".llllllllllllllll.",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

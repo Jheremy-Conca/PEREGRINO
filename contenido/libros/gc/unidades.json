@@ -15522,6 +15522,802 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 40,
+   "nombre": "El tiempo de angustia",
+   "nombreCorto": "LA ANGUSTIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Sello del Dios Vivo",
+   "fuente": "Capítulo 40 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "Cuando Cristo deje de interceder, los fieles vivirán sin mediador, pero sellados y guardados por Dios.",
+   "piezaReferencia": "Apocalipsis 7:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Se cierra el santuario",
+     "jefe": "EL FIN DEL MINISTERIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta dorada que se cierra lentamente mientras la luz se apaga.",
+      "mentira": "«Siempre habrá otra oportunidad.»",
+      "comoVencerlo": "La puerta de la gracia se cierra para todos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre cuando Cristo deja de interceder en el santuario?",
+       "respuestaCorrecta": "Termina el tiempo de gracia y comienza el tiempo de angustia",
+       "distractores": [
+        "Empieza el milenio de paz a juicio de la mayoría de la gente",
+        "Se abre el cielo a todos",
+        "Se renueva la tierra de inmediato"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Entonces Miguel se levanta.",
+       "pergamino": "Paráfrasis del capítulo 40: Cuando Jesús deje de interceder, quedará decidida la suerte de todos; se levantará Miguel y comenzará un tiempo de angustia como nunca hubo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 30:7):\n«...tiempo de angustia para ____; mas de ella será librado»",
+       "respuestaCorrecta": "Jacob",
+       "distractores": [
+        "Egipto",
+        "Babilonia",
+        "Judá"
+       ],
+       "referencia": "Jeremías 30:7",
+       "explicacion": "El pueblo de Dios será librado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo viven los justos en ese tiempo, según el capítulo?",
+       "respuestaCorrecta": "Sin intercesor, a la vista del Dios santo",
+       "distractores": [
+        "Con ayuda visible de Cristo",
+        "Sin ningún temor",
+        "Fuera del alcance de pruebas según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Nada refrena a los malos y Satanás domina por completo.",
+       "pergamino": "Paráfrasis del capítulo 40: Durante ese tiempo los justos deben vivir sin intercesor, a la vista del santo Dios, pues Cristo ha dejado el santuario."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 22:11, ¿qué se dice del justo al terminar la gracia?",
+       "respuestaCorrecta": "Que sea todavía justificado",
+       "distractores": [
+        "Que sea cambiado",
+        "Que sea probado otra vez ya",
+        "Que sea olvidado"
+       ],
+       "referencia": "Apocalipsis 22:11",
+       "explicacion": "Los caracteres quedan fijados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del tiempo de gracia:",
+       "secuenciaCorrecta": [
+        "Concluye el juicio investigador",
+        "Cristo deja de interceder",
+        "Se declara «Hecho es»",
+        "Comienza el tiempo de angustia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "La decisión del santuario es irrevocable.",
+       "pergamino": "Paráfrasis del capítulo 40: El capítulo muestra el desenlace del juicio: la decisión irrevocable del santuario y el comienzo de un tiempo de angustia sin mediador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "SS..............SS",
+      "SSrrrrrrrrrrrrrrSS",
+      "SSWWrrWWrrWWrrWWSS",
+      "SSrrrrrrrrrrrrrrSS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "SS..............SS",
+      "ssss..........ssss"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El sello del Dios vivo",
+     "jefe": "LA MARCA DE LA BESTIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una señal luminosa en la frente frente a una marca roja en la mano.",
+      "mentira": "«Nadie tendrá que decidir: todos aceptarán.»",
+      "comoVencerlo": "Cada uno elige entre el sello de Dios y la marca de la bestia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes reciben el sello del Dios vivo, según el capítulo?",
+       "respuestaCorrecta": "Los que fueron fieles a los preceptos divinos",
+       "distractores": [
+        "Los que tuvieron más cargos",
+        "Los que sabían más profecías según los escribas",
+        "Los que sufrieron menos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Es la señal de lealtad.",
+       "pergamino": "Paráfrasis del capítulo 40: Los que han resultado fieles a los preceptos divinos reciben el sello del Dios vivo antes de que termine el tiempo de gracia."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Sello de Dios",
+         "Señal de los fieles a su ley"
+        ],
+        [
+         "Marca de la bestia",
+         "Señal de sumisión a un poder opuesto"
+        ],
+        [
+         "Tiempo de angustia",
+         "Prueba final antes de la venida"
+        ],
+        [
+         "Hecho es",
+         "Fin de la intercesión de Cristo"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Dos señales y dos destinos.",
+       "pergamino": "Paráfrasis del capítulo 40: El capítulo une el sello, la marca, la angustia y el cierre de la gracia como parte del desenlace del conflicto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucederá con los impíos mientras Dios retira su Espíritu?",
+       "respuestaCorrecta": "Nada los refrenará y Satanás los dominará",
+       "distractores": [
+        "Se arrepentirán todos",
+        "Vivirán en paz",
+        "Serán perdonados al final según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Los elementos de contención se desencadenan.",
+       "pergamino": "Paráfrasis del capítulo 40: Retirado el Espíritu, ya nada refrena a los malos: las pasiones humanas se desatan y el mundo se envuelve en una ruina espantosa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 7:3, ¿dónde se señala a los siervos de Dios?",
+       "respuestaCorrecta": "En sus frentes",
+       "distractores": [
+        "En sus manos",
+        "En sus vestidos",
+        "En sus puertas"
+       ],
+       "referencia": "Apocalipsis 7:3",
+       "explicacion": "El sello se coloca antes de que se suelten los vientos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el sellamiento:",
+       "secuenciaCorrecta": [
+        "El mensaje final se proclama",
+        "Los fieles guardan los mandamientos",
+        "Reciben el sello del Dios vivo",
+        "Se cierra el tiempo de gracia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "El sello precede al cierre de la gracia.",
+       "pergamino": "Paráfrasis del capítulo 40: El capítulo describe un tiempo de sellamiento antes de que se suelten los vientos de la contienda y comience la angustia."
+      }
+     ],
+     "dibujo": [
+      ".....GGGGGGGG.....",
+      "....GGGGGGGGGG....",
+      "....GGGGGGGGGG....",
+      "...GGGGGGGGGGGG...",
+      "..GGGGGGGGGGGGGG..",
+      "..GGgGGGGGGGGgGG..",
+      ".GGGgGGGGGGGGgGGG.",
+      ".GGGgGGGGGGGGgGGG.",
+      "GGGGgGGGGGGGGgGGGG",
+      "GGGGGGGGGGGGGGGGGG",
+      "GGggggggggggggggGG",
+      ".......WWWW.......",
+      "......WWWWWW......",
+      ".......WWWW......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La lucha de Jacob",
+     "jefe": "EL HERMANO AMENAZANTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un guerrero con espada que espera en un vado oscuro.",
+      "mentira": "«No hay perdón para quien ya pecó.»",
+      "comoVencerlo": "Jacob oró, confesó y no soltó la promesa."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jacob al saber que Esaú venía contra él?",
+       "respuestaCorrecta": "Oró con humildad y procuró reparar el agravio",
+       "distractores": [
+        "Huyó otra vez sin orar",
+        "Confió en sus propias fuerzas según los escribas",
+        "Rechazó toda reconciliación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Su única esperanza era la misericordia de Dios.",
+       "pergamino": "Paráfrasis del capítulo 40: Jacob, atemorizado, oró y se humilló ante Dios, al mismo tiempo que hizo cuanto pudo por reparar el daño causado a su hermano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 32:26):\n«...No te dejaré, si no me ____»",
+       "respuestaCorrecta": "bendices",
+       "distractores": [
+        "hablas",
+        "esperas ya",
+        "sigues"
+       ],
+       "referencia": "Génesis 32:26",
+       "explicacion": "Jacob no se rindió en la oración."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representó el cambio de nombre de Jacob a Israel?",
+       "respuestaCorrecta": "El triunfo de su fe tras confesar y arrepentirse",
+       "distractores": [
+        "Una promoción política",
+        "Un castigo por su pecado como se pensaba entonces",
+        "La pérdida de su fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Como estímulo para otros, su nombre fue cambiado.",
+       "pergamino": "Paráfrasis del capítulo 40: Como señal de su triunfo y estímulo para otros, se cambió el nombre de Jacob: el nuevo nombre ya no recordaba su pecado sino su victoria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Oseas 12:4, ¿qué hizo Jacob con el ángel?",
+       "respuestaCorrecta": "Lo venció con su fortaleza",
+       "distractores": [
+        "Huyó de él en la noche",
+        "Lo ignoró hasta el alba ya",
+        "Lo engañó con una treta"
+       ],
+       "referencia": "Oseas 12:4",
+       "explicacion": "La fe persistente prevaleció."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Jacob:",
+       "secuenciaCorrecta": [
+        "Jacob huye de Esaú por su pecado",
+        "Regresa por mandato de Dios",
+        "Lucha toda la noche en oración",
+        "Recibe la bendición y un nombre nuevo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Su historia ilustra la prueba del pueblo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 40: La historia de Jacob muestra cómo el pueblo de Dios se aferrará a sus promesas en la angustia, confesando y esperando su liberación."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "......BBBBBB......",
+      "......BBBBBB......",
+      "......BBBBBB......",
+      "......BBBBBB......",
+      "......BBBBBB......",
+      ".....BBBBBBBB.....",
+      ".BBBBBBBBBBBBBBBB.",
+      "BBBBBBBBBBBBBBBBBB",
+      "BBLLLLLLLLLLLLLLBB",
+      "BBBBBBBBBBBBBBBBBB",
+      "bbbbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbbbb"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sin pecados ocultos",
+     "jefe": "EL ACUSADOR NOCTURNO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que lee una lista de culpas en la oscuridad.",
+      "mentira": "«Tus pecados son demasiados: no hay esperanza.»",
+      "comoVencerlo": "El que confiesa y abandona el pecado es perdonado y sellado."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Puedo confesar mis pecados cuando llegue la angustia». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que los pecados inconfesos aniquilarían su fe entonces",
+       "distractores": [
+        "Que aún habrá intercesor",
+        "Que bastará un sentimiento según los dirigentes de la época",
+        "Que Dios los olvidará solo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Es ahora el tiempo de confesar y abandonar el pecado.",
+       "pergamino": "Paráfrasis del capítulo 40: Si el pueblo de Dios conservara pecados inconfesos al llegar la angustia, la desesperación acabaría con su fe. Por eso el arrepentimiento debe hacerse antes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:10):\n«...yo también te guardaré de la hora de la ____ que ha de venir»",
+       "respuestaCorrecta": "tentación",
+       "distractores": [
+        "gloria ya",
+        "siega",
+        "fiesta"
+       ],
+       "referencia": "Apocalipsis 3:10",
+       "explicacion": "Dios promete guardar a los suyos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué se aprovecha Satanás para aterrorizar a los fieles?",
+       "respuestaCorrecta": "De la memoria de sus pecados y debilidades pasadas",
+       "distractores": [
+        "De sus muchas riquezas según los dirigentes de la época",
+        "De su buena fama",
+        "De sus grandes obras"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "Les hace ver su indignidad.",
+       "pergamino": "Paráfrasis del capítulo 40: Satanás trata de aterrorizar a los fieles con la idea de que su caso es desesperado y que las manchas de su impureza nunca serán lavadas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 27:5, ¿qué puede hacer quien busca el amparo de Dios?",
+       "respuestaCorrecta": "Hacer paz con él",
+       "distractores": [
+        "Hacer un pacto con sus enemigos",
+        "Huir al monte",
+        "Ofrecer más sacrificios"
+       ],
+       "referencia": "Isaías 27:5",
+       "explicacion": "La paz con Dios es la fortaleza del creyente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación para el tiempo de angustia:",
+       "secuenciaCorrecta": [
+        "Examinar el corazón ante Dios",
+        "Confesar y abandonar todo pecado",
+        "Aferrarse a la promesa como Jacob",
+        "Esperar con fe la liberación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 40",
+       "explicacion": "La preparación se hace antes de la angustia.",
+       "pergamino": "Paráfrasis del capítulo 40: El capítulo invita a prepararse desde ahora, sin esperar la hora de la angustia, con arrepentimiento sincero y fe viva."
+      }
+     ],
+     "dibujo": [
+      "..YYYYYYYYYYYYYY..",
+      ".YGGGGGGGGGGGGGGY.",
+      "YGG...GGGGGG...GGY",
+      "YG.....GGGG.....GY",
+      "YG.....GGGG.....GY",
+      "YGG...GGGGGG...GGY",
+      ".YGGGGGGGGGGGGGGY.",
+      "..YGGGGGGGGGGGGY..",
+      "...YGGGGGGGGGGY...",
+      "....YGGGGGGGGY....",
+      "....YGGGGGGGGY....",
+      "....YGGYGGYGGY....",
+      "....YGGYGGYGGY....",
+      "....YGGYGGYGGY...."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "nombre": "La liberación del pueblo de Dios",
+   "nombreCorto": "LIBERACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Arco de la Promesa",
+   "fuente": "Capítulo 41 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "rio",
+   "piezaTexto": "A medianoche Dios libra a su pueblo: resucitan los justos y todos son arrebatados a recibir al Señor.",
+   "piezaReferencia": "1 Tesalonicenses 4:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El decreto y la prueba",
+     "jefe": "LA CONSPIRACIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una multitud con antorchas alrededor de una casa silenciosa.",
+      "mentira": "«Sin leyes que los protejan, nada puede salvarlos.»",
+      "comoVencerlo": "Dios librará a su pueblo en la hora señalada."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasará cuando el pueblo de Dios quede sin la protección de las leyes humanas?",
+       "respuestaCorrecta": "Se levantará un movimiento para destruirlo",
+       "distractores": [
+        "Gozará de más libertad",
+        "Será aplaudido por todos según los escribas",
+        "Será ignorado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Se acerca el día fijado en el decreto.",
+       "pergamino": "Paráfrasis del capítulo 41: Privados de la protección de las leyes humanas, los que honran la ley de Dios serán blanco de un movimiento simultáneo para destruirlos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 46:2):\n«...no temeremos aunque la tierra sea ____»",
+       "respuestaCorrecta": "removida",
+       "distractores": [
+        "quemada",
+        "vendida",
+        "dividida"
+       ],
+       "referencia": "Salmos 46:2",
+       "explicacion": "La confianza en Dios vence el temor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se manifiesta el poder de Dios para librar a su pueblo?",
+       "respuestaCorrecta": "A medianoche, con prodigios en el cielo",
+       "distractores": [
+        "Al mediodía, con ejércitos según los escribas",
+        "Al amanecer del sábado",
+        "En el templo de Jerusalén"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Aparece el sol y se suceden señales con rapidez.",
+       "pergamino": "Paráfrasis del capítulo 41: A medianoche Dios manifiesta su poder para librar a los suyos: sale el sol, se suceden señales y los justos ven con gozo las señales de su liberación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 33:16, ¿cuál será el lugar de acogimiento del justo?",
+       "respuestaCorrecta": "Fortalezas de rocas",
+       "distractores": [
+        "Ciudades amuralladas",
+        "Cuevas del desierto",
+        "Torres de marfil"
+       ],
+       "referencia": "Isaías 33:16",
+       "explicacion": "Dios provee refugio seguro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el momento de la liberación:",
+       "secuenciaCorrecta": [
+        "El decreto señala un día fijo",
+        "Los fieles claman a Dios",
+        "A medianoche Dios manifiesta su poder",
+        "Se libra a su pueblo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Dios actúa en el momento justo.",
+       "pergamino": "Paráfrasis del capítulo 41: El capítulo describe cómo, justo cuando el pueblo parece perdido, Dios interviene con poder para librarlo."
+      }
+     ],
+     "dibujo": [
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSssssssssssssSS.",
+      "SSSsSSSSSSSSSSsSSS",
+      "SSSsSSSSssSSSSsSSS",
+      "SSSsSSssSSssSSsSSS",
+      "SSSsSSsSSSSsSSsSSS",
+      ".SSSsSSsSSsSSsSSS.",
+      ".SSSSsssSSsssSSSS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      "....SSSSSSSSSS....",
+      ".....SSSSSSSS....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La voz de Dios",
+     "jefe": "EL TERROR DE LOS INJUSTOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que huye de un relámpago entre las nubes.",
+      "mentira": "«Todo seguirá igual: ni Dios ni nadie interviene.»",
+      "comoVencerlo": "La voz de Dios anuncia a su pueblo la hora de su venida."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ven los justos en el cielo tras disiparse las nubes negras?",
+       "respuestaCorrecta": "El arco de la promesa",
+       "distractores": [
+        "Un cometa",
+        "Un incendio",
+        "Una puerta cerrada ya"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Es la señal del pacto de Dios.",
+       "pergamino": "Paráfrasis del capítulo 41: Al levantar la vista al cielo, los hijos de Dios contemplan el arco de la promesa: las nubes amenazadoras han desaparecido."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Arco iris",
+         "Promesa del pacto de Dios"
+        ],
+        [
+         "Medianoche",
+         "Momento de la liberación"
+        ],
+        [
+         "Voz de Dios",
+         "Anuncia día y hora de la venida"
+        ],
+        [
+         "Diez palabras",
+         "Ley que todos ven escrita"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Las señales confirman la promesa.",
+       "pergamino": "Paráfrasis del capítulo 41: El capítulo une el arco, la medianoche, la voz y la ley como señales de la hora final."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué entienden los falsos maestros al oír la voz del cielo?",
+       "respuestaCorrecta": "Las palabras que anuncian su condenación",
+       "distractores": [
+        "Una promesa de perdón",
+        "Un llamado a otra oportunidad según los escribas",
+        "Una bendición general"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "No todos las entienden, pero ellos sí.",
+       "pergamino": "Paráfrasis del capítulo 41: No todos entienden las palabras pronunciadas en el cielo, pero los falsos maestros las comprenden: ellas anuncian la condenación de quienes despreciaron la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 91:7, ¿qué ocurre al lado del justo?",
+       "respuestaCorrecta": "Caen mil, pero a él no llegará",
+       "distractores": [
+        "Se unen mil a él",
+        "Se detienen los mil según los escribas",
+        "Lo rodean sin daño"
+       ],
+       "referencia": "Salmos 91:7",
+       "explicacion": "Dios protege al fiel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las señales de la liberación:",
+       "secuenciaCorrecta": [
+        "Sale el sol con esplendor",
+        "Se mueven los montes y la tierra",
+        "Se oye la voz de Dios",
+        "Se ve el arco de la promesa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Dios libra con poder y gloria.",
+       "pergamino": "Paráfrasis del capítulo 41: El capítulo presenta una sucesión de señales: el sol, el terremoto, la voz de Dios y el arco, que anuncian la liberación del pueblo."
+      }
+     ],
+     "dibujo": [
+      "BBBBBBBBBBBBBBBBBB",
+      "BLLLLLLLLLLLLLLLLB",
+      "B.......BB.......B",
+      "BBBBBBBBBBBBBBBBBB",
+      "B.Y..Y.YBBY.Y..Y.B",
+      "BBBBBBBBBBBBBBBBBB",
+      "B..Y..Y.BB.Y..Y..B",
+      "BBBBBBBBBBBBBBBBBB",
+      "BY..Y.YYBBYY.Y..YB",
+      "BBBBBBBBBBBBBBBBBB",
+      "B.Y.Y...BB...Y.Y.B",
+      "BBBBBBBBBBBBBBBBBB",
+      "BLLLLLLLLLLLLLLLLB",
+      "BBBBBBBBBBBBBBBBBB"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los impíos y el Rey",
+     "jefe": "LAS BURLAS CALLADAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una multitud con la boca abierta ante una luz que la deslumbra.",
+      "mentira": "«Es solo una tormenta más: pasará.»",
+      "comoVencerlo": "Cristo aparece en gloria y todos lo ven."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucede con las burlas y las armas cuando aparece Cristo?",
+       "respuestaCorrecta": "Cesan y callan los labios mentirosos",
+       "distractores": [
+        "Aumentan con fuerza",
+        "Se vuelven más crueles según los escribas",
+        "Se justifican"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Todos reconocen al Hijo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 41: Cuando aparece Cristo, cesan las burlas, callan los labios mentirosos y el choque de las armas se detiene: todos reconocen al Rey."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 26:64):\n«...habéis de ver al Hijo del hombre sentado á la ____ de la potencia de Dios»",
+       "respuestaCorrecta": "diestra",
+       "distractores": [
+        "sombra",
+        "puerta",
+        "presencia"
+       ],
+       "referencia": "Mateo 26:64",
+       "explicacion": "Cristo anunció su gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ven los que crucificaron a Jesús?",
+       "respuestaCorrecta": "Las señales de los clavos y del costado",
+       "distractores": [
+        "Un cuerpo sin heridas según los escribas",
+        "Un trono vacío",
+        "Una nube sin gloria"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Recuerdan con terror lo que hicieron.",
+       "pergamino": "Paráfrasis del capítulo 41: Los que le crucificaron ven las señales de los clavos y del costado, y con horror recuerdan el Calvario."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 6:17, ¿qué pregunta hacen los impíos?",
+       "respuestaCorrecta": "¿Y quién podrá estar firme?",
+       "distractores": [
+        "¿Dónde está el templo?",
+        "¿Quién vendrá después?",
+        "¿Cuándo llegará la lluvia? ya"
+       ],
+       "referencia": "Apocalipsis 6:17",
+       "explicacion": "Nadie puede mantenerse delante de Dios sin Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reacción de los impíos:",
+       "secuenciaCorrecta": [
+        "Cristo aparece en gloria",
+        "Callan los labios mentirosos",
+        "Reconocen al Hijo de Dios",
+        "Piden a las rocas que los escondan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "El terror reemplaza a la burla.",
+       "pergamino": "Paráfrasis del capítulo 41: El capítulo describe el terror de quienes rechazaron la gracia al ver al Rey de reyes en su gloria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".rr.rr......rr.rr.",
+      ".rrrrr......rrrrr.",
+      ".rrrrrr....rrrrrr.",
+      ".FFFFrr....rrFFFF.",
+      ".FKFFFF....FFFFKF.",
+      ".FFFFFF....FFFFFF.",
+      "..FFFFFF..FFFFFF..",
+      "...rrFFFFFFFFrr...",
+      "..rrrrFFFFFFrrrr..",
+      ".rrrrFFFFFFFFrrrr.",
+      ".rrr.WWWWWWWW.rrr.",
+      "rr...WWW..WWW...rr",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La resurrección de los justos",
+     "jefe": "EL SEPULCRO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una tumba con una lápida agrietada de la que sale luz.",
+      "mentira": "«La muerte es el final de todo.»",
+      "comoVencerlo": "Cristo llama a sus justos del polvo y los transforma."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La muerte es el final de todo». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que los justos resucitan y se unen a los vivos",
+       "distractores": [
+        "Que solo hay silencio eterno",
+        "Que los muertos esperan para siempre según los escribas",
+        "Que solo vuelven los sabios"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Es el triunfo de Cristo sobre la tumba.",
+       "pergamino": "Paráfrasis del capítulo 41: El Hijo de Dios llama a los justos del sueño de la muerte: resucitan con cuerpos inmortales y se unen a los justos vivos en una aclamación de victoria."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 15:55):\n«¿Dónde está, oh muerte, tu ____? ¿dónde, oh sepulcro, tu victoria?»",
+       "respuestaCorrecta": "aguijón",
+       "distractores": [
+        "fuerza ya",
+        "poder",
+        "trono"
+       ],
+       "referencia": "1 Corintios 15:55",
+       "explicacion": "La muerte pierde su poder."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo son los cuerpos de los resucitados, según el capítulo?",
+       "respuestaCorrecta": "Inmortales, perfectos y sin deformidad",
+       "distractores": [
+        "Débiles y enfermos",
+        "Iguales a antes del pecado según los escribas",
+        "Cansados y marcados"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "Todas las imperfecciones quedan en la tumba.",
+       "pergamino": "Paráfrasis del capítulo 41: Los justos resucitan en cuerpos inmortales: todas las imperfecciones quedan en la tumba y son restituidos a la perfección, con derecho al árbol de la vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Tesalonicenses 4:17, ¿cómo se unirán los vivos y los resucitados al Señor?",
+       "respuestaCorrecta": "Arrebatados juntamente en las nubes",
+       "distractores": [
+        "Caminando por el desierto según los escribas",
+        "En el monte de los Olivos",
+        "En el templo terrenal"
+       ],
+       "referencia": "1 Tesalonicenses 4:17",
+       "explicacion": "Todos se reúnen con Cristo en el aire."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reencuentro de los redimidos:",
+       "secuenciaCorrecta": [
+        "Se oye la voz de Dios a los sepulcros",
+        "Resucitan los justos",
+        "Los vivos son transformados",
+        "Todos son arrebatados a recibir al Señor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 41",
+       "explicacion": "El reencuentro es el comienzo de la eternidad.",
+       "pergamino": "Paráfrasis del capítulo 41: El capítulo describe el reencuentro de los redimidos: los muertos resucitan, los vivos son transformados y todos suben a recibir al Señor."
+      }
+     ],
+     "dibujo": [
+      "..P.P.P....P.P.P..",
+      ".PPPPPPP..PPPPPPP.",
+      "PPpPPpPPPPPPpPPpPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..CCCCCCCCCCCCCC..",
+      ".CcccccCCCCcccccC.",
+      ".CcccccCCCCcccccC.",
+      "CCcccccCCCCcccccCC",
+      "CCcccccCCCCcccccCC",
+      "CCcPPPcCCCCcPPPcCC",
+      "CCcPpPcCCCCcPpPcCC",
+      "CCcccccCCCCcccccCC",
+      ".CCCCCCCCCCCCCCCC.",
+      "..CCCCCCCCCCCCCC.."
+     ]
+    }
+   ]
   }
  ]
 }

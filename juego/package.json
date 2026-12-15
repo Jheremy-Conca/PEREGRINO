@@ -9,15 +9,20 @@
     "build": "nuxt generate",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "lint": "eslint game"
+    "lint": "eslint game",
+    "app:sync": "NUXT_APP_BASE_URL=/ nuxt generate && cap sync android",
+    "app:abrir": "cap open android"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
     "@fontsource/press-start-2p": "^5.3.1",
     "@vite-pwa/nuxt": "^2.0.5",
     "nuxt": "^3.21.11",
     "phaser": "3.80.1"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
     "eslint": "^9.0.0"
   }
 }

@@ -66,6 +66,11 @@ export async function entrar(email,pass){
  const j=await pedir(NUBE.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:H(),body:JSON.stringify({email,password:pass})});
  guardaSes(aSes(j))}
 export function salir(){guardaSes(null)}
+// Borra la cuenta y su progreso en la nube (función borrar_mi_cuenta de docs/nube-supabase.md). El progreso de este dispositivo se conserva.
+export async function borrarCuenta(){
+ const s=await token();
+ await pedir(NUBE.url+'/rest/v1/rpc/borrar_mi_cuenta',{method:'POST',headers:H(s.tok),body:'{}'});
+ guardaSes(null);ls.del(ULT);ls.del(SYNC)}
 async function token(){
  const s=sesion();if(!s)throw new Error('Inicia sesión primero.');
  if(s.exp-60>ahora())return s;

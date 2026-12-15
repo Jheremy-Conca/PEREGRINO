@@ -1,5 +1,5 @@
 // Panel de cuenta (HTML sobre el juego, para que el teclado del móvil funcione bien).
-import {sesion,registrar,entrar,salir,sincronizar,ultimaSync,otraCuenta} from './nube.js'
+import {sesion,registrar,entrar,salir,borrarCuenta,sincronizar,ultimaSync,otraCuenta} from './nube.js'
 let abierto=null;
 const EST='position:fixed;inset:0;z-index:1000;background:rgba(13,10,28,.97);display:flex;align-items:center;justify-content:center;font-family:"Press Start 2P",monospace;color:#f4e4bc;';
 const CAJA='width:min(92vw,340px);background:#251d44;border:4px solid #f2b632;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;font-size:9px;line-height:1.6;';
@@ -17,7 +17,7 @@ export function abrirCuenta(){
   ov.innerHTML='<div style="'+CAJA+'"><div style="font-size:12px;color:#f2b632;text-align:center">CUENTA</div>'
    +(s
     ?'<div style="color:#c9b98f;word-break:break-all">Sesión: '+esc(s.email)+'</div><div style="color:#c9b98f">Última sincronización: '+hora(ultimaSync())+'</div>'
-     +'<button id="n-sync" style="'+BTN('#2d4f9c')+'">SINCRONIZAR AHORA</button><button id="n-out" style="'+BTN('#4a2d2d')+'">SALIR DE LA CUENTA</button>'
+     +'<button id="n-sync" style="'+BTN('#2d4f9c')+'">SINCRONIZAR AHORA</button><button id="n-out" style="'+BTN('#4a2d2d')+'">SALIR DE LA CUENTA</button><button id="n-del" style="'+BTN('#5a1f1f')+'">BORRAR MI CUENTA</button>'
     :'<div style="color:#c9b98f">Guarda tu progreso en la nube y úsalo en otros dispositivos. Tu progreso de este dispositivo nunca se borra.</div>'
      +'<input id="n-mail" type="email" autocomplete="email" placeholder="correo" style="'+INP+'"><input id="n-pass" type="password" autocomplete="current-password" placeholder="contraseña (mín. 6)" style="'+INP+'">'
      +'<button id="n-in" style="'+BTN('#2d4f9c')+'">ENTRAR</button><button id="n-new" style="'+BTN('#251d44')+'">CREAR CUENTA</button>')
@@ -29,6 +29,10 @@ export function abrirCuenta(){
   if(s){
    q('n-sync').onclick=ocupado(q('n-sync'),async()=>{msg('Sincronizando…');const r=await sincronizar();pinta(r.msg,r.ok)});
    q('n-out').onclick=()=>{salir();pinta('Sesión cerrada. Tu progreso sigue en este dispositivo.',true)};
+   let seguro=false;
+   q('n-del').onclick=ocupado(q('n-del'),async()=>{
+    if(!seguro){seguro=true;q('n-del').textContent='¿SEGURO? PULSA OTRA VEZ';msg('Se borra tu cuenta y tu progreso en la nube. El de este dispositivo se queda.');return}
+    msg('Borrando…');try{await borrarCuenta();pinta('Cuenta borrada. Tu progreso sigue en este dispositivo.',true)}catch(e){seguro=false;q('n-del').textContent='BORRAR MI CUENTA';msg(e.message)}});
   }else{
    const datos=()=>{const e=q('n-mail').value.trim(),p=q('n-pass').value;if(!/^\S+@\S+\.\S+$/.test(e)){msg('Escribe un correo válido.');return null}if(p.length<6){msg('La contraseña debe tener al menos 6 caracteres.');return null}return {e,p}};
    // cuenta nueva: se empieza de cero; cuenta distinta a la última de este dispositivo: solo cuenta su progreso (sin preguntar)

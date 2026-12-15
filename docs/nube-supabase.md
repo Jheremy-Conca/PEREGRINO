@@ -36,6 +36,22 @@ create policy "borrar el propio progreso" on public.progreso
 grant select, insert, update, delete on public.progreso to authenticated;
 ```
 
+2b. Para que cada jugador pueda borrar su propia cuenta desde el juego (botón «BORRAR MI CUENTA»), ejecuta también en el SQL Editor. La función solo borra al usuario que la llama (`auth.uid()`) y su progreso se elimina en cascada:
+
+```sql
+create or replace function public.borrar_mi_cuenta()
+returns void
+language sql
+security definer
+set search_path = ''
+as $$
+  delete from auth.users where id = auth.uid();
+$$;
+
+revoke all on function public.borrar_mi_cuenta() from public, anon;
+grant execute on function public.borrar_mi_cuenta() to authenticated;
+```
+
 3. En **Authentication > URL Configuration**: *Site URL* = `https://jheremy-conca.github.io/PEREGRINO/`. En **Authentication > Providers > Email** se puede dejar la confirmación por correo activada (el juego avisa «revisa tu correo») o desactivarla para probar.
 4. En **Project Settings > API** copia la *Project URL* y la clave *anon public* (es pública por diseño; la protección la dan las políticas de arriba. **Nunca uses la clave `service_role` en el juego**).
 5. En GitHub: **Settings > Secrets and variables > Actions > Variables** crea `SUPABASE_URL` y `SUPABASE_ANON_KEY` con esos dos valores. El flujo `publicar.yml` los pasa al compilar como `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` (leídos en `juego/game/nube_config.js`).

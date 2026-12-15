@@ -2388,6 +2388,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 7,
+   "nombre": "En la encrucijada de los caminos",
+   "nombreCorto": "LUTERO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puerta de las Tesis",
+   "fuente": "Capítulo 7 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "Un monje que descubrió que el justo vive por la fe clavó su protesta contra las indulgencias.",
+   "piezaReferencia": "Romanos 1:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El monje de Erfurt",
+     "jefe": "EL MIEDO A LA IRA DE DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un juez de piedra con una balanza cargada de obras que nunca alcanzan.",
+      "mentira": "«Si te esfuerzas más en penitencias, quizá Dios te acepte.»",
+      "comoVencerlo": "Quien confía en sus obras no encuentra paz: la fe en Cristo la da (Ro 1:17)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué descubrió Lutero un día en la biblioteca de su universidad?",
+       "respuestaCorrecta": "Una Biblia latina completa que nunca había visto",
+       "distractores": [
+        "Un tratado del papa sobre las indulgencias según los escribas",
+        "Un manuscrito perdido de Wiclef",
+        "Una copia de los cánones de los concilios"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Hasta entonces solo conocía porciones de los Evangelios que se leían en los cultos.",
+       "pergamino": "Paráfrasis del capítulo 7: Hijo de gente pobre, Lutero estudió con grandes sacrificios. En la universidad encontró una Biblia entera en latín: jamás había sabido que existía. Quedó asombrado y empezó a leerla con hambre, y en sus páginas halló luz que cambiaría su vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 1:17):\n«...como está escrito: Mas el justo vivirá por la ____.»",
+       "respuestaCorrecta": "fe",
+       "distractores": [
+        "ley",
+        "obra",
+        "gracia"
+       ],
+       "referencia": "Romanos 1:17",
+       "explicacion": "Esta verdad sencilla liberó a Lutero de la angustia de sus penitencias."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría con Lutero en el convento a pesar de su rigor?",
+       "respuestaCorrecta": "No hallaba paz: ayunos y penitencias no calmaban su conciencia",
+       "distractores": [
+        "Se sentía seguro por sus obras y ya no oraba desde el principio",
+        "Dejó de estudiar y se dedicó a trabajar",
+        "Tenía paz, pero dudaba del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Si un monje hubiera podido llegar al cielo por sus obras, decía, él habría llegado.",
+       "pergamino": "Paráfrasis del capítulo 7: En el claustro Lutero practicó ayunos, vigilias y castigos con mucho más rigor que los demás, pero su conciencia seguía agobiada. La disciplina casi lo mata, y le mostró que ningún esfuerzo humano libra del peso del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Efesios 2:8, ¿cómo somos salvos?",
+       "respuestaCorrecta": "Por gracia, mediante la fe, como don de Dios",
+       "distractores": [
+        "Por obras y esfuerzos propios",
+        "Por penitencias bien cumplidas según los escribas",
+        "Por herencia y tradición"
+       ],
+       "referencia": "Efesios 2:8",
+       "explicacion": "Es la misma verdad que Lutero descubrió en la Biblia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la búsqueda de paz de Lutero:",
+       "secuenciaCorrecta": [
+        "Estudia con sacrificios y descubre la Biblia",
+        "Entra en el convento y multiplica sus penitencias",
+        "Sigue sin paz en la conciencia",
+        "Descubre que el justo vivirá por la fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "La luz vino de la Palabra, no de sus esfuerzos.",
+       "pergamino": "Paráfrasis del capítulo 7: Cada paso lo acercó a la verdad: la Biblia reveló lo que ninguna penitencia pudo dar. Poco a poco entendió que la justicia es un regalo de Cristo que se recibe por fe."
+      }
+     ],
+     "dibujo": [
+      "...AAAAAAAAAAAA...",
+      "..AAAAAAAAAAAAAA..",
+      ".AAAAAAAAAAAAAAAA.",
+      ".AAFFFFFFFFFFFFAA.",
+      ".AFFFFFFFFFFFFFFA.",
+      ".AFFKKFKKKKFKKFFA.",
+      ".AFFFFFFFFFFFFFFA.",
+      ".AAFFFFFFFFFFFFAA.",
+      ".AAAAAAAAAAAAAAAA.",
+      "AAAAAAAAAAAAAAAAAA",
+      "AA.AAAAAAAAAAAA.AA",
+      "A..AAbbbbbbbbAA..A",
+      "...AAb......bAA...",
+      "...AAb......bAA..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Roma y Tetzel",
+     "jefe": "EL TRAFICANTE DE INDULGENCIAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un fraile con un cofre de monedas que tintinea al caer cada pecado.",
+      "mentira": "«En cuanto la moneda suena en el cofre, el alma sale del purgatorio.»",
+      "comoVencerlo": "El perdón no se compra: se recibe como regalo (Is 55:1)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué impresión se llevó Lutero de su viaje a Roma?",
+       "respuestaCorrecta": "Vio lujo y corrupción, y su confianza en Roma se rompió",
+       "distractores": [
+        "Salió fortalecido en su fe en Roma según muchos de ellos",
+        "Conoció al papa y fue honrado",
+        "Aprendió allí el griego"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "En cada convento notó la riqueza y el lujo de los monjes, ajenos al Evangelio.",
+       "pergamino": "Paráfrasis del capítulo 7: Lutero hizo a pie el viaje a Roma y se alojó en conventos del camino. Lo que vio lo conmocionó: riqueza principesca, lujo y una vida lejana del Evangelio. En la ciudad santa vio que sus ojos ya no podían creer en los engaños del papado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 55:1):\n«...Venid, comprad, sin dinero y sin ____, vino y leche.»",
+       "respuestaCorrecta": "precio",
+       "distractores": [
+        "demora",
+        "miedo",
+        "permiso"
+       ],
+       "referencia": "Isaías 55:1",
+       "explicacion": "El perdón de Dios no se vende."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo enfrentó Tetzel a quienes querían devolver los certificados de indulgencia?",
+       "respuestaCorrecta": "Con ira, amenazas y la promesa de quemar a los herejes",
+       "distractores": [
+        "Les devolvió el dinero con humildad según los escribas",
+        "Los envió a hablar con el obispo",
+        "Les ofreció otro certificado gratis"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Algunos fieles, desengañados por la predicación de Lutero, exigían su dinero y Tetzel respondió con maldiciones.",
+       "pergamino": "Paráfrasis del capítulo 7: Tetzel ponderaba las indulgencias desde el púlpito como el mayor don de Dios y prometía liberar almas del castigo por dinero. Cuando algunos regresaron a quejarse de que su confesor no admitía los certificados, el fraile lanzó maldiciones y amenazó con hogueras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Efesios 2:9, ¿por qué la salvación no es por obras?",
+       "respuestaCorrecta": "Para que nadie se gloríe",
+       "distractores": [
+        "Para que los pobres no sufran",
+        "Porque las obras no existen",
+        "Para evitar las discusiones"
+       ],
+       "referencia": "Efesios 2:9",
+       "explicacion": "Ni dinero ni méritos pueden comprar lo que Dios regala."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el choque con las indulgencias:",
+       "secuenciaCorrecta": [
+        "Tetzel pregona indulgencias a cambio de dinero",
+        "Lutero predica contra ese engaño",
+        "Redacta las noventa y cinco tesis",
+        "Las tesis se difunden por toda Alemania"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Un solo documento desató una reacción que ya no se pudo contener.",
+       "pergamino": "Paráfrasis del capítulo 7: Las tesis, escritas en latín y clavadas en la iglesia del castillo de Wittenberg, mostraron que ningún hombre tiene poder de perdonar pecados por dinero. En poco tiempo se copiaron y llegaron a gran parte de Europa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....CCCCCCCC.....",
+      "....CWCCuuCCWC....",
+      "...CWCCCuuCCCWC...",
+      "..CWCCCCuuCCCCWC..",
+      ".CCCCCCCuuCCCCCCC.",
+      "CCCCCCCCuuCCCCCCCC",
+      "uCCCCCCCuuCCCCCCCu",
+      ".uCCCCCCuuCCCCCCu.",
+      "..uCCCCCuuCCCCCu..",
+      "...uCCCCuuCCCCu...",
+      "....uCCCuuCCCu....",
+      ".....uCCuuCCu.....",
+      "......uuuuuu......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cayetano y la bula",
+     "jefe": "LA AMENAZA DE LA EXCOMUNIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un cardenal de rojo que arroja un escrito al suelo sin leerlo.",
+      "mentira": "«Retráctate, o te llevarán a Roma como a Hus.»",
+      "comoVencerlo": "El reformador no cede donde la Escritura habla (Sal 118:6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exigió el legado papal a Lutero en Augsburgo?",
+       "respuestaCorrecta": "Que se retractara de lo escrito sin discutirlo con la Escritura",
+       "distractores": [
+        "Que escribiera un nuevo catecismo",
+        "Que viajara a Roma como peregrino",
+        "Que jurara lealtad al emperador según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Lutero se negó a ir sin salvoconducto, recordando la suerte de Hus.",
+       "pergamino": "Paráfrasis del capítulo 7: El cardenal Cayetano quiso hacer retractar a Lutero o llevarlo a Roma, a la suerte de Hus y Jerónimo. Lutero se resistió a ir sin garantías y presentó una defensa escrita con citas bíblicas, que el prelado desechó con desdén."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 7 con su significado:",
+       "pares": [
+        [
+         "Biblia latina",
+         "La hallada en Erfurt que cambió a Lutero"
+        ],
+        [
+         "Tetzel",
+         "Vendía indulgencias en Alemania"
+        ],
+        [
+         "Melanchton",
+         "Joven erudito, compañero de la Reforma"
+        ],
+        [
+         "Bula",
+         "Documento papal que condenó sus enseñanzas"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "La Palabra, no los hombres, guiaba el camino de la Reforma.",
+       "pergamino": "Paráfrasis del capítulo 7: En cada etapa Dios proveyó recursos: la Biblia para iluminar, la prensa para difundir y compañeros fieles para sostener. La bula papal fue el golpe final de Roma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Lutero con la bula del papa que lo condenaba?",
+       "respuestaCorrecta": "La quemó públicamente junto con las leyes canónicas",
+       "distractores": [
+        "La firmó en privado",
+        "La envió de vuelta sin leer como se pensaba entonces",
+        "La guardó en un archivo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Fue un acto de ruptura definitiva con Roma, ante estudiantes y doctores.",
+       "pergamino": "Paráfrasis del capítulo 7: Resuelto a separarse para siempre del papado, Lutero quemó públicamente la bula junto con las decretales y otros escritos que apoyaban el poder papal. Quien se aferraba a las bases del papado quedó sin base."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 118:6, ¿quién está por el justo?",
+       "respuestaCorrecta": "Jehová, por lo cual no teme lo que le haga el hombre",
+       "distractores": [
+        "Los príncipes de su tierra",
+        "Los sacerdotes de su pueblo como se pensaba entonces",
+        "El pueblo que lo escucha"
+       ],
+       "referencia": "Salmos 118:6",
+       "explicacion": "Lutero afirmó: «Estoy en manos de Dios»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ruptura de Lutero con Roma:",
+       "secuenciaCorrecta": [
+        "Se le concede sesenta días para retractarse",
+        "No se retracta ante la bula",
+        "Quema la bula junto con las leyes canónicas",
+        "Roma lo excomulga y publica nueva bula"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Cada paso la separación se hizo más honda.",
+       "pergamino": "Paráfrasis del capítulo 7: El plazo de sesenta días pasó sin que Lutero retrocediera. Quemó la bula y Roma publicó una excomunión formal. A partir de entonces, la Reforma ya no era un debate interno sino un conflicto abierto."
+      }
+     ],
+     "dibujo": [
+      "...ppppPPPPpppp...",
+      "..pPPPPPPPPPPPPp..",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPrrrrrrrrrrPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      "..pPPPPPPPPPPPPp..",
+      "..pPPFFFFFFFFPPp..",
+      ".ppPPFFFKKFFFPPpp.",
+      ".pPPPFFFFFFFFPPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".ppPPPPPPPPPPPPpp.",
+      "..pppppPppPppppp.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una espada de dos filos",
+     "jefe": "LA AUTORIDAD DE LA IGLESIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una torre con el emblema de una llave que dice «Nadie puede cuestionarme».",
+      "mentira": "«Solo la iglesia puede interpretar la Biblia; el pueblo debe obedecer.»",
+      "comoVencerlo": "La Palabra de Dios es la prueba de toda doctrina (Mt 10:34)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo usaba Lutero la Biblia frente al papado?",
+       "respuestaCorrecta": "Probaba con ella cada doctrina como espada de dos filos",
+       "distractores": [
+        "La citaba solo cuando le convenía según muchos de ellos",
+        "La usaba únicamente en latín",
+        "La leía en privado sin predicarla"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "Poco a poco el pueblo perdió la confianza en las supersticiones de Roma.",
+       "pergamino": "Paráfrasis del capítulo 7: Cada doctrina y cada afirmación eran puestas a prueba por la Palabra de Dios. Esa espada penetraba en el corazón del pueblo y desmontaba los prejuicios. Quien leía la Biblia veía por sí mismo cuánto se había apartado la iglesia de ella."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:34):\n«No penséis que he venido para meter paz en la tierra: no he venido para meter paz, sino ____.»",
+       "respuestaCorrecta": "espada",
+       "distractores": [
+        "guerra",
+        "fuego",
+        "división"
+       ],
+       "referencia": "Mateo 10:34",
+       "explicacion": "El Evangelio divide la verdad del error."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Lutero buscó el conflicto por soberbia». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Dios lo impulsó: entre verdad y error el conflicto es inevitable",
+       "distractores": [
+        "Tiene razón: Lutero fue ambicioso",
+        "Fue una pelea personal con Tetzel",
+        "Se debió a las rivalidades de los príncipes como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "El propio Lutero dijo que Dios lo impelía y que no era dueño de sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 7: Lutero no inició una pelea por gusto. Defender un lado es atacar al otro, y quien exalta la verdad choca con el error. Jesús ya lo había anticipado: no trajo paz fácil, sino espada. El reformador fue empujado por Dios, no por ambición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:33, ¿qué hará Cristo con quien lo niegue delante de los hombres?",
+       "respuestaCorrecta": "Lo negará delante de su Padre",
+       "distractores": [
+        "Lo perdonará de inmediato",
+        "Lo llamará de nuevo a seguirle",
+        "Lo olvidará sin juzgarlo"
+       ],
+       "referencia": "Mateo 10:33",
+       "explicacion": "Lutero lo recordó al defender su fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se sostuvo la Reforma:",
+       "secuenciaCorrecta": [
+        "La Palabra prueba cada doctrina",
+        "El pueblo pierde confianza en las supersticiones",
+        "Los prejuicios caen y la verdad avanza",
+        "Roma condena al reformador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 7",
+       "explicacion": "La Biblia fue el fundamento y el arma del movimiento.",
+       "pergamino": "Paráfrasis del capítulo 7: La obra no se sostuvo con poder político sino con la Palabra. Cuanto más se difundía, más se desmoronaban las defensas de Roma. La respuesta fue la condena, pero la verdad ya había echado raíz."
+      }
+     ],
+     "dibujo": [
+      "...SSSSSSSSSSSS...",
+      "..SS..........SS..",
+      ".SS............SS.",
+      ".SS............SS.",
+      ".SS............SS.",
+      ".SS............SS.",
+      "SSSSSSSSSSSSSSSSSS",
+      "SssSSSSSSSSSSSSssS",
+      "SsSSSSSSSSSSSSSSsS",
+      "SsSSSKKKKKKKKSSSsS",
+      "SsSSSSKKKKKKSSSSsS",
+      "SsSSSSKKKKKKSSSSsS",
+      "SssSSSSSSSSSSSSssS",
+      "SSSSSSSSSSSSSSSSSS"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "Un campeón de la verdad",
+   "nombreCorto": "WORMS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Estrado de Worms",
+   "fuente": "Capítulo 8 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Ante el emperador y los príncipes, Lutero se negó a retractarse mientras no lo convencieran con la Escritura.",
+   "piezaReferencia": "Salmos 119:46",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hacia la dieta",
+     "jefe": "EL PRESTIGIO DE LOS GRANDES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un legado papal ricamente vestido, rodeado de obispos que ríen.",
+      "mentira": "«Los grandes están con nosotros; los humildes se equivocan.»",
+      "comoVencerlo": "Dios escoge lo flaco del mundo para avergonzar a lo fuerte (1 Co 1:27)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué argumento usaban los enemigos de la Reforma contra sus seguidores?",
+       "respuestaCorrecta": "Eran pocos, pobres e ignorantes frente a una iglesia grande",
+       "distractores": [
+        "Que habían traicionado al emperador como se pensaba entonces",
+        "Que eran enemigos de la ley civil",
+        "Que carecían de líderes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Alegaban que la iglesia romana tenía más influencia, hombres ilustrados y poder.",
+       "pergamino": "Paráfrasis del capítulo 8: Los defensores de Roma decían que los reformadores eran escasos y humildes, y que pretendían ser el pueblo escogido. Olvidaban que Dios muchas veces eligió lo pequeño y lo débil para cumplir su obra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 1:27):\n«Antes lo necio del mundo escogió Dios, para avergonzar á los ____»",
+       "respuestaCorrecta": "sabios",
+       "distractores": [
+        "reyes",
+        "fuertes",
+        "ricos"
+       ],
+       "referencia": "1 Corintios 1:27",
+       "explicacion": "El método de Dios es siempre el mismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dio a Lutero el emperador antes de viajar a Worms?",
+       "respuestaCorrecta": "Un salvoconducto que garantizaba su regreso seguro",
+       "distractores": [
+        "Un cargo en la corte imperial como pensaban muchos",
+        "Una guardia de soldados",
+        "Una carta del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Lo recibió un heraldo que lo acompañó desde Wittenberg, aunque sus amigos temían que corriera la suerte de Hus.",
+       "pergamino": "Paráfrasis del capítulo 8: El emperador lo convocó a la dieta y le expidió un salvoconducto. Sus amigos temblaron, recordando a Hus, pero Lutero respondió con firmeza que iría aunque hubiera tantos enemigos como tejas en los tejados, convencido de que Dios lo llamaba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:46, ¿qué dijo el salmista que haría delante de los reyes?",
+       "respuestaCorrecta": "Hablar de los testimonios de Dios sin avergonzarse",
+       "distractores": [
+        "Callar y observar",
+        "Rogar misericordia",
+        "Pedir ayuda a sus príncipes como se pensaba entonces"
+       ],
+       "referencia": "Salmos 119:46",
+       "explicacion": "Lutero hizo realidad ese salmo en Worms."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje de Lutero a Worms:",
+       "secuenciaCorrecta": [
+        "Recibe la citación y el salvoconducto",
+        "Sus amigos temen por su vida",
+        "Emprende el viaje y es recibido por multitudes",
+        "Llega a Worms y se prepara para comparecer"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Su fe se fortaleció en la oración, no en las garantías humanas.",
+       "pergamino": "Paráfrasis del capítulo 8: Aunque enfermo y fatigado, Lutero fue por el camino y las gentes salían a recibirlo. Sabía que el peligro era real, pero para él la citación equivalía a un llamado de Dios."
+      }
+     ],
+     "dibujo": [
+      "...V...V..V...V...",
+      "..VV...VVVV...VV..",
+      "..VVVVVVVVVVVVVV..",
+      "..VVWVVWVVWVVWVV..",
+      "..VVKVVKVVKVVKVV..",
+      "...VVVVVVVVVVVV...",
+      "..VVVKKKKKKKKVVV..",
+      ".VVVVVVVVVVVVVVVV.",
+      ".VVVVVVVVVVVVVVVV.",
+      "VVV.VVVVVVVVVV.VVV",
+      "V...vVVVVVVVVv...V",
+      ".....vVVVVVVv.....",
+      "......vVVVVv......",
+      ".......vvvv......."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Ante el emperador",
+     "jefe": "LA TENTACIÓN DE RETRACTARSE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un Carlos V de capa roja que señala una pila de libros y una pluma.",
+      "mentira": "«Una sola palabra y todo termina: di que te equivocaste.»",
+      "comoVencerlo": "Obedecer a Dios antes que a los hombres, y ser firme en lo que enseñó la Escritura (Hch 4:19)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Lutero la noche antes de comparecer en Worms?",
+       "respuestaCorrecta": "Oró con angustia, temiendo deshonrar la verdad con su debilidad",
+       "distractores": [
+        "Redactó un acuerdo con los legados",
+        "Huyó de la ciudad",
+        "Descansó sin preocuparse como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "No temía por su cuerpo sino por que la causa de la verdad sufriera por su debilidad.",
+       "pergamino": "Paráfrasis del capítulo 8: Lutero se sintió abrumado, no por el dolor físico, sino por el temor de que, por su debilidad, se perdiera la causa. Clamó a Dios en oración, rogando fuerza para no negar la Palabra, y recibió confianza para hablar al día siguiente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:19):\n«...Juzgad si es justo delante de Dios obedecer antes á ____ que á Dios:»",
+       "respuestaCorrecta": "vosotros",
+       "distractores": [
+        "los jueces",
+        "los hombres",
+        "los reyes"
+       ],
+       "referencia": "Hechos 4:19",
+       "explicacion": "Pedro y Juan muestran el límite de toda autoridad humana."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Lutero cuando le pidieron que se retractara de sus libros?",
+       "respuestaCorrecta": "Solo cedería si lo convencían con la Escritura o la razón",
+       "distractores": [
+        "Pidió tiempo para pensarlo y se retractó",
+        "Se negó a hablar en alemán",
+        "Aceptó retractarse de los abusos que criticaba por entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Explicó que su conciencia estaba cautiva a la Palabra de Dios y que ir contra la conciencia no es seguro.",
+       "pergamino": "Paráfrasis del capítulo 8: Ante el emperador y los príncipes, Lutero distinguió sus escritos por clases y mostró que retractarse de todos sería condenar verdades que hasta sus enemigos aceptaban. Pidió que le demostraran con la Escritura que estaba equivocado; mientras no, no podía retractarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 4:20, ¿qué no podían dejar de hacer los apóstoles?",
+       "respuestaCorrecta": "Decir lo que habían visto y oído",
+       "distractores": [
+        "Callar por obediencia",
+        "Pedir permiso a las autoridades ya",
+        "Esperar otro momento"
+       ],
+       "referencia": "Hechos 4:20",
+       "explicacion": "El testimonio de Lutero tuvo el mismo espíritu."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la comparecencia de Lutero:",
+       "secuenciaCorrecta": [
+        "Es conducido ante la dieta con el emperador presente",
+        "Se le pide retractarse de sus escritos",
+        "Pide un día para responder y ora",
+        "Responde que solo la Palabra puede convencerlo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Ningún hombre había comparecido jamás ante una asamblea tan grande por la fe.",
+       "pergamino": "Paráfrasis del capítulo 8: Lutero se presentó a la dieta ante el emperador y los príncipes. Pidió tiempo para responder sin comprometer la Palabra de Dios. Al otro día habló claro: sin una refutación bíblica no cambiaría su postura."
+      }
+     ],
+     "dibujo": [
+      ".....YYYYYYYY.....",
+      "....YYYYYYYYYY....",
+      "...YYWWWWWWWWYY...",
+      "..YYWWKKKKKKWWYY..",
+      "..YYWKKKKKKKKWYY..",
+      "..YYWKKKKKKKKWYY..",
+      "..YYWKKKKKKKKWYY..",
+      "..YYWKKKKKKKKWYY..",
+      "...YYWKKKKKKWYY...",
+      "....YYWWWWWWYY....",
+      "....YYYYYYYYYY....",
+      "..YY.YYYYYYYY.YY..",
+      ".YYY..YYYYYY..YYY.",
+      ".Y.....YYYY.....Y."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Lo que dijo Lutero",
+     "jefe": "LA VOZ DEL ALEMÁN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un orador con un papel en la mano y la lengua trabada.",
+      "mentira": "«Con tu discurso, nadie te entenderá: mejor cállate.»",
+      "comoVencerlo": "La conciencia cautiva a la Palabra no se rinde ante la fuerza (Sal 118:8)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue el principio que Lutero afirmó en Worms?",
+       "respuestaCorrecta": "Su conciencia estaba cautiva a la Palabra de Dios",
+       "distractores": [
+        "Que la tradición vale más que la Escritura según los escribas",
+        "Que el papa nunca se equivoca",
+        "Que lo importante es mantener la paz"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Dijo que no podía ni quería retractarse, pues no es seguro ni honrado actuar contra la conciencia.",
+       "pergamino": "Paráfrasis del capítulo 8: Su respuesta fue clara y mesurada: ninguna autoridad humana superaba a la Palabra. No quiso retractarse mientras no fuera convencido por testimonios de la Escritura o por razones evidentes, porque ir contra la conciencia no es seguro ni justo."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 8 con su significado:",
+       "pares": [
+        [
+         "Salvoconducto",
+         "Garantía imperial para ir y volver de Worms"
+        ],
+        [
+         "Aleandro",
+         "Legado papal que presionaba al emperador"
+        ],
+        [
+         "Dieta",
+         "Asamblea de príncipes del imperio"
+        ],
+        [
+         "Conciencia",
+         "Cautiva a la Palabra de Dios"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Cada elemento muestra el choque entre la autoridad humana y la Escritura.",
+       "pergamino": "Paráfrasis del capítulo 8: En Worms se enfrentaron el poder del imperio y de la iglesia con un monje armado de la Biblia. Lutero no pidió ventajas: solo que su conciencia no fuera forzada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó la dieta ante las palabras de Lutero?",
+       "respuestaCorrecta": "Hubo asombro y división: algunos príncipes quedaron conmovidos",
+       "distractores": [
+        "Todos lo aplaudieron",
+        "Fue sacado de la sala a la fuerza",
+        "Se rieron de su alemán como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "El emperador y los legados insistieron en que se retractara, pero muchos vieron la fuerza de la verdad.",
+       "pergamino": "Paráfrasis del capítulo 8: Aunque el emperador lo condenó, su discurso dejó una huella profunda. Los legados trabajaron para que se aplicara el edicto, pero algunos príncipes rehusaron obedecer sin examinar la causa a fondo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 118:8, ¿qué es mejor que esperar en el hombre?",
+       "respuestaCorrecta": "Esperar en Jehová",
+       "distractores": [
+        "Esperar en los príncipes",
+        "Esperar en las fuerzas propias",
+        "Esperar en la ley romana"
+       ],
+       "referencia": "Salmos 118:8",
+       "explicacion": "Lutero basó su valor en Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de Worms:",
+       "secuenciaCorrecta": [
+        "Lutero se niega a retractarse ante el emperador",
+        "Se le permite regresar bajo el salvoconducto",
+        "Es declarado hereje por el edicto",
+        "Sus amigos lo ocultan para protegerlo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Dios cuidó a su siervo de manera inesperada.",
+       "pergamino": "Paráfrasis del capítulo 8: Respetaron el salvoconducto, pero el edicto lo condenó. En el camino de regreso, amigos suyos lo llevaron a un lugar seguro. Fue Dios quien lo protegió para que continuara su obra."
+      }
+     ],
+     "dibujo": [
+      "....rrrrrrrrrr....",
+      "...rrRRRRRRRRrr...",
+      "..rrRRRRRRRRRRrr..",
+      ".rrRRRRRRRRRRRRrr.",
+      ".rrRRYYYYYYYYRRrr.",
+      ".rrRRYGGGGGGYRRrr.",
+      ".rrRRYGGGGGGYRRrr.",
+      ".rrRRYGGGGGGYRRrr.",
+      ".rrRRYYYYYYYYRRrr.",
+      "..rrRRRRRRRRRRrr..",
+      "...rrRRRRRRRRrr...",
+      "....rrrrrrrrrr....",
+      "..GGG..GGGG..GGG..",
+      ".GYYGGGGggGGGGYYG."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una luz que no se apaga",
+     "jefe": "EL EDICTO IMPERIAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un emperador joven que firma una sentencia sin leerla.",
+      "mentira": "«Con un decreto bastará para borrar la Reforma de Alemania.»",
+      "comoVencerlo": "El decreto de un rey no apaga la Palabra: «Aquí estoy» (Mt 4:4)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con el edicto contra Lutero y sus libros?",
+       "respuestaCorrecta": "No se aplicó con rigor: muchos príncipes protegieron la Reforma",
+       "distractores": [
+        "Se cumplió al pie de la letra a juicio de la mayoría de la gente",
+        "Fue revocado por el papa",
+        "Se mantuvo en secreto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Según las leyes de Alemania, no podía ejecutarse sin el consentimiento de los príncipes.",
+       "pergamino": "Paráfrasis del capítulo 8: Aunque el nuncio presionó al emperador, el edicto no se pudo aplicar con facilidad. Los príncipes alemanes tenían voz, y muchos se negaron a entregar a Lutero o a perseguir a quienes leían su doctrina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 4:4):\n«...No con solo el pan vivirá el hombre, mas con toda ____ que sale de la boca de Dios.»",
+       "respuestaCorrecta": "palabra",
+       "distractores": [
+        "voz",
+        "ley",
+        "gloria ya"
+       ],
+       "referencia": "Mateo 4:4",
+       "explicacion": "Lutero vivió de esa Palabra, aun entre las amenazas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Lutero fue un rebelde que menospreció la autoridad». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Respetó la autoridad civil, pero puso a Dios sobre su conciencia",
+       "distractores": [
+        "Tiene razón: desafió a todo gobierno",
+        "Solo defendió su interés personal",
+        "Quería ocupar el lugar del papa según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "Se presentó voluntariamente ante el emperador y pidió ser convencido con la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 8: Lutero no se rebeló por orgullo. Acudió a la dieta, pidió ser oído y ofreció corregirse si lo refutaban con la Escritura. Lo único que no ofreció fue traicionar su conciencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 66:2, ¿a quién mira Jehová?",
+       "respuestaCorrecta": "Al pobre y humilde de espíritu que tiembla ante su palabra",
+       "distractores": [
+        "Al que más sabe de leyes a juicio de la mayoría de la gente",
+        "Al que más ofrenda da",
+        "Al que más poder tiene"
+       ],
+       "referencia": "Isaías 66:2",
+       "explicacion": "Dios se complace en la actitud de quien respeta su Palabra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se defendió la verdad en Worms:",
+       "secuenciaCorrecta": [
+        "Lutero pide ser instruido por la Biblia",
+        "Expone con claridad su postura",
+        "Rechaza retractarse contra su conciencia",
+        "Los príncipes protegen su causa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 8",
+       "explicacion": "El valor de uno puede mover a muchos.",
+       "pergamino": "Paráfrasis del capítulo 8: Una sola voz firme encendió el valor de muchos. Los príncipes protegieron la causa y la Reforma siguió creciendo, pese al decreto."
+      }
+     ],
+     "dibujo": [
+      "SSSSSSSSSSSSSSSSSS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SsSsSsSsSSsSsSsSsS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SsSsSsSsSSsSsSsSsS",
+      "S.S.S.S.SS.S.S.S.S",
+      "S.S.S.S.SS.S.S.S.S",
+      "SsSsSsSsSSsSsSsSsS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SsSsSsSsSSsSsSsSsS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SSSSSSSSSSSSSSSSSS",
+      "KKKKKKKKKKKKKKKKKK",
+      "ssssssssssssssssss"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "Se enciende una luz en Suiza",
+   "nombreCorto": "ZUINGLIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Faro de los Alpes",
+   "fuente": "Capítulo 9 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Un hijo de pastores de los Alpes predicó a Cristo como único salvador y la Escritura como única autoridad.",
+   "piezaReferencia": "Hebreos 10:12",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El joven de los Alpes",
+     "jefe": "EL ORGULLO DE LOS SABIOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un catedrático de toga que enseña teorías sin conocer a Cristo.",
+      "mentira": "«La filosofía de las escuelas vale más que la Palabra de Dios.»",
+      "comoVencerlo": "Dios revela sus verdades a los humildes (Mt 11:25)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue Ulrico Zuinglio y de dónde provenía?",
+       "respuestaCorrecta": "Un reformador criado entre los Alpes de Suiza",
+       "distractores": [
+        "Un príncipe sajón protector de Lutero según los escribas",
+        "Un teólogo francés de París",
+        "Un monje inglés de Oxford"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Su niñez entre montañas y relatos de hazañas patrias lo preparó para su misión.",
+       "pergamino": "Paráfrasis del capítulo 9: Zuinglio creció entre las bellezas de los Alpes, entre las que sintió desde niño la grandeza de Dios. Su talento lo hizo destacar, y los dominicanos de Berna intentaron atraerlo a su orden con halagos, pero su padre lo retiró del peligro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 11:25):\n«...que hayas escondido estas cosas de los sabios y de los entendidos, y las hayas revelado á los ____.»",
+       "respuestaCorrecta": "niños",
+       "distractores": [
+        "santos",
+        "reyes",
+        "ancianos"
+       ],
+       "referencia": "Mateo 11:25",
+       "explicacion": "Dios se revela a los humildes de corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué verdad escuchó Zuinglio en Basilea que le fue como el primer rayo de luz?",
+       "respuestaCorrecta": "Que la muerte de Cristo es el único rescate del pecador",
+       "distractores": [
+        "Que la fe se añade a las obras",
+        "Que el papa es cabeza de la iglesia como pensaban muchos",
+        "Que las indulgencias salvan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Un catedrático enseñaba que había una verdad más antigua y valiosa que las teorías de los escolásticos.",
+       "pergamino": "Paráfrasis del capítulo 9: En Basilea, un profesor mostró a Zuinglio que la muerte de Cristo era la única expiación del pecado. Esas palabras fueron para él como los primeros rayos del amanecer, y comenzó a estudiar la Escritura con oración."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 10:14, ¿cómo hizo Cristo perfectos para siempre a los santificados?",
+       "respuestaCorrecta": "Con una sola ofrenda",
+       "distractores": [
+        "Con muchos sacrificios",
+        "Con las obras de la ley",
+        "Con la sangre de los toros"
+       ],
+       "referencia": "Hebreos 10:14",
+       "explicacion": "Es el mensaje central del reformador suizo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Zuinglio:",
+       "secuenciaCorrecta": [
+        "Crece entre los Alpes y se forma en la escuela",
+        "Escucha en Basilea que Cristo es el único rescate",
+        "Estudia las Escrituras con oración",
+        "Es llamado a predicar en Einsiedeln"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "La Palabra y la oración lo formaron como reformador.",
+       "pergamino": "Paráfrasis del capítulo 9: Zuinglio se fue preparando paso a paso. Su estudio de la Biblia lo llevó a convicciones que más tarde proclamaría ante todo un cantón."
+      }
+     ],
+     "dibujo": [
+      "GGGGGGGGGGGGGGGGGG",
+      "GYGYGYGYGGYGYGYGYG",
+      "GYYYYYYYYYYYYYYYYG",
+      "GYYrYYYrYYrYYYrYYG",
+      "GYYYYYYYYYYYYYYYYG",
+      "GGGGGGGGGGGGGGGGGG",
+      "..FFFFFFFFFFFFFF..",
+      "..FFKFFKFFKFFKFF..",
+      "..FFFFFFFFFFFFFF..",
+      "...rrrrrrrrrrrr...",
+      "..rrrrrrrrrrrrrr..",
+      "..rr.rrrrrrrr.rr..",
+      "..rr.rrrrrrrr.rr..",
+      "..bb.bbbbbbbb.bb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Einsiedeln",
+     "jefe": "LA ROMERÍA SUPERSTICIOSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una imagen de yeso rodeada de peregrinos que le besan los pies.",
+      "mentira": "«Cuanto más te acerques a la imagen milagrosa, más cerca estarás de Dios.»",
+      "comoVencerlo": "Dios no está más en un lugar que en otro: acércate con fe (Jn 4:24)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaba Zuinglio en Einsiedeln a los peregrinos?",
+       "respuestaCorrecta": "Que Dios no está más en ese lugar que en cualquier otro",
+       "distractores": [
+        "Que la imagen concedía los milagros",
+        "Que la peregrinación perdonaba pecados según los escribas",
+        "Que las ofrendas aliviaban la culpa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Les decía que el perdón vendría por Cristo, no por visitar el santuario.",
+       "pergamino": "Paráfrasis del capítulo 9: Cada año miles llegaban a Einsiedeln a una imagen milagrosa. Zuinglio les decía que la gracia de Dios se recibe en cualquier lugar y que el rescate de los pecados es la ofrenda de Cristo en la cruz. A muchos esto los desilusionó; otros recibieron luz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 4:24):\n«Dios es Espíritu; y los que le adoran, en espíritu y en ____ es necesario que adoren.»",
+       "respuestaCorrecta": "verdad",
+       "distractores": [
+        "fe",
+        "justicia",
+        "santidad"
+       ],
+       "referencia": "Juan 4:24",
+       "explicacion": "La adoración verdadera no depende de imágenes ni de lugares."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se defendió Zuinglio ante quienes lo acusaban de predicar contra la iglesia?",
+       "respuestaCorrecta": "Mostrando que todo lo enseñaba con la Biblia",
+       "distractores": [
+        "Escondiéndose de los sacerdotes",
+        "Prometiendo callar",
+        "Pidiendo el apoyo de los legados según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Presentó la Palabra de Dios como autoridad que no puede errar.",
+       "pergamino": "Paráfrasis del capítulo 9: Para Zuinglio, las Escrituras venían de Dios y se explicaban a sí mismas. Quien las leía con sinceridad y oración recibía luz del Espíritu, y no hacía falta otra autoridad. Esa convicción lo acompañó en toda su labor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 10:12, ¿cuántos sacrificios ofreció Cristo por los pecados?",
+       "respuestaCorrecta": "Uno solo, para siempre",
+       "distractores": [
+        "Uno cada año",
+        "Siete en total",
+        "Uno por cada pecado ya"
+       ],
+       "referencia": "Hebreos 10:12",
+       "explicacion": "Es la respuesta bíblica a las ofrendas repetidas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la predicación de Zuinglio en Einsiedeln:",
+       "secuenciaCorrecta": [
+        "Los peregrinos acuden a la imagen milagrosa",
+        "Zuinglio les muestra que Dios está en todas partes",
+        "Presenta a Cristo como único sacrificio",
+        "Algunos reciben la luz y otros se desilusionan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "La verdad cuesta cuando choca con la costumbre.",
+       "pergamino": "Paráfrasis del capítulo 9: El predicador sencillo presentó a Cristo como única esperanza. La reacción fue dividida, pero la luz comenzó a llegar a los peregrinos, y su fama se extendió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".......WWWW.......",
+      "......WWWWWW......",
+      ".....WWWWWWWW.....",
+      "....SWWWSSWWWS....",
+      "...SSSSSSSSSSSS...",
+      "...SSsSSSSSSsSS...",
+      "..SSSsSSSSSSsSSS..",
+      "..SSSsSSssSSsSSS..",
+      ".SSSSSsSssSsSSSSS.",
+      ".SSSSSSSssSSSSSSS.",
+      "SSSSSSSSssSSSSSSSS",
+      "SSSSSSSssssSSSSSSS",
+      "SSSSSsssSSsssSSSSS"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Zurich",
+     "jefe": "EL TRÁFICO DE SAMSÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un fraile italiano con bolsas llenas de certificados bajo el brazo.",
+      "mentira": "«Quien pague recibirá perdón de todo, y no hará falta ni arrepentirse.»",
+      "comoVencerlo": "El perdón es gratuito y por Cristo: se confía en él, no en el dinero (Is 1:18)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo comenzó Zuinglio su ministerio en Zurich?",
+       "respuestaCorrecta": "Explicando los Evangelios libro por libro desde el púlpito",
+       "distractores": [
+        "Predicando solo en las fiestas",
+        "Leyendo las decisiones del obispo como se pensaba entonces",
+        "Defendiendo las reliquias"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Presentó la Palabra como única autoridad infalible y la muerte de Cristo como único sacrificio completo.",
+       "pergamino": "Paráfrasis del capítulo 9: Fue llamado a la ciudad de Zurich y allí comenzó leyendo y explicando los Evangelios. Sus oyentes se multiplicaron, y la ciudad escuchó a Jesucristo, «verdadero manantial de salud», sin intermediarios humanos."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 9 con su significado:",
+       "pares": [
+        [
+         "Einsiedeln",
+         "Santuario donde Zuinglio habló a los peregrinos"
+        ],
+        [
+         "Zurich",
+         "Ciudad donde predicó los Evangelios"
+        ],
+        [
+         "Samsón",
+         "Fraile que vendía indulgencias en Suiza"
+        ],
+        [
+         "Escrituras",
+         "Autoridad que no puede errar"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Cada lugar o persona resalta el contraste entre la Palabra y el tráfico religioso.",
+       "pergamino": "Paráfrasis del capítulo 9: En Suiza, como en Alemania, la lucha fue entre un Evangelio gratuito y un sistema de pagos para obtener el perdón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se opuso Zuinglio a las indulgencias de Samsón?",
+       "respuestaCorrecta": "Predicó que el perdón es gratuito por la muerte de Cristo",
+       "distractores": [
+        "Aceptó su venta bajo condiciones",
+        "Guardó silencio para evitar un conflicto según los escribas",
+        "Pidió una parte de lo recaudado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "El pueblo oyó que los certificados no daban perdón y Samsón se retiró sin éxito.",
+       "pergamino": "Paráfrasis del capítulo 9: En Suiza el negocio de las indulgencias estaba a cargo de un fraile italiano. Zuinglio expuso su falsedad y mostró que el perdón se recibe por la fe en Cristo. El pueblo dejó de comprar y el tráfico fracasó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 1:18, ¿cómo vendrían a ser los pecados rojos como el carmesí?",
+       "respuestaCorrecta": "Como blanca lana",
+       "distractores": [
+        "Como un lienzo gris",
+        "Como ceniza",
+        "Como brasa apagada"
+       ],
+       "referencia": "Isaías 1:18",
+       "explicacion": "La invitación de Dios es gratuita."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reforma en Suiza:",
+       "secuenciaCorrecta": [
+        "Zuinglio predica los Evangelios en Zurich",
+        "Llega Samsón a vender indulgencias",
+        "Zuinglio denuncia ese tráfico con la Biblia",
+        "El pueblo abandona las indulgencias"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Cuando se predica el Evangelio, el comercio de la fe pierde su poder.",
+       "pergamino": "Paráfrasis del capítulo 9: El fraile Samsón fue enviado a vender perdón y fue desmentido por la predicación de Zuinglio. El pueblo comprendió que el verdadero perdón es un regalo de Dios."
+      }
+     ],
+     "dibujo": [
+      "...YYYYYYYYYYYY...",
+      "..YYYYYYYYYYYYYY..",
+      ".YYWWWWWWWWWWWWYY.",
+      "YYWWWWWWWWWWWWWWYY",
+      ".YWWKKKKKKKKKKWWY.",
+      ".YWWKWWWWWWWWKWWY.",
+      ".YWWKWWWWWWWWKWWY.",
+      "..YWKKKKWWKKKKWY..",
+      "..YYWWWWWWWWWWYY..",
+      "...YYYYYYYYYYYY...",
+      "..V.YYYYYYYYYY.V..",
+      "..VV..YYYYYY..VV..",
+      "...VVV..YY..VVV...",
+      "....VVVV..VVVV...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La luz en los cantones",
+     "jefe": "LA PERSECUCIÓN DE ROMA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un obispo con un cetro que ordena silenciar a un predicador.",
+      "mentira": "«Quien predique así debe ser callado por la fuerza.»",
+      "comoVencerlo": "El Evangelio no se detiene ante las amenazas: aunque cueste (2 Co 4:7)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los dirigentes de Roma ante el avance de la verdad en Suiza?",
+       "respuestaCorrecta": "Intentaron ganarse a Zuinglio con agasajos antes de perseguirlo",
+       "distractores": [
+        "Lo aplaudieron públicamente en aquellos días de tanta confusión",
+        "Lo nombraron cardenal",
+        "Lo dejaron en paz sin cuestionarlo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Aún esperaban ganarlo para su causa mientras la verdad se extendía.",
+       "pergamino": "Paráfrasis del capítulo 9: Al principio, los romanistas procuraron atraer al reformador con halagos. Mientras tanto la verdad ganaba corazones y terreno. Cuando comprendieron que no cedería, comenzó la oposición abierta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 4:7):\n«Tenemos empero este tesoro en vasos de ____, para que la alteza del poder sea de Dios»",
+       "respuestaCorrecta": "barro",
+       "distractores": [
+        "oro",
+        "plata",
+        "piedra"
+       ],
+       "referencia": "2 Corintios 4:7",
+       "explicacion": "El poder del Evangelio está en Dios, no en los instrumentos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Zuinglio solo copió a Lutero». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Llegó a la misma verdad de forma independiente por la Escritura",
+       "distractores": [
+        "Es cierto: fue discípulo directo de Lutero como pensaban muchos",
+        "Se dedicó a difundir los libros de Lutero",
+        "Siguió las órdenes del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Él mismo decía que enseñaba la doctrina de Cristo sin haberse puesto de acuerdo con Lutero.",
+       "pergamino": "Paráfrasis del capítulo 9: El capítulo subraya que la Reforma no fue un movimiento de un solo hombre. Dios levantó instrumentos en distintos países que, sin haberse puesto de acuerdo, enseñaron la misma verdad bíblica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 8:32, ¿qué hará la verdad con quien la conoce?",
+       "respuestaCorrecta": "Lo libertará",
+       "distractores": [
+        "Lo llevará al exilio",
+        "Lo hará rico",
+        "Lo hará sabio ante todos"
+       ],
+       "referencia": "Juan 8:32",
+       "explicacion": "Zuinglio anunció una libertad espiritual real."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el crecimiento de la reforma suiza:",
+       "secuenciaCorrecta": [
+        "Zuinglio predica en Zurich",
+        "Las ideas se extienden por los cantones",
+        "Roma intenta atraerlo y luego perseguirlo",
+        "La verdad sigue ganando corazones"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 9",
+       "explicacion": "Un hombre fiel puede iluminar a una nación.",
+       "pergamino": "Paráfrasis del capítulo 9: De Zurich la luz se extendió a toda Suiza. Las autoridades romanas intentaron frenarla, pero ya se había encendido, y el fuego pasó de ciudad en ciudad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "...CCCCC..CCCCC...",
+      "..CCCCCCCCCCCCCC..",
+      ".CCCCCCCCCCCCCCCC.",
+      "CCCCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCCCC",
+      ".cccccccccccccccc.",
+      "..cc..FFFFFF..cc..",
+      "..c..FFFFFFFF..c..",
+      "..c..FFKFFKFF..c..",
+      "...c.FFFFFFFF.c...",
+      ".....bbbbbbbb.....",
+      "....bbbbbbbbbb....",
+      "...bbbbbbbbbbbb..."
+     ]
+    }
+   ]
   }
  ]
 }

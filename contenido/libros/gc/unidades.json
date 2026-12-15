@@ -5970,6 +5970,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 16,
+   "nombre": "La Biblia y la Revolución Francesa",
+   "nombreCorto": "REVOLUCIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Yunque de la Palabra",
+   "fuente": "Capítulo 16 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "La Biblia, prohibida y quemada en Francia, se levantó como un yunque que desgastó muchos martillos.",
+   "piezaReferencia": "Salmos 119:89",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los dos testigos",
+     "jefe": "LA GUERRA CONTRA LA PALABRA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una hoguera de libros con una Biblia a medio quemar en el centro.",
+      "mentira": "«La Biblia es un libro caduco: hay que quemarla y olvidarla.»",
+      "comoVencerlo": "Los dos testigos —el Antiguo y el Nuevo Testamento— profetizaron vestidos de saco (Ap 11:3)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representan los dos testigos de Apocalipsis 11 en este capítulo?",
+       "respuestaCorrecta": "El Antiguo y el Nuevo Testamento",
+       "distractores": [
+        "Dos reyes de Israel",
+        "Dos sacerdotes del templo según los escribas",
+        "Moisés y Elías en persona"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "Profetizaron en saco durante 1260 años, el tiempo de la supremacía papal.",
+       "pergamino": "Paráfrasis del capítulo 16: El capítulo identifica a los dos testigos con la Escritura del Antiguo y Nuevo Testamento. Durante los 1260 años en que se les restringió su circulación, siguieron dando testimonio de la verdad aunque estuvieran vestidos de saco."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 11:3):\n«Y daré á mis dos testigos, y ellos profetizarán por mil doscientos y sesenta días, vestidos de ____»",
+       "respuestaCorrecta": "sacos",
+       "distractores": [
+        "lino ya",
+        "oro",
+        "luz"
+       ],
+       "referencia": "Apocalipsis 11:3",
+       "explicacion": "La profecía anunció el testimonio humilde de la Escritura."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué años marcan, según el capítulo, el período de los 1260 años proféticos?",
+       "respuestaCorrecta": "Del año 538 al 1798",
+       "distractores": [
+        "Del 70 al 1330 allí",
+        "De 1517 a 1844",
+        "De 31 al 1291"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "En 1798 un ejército francés tomó preso al papa en Roma.",
+       "pergamino": "Paráfrasis del capítulo 16: El período comenzó cuando el poder papal quedó afirmado y terminó con la captura del papa en 1798. Después de eso, la jerarquía no recuperó su antiguo esplendor y poder."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:89, ¿dónde permanece para siempre la palabra de Jehová?",
+       "respuestaCorrecta": "En los cielos",
+       "distractores": [
+        "En los templos",
+        "En la tierra",
+        "En los libros"
+       ],
+       "referencia": "Salmos 119:89",
+       "explicacion": "Ni la quema de Biblias en París la anuló."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la suerte de los dos testigos:",
+       "secuenciaCorrecta": [
+        "Dan testimonio durante 1260 años",
+        "Roma restringe su circulación",
+        "Termina el período en 1798",
+        "Una nación atea declara la guerra a la Biblia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "La profecía anticipó con detalle lo que ocurriría en Francia.",
+       "pergamino": "Paráfrasis del capítulo 16: La historia cumplió la profecía: la supresión de la Palabra por siglos y luego un ataque abierto durante la Revolución. Dios la sostuvo a pesar de todo."
+      }
+     ],
+     "dibujo": [
+      "SS.SS.SS..SS.SS.SS",
+      "SSSSSSSSSSSSSSSSSS",
+      "SsSSSSSsSSsSSSSSsS",
+      "SSSSSSSSSSSSSSSSSS",
+      "SSSKKSSSSSSSSKKSSS",
+      "SSSKKSSSSSSSSKKSSS",
+      "SSSSSSSSSSSSSSSSSS",
+      "SSsSSSSSssSSSSSsSS",
+      "SSSSSSSSSSSSSSSSSS",
+      ".SSSSSSSSSSSSSSSS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      "....SSSSSSSSSS....",
+      ".....SSSSSSSS....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La causa del estallido",
+     "jefe": "EL PUEBLO ENGAÑADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un noble de peluca que cuenta monedas ante un pueblo hambriento.",
+      "mentira": "«Es normal que unos pocos gocen mientras millones sufren.»",
+      "comoVencerlo": "La justicia engrandece a la nación; el pecado la humilla (Pr 14:34)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue una causa profunda de la Revolución Francesa según el capítulo?",
+       "respuestaCorrecta": "Los abusos de los privilegiados y el desprecio de la Biblia",
+       "distractores": [
+        "Una guerra civil contra los protestantes desde el principio",
+        "Un acuerdo entre las naciones",
+        "La falta de libros en las escuelas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "El pueblo, oprimido por siglos, se rebeló sin freno al haber perdido la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 16: Las masas habían sido aplastadas por una clase privilegiada y por un clero corrupto. La Biblia, que habría podido enseñar justicia y templanza, había sido arrebatada al pueblo. El resultado fue una explosión de venganza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 14:34):\n«La justicia engrandece la ____: mas el pecado es afrenta de las naciones.»",
+       "respuestaCorrecta": "nación",
+       "distractores": [
+        "ciudad",
+        "casa",
+        "corona"
+       ],
+       "referencia": "Proverbios 14:34",
+       "explicacion": "Las naciones prosperan cuando se rigen por principios divinos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvo el egoísmo y la violencia entre las facciones?",
+       "respuestaCorrecta": "Francia quedó convertida en un campo de batalla de pasiones",
+       "distractores": [
+        "Hubo paz y justicia",
+        "Se unieron las clases sociales",
+        "Se estableció un reino cristiano según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "Se sucedieron los tumultos, cada partido buscaba su propio interés.",
+       "pergamino": "Paráfrasis del capítulo 16: Los revolucionarios no hallaron equilibrio: partido contra partido, venganza tras venganza. Sin un criterio moral superior, solo hubo sangre y desorden."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 6:7, ¿qué siega el hombre?",
+       "respuestaCorrecta": "Lo que siembra",
+       "distractores": [
+        "Lo que desea ya",
+        "Lo que sueña",
+        "Lo que lee"
+       ],
+       "referencia": "Gálatas 6:7",
+       "explicacion": "El capítulo ve en la Revolución una cosecha de lo que se sembró por siglos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la gestación de la Revolución:",
+       "secuenciaCorrecta": [
+        "La Biblia se oculta al pueblo",
+        "Los privilegiados oprimen al pueblo",
+        "La incredulidad se extiende por la sociedad",
+        "El pueblo se alza contra todo orden"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "La falta de la Palabra deja un vacío que se llena con violencia.",
+       "pergamino": "Paráfrasis del capítulo 16: El capítulo muestra que el rechazo de la verdad lleva a consecuencias sociales. La falta de principios bíblicos preparó el terreno para la explosión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..CCCCCCCCCCCCCC..",
+      ".cCCCCCCCCCCCCCCc.",
+      ".c.CCCCCCCCCCCC.c.",
+      ".c.CCCCCCCCCCCC.c.",
+      ".c.CCCCCCCCCCCC.c.",
+      ".c.....CCCC.....c.",
+      ".c..............c.",
+      ".cCCCCCCCCCCCCCCc.",
+      ".cCCCCCCCCCCCCCCc.",
+      "..cCCCCCCCCCCCCc..",
+      "..cccccCCCCccccc..",
+      "...ccccCCCCcccc..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La guerra contra Dios",
+     "jefe": "LA DIOSA DE LA RAZÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura con velo que ocupa el altar rodeada de una multitud en éxtasis.",
+      "mentira": "«Dios ha muerto: adoremos a la razón.»",
+      "comoVencerlo": "El necio dice en su corazón: «No hay Dios»; el pueblo cosechó lo que sembró (Sal 14:1)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo la asamblea nacional con el culto a Dios?",
+       "respuestaCorrecta": "Lo abolió y proclamó una religión de la razón",
+       "distractores": [
+        "Lo fortaleció",
+        "Lo hizo obligatorio según los dirigentes de la época",
+        "Lo dejó intacto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "Se recogieron Biblias para quemarlas y se rindió culto a una diosa de la razón.",
+       "pergamino": "Paráfrasis del capítulo 16: El poder ateo que gobernó Francia declaró la guerra a Dios y a su Palabra. Abolió el culto, quemó Biblias y exaltó la razón con una ceremonia pública."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 16 con su significado:",
+       "pares": [
+        [
+         "Año 1798",
+         "Fin de los 1260 años y captura del papa"
+        ],
+        [
+         "Dos testigos",
+         "El Antiguo y el Nuevo Testamento"
+        ],
+        [
+         "Diosa de la razón",
+         "Culto sustituto de la fe en Dios"
+        ],
+        [
+         "Sodoma y Egipto",
+         "Símbolo espiritual de la nación atea"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "El libro lee en la Revolución el cumplimiento de la profecía de Apocalipsis 11.",
+       "pergamino": "Paráfrasis del capítulo 16: Los rasgos de la «gran ciudad» —ateísmo, corrupción moral, enemistad a Cristo— se vieron en Francia, y la profecía indicó con claridad su carácter."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando la asamblea eliminó la ley de Dios?",
+       "respuestaCorrecta": "Se desató un reinado del terror sin precedentes",
+       "distractores": [
+        "Se estableció la paz",
+        "Se promulgó una ley más justa según los escribas",
+        "Se unió a Inglaterra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "La experiencia mostró que, sin Dios, el hombre cae en la crueldad.",
+       "pergamino": "Paráfrasis del capítulo 16: Al rechazar la ley de Dios, la asamblea pudo ver sus resultados: un reinado del terror que alcanzó a todas las clases. La nación aprendió a la fuerza lo que significa desechar a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 14:1, ¿quién dice «No hay Dios»?",
+       "respuestaCorrecta": "El necio, en su corazón",
+       "distractores": [
+        "El sabio, en su casa ya",
+        "El rey, en su trono",
+        "El juez, en su corte"
+       ],
+       "referencia": "Salmos 14:1",
+       "explicacion": "La Revolución mostró cuán trágica es esa necedad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la guerra contra Dios en Francia:",
+       "secuenciaCorrecta": [
+        "Se abole el culto y se quema la Biblia",
+        "Se rinde culto a la diosa de la razón",
+        "Se extiende el reinado del terror",
+        "La asamblea revoca las leyes contra la Biblia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "El mismo cuerpo legislativo que la prohibió terminó concediéndole tolerancia.",
+       "pergamino": "Paráfrasis del capítulo 16: Tres años y medio después de las prohibiciones, la asamblea rescindió sus decretos y permitió de nuevo la Biblia. El mundo vio con estupor lo que significa despreciar la Palabra."
+      }
+     ],
+     "dibujo": [
+      "......Y.YY.Y......",
+      ".....YYYYYYYY.....",
+      ".....SSSSSSSS.....",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS..",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "SSSSSSSSSSSSSSSSSS",
+      "SsssssSSSSSSsssssS",
+      "SSSSSSSSSSSSSSSSSS",
+      ".....KKKKKKKK....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El yunque de la Biblia",
+     "jefe": "LOS MARTILLOS DEL INCRÉDULO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un herrero que golpea sin cesar sobre un yunque que no cede.",
+      "mentira": "«Voltaire dijo que en cien años no quedaría Biblia: se equivocó.»",
+      "comoVencerlo": "Ninguna arma forjada contra la verdad prosperará (Is 54:17)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la Biblia después de la Revolución?",
+       "respuestaCorrecta": "Fue difundida por sociedades bíblicas en muchos idiomas",
+       "distractores": [
+        "Quedó olvidada",
+        "Se destruyó por completo según los dirigentes de la época",
+        "Se limitó a los clérigos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "Se multiplicó en lugar de desaparecer: un yunque que gastó muchos martillos.",
+       "pergamino": "Paráfrasis del capítulo 16: Las muchas ediciones que se hicieron más tarde, y las sociedades bíblicas que surgieron, mostraron que la Palabra de Dios no puede ser silenciada. Lo que Voltaire dijo que desaparecería terminó siendo más difundido que nunca."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 54:17):\n«Toda herramienta que fuere fabricada contra ti, no ____»",
+       "respuestaCorrecta": "prosperará",
+       "distractores": [
+        "resistirá ya",
+        "existirá",
+        "vencerá"
+       ],
+       "referencia": "Isaías 54:17",
+       "explicacion": "La promesa se cumplió con la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La Revolución fue solo un problema político». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "También fue espiritual: una rebelión contra Dios y su Palabra",
+       "distractores": [
+        "Fue solo económico",
+        "Fue solo una disputa por impuestos",
+        "Fue una guerra de religión entre protestantes según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "La asamblea rechazó la ley de Dios y vio las consecuencias.",
+       "pergamino": "Paráfrasis del capítulo 16: El texto invita a ver en los hechos algo más que política. Fue la manifestación de lo que ocurre cuando se desecha la autoridad de la Palabra y se pone a la razón humana en el trono."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:160, ¿qué es el principio de la palabra de Jehová?",
+       "respuestaCorrecta": "Verdad",
+       "distractores": [
+        "Misterio",
+        "Tradición",
+        "Costumbre"
+       ],
+       "referencia": "Salmos 119:160",
+       "explicacion": "La Palabra demostró su verdad al sobrevivir a todos sus enemigos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reivindicación de la Biblia:",
+       "secuenciaCorrecta": [
+        "Se prohíbe y quema en Francia",
+        "El país sufre las consecuencias",
+        "Se tolera de nuevo la Biblia",
+        "Se difunde por todo el mundo en multitud de idiomas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 16",
+       "explicacion": "La Palabra resistió el ataque más duro de su historia.",
+       "pergamino": "Paráfrasis del capítulo 16: Después de la tormenta, la Biblia no sólo sobrevivió sino que fue traducida y distribuida como nunca antes."
+      }
+     ],
+     "dibujo": [
+      ".......YYYY.......",
+      "......YYYYYY......",
+      ".....YYYGGYYY.....",
+      "....YYYGGGGYYY....",
+      ".....YYYGGYYY.....",
+      ".....YYY..YYY.....",
+      ".......YYYY.......",
+      "......YYYYYY......",
+      ".....YYYGGYYY.....",
+      "....YYYGGGGYYY....",
+      ".....YYYGGYYY.....",
+      "......YYYYYY......",
+      ".......Y..Y.......",
+      ".......B..B......."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "nombre": "América, tierra de libertad",
+   "nombreCorto": "AMÉRICA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puerto de los Peregrinos",
+   "fuente": "Capítulo 17 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "muralla",
+   "piezaTexto": "Los peregrinos buscaron un lugar donde obedecer a Dios sin que el estado dictara la conciencia.",
+   "piezaReferencia": "Juan 8:32",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los peregrinos",
+     "jefe": "LA UNIFORMIDAD IMPUESTA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey con una orden: «Conformaos, o seréis expulsados».",
+      "mentira": "«O se amoldan a la iglesia oficial, o se van del país.»",
+      "comoVencerlo": "La verdad hace libres a quienes la conocen (Jn 8:32)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo el rey inglés a comienzos del siglo XVII sobre los puritanos?",
+       "respuestaCorrecta": "Que se conformaran, o los expulsaría o trataría peor",
+       "distractores": [
+        "Que los protegería",
+        "Que los nombraría magistrados como se pensaba entonces",
+        "Que los enviaría a Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Acosados, perseguidos y encarcelados, buscaron refugio en otras tierras.",
+       "pergamino": "Paráfrasis del capítulo 17: El rey estaba decidido a someter a los disidentes. Muchos fueron acosados y encarcelados, y los más decididos resolvieron irse a un país donde pudieran adorar a Dios según su conciencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 34:7):\n«El ángel de Jehová acampa en derredor de los que le ____, y los defiende.»",
+       "respuestaCorrecta": "temen",
+       "distractores": [
+        "aman",
+        "buscan",
+        "siguen"
+       ],
+       "referencia": "Salmos 34:7",
+       "explicacion": "Los peregrinos cruzaron el mar confiando en esa protección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pacto hicieron los peregrinos antes de partir?",
+       "respuestaCorrecta": "Andar juntos por todos los caminos que Dios les revelara",
+       "distractores": [
+        "Fundar un reino con leyes propias al otro lado del mar",
+        "Hacerse ricos con el comercio de las nuevas tierras",
+        "Volver a Inglaterra cuando cambiara el monarca de turno ya"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Fue una expresión del espíritu de la Reforma: seguir la luz que Dios les diera.",
+       "pergamino": "Paráfrasis del capítulo 17: Los peregrinos hicieron un pacto como pueblo libre del Señor para caminar juntos en todo lo que Dios les revelara. En ese acuerdo se manifestaba el principio esencial del protestantismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:37, ¿cómo anduvieron los fieles perseguidos?",
+       "respuestaCorrecta": "Pobres, angustiados y maltratados",
+       "distractores": [
+        "Honrados, ricos y protegidos por los reyes",
+        "Tranquilos, sin pruebas ni dificultades",
+        "Poderosos, temidos y rodeados de ejércitos"
+       ],
+       "referencia": "Hebreos 11:37",
+       "explicacion": "Los peregrinos se identificaron con los fieles de todas las épocas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje de los peregrinos:",
+       "secuenciaCorrecta": [
+        "Son perseguidos en Inglaterra",
+        "Huyen a Holanda",
+        "Deciden cruzar el océano",
+        "Fundan una colonia en tierra nueva"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Buscaron una tierra donde no fuera necesario esconder la fe.",
+       "pergamino": "Paráfrasis del capítulo 17: Tras años de exilio y dificultades, los peregrinos zarparon a un continente desconocido. Cruzaron el mar con la esperanza de poder adorar sin interferencia."
+      }
+     ],
+     "dibujo": [
+      "..BBBBBBBBBBBBBB..",
+      ".BBLLLLLLLLLLLLBB.",
+      ".BLLLLLLLLLLLLLLB.",
+      ".BLLLKLLKKLLKLLLB.",
+      ".BLLLLLLLLLLLLLLB.",
+      ".BLLLLLLLLLLLLLLB.",
+      "..BLLKKKKKKKKLLB..",
+      "..BLLLLLLLLLLLLB..",
+      "..BBLLLLLLLLLLBB..",
+      ".BBBBbbbbbbbbBBBB.",
+      "BBBBBbbbbbbbbBBBBB",
+      "BB.BBbbbbbbbbBB.BB",
+      "B..BBbbbbbbbbBB..B",
+      "...bbbbbbbbbbbb..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los límites de la libertad",
+     "jefe": "LA PERSECUCIÓN DEL DISIDENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un magistrado que sentencia a un predicador con una Biblia en la mano.",
+      "mentira": "«Tenemos libertad para nosotros, pero no para quienes piensan distinto.»",
+      "comoVencerlo": "Dios es el único juez de la fe (Ro 14:12)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reprochó el capítulo a algunos de los primeros colonos?",
+       "respuestaCorrecta": "Que, tras ganar su libertad, no la concedieron a otros",
+       "distractores": [
+        "Que fueron tolerantes con todos como se pensaba entonces",
+        "Que no tuvieron iglesia",
+        "Que volvieron a Inglaterra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Pocos comprendieron el principio de que Dios es el único juez de la fe.",
+       "pergamino": "Paráfrasis del capítulo 17: Quienes habían sufrido por su fe no siempre extendieron el mismo derecho a los demás. Aplicaron leyes que obligaban a asistir a la iglesia oficial y castigaron a los disidentes."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 17 con su significado:",
+       "pares": [
+        [
+         "Pacto de los peregrinos",
+         "Seguir toda la luz que Dios revelara"
+        ],
+        [
+         "Roger Williams",
+         "Defendió la libertad de conciencia"
+        ],
+        [
+         "Constitución",
+         "Prohibió religión de estado y exigencias religiosas"
+        ],
+        [
+         "Inmigrantes",
+         "Llegaron con otros motivos que los peregrinos"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "La libertad de conciencia fue una conquista lenta y no siempre pareja.",
+       "pergamino": "Paráfrasis del capítulo 17: El capítulo resalta cómo el principio fue aclarándose: se rechazó que el estado forzara la fe, y se reconoció a Dios como único juez de la conciencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué defendió Roger Williams?",
+       "respuestaCorrecta": "Que nadie sea obligado a asistir a un culto ajeno",
+       "distractores": [
+        "Que el magistrado dirija la fe",
+        "Que todos acepten una sola iglesia en la práctica",
+        "Que no se discuta de religión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Vio como una violación de derechos obligar a creyentes de distinto credo a unirse.",
+       "pergamino": "Paráfrasis del capítulo 17: Williams enseñó que obligar a asistir a cultos públicos es una violación de los derechos naturales. Su defensa contribuyó a que se reconociera la libertad religiosa en el nuevo país."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 14:12, ¿quién dará cuenta de sí a Dios?",
+       "respuestaCorrecta": "Cada uno de nosotros",
+       "distractores": [
+        "Solo los reyes",
+        "Solo los pastores ya",
+        "Solo los jueces"
+       ],
+       "referencia": "Romanos 14:12",
+       "explicacion": "Cada conciencia responde ante Dios, no ante el estado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desarrollo de la libertad religiosa en América:",
+       "secuenciaCorrecta": [
+        "Los peregrinos llegan buscando libertad",
+        "Algunos colonos limitan la libertad ajena",
+        "Williams y otros defienden la conciencia",
+        "La constitución protege el libre ejercicio religioso"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "La libertad se afirmó con el tiempo, a través de luchas.",
+       "pergamino": "Paráfrasis del capítulo 17: El nuevo país terminó consagrando por ley que no se exigiría examen religioso para cargos públicos y que el congreso no dictaría leyes para imponer religión ni estorbar su libre ejercicio."
+      }
+     ],
+     "dibujo": [
+      "...PPPPPPPPPPPP...",
+      "..PPPPPPPPPPPPPP..",
+      "..PPpppPPPPpppPP..",
+      "..PPpKKKKKKKKpPP..",
+      "..PPpKKKKKKKKpPP..",
+      "..PPpppPPPPpppPP..",
+      "..PPPPPPPPPPPPPP..",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSsssSSSSSSsssSS.",
+      ".SSsSSSSSSSSSSsSS.",
+      ".SSsSSSSSSSSSSsSS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Una iglesia sin papa",
+     "jefe": "LA SEPARACIÓN DE IGLESIA Y ESTADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza que se equilibra entre un templo y un palacio.",
+      "mentira": "«El estado debe imponer la religión para asegurar el orden.»",
+      "comoVencerlo": "El estado protege derechos civiles; la fe pertenece a Dios (Mt 22:21)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo la gran ventaja del nuevo país?",
+       "respuestaCorrecta": "Una iglesia sin papa y un estado sin rey, con paz y prosperidad",
+       "distractores": [
+        "Un imperio con un solo credo a juicio de la mayoría de la gente",
+        "Un gobierno con una iglesia oficial",
+        "Una teocracia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "El mundo admiraba la libertad religiosa y la prosperidad que traía.",
+       "pergamino": "Paráfrasis del capítulo 17: La separación entre iglesia y estado, y la garantía de libertad religiosa, hicieron que el país prosperara y atrajera a muchos. El mundo contempló una nación que se organizaba sin dictar la fe a nadie."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 22:21):\n«...Dad pues á César lo que es de César; y lo que es de ____, á Dios.»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "la ley",
+        "los pobres",
+        "los reyes"
+       ],
+       "referencia": "Mateo 22:21",
+       "explicacion": "El principio separa los asuntos civiles de la conciencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo sobre la libertad religiosa y la fe?",
+       "respuestaCorrecta": "La fe crece cuando es libre y no impuesta",
+       "distractores": [
+        "Es cierto: la debilita",
+        "Hace desaparecer las iglesias según los escribas",
+        "Reduce el amor a Dios"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "La fe forzada no es fe: crece en libertad y en convicción.",
+       "pergamino": "Paráfrasis del capítulo 17: El texto cree que la libertad de conciencia permitió el avance del Evangelio. Cuando la fe se impone, se vuelve una fórmula; cuando es libre, es una convicción profunda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 33:12, ¿qué gente es bienaventurada?",
+       "respuestaCorrecta": "Aquella cuyo Dios es Jehová",
+       "distractores": [
+        "La que tiene mayores ejércitos",
+        "La que posee más riquezas",
+        "La que más leyes dicta"
+       ],
+       "referencia": "Salmos 33:12",
+       "explicacion": "La nación que honra a Dios y deja libre la conciencia es bendecida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la construcción de la libertad:",
+       "secuenciaCorrecta": [
+        "La conciencia se reconoce como derecho",
+        "Se prohíbe la religión de estado",
+        "Se protege el libre ejercicio de todos los cultos",
+        "La nueva nación prospera con ese principio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Un principio nacido de la Reforma moldeó una nación.",
+       "pergamino": "Paráfrasis del capítulo 17: El capítulo ve en la historia de América la realización práctica de un principio protestante: nadie puede ser forzado en su fe."
+      }
+     ],
+     "dibujo": [
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      "SSWWWWWWWWWWWWWWSS",
+      "SWWWWWWWWWWWWWWWWS",
+      "SWWWWOOOOOOOOWWWWS",
+      "SWWWWOKKKKKKOWWWWS",
+      "SWWWWOKKKKKKOWWWWS",
+      "SWWWWOOOOOOOOWWWWS",
+      "SWWWWWWWWWWWWWWWWS",
+      ".SWWWWWWWWWWWWWWS.",
+      "..SSSSSSSSSSSSSS..",
+      "......SSSSSS......",
+      ".....SSSSSSSS.....",
+      "....SSSSSSSSSS...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Un nuevo peligro",
+     "jefe": "LA TIBIEZA DE LAS IGLESIAS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un púlpito vacío iluminado por una lámpara casi extinguida.",
+      "mentira": "«Con libertad y prosperidad ya no hace falta reforma alguna.»",
+      "comoVencerlo": "Se necesita avivamiento: el amor a Cristo se enfría si no se cuida (Mt 24:12)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro describe el capítulo para las iglesias protestantes?",
+       "respuestaCorrecta": "Que se enfriaran y se hicieran mundanas como la Roma de Lutero",
+       "distractores": [
+        "Que sufrieran persecución como lo exigía la costumbre de entonces",
+        "Que fueran suprimidas",
+        "Que dejaran de crecer"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "Se notaba el mismo estupor espiritual y la misma mundanalidad.",
+       "pergamino": "Paráfrasis del capítulo 17: Con el tiempo, los inmigrantes llegaron con otros motivos y la fe primitiva se fue diluyendo. El capítulo advierte que las iglesias protestantes también necesitaban una reforma, como la iglesia de Roma en tiempos de Lutero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 24:12):\n«Y por haberse multiplicado la maldad, la ____ de muchos se resfriará.»",
+       "respuestaCorrecta": "caridad",
+       "distractores": [
+        "fe",
+        "luz",
+        "gracia ya"
+       ],
+       "referencia": "Mateo 24:12",
+       "explicacion": "El enfriamiento es un peligro constante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se necesitaba, según el capítulo, para renovar a la iglesia?",
+       "respuestaCorrecta": "Volver a la Palabra de Dios y al Espíritu Santo",
+       "distractores": [
+        "Más dinero",
+        "Más edificios",
+        "Más poder político según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "El avivamiento de Dios llega con la lectura de la Palabra y la oración.",
+       "pergamino": "Paráfrasis del capítulo 17: No bastaban las libertades: hacía falta un despertar que partiera de la Biblia. Por eso Dios preparó nuevas voces que llamaran a la iglesia a volver a su primer amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 2:4, ¿qué reprochó Cristo a Éfeso?",
+       "respuestaCorrecta": "Haber dejado su primer amor",
+       "distractores": [
+        "Haber callado",
+        "Haber sido pobre",
+        "Haber sido perseguida según los escribas"
+       ],
+       "referencia": "Apocalipsis 2:4",
+       "explicacion": "El peligro no es solo externo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ciclo del enfriamiento:",
+       "secuenciaCorrecta": [
+        "Llega la libertad y la prosperidad",
+        "La fe se vuelve rutina",
+        "Aumenta la mundanalidad",
+        "Dios llama a un nuevo despertar"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 17",
+       "explicacion": "El amor frío busca un nuevo fuego.",
+       "pergamino": "Paráfrasis del capítulo 17: El capítulo prepara el paso siguiente de la historia: el mensaje de la segunda venida, que Dios haría sonar para despertar a las iglesias."
+      }
+     ],
+     "dibujo": [
+      "..PPP.PPPPPP.PPP..",
+      "..PpP.PpPPpP.PpP..",
+      "..PPP.PPPPPP.PPP..",
+      "..PFPPPFPPFPPPFP..",
+      "...FFFFFFFFFFFF...",
+      "...FFFFFFFFFFFF...",
+      "..FFFFFFFFFFFFFF..",
+      "..FFFGGGGGGGGFFF..",
+      ".FFFFGYYGGYYGFFFF.",
+      ".FFFFGGGGGGGGFFFF.",
+      "..FFFFFFFFFFFFFF..",
+      "...bbbbbbbbbbbb...",
+      "..bbbbbbbbbbbbbb..",
+      ".bbbbbbbbbbbbbbbb."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "nombre": "Heraldos de una nueva era",
+   "nombreCorto": "LA VENIDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Trompeta del Regreso",
+   "fuente": "Capítulo 18 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "La segunda venida de Cristo es la esperanza de los fieles de todos los siglos.",
+   "piezaReferencia": "Tito 2:13",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La esperanza de los siglos",
+     "jefe": "EL OLVIDO DE LA PROMESA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un caminante que mira solo el suelo y ha olvidado el cielo.",
+      "mentira": "«Se tardó: no vendrá, así que vive para hoy.»",
+      "comoVencerlo": "Los fieles de todas las épocas esperaron su venida (Tit 2:13)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es, según el capítulo, la esperanza que sostuvo a los fieles?",
+       "respuestaCorrecta": "La segunda venida de Cristo para completar la obra de redención",
+       "distractores": [
+        "La conquista de reinos terrenales",
+        "La paz mundial por acuerdos humanos",
+        "La prosperidad económica como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Poetas y profetas de la Biblia hablaron de esa venida con gran ardor.",
+       "pergamino": "Paráfrasis del capítulo 18: La segunda venida es presentada como una de las verdades más solemnes y gloriosas de la Biblia. Los profetas, los apóstoles y los mártires la esperaron como el término de la larga noche."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Tito 2:13):\n«Esperando aquella esperanza bienaventurada, y la manifestación ____ del gran Dios y Salvador nuestro Jesucristo»",
+       "respuestaCorrecta": "gloriosa",
+       "distractores": [
+        "lejana",
+        "secreta ya",
+        "oculta"
+       ],
+       "referencia": "Tito 2:13",
+       "explicacion": "La venida es pública y gloriosa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijeron Ridley, Latimer y Knox sobre la venida de Cristo?",
+       "respuestaCorrecta": "Que llegaría pronto y esperaban con fe ese día",
+       "distractores": [
+        "Que tardaría siglos",
+        "Que no debía mencionarse",
+        "Que sería espiritual y secreta según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Knox preguntó si quien llevó carne al cielo no volvería.",
+       "pergamino": "Paráfrasis del capítulo 18: Los reformadores no consideraron la segunda venida un tema secundario. La esperaron como parte de la fe y animaron a otros a velar en su espera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 1:11, ¿cómo vendrá Jesús?",
+       "respuestaCorrecta": "Así como le vieron ir al cielo",
+       "distractores": [
+        "En secreto",
+        "Como un maestro según los escribas",
+        "Como un niño"
+       ],
+       "referencia": "Hechos 1:11",
+       "explicacion": "Los ángeles prometieron una venida visible y real."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la esperanza de los fieles:",
+       "secuenciaCorrecta": [
+        "Cristo promete volver al despedirse",
+        "Los apóstoles la proclaman",
+        "Los mártires la esperan con fe",
+        "La iglesia la sostiene a través de los siglos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "La esperanza no es una novedad: es la columna de la fe cristiana.",
+       "pergamino": "Paráfrasis del capítulo 18: Desde el Monte de los Olivos la promesa de la venida ha animado a los discípulos. En medio del sufrimiento, esa esperanza fue su gozo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..pppp......pppp..",
+      ".pPPPPppppppPPPPp.",
+      ".pPPPPPPppPPPPPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      "pppppppppppppppppp",
+      "bbbbbbbbbbbbbbbbbb",
+      "bBBBBBBBBBBBBBBBBb",
+      ".b.bbbbbbbbbbbb.b.",
+      ".b..b.b.bb.b.b..b.",
+      ".b.....bbbb.....b.",
+      ".b..............b.",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cómo será su venida",
+     "jefe": "LA VENIDA ESPIRITUAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura vaporosa que se disuelve en el aire.",
+      "mentira": "«Cristo vuelve en espíritu al corazón del creyente: nada más.»",
+      "comoVencerlo": "Su venida será visible, con trompeta y resurrección de los muertos (1 Ts 4:16)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe la Biblia la venida de Cristo según el capítulo?",
+       "respuestaCorrecta": "Visible, gloriosa, con trompeta, voz de arcángel y resurrección",
+       "distractores": [
+        "Silenciosa y secreta, solo ante los ojos de los elegidos sin más",
+        "Solo en el corazón de cada creyente, de modo espiritual",
+        "Como una nube pasajera que nadie podría distinguir bien"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Todo ojo le verá, incluso quienes lo traspasaron.",
+       "pergamino": "Paráfrasis del capítulo 18: El capítulo recoge los pasajes que describen el regreso del Señor: con las nubes, con trompeta de Dios y con la resurrección de los justos. Será un acontecimiento universal."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 1:7):\n«He aquí que viene con las nubes, y todo ojo le ____»",
+       "respuestaCorrecta": "verá",
+       "distractores": [
+        "oirá",
+        "buscará",
+        "temerá"
+       ],
+       "referencia": "Apocalipsis 1:7",
+       "explicacion": "Nadie podrá ignorarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurriría, según Pablo, cuando el Señor descienda?",
+       "respuestaCorrecta": "Los muertos en Cristo resucitarán primero",
+       "distractores": [
+        "Los vivos serán los primeros según los escribas",
+        "No habrá resurrección",
+        "Solo habrá juicio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Los fieles de todos los siglos anhelaban esa mañana de resurrección.",
+       "pergamino": "Paráfrasis del capítulo 18: La resurrección de los justos acompañará la venida de Cristo. Esa es la gran esperanza que animó a los apóstoles y que consoló a los cristianos al enterrar a sus muertos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Tesalonicenses 4:16, ¿con qué descenderá el Señor?",
+       "respuestaCorrecta": "Con aclamación, voz de arcángel y trompeta de Dios",
+       "distractores": [
+        "Con ejércitos de reyes según los dirigentes de la época",
+        "Con un edicto",
+        "Con un silencio"
+       ],
+       "referencia": "1 Tesalonicenses 4:16",
+       "explicacion": "Es un evento sonoro y público."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la secuencia en la venida de Cristo:",
+       "secuenciaCorrecta": [
+        "El Señor desciende con trompeta",
+        "Los muertos en Cristo resucitan",
+        "Los vivos fieles son transformados",
+        "Todos se reúnen con el Señor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "La esperanza cristiana incluye un reencuentro con los suyos.",
+       "pergamino": "Paráfrasis del capítulo 18: El capítulo muestra cómo el consuelo del Evangelio descansa en esta escena: Cristo vuelve a recoger a los suyos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".BBBBBBBBBBBBBBBB.",
+      "BBLLLLLLLLLLLLLLBB",
+      "BLLLLLLLLLLLLLLLLB",
+      "BBBbbbbbbbbbbbbBBB",
+      "..Bb..........bB..",
+      "..Bb..........bB..",
+      "..BbBBBBBBBBBBbB..",
+      "..BbBLLLLLLLLBbB..",
+      "..BbBLLLLLLLLBbB..",
+      "..BbBBBBBBBBBBbB..",
+      "..Bb..........bB..",
+      "..Bb..........bB..",
+      "..bb..........bb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las señales",
+     "jefe": "EL DESCUIDO DE LAS SEÑALES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un vigilante dormido con el reloj de arena vacío en las manos.",
+      "mentira": "«Las señales son cosa de fanáticos: nada de eso importa.»",
+      "comoVencerlo": "Jesús dio señales para que sus discípulos supieran que su venida está cercana (Mt 24:33)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señales mencionó Jesús sobre el sol, la luna y las estrellas?",
+       "respuestaCorrecta": "Que se oscurecerían y caerían las estrellas tras la tribulación",
+       "distractores": [
+        "Que desaparecerían en un día a juicio de la mayoría de la gente",
+        "Que aumentaría su brillo",
+        "Que se unirían"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "El capítulo ve su cumplimiento en el día oscuro de 1780 y en la caída de estrellas de 1833.",
+       "pergamino": "Paráfrasis del capítulo 18: Después de la gran persecución, que terminó cerca de 1798, vino el obscurecimiento del sol y la luna en 1780 y la caída de estrellas en 1833. Son señales que anunciaron que el fin está cerca."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 18 con su significado:",
+       "pares": [
+        [
+         "Terremoto de Lisboa",
+         "Señal de 1755 que conmovió al mundo"
+        ],
+        [
+         "Día oscuro",
+         "Sol y luna obscurecidos en 1780"
+        ],
+        [
+         "Caída de estrellas",
+         "Señal de 1833 que asombró a América"
+        ],
+        [
+         "Año 1798",
+         "Fin de los 1260 años de persecución"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Las señales tienen un orden y una fecha que confirman la palabra de Jesús.",
+       "pergamino": "Paráfrasis del capítulo 18: El capítulo reúne los hechos con los que se cumplieron las señales anunciadas por Cristo, e invita al lector a ver en ellas un llamado a prepararse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó la gente durante el día oscuro de 1780?",
+       "respuestaCorrecta": "Con pánico: dejaron sus labores y buscaron refugio",
+       "distractores": [
+        "Con indiferencia a juicio de la mayoría de la gente",
+        "Con alegría",
+        "Con celebración"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Hubo temor general; los niños fueron despedidos de la escuela y la gente creyó llegado el fin.",
+       "pergamino": "Paráfrasis del capítulo 18: Al mediodía el cielo se oscureció tanto que la gente encendió velas. Se calcula que muchos pensaron que había llegado el último día, aun con la luna llena aquella noche."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 21:25, ¿dónde habrá señales?",
+       "respuestaCorrecta": "En el sol, en la luna y en las estrellas",
+       "distractores": [
+        "Solo en la tierra",
+        "Solo en el mar",
+        "Solo en los templos como pensaban muchos"
+       ],
+       "referencia": "Lucas 21:25",
+       "explicacion": "Las señales celestes eran la advertencia más pública."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las señales de los últimos tiempos:",
+       "secuenciaCorrecta": [
+        "Termina la gran persecución en 1798",
+        "El sol se obscurece en 1780",
+        "Hay terremoto en Lisboa y estrellas caen",
+        "El mundo debe estar atento a la venida"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Cada señal contribuía a un mismo mensaje de despertar.",
+       "pergamino": "Paráfrasis del capítulo 18: Los hechos del siglo XVIII y XIX sirvieron para despertar a quienes estudiaban la profecía y para hacerlos prestar atención a la segunda venida."
+      }
+     ],
+     "dibujo": [
+      ".....GGGGGGGG.....",
+      ".....GYYYYYYG.....",
+      "...GGGGYYYYGGGG...",
+      "..GYYYYYYYYYYYYG..",
+      "..GYYYYYYYYYYYYG..",
+      ".GGGYYYYYYYYYYGGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      "..rrrrrrrrrrrrrr..",
+      "..rrSSSSSSSSSSrr..",
+      "..rrSssssssssSrr..",
+      "..rrSSSSSSSSSSrr..",
+      "..rrrrrrrrrrrrrr..",
+      "..rrrrrrrrrrrrrr..",
+      "..rrrrrrrrrrrrrr.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Velad",
+     "jefe": "EL ADORMECIMIENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una cama de plumas con un reloj sin manecillas.",
+      "mentira": "«Estás a salvo: no hay prisa por prepararse.»",
+      "comoVencerlo": "El Señor manda velar, orar y estar apercibidos (Mt 24:44)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué muchos no vieron las señales, según el capítulo?",
+       "respuestaCorrecta": "Estaban absorbidos por la mundanalidad y el formalismo",
+       "distractores": [
+        "Porque eran invisibles",
+        "Porque no había estudios según los dirigentes de la época",
+        "Porque nadie las predicó"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "El orgullo y la ceguera espiritual apagaron el amor por la venida de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 18: Cuando la piedad fue reemplazada por el formalismo, el pueblo profeso quedó ciego a las señales. La advertencia de Jesús es no dejar que la vida cotidiana ahogue la esperanza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 21:34):\n«...y venga de repente sobre vosotros ____ día.»",
+       "respuestaCorrecta": "aquel",
+       "distractores": [
+        "otro",
+        "algún",
+        "este"
+       ],
+       "referencia": "Lucas 21:34",
+       "explicacion": "El día vendrá cuando muchos no lo esperen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La segunda venida es un tema de fanáticos». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Es verdad central, esperada por los fieles de siempre",
+       "distractores": [
+        "Tiene razón: es un tema secundario desde el principio",
+        "Solo importa a los sabios",
+        "Se aplica solo al pasado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "Es parte de la fe de apóstoles, mártires y reformadores.",
+       "pergamino": "Paráfrasis del capítulo 18: Quienes la desprecian se ponen del lado de los burladores que Pedro anunció. En cambio quienes la esperan ven en ella el cumplimiento de la obra de salvación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 24:44, ¿por qué hay que estar apercibidos?",
+       "respuestaCorrecta": "Porque el Hijo del hombre vendrá a la hora que no pensamos",
+       "distractores": [
+        "Porque llegará en un año fijo según los dirigentes de la época",
+        "Porque se retrasará",
+        "Porque no vendrá"
+       ],
+       "referencia": "Mateo 24:44",
+       "explicacion": "La preparación es un estado permanente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación para la venida:",
+       "secuenciaCorrecta": [
+        "Se cree en la promesa",
+        "Se estudian las señales",
+        "Se vela y se ora",
+        "Se vive listo para encontrarse con el Señor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 18",
+       "explicacion": "El Señor llama a una esperanza viva y activa.",
+       "pergamino": "Paráfrasis del capítulo 18: El capítulo termina invitando a despertar de la indiferencia. La promesa no es motivo de miedo sino de gozo para los que le aman."
+      }
+     ],
+     "dibujo": [
+      "...NNNNNNNNNNNN...",
+      "..NNNNNNNNNNNNNN..",
+      ".NNKKKKKKKKKKKKNN.",
+      ".NNKKKKKKKKKKKKNN.",
+      ".NNNNNNNNNNNNNNNN.",
+      ".NSSSSSSSSSSSSSSN.",
+      ".NSsssssSSsssssSN.",
+      ".NSSSSSSSSSSSSSSN.",
+      ".NNNNNNNNNNNNNNNN.",
+      ".NbbbbbbBBbbbbbbN.",
+      ".NbbbbbbBBbbbbbbN.",
+      ".NbbbbbbBBbbbbbbN.",
+      ".NNNNNNNNNNNNNNNN.",
+      ".bbbbbbbbbbbbbbbb."
+     ]
+    }
+   ]
   }
  ]
 }

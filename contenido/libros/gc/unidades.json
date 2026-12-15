@@ -3582,6 +3582,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 10,
+   "nombre": "Progresos de la reforma",
+   "nombreCorto": "PROGRESOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Imprenta de Wittenberg",
+   "fuente": "Capítulo 10 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "La Palabra impresa en lengua del pueblo corrió más de prisa que cualquier ejército.",
+   "piezaReferencia": "Hechos 8:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Lutero en el castillo",
+     "jefe": "EL FANATISMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un profeta con la boca llena de «visiones» y la Biblia cerrada.",
+      "mentira": "«No necesitas la Escritura: el Espíritu te habla directamente.»",
+      "comoVencerlo": "Probar los espíritus con la Palabra de Dios (1 Jn 4:1)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en Alemania cuando Lutero desapareció tras Worms?",
+       "respuestaCorrecta": "Hubo consternación: muchos creyeron que lo habían asesinado",
+       "distractores": [
+        "Hubo celebración en todas las ciudades como pensaban muchos",
+        "Se detuvo toda actividad religiosa",
+        "Se proclamó su regreso a Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Los amigos de la Reforma y millares de indiferentes lo lamentaron.",
+       "pergamino": "Paráfrasis del capítulo 10: La misteriosa desaparición de Lutero causó gran inquietud. Corrían rumores de que lo habían matado. En realidad Dios lo había hecho conducir a un lugar seguro, donde trabajó en una obra que transformaría a Alemania: la traducción de la Biblia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 4:1):\n«Amados, no creáis á todo espíritu, sino ____ los espíritus si son de Dios»",
+       "respuestaCorrecta": "probad",
+       "distractores": [
+        "seguid",
+        "temed",
+        "amad"
+       ],
+       "referencia": "1 Juan 4:1",
+       "explicacion": "La regla para detectar el engaño es examinar todo con la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los falsos profetas de Zwickau, según el capítulo?",
+       "respuestaCorrecta": "Despreciaron la Escritura y se guiaron por impresiones propias",
+       "distractores": [
+        "Defendieron la autoridad del papa",
+        "Tradujeron la Biblia con fidelidad",
+        "Pidieron protección al emperador según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Pretendían estar instruidos por ángeles, y al apartar la Biblia dieron paso al engaño.",
+       "pergamino": "Paráfrasis del capítulo 10: Al desechar la Palabra como guía, sus seguidores quedaron expuestos a los sentimientos e impresiones propias. Eso abrió el camino a Satanás, quien los guió a extravagancias que desacreditaron la Reforma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 7:15, ¿cómo vienen los falsos profetas?",
+       "respuestaCorrecta": "Con vestidos de ovejas, pero por dentro son lobos rapaces",
+       "distractores": [
+        "Con armas y soldados",
+        "Con túnicas de lino blanco",
+        "Con cartas de recomendación de los reyes según los escribas"
+       ],
+       "referencia": "Mateo 7:15",
+       "explicacion": "Por eso es necesario probar todo con la Biblia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis del fanatismo:",
+       "secuenciaCorrecta": [
+        "Lutero desaparece de la escena pública",
+        "Surgen profetas que desprecian la Escritura",
+        "Wittenberg se llena de desorden y violencia",
+        "Lutero regresa a predicar con mansedumbre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "El orden volvió cuando se predicó de nuevo la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 10: En Wittenberg, mientras el reformador estaba ausente, algunos quisieron abolir por la fuerza lo que consideraban errores. Lutero volvió, predicó con sabiduría y apeló a la Palabra, no a la violencia."
+      }
+     ],
+     "dibujo": [
+      ".....rrrrrrrr.....",
+      "....rrrrrrrrrr....",
+      "....rrRRRRRRrr....",
+      "...rrRRRRRRRRrr...",
+      "..rrRRRRRRRRRRrr..",
+      "..rrRRYYYYYYRRrr..",
+      "..rrRRYYYYYYRRrr..",
+      "..rrRRRRRRRRRRrr..",
+      "...rrRRRRRRRRrr...",
+      "...rRRRRRRRRRRr...",
+      "..rrrRRRRRRRRrrr..",
+      "..rrrrRRRRRRrrrr..",
+      ".rrr.rrRRRRrr.rrr.",
+      "rrr...rrrrrr...rrr"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La Biblia en alemán",
+     "jefe": "LA LENGUA PROHIBIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una Biblia de piedra en una lengua que el pueblo no entiende.",
+      "mentira": "«El pueblo no debe leer la Palabra; basta con lo que explica el sacerdote.»",
+      "comoVencerlo": "Dios quiere que su Palabra llegue a todos en su idioma (Is 55:10)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué resultó de poner la Biblia al alcance del pueblo en su lengua?",
+       "respuestaCorrecta": "Despertó al pueblo de su letargo y lo llevó a pensar por sí",
+       "distractores": [
+        "Aumentó la dependencia del clero",
+        "Provocó la prohibición inmediata del libro desde el principio",
+        "Redujo el interés por la religión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "La Palabra purificaba y ennoblecía a quienes la leían, más allá de las formas externas.",
+       "pergamino": "Paráfrasis del capítulo 10: Antes de la Reforma el pueblo observaba formas sin que la mente y el corazón participaran. La predicación sencilla y la Palabra misma despertaron facultades dormidas y dieron nueva vida a la religión y a la educación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 4:12):\n«...porque la palabra de Dios es viva y eficaz, y más penetrante que toda espada de dos ____»",
+       "respuestaCorrecta": "filos",
+       "distractores": [
+        "puntas",
+        "cuernos",
+        "caminos"
+       ],
+       "referencia": "Hebreos 4:12",
+       "explicacion": "Lutero la usó como espada que atravesaba prejuicios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían los perseguidos que huían de la violencia, según el capítulo?",
+       "respuestaCorrecta": "Predicaban a Cristo en cada lugar donde eran recibidos",
+       "distractores": [
+        "Se escondían en silencio",
+        "Formaban ejércitos para volver como se pensaba entonces",
+        "Renunciaban a su fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Siguiendo el consejo de Jesús, huían a otra ciudad llevando la luz consigo.",
+       "pergamino": "Paráfrasis del capítulo 10: La persecución, en vez de apagar la luz, la esparció. Los fugitivos hallaban casas abiertas, predicaban a veces en las iglesias, a veces en casas privadas o al aire libre, y la verdad avanzaba por toda Europa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:23, ¿qué debían hacer los discípulos al ser perseguidos en una ciudad?",
+       "respuestaCorrecta": "Huir a otra",
+       "distractores": [
+        "Quedarse a resistir",
+        "Pedir justicia al César",
+        "Callarse en privado"
+       ],
+       "referencia": "Mateo 10:23",
+       "explicacion": "La huida de los fieles fue también sembrar la Palabra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se extendió la Reforma:",
+       "secuenciaCorrecta": [
+        "Lutero traduce la Biblia al alemán",
+        "Se imprimen y distribuyen ejemplares",
+        "Los fieles perseguidos huyen predicando",
+        "La luz llega a nuevas ciudades y países"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "La imprenta y la fe valiente multiplicaron el efecto de la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 10: En poco tiempo la Biblia en la lengua del pueblo llegó a miles de hogares. Cada vez que el enemigo creía haber apagado la luz, surgía en otra parte."
+      }
+     ],
+     "dibujo": [
+      ".....GGGGGGGG.....",
+      ".....GYYYYYYG.....",
+      ".....GYYYYYYG.....",
+      ".....GYYYYYYG.....",
+      ".GGGGGGYYYYGGGGGG.",
+      "GGYYYYYYYYYYYYYYGG",
+      "GGYYYYYYYYYYYYYYGG",
+      ".GGGGGGYYYYGGGGGG.",
+      ".....GYYYYYYG.....",
+      "....GGYYYYYYGG....",
+      "....GYYYYYYYYG....",
+      "....GYYYYYYYYG....",
+      "....GGGGGGGGGG....",
+      ".....GGggggGG....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La Dieta de Spira",
+     "jefe": "EL EDICTO DE MAYORÍAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un secretario con un decreto en el que se borra la palabra «conciencia».",
+      "mentira": "«La mayoría decide en materia de fe: obedezcan todos.»",
+      "comoVencerlo": "En cuestiones de conciencia, el poder está en Dios (Jer 17:5)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba el edicto que los papistas lograron en Spira?",
+       "respuestaCorrecta": "Frenar la Reforma donde aún no llegaba y estancarla donde sí",
+       "distractores": [
+        "Autorizar la libre predicación en todos los reinos por entonces",
+        "Reconocer a Lutero como obispo",
+        "Reformar los abusos de Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Habría suprimido la libertad de palabra y no se toleraría más conversión.",
+       "pergamino": "Paráfrasis del capítulo 10: El edicto de Spira prohibía toda novedad religiosa y obligaba a los príncipes reformadores a no avanzar más. Si se hubiera acatado, la Reforma habría quedado inmóvil y las regiones que aún estaban bajo Roma no habrían conocido la luz."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 10 con su significado:",
+       "pares": [
+        [
+         "Fanáticos",
+         "Despreciaron la Escritura y siguieron impresiones"
+        ],
+        [
+         "Biblia alemana",
+         "Llevó la Palabra a los hogares del pueblo"
+        ],
+        [
+         "Fugitivos",
+         "Esparcieron el Evangelio al huir"
+        ],
+        [
+         "Edicto de Spira",
+         "Intentó detener el avance de la Reforma"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "El capítulo muestra tanto los peligros internos como las amenazas externas de la Reforma.",
+       "pergamino": "Paráfrasis del capítulo 10: La Reforma tuvo que enfrentar a quienes la desfiguraban desde dentro y a quienes la querían detener desde fuera. La Palabra fue su único criterio seguro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decisión tomaron los príncipes evangélicos ante el edicto?",
+       "respuestaCorrecta": "Se negaron a someterse a una orden que violaba su conciencia",
+       "distractores": [
+        "Aceptaron en silencio",
+        "Pidieron perdón al emperador según los dirigentes de la época",
+        "Huyeron de Alemania"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Confiaron su causa a Dios y se comprometieron a permanecer fieles al Evangelio.",
+       "pergamino": "Paráfrasis del capítulo 10: Aunque el rey intentó forzar la sumisión, los príncipes evangélicos no aceptaron que la mayoría decidiera sobre la fe. Anunciaron que obedecerían a Dios antes que a los hombres y prepararon su protesta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Jeremías 17:5, ¿qué ocurre con el varón que confía en el hombre?",
+       "respuestaCorrecta": "Es maldito, porque su corazón se aparta de Jehová",
+       "distractores": [
+        "Es bendecido por la sabiduría como pensaban muchos",
+        "Es protegido por los reyes",
+        "Recibe larga vida"
+       ],
+       "referencia": "Jeremías 17:5",
+       "explicacion": "Los reformadores dejaron su causa en manos de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto en Spira:",
+       "secuenciaCorrecta": [
+        "Los papistas llegan en gran número a la dieta",
+        "Se aprueba un edicto que detiene la Reforma",
+        "Los reformadores no pueden aceptarlo en conciencia",
+        "Se prepara una protesta formal"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "La protesta se convirtió en un momento clave de la historia.",
+       "pergamino": "Paráfrasis del capítulo 10: El edicto buscó fijar los límites de la fe por mayoría. Los príncipes entendieron que obedecerlo era traicionar al Evangelio y a los miles que serían perseguidos en territorios dominados por Roma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "........EE........",
+      ".......EEEE.......",
+      "......Ee..eE......",
+      ".....Ee....eE.....",
+      "....EeE....EeE....",
+      "...EeEE.EE.EEeE...",
+      "..EeEE.EEEE.EEeE..",
+      ".EeEE.EEeeEE.EEeE.",
+      "EeEE.EEe..eEE.EEeE",
+      "eEE.EEe....eEE.EEe",
+      "EE.EEe......eEE.EE",
+      "E.EEe........eEE.E"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una espada de papel",
+     "jefe": "LAS ARMAS CARNALES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un príncipe con armadura que empuña una Biblia como si fuera una maza.",
+      "mentira": "«Para defender el Evangelio hay que armarse y formar ligas militares.»",
+      "comoVencerlo": "Las armas de nuestra milicia no son carnales (2 Co 10:4)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sostenía Lutero respecto a defender la Reforma por las armas?",
+       "respuestaCorrecta": "Que el Evangelio debía defenderse solo con la Palabra de Dios",
+       "distractores": [
+        "Que había que formar ejércitos protestantes según los escribas",
+        "Que el emperador debía imponerla",
+        "Que el pueblo debía alzarse en armas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Se alegraba de que los príncipes confesaran el Evangelio, pero rechazaba usar el poder secular para apoyarlo.",
+       "pergamino": "Paráfrasis del capítulo 10: Aunque los príncipes pensaron en una alianza defensiva, Lutero sostuvo que el Evangelio no necesita brazo armado: su fuerza es la Palabra. Aconsejaba confiar en Dios y no en la espada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 10:4):\n«Porque las armas de nuestra milicia no son ____, sino poderosas en Dios»",
+       "respuestaCorrecta": "carnales",
+       "distractores": [
+        "terrenales",
+        "ligeras",
+        "humanas"
+       ],
+       "referencia": "2 Corintios 10:4",
+       "explicacion": "La victoria viene por la verdad, no por la fuerza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si Dios guía, los fieles no deben temer a nada». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Fe sin temor, pero con humildad y oración en medio del peligro",
+       "distractores": [
+        "Que no hace falta orar",
+        "Que basta con la valentía como lo exigía la costumbre de entonces",
+        "Que se deben evitar las dificultades"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "Lutero animó a Melanchton: ¡gracia y paz en Cristo, no en el mundo!",
+       "pergamino": "Paráfrasis del capítulo 10: En medio de la tormenta, Lutero escribió a su amigo que se consumía de ansiedad: si la causa es justa, no hay por qué dejar de confiar en la promesa de Dios, que nos manda dormir y descansar sin temor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 26:52, ¿qué ocurre con quienes toman espada?",
+       "respuestaCorrecta": "A espada perecerán",
+       "distractores": [
+        "Serán honrados por los reyes",
+        "Serán protegidos de la persecución",
+        "Heredarán la tierra"
+       ],
+       "referencia": "Mateo 26:52",
+       "explicacion": "Jesús mismo rechazó la defensa armada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el consejo de Lutero en la crisis:",
+       "secuenciaCorrecta": [
+        "Los príncipes piensan en una liga defensiva",
+        "Lutero rechaza el uso de la espada",
+        "Pide confiar en la Palabra de Dios",
+        "Anima a Melanchton a no angustiarse"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 10",
+       "explicacion": "La Reforma avanzó más por la fe que por las armas.",
+       "pergamino": "Paráfrasis del capítulo 10: Lutero repitió que la causa de Dios no se defiende con la fuerza humana. Su consejo, en medio de la urgencia, fue dar lugar a la oración y a la confianza."
+      }
+     ],
+     "dibujo": [
+      ".......GGGG.......",
+      "......GYYYYG......",
+      ".....GYYGGYYG.....",
+      "....GYYG..GYYG....",
+      "...GYYG....GYYG...",
+      "..GYYGGGGGGGGYYG..",
+      "..GGYYYYYYYYYYGG..",
+      "....GYYG..GYYG....",
+      "...GYYG....GYYG...",
+      "..GYYG......GYYG..",
+      ".GYYG........GYYG.",
+      ".GGG..........GGG.",
+      ".GG...rr..rr...GG.",
+      ".G...rRR..RRr...G."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "nombre": "La protesta de los príncipes",
+   "nombreCorto": "PROTESTANTES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Estandarte de la Protesta",
+   "fuente": "Capítulo 11 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "De la protesta de Spira nació el nombre de protestantes: la conciencia no se somete a la mayoría.",
+   "piezaReferencia": "Hechos 4:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Spira, 1529",
+     "jefe": "EL DECRETO DE LA MAYORÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca que se retira de la sala sin escuchar réplicas.",
+      "mentira": "«Ustedes deben someterse a la decisión de la mayoría.»",
+      "comoVencerlo": "En lo espiritual, la autoridad es la Palabra, no el número (Hch 4:19)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió el rey Fernando a los pedidos de los príncipes reformados?",
+       "respuestaCorrecta": "Anunció que el edicto sería decreto imperial y salió sin escuchar",
+       "distractores": [
+        "Les concedió tiempo para reflexionar",
+        "Revocó el edicto de inmediato en aquellos días de tanta confusión",
+        "Lo suspendió por un año"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Les dijo que solo les quedaba someterse a la mayoría y abandonó la asamblea.",
+       "pergamino": "Paráfrasis del capítulo 11: El rey declaró que el edicto sería promulgado y que debían someterse. Se retiró sin dar oportunidad a discutir. Los príncipes, en vano, enviaron mensajeros para pedirle que volviera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 8:31):\n«¿Pues qué diremos á esto? Si Dios por nosotros, ¿quién ____ nosotros?»",
+       "respuestaCorrecta": "contra",
+       "distractores": [
+        "sobre ya",
+        "sin",
+        "tras"
+       ],
+       "referencia": "Romanos 8:31",
+       "explicacion": "Los príncipes confiaron en que, con Dios de su lado, nadie los vencería."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijeron los príncipes reformadores en su protesta?",
+       "respuestaCorrecta": "Rechazaron el yugo y declararon que la conciencia no se somete",
+       "distractores": [
+        "Se declararon en rebeldía armada según los dirigentes de la época",
+        "Aceptaron una solución a medias",
+        "Pidieron la mediación del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Dijeron que, en cuestiones de fe, nadie podía ser forzado por la mayoría y que Dios debía ser obedecido.",
+       "pergamino": "Paráfrasis del capítulo 11: Declararon que no aceptaban un decreto que violara su conciencia ante Dios y que lo único que recibirían sería la Palabra. De su protesta tomaron nombre los protestantes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 1:8, ¿qué sea quien anuncie otro evangelio?",
+       "respuestaCorrecta": "Anatema",
+       "distractores": [
+        "Bienaventurado",
+        "Obispo",
+        "Anciano"
+       ],
+       "referencia": "Gálatas 1:8",
+       "explicacion": "No hay autoridad humana que pueda cambiar el Evangelio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los hechos de la protesta:",
+       "secuenciaCorrecta": [
+        "Se aprueba el edicto de Spira",
+        "Los príncipes piden revisarlo",
+        "El rey los ignora y se retira",
+        "Los príncipes presentan su protesta formal"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "La conciencia libre encontró su voz en unos cuantos hombres firmes.",
+       "pergamino": "Paráfrasis del capítulo 11: La protesta de Spira marcó un antes y un después: ya no se trataba de una discusión de teólogos sino de un derecho humano: obedecer a Dios en conciencia."
+      }
+     ],
+     "dibujo": [
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      "WWBBBBBBBBBBBBBBWW",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWBBBBBBBBBBBBBBWW",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "..W.W.W.WW.W.W.W..",
+      "..W.W.W.WW.W.W.W..",
+      "..Y.Y.Y.YY.Y.Y.Y.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Augsburgo",
+     "jefe": "LA CONFESIÓN CALLADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un emperador sentado en el trono con las manos sobre los oídos.",
+      "mentira": "«Los príncipes serán atraídos a una trampa si acuden a la dieta.»",
+      "comoVencerlo": "Los reformadores confesaron su fe con humildad y valor (Sal 56:11)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los consejeros del elector de Sajonia temían que acudiera a la dieta de Augsburgo?",
+       "respuestaCorrecta": "Pensaban que el emperador lo quería atraer a una trampa",
+       "distractores": [
+        "Porque el viaje era largo",
+        "Porque no tenía dinero",
+        "Porque el papa estaría presente como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Decían que era arriesgarlo todo encerrarse entre los muros de una ciudad.",
+       "pergamino": "Paráfrasis del capítulo 11: Los consejeros del elector le instaron a no ir. Pero otros opinaron que había que comparecer con valor y confiar en Dios. Los príncipes decidieron presentarse y exponer su fe."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 56:11):\n«En Dios he confiado: no ____ lo que me hará el hombre.»",
+       "respuestaCorrecta": "temeré",
+       "distractores": [
+        "sabré",
+        "veré",
+        "pediré"
+       ],
+       "referencia": "Salmos 56:11",
+       "explicacion": "El espíritu de los príncipes fue la confianza en Dios, no la fuerza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué confesaron los príncipes y teólogos reformadores en Augsburgo?",
+       "respuestaCorrecta": "Su fe, con la Biblia como fundamento",
+       "distractores": [
+        "Una nueva doctrina independiente así",
+        "Una alianza militar",
+        "Su sujeción al papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Fue uno de los días más gloriosos de la Reforma, con nobles y príncipes presentando la verdad.",
+       "pergamino": "Paráfrasis del capítulo 11: Apenas unos años después de la comparecencia solitaria de Lutero en Worms, los más nobles príncipes del imperio se presentaron a confesar su fe ante el emperador. Lutero, que no pudo asistir, los sostuvo con sus cartas y oraciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Deuteronomio 31:6, ¿qué hará Jehová con el que se esfuerza y no teme?",
+       "respuestaCorrecta": "Irá con él y no lo dejará ni lo desamparará",
+       "distractores": [
+        "Lo hará rey",
+        "Le dará victoria sin esfuerzo",
+        "Lo llevará lejos de los enemigos según los escribas"
+       ],
+       "referencia": "Deuteronomio 31:6",
+       "explicacion": "Es la promesa que animó a los reformadores."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la dieta de Augsburgo:",
+       "secuenciaCorrecta": [
+        "Los príncipes deciden asistir pese al riesgo",
+        "Presentan su confesión de fe",
+        "El emperador y los legados la escuchan",
+        "La Reforma queda afirmada ante el imperio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Fue una victoria de la verdad sin armas.",
+       "pergamino": "Paráfrasis del capítulo 11: Los reformadores sostuvieron su doctrina ante el emperador y los obispos. La Palabra de Dios, expuesta con claridad, se defendió sola."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGGG...",
+      "..GYGYGYGGYGYGYG..",
+      "..GYYYYYYYYYYYYG..",
+      "...GGGGGGGGGGGG...",
+      "..................",
+      "......PPPPPP......",
+      "....PPPPPPPPPP....",
+      "...PPPFFFFFFPPP...",
+      "...PPFFFKKFFFPP...",
+      "...PPPFFFFFFPPP...",
+      "....PPPPPPPPPP....",
+      "...PpPPPPPPPPpP...",
+      "..PPpPPPPPPPPpPP..",
+      "..PPpPPPPPPPPpPP.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sin espada",
+     "jefe": "LA LIGA ARMADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un escudo que cubre una Biblia cerrada y atada con correas.",
+      "mentira": "«Mejor armémonos y formemos una liga que esperar sin hacer nada.»",
+      "comoVencerlo": "El Evangelio avanza por la Palabra y no por la espada (Jn 18:36)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué postura sostuvo Lutero ante la idea de una alianza defensiva?",
+       "respuestaCorrecta": "Que la doctrina debía defenderse únicamente con la Palabra",
+       "distractores": [
+        "Que se debía formar un ejército cristiano según los escribas",
+        "Que el emperador la aprobara",
+        "Que solo se luchara en secreto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Cuando los príncipes intentaron unirse en liga, Lutero sostuvo que el Evangelio se defiende por la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 11: Se alegraba de que los príncipes confesaran el Evangelio, pero no aprobaba la defensa por la fuerza. Para él, la causa de Dios no necesitaba brazos humanos, sino fe y oración."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 11 con su significado:",
+       "pares": [
+        [
+         "Spira",
+         "Edicto contra la libertad de conciencia"
+        ],
+        [
+         "Protesta",
+         "Origen del nombre «protestantes»"
+        ],
+        [
+         "Augsburgo",
+         "Confesión de fe ante el emperador"
+        ],
+        [
+         "Liga armada",
+         "Medio que Lutero no aprobaba"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Cada elemento muestra la fidelidad a la conciencia y a la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 11: La Reforma se sostuvo en tres pilares: la Escritura, la conciencia y la fe. Los príncipes dieron el ejemplo de lealtad a Dios por encima de cualquier conveniencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección ve el capítulo para todas las épocas en la protesta de los príncipes?",
+       "respuestaCorrecta": "Que la Biblia debe ser la guía, aunque el mundo la rechace",
+       "distractores": [
+        "Que hay que seguir la voluntad de la mayoría en la práctica",
+        "Que es mejor no discutir de religión",
+        "Que la política resuelve la fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "El enemigo sigue oponiéndose a que las Escrituras guíen la vida.",
+       "pergamino": "Paráfrasis del capítulo 11: El texto invita a volver a las doctrinas bíblicas, hoy tan lejos de muchos. Satanás sigue trabajando para desviar de la Palabra, y los fieles deben hallar la misma firmeza que los príncipes del siglo XVI."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 18:36, ¿cómo dijo Jesús que era su reino?",
+       "respuestaCorrecta": "No de este mundo",
+       "distractores": [
+        "De este mundo",
+        "Terrenal y político",
+        "Local y nacional"
+       ],
+       "referencia": "Juan 18:36",
+       "explicacion": "Su reino no se impone con ejércitos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa de la Reforma:",
+       "secuenciaCorrecta": [
+        "Los príncipes confiesan el Evangelio",
+        "Piensan en una liga defensiva",
+        "Lutero insiste en la Palabra y la oración",
+        "La Reforma sigue avanzando sin espada"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "La causa de Dios no necesita defensores armados.",
+       "pergamino": "Paráfrasis del capítulo 11: El texto subraya la actitud de Lutero: pedir a los príncipes que confíen en Dios y no pongan la fe en alianzas humanas. Su consejo fue una lección para generaciones."
+      }
+     ],
+     "dibujo": [
+      "..O............O..",
+      ".OO............OO.",
+      ".OOO..........OOO.",
+      ".OKKO........OKKO.",
+      ".OKKOSSSSSSSSOKKO.",
+      ".OOOSSSSSSSSSSOOO.",
+      "..OSSSKKKKKKSSSO..",
+      "..SSSSWKKKKWSSSS..",
+      "...SSSKKKKKKSSS...",
+      "....SSSSSSSSSS....",
+      ".....SSSSSSSS.....",
+      "......SSSSSS......",
+      ".....SSSSSSSS.....",
+      "....ssSSSSSSss...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El nombre que perdura",
+     "jefe": "LA LIBERTAD DE CONCIENCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza en la que la conciencia pesa menos que la ley civil.",
+      "mentira": "«La religión debe decidirla el estado, no la conciencia.»",
+      "comoVencerlo": "La conciencia se debe a Dios; nadie puede imponerla (Hch 5:29)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio se estableció en la protesta de Spira?",
+       "respuestaCorrecta": "Que en asuntos de conciencia no vale la mayoría",
+       "distractores": [
+        "Que solo los reyes juzgan la fe",
+        "Que la fe se decide por votación según los escribas",
+        "Que el papa es árbitro final"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Dijeron que lo que se resuelve contra la voluntad de Dios no vale, aunque lo apruebe la mayoría.",
+       "pergamino": "Paráfrasis del capítulo 11: Los protestantes afirmaron que, en cuestiones de fe, nadie puede obligar a otro. Este principio fue una de las bases de la libertad religiosa y sigue vigente en toda época."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 27:1):\n«JEHOVÁ es mi luz y mi ____: ¿de quién temeré?»",
+       "respuestaCorrecta": "salvación",
+       "distractores": [
+        "fortaleza",
+        "esperanza",
+        "herencia"
+       ],
+       "referencia": "Salmos 27:1",
+       "explicacion": "La conciencia libre se apoya en Dios y no en el miedo a los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La protesta fue una rebeldía contra el orden». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Fue obediencia a Dios: se sometían al emperador en lo civil",
+       "distractores": [
+        "Es cierto: se rebelaron contra todo como se pensaba entonces",
+        "Solo defendían sus bienes",
+        "Querían un nuevo gobierno"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Declararon su lealtad al emperador, pero no a costa de la Palabra de Dios.",
+       "pergamino": "Paráfrasis del capítulo 11: Los príncipes no buscaban romper con el imperio. Aceptaron la autoridad civil en su campo, pero rechazaron someterla sobre la fe. Es la distinción entre lo que se debe al César y lo que solo se debe a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 13:1, ¿a quién se debe someter toda alma?",
+       "respuestaCorrecta": "A las potestades superiores, que Dios ha ordenado",
+       "distractores": [
+        "Solo a los sacerdotes",
+        "Solo a la ley de Moisés según los dirigentes de la época",
+        "A los jefes del pueblo"
+       ],
+       "referencia": "Romanos 13:1",
+       "explicacion": "La sumisión civil convive con la obediencia a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la herencia de la protesta:",
+       "secuenciaCorrecta": [
+        "Los príncipes rechazan el decreto injusto",
+        "Nace el nombre de protestantes",
+        "Se afirma la libertad de conciencia",
+        "El principio queda como legado para las generaciones"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 11",
+       "explicacion": "Una protesta valiente puede cambiar el rumbo de la historia.",
+       "pergamino": "Paráfrasis del capítulo 11: Lo que comenzó como una respuesta a un decreto se volvió un principio perdurable: la conciencia pertenece a Dios, no al estado ni a la mayoría."
+      }
+     ],
+     "dibujo": [
+      ".....SSSSSSSS.....",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSssssssssssSS..",
+      "..SSsSSSSSSSSsSS..",
+      ".SSsSSSSSSSSSSsSS.",
+      ".SSsSSKKKKKKSSsSS.",
+      ".SSsSSKKKKKKSSsSS.",
+      ".SSsSSSSSSSSSSsSS.",
+      ".SSsSSSSSSSSSSsSS.",
+      ".SSsSGGGGGGGGSsSS.",
+      ".SSsSGGGGGGGGSsSS.",
+      ".SSsSSSSSSSSSSsSS.",
+      ".SSSSSSSSSSSSSSSS."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "nombre": "La reforma en Francia",
+   "nombreCorto": "FRANCIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cartel de París",
+   "fuente": "Capítulo 12 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "La luz llegó a Francia por la Palabra leída en talleres, campos y casas, y no la apagaron las hogueras.",
+   "piezaReferencia": "Mateo 5:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Lefèvre y Farel",
+     "jefe": "EL CELO RELIGIOSO CIEGO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un joven fervoroso que rechina los dientes ante cualquier mención de la Reforma.",
+      "mentira": "«Hay que defender al papa a toda costa; los herejes deben callar.»",
+      "comoVencerlo": "Quien busca de verdad, halla: la Palabra transforma al más celoso (Hch 8:4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo empezó a amanecer la Reforma en Francia?",
+       "respuestaCorrecta": "Antes de conocerse a Lutero, con el estudio bíblico de Lefèvre",
+       "distractores": [
+        "Con un decreto del rey como lo exigía la costumbre de entonces",
+        "Con la llegada de soldados alemanes",
+        "Con una carta del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Dios levantó obreros en otros países sin que dependieran de Lutero.",
+       "pergamino": "Paráfrasis del capítulo 12: En Francia la luz empezó a salir antes de que el nombre de Lutero fuera conocido. Uno de los primeros en recibirla fue el anciano profesor Lefèvre, quien enseñó que la salvación es don de Dios por la fe en Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 8:4):\n«Mas los que fueron esparcidos, iban por todas partes anunciando la ____.»",
+       "respuestaCorrecta": "palabra",
+       "distractores": [
+        "verdad ya",
+        "paz",
+        "luz"
+       ],
+       "referencia": "Hechos 8:4",
+       "explicacion": "La dispersión de los fieles sirvió para difundir el mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambio vivió Farel al conocer la Biblia?",
+       "respuestaCorrecta": "Pasó de perseguidor devoto de los santos a predicador de Cristo",
+       "distractores": [
+        "Se hizo monje de una orden muy estricta y retirada",
+        "Abandonó la fe cristiana por completo y se fue lejos por entonces",
+        "Se volvió soldado al servicio del rey de Francia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Antes decía que rechinaba los dientes como lobo furioso al oír hablar contra el papa.",
+       "pergamino": "Paráfrasis del capítulo 12: Guillermo Farel adoraba reliquias y santos junto con Lefèvre. Cuando entendió la gracia de Dios, su vida cambió por completo, y se dedicó a llevar a su pueblo la Palabra de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 10:27, ¿qué hacen las ovejas de Cristo?",
+       "respuestaCorrecta": "Oyen su voz y lo siguen",
+       "distractores": [
+        "Hablan con los pastores",
+        "Esperan en silencio",
+        "Huyen del rebaño"
+       ],
+       "referencia": "Juan 10:27",
+       "explicacion": "La Palabra encontró almas dispuestas a oírla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el despertar bíblico en Francia:",
+       "secuenciaCorrecta": [
+        "Lefèvre estudia y enseña la gracia de Dios",
+        "Farel abandona su devoción a los santos",
+        "Las Escrituras llegan al pueblo francés",
+        "Obreros y artesanos hablan de la Biblia en el trabajo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "La Biblia se volvió tema de conversación en talleres y campos.",
+       "pergamino": "Paráfrasis del capítulo 12: Cuando la Biblia llegó a Meaux, los trabajadores del campo y los artesanos hablaban de ella mientras laboraban. Como viajeros sedientos que hallan una fuente, recibieron el mensaje del cielo."
+      }
+     ],
+     "dibujo": [
+      "Y.......YY.......Y",
+      ".Y..Y..Y..Y..Y..Y.",
+      "..Y.YY.Y..Y.YY.Y..",
+      "...YYYYY..YYYYY...",
+      "YY.YWWWWWWWWWWY.YY",
+      "..YYWWWWWWWWWWYY..",
+      "YYYYWWOOOOOOWWYYYY",
+      "..YYWWOOOOOOWWYY..",
+      "YY.YWWWWWWWWWWY.YY",
+      "...YYYYYYYYYYYY...",
+      "..Y.YY.Y..Y.YY.Y..",
+      ".Y..Y...YY...Y..Y.",
+      "Y.......YY.......Y",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Berquin y el rey",
+     "jefe": "LA INCONSTANCIA DEL REY",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca sentado entre dos balanzas que no se decide.",
+      "mentira": "«Tolero hoy a los reformadores, pero mañana los quemaré.»",
+      "comoVencerlo": "No confiar en príncipes: el apoyo humano es inestable (Pr 3:5)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué papel tuvo el rey Francisco I en la suerte de Berquin?",
+       "respuestaCorrecta": "Primero lo liberó y luego lo dejó caer ante los frailes",
+       "distractores": [
+        "Lo condenó desde el comienzo",
+        "Lo nombró consejero",
+        "Se mantuvo siempre firme a su favor según muchos de ellos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Fluctuaba entre Roma y la Reforma, tolerando y reprimiendo alternadamente.",
+       "pergamino": "Paráfrasis del capítulo 12: Berquin, un noble que leía la Biblia, fue encarcelado tres veces por los monjes. El rey lo liberó repetidamente, pero en un momento crítico los frailes lo convencieron de que era un peligro para el trono y el reformador murió en la hoguera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 3:5):\n«Fíate de Jehová de todo tu corazón, y no estribes en tu ____.»",
+       "respuestaCorrecta": "prudencia",
+       "distractores": [
+        "fuerza",
+        "ciencia ya",
+        "riqueza"
+       ],
+       "referencia": "Proverbios 3:5",
+       "explicacion": "Berquin aprendió que el apoyo humano puede fallar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucedió con los carteles contra la misa que aparecieron en París?",
+       "respuestaCorrecta": "Enfurecieron al rey, que ordenó prender a todos los sospechosos",
+       "distractores": [
+        "Fueron ignorados por el rey",
+        "Fueron aprobados por la corte",
+        "Se retiraron sin consecuencias según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Dijo: «Quiero exterminarlos a todos».",
+       "pergamino": "Paráfrasis del capítulo 12: En 1534 aparecieron carteles que atacaban la misa. El rey, aterrado, ordenó arrestar a los sospechosos de herejía. Se levantó una oleada de persecución y muchos fueron quemados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:10, ¿quiénes son bienaventurados?",
+       "respuestaCorrecta": "Los que padecen persecución por causa de la justicia",
+       "distractores": [
+        "Los que huyen sin resistir según los dirigentes de la época",
+        "Los que nunca sufren",
+        "Los que dominan a otros"
+       ],
+       "referencia": "Mateo 5:10",
+       "explicacion": "Los mártires franceses vivieron esta bienaventuranza."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la persecución:",
+       "secuenciaCorrecta": [
+        "Francisco I tolera a los reformadores",
+        "Los frailes presionan al rey",
+        "Aparecen carteles contra la misa",
+        "Se desata el terror contra los protestantes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "El espanto del rey se convirtió en terror para el pueblo.",
+       "pergamino": "Paráfrasis del capítulo 12: Del apoyo a la tolerancia pasaron a la persecución: se quemó a fuego lento a decenas, y se organizaron procesiones públicas de desagravio a la misa."
+      }
+     ],
+     "dibujo": [
+      "..EEEEEEEEEEEEEE..",
+      ".EEEEEEEEEEEEEEEE.",
+      "EEEEEEEEEEEEEEEEEE",
+      "EEEEeEEEEEEEEeEEEE",
+      ".EEEEEeEEEEeEEEEE.",
+      "..EEEeEEEEEEeEEE..",
+      ".....BBB..BBB.....",
+      "....BBBB..BBBB....",
+      ".....BBB..BBB.....",
+      ".....BBB..BBB.....",
+      ".....BBB..BBB.....",
+      "...B.BBB..BBB.B...",
+      "..BBBBBBBBBBBBBB..",
+      ".BBb.bbbbbbbb.bBB."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El Evangelio entre el pueblo",
+     "jefe": "EL TERROR DE LAS HOGUERAS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una hoguera encendida en una plaza con curiosos que miran.",
+      "mentira": "«Si ven morir a uno, nadie más osará predicar.»",
+      "comoVencerlo": "El Evangelio no se detuvo: seguía anunciándose en secreto (Lc 21:19)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo morían los confesores de Cristo en París, según el capítulo?",
+       "respuestaCorrecta": "Con firmeza, sin desfallecer, a pesar de torturas terribles",
+       "distractores": [
+        "Negando su fe",
+        "Pidiendo perdón al rey",
+        "En silencio, sin dar testimonio según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Eran quemados a fuego lento para prolongar su agonía, pero no hubo desfallecimiento.",
+       "pergamino": "Paráfrasis del capítulo 12: Se ordenó a los verdugos prolongar el tormento. Con todo, los confesores permanecieron firmes. Cuando instaron a uno a retractarse, respondió con serenidad que no lo haría: su fe lo sostenía."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 12 con su significado:",
+       "pares": [
+        [
+         "Lefèvre",
+         "Enseñó la salvación por la fe"
+        ],
+        [
+         "Farel",
+         "Predicador incansable que antes persiguió"
+        ],
+        [
+         "Berquin",
+         "Noble que murió por defender la Biblia"
+        ],
+        [
+         "Carteles",
+         "Atacaron la misa y provocaron el terror"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Cada figura muestra la lucha entre la luz y la persecución.",
+       "pergamino": "Paráfrasis del capítulo 12: Francia dio muchos mártires. La tinta de los carteles, la sangre de Berquin y las palabras de Farel son parte de una misma historia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Calvino al verse perseguido en París?",
+       "respuestaCorrecta": "Huyó por una ventana y siguió con el estudio y la predicación",
+       "distractores": [
+        "Se retractó de sus ideas",
+        "Se entregó a las autoridades según los dirigentes de la época",
+        "Se escondió sin hacer nada"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Se mantuvo como instrumento para una obra más amplia que la de los polemistas.",
+       "pergamino": "Paráfrasis del capítulo 12: Calvino, si bien capaz para la controversia, tenía una misión mayor que la de los bulliciosos defensores. Escapó de sus perseguidores y encontró refugio en casa de un labrador, desde donde siguió sirviendo a la causa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 21:19, ¿qué se posee con la paciencia?",
+       "respuestaCorrecta": "Las almas",
+       "distractores": [
+        "Las riquezas",
+        "Los reinos",
+        "La sabiduría"
+       ],
+       "referencia": "Lucas 21:19",
+       "explicacion": "La perseverancia es el sello de los fieles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la huida de Calvino:",
+       "secuenciaCorrecta": [
+        "Se denuncia a Calvino como hereje",
+        "Llegan los emisarios a su casa",
+        "Sus amigos lo ayudan a descolgarse por una ventana",
+        "Halla refugio en la choza de un labriego"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Dios protegió a quien estaba destinado a servirle en otras tierras.",
+       "pergamino": "Paráfrasis del capítulo 12: Calvino escapó por poco. Se trasladó a otros países, donde continuó su obra con la pluma y la predicación, mientras Francia seguía sufriendo."
+      }
+     ],
+     "dibujo": [
+      "...RRRRRRRRRRRR...",
+      "..RrrrrRRRRrrrrR..",
+      ".RrWWrrRRRRrrWWrR.",
+      ".RrWKrrrRRrrrKWrR.",
+      ".RrrrrrrRRrrrrrrR.",
+      "..RrrrWWRRWWrrrR..",
+      "..RRrrrrRRrrrrRR..",
+      "...RRRRRRRRRRRR...",
+      "....bbbbbbbbbb....",
+      "....b........b....",
+      "....bb......bb....",
+      ".....b......b.....",
+      ".....bb....bb.....",
+      "......bbbbbb......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La sangre como semilla",
+     "jefe": "LA PROCESIÓN DEL DESAGRAVIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un obispo con dosel y reliquias que encabeza una marcha frente a los condenados.",
+      "mentira": "«La pompa del culto y el espectáculo de los castigos apagarán la fe.»",
+      "comoVencerlo": "La sangre de los mártires fortalece a la iglesia (Ap 12:11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se organizó en París para expresar horror por los carteles?",
+       "respuestaCorrecta": "Una procesión con reliquias, dignatarios y ejecuciones",
+       "distractores": [
+        "Una asamblea para dialogar",
+        "Un concilio de teólogos",
+        "Una misa campal en silencio según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "El rey acompañó la procesión y juró exterminar la herejía.",
+       "pergamino": "Paráfrasis del capítulo 12: Una gran procesión recorrió la ciudad con reliquias y la hostia bajo dosel, escoltada por dignatarios. En cada parada se ejecutaba a un condenado. El rey prometió entregar a sus propios hijos si fueran contaminados por la herejía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:7):\n«He peleado la buena ____, he acabado la carrera, he guardado la fe.»",
+       "respuestaCorrecta": "batalla",
+       "distractores": [
+        "jornada",
+        "carga",
+        "obra"
+       ],
+       "referencia": "2 Timoteo 4:7",
+       "explicacion": "Los mártires franceses pudieron hacer suyas estas palabras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Las persecuciones destruyeron la fe reformada en Francia». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "No: la luz siguió avanzando en secreto y en el exilio",
+       "distractores": [
+        "Tiene razón: no quedó ningún creyente según los escribas",
+        "Solo sobrevivieron en la corte",
+        "Se unieron al papado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Los desterrados tradujeron obras al francés y llevaron la Biblia a su gente.",
+       "pergamino": "Paráfrasis del capítulo 12: Aunque la persecución parecía definitiva, los desterrados desde la frontera tradujeron escritos y la Biblia al francés, y esa literatura volvió a entrar al país y a abrir las puertas de ciudades que habían sido baluartes de Roma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:140, ¿cómo es la palabra de Jehová?",
+       "respuestaCorrecta": "Sumamente acendrada",
+       "distractores": [
+        "Oscura y difícil ya",
+        "Pasajera",
+        "Común"
+       ],
+       "referencia": "Salmos 119:140",
+       "explicacion": "Por eso los fieles la amaron incluso en la prisión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio francés:",
+       "secuenciaCorrecta": [
+        "Los reformadores predican el Evangelio",
+        "Roma desata una persecución sangrienta",
+        "Los desterrados difunden la Biblia en francés",
+        "La fe reformada se afianza en nuevas ciudades"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 12",
+       "explicacion": "Lo que se quiso destruir con fuego se multiplicó en el exilio.",
+       "pergamino": "Paráfrasis del capítulo 12: El capítulo muestra que la sangre de los fieles no fue estéril. Su ejemplo y la Biblia, difundida en el idioma del pueblo, mantuvieron viva la Reforma en Francia."
+      }
+     ],
+     "dibujo": [
+      "...N.N.N..N.N.N...",
+      "...N.N.N..N.N.N...",
+      "..NNNNNNNNNNNNNN..",
+      ".NNNNNNNNNNNNNNNN.",
+      "NNNKKNNKKKKNNKKNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      "NNNNKKKKNNKKKKNNNN",
+      "NNNKNNNNKKNNNNKNNN",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN..",
+      "...N.N.N..N.N.N...",
+      "...N.N.N..N.N.N...",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

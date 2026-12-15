@@ -59,6 +59,15 @@ grant execute on function public.borrar_mi_cuenta() to authenticated;
 
 Para probar en local: `VITE_SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... npx nuxt generate` (o `nuxt dev`).
 
+## Correo de confirmación (SMTP propio)
+El correo integrado de Supabase permite muy pocos envíos por hora y devuelve «Demasiados intentos». Está configurado un SMTP propio (Brevo, plan gratuito):
+- **Supabase > Authentication > Emails > SMTP Settings**: host `smtp-relay.brevo.com`, puerto `587`, usuario y clave SMTP de Brevo (la clave solo se guarda en Supabase, nunca en el repositorio), remitente verificado en Brevo.
+- **Authentication > Rate Limits**: se puede subir el límite de correos por hora (ahora 30).
+- No activar en Brevo el bloqueo de IP no autorizadas: las IP de Supabase cambian.
+- Plantilla **Confirm sign up** en español, con la imagen `https://jheremy-conca.github.io/PEREGRINO/img/portada.png` y el enlace `{{ .ConfirmationURL }}`.
+- Al abrir el enlace, el juego entra solo a la cuenta y limpia la dirección (`leerEnlace()` en `nube.js`).
+- Las claves caducan tras 90 días sin uso en Brevo: si dejan de salir correos, generar otra clave SMTP.
+
 ## Cómo funciona (para quien mantenga el código)
 
 - `juego/game/nube.js`: llamadas REST sin dependencias (`/auth/v1/signup`, `/auth/v1/token`, `/rest/v1/progreso`), sesión en `localStorage` (`pgu`), renovación del token y la fusión (`recogerLocal`, `fusionar`, `sincronizar`).

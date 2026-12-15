@@ -1,0 +1,1198 @@
+{
+ "_nota": "Los dibujos de jefes los hace herramientas/jefes_unicos.py. Preguntas y pergaminos son paráfrasis propia de Patriarcas y profetas; no se copia texto del libro.",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "El origen del mal",
+   "nombreCorto": "LUCIFER, EL QUERUBÍN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Trono del Amor",
+   "fuente": "Capítulo 1 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "El gobierno de Dios descansa en justicia y misericordia; su ley es amor.",
+   "piezaReferencia": "Salmos 89:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El amor que sostiene el cielo",
+     "jefe": "EL DIOS DISTANTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra sentada en un trono lejano, con el rostro de piedra y las manos cruzadas.",
+      "mentira": "«Dios es un gobernante frío que impone leyes porque sí.»",
+      "comoVencerlo": "Dios es amor: su ley, su trono y su obra de creación son expresión de ese amor (1 Jn 4:8)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 1, ¿cuál es el fundamento del gobierno de Dios?",
+       "respuestaCorrecta": "La ley del amor",
+       "distractores": [
+        "El poder que impone obediencia",
+        "La ley del más fuerte entre los ángeles",
+        "Un orden que nunca puede explicarse"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Su naturaleza y su ley son amor: de ahí nace la felicidad de todos los seres creados.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios es amor y su gobierno descansa en la ley del amor. La felicidad de todos los seres depende de su acuerdo con los principios de justicia de esa ley."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 4:8):\n«El que no ama, no conoce á Dios; porque Dios es ____.»",
+       "respuestaCorrecta": "amor",
+       "distractores": [
+        "luz",
+        "paz",
+        "verdad"
+       ],
+       "referencia": "1 Juan 4:8",
+       "explicacion": "Todo lo que Dios hace brota de su carácter de amor."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Quién compartía con el Padre sus designios, siendo uno con Él?",
+       "respuestaCorrecta": "Cristo, el Verbo",
+       "distractores": [
+        "Gabriel, el ángel mensajero",
+        "Lucifer, el querubín cubridor",
+        "Miguel, el príncipe de los ángeles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Cristo, el Unigénito, era uno con el Padre en naturaleza, carácter y propósitos.",
+       "pergamino": "Paráfrasis del capítulo 1: Antes de que existiera cualquier criatura, el Hijo estaba con el Padre. Solo él podía penetrar en todos sus designios y fines."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Colosenses 1:16, ¿por medio de quién fueron creadas todas las cosas, incluidos tronos y potestades?",
+       "respuestaCorrecta": "Por Cristo y para él",
+       "distractores": [
+        "Por los ángeles y para ellos mismos",
+        "Por Lucifer y para el cielo entero",
+        "Por la naturaleza y para el tiempo"
+       ],
+       "referencia": "Colosenses 1:16",
+       "explicacion": "Cristo creó a los seres celestiales y es el centro de todo lo creado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo era el cielo antes de que apareciera el pecado:",
+       "secuenciaCorrecta": [
+        "Dios es amor y su ley es amor",
+        "Cristo y el Padre obran juntos en la creación",
+        "Los ángeles sirven a Dios con alegría y libertad",
+        "Reina una perfecta armonía en todo el universo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Mientras todos reconocieron la lealtad del amor, no había una nota discordante.",
+       "pergamino": "Paráfrasis del capítulo 1: El Creador no halla placer en una obediencia forzada: otorgó libre albedrío para que todos le sirvieran voluntariamente. Mientras el amor de Dios fue supremo, el cielo vivió en armonía."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Un querubín que se enalteció",
+     "jefe": "LA ENVIDIA DEL PORTALUZ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ángel de corona dorada y alas resplandecientes cuyos ojos miran de reojo el trono de otro.",
+      "mentira": "«¿Por qué él y no yo? Merezco la honra que reciben.»",
+      "comoVencerlo": "Toda su gloria venía de Dios; la gratitud lo habría guardado, pero el orgullo lo hundió (Ez 28:15)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lugar ocupaba Lucifer antes de pecar, según el capítulo 1?",
+       "respuestaCorrecta": "El de querubín cubridor, el más honrado después de Cristo",
+       "distractores": [
+        "El de simple mensajero entre los mundos recién creados",
+        "El de ayudante de los ángeles guardianes del trono",
+        "El de ángel que custodiaba el huerto del Edén y la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Era santo e inmaculado y estaba en la presencia del Creador.",
+       "pergamino": "Paráfrasis del capítulo 1: Lucifer, el «hijo de la mañana», era el principal de los querubines. Los rayos de gloria que envolvían a Dios caían sobre él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 28:15):\n«Perfecto eras en todos tus caminos desde el día que fuiste criado, hasta que se halló en ti ____.»",
+       "respuestaCorrecta": "maldad",
+       "distractores": [
+        "envidia",
+        "sombra",
+        "tristeza"
+       ],
+       "referencia": "Ezequiel 28:15",
+       "explicacion": "El pecado nació en un ser perfecto que abusó de la libertad que Dios le dio."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada rasgo de Lucifer con lo que reveló:",
+       "pares": [
+        [
+         "Lo que codició",
+         "El homenaje debido solo al Creador"
+        ],
+        [
+         "A quiénes confundió",
+         "A ángeles que confiaban en él"
+        ],
+        [
+         "Cómo se presentó",
+         "Como defensor de la libertad de todos"
+        ],
+        [
+         "Su fin verdadero",
+         "Disputar la supremacía del Hijo de Dios"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Su aparente celo por el bien escondía el deseo de ocupar el lugar de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 1: Lucifer disfrazó su ambición de interés por la libertad de los ángeles. En realidad quería para sí la gloria y la autoridad que solo pertenecían a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 14:14, ¿a quién deseó parecerse Lucifer?",
+       "respuestaCorrecta": "Al Altísimo",
+       "distractores": [
+        "A los ángeles más fieles",
+        "Al Hijo del hombre",
+        "A los príncipes de los mundos"
+       ],
+       "referencia": "Isaías 14:14",
+       "explicacion": "Quiso la posición que solo Dios ocupa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descenso de Lucifer:",
+       "secuenciaCorrecta": [
+        "Deseó ensalzarse a sí mismo",
+        "Se resistió a la amonestación amorosa de Cristo",
+        "Se afirmó en su rebelión y sembró descontento",
+        "Se convirtió en Satanás, el adversario"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Cada paso rechazado fue una oportunidad de volver.",
+       "pergamino": "Paráfrasis del capítulo 1: Poco a poco anheló la gloria de Dios. Aun cuando el Hijo le presentó la bondad del Creador y la santidad de su ley, la advertencia solo despertó resistencia, hasta que se convirtió en Satanás, el «adversario»."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El engaño en los atrios celestiales",
+     "jefe": "EL LISONJERO DE LAS HUESTES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz suave con forma de ángel brillante, que sonríe mientras reparte dudas como regalos.",
+      "mentira": "«Los ángeles son tan sabios que no necesitan ley.»",
+      "comoVencerlo": "La confianza en Dios es la defensa: el engaño solo prospera cuando se calla la verdad (Sal 145:17)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ocultó Lucifer sus propósitos al comienzo?",
+       "respuestaCorrecta": "Con una aparente reverencia a Dios y celo por la paz",
+       "distractores": [
+        "Con una declaración abierta de guerra contra el trono",
+        "Con un silencio total delante de todos los ángeles",
+        "Con una retirada inmediata hacia otro de los mundos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Fingía defender la lealtad mientras sembraba la disensión.",
+       "pergamino": "Paráfrasis del capítulo 1: Por algún tiempo trabajó con misteriosa reserva. Aseguraba querer preservar la armonía mientras alimentaba en secreto el descontento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué insinuó acerca de la ley a los ángeles, según el capítulo 1?",
+       "respuestaCorrecta": "Que su propia sabiduría bastaba y no necesitaban restricciones",
+       "distractores": [
+        "Que la ley debía endurecerse para dar mayor seguridad al cielo",
+        "Que la ley servía solo para los habitantes de los otros mundos",
+        "Que la ley ya había sido abolida en el cielo hacía mucho"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Sugirió que errar era imposible para ellos, como para el mismo Dios.",
+       "pergamino": "Paráfrasis del capítulo 1: Lucifer dijo que las leyes eran para los mundos, pero que los ángeles, más elevados, no las necesitaban: su sabiduría los guiaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 145:17):\n«Justo es Jehová en todos sus caminos, y misericordioso en todas sus ____.»",
+       "respuestaCorrecta": "obras",
+       "distractores": [
+        "leyes",
+        "palabras",
+        "mandatos"
+       ],
+       "referencia": "Salmos 145:17",
+       "explicacion": "Frente a las acusaciones de Satanás, el carácter de Dios queda a salvo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué medios podía usar Satanás que Dios no puede usar?",
+       "respuestaCorrecta": "La lisonja y el engaño",
+       "distractores": [
+        "La verdad a medias y el silencio calculado",
+        "La persuasión sincera y la súplica humilde",
+        "La razón clara y las pruebas evidentes de su obra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Dios solo emplea medios compatibles con la verdad y la justicia.",
+       "pergamino": "Paráfrasis del capítulo 1: El Creador solo usa medios justos. Satanás, en cambio, usó la lisonja y la mentira para torcer las declaraciones más claras de Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la rebelión en el cielo:",
+       "secuenciaCorrecta": [
+        "Se insinúan dudas acerca de la ley",
+        "Crece el descontento en secreto",
+        "Se acusa a Dios de la discordia",
+        "El descontento se vuelve rebelión abierta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Cada paso se apoyó en medias verdades presentadas como bien.",
+       "pergamino": "Paráfrasis del capítulo 1: Satanás atribuyó al gobierno de Dios la discordia que él mismo había causado. Dios le permitió desarrollar sus planes para que su verdadera naturaleza fuera vista por todos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Por qué Dios permitió el conflicto",
+     "jefe": "LA DUDA DE LA JUSTICIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza de vidrio opaco que parece inclinada sin que nadie vea su peso.",
+      "mentira": "«Si Dios es bueno, debió destruir a Satanás en el acto.»",
+      "comoVencerlo": "El tiempo mostró el fruto del pecado; así la justicia de Dios quedó clara para todos (Sal 97:2)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios debió destruir a Satanás enseguida». ¿Qué responde el capítulo 1?",
+       "respuestaCorrecta": "Muchos habrían servido por temor y no por amor",
+       "distractores": [
+        "Dios no tenía poder suficiente para detenerlo a tiempo",
+        "Satanás ya se había arrepentido en secreto delante de todos",
+        "Los ángeles leales pidieron que se le dejara en el cielo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Solo el servicio nacido del amor es aceptable a Dios.",
+       "pergamino": "Paráfrasis del capítulo 1: Si Satanás hubiera sido suprimido de inmediato, algunos habrían servido por miedo. Hacía falta que se viera hasta dónde lleva la rebelión."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 4:6):\n«Mas él da mayor gracia. Por esto dice: Dios resiste á los ____, y da gracia á los humildes.»",
+       "respuestaCorrecta": "soberbios",
+       "distractores": [
+        "prudentes",
+        "poderosos",
+        "rebeldes"
+       ],
+       "referencia": "Santiago 4:6",
+       "explicacion": "La soberbia de Lucifer lo apartó de la gracia que Dios da a los humildes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sería la historia de la rebelión para el universo, según el capítulo 1?",
+       "respuestaCorrecta": "Una lección y una salvaguardia permanentes contra el pecado",
+       "distractores": [
+        "Un secreto que quedará guardado solo en el cielo para siempre",
+        "Una historia que se irá olvidando con el paso de los siglos",
+        "Un simple juego de ideas sin consecuencias reales a futuro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Dios ve el fin desde el principio y cuida a los seres santos del engaño.",
+       "pergamino": "Paráfrasis del capítulo 1: La rebelión de Satanás será un testimonio perpetuo de la naturaleza del pecado. Servirá para que los seres santos no se dejen engañar ni sufran sus consecuencias."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 97:2, ¿qué es el asiento del trono de Dios, aun entre nube y oscuridad?",
+       "respuestaCorrecta": "Justicia y juicio",
+       "distractores": [
+        "Misterio y silencio",
+        "Fuerza y temor",
+        "Orgullo y gloria"
+       ],
+       "referencia": "Salmos 97:2",
+       "explicacion": "Aunque se vean nubes, su trono no cambia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que mostrará el gran conflicto al universo:",
+       "secuenciaCorrecta": [
+        "Satanás desarrolla plenamente sus principios",
+        "Se ve el fruto de abandonar la ley de Dios",
+        "Quedan establecidas la justicia y la misericordia divinas",
+        "Los seres santos permanecen guardados para siempre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 1",
+       "explicacion": "Al final, leales y desleales entenderán que Dios obró con justicia.",
+       "pergamino": "Paráfrasis del capítulo 1: El experimento de la rebelión demostrará qué ocurre inevitablemente al desechar la autoridad divina. Entonces todos los habitantes del universo entenderán la justicia de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "La creación",
+   "nombreCorto": "ADÁN Y EVA, EN EL EDÉN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Árbol de la Vida",
+   "fuente": "Capítulo 2 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "Dios creó al hombre a su imagen y puso en el Edén un árbol de vida.",
+   "piezaReferencia": "Génesis 1:27",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La obra de la Palabra",
+     "jefe": "EL AZAR SIN AUTOR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube de polvo y números que gira sola y se atribuye todo sin mostrar un rostro.",
+      "mentira": "«Todo surgió por casualidad; no hay Creador ni propósito.»",
+      "comoVencerlo": "Dios dijo, y fue hecho: el mundo salió de su mano, bello y bueno (Sal 33:6)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 2, ¿cómo era la tierra al salir de las manos del Creador?",
+       "respuestaCorrecta": "Sumamente hermosa, sin pantanos ni desiertos estériles",
+       "distractores": [
+        "Una tierra árida que el hombre debía transformar",
+        "Una tierra escarpada con abismos y precipicios por doquier",
+        "Una tierra cubierta de agua y sin vegetación alguna"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "No había señales de maldición; todo era claro, fértil y saludable.",
+       "pergamino": "Paráfrasis del capítulo 2: Al salir de las manos de Dios la tierra presentaba montañas, llanuras, ríos y lagos, con fértil suelo y vegetación. Ni pantanos ni desiertos estériles afeaban el paisaje."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 33:6):\n«Por la ____ de Jehová fueron hechos los cielos, y todo el ejército de ellos por el espíritu de su boca.»",
+       "respuestaCorrecta": "palabra",
+       "distractores": [
+        "mandato",
+        "voluntad",
+        "sabiduría"
+       ],
+       "referencia": "Salmos 33:6",
+       "explicacion": "La creación fue obra de la voz de Dios."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Quién estaba presente y se regocijó al ver surgir la tierra?",
+       "respuestaCorrecta": "La hueste angélica",
+       "distractores": [
+        "Los patriarcas y sus familias",
+        "Los demás mundos ya caídos en pecado",
+        "Las criaturas de los mares y las aves"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Los ángeles se gozaron en las obras de Dios, y las estrellas del alba cantaban.",
+       "pergamino": "Paráfrasis del capítulo 2: Una vez creada la tierra, la hueste angélica presenció la escena con deleite y se regocijó en las maravillosas obras de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Job 38:7, ¿qué hacían las estrellas del alba y los hijos de Dios cuando fue puesto el fundamento de la tierra?",
+       "respuestaCorrecta": "Alababan y se regocijaban",
+       "distractores": [
+        "Callaban asombrados ante su obra",
+        "Escondían el rostro avergonzados",
+        "Pedían nuevas respuestas al Creador"
+       ],
+       "referencia": "Job 38:7",
+       "explicacion": "La creación fue recibida con himnos de alegría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se completó la creación de la tierra:",
+       "secuenciaCorrecta": [
+        "La tierra se llenó de vegetación y vida animal",
+        "Dios introdujo al hombre como corona de la creación",
+        "Dios le dio dominio sobre lo que sus ojos veían",
+        "El Creador contempló todo: era bueno en gran manera"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "La creación fue completa y perfecta en seis días.",
+       "pergamino": "Paráfrasis del capítulo 2: Primero se preparó la tierra con vida vegetal y animal; después se puso al hombre como corona de la obra y se le dio dominio. Dios vio todo lo que había hecho y era bueno en gran manera."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Imagen de Dios, no fruto de la evolución",
+     "jefe": "LA EVOLUCIÓN SIN DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una escalera de siluetas que sube de un charco hasta el hombre, sin nadie que la sostenga.",
+      "mentira": "«Eres el resultado de un lento ascenso de formas inferiores.»",
+      "comoVencerlo": "El hombre fue creado a imagen de Dios; Adán fue «hijo de Dios» (Gn 1:27; Lc 3:38)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 2, ¿de dónde viene el origen de la raza humana?",
+       "respuestaCorrecta": "Del Creador, que lo hizo a su imagen",
+       "distractores": [
+        "De formas inferiores que ascendieron lentamente",
+        "De los ángeles, que lo formaron del polvo",
+        "De la tierra, que lo produjo por sí misma sin Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "La Escritura expone con claridad este origen y no deja lugar a error.",
+       "pergamino": "Paráfrasis del capítulo 2: El relato divino es tan claro que no da lugar a conclusiones erróneas. Dios creó al hombre a su propia imagen; no hay misterio en esto ni fundamento para una evolución lenta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 3:38):\n«Que fué de Cainán, que fué de Enós, que fué de Seth, que fué de Adam, que fué de ____.»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "Enós",
+        "Cainán",
+        "Jared"
+       ],
+       "referencia": "Lucas 3:38",
+       "explicacion": "Adán es llamado hijo de Dios, no descendiente de formas inferiores."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada rasgo del hombre al crearlo con su significado:",
+       "pares": [
+        [
+         "Imagen de Dios",
+         "Semejanza exterior y de carácter"
+        ],
+        [
+         "Naturaleza",
+         "En armonía con la voluntad divina"
+        ],
+        [
+         "Mente",
+         "Capaz de comprender lo divino"
+        ],
+        [
+         "Apetitos",
+         "Bajo el dominio de la razón"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "El hombre era santo y feliz de llevar la imagen de su Creador.",
+       "pergamino": "Paráfrasis del capítulo 2: El hombre debía llevar la imagen de Dios en semejanza exterior y en carácter. Su mente comprendía lo divino, sus afectos eran puros y sus apetitos obedecían a la razón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el Salmo 8:6, ¿qué hizo Dios con el hombre respecto a las obras de sus manos?",
+       "respuestaCorrecta": "Lo hizo señorear sobre ellas",
+       "distractores": [
+        "Lo hizo siervo y esclavo de ellas",
+        "Lo hizo ajeno e indiferente a ellas",
+        "Lo hizo igual a todas ellas en dignidad"
+       ],
+       "referencia": "Salmos 8:6",
+       "explicacion": "El hombre fue constituido representante de Dios en la tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo era la pareja al salir de las manos de Dios:",
+       "secuenciaCorrecta": [
+        "Elevada estatura y perfecta simetría",
+        "Rostro con el tinte rosado de la salud",
+        "Sin vestidura artificial, envueltos de luz y gloria",
+        "Mientras obedecieran, ese atavío los revistió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Su vestidura de luz era señal de su inocencia y obediencia.",
+       "pergamino": "Paráfrasis del capítulo 2: Adán era de gran estatura y perfecta forma; Eva, algo más baja, de noble belleza. No llevaban vestidos artificiales, sino una envoltura de luz como la de los ángeles, mientras obedecieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La primera boda",
+     "jefe": "EL MENOSPRECIO DEL HOGAR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre de brazos cruzados que mira a su esposa con altivez desde una silla alta.",
+      "mentira": "«La mujer es inferior; el matrimonio es solo una costumbre humana.»",
+      "comoVencerlo": "Dios formó a Eva del costado de Adán para estar a su lado, no bajo sus pies (Gn 2:18)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se dio a Adán una compañera, según el capítulo 2?",
+       "respuestaCorrecta": "Porque no es bueno que el hombre esté solo",
+       "distractores": [
+        "Porque los ángeles se habían retirado del Edén",
+        "Porque necesitaba un siervo para el huerto",
+        "Porque los animales lo habían rechazado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "El hombre fue creado con naturaleza sociable.",
+       "pergamino": "Paráfrasis del capítulo 2: Ni las bellas escenas del Edén ni la comunión con los ángeles podían dar al hombre perfecta felicidad. Hacía falta alguien de su misma naturaleza a quien amar y de quien ser amado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:18):\n«Y dijo Jehová Dios: No es bueno que el hombre esté ____; haréle ayuda idónea para él.»",
+       "respuestaCorrecta": "solo",
+       "distractores": [
+        "triste",
+        "débil",
+        "rico"
+       ],
+       "referencia": "Génesis 2:18",
+       "explicacion": "Dios proveyó una ayuda idónea, alguien que le correspondía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa que Eva fuera tomada de una costilla del costado de Adán?",
+       "respuestaCorrecta": "Que debía estar a su lado como su igual, amada",
+       "distractores": [
+        "Que debía dominarlo como cabeza del hogar entero",
+        "Que debía quedar bajo sus pies como un ser inferior",
+        "Que debía vivir apartada de él en el huerto del Edén"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Ni cabeza que domina ni ser humillado: una unión de amor y simpatía.",
+       "pergamino": "Paráfrasis del capítulo 2: Eva no fue tomada de la cabeza para dominarlo ni de los pies para ser hollada, sino del costado: para estar junto a él como su igual, para ser amada y protegida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 2:24, ¿qué serán el hombre y su mujer?",
+       "respuestaCorrecta": "Una sola carne",
+       "distractores": [
+        "Dos casas separadas por dos caminos",
+        "Un solo nombre y dos herencias distintas",
+        "Una sola tienda con dos señores de por vida"
+       ],
+       "referencia": "Génesis 2:24",
+       "explicacion": "El matrimonio une a los dos en una íntima unión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que el capítulo dice del matrimonio:",
+       "secuenciaCorrecta": [
+        "Dios celebró la primera boda en el Edén",
+        "El matrimonio tiene como autor al Creador del universo",
+        "Es una de las dos instituciones que Adán llevó al salir",
+        "Bien cuidado, protege la pureza y la felicidad humanas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Cuando se obedecen los principios divinos, el matrimonio es una bendición.",
+       "pergamino": "Paráfrasis del capítulo 2: Dios celebró la primera boda, de modo que el matrimonio tiene por autor al Creador. Fue una de las dos instituciones que Adán llevó consigo al salir del paraíso, y bien vivido salvaguarda la felicidad y la pureza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El sábado, memorial de la creación",
+     "jefe": "EL DÍA SIN DESCANSO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura sin rostro corre con un reloj en la mano y nunca se sienta a contemplar.",
+      "mentira": "«No tienes tiempo para detenerte y recordar a tu Creador.»",
+      "comoVencerlo": "El séptimo día fue bendecido y santificado en el Edén, para toda la humanidad (Gn 2:3)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El sábado es solo para los judíos». ¿Qué enseña el capítulo 2?",
+       "respuestaCorrecta": "Se instituyó en el Edén para toda la humanidad",
+       "distractores": [
+        "Se dio por primera vez en el Sinaí a un solo pueblo",
+        "Se estableció después de la caída como castigo",
+        "Se instituyó para que Israel recordara su libertad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Nada en la institución limitaba su observancia a un solo pueblo.",
+       "pergamino": "Paráfrasis del capítulo 2: El sábado fue confiado a Adán, padre y representante de toda la familia humana. Era enteramente conmemorativo y fue dado para toda la humanidad: no limitaba su observancia a un solo pueblo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:3):\n«Y bendijo Dios al día séptimo, y ____lo, porque en él reposó de toda su obra que había Dios criado y hecho.»",
+       "respuestaCorrecta": "santificó",
+       "distractores": [
+        "estableció",
+        "recomendó",
+        "proclamado"
+       ],
+       "referencia": "Génesis 2:3",
+       "explicacion": "Dios apartó el séptimo día como día de descanso para el hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué descansó Dios el séptimo día, según el capítulo 2?",
+       "respuestaCorrecta": "Satisfecho con los frutos de su sabiduría",
+       "distractores": [
+        "Fatigado tras su obra de seis días de trabajo",
+        "Porque ya no podía crear más mundos nuevos",
+        "Porque los ángeles lo habían pedido así"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "Dios descansó como quien contempla complacido su obra perfecta.",
+       "pergamino": "Paráfrasis del capítulo 2: Dios descansó, no como quien estuviera fatigado, sino satisfecho con los frutos de su sabiduría y bondad y con las manifestaciones de su gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 19:1, ¿qué cuentan los cielos?",
+       "respuestaCorrecta": "La gloria de Dios",
+       "distractores": [
+        "Los años de la tierra",
+        "La sabiduría del hombre",
+        "El poder de las estrellas"
+       ],
+       "referencia": "Salmos 19:1",
+       "explicacion": "La naturaleza habla de su Creador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el propósito del sábado desde el Edén:",
+       "secuenciaCorrecta": [
+        "Dios reposó, bendijo y santificó el séptimo día",
+        "Adán lo recibió como representante de toda la humanidad",
+        "El hombre deja sus intereses para contemplar la creación",
+        "Su corazón se llena de gratitud y reverencia al Creador"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 2",
+       "explicacion": "El sábado señala siempre hacia el que lo creó todo.",
+       "pergamino": "Paráfrasis del capítulo 2: Al bendecir el séptimo día Dios estableció un recordativo de su obra creadora. Observarlo es reconocer al Creador como soberano, dejar a un lado los propios intereses y meditar en su poder y bondad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "La tentación y la caída",
+   "nombreCorto": "LA SERPIENTE DEL EDÉN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Vestidura de Pieles",
+   "fuente": "Capítulo 3 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Dios vistió a la pareja caída con pieles: promesa de un Redentor que cubriría su culpa.",
+   "piezaReferencia": "Génesis 3:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una sola prohibición",
+     "jefe": "EL ENVIDIOSO DEL EDÉN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra alada que acecha tras el árbol prohibido, con ojos de oro y sonrisa fría.",
+      "mentira": "«Si les quito la confianza en Dios, caerán como yo caí.»",
+      "comoVencerlo": "Mientras obedecieran, ni todos los demonios podrían dañarlos: la obediencia era su defensa (Gn 2:17)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué buscó Satanás la ruina de Adán y Eva, según el capítulo 3?",
+       "respuestaCorrecta": "Por envidia de la paz que había perdido",
+       "distractores": [
+        "Por temor a que ocuparan su lugar en el cielo",
+        "Por orden de los ángeles que dirigían otros mundos",
+        "Por simple curiosidad acerca de la naturaleza humana"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Quiso cambiar su amor en desconfianza y deshonrar al Creador.",
+       "pergamino": "Paráfrasis del capítulo 3: No pudiendo continuar su rebelión en el cielo, vio en la felicidad del Edén el deleite que había perdido. Movido por la envidia, resolvió inducirlos a desobedecer."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:17):\n«Mas del árbol de ciencia del bien y del mal no comerás de él; porque el día que de él comieres, ____.»",
+       "respuestaCorrecta": "morirás",
+       "distractores": [
+        "vivirás",
+        "sufrirás",
+        "perderás"
+       ],
+       "referencia": "Génesis 2:17",
+       "explicacion": "La prohibición tenía una consecuencia clara: la muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se enseñó a Adán y Eva sobre la ley de Dios?",
+       "respuestaCorrecta": "Que es tan santa como Dios y refleja su amor",
+       "distractores": [
+        "Que era una carga pasajera hasta que maduraran",
+        "Que solo regía para los ángeles y no para los hombres",
+        "Que podía cambiarse según las necesidades de cada época"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "La ley es revelación de su voluntad y expresión de su amor y sabiduría.",
+       "pergamino": "Paráfrasis del capítulo 3: La ley de Dios es tan santa como él mismo: revelación de su voluntad, reflejo de su carácter y expresión de su amor y sabiduría. Solo el hombre está sujeto a ella como ley moral."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Quiénes advirtieron a la pareja del peligro que los amenazaba?",
+       "respuestaCorrecta": "Mensajeros celestiales",
+       "distractores": [
+        "Los animales del huerto",
+        "Sus propios hijos mayores",
+        "Los patriarcas posteriores"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Les contaron la caída de Satanás y la naturaleza del gobierno divino.",
+       "pergamino": "Paráfrasis del capítulo 3: Mensajeros celestiales acudieron a presentarles la historia de la caída de Satanás y sus maquinaciones, y les explicaron ampliamente la naturaleza del gobierno divino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia que recibió la pareja:",
+       "secuenciaCorrecta": [
+        "Honren la ley de Dios, único medio del orden y la equidad",
+        "Una sola prohibición probará su obediencia y su amor",
+        "Satanás solo podrá acercarse junto al árbol prohibido",
+        "Si resisten las primeras insinuaciones, estarán seguros"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Obedecer era la defensa; ceder depravaría su naturaleza.",
+       "pergamino": "Paráfrasis del capítulo 3: El árbol era una prueba de obediencia y amor. Satanás solo podría acercarse junto al árbol, y si rechazaban firmemente sus primeras insinuaciones estarían tan seguros como los ángeles."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El disfraz de la serpiente",
+     "jefe": "LA SERPIENTE DE ORO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una serpiente alada de brillo dorado, posada entre los frutos del árbol prohibido.",
+      "mentira": "«No es peligroso: es solo un ser hermoso y amable.»",
+      "comoVencerlo": "El enemigo se disfraza de hermosura y sabiduría; hay que huir, no escuchar (Gn 3:1)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué eligió Satanás a la serpiente como instrumento?",
+       "respuestaCorrecta": "Era bella e inteligente: un disfraz adecuado",
+       "distractores": [
+        "Era el animal más feroz y temido del huerto del Edén",
+        "Era la criatura que Dios había maldecido de antemano",
+        "Era la única criatura capaz de entrar al huerto sin permiso"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Antes de la maldición, la serpiente era bella y admirada.",
+       "pergamino": "Paráfrasis del capítulo 3: La serpiente era uno de los seres más inteligentes y bellos de la tierra; tenía alas y brillaba como oro bruñido. Era un disfraz apropiado para engañar sin ser advertido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:4):\n«Entonces la serpiente dijo á la mujer: No ____;»",
+       "respuestaCorrecta": "moriréis",
+       "distractores": [
+        "viviréis",
+        "caeréis",
+        "dudaréis"
+       ],
+       "referencia": "Génesis 3:4",
+       "explicacion": "La primera mentira: negar la consecuencia de desobedecer."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada paso de Eva con lo que revela:",
+       "pares": [
+        [
+         "Se alejó de Adán",
+         "Desdeñó la advertencia de los ángeles"
+        ],
+        [
+         "Miró el árbol",
+         "Se preguntó por qué Dios lo vedó"
+        ],
+        [
+         "Oyó a la serpiente",
+         "Se maravilló en vez de huir"
+        ],
+        [
+         "Confió en sí misma",
+         "Creyó tener sabiduría para resistir"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "La caída empezó antes de comer: con pequeños descuidos del corazón.",
+       "pergamino": "Paráfrasis del capítulo 3: Los ángeles pidieron a Eva que no se separara de su esposo. Ella se alejó, desechó su temor, miró con curiosidad el árbol y, en vez de huir, escuchó a la serpiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 3:1, ¿cómo empezó la serpiente su tentación?",
+       "respuestaCorrecta": "Preguntando si Dios había prohibido todo árbol",
+       "distractores": [
+        "Prometiendo oro y riquezas a Adán y a Eva",
+        "Amenazando con la muerte a quien no la obedeciera",
+        "Negando que existiera un Creador en el huerto del Edén"
+       ],
+       "referencia": "Génesis 3:1",
+       "explicacion": "Sembró la duda sobre la palabra de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la tentación de Eva:",
+       "secuenciaCorrecta": [
+        "Se separó de su esposo y miró el árbol",
+        "La serpiente puso en duda la bondad de Dios",
+        "Le aseguró que no moriría y que sería como Dios",
+        "Vio que el fruto era bueno, lo tomó y comió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Ver, codiciar, tomar: así avanza todo pecado.",
+       "pergamino": "Paráfrasis del capítulo 3: Eva se alejó de Adán y se detuvo ante el árbol. La serpiente cuestionó la bondad de Dios, negó la muerte y prometió una sabiduría mayor. Entonces Eva vio que el fruto era bueno, lo tomó y comió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La caída de Adán",
+     "jefe": "EL AMOR MAL ORDENADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre sostiene un fruto en una mano y la de su esposa en la otra, sin soltar ninguna.",
+      "mentira": "«Primero está la persona amada; luego, el mandamiento.»",
+      "comoVencerlo": "Ninguna lealtad humana debe sustituir la lealtad a Dios; él puede proveer lo que perdemos (Gn 3:9)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué comió Adán el fruto, según el capítulo 3?",
+       "respuestaCorrecta": "Porque no soportó separarse de Eva",
+       "distractores": [
+        "Porque la serpiente lo obligó con amenazas",
+        "Porque creyó que el fruto le daría la vida eterna",
+        "Porque desconocía por completo la prohibición"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "El amor a Eva sofocó su lealtad al Creador.",
+       "pergamino": "Paráfrasis del capítulo 3: Adán comprendió que Eva había violado el mandamiento. Olvidó todas sus bendiciones: el amor, la gratitud y la lealtad al Creador fueron sofocados por el amor a Eva."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:9):\n«Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde ____ tú?»",
+       "respuestaCorrecta": "estás",
+       "distractores": [
+        "vienes",
+        "vas",
+        "eres"
+       ],
+       "referencia": "Génesis 3:9",
+       "explicacion": "Dios buscó al pecador antes de juzgarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sintieron al pecar, según el capítulo 3?",
+       "respuestaCorrecta": "Remordimiento, temor y desnudez del alma",
+       "distractores": [
+        "Una paz mayor y una libertad nueva",
+        "Gozo por el conocimiento adquirido",
+        "Indiferencia, porque no notaron ningún cambio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "El manto de luz desapareció y quisieron cubrirse.",
+       "pergamino": "Paráfrasis del capítulo 3: El amor y la paz desaparecieron; en su lugar vinieron el remordimiento, el temor al futuro y la desnudez del alma. El manto de luz se fue y hicieron delantales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 3:12, ¿a quién culpó Adán de su pecado?",
+       "respuestaCorrecta": "A la mujer que Dios le dio",
+       "distractores": [
+        "A la serpiente que lo tentó",
+        "Al fruto, por su belleza",
+        "Solo a sí mismo con arrepentimiento"
+       ],
+       "referencia": "Génesis 3:12",
+       "explicacion": "Culpó a Eva y, de forma indirecta, a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reacción de la pareja cuando Dios los llamó:",
+       "secuenciaCorrecta": [
+        "Se escondieron aterrorizados en el lugar más apartado",
+        "Adán respondió que tuvo miedo y se escondió",
+        "Adán culpó a su esposa y, en el fondo, a Dios",
+        "Eva culpó a la serpiente que la engañó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "En vez de confesar, se justificaron.",
+       "pergamino": "Paráfrasis del capítulo 3: El espíritu de autojustificación se originó en el padre de la mentira. En vez de confesar humildemente, culparon a otros, a las circunstancias y a Dios mismo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Consecuencias y promesa",
+     "jefe": "LA MUERTE SIN REMEDIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta cerrada con espadas de luz y un jardín que se aleja entre la bruma.",
+      "mentira": "«El pecado fue pequeño; ya no hay esperanza.»",
+      "comoVencerlo": "Dios sentenció, pero también prometió: la simiente de la mujer heriría la cabeza del enemigo (Gn 3:15)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Fue un castigo excesivo por un pecado tan pequeño». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Lo leve de la prohibición agravó el pecado",
+       "distractores": [
+        "Que Dios actuó con ira y sin considerar su amor",
+        "Que Adán no conocía la prohibición ni su castigo",
+        "Que la prueba era demasiado dura para ellos dos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Quien no resiste lo mínimo no resistiría lo mayor.",
+       "pergamino": "Paráfrasis del capítulo 3: Dios no señaló a Adán una prueba severa. La misma levedad de la prohibición hizo al pecado sumamente grave: si no pudo resistir la más ínfima, tampoco una mayor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 6:23):\n«Porque la paga del ____ es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.»",
+       "respuestaCorrecta": "pecado",
+       "distractores": [
+        "engaño",
+        "orgullo",
+        "mundo"
+       ],
+       "referencia": "Romanos 6:23",
+       "explicacion": "La sentencia sigue vigente, pero el don de Dios es la vida eterna."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 3:15, ¿qué pondría Dios entre la serpiente y la mujer?",
+       "respuestaCorrecta": "Enemistad",
+       "distractores": [
+        "Amistad",
+        "Silencio",
+        "Un pacto de paz"
+       ],
+       "referencia": "Génesis 3:15",
+       "explicacion": "Es la primera promesa del Redentor: derrota de Satanás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibieron Adán y Eva al salir, según el capítulo 3?",
+       "respuestaCorrecta": "Vestidos de pieles que Dios les proveyó",
+       "distractores": [
+        "Una tierra fértil sin espinos y cardos",
+        "Un ángel que los guiaba en la nueva tierra",
+        "Frutos del árbol de la vida para el camino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "Dios proveyó su protección misericordiosamente.",
+       "pergamino": "Paráfrasis del capítulo 3: Dios, misericordioso, les dio vestidos de pieles para protegerlos de los extremos del calor y del frío. Ellos vieron en las hojas caídas los primeros signos de la decadencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que sucedió tras la caída:",
+       "secuenciaCorrecta": [
+        "Dios sentenció a la serpiente, a Eva y a Adán",
+        "Se les dijo que su naturaleza se había depravado",
+        "Salieron del Edén con humildad e inenarrable tristeza",
+        "Querubines custodiaron el árbol de la vida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 3",
+       "explicacion": "No existe pecador inmortal: la barrera protegió de perpetuar el mal.",
+       "pergamino": "Paráfrasis del capítulo 3: Tras las sentencias, a la pareja se le explicó que su naturaleza se había depravado. Salieron del Edén y ángeles resplandecientes custodiaron el árbol de la vida: de ahí que no exista pecador inmortal."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  }
+ ]
+}

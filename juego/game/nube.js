@@ -105,3 +105,18 @@ export const otraCuenta=()=>{const s=sesion(),u=ls.get(ULT);return !!(s&&u&&u!==
 // Sincronización automática: al guardar el progreso (fin de nivel) espera 4 s y sube lo nuevo
 let t=null;
 alGuardar(()=>{if(!nubeActiva()||!sesion()||enCurso)return;clearTimeout(t);t=setTimeout(()=>{sincronizar()},4000)});
+
+// Enlace de confirmación del correo: Supabase vuelve al juego con #access_token=…&refresh_token=… en la dirección.
+// Se entra solo a la cuenta, se limpia la dirección y se sincroniza (una cuenta distinta a la última del dispositivo empieza con su propio progreso).
+function leerEnlace(){
+ try{
+  const h=window.location.hash||'';
+  if(!/access_token=|error_code=/.test(h))return;
+  const p=new window.URLSearchParams(h.replace(/^#/,''));
+  window.history.replaceState(null,'',window.location.pathname+window.location.search);
+  if(!nubeActiva()||!p.get('access_token')||!p.get('refresh_token'))return;
+  const c=JSON.parse(decodeURIComponent(escape(window.atob(p.get('access_token').split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))));
+  guardaSes({tok:p.get('access_token'),ref:p.get('refresh_token'),exp:+p.get('expires_at')||ahora()+(+p.get('expires_in')||3600),id:c.sub,email:c.email||''});
+  setTimeout(()=>{sincronizar({reemplazar:otraCuenta()})},1500)}
+ catch(e){/* enlace no válido: se ignora */}}
+leerEnlace();

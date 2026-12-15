@@ -31,12 +31,11 @@ export function abrirCuenta(){
    q('n-out').onclick=()=>{salir();pinta('Sesión cerrada. Tu progreso sigue en este dispositivo.',true)};
   }else{
    const datos=()=>{const e=q('n-mail').value.trim(),p=q('n-pass').value;if(!/^\S+@\S+\.\S+$/.test(e)){msg('Escribe un correo válido.');return null}if(p.length<6){msg('La contraseña debe tener al menos 6 caracteres.');return null}return {e,p}};
-   const alEntrar=async()=>{
-    let rep=false;
-    if(otraCuenta())rep=window.confirm('Este dispositivo tiene progreso de otra cuenta.\n\nAceptar: usar solo el progreso de esta cuenta.\nCancelar: unir ambos.');
-    const r=await sincronizar({reemplazar:rep});pinta(r.ok?'Listo: '+r.msg:r.msg,r.ok)};
+   // cuenta nueva: se empieza de cero; cuenta distinta a la última de este dispositivo: solo cuenta su progreso (sin preguntar)
+   const alEntrar=async(nueva)=>{
+    const r=await sincronizar({reemplazar:!!nueva||otraCuenta()});pinta(r.ok?'Listo: '+r.msg:r.msg,r.ok)};
    q('n-in').onclick=ocupado(q('n-in'),async()=>{const d=datos();if(!d)return;msg('Entrando…');try{await entrar(d.e,d.p);await alEntrar()}catch(e){msg(e.message)}});
    q('n-new').onclick=ocupado(q('n-new'),async()=>{const d=datos();if(!d)return;msg('Creando cuenta…');
-    try{const r=await registrar(d.e,d.p);if(r.sesion)await alEntrar();else pinta('Cuenta creada. Revisa tu correo para confirmarla y luego pulsa ENTRAR.',true)}catch(e){msg(e.message)}})}};
+    try{const r=await registrar(d.e,d.p);if(r.sesion)await alEntrar(true);else pinta('Cuenta creada. Revisa tu correo para confirmarla y luego pulsa ENTRAR.',true)}catch(e){msg(e.message)}})}};
  pinta();document.body.appendChild(ov)}
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

@@ -1,0 +1,2393 @@
+{
+ "_nota": "Los dibujos de jefes los hace herramientas/jefes_unicos.py. Preguntas y pergaminos son paráfrasis propia de El conflicto de los siglos; no se copia texto del libro.",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "El destino del mundo predicho",
+   "nombreCorto": "LLANTO SOBRE JERUSALÉN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Torre de las Lágrimas",
+   "fuente": "Capítulo 1 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Jesús lloró sobre Jerusalén y señaló desde el monte de los Olivos lo que vendría hasta el fin.",
+   "piezaReferencia": "Lucas 19:41",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Lágrimas en el monte",
+     "jefe": "LA CIUDAD ORGULLOSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una muralla de mármol blanco que se cree eterna y mira el cielo con desdén.",
+      "mentira": "«Somos la ciudad amada de Dios: nada nos alcanzará.»",
+      "comoVencerlo": "Dios envió mensajeros hasta darnos a su Hijo; rechazarlo cierra la puerta (Lc 19:41-42)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué lloró Jesús al ver Jerusalén desde el monte de los Olivos?",
+       "respuestaCorrecta": "Veía la ruina de un pueblo que rechazaba su visitación",
+       "distractores": [
+        "Sentía temor por la cruz que le esperaba en el Calvario",
+        "Lamentaba el cansancio de los peregrinos de la Pascua",
+        "Se dolía por la pobreza de los barrios de la ciudad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "No lloraba por sí mismo, sino por la ceguera y dureza de corazón de quienes había venido a salvar.",
+       "pergamino": "Paráfrasis del capítulo 1: En medio de la fiesta y los hosannas, Jesús se estremeció de tristeza. Sabía que Getsemaní y el Calvario lo esperaban, pero su llanto era por la ciudad: veía el destino de un pueblo elegido que no reconocía el tiempo en que Dios lo visitaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 19:41):\n«Y como llegó cerca, viendo la ciudad, ____ sobre ella,»",
+       "respuestaCorrecta": "lloró",
+       "distractores": [
+        "oró",
+        "calló",
+        "gimió"
+       ],
+       "referencia": "Lucas 19:41",
+       "explicacion": "El Rey que entraba entre palmas se detuvo a llorar por quienes no lo recibían."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Dios a Jerusalén con el monte Moriah y la era de Ornán?",
+       "respuestaCorrecta": "Que el sacrificio sustituto detiene el castigo y señala a Cristo",
+       "distractores": [
+        "Que el templo solo podía edificarse en tierra comprada a la larga",
+        "Que Abrahán fue el primer rey de la ciudad escogida",
+        "Que el ángel exterminador solo actúa fuera de las murallas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Isaac atado sobre el altar y las llamas que detuvieron al ángel eran sombras del sacrificio del Hijo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 1: Cada rincón de Jerusalén hablaba de la gracia de Dios: en Moriah se confirmó el pacto con Abrahán y se simbolizó el sacrificio del Hijo, y en la era de Ornán el fuego del sacrificio frenó la espada del ángel. Un pueblo así honrado terminó rechazando el cumplimiento de esas figuras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 132:13, ¿qué eligió Jehová para su habitación?",
+       "respuestaCorrecta": "Sión, a la que deseó como morada",
+       "distractores": [
+        "Silo, donde reposó el tabernáculo",
+        "Betel, donde Jacob vio la escalera",
+        "Hebrón, donde descansaban los patriarcas"
+       ],
+       "referencia": "Salmos 132:13",
+       "explicacion": "Jerusalén había sido honrada por Dios sobre toda la tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que Dios hizo por su pueblo antes de enviar a su Hijo:",
+       "secuenciaCorrecta": [
+        "Lo sacó de Egipto como una vid y lo plantó en su monte",
+        "Le envió mensajeros y profetas madrugando para advertirle",
+        "Siguió insistiendo pese a burlas y desprecio",
+        "Dio a su Hijo, derramando todo el cielo en ese don"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Cuando fallaron las amonestaciones, Dios dio el mejor don del cielo.",
+       "pergamino": "Paráfrasis del capítulo 1: La historia de Israel es la de un Dios paciente: libró al pueblo, lo plantó y lo cuidó. Aunque se burlaron de los profetas, siguió enviándoles advertencias con compasión. Al final no retuvo nada: en un solo Don entregó todo el cielo, y aun así fue rechazado."
+      }
+     ],
+     "dibujo": [
+      ".....CCCCCCCC.....",
+      "...CC........CC...",
+      "..C...vvvvvv...C..",
+      "..C..vvvvvvvv..C..",
+      "..C..vFFFFFFv..C..",
+      "..C..vFKFFKFv..C..",
+      "...C.vvFFFFvv.C...",
+      "....CvvvVVvvvC....",
+      ".....vvvvvvvv.....",
+      "....vvvvvvvvvv....",
+      "...vvvvvvvvvvvv...",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      "WWWWWWWWWWWWWWWWWW"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El templo y la profecía",
+     "jefe": "LA ARROGANCIA DE LOS CONSTRUCTORES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un arquitecto con los planos del templo bajo el brazo, ciego de admiración.",
+      "mentira": "«Estas piedras no caerán jamás; son prueba de que Dios nos protege.»",
+      "comoVencerlo": "Cristo anunció que no quedaría piedra sobre piedra y se cumplió (Mt 24:2)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús cuando los discípulos admiraron las piedras del templo?",
+       "respuestaCorrecta": "Que no quedaría piedra sobre piedra sin ser destruida",
+       "distractores": [
+        "Que esas piedras serían trasladadas al nuevo templo ya",
+        "Que el templo sería reconstruido en tres años",
+        "Que solo se derribarían los pórticos exteriores"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "El segundo templo había sido honrado con la presencia del Deseado de las naciones, pero Israel no lo supo reconocer.",
+       "pergamino": "Paráfrasis del capítulo 1: Los discípulos admiraron los enormes bloques de mármol. Jesús respondió con palabras que parecían increíbles: nada quedaría en pie. Sus palabras tenían un doble alcance, pues anunciaban la ruina de Jerusalén y a la vez presagiaban el gran día final."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 24:2):\n«...de cierto os digo, que no será dejada aquí ____ sobre piedra, que no sea destruída.»",
+       "respuestaCorrecta": "piedra",
+       "distractores": [
+        "muro",
+        "puerta",
+        "torre"
+       ],
+       "referencia": "Mateo 24:2",
+       "explicacion": "La profecía se cumplió con precisión tras el asedio de Tito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal dio Jesús para que los suyos escaparan de Jerusalén?",
+       "respuestaCorrecta": "Ver la abominación del asolamiento en el lugar santo",
+       "distractores": [
+        "Oír trompetas desde las puertas de la ciudad según los escribas",
+        "Ver caer fuego del cielo sobre el templo",
+        "Recibir un edicto del emperador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Quienes recordaron la advertencia huyeron a los montes cuando el ejército romano se retiró por un momento.",
+       "pergamino": "Paráfrasis del capítulo 1: Jesús dijo a sus discípulos que, al ver las banderas romanas en el lugar santo, huyeran a los montes sin volver por sus bienes. Cuando el general Cestio levantó el cerco sin motivo aparente, los cristianos aprovecharon la oportunidad y salieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 24:16, ¿qué debían hacer los de Judea al ver la señal?",
+       "respuestaCorrecta": "Huir a los montes",
+       "distractores": [
+        "Refugiarse en el templo",
+        "Esperar en sus casas",
+        "Armarse y resistir en la ciudad"
+       ],
+       "referencia": "Mateo 24:16",
+       "explicacion": "La orden fue clara y quienes la obedecieron se salvaron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Jerusalén:",
+       "secuenciaCorrecta": [
+        "Cristo advierte a sus discípulos desde el monte de los Olivos",
+        "Los romanos cercan la ciudad y luego Cestio se retira",
+        "Los cristianos huyen a los montes",
+        "Tito sitia la ciudad en plena Pascua y la destruye"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Ni un solo cristiano pereció en la destrucción de Jerusalén.",
+       "pergamino": "Paráfrasis del capítulo 1: Aunque la profecía sonaba imposible, los hechos la confirmaron paso a paso. La retirada inesperada de Cestio dio la oportunidad de huir, y los creyentes que obedecieron se salvaron. Más tarde Tito cercó la ciudad repleta de peregrinos de la Pascua y el templo fue destruido."
+      }
+     ],
+     "dibujo": [
+      ".....YYYYYYYY.....",
+      "....YGYGYYGYGY....",
+      ".......GGGG.......",
+      ".G...vvFFFFvv...G.",
+      "GG..vvFKFFKFvv..GG",
+      "GYG.vvvFFFFvvv.GYG",
+      "GYGGvvvvvvvvvvGGYG",
+      "GYYGGvvvvvvvvGGYYG",
+      ".GYYGGvvvvvvGGYYG.",
+      "..GYYGGvvvvGGYYG..",
+      "...GYGGGvvGGGYG...",
+      "....GGg.vv.gGG....",
+      ".....gg....gg.....",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La paciencia de Dios",
+     "jefe": "LA IMPENITENCIA OBSTINADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una higuera seca con un hacha clavada en su tronco.",
+      "mentira": "«Ya tuviste suficientes advertencias; ahora no hay vuelta atrás.»",
+      "comoVencerlo": "Dios aplazó el juicio cuarenta años; la paciencia divina es una invitación (Lc 13:7)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la parábola de la higuera sin fruto en este capítulo?",
+       "respuestaCorrecta": "La paciencia de Dios con la nación judía antes del castigo",
+       "distractores": [
+        "La rápida destrucción del templo sin aviso previo en la práctica",
+        "El dominio de Roma sobre la tierra de Israel",
+        "La caída de los gentiles que no daban fruto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Dios postergó sus juicios unos cuarenta años después de la advertencia de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 1: El viñero pidió un tiempo más para cavar y abonar la higuera: así actuó Dios con Israel. Después de la cruz la misericordia siguió ofreciéndose por medio de los apóstoles, pero el odio hacia ellos selló el rechazo definitivo y vino el juicio anunciado."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada lugar del capítulo 1 con su mensaje:",
+       "pares": [
+        [
+         "Monte Moriah",
+         "Isaac atado: figura del sacrificio del Hijo"
+        ],
+        [
+         "Era de Ornán",
+         "El fuego que detuvo al ángel exterminador"
+        ],
+        [
+         "Retirada de Cestio",
+         "La oportunidad para que los cristianos huyeran"
+        ],
+        [
+         "Higuera sin fruto",
+         "La paciencia de Dios con la nación"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Cada lugar o hecho de Jerusalén apuntaba a la gracia de Dios y a su advertencia.",
+       "pergamino": "Paráfrasis del capítulo 1: Moriah mostró el sacrificio del Hijo; la era de Ornán, la mediación por los culpables. La retirada de Cestio abrió el camino de escape para los fieles y la higuera enseñó la larga paciencia divina."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo aprovechó Satanás el rechazo de Cristo por parte de Jerusalén?",
+       "respuestaCorrecta": "Tomó el control de una nación que ya no quiso la gracia",
+       "distractores": [
+        "Fue expulsado de la nación al ser juzgado Jerusalén",
+        "Se retiró para observar cómo se destruían entre ellos ya",
+        "Cedió el mando a los romanos para evitar el juicio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Al retirarse la protección de Dios, las facciones se destruyeron con una crueldad despiadada.",
+       "pergamino": "Paráfrasis del capítulo 1: Los gobernantes habían pedido que se les quitara de delante al Santo de Israel y fueron servidos: Dios retiró su protección y dio rienda suelta a Satanás. Los bandos se mataron entre sí y consumieron las provisiones de la ciudad antes de que Tito la rodeara."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Miqueas 3:12, ¿en qué se convertiría Sión por culpa de sus jefes?",
+       "respuestaCorrecta": "En un campo arado",
+       "distractores": [
+        "En un desierto de arena",
+        "En una fortaleza sin templo",
+        "En un pozo cegado"
+       ],
+       "referencia": "Miqueas 3:12",
+       "explicacion": "El profeta había anunciado siglos antes lo que ocurrió con Jerusalén."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la ciudad que rechazó la gracia:",
+       "secuenciaCorrecta": [
+        "Los gobernantes piden que se quite de en medio al Santo de Israel",
+        "Dios retira su protección y Satanás domina la nación",
+        "Las facciones se destruyen y agotan los víveres",
+        "Los romanos cercan la ciudad llena de peregrinos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Rechazar la gracia deja a una nación en manos de sus propias pasiones.",
+       "pergamino": "Paráfrasis del capítulo 1: La nación que gritó que no quería a Cristo vio realizado su deseo: Dios la dejó con el caudillo que ella escogió. En vez de unirse ante el peligro, los bandos se mataron mutuamente y quemaron los depósitos de grano que habrían alimentado a la ciudad durante años."
+      }
+     ],
+     "dibujo": [
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSKKKKKKKKKKKKSS.",
+      ".SSSSSSKKKKSSSSSS.",
+      ".SSSSSSKKKKSSSSSS.",
+      ".SSSSSSKKKKSSSSSS.",
+      ".SSSSSSKKKKSSSSSS.",
+      ".SSSKKKKKKKKKKSSS.",
+      ".SsSSSSSSSSSSSSsS.",
+      "SsSsSSSSSSSSSSsSsS",
+      "S.SSsSSSssSSSsSS.S",
+      "SS.S.sSSssSSs.S.SS",
+      ".S..............S."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El espejo para el mundo",
+     "jefe": "EL MUNDO QUE RECHAZA LA LEY",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un tribunal vacío con las tablas de la ley rotas sobre el estrado.",
+      "mentira": "«Solo los judíos fueron culpables; a nosotros no nos alcanza ese juicio.»",
+      "comoVencerlo": "Jerusalén es símbolo de un mundo que rechaza la ley, base del gobierno de Dios (Jn 5:40)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Cristo en Jerusalén respecto al mundo de los últimos días?",
+       "respuestaCorrecta": "Un símbolo de la humanidad endurecida que rechaza la ley de Dios",
+       "distractores": [
+        "Una ciudad que sería restaurada antes del fin",
+        "Un pueblo que se convertiría en masa al final",
+        "Una nación llamada a dominar políticamente la tierra en todo caso"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "El gran pecado de los judíos fue rechazar a Cristo; el del mundo cristiano sería rechazar la ley de Dios.",
+       "pergamino": "Paráfrasis del capítulo 1: Jesús miró más allá del siglo I y vio una última generación envuelta en un engaño parecido. Así como Israel rechazó al Salvador, el mundo cristiano iba a menospreciar y anular la ley, base del gobierno de Dios en el cielo y en la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 5:40):\n«Y no queréis venir á mí, para que tengáis ____.»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "paz",
+        "luz",
+        "gracia"
+       ],
+       "referencia": "Juan 5:40",
+       "explicacion": "La causa de la perdición nunca es falta de oferta divina sino negativa humana."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios destruyó a Jerusalén por capricho». ¿Qué responde el capítulo 1?",
+       "respuestaCorrecta": "Fue culpa de ellos: rechazaron la gracia que los salvaba",
+       "distractores": [
+        "Es cierto: Dios no tuvo paciencia con ninguno",
+        "Fueron los romanos quienes decidieron el destino de la urbe",
+        "Dios la destruyó para castigar a los cristianos de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "Cristo dijo: «Yo detuve al ángel de justicia y te llamé al arrepentimiento, pero en vano».",
+       "pergamino": "Paráfrasis del capítulo 1: El capítulo insiste en que la ruina no fue arbitraria. Dios llamó una y otra vez y, al final, envió a su Hijo. Quien se destruye lo hace rechazando el único remedio: su ruina es obra propia, no del Señor, que lloró por ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 23:37, ¿qué quiso hacer Jesús con los hijos de Jerusalén?",
+       "respuestaCorrecta": "Juntarlos como la gallina junta sus pollos",
+       "distractores": [
+        "Llevarlos a Galilea para protegerlos según los escribas",
+        "Enseñarles a vivir en el desierto",
+        "Encerrarlos en la casa del Padre"
+       ],
+       "referencia": "Mateo 23:37",
+       "explicacion": "Su deseo de salvarlos contrasta con el «no quisiste» de ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección que deja el capítulo 1 para el fin:",
+       "secuenciaCorrecta": [
+        "Dios advierte con mensajeros durante siglos",
+        "El pueblo desprecia la advertencia y a quien la trae",
+        "La paciencia divina llega a su término",
+        "El juicio cae sobre quienes persistieron en rechazarla"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 1",
+       "explicacion": "La historia de Jerusalén es un ensayo del juicio final sobre el mundo.",
+       "pergamino": "Paráfrasis del capítulo 1: Lo ocurrido a Jerusalén es una advertencia para todas las épocas: Dios avisa, espera y luego retira su amparo. Esa secuencia se repetirá a escala mundial cuando las advertencias finales sean rechazadas y se manifieste la justicia divina."
+      }
+     ],
+     "dibujo": [
+      ".G..............G.",
+      "GGG..GG.GG.GG..GGG",
+      ".rr.rrrGGGGrrr.rr.",
+      "..rrrrrr..rrrrrr..",
+      "..rrrrrrrrrrrrrr..",
+      "...FFFFFFFFFFFF...",
+      "..FFFFFFFFFFFFFF..",
+      "..FFKFFKFFKFFKFF..",
+      "..FFFFFFFFFFFFFF..",
+      "...FFWWWWWWWWFF...",
+      "..rrrrrrrrrrrrrr..",
+      ".rrYrrYrrrrYrrYrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      "..rr..rrrrrr..rr.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "La fe de los mártires",
+   "nombreCorto": "MÁRTIRES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Corona de los Fieles",
+   "fuente": "Capítulo 2 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Los mártires vencieron con la sangre del Cordero y la palabra de su testimonio.",
+   "piezaReferencia": "Apocalipsis 12:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Bajo el fuego de Roma",
+     "jefe": "EL EMPERADOR PERSEGUIDOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un César de armadura dorada con una antorcha en cada mano.",
+      "mentira": "«Si quemo a los cristianos, su fe desaparecerá.»",
+      "comoVencerlo": "La sangre de los mártires es semilla: cuando uno cae, otros se levantan (Ap 12:11)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo empezaron las persecuciones contra los cristianos que describe el capítulo?",
+       "respuestaCorrecta": "Bajo el imperio de Nerón, cerca del martirio de Pablo",
+       "distractores": [
+        "En tiempos de Constantino, tras el edicto de Milán ya",
+        "Cuando se terminó el canon del Nuevo Testamento",
+        "Con la caída de Jerusalén en el año 70"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Continuaron con mayor o menor furia durante siglos y alcanzaron a nobles y esclavos, ricos y pobres.",
+       "pergamino": "Paráfrasis del capítulo 2: Las persecuciones empezaron con Nerón y se prolongaron siglos. A los cristianos se los acusaba de ser causa de desastres naturales y de males públicos, y eran entregados a las fieras, quemados o torturados. Las catacumbas de Roma sirvieron de refugio a millares."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 2:10):\n«...Sé fiel hasta la ____, y yo te daré la corona de la vida.»",
+       "respuestaCorrecta": "muerte",
+       "distractores": [
+        "prueba",
+        "cárcel",
+        "aurora"
+       ],
+       "referencia": "Apocalipsis 2:10",
+       "explicacion": "El Señor prometió la corona de vida a quienes no retrocedieran ante el sufrimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hallaron los cristianos en las catacumbas, según el capítulo 2?",
+       "respuestaCorrecta": "Refugio y un lugar donde cantar a Dios entre las galerías",
+       "distractores": [
+        "Archivos para ocultar los textos de la Biblia",
+        "Fortalezas con las cuales resistieron por las armas sin excepción",
+        "Salas para negociar la paz con el emperador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Desde esos subterráneos se elevaban himnos de fe y esperanza aun bajo la amenaza de muerte.",
+       "pergamino": "Paráfrasis del capítulo 2: En las afueras de Roma se habían excavado largas galerías subterráneas. Allí los perseguidos se escondían, se reunían y alababan a Dios, confiando en que sus padecimientos serían recompensados en la resurrección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 15:20, ¿qué les dijo Jesús que pasaría con quienes lo siguieran?",
+       "respuestaCorrecta": "Que los perseguirían como lo habían perseguido a él",
+       "distractores": [
+        "Que serían honrados por los reyes",
+        "Que no tendrían ninguna prueba",
+        "Que vivirían apartados del mundo sin ser tocados ya"
+       ],
+       "referencia": "Juan 15:20",
+       "explicacion": "La persecución no era un accidente: había sido anunciada por el Maestro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la forma en que los mártires enfrentaban la prueba:",
+       "secuenciaCorrecta": [
+        "Eran acusados y encarcelados por su fe",
+        "Miraban hacia arriba y veían a Cristo y a los ángeles",
+        "Cantaban himnos en medio del sufrimiento",
+        "Su muerte movía a otros a unirse a la causa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Dios permitió que se vieran por fe vencedores en medio de las llamas.",
+       "pergamino": "Paráfrasis del capítulo 2: Los fieles tenían presente la promesa del Maestro de que serían bienaventurados si los perseguían por su causa. En medio de las hogueras cantaban victoria, y la misma constancia con que morían hacía crecer la fe de los que presenciaban."
+      }
+     ],
+     "dibujo": [
+      ".......YGGY.......",
+      ".......YGGY.......",
+      ".......G..G.......",
+      "...rrrrrrrrrrrr...",
+      "...rrWWWWWWWWrr...",
+      "...rrWWWWWWWWrr...",
+      "...rrrrrrrrrrrr...",
+      "...rrWWWWWWWWrr...",
+      "...rrWWWWWWWWrr...",
+      "...rrrrrrrrrrrr...",
+      ".......B..B.......",
+      ".......B..B.......",
+      "......BBBBBB......",
+      ".....BBBBBBBB....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El peligro mayor",
+     "jefe": "LA TRANSACCIÓN DEL EVANGELIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza dorada que pesa la verdad contra la paz.",
+      "mentira": "«Cedamos un poco para vivir en paz con el mundo.»",
+      "comoVencerlo": "La paz comprada con la verdad es demasiado cara (Mt 10:22)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro consideró el capítulo peor que las cárceles y los verdugos?",
+       "respuestaCorrecta": "La invitación a transigir con los paganos para ganar paz",
+       "distractores": [
+        "El hambre y la falta de pastores en la iglesia",
+        "La fuga de los cristianos hacia regiones lejanas en la práctica",
+        "Las guerras entre las provincias del imperio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Ante esa propuesta, la cárcel, el fuego y la espada eran bendiciones comparadas con la unión falsa.",
+       "pergamino": "Paráfrasis del capítulo 2: Cuando Satanás no pudo destruir a la iglesia por la fuerza, la atacó con la propuesta de acercarse a los paganos: ellos cederían algo y los cristianos otro tanto. Así habría un terreno común, pero a costa de rebajar la verdad. Fue una amenaza mayor que las torturas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:22):\n«...mas el que ____ hasta el fin, éste será salvo.»",
+       "respuestaCorrecta": "soportare",
+       "distractores": [
+        "huyere",
+        "callare ya",
+        "dudare"
+       ],
+       "referencia": "Mateo 10:22",
+       "explicacion": "La perseverancia es la marca del discípulo auténtico."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué actitud tuvieron algunos cristianos firmes ante la transacción?",
+       "respuestaCorrecta": "Declararon que no podían transigir y prefirieron la diferencia",
+       "distractores": [
+        "Aceptaron todo para evitar el martirio",
+        "Se retiraron a vivir sin ningún contacto con el mundo a la larga",
+        "Crearon una nueva fe mezclada con las ideas paganas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Para ellos sacrificar un principio por la paz era pagar un precio demasiado alto.",
+       "pergamino": "Paráfrasis del capítulo 2: Hubo quienes dijeron que más valía mantener la diferencia, incluso la guerra, que aceptar una unidad comprometiendo la verdad y la justicia. Otros adoptaron nuevas formas, y el resultado fue una iglesia con muchos convertidos a medias que trajeron sus costumbres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Corintios 6:14, ¿qué compañerismo no hay entre la luz y las tinieblas?",
+       "respuestaCorrecta": "Ninguno",
+       "distractores": [
+        "Uno parcial",
+        "Uno solo en el culto",
+        "Uno temporal"
+       ],
+       "referencia": "2 Corintios 6:14",
+       "explicacion": "La Escritura no admite alianza entre lo que Dios santifica y lo que le es contrario."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se debilitó la iglesia tras la paz con el paganismo:",
+       "secuenciaCorrecta": [
+        "Cesa la persecución abierta y llega un aparente favor",
+        "Muchos paganos ingresan sin transformación real",
+        "Las costumbres paganas se mezclan con el culto",
+        "La iglesia se aparta cada vez más de la verdad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Cuando la verdad se diluye, el enemigo gana desde dentro lo que no logró con violencia.",
+       "pergamino": "Paráfrasis del capítulo 2: El avance fue gradual: los paganos entraron con sus creencias, y se aceptaron sus prácticas por conveniencia. La iglesia pasó de ser perseguida a ser aceptada, pero perdió la pureza que la distinguía del mundo."
+      }
+     ],
+     "dibujo": [
+      "........GG........",
+      "........GG........",
+      "......GGGGGG......",
+      ".....G......G.....",
+      "....G........G....",
+      "...GGGGGGGGGGGG...",
+      "..GGggggggggggGG..",
+      ".GGg..........gGG.",
+      ".Gg............gG.",
+      ".GgggPPPPPPPPgggG.",
+      ".GGggggGggGggggGG.",
+      "..GGGggGggGggGGG..",
+      "...GGGGGGGGGGGG...",
+      ".....ggg..ggg....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Por qué se odia a los fieles",
+     "jefe": "EL ODIO A LA LUZ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un rostro oculto en las sombras que huye de una lámpara.",
+      "mentira": "«Los que viven con rectitud te hacen daño; apártalos de tu vida.»",
+      "comoVencerlo": "La santidad de Cristo es una reprensión viva: por eso aborrecieron a Jesús y a los suyos (2 Ti 3:12)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 2, ¿por qué odian los impíos a los siervos de Dios?",
+       "respuestaCorrecta": "Su pureza reprende el pecado y los incomoda",
+       "distractores": [
+        "Porque los cristianos buscan poder político",
+        "Porque rechazan el pago de los impuestos romanos",
+        "Porque predican ideas nuevas sin base en la historia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Es el mismo motivo por el que Caín mató a Abel y por el que los judíos rechazaron a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 2: La santidad del carácter cristiano es una reprensión constante para quien vive en el pecado. Por eso el Evangelio, que busca reconciliar a los hombres con Dios, despierta la hostilidad de quienes aman su estilo de vida. Es la misma historia de Caín y Abel."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada figura del capítulo 2 con su significado:",
+       "pares": [
+        [
+         "Caín y Abel",
+         "El justo aborrecido por su rectitud"
+        ],
+        [
+         "Judas",
+         "Quien ama el mal y delata al que lo amonesta"
+        ],
+        [
+         "Las catacumbas",
+         "Refugio de los perseguidos de Roma"
+        ],
+        [
+         "Los mártires",
+         "Vencieron por fe, aun entre las llamas"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Quien aborrece la luz persigue a quien la lleva.",
+       "pergamino": "Paráfrasis del capítulo 2: El capítulo muestra que la raíz de la persecución es siempre la misma: la pureza de Cristo y de los suyos pone en evidencia el mal. Caín, Judas y los perseguidores comparten ese espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 2, ¿por qué la persecución parece dormida en nuestros días?",
+       "respuestaCorrecta": "Porque buena parte de la iglesia se ha conformado al mundo",
+       "distractores": [
+        "Porque el mundo es ahora más justo",
+        "Porque los cristianos ya no confiesan a Cristo según los escribas",
+        "Porque no hay quienes lean la Biblia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Una religión que no choca con el mundo no despierta oposición: no tiene el carácter puro de los tiempos de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 2: Pablo afirmó que quien quiere vivir piadosamente sufrirá persecución. Si hoy abunda la calma, la razón es que la fe se ha adaptado a las costumbres del mundo. Cuando el Evangelio se predica en toda su pureza, vuelve a surgir la oposición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Timoteo 3:12, ¿quiénes padecerán persecución?",
+       "respuestaCorrecta": "Los que quieren vivir píamente en Cristo Jesús",
+       "distractores": [
+        "Solo los ministros de la iglesia",
+        "Los que se oponen al gobierno",
+        "Los extranjeros de otras ciudades según los escribas"
+       ],
+       "referencia": "2 Timoteo 3:12",
+       "explicacion": "La promesa de persecución es una consecuencia de la fidelidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el patrón del odio contra el Evangelio:",
+       "secuenciaCorrecta": [
+        "Cristo reprende el pecado con su pureza",
+        "Los que aman el mal se sienten acusados",
+        "Se irritan y buscan desacreditar a los fieles",
+        "Terminan persiguiendo a quienes los amonestan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "El mundo odia la verdad que lo incomoda; el cristiano responde con paciencia.",
+       "pergamino": "Paráfrasis del capítulo 2: Desde Abel hasta los mártires, la dinámica es la misma: la luz hace evidente la oscuridad y esta reacciona con violencia. Cristo ya lo había anunciado y por eso preparó a sus discípulos para no sorprenderse."
+      }
+     ],
+     "dibujo": [
+      "........rr........",
+      ".......rrrr.......",
+      "......rrrrrr......",
+      ".....SSSSSSSS.....",
+      "....SSSSssSSSS....",
+      "....SsSSSSSSsS....",
+      "....SSKKKKKKSS....",
+      "....SSKFFFFKSS....",
+      "....SSKKKKKKSS....",
+      "SSSSSSSSSSSSSSSSSS",
+      "sSSSSSSSSSSSSSSSSs",
+      ".sssSSSssssSSSsss.",
+      "....sSSSssSSSs....",
+      "....ssssssssss...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Más fuertes que el fuego",
+     "jefe": "LA DUDA DEL MARTIRIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un verdugo sonriente que cree haber apagado todas las lámparas.",
+      "mentira": "«Tu muerte no sirve de nada: la verdad muere contigo.»",
+      "comoVencerlo": "El Señor no tarda su promesa; los mártires son conquistadores en Cristo (Ap 12:11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La muerte de los mártires fue una derrota». ¿Qué responde el capítulo 2?",
+       "respuestaCorrecta": "Quedaron asegurados para Cristo y su ejemplo fortaleció la fe",
+       "distractores": [
+        "Tiene razón: la iglesia casi desapareció",
+        "Solo sirvió para irritar más al emperador",
+        "Perdieron la salvación al no resistir con armas en la práctica"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Su muerte unió a los cristianos con su Redentor y su testimonio fue sembrando la fe.",
+       "pergamino": "Paráfrasis del capítulo 2: Cada mártir que moría dejaba un testimonio que animaba a otros. Los padecimientos unían a los cristianos entre sí y con su Redentor, y quienes eran muertos por su fe quedaban asegurados como vencedores, a la espera de la corona cuando Cristo venga."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 12:11):\n«Y ellos le han vencido por la ____ del Cordero, y por la palabra de su testimonio»",
+       "respuestaCorrecta": "sangre",
+       "distractores": [
+        "gracia",
+        "fuerza",
+        "luz"
+       ],
+       "referencia": "Apocalipsis 12:11",
+       "explicacion": "La victoria sobre el acusador se basa en la obra de Cristo y en el testimonio fiel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el Señor mientras los suyos son perseguidos, según el capítulo 2?",
+       "respuestaCorrecta": "No los abandona: permite que el mal se muestre y los sostiene",
+       "distractores": [
+        "Retira su presencia para probar su lealtad",
+        "Envía ejércitos celestiales para impedir toda muerte en todo caso",
+        "Les ordena huir siempre a otras ciudades"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "Jesús sufrió por nosotros más que cualquier mártir y acompaña a quienes siguen sus pasos.",
+       "pergamino": "Paráfrasis del capítulo 2: El capítulo recuerda que Dios no tarda su promesa. Permite que los perseguidores revelen su carácter para que nadie lo ignore cuando llegue el juicio, pero sostiene a sus hijos y los sitúa en las huellas de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 8:35, ¿qué cosa puede apartar al creyente del amor de Cristo?",
+       "respuestaCorrecta": "Ninguna: ni tribulación, ni angustia, ni persecución",
+       "distractores": [
+        "Solo la persecución del gobierno como pensaban muchos",
+        "Solo el hambre y la desnudez",
+        "Solamente la muerte"
+       ],
+       "referencia": "Romanos 8:35",
+       "explicacion": "La pregunta de Pablo tiene como respuesta un rotundo «nada»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la herencia de los mártires:",
+       "secuenciaCorrecta": [
+        "Resisten por fidelidad a la verdad",
+        "Son perseguidos y muertos sin misericordia",
+        "Quedan asegurados para Cristo como vencedores",
+        "Recibirán la corona de gloria cuando él venga"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 2",
+       "explicacion": "La fidelidad hasta la muerte tiene una esperanza más grande que la vida presente.",
+       "pergamino": "Paráfrasis del capítulo 2: El libro presenta a los mártires como combatientes que pelearon la buena batalla. Su recompensa no es de este mundo: la recibirán en la venida de Cristo, cuando los fieles de todas las épocas sean reunidos."
+      }
+     ],
+     "dibujo": [
+      ".....PPPPPPPP.....",
+      "....PPPPPPPPPP....",
+      "....PFFFFFFFFP....",
+      "....FFFKFFKFFF....",
+      "....FFFFFFFFFF....",
+      "..KK.PPPPPPPP.KK..",
+      ".KWWKPWWWWWWPKWWK.",
+      ".KWWKPWWPPWWPKWWK.",
+      ".KKKKPWWPPWWPKKKK.",
+      ".....PPWPPWPP.....",
+      "....PPWWPPWWPP....",
+      "...PPPWWWWWWPPP...",
+      "...PpPWWWWWWPpP...",
+      "...ppppPPPPpppp..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "Una era de tinieblas espirituales",
+   "nombreCorto": "TINIEBLAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Linterna del Sábado",
+   "fuente": "Capítulo 3 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "La apostasía creció poco a poco, pero la Biblia y el sábado nunca dejaron de tener testigos.",
+   "piezaReferencia": "2 Tesalonicenses 2:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El misterio de iniquidad",
+     "jefe": "EL HOMBRE DE PECADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura de tiara que se sienta en un trono que no le pertenece.",
+      "mentira": "«Soy la cabeza visible de la iglesia en la tierra.»",
+      "comoVencerlo": "Pablo advirtió de una apostasía anterior a la venida de Cristo (2 Ts 2:3-4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advirtió Pablo a los tesalonicenses sobre el día de Cristo?",
+       "respuestaCorrecta": "Que antes vendría la apostasía y aparecería el hombre de pecado",
+       "distractores": [
+        "Que llegaría de inmediato, aun en vida de los propios apóstoles",
+        "Que Jerusalén sería reedificada antes del fin de todas las cosas",
+        "Que el Espíritu dejaría de obrar en toda la tierra, y pronto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "El apóstol ya veía el «misterio de iniquidad» actuando en la iglesia primitiva.",
+       "pergamino": "Paráfrasis del capítulo 3: En los días de Pablo ya se introducían errores que prepararían el camino del papado. Poco a poco, primero con disimulo y luego abiertamente, las costumbres paganas entraron en la iglesia y el espíritu de avenencia redujo la distancia entre el cristianismo y el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Tesalonicenses 2:3):\n«No os engañe nadie en ninguna manera; porque no vendrá sin que venga antes la ____»",
+       "respuestaCorrecta": "apostasía",
+       "distractores": [
+        "tribulación",
+        "persecución",
+        "división"
+       ],
+       "referencia": "2 Tesalonicenses 2:3",
+       "explicacion": "La apostasía es parte de la profecía, no una sorpresa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo el origen del sistema papal?",
+       "respuestaCorrecta": "Una obra maestra de Satanás que se fue formando gradualmente",
+       "distractores": [
+        "Una institución fundada por Cristo y alterada después",
+        "Una creación de los apóstoles para unificar a la iglesia así",
+        "Una reforma impuesta por el emperador Constantino"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Satanás buscaba sentarse en el trono y reinar sobre la tierra a su voluntad, sin que se notara al principio.",
+       "pergamino": "Paráfrasis del capítulo 3: El gran sistema de falsa religión es presentado como el monumento de los esfuerzos del enemigo por ocupar el lugar de Dios. No surgió de golpe: avanzó con concesiones sucesivas, hasta llegar a reclamar la autoridad que pertenece solo a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Tesalonicenses 2:4, ¿dónde se sentaría el hombre de pecado?",
+       "respuestaCorrecta": "En el templo de Dios, haciéndose parecer Dios",
+       "distractores": [
+        "En el trono de David, como rey de Israel",
+        "En el monte de Sión, como sacerdote del reino",
+        "En un altar de oro, ante el propiciatorio"
+       ],
+       "referencia": "2 Tesalonicenses 2:4",
+       "explicacion": "Su pretensión es ocupar el lugar que solo Dios debe tener."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la apostasía:",
+       "secuenciaCorrecta": [
+        "Pablo advierte del misterio de iniquidad",
+        "Entran costumbres paganas disimuladamente",
+        "Se acepta la mezcla entre verdad y error",
+        "El papado se afirma como poder religioso"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Cada concesión preparó el siguiente paso, hasta que el sistema se consolidó.",
+       "pergamino": "Paráfrasis del capítulo 3: El capítulo describe una marcha lenta pero constante: errores pequeños aceptados por conveniencia, imágenes y fiestas importadas del paganismo y, finalmente, una cabeza visible con pretensiones divinas. Todo estaba anunciado por la profecía."
+      }
+     ],
+     "dibujo": [
+      "..LLLLLLLLLLLLLL..",
+      "..LGGGGGGGGGGGGL..",
+      "...LCCCCCCCCCCL...",
+      "....LCCCCCCCCL....",
+      ".....LCCCCCCL.....",
+      "......LCCCCL......",
+      ".......LCCL.......",
+      "........LL........",
+      ".......LYYL.......",
+      "......LYYYYL......",
+      ".....LYYYYYYL.....",
+      "....LYYYYYYYYL....",
+      "..LLGGGGGGGGGGLL..",
+      "..LLLLLLLLLLLLLL.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El sábado y el domingo",
+     "jefe": "EL DÍA DEL SOL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sol dorado que se corona sobre un calendario cambiado.",
+      "mentira": "«Un día vale igual que otro; da lo mismo cuál se guarde.»",
+      "comoVencerlo": "El sábado fue bendecido y santificado en la creación; ninguna autoridad humana puede reemplazarlo (Gn 2:2-3)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo la iglesia romana con el cuarto mandamiento, según el capítulo 3?",
+       "respuestaCorrecta": "Trató de reemplazar el sábado por el día de reposo del sol",
+       "distractores": [
+        "Lo consideró vigente solo para los judíos del Antiguo Testamento",
+        "Lo transformó en una fiesta anual",
+        "Lo cumplió con más rigor que antes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "El intento no fue abierto al principio: se fue exaltando el domingo mientras se rebajaba el sábado.",
+       "pergamino": "Paráfrasis del capítulo 3: En los primeros siglos todos los cristianos guardaban el sábado. Con el tiempo, y por el deseo de diferenciarse del judaísmo y de conciliar con los paganos, se fue elevando el día del sol. Constantino lo declaró día festivo civil, y los obispos terminaron presentándolo como institución sagrada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:3):\n«Y bendijo Dios al día séptimo, y santificólo, porque en él ____ de toda su obra»",
+       "respuestaCorrecta": "reposó",
+       "distractores": [
+        "terminó",
+        "miró",
+        "habló"
+       ],
+       "referencia": "Génesis 2:3",
+       "explicacion": "El sábado es una institución de la creación, anterior al pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el emperador Constantino en el siglo IV respecto al domingo?",
+       "respuestaCorrecta": "Lo decretó día festivo público en todo el imperio",
+       "distractores": [
+        "Lo declaró día de reposo según los mandamientos",
+        "Prohibió toda reunión de cristianos ese día",
+        "Ordenó guardarlo en lugar del sábado bajo pena de muerte"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Su política buscaba unir los intereses del paganismo y del cristianismo, que estaban en pugna.",
+       "pergamino": "Paráfrasis del capítulo 3: El decreto convirtió el domingo en fiesta pública. Los súbditos paganos honraban el día del sol y los cristianos también lo respetaron, lo que favoreció que se mezclaran. Muchos obispos, movidos por ambición, hicieron del domingo la base de su autoridad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 20:10, ¿qué día es el sábado para Jehová tu Dios?",
+       "respuestaCorrecta": "El séptimo día",
+       "distractores": [
+        "El primer día ya",
+        "El tercer día",
+        "El octavo día"
+       ],
+       "referencia": "Éxodo 20:10",
+       "explicacion": "El cuarto mandamiento señala con precisión cuál es el día."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desplazamiento del sábado:",
+       "secuenciaCorrecta": [
+        "Los primeros cristianos guardan el sábado",
+        "Se busca distinguirse del judaísmo y conciliar a los paganos",
+        "Constantino decreta el domingo día festivo",
+        "El sábado es rebajado y el domingo, exaltado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Un cambio humano no podía anular un mandato que Dios mismo bendijo en la creación.",
+       "pergamino": "Paráfrasis del capítulo 3: El capítulo muestra un proceso político y religioso: de la observancia general del sábado se pasó a un día venerado por el paganismo y respaldado por decretos imperiales. Quienes seguían el sábado fueron presentados como reliquias del judaísmo."
+      }
+     ],
+     "dibujo": [
+      ".....uuuuuuuu.....",
+      "...uuUUUUUUUUuu...",
+      "..uUUU......UUUu..",
+      ".uUUU........UUUu.",
+      ".uUU..........UUu.",
+      "uUUU..........UUUu",
+      "uUUU...CCCC...UUUu",
+      "uUUU..CCCCCC..UUUu",
+      "uUUU...CCCC...UUUu",
+      "uUUU....CC....UUUu",
+      ".uUUU........UUUu.",
+      ".uUUUU......UUUUu.",
+      "..uUUUUUUUUUUUUu..",
+      "....UUUUccUUUU...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La Biblia encadenada",
+     "jefe": "EL SILENCIO DE LA ESCRITURA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un libro grande atado con cadenas de hierro.",
+      "mentira": "«No leas la Biblia: déjala a los sacerdotes.»",
+      "comoVencerlo": "La Palabra pone a los hombres en su sitio; por eso fue escondida (Is 8:20)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la Biblia durante la supremacía de Roma, según el capítulo 3?",
+       "respuestaCorrecta": "Se prohibió su circulación y los fieles no podían tenerla",
+       "distractores": [
+        "Fue traducida a todas las lenguas por orden del papa",
+        "Se imprimió en grandes cantidades para los monasterios ya",
+        "Se limitó a los cuatro evangelios"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Si el pueblo la leía vería que las pretensiones del papa no tenían apoyo bíblico.",
+       "pergamino": "Paráfrasis del capítulo 3: Durante cientos de años estuvo prohibida su lectura en lenguas del pueblo. Sacerdotes y prelados interpretaban sus enseñanzas para sostener sus pretensiones y así la autoridad humana quedó en el lugar de la divina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 8:20):\n«¡A la ley y al testimonio! Si no dijeren conforme á esto, es porque no les ha ____.»",
+       "respuestaCorrecta": "amanecido",
+       "distractores": [
+        "escrito",
+        "dicho",
+        "enseñado ya"
+       ],
+       "referencia": "Isaías 8:20",
+       "explicacion": "La Escritura es la prueba para toda enseñanza."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 3 con su significado:",
+       "pares": [
+        [
+         "Misterio de iniquidad",
+         "Obra del error que ya actuaba en tiempos de Pablo"
+        ],
+        [
+         "Día del sol",
+         "Fiesta pagana que desplazó al sábado bíblico"
+        ],
+        [
+         "Biblia prohibida",
+         "Autoridad humana sobre la Palabra"
+        ],
+        [
+         "Cuarto mandamiento",
+         "El séptimo día, bendecido en la creación"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "La apostasía se apoyó en cambiar el día, ocultar la Palabra y exaltar a un hombre.",
+       "pergamino": "Paráfrasis del capítulo 3: Los puntos centrales son tres: un poder religioso que exaltaba su palabra por encima de la Biblia, un día pagano elevado sobre el sábado y la lectura de la Escritura impedida al pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué parte de los mandamientos intentó cambiar el poder anunciado por Daniel?",
+       "respuestaCorrecta": "Los tiempos y la ley: se atrevió a alterar el cuarto mandamiento",
+       "distractores": [
+        "Solo las leyes civiles del imperio",
+        "El orden de los libros de la Biblia",
+        "Las fechas de las fiestas del pueblo hebreo como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "La profecía de Daniel 7:25 describe un poder que pensaría en mudar los tiempos y la ley.",
+       "pergamino": "Paráfrasis del capítulo 3: El capítulo ve en el intento de cambiar el sábado el cumplimiento de Daniel 7:25. Se atrevió a alterar el único mandamiento que señala al Dios vivo como Creador, y a presentar ese cambio como si tuviera autoridad divina."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se apoyó el poder papal:",
+       "secuenciaCorrecta": [
+        "Se eleva al obispo de Roma como cabeza de la iglesia",
+        "Se reducen las enseñanzas bíblicas a lo que dicen los sacerdotes",
+        "Los fieles confían en el papa en vez de confiar en Cristo",
+        "Las tinieblas se vuelven más densas en la Edad Media"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "La fe pasó de Cristo, el verdadero fundamento, a un hombre.",
+       "pergamino": "Paráfrasis del capítulo 3: La Edad Media muestra qué ocurre cuando se aparta la Palabra: el pueblo buscaba el perdón en penitencias y en el papa, y la verdad parecía a punto de desaparecer, aunque Dios mantuvo siempre testigos fieles."
+      }
+     ],
+     "dibujo": [
+      "r.......NN.......r",
+      "rr.....NNNN.....rr",
+      ".rr...NNNNNN...rr.",
+      ".NNNNNNNNNNNNNNNN.",
+      ".NNNNNNNNNNNNNNNN.",
+      "NNNKNNNNNNNNNNKNNN",
+      "NNNKRNNNNNNNNRKNNN",
+      "NNNNNNNNNNNNNNNNNN",
+      ".NNNKKWKWWKWKKNNN.",
+      ".NNNNKWKWWKWKNNNN.",
+      "..NNNNNKKKKNNNNN..",
+      "...NNNNNNNNNNNN...",
+      "....NNNNNNNNNN....",
+      ".....NN.NN.NN....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los 1260 años",
+     "jefe": "EL PODER QUE SE EXALTA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca coronado con tres coronas y una espada.",
+      "mentira": "«Nadie puede juzgarme: estoy por encima de la ley y del testimonio.»",
+      "comoVencerlo": "El poder persecutor duraría 1260 años y la verdad no quedó sin testigos (Dn 7:25)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto duró según la profecía el poder que perseguiría a los santos?",
+       "respuestaCorrecta": "Tiempo, tiempos y medio tiempo: 1260 años",
+       "distractores": [
+        "Tres años y medio literales según los escribas",
+        "Setenta semanas",
+        "Mil años exactos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "El periodo se extiende desde el siglo VI hasta fines del siglo XVIII, en la visión del capítulo.",
+       "pergamino": "Paráfrasis del capítulo 3: El libro aplica el principio día-año a los 1260 días proféticos de Daniel y Apocalipsis. La supremacía papal, afirmada en el siglo VI, mantuvo su dominio sobre las conciencias durante todo ese tiempo, mientras la verdadera iglesia permaneció en el desierto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 7:25):\n«...y á los santos del Altísimo quebrantará, y pensará en mudar los ____ y la ley»",
+       "respuestaCorrecta": "tiempos",
+       "distractores": [
+        "nombres",
+        "días",
+        "reinos"
+       ],
+       "referencia": "Daniel 7:25",
+       "explicacion": "La profecía anuncia un poder que se atrevería a cambiar lo que Dios estableció."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si Dios existe, la verdad nunca estuvo en peligro». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "A veces pareció que el error vencería, pero Dios sostuvo testigos",
+       "distractores": [
+        "Tiene razón: la verdad nunca tuvo oposición alguna",
+        "Dios dejó la verdad sin ningún testigo en la tierra",
+        "La verdad fue preservada solo por los reyes cristianos a la larga"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Pocos eran los sostenedores de la fe, pero hubo quienes edificaron sobre el cimiento verdadero.",
+       "pergamino": "Paráfrasis del capítulo 3: La Edad Media fue una noche larga, pero no total. Siempre hubo fieles que se mantuvieron sobre el único fundamento, aunque sus esfuerzos se vieran estorbados por los escombros de falsas doctrinas, como en los tiempos de Nehemías."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 13:5, ¿cuánto tiempo se le dio potencia de obrar?",
+       "respuestaCorrecta": "Cuarenta y dos meses",
+       "distractores": [
+        "Doce meses",
+        "Setenta años",
+        "Tres días y medio ya"
+       ],
+       "referencia": "Apocalipsis 13:5",
+       "explicacion": "Los cuarenta y dos meses equivalen a los 1260 días proféticos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el surgimiento del poder papal en la profecía:",
+       "secuenciaCorrecta": [
+        "Un cuerno pequeño sube entre los diez cuernos",
+        "Tres de los reinos son arrancados delante de él",
+        "Habla grandezas contra el Altísimo",
+        "Persigue a los santos durante tiempo, tiempos y medio tiempo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 3",
+       "explicacion": "Cada detalle de la visión de Daniel 7 encaja en el desarrollo histórico del papado.",
+       "pergamino": "Paráfrasis del capítulo 3: El cuerno pequeño con ojos y boca soberbia, los reinos que caen ante él, las blasfemias y la persecución son parte de la descripción de Daniel. El capítulo la usa para mostrar que lo ocurrido fue anunciado de antemano."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".......FFFF.......",
+      ".......FFFF.......",
+      ".......FFFF.......",
+      "......FFFFFF......",
+      "......FFFFFF......",
+      "..FF.FFFFFFFF.FF..",
+      ".FFFFFFFFFFFFFFFF.",
+      ".FFFFFFFFFFFFFFFF.",
+      ".FFFFFFFFFFFFFFFF.",
+      "..FFFFFFFFFFFFFF..",
+      "..FFFFFFFFFFFFFF..",
+      "..RRRRRRRRRRRRRR..",
+      "..rrrrrrrrrrrrrr.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "nombre": "Fieles portaantorchas",
+   "nombreCorto": "PORTAANTORCHAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Antorcha de los Valles",
+   "fuente": "Capítulo 4 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "En los valles de los Alpes los valdenses mantuvieron encendida la luz de la verdad durante siglos.",
+   "piezaReferencia": "Salmos 119:105",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Luz en la noche",
+     "jefe": "EL SILENCIO DE LA HISTORIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un manto negro que cubre un candelero para que nadie lo vea.",
+      "mentira": "«En la Edad Media Dios no tuvo testigos: todo se apagó.»",
+      "comoVencerlo": "Dios siempre guardó testigos fieles que sostuvieron la Biblia y el sábado (Sal 119:105)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sostuvieron los testigos de Dios durante la supremacía papal?",
+       "respuestaCorrecta": "A Cristo como único mediador, la Biblia como regla y el sábado",
+       "distractores": [
+        "La autoridad del papa como guía para los fieles",
+        "Las tradiciones de la iglesia sobre la Escritura en la práctica",
+        "El domingo como día santo por mandato apostólico"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Nunca se sabrá cuánto debe el mundo a esos fieles, cuyo testimonio quedó con frecuencia oculto.",
+       "pergamino": "Paráfrasis del capítulo 4: Aunque la tierra estaba cubierta de tinieblas, la luz no se apagó. En cada época hubo hombres que se aferraron a la fe en Cristo como único mediador, aceptaron la Biblia como única regla de vida y guardaron el sábado verdadero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:105):\n«Lámpara es á mis pies tu palabra, y ____ á mi camino.»",
+       "respuestaCorrecta": "lumbrera",
+       "distractores": [
+        "fuente ya",
+        "guía",
+        "cayado"
+       ],
+       "referencia": "Salmos 119:105",
+       "explicacion": "La Palabra ilumina el paso a paso de quien la sigue."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se comportó el papado con las iglesias que conservaban la fe antigua?",
+       "respuestaCorrecta": "Las fue sometiendo una a una a su jurisdicción",
+       "distractores": [
+        "Las respetó mientras pagaran su tributo",
+        "Las integró con acuerdos de plena libertad así",
+        "Las dejó vivir sin ninguna intervención"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Ninguna iglesia dentro de su jurisdicción gozó mucho tiempo de libertad de conciencia.",
+       "pergamino": "Paráfrasis del capítulo 4: No bien se hizo dueño del poder, el papado extendió su brazo contra todo el que rehusara reconocer su gobierno. Las iglesias, una tras otra, se sometieron, incluso la fe de las islas británicas y de otras tierras que habían sostenido una enseñanza bíblica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:38, ¿cómo era el mundo respecto a los fieles perseguidos?",
+       "respuestaCorrecta": "No era digno de ellos",
+       "distractores": [
+        "Los honraba como a sus príncipes",
+        "Los olvidaba con facilidad",
+        "Los admiraba en secreto"
+       ],
+       "referencia": "Hebreos 11:38",
+       "explicacion": "Los que huían por montes y cuevas eran los verdaderos grandes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Roma sometió a las iglesias bíblicas de Gran Bretaña:",
+       "secuenciaCorrecta": [
+        "Una escuela misionera difunde el Evangelio sencillo",
+        "Roma envía misioneros a los sajones paganos",
+        "Miles aceptan la fe romana",
+        "Las iglesias bíblicas son destruidas u obligadas a someterse"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "La guerra, la intriga y el engaño se emplearon contra quienes sostenían una fe bíblica.",
+       "pergamino": "Paráfrasis del capítulo 4: En Gran Bretaña floreció una fe sencilla y misionera. Roma resolvió someterla; sus misioneros ganaron a los sajones y, con el tiempo, mediante la fuerza, la intriga y el engaño, las iglesias primitivas fueron destruidas o forzadas a obedecer al papa."
+      }
+     ],
+     "dibujo": [
+      ".......rrrr.......",
+      ".......rrrr.......",
+      "......rrrrrr......",
+      ".....BBBBBBBB.....",
+      "....BBBBBBBBBB....",
+      "...BBBBBBBBBBBB...",
+      "..BBBBBBBBBBBBBB..",
+      ".BBBBBBBBBBBBBBBB.",
+      "BBBBBBBBBBBBBBBBBB",
+      ".LLBBYYBBBBYYBBLL.",
+      ".LLBBYYBBBBYYBBLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLBKKBBBBBBKKBLL.",
+      ".bbbKKbbbbbbKKbbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los valles de los Alpes",
+     "jefe": "LA PERSECUCIÓN DEL SÁBADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un inquisidor con un látigo que obliga a trabajar en día santo.",
+      "mentira": "«Quien guarda el sábado es un hereje que merece castigo.»",
+      "comoVencerlo": "Obedecer a Dios antes que a los hombres (Hch 5:29)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exigían los jefes papales respecto al sábado y al domingo?",
+       "respuestaCorrecta": "Que se santificara el domingo y se profanara el sábado",
+       "distractores": [
+        "Que se guardaran ambos días por igual",
+        "Que se abandonaran todos los días de reposo según los escribas",
+        "Que se guardara el sábado en privado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Algunos fieles confundidos guardaban el sábado y no trabajaban el domingo, pero eso no satisfacía a Roma.",
+       "pergamino": "Paráfrasis del capítulo 4: En medio de la confusión, muchos hijos de Dios guardaban el sábado y también se abstenían de trabajar el domingo. Los jefes papales no se contentaban con eso: pedían que el sábado fuera deshonrado y acusaban duramente a quienes se atrevían a honrarlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:29):\n«...Es menester obedecer á Dios antes que á los ____.»",
+       "respuestaCorrecta": "hombres",
+       "distractores": [
+        "reyes",
+        "sacerdotes",
+        "jueces"
+       ],
+       "referencia": "Hechos 5:29",
+       "explicacion": "La conciencia cristiana responde primero a la Palabra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué buscaron refugio los valdenses en las montañas de los Alpes?",
+       "respuestaCorrecta": "Para adorar a Dios en libertad y conservar la antigua fe",
+       "distractores": [
+        "Para fundar una nación militar frente a Roma según los escribas",
+        "Para huir de las epidemias de las ciudades",
+        "Para escapar de los impuestos del emperador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Las montañas eran su fortaleza natural: allí cantaban las alabanzas de Dios y Roma no podía acallarlos.",
+       "pergamino": "Paráfrasis del capítulo 4: Algunos valdenses dejaron sus tierras y levantaron el pendón de la verdad en países extraños; otros se refugiaron en valles solitarios. Allí mantuvieron encendida la luz durante siglos, bajo la protección de un santuario natural de montañas que los ocultaba de sus enemigos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 12:6, ¿adónde huyó la mujer?",
+       "respuestaCorrecta": "Al desierto, donde Dios tenía un lugar preparado",
+       "distractores": [
+        "A las ciudades del imperio",
+        "A Egipto, junto a los suyos como pensaban muchos",
+        "A los montes de Sión"
+       ],
+       "referencia": "Apocalipsis 12:6",
+       "explicacion": "La iglesia fiel fue sustentada durante los 1260 años."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de los valdenses en los valles:",
+       "secuenciaCorrecta": [
+        "Los fieles se retiran a las montañas",
+        "Cultivan la tierra con trabajo duro",
+        "Copian y estudian la Palabra de Dios",
+        "Educan a sus jóvenes para enviarlos como misioneros"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Su sencillez y su estudio de la Biblia fueron la raíz de su fortaleza.",
+       "pergamino": "Paráfrasis del capítulo 4: Los valdenses sacrificaron su prosperidad por la verdad, trabajaron con paciencia para ganarse el pan y dedicaron lo que quedaba a copiar las Escrituras y estudiarlas. De sus escuelas salían jóvenes que llevaban el Evangelio a otras tierras."
+      }
+     ],
+     "dibujo": [
+      "....SSSSSSSSSS....",
+      ".S..SsSSSSSSsS..S.",
+      "SSS.SSSSSSSSSS.SSS",
+      "SSSSSS......SSSSSS",
+      ".SsSSS......SSSsS.",
+      "..sSSSSSSSSSSSSs..",
+      ".SSSsSsSSSSsSsSSS.",
+      "SSSSSSsSSSSsSSSSSS",
+      "SS..SSSSSSSSSS..SS",
+      "SS..SSsSSSSsSS..SS",
+      ".SS.SSSSSSSSSS.SS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      ".....SSSSSSSS....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Misioneros entre lobos",
+     "jefe": "EL TEMOR DE LOS MISIONEROS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un buhonero asustado con una maleta de la que asoma una Biblia.",
+      "mentira": "«Es mejor callar: la verdad es peligrosa y nadie la quiere oír.»",
+      "comoVencerlo": "El Evangelio avanza por el amor al prójimo, aun con precaución (Mt 28:19)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ocultaban los misioneros valdenses su verdadera tarea?",
+       "respuestaCorrecta": "Se presentaban como comerciantes que vendían sedas y joyas",
+       "distractores": [
+        "Se vestían como soldados",
+        "Se decían peregrinos hacia Roma",
+        "Fingían ser sacerdotes de otra región como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Cada ministro sabía un oficio y hacía su obra bajo la apariencia de una vocación secular.",
+       "pergamino": "Paráfrasis del capítulo 4: El espíritu de Cristo es un espíritu misionero. Los valdenses entendían que Dios les pedía no solo conservar la verdad, sino compartirla. Como no podían predicar abiertamente, enviaban comerciantes que ofrecían telas y joyas y, junto con ellas, pasajes de la Biblia a quien mostrara interés."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 4 con su significado:",
+       "pares": [
+        [
+         "Valdenses",
+         "Guardaron la antigua fe en los Alpes"
+        ],
+        [
+         "Buhoneros",
+         "Misioneros disfrazados de mercaderes"
+        ],
+        [
+         "Escuelas de montaña",
+         "Formaron jóvenes en la Biblia"
+        ],
+        [
+         "Roma",
+         "Persiguió a quien no la reconocía"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "La luz se mantuvo con estudio, trabajo y misión.",
+       "pergamino": "Paráfrasis del capítulo 4: El pueblo valdense preparó a sus jóvenes en escuelas de las montañas y los envió por el mundo. Roma, que veía peligrar su dominio, respondió con cruzadas y excomuniones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hallaban muchos al oír las verdades que traían los misioneros?",
+       "respuestaCorrecta": "Perdón y paz directo en Cristo, sin penitencias",
+       "distractores": [
+        "Una nueva ley de obras para ganar los méritos del cielo",
+        "Reglas para peregrinar a los santuarios más famosos",
+        "Instrucciones detalladas para ingresar a una orden monástica"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Decían: «Cristo es mi sacerdote, su sangre es mi sacrificio, su altar es mi confesionario».",
+       "pergamino": "Paráfrasis del capítulo 4: Quienes vivían agobiados por penitencias y peregrinaciones recibían con gozo la noticia de que podían acudir a Jesús tal como eran, confiar en sus méritos y obtener perdón. Muchos regresaban a sus hogares a compartir esa luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Timoteo 2:5, ¿cuántos mediadores hay entre Dios y los hombres?",
+       "respuestaCorrecta": "Uno solo: Jesucristo hombre",
+       "distractores": [
+        "Dos: Cristo y la iglesia",
+        "Muchos: los santos y los ángeles",
+        "Ninguno: Dios habla sin mediador"
+       ],
+       "referencia": "1 Timoteo 2:5",
+       "explicacion": "La enseñanza valdense recuperó esta verdad sencilla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se difundía el Evangelio valdense:",
+       "secuenciaCorrecta": [
+        "Un viajero vende mercancías y gana confianza",
+        "Ofrece en privado un manuscrito de la Palabra",
+        "El interesado aprende que la salvación es por Cristo",
+        "Vuelve a su hogar a compartir la luz con otros"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Una obra silenciosa con frutos que solo el juicio mostrará plenamente.",
+       "pergamino": "Paráfrasis del capítulo 4: Sin ruido ni bandera, la Palabra se abría paso en los hogares. Quien la recibía se convertía en luz para sus vecinos, y aunque los sacerdotes buscaban el origen de la «herejía», no lograban dar con la fuente."
+      }
+     ],
+     "dibujo": [
+      "........YY........",
+      ".......YYYY.......",
+      ".......LLLL.......",
+      ".......LLLL.......",
+      "......LLLLLL......",
+      "......LKLLKL......",
+      ".....LLLLLLLL.....",
+      "....LLLLLLLLLL....",
+      "....LpLpLLpLpL....",
+      "...LLLLLLLLLLLL...",
+      "..LLLKKLLLLKKLLL..",
+      "..LpLKKpLLpKKLpL..",
+      ".LLLLKKLLLLKKLLLL.",
+      "LLLLLLLLLLLLLLLLLL"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La semilla de la reforma",
+     "jefe": "EL EXTERMINADOR DE LA HEREJÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un legado papal con una bula en una mano y una espada en la otra.",
+      "mentira": "«Quien mate a un hereje recibirá el perdón de todos sus pecados.»",
+      "comoVencerlo": "La sangre derramada se volvió semilla: la luz de los valdenses alumbró la Reforma (Ap 1:9)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál era el «crimen» de los valdenses, según el capítulo 4?",
+       "respuestaCorrecta": "No querían adorar a Dios conforme a la voluntad del papa",
+       "distractores": [
+        "Haber conspirado contra los reyes",
+        "Haber robado a las órdenes religiosas según los escribas",
+        "Haber enseñado cosas inmorales"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "Hasta sus enemigos reconocían que eran gente pacífica, sosegada y piadosa.",
+       "pergamino": "Paráfrasis del capítulo 4: Ningún cargo podía hacerse a su moral. Aun así se los cazaba en bosques y valles: Roma prometió el perdón a quienes mataran herejes y declaró lícito apoderarse de sus bienes. Su único delito era negarse a obedecer al papa en lugar de a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:12):\n«...porque no hay otro ____ debajo del cielo, dado á los hombres, en que podamos ser salvos.»",
+       "respuestaCorrecta": "nombre",
+       "distractores": [
+        "camino",
+        "templo",
+        "medio"
+       ],
+       "referencia": "Hechos 4:12",
+       "explicacion": "La fe valdense descansaba solo en Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quedó de la obra de los valdenses para la Reforma?",
+       "respuestaCorrecta": "Semilla que brotó con Wiclef y creció con Lutero",
+       "distractores": [
+        "Un ejército que defendió a Lutero ante el emperador",
+        "Una iglesia estatal reconocida y aprobada por el papa",
+        "Un concilio que reformó los dogmas de la iglesia de Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "La luz que ellos sostuvieron fue creciendo hasta el fin de los tiempos por quienes sufren «por la Palabra de Dios».",
+       "pergamino": "Paráfrasis del capítulo 4: Dispersos por muchas tierras, los valdenses arrojaron la semilla que brotó en tiempos de Wiclef, echó raíces en los días de Lutero y seguirá creciendo hasta el fin. Su fidelidad no fue en vano: fue preparación para la gran luz de la Reforma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 1:9, ¿por qué estaba Juan en la isla de Patmos?",
+       "respuestaCorrecta": "Por la palabra de Dios y el testimonio de Jesucristo",
+       "distractores": [
+        "Por haber desobedecido a un rey como pensaban muchos",
+        "Por una misión en Éfeso",
+        "Por huir de una epidemia"
+       ],
+       "referencia": "Apocalipsis 1:9",
+       "explicacion": "El testimonio costó a los fieles de todas las épocas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el curso de la luz en la Edad Media:",
+       "secuenciaCorrecta": [
+        "Los fieles se retiran a los valles",
+        "Conservan por siglos la fe apostólica",
+        "Roma los persigue con cruzadas",
+        "Sus misioneros siembran la semilla de la Reforma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 4",
+       "explicacion": "La persecución, en lugar de apagar la luz, la esparció.",
+       "pergamino": "Paráfrasis del capítulo 4: Los valdenses fueron una cadena de testigos entre los apóstoles y los reformadores. Roma los combatió con cruzadas y bulas, pero no impidió que dispersos por Europa dejaran la semilla de la verdad que más tarde brotaría."
+      }
+     ],
+     "dibujo": [
+      "rr..............rr",
+      "rrr..NNNNNNNN..rrr",
+      ".rrNNNNNNNNNNNNrr.",
+      ".rNNNKKKKKKKKNNNr.",
+      ".rNNNKKKKKKKKNNNr.",
+      ".rNNNKKKKKKKKNNNr.",
+      ".rrNNNNNNNNNNNNrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      ".rrNNNNNNNNNNNNrr.",
+      ".NNNNNNNNNNNNNNNN.",
+      ".N.N...YYYY...N.N.",
+      ".N.N..YGGGGY..N.N.",
+      ".N.N...YYYY...N.N.",
+      "KKKKKKKKKKKKKKKKKK"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "El lucero de la reforma",
+   "nombreCorto": "WICLEF",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Lucero de Oxford",
+   "fuente": "Capítulo 5 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Wiclef alzó la Biblia en lengua del pueblo cuando el mundo aún dormía en la noche medieval.",
+   "piezaReferencia": "Salmos 119:130",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El maestro de Oxford",
+     "jefe": "EL ESCOLÁSTICO ORGULLOSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un doctor de birrete que repite discursos sin leer la Escritura.",
+      "mentira": "«La tradición de la iglesia basta; la Biblia es para eruditos.»",
+      "comoVencerlo": "Quien estudia la Biblia con humildad reconoce su autoridad (Sal 119:130)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Completa el versículo (Salmos 119:130):\n«El ____ de tus palabras alumbra; hace entender á los simples.»",
+       "respuestaCorrecta": "principio",
+       "distractores": [
+        "fundamento",
+        "resplandor",
+        "tesoro"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Desde el momento en que se abre la Palabra, comienza la luz; Wiclef quiso que el pueblo la tuviera.",
+       "pergamino": "Paráfrasis del capítulo 5: En el siglo XIV, cuando amanecían las primeras señales del fin de la noche, Dios levantó a Juan Wiclef. Su protesta contra Roma resonó mucho más allá de su tierra y marcó el inicio de un movimiento que alcanzaría a toda Europa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:130):\n«La ____ de tus palabras alumbra; hace entender á los simples.»",
+       "respuestaCorrecta": "entrada",
+       "distractores": [
+        "fuerza ya",
+        "paz",
+        "luz"
+       ],
+       "referencia": "Salmos 119:130",
+       "explicacion": "En la versión 1909 dice «El principio de tus palabras alumbra»; la Palabra da luz desde que se abre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Wiclef desde sus años de estudiante, según el capítulo 5?",
+       "respuestaCorrecta": "Estudiaba las Escrituras, que casi nadie leía fuera del latín",
+       "distractores": [
+        "Copiaba las obras de los padres de la iglesia según los escribas",
+        "Memorizaba tratados de lógica pagana",
+        "Redactaba leyes para el reino"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Veía que Roma había cambiado la Palabra de Dios por tradiciones humanas.",
+       "pergamino": "Paráfrasis del capítulo 5: Mientras era estudiante comenzó a estudiar las Sagradas Escrituras, cuando solo los eruditos podían acceder a ellas en los idiomas originales. Cuanto más veía los errores del papado, más claramente enseñaba la Biblia y exigía que fuera devuelta al pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 17:17, ¿qué es la Palabra de Dios?",
+       "respuestaCorrecta": "La verdad",
+       "distractores": [
+        "Una tradición",
+        "Un misterio",
+        "Una ley antigua"
+       ],
+       "referencia": "Juan 17:17",
+       "explicacion": "Wiclef la defendió como única autoridad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de Wiclef como maestro:",
+       "secuenciaCorrecta": [
+        "Estudia la Biblia en Oxford",
+        "Descubre que Roma la cambió por tradiciones",
+        "Enseña con claridad las verdades bíblicas",
+        "Pide que la Palabra regrese al pueblo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Su pasión fue devolver la Biblia al centro de la fe.",
+       "pergamino": "Paráfrasis del capítulo 5: Wiclef no se limitó a criticar: puso la Escritura por encima de toda tradición. Su convicción creció con el estudio y lo llevó a pedir que la Biblia volviera a ocupar su lugar en la iglesia y en los hogares."
+      }
+     ],
+     "dibujo": [
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS..",
+      ".SS..S..SS..S..SS.",
+      ".S.S.S.S..S.S.S.S.",
+      "SS..SSS....SSS..SS",
+      "S...SSSSSSSSSS...S",
+      "SSSSSSSSSSSSSSSSSS",
+      "S...SSSSSSSSSS...S",
+      "SS..SSS....SSS..SS",
+      ".S.S.S.S..S.S.S.S.",
+      ".SS..S..SS..S..SS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      "......ssssss......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Contra el papa y los frailes",
+     "jefe": "EL FRAILE MENDICANTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monje con la alforja llena de limosnas y la Biblia olvidada.",
+      "mentira": "«Basta con dar ofrendas a los frailes y reconocer al papa.»",
+      "comoVencerlo": "El reformador denuncia el abuso, pero llama al arrepentimiento (Mt 15:9)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le sucedió a Wiclef cuando defendió que Inglaterra no debía pagar tributo al papa?",
+       "respuestaCorrecta": "Asestó un golpe certero a la supremacía papal",
+       "distractores": [
+        "Fue nombrado obispo de Londres por el propio rey",
+        "Perdió definitivamente el apoyo de la corona inglesa",
+        "Fue desterrado de la universidad de Oxford sin juicio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "El rey y el parlamento rechazaron el pago, y Wiclef fue enviado con la delegación a tratar con los enviados de Roma.",
+       "pergamino": "Paráfrasis del capítulo 5: Wiclef defendió que el rey podía rehusar pagar el tributo al papa. La posición de la corona se fortaleció, y la influencia de Roma sobre Inglaterra sufrió un duro golpe. Fue también el principio de una larga lucha."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 15:9):\n«Mas en vano me honran, enseñando doctrinas y mandamientos de ____.»",
+       "respuestaCorrecta": "hombres",
+       "distractores": [
+        "ángeles",
+        "reyes",
+        "santos"
+       ],
+       "referencia": "Mateo 15:9",
+       "explicacion": "Los reformadores insistían en que la tradición no puede reemplazar el mandato divino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué criticó Wiclef a los frailes mendicantes?",
+       "respuestaCorrecta": "Eran una carga para el reino y engañaban al pueblo",
+       "distractores": [
+        "Practicaban una pobreza demasiado rigurosa y ejemplar",
+        "Rechazaban la autoridad del papa y de los obispos",
+        "Enseñaban la Biblia al pueblo sin permiso de nadie"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Les hacían creer que bastaba con adorar a los santos y dar donativos a los monjes.",
+       "pergamino": "Paráfrasis del capítulo 5: Pululaban por Inglaterra y comprometían su prosperidad. Cargaban a las familias, atraían a los jóvenes a sus órdenes y mantenían al pueblo en la ignorancia. Wiclef los denunció con folletos para dirigir la atención del pueblo a la Biblia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:28, ¿a quién se debe temer más?",
+       "respuestaCorrecta": "A quien puede destruir alma y cuerpo en el infierno",
+       "distractores": [
+        "A quien mata el cuerpo de los discípulos de Cristo y calla",
+        "A los gobernantes que persiguen al pueblo de Dios",
+        "A los frailes que predican en las plazas de Oxford"
+       ],
+       "referencia": "Mateo 10:28",
+       "explicacion": "Wiclef aprendió a temer a Dios y no a los hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto de Wiclef con Roma:",
+       "secuenciaCorrecta": [
+        "Rechaza el tributo al papa",
+        "Denuncia los abusos de los frailes",
+        "Publica folletos para el pueblo",
+        "Llegan las bulas pontificias ordenando su arresto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Cada denuncia lo ponía en mayor peligro, pero también lo fortalecía.",
+       "pergamino": "Paráfrasis del capítulo 5: Mientras más hablaba, más enemigos tenía. Las bulas del papa exigieron su arresto, pero la protección de Dios y la simpatía de muchos ingleses impidieron que se hiciera daño al reformador."
+      }
+     ],
+     "dibujo": [
+      "GGGGGGGGGGGGGGGGGG",
+      "GrrrrrrrGGrrrrrrrG",
+      ".rrRrrrrrrrrrrRrr.",
+      ".rrRrrrr..rrrrRrr.",
+      ".rrrrrr....rrrrrr.",
+      ".rrrrr......rrrrr.",
+      ".rrrr........rrrr.",
+      ".rrrr...rr...rrrr.",
+      ".rrrrr..rr..rrrrr.",
+      ".rrrrrr.rr.rrrrrr.",
+      ".rrRrrrrrrrrrrRrr.",
+      ".rrRrrrrrrrrrrRrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      ".rrrrrrrrrrrrrrrr."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La Biblia en inglés",
+     "jefe": "LA BIBLIA EN LATÍN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una puerta cerrada con un candado grande y un idioma que nadie entiende.",
+      "mentira": "«La Biblia no es para el pueblo común.»",
+      "comoVencerlo": "La Palabra se hizo accesible al pueblo en su propia lengua (Dn 12:4)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra decisiva emprendió Wiclef al final de su vida?",
+       "respuestaCorrecta": "Traducir la Biblia entera al inglés para el pueblo",
+       "distractores": [
+        "Escribir un catecismo de obras",
+        "Fundar un monasterio",
+        "Redactar los decretos de un concilio según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Para él, la Biblia era el arma más poderosa contra Roma y el agente enviado del cielo para libertar al pueblo.",
+       "pergamino": "Paráfrasis del capítulo 5: Aunque estaba enfermo y sabía que le quedaban pocos años, Wiclef se entregó a poner la Biblia en el idioma inglés. Las copias se hicieron a mano, y muchas familias se unían para comprar un ejemplar o una porción."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 5 con su lección:",
+       "pares": [
+        [
+         "Wiclef",
+         "El lucero de la Reforma"
+        ],
+        [
+         "Frailes mendicantes",
+         "Cargaban al pueblo y lo engañaban"
+        ],
+        [
+         "La Biblia inglesa",
+         "Llevó la Palabra a los hogares"
+        ],
+        [
+         "El cisma papal",
+         "Dos papas rivales mostraron la corrupción"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Cada elemento mostró la distancia entre la Palabra y la enseñanza de Roma.",
+       "pergamino": "Paráfrasis del capítulo 5: La obra de Wiclef iluminó al pueblo y a la vez puso en evidencia las disputas de Roma, como el cisma entre dos papas que se excomulgaban mutuamente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían los discípulos de Wiclef en pueblos y ciudades?",
+       "respuestaCorrecta": "Predicaban el Evangelio con partes de la Biblia",
+       "distractores": [
+        "Cobraban impuestos para el rey en nombre del papa",
+        "Pedían limosna para reconstruir el templo de Oxford",
+        "Copiaban solo libros de leyes para los tribunales"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Esa obra llegó a muchos hogares y despertó a los hombres de su pasividad ante los dogmas papales.",
+       "pergamino": "Paráfrasis del capítulo 5: Sus seguidores recorrían el país proclamando la Palabra. La Biblia en la lengua común apelaba a la razón y a la conciencia, y a quienes la recibían los llevaba a desconfiar de dogmas sin fundamento bíblico."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 12:4, ¿qué ocurriría al tiempo del fin?",
+       "respuestaCorrecta": "Muchos correrían de aquí para allá y la ciencia aumentaría",
+       "distractores": [
+        "Se cerraría la profecía y no se entendería jamás nunca más",
+        "Dios se alejaría del hombre y callaría para siempre ya",
+        "Solo los sabios de las escuelas podrían entenderla bien"
+       ],
+       "referencia": "Daniel 12:4",
+       "explicacion": "La imprenta y las traducciones fueron claves en esta apertura."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de la Biblia de Wiclef:",
+       "secuenciaCorrecta": [
+        "Traducción completa al inglés",
+        "Copias manuscritas que se multiplican",
+        "Las familias compran partes o ejemplares",
+        "Muchos se despiertan de la sumisión a los dogmas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "La traducción de Wiclef fue una semilla para la Reforma posterior.",
+       "pergamino": "Paráfrasis del capítulo 5: Los copistas trabajaron sin descanso. Aunque cada copia costaba mucho, la Biblia llegó a miles de hogares y preparó el camino para siglos de libertad de conciencia."
+      }
+     ],
+     "dibujo": [
+      "........YY........",
+      ".......YYYY.......",
+      "......YGYYGY......",
+      ".....YGGYYGGY.....",
+      "....YGGGYYGGGY....",
+      "....GYYYYYYYYG....",
+      "...GGGGGGGGGGGG...",
+      "..GYGYGYGGYGYGYG..",
+      ".GGYGYGYGGYGYGYGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GGWWWWWGGWWWWWGG.",
+      ".PGWrrWWGGWWrrWGP.",
+      ".PPPPPPPPPPPPPPPP.",
+      ".P.P.P.P..P.P.P.P."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Un legado que no muere",
+     "jefe": "LA HOGUERA PARA LOS HUESOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un verdugo que exhuma una tumba para quemar los restos.",
+      "mentira": "«Quemando sus huesos se apagarán sus ideas.»",
+      "comoVencerlo": "La verdad no muere con el mensajero: sus cenizas fueron semilla (Is 55:11)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió a Wiclef, según el capítulo 5?",
+       "respuestaCorrecta": "Murió de muerte natural y luego sus huesos fueron quemados",
+       "distractores": [
+        "Murió en la hoguera por orden del papa como pensaban muchos",
+        "Fue ejecutado por traición",
+        "Se retractó y murió en un monasterio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Sus huesos fueron exhumados y quemados, y las cenizas arrojadas a un arroyo que las llevó al océano.",
+       "pergamino": "Paráfrasis del capítulo 5: Aunque la ira de Roma lo persiguió, Wiclef murió en paz. Décadas después un concilio ordenó desenterrar sus huesos y quemarlos. Un antiguo escritor vio en ello un símbolo: así como el arroyo llevó las cenizas hasta el mar, sus doctrinas se esparcieron por el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 55:11):\n«Así será mi palabra que sale de mi boca: no volverá á mí ____»",
+       "respuestaCorrecta": "vacía",
+       "distractores": [
+        "tarde",
+        "sola",
+        "oculta"
+       ],
+       "referencia": "Isaías 55:11",
+       "explicacion": "La Palabra cumple su propósito aunque se persiga al mensajero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Quemar a un reformador acaba con la reforma». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "La verdad sobrevive: las cenizas fueron semilla",
+       "distractores": [
+        "Tiene razón: los reformadores no dejaron huella alguna",
+        "Solo cambió la forma del culto, no las convicciones",
+        "Se acabó con la influencia de Wiclef en Inglaterra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "Dios cuidó su Palabra y protegió a su siervo hasta que hubo puesto los cimientos de la Reforma.",
+       "pergamino": "Paráfrasis del capítulo 5: La obra de Wiclef no dependía de su vida. Su Biblia y sus enseñanzas pasaron a Bohemia y de allí a toda Europa. Dios lo protegió hasta que sus cimientos estuvieron puestos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 40:8, ¿qué permanece para siempre?",
+       "respuestaCorrecta": "La palabra de nuestro Dios",
+       "distractores": [
+        "El poder de los reyes",
+        "La sabiduría humana",
+        "Los monumentos de piedra ya"
+       ],
+       "referencia": "Isaías 40:8",
+       "explicacion": "Mientras la hierba se seca, la Palabra queda."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la influencia de Wiclef:",
+       "secuenciaCorrecta": [
+        "Predica y traduce la Biblia",
+        "Muere y sus escritos siguen circulando",
+        "Sus huesos son quemados años después",
+        "Sus doctrinas se extienden por Bohemia y toda Europa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 5",
+       "explicacion": "El reformador murió, pero su semilla quedó sembrada.",
+       "pergamino": "Paráfrasis del capítulo 5: Los escritos de Wiclef cruzaron el mar y llegaron a Bohemia, donde inspiraron a Hus. Ese hilo une al lucero de Inglaterra con el amanecer de la Reforma europea."
+      }
+     ],
+     "dibujo": [
+      ".O..............O.",
+      "OOO............OOO",
+      "OOOO...OOOO...OOOO",
+      "OOOOOOOOOOOOOOOOOO",
+      "OOOOOOOOOOOOOOOOOO",
+      "OOOWOOOOOOOOOOWOOO",
+      "OOKKOOOOOOOOOOKKOO",
+      "OOOOOOOWWWWOOOOOOO",
+      "OOOOOOOOWWOOOOOOOO",
+      ".OOOOOOWWWWOOOOOO.",
+      "..OOOOKKKKKKOOOO..",
+      "...OOOOOOOOOOOO...",
+      "....OOOOOOOOOO....",
+      ".....OOOOOOOO....."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "nombre": "Dos héroes de la Edad Media",
+   "nombreCorto": "HUS Y JERÓNIMO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Hoguera de Constanza",
+   "fuente": "Capítulo 6 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "Hus y Jerónimo fueron fieles hasta la hoguera; su fuego iluminó a Europa entera.",
+   "piezaReferencia": "Mateo 10:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El predicador de Belén",
+     "jefe": "EL SACERDOTE MUNDANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un prelado de manto rojo y pies descalzos que bendice a una procesión.",
+      "mentira": "«Honrar al papa y a sus ritos es lo que agrada a Dios.»",
+      "comoVencerlo": "Mirar a Cristo: la sencillez del Maestro contrasta con la pompa del mundo (Mt 21:5)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo llegó Juan Hus a ser conocido en Praga?",
+       "respuestaCorrecta": "Como predicador de la capilla de Belén, con la Palabra",
+       "distractores": [
+        "Como obispo nombrado por el papa en persona hacia Praga",
+        "Como soldado del rey de Bohemia en sus largas guerras",
+        "Como cronista de la corte del imperio en Praga misma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "En esa capilla se predicaba la Escritura en el idioma del pueblo, aunque Roma se oponía.",
+       "pergamino": "Paráfrasis del capítulo 6: Hus vino de una familia humilde y estudió en la universidad de Praga. Allí se convirtió en predicador de la capilla de Belén, donde se enseñaba la Escritura en la lengua del pueblo. Denunció los vicios del clero y llevó a muchos a la Palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 21:5):\n«...He aquí, tu Rey viene á ti, manso, y sentado sobre una ____»",
+       "respuestaCorrecta": "asna",
+       "distractores": [
+        "nube",
+        "mula",
+        "torre"
+       ],
+       "referencia": "Mateo 21:5",
+       "explicacion": "Contrastaba con la pompa de las procesiones papales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste ponían los cuadros que se dibujaron en Praga contra el papado?",
+       "respuestaCorrecta": "La entrada humilde de Cristo y la procesión pomposa del papa",
+       "distractores": [
+        "La cruz y la corona de espinas",
+        "El nacimiento de Cristo y la huida a Egipto según los escribas",
+        "Un tribunal y una cárcel"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Los dos cuadros mostraban la distancia entre el Maestro humilde y el papa con triple corona.",
+       "pergamino": "Paráfrasis del capítulo 6: Para que el pueblo entendiera, se pintaron dos escenas: Cristo entrando a Jerusalén manso, acompañado de discípulos descalzos, y una procesión del papa, con triple corona, caballo adornado y gran séquito. El contraste fue una lección de luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 10:18, ¿ante quiénes serían llevados los discípulos?",
+       "respuestaCorrecta": "Ante príncipes y reyes, por testimonio",
+       "distractores": [
+        "Ante los ángeles y los profetas antiguos",
+        "Ante los pastores y los ancianos del pueblo",
+        "Ante los doctores de la ley en Jerusalén"
+       ],
+       "referencia": "Mateo 10:18",
+       "explicacion": "Hus fue llevado ante un concilio de reyes y prelados para dar testimonio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actividad de Hus en Praga:",
+       "secuenciaCorrecta": [
+        "Estudia en la universidad de Praga",
+        "Es nombrado predicador de la capilla de Belén",
+        "Denuncia el vicio y enseña la Biblia",
+        "Es citado a comparecer ante el papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Su fama creció, y con ella la persecución.",
+       "pergamino": "Paráfrasis del capítulo 6: Hus ascendió de una familia pobre a ser predicador de una de las capillas más concurridas. Su honestidad al denunciar el pecado y su fidelidad a la Biblia lo hicieron querido por el pueblo y odiado por los dirigentes de Roma."
+      }
+     ],
+     "dibujo": [
+      "....PPPPPPPPPP....",
+      "..PPpppPPPPpppPP..",
+      ".PPpWWWWPPWWWWpPP.",
+      ".PpWWWWWppWWWWWpP.",
+      ".PpWWWWWppWWWWWpP.",
+      ".PPpWWWWppWWWWpPP.",
+      "..PPpppPPPPpppPP..",
+      "...PPPPPPPPPPPP...",
+      "...pL........Lp...",
+      "...pL.KKKKKK.Lp...",
+      "..pLL.KKKKKK.LLp..",
+      "..pLL.KWWWWK.LLp..",
+      ".pLLLLKKKKKKLLLLp.",
+      ".pLLLLLLLLLLLLLLp."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El salvoconducto roto",
+     "jefe": "EL PERJURO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca con un sello de cera roto en la mano.",
+      "mentira": "«A los herejes no se les debe cumplir la palabra dada.»",
+      "comoVencerlo": "Con Dios el que promete cumple; con los hombres, no siempre (Sal 46:1)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la promesa de seguridad que recibió Hus para ir a Constanza?",
+       "respuestaCorrecta": "Fue violada: lo arrestaron y encerraron en un calabozo",
+       "distractores": [
+        "Fue respetada hasta el último día como pensaban muchos",
+        "Fue renovada por el papa",
+        "Fue cumplida solo en parte"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Le persuadieron de que no había que guardar la palabra dada a los herejes.",
+       "pergamino": "Paráfrasis del capítulo 6: Hus aceptó ir al concilio con el salvoconducto del emperador Segismundo. Sin embargo, fue encarcelado y mantenido en condiciones duras. Los prelados convencieron al emperador de que no estaba obligado a cumplir su promesa a un hereje."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 46:1):\n«DIOS es nuestro amparo y fortaleza, nuestro pronto ____ en las tribulaciones.»",
+       "respuestaCorrecta": "auxilio",
+       "distractores": [
+        "consuelo",
+        "camino",
+        "juez"
+       ],
+       "referencia": "Salmos 46:1",
+       "explicacion": "Hus halló sostén en Dios cuando falló la palabra de los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó el emperador cuando Hus le recordó el salvoconducto?",
+       "respuestaCorrecta": "Se sonrojó ante las miradas de todos los presentes",
+       "distractores": [
+        "Se mostró indiferente",
+        "Ordenó su liberación inmediata como pensaban muchos",
+        "Lo defendió públicamente"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Fue una de las escenas más vergonzosas del concilio.",
+       "pergamino": "Paráfrasis del capítulo 6: Ante el concilio, Hus recordó que había venido bajo la fe pública del emperador. Segismundo, presente allí, enrojeció. Pero cedió a la presión de los prelados y permitió que se siguiera el proceso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 12:4, ¿qué no pueden hacer quienes matan el cuerpo?",
+       "respuestaCorrecta": "Nada más después de matarlo",
+       "distractores": [
+        "Quitar a la persona su salario y su casa",
+        "Llevarla ante un tribunal otra vez",
+        "Impedir que otros oigan su testimonio"
+       ],
+       "referencia": "Lucas 12:4",
+       "explicacion": "El mártir sabe que su verdadero tesoro está a salvo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de Hus en Constanza:",
+       "secuenciaCorrecta": [
+        "Parte con salvoconducto imperial",
+        "Es encarcelado, violando la promesa",
+        "Se le pide retractarse ante el concilio",
+        "Es condenado y entregado a las autoridades civiles"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "El concilio buscó doblegar su conciencia; no lo logró.",
+       "pergamino": "Paráfrasis del capítulo 6: Hus respondió que solo se retractaría si le mostraban en la Escritura su error. No pudieron, y por eso lo degradaron y lo entregaron al poder civil."
+      }
+     ],
+     "dibujo": [
+      "..G.G.G.GG.G.G.G..",
+      "..GGGGGGGGGGGGGG..",
+      "..GYYYYYYYYYYYYG..",
+      "...rrrrrrrrrrrr...",
+      "...rFFFFFFFFFFr...",
+      "...rFKFFKKFFKFr...",
+      "...rFFFFFFFFFFr...",
+      "..rrrFWWWWWWFrrr..",
+      ".rrrrrFFFFFFrrrrr.",
+      "rrrGrrrrrrrrrrGrrr",
+      "rrrGrKrrrrrrKrGrrr",
+      ".rrGrrrrrrrrrrGrr.",
+      "..rrrKKrrrrKKrrr..",
+      "..bbbKKbbbbKKbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La hoguera",
+     "jefe": "LA CONCIENCIA SOMETIDA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una cadena que se cierra sobre una sola alma.",
+      "mentira": "«Basta con firmar una retractación y todo termina.»",
+      "comoVencerlo": "La conciencia se rinde solo a la Palabra de Dios (Hch 17:11)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo enfrentó Hus su muerte en la hoguera?",
+       "respuestaCorrecta": "Con serenidad, orando y confiando en Cristo",
+       "distractores": [
+        "Con furia contra sus acusadores según los escribas",
+        "Pidiendo clemencia al concilio",
+        "Negando sus enseñanzas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Cuando le pidieron una vez más retractarse, respondió que no podía negar lo que había enseñado con la Escritura.",
+       "pergamino": "Paráfrasis del capítulo 6: Lo condujeron al lugar de la ejecución entre una multitud. Instado a retractarse, se negó. En las llamas oró por sus enemigos. Sus cenizas fueron echadas al Rin, pero sus perseguidores no sabían que esparcían una semilla por el mundo."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 6 con su significado:",
+       "pares": [
+        [
+         "Capilla de Belén",
+         "Donde Hus predicó en la lengua del pueblo"
+        ],
+        [
+         "Salvoconducto",
+         "Promesa imperial que fue violada"
+        ],
+        [
+         "El Rin",
+         "Recibió las cenizas del mártir"
+        ],
+        [
+         "Jerónimo",
+         "Amigo y compañero de Hus en la misión"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Hus y Jerónimo compartieron la misión y el sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 6: El capítulo muestra un contraste entre la fidelidad de Hus y la caída, luego restaurada, de su amigo Jerónimo, quien vuelve a confesar la fe hasta la muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jerónimo después de la muerte de Hus?",
+       "respuestaCorrecta": "Se retractó por debilidad y luego se arrepintió",
+       "distractores": [
+        "Se escondió en un monasterio de los Alpes por años",
+        "Huyó a Inglaterra para proteger los libros de Hus",
+        "Siempre se mantuvo firme y nunca cedió ante el concilio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Se arrepintió de haber negado la verdad y fue a la hoguera cantando.",
+       "pergamino": "Paráfrasis del capítulo 6: Abatido y encerrado, Jerónimo cedió ante el concilio. Más tarde, ya libre de su temor, retiró su retractación y dijo que ese era el pecado que más lo atormentaba. Murió cantando, sin miedo, en el mismo lugar que Hus."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 17:11, ¿cómo recibieron la Palabra los de Berea?",
+       "respuestaCorrecta": "Con toda solicitud, examinando las Escrituras cada día",
+       "distractores": [
+        "Con temor y desconfianza, sin examinar los textos ni dudar",
+        "Con indiferencia, esperando que otros las explicaran",
+        "Con enojo hacia Pablo y los mensajeros de Silas"
+       ],
+       "referencia": "Hechos 17:11",
+       "explicacion": "La Escritura es la prueba de toda enseñanza."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de Jerónimo:",
+       "secuenciaCorrecta": [
+        "Es arrestado cuando intenta ayudar a Hus",
+        "Se retracta bajo presión",
+        "Recapacita y revoca su retractación",
+        "Muere cantando en la hoguera"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Caer no es el fin cuando el arrepentimiento es sincero.",
+       "pergamino": "Paráfrasis del capítulo 6: El testimonio de Jerónimo enseña que la fuerza para confesar a Cristo no depende de uno mismo, sino de la gracia: quien cae y se arrepiente puede volver a levantar el estandarte."
+      }
+     ],
+     "dibujo": [
+      ".....PPPPPPPP.....",
+      "....PPPPPPPPPP....",
+      "...PPPPPPPPPPPP...",
+      "...PFFFFFFFFFFP...",
+      "...PFFKFFFFKFFP...",
+      "..bbFFFFFFFFFFbb..",
+      "..bbFFFFFFFFFFbb..",
+      ".bbbbWWWWWWWWbbbb.",
+      ".bbbbWWWWWWWWbbbb.",
+      ".bbbbbWWWWWWbbbbb.",
+      ".bbbbbbWWWWbbbbbb.",
+      ".bbbbbbWWWWbbbbbb.",
+      ".bbbbbbbWWbbbbbbb.",
+      ".bbbbbbbbbbbbbbbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fuego que se multiplica",
+     "jefe": "LA CRUZADA CONTRA BOHEMIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un caudillo armado con una cruz que persigue a un pueblo entero.",
+      "mentira": "«Con una cruzada acabaremos con los seguidores de Hus.»",
+      "comoVencerlo": "La verdad no avanza con la espada; los husitas enseñan la lección (Zac 4:6)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvieron las muertes de Hus y Jerónimo en Bohemia?",
+       "respuestaCorrecta": "Despertaron aún más interés en sus doctrinas y en la Biblia",
+       "distractores": [
+        "Acabaron con la reforma en el país",
+        "Hicieron que Bohemia se sometiera de inmediato a Roma a la larga",
+        "Dividieron al pueblo para siempre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Los escritos de Wiclef y las porciones de la Biblia se estudiaron con más atención.",
+       "pergamino": "Paráfrasis del capítulo 6: La noticia de la ejecución conmovió a Bohemia. Muchos buscaron los libros escondidos y compararon las doctrinas con la Biblia. En lugar de apagarse, la reforma creció, y el papa respondió con cruzadas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:19):\n«...porque en aquella hora os será dado qué habéis de ____.»",
+       "respuestaCorrecta": "hablar",
+       "distractores": [
+        "callar",
+        "ocultar",
+        "pensar"
+       ],
+       "referencia": "Mateo 10:19",
+       "explicacion": "La promesa se cumplió en Hus y Jerónimo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Hus y Jerónimo fracasaron». ¿Qué responde el capítulo 6?",
+       "respuestaCorrecta": "Su sacrificio dejó una luz que dio fruto en otros países",
+       "distractores": [
+        "Es cierto: Roma venció a la reforma",
+        "Solo ganaron la lástima del pueblo",
+        "Fracasaron porque sus ideas eran débiles según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "Su ejemplo y su Biblia siguieron alumbrando a quienes buscaban la verdad.",
+       "pergamino": "Paráfrasis del capítulo 6: Lo que parecía una derrota aparente fue el principio de una victoria. Los dos héroes demostraron que se puede morir por la verdad sin traicionarla, y su ejemplo animó a nuevos reformadores."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Zacarías 4:6, ¿cómo se obra la victoria de Dios?",
+       "respuestaCorrecta": "No con ejército ni con fuerza, sino con su Espíritu",
+       "distractores": [
+        "Con la espada de los reyes y la fuerza de sus ejércitos",
+        "Con el dinero de los ricos y el poder de sus gobiernos",
+        "Con los votos de los pueblos y las leyes de los concilios"
+       ],
+       "referencia": "Zacarías 4:6",
+       "explicacion": "Dios usa la fe y no las armas para su obra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fruto de Hus y Jerónimo:",
+       "secuenciaCorrecta": [
+        "Mueren en la hoguera en Constanza",
+        "Bohemia se indigna y se interesa más por la Biblia",
+        "Roma proclama cruzadas contra los husitas",
+        "Su ejemplo anima a la Reforma del siglo XVI"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 6",
+       "explicacion": "La sangre de los mártires abonó el campo de la reforma.",
+       "pergamino": "Paráfrasis del capítulo 6: Roma respondió con cruzadas para apagar un movimiento que su violencia había encendido. El testimonio de los dos mártires llegó a las generaciones siguientes y animó a quienes darían el paso decisivo."
+      }
+     ],
+     "dibujo": [
+      "..O...O.OO.O...O..",
+      ".OO..OOORROOO..OO.",
+      ".OOOOOOORROOOOOOO.",
+      "..OrrrrRRRRrrrrO..",
+      ".rrrrrrKKKKrrrrrr.",
+      "rrrKKrrKrrKrrKKrrr",
+      "rrrKYrrrrrrrrYKrrr",
+      "rrrrrrrrrrrrrrrrrr",
+      ".rrrKKKKKKKKKKrrr.",
+      ".rrKWKWKWWKWKWKrr.",
+      "..rrrrrrrrrrrrrr..",
+      "...rrrrrOOrrrrr...",
+      "..O.rrrrOOrrrr.O..",
+      ".OO.rrrOOOOrrr.OO."
+     ]
+    }
+   ]
+  }
+ ]
+}

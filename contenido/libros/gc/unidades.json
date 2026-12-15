@@ -4776,6 +4776,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 13,
+   "nombre": "El despertar de España",
+   "nombreCorto": "ESPAÑA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Biblia de Sevilla",
+   "fuente": "Capítulo 13 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Las verdades de la fe por gracia llegaron a España a pesar de la Inquisición y de las hogueras.",
+   "piezaReferencia": "Romanos 5:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una nación que despertaba",
+     "jefe": "LA INQUISICIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un inquisidor de capa negra con un registro de acusados bajo el brazo.",
+      "mentira": "«Toda duda sobre Roma se castiga con el fuego.»",
+      "comoVencerlo": "Quien cree en Cristo es justificado por fe y tiene paz con Dios (Ro 5:1)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en España en 1483 con la Inquisición?",
+       "respuestaCorrecta": "Se estableció como tribunal permanente con Torquemada",
+       "distractores": [
+        "Fue abolida por los reyes",
+        "Fue limitada a los extranjeros como se pensaba entonces",
+        "Se trasladó a Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Fernando e Isabel la permitieron en una hora fatal para el país.",
+       "pergamino": "Paráfrasis del capítulo 13: A comienzos del siglo XVI España vivía una época heroica de conquistas, pero a la vez se estableció la Inquisición como tribunal permanente. Su sombra cayó sobre todos los que se atrevieran a pensar distinto de Roma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 5:1):\n«Justificados pues por la fe, tenemos ____ para con Dios por medio de nuestro Señor Jesucristo»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "gozo",
+        "luz",
+        "poder"
+       ],
+       "referencia": "Romanos 5:1",
+       "explicacion": "El mensaje de la Reforma llegó a España con esta convicción."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaban los reformadores españoles sobre las obras?",
+       "respuestaCorrecta": "Que la fe en Cristo es la obra más noble y origen de las demás",
+       "distractores": [
+        "Que las obras sustituyen a la fe según los dirigentes de la época",
+        "Que solo valen los ritos externos",
+        "Que la fe es innecesaria"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Para ellos, la fe viva produce las buenas obras.",
+       "pergamino": "Paráfrasis del capítulo 13: En las enseñanzas reformadas se explicaba con claridad que la justificación es por fe y que la libertad viene del Evangelio. De esa fe nacen todas las obras, no al revés."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Santiago 2:26, ¿qué ocurre con la fe sin obras?",
+       "respuestaCorrecta": "Está muerta",
+       "distractores": [
+        "Está dormida",
+        "Está incompleta",
+        "Está en prueba"
+       ],
+       "referencia": "Santiago 2:26",
+       "explicacion": "La verdadera fe se comprueba con una vida transformada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la situación de España:",
+       "secuenciaCorrecta": [
+        "Se consolida un reino de entusiasmo religioso y militar",
+        "Se establece la Inquisición como tribunal permanente",
+        "Llegan libros de la Reforma por vías secretas",
+        "La Inquisición redobla su vigilancia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "La verdad se abre camino aun en medio del control más estricto.",
+       "pergamino": "Paráfrasis del capítulo 13: Las obras de la Reforma entraban por todos los medios. La Inquisición confiscaba ediciones enteras, pero siempre se escapaban ejemplares y las ideas seguían circulando."
+      }
+     ],
+     "dibujo": [
+      "....Y.Y.YY.Y.Y....",
+      "...YYYYYYYYYYYY...",
+      "..GYGGGGYYGGGGYG..",
+      "..................",
+      "GGGGGGGGGGGGGGGGGG",
+      "GYYYYYYYYYYYYYYYYG",
+      "GYGGGGGGGGGGGGGGYG",
+      "GGGGGGGGGGGGGGGGGG",
+      ".BBBBBBBBBBBBBBBB.",
+      ".BbbbbbbBBbbbbbbB.",
+      ".BB.....BB.....BB.",
+      ".BB.....BB.....BB.",
+      ".BB.....BB.....BB.",
+      ".BB.....BB.....BB."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los libros prohibidos",
+     "jefe": "EL ÍNDICE DE LIBROS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una pila de libros marcados con una cruz negra en la tapa.",
+      "mentira": "«Quemando los libros, la verdad desaparecerá.»",
+      "comoVencerlo": "La Palabra de Dios no vuelve vacía (2 Ti 3:16)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía la Inquisición con los libros de la Reforma?",
+       "respuestaCorrecta": "Los confiscaba por ediciones enteras para impedir su circulación",
+       "distractores": [
+        "Los vendía públicamente",
+        "Los traducía al latín",
+        "Los entregaba a los reyes como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Los libreros tuvieron que entregar tantos libros que casi se arruinaban.",
+       "pergamino": "Paráfrasis del capítulo 13: La vigilancia fue extrema. A los dueños de librerías se les obligó a entregar sus existencias y se destruyeron ediciones enteras. Pero siempre quedaban ejemplares ocultos que llegaban a manos de quienes buscaban la verdad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 3:16):\n«...útil para enseñar, para redargüir, para ____, para instituir en justicia,»",
+       "respuestaCorrecta": "corregir",
+       "distractores": [
+        "castigar",
+        "callar",
+        "vender"
+       ],
+       "referencia": "2 Timoteo 3:16",
+       "explicacion": "Por eso era tan peligrosa para el sistema que la ocultaba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con quienes se negaron a retractarse de su fe ante la Inquisición?",
+       "respuestaCorrecta": "Fueron condenados a la hoguera en autos de fe",
+       "distractores": [
+        "Fueron perdonados por el rey",
+        "Fueron enviados a Roma",
+        "Fueron desterrados de por vida según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Nada pudo doblegar a quien confiaba solo en la gracia de Dios por un solo Medianero.",
+       "pergamino": "Paráfrasis del capítulo 13: Un reformador fue sentenciado y sufrió el martirio en 1544. Ni los ruegos ni las torturas lograron que negara su confianza en la gracia de Dios y en el sacrificio de un solo Medianero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 12:6, ¿cómo son las palabras de Jehová?",
+       "respuestaCorrecta": "Palabras limpias, plata refinada y purificada siete veces",
+       "distractores": [
+        "Palabras duras y oscuras",
+        "Palabras secretas de los sabios según los dirigentes de la época",
+        "Palabras de los antiguos"
+       ],
+       "referencia": "Salmos 12:6",
+       "explicacion": "Por esa pureza resistió siglos de persecución."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actuación de la Inquisición:",
+       "secuenciaCorrecta": [
+        "Descubre la circulación de libros reformados",
+        "Los confisca y obliga a los libreros a entregarlos",
+        "Interroga a los lectores sospechosos",
+        "Condena a los que no se retractan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "El control no logró cerrar todas las puertas a la verdad.",
+       "pergamino": "Paráfrasis del capítulo 13: El método fue el miedo. Aun así, muchos lectores guardaron los libros y los pasaron de mano en mano, y el interés por la Biblia creció en lugar de apagarse."
+      }
+     ],
+     "dibujo": [
+      ".......SSSS.......",
+      "......SSSSSS......",
+      ".....SSSSSSSS.....",
+      "....SSssSSssSS....",
+      "...SSssSSSSssSS...",
+      "..SSssSSSSSSssSS..",
+      ".SSssSSSSSSSSssSS.",
+      "SSssSSSSSSSSSSssSS",
+      "SssSSSSSSSSSSSSssS",
+      ".sSSSSSSSSSSSSSSs.",
+      "..sSSSSSSSSSSSSs..",
+      "...sSSSSSSSSSSs...",
+      "....sSSSSSSSSs....",
+      ".....sSSSSSSs....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los hermanos de Sevilla y Valladolid",
+     "jefe": "LA DELACIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un delator que susurra nombres a un escribano.",
+      "mentira": "«Entrega los nombres de tus hermanos y te dejaremos vivir.»",
+      "comoVencerlo": "El amor a los hermanos soporta la prueba (Mt 18:20)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se formaron núcleos de creyentes que leían la Biblia en España?",
+       "respuestaCorrecta": "En Sevilla y Valladolid, entre la nobleza y el clero",
+       "distractores": [
+        "Solo en la corte de Madrid, lejos del pueblo común ya",
+        "Únicamente en las islas del mar y las costas",
+        "Solo en los monasterios alejados de las ciudades"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Hubo convertidos en casi todas las ciudades del antiguo reino de León.",
+       "pergamino": "Paráfrasis del capítulo 13: Aun bajo la Inquisición, la luz alcanzó a abogados, nobles y clérigos. Algunos se reunían en secreto para estudiar la Palabra, y de esas congregaciones salieron mártires fieles hasta la muerte."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 13 con su significado:",
+       "pares": [
+        [
+         "Torquemada",
+         "Primer inquisidor general de España"
+        ],
+        [
+         "Auto de fe",
+         "Ceremonia de condena de los herejes"
+        ],
+        [
+         "Libros reformados",
+         "Entraban en secreto y cambiaban conciencias"
+        ],
+        [
+         "Carranza",
+         "Autor de un catecismo con la fe viva"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "España vio una tensión entre una fe vigilada y una fe que se leía en secreto.",
+       "pergamino": "Paráfrasis del capítulo 13: El capítulo muestra cómo los sistemas de control no pudieron frenar el despertar. La verdad entró por los libros, por la conversación y por el testimonio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ayudó la comunión de los creyentes españoles a resistir?",
+       "respuestaCorrecta": "Se animaban en la fe y se instruían unos a otros en la Palabra",
+       "distractores": [
+        "Se aislaban por completo",
+        "Se unían a las órdenes monásticas",
+        "Se dedicaban a la política en aquellos días de tanta confusión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Hubo conversos que educaron mártires para la verdad.",
+       "pergamino": "Paráfrasis del capítulo 13: Aunque debían actuar con prudencia, los reformados españoles compartieron la Palabra y se fortalecieron mutuamente. Algunos maestros fueron admirados por sus discípulos por su combinación de celo y cautela."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 18:20, ¿qué sucede donde dos o tres se reúnen en nombre de Jesús?",
+       "respuestaCorrecta": "Él está en medio de ellos",
+       "distractores": [
+        "Se necesita permiso del templo",
+        "Pierden su libertad",
+        "Deben ocultarlo"
+       ],
+       "referencia": "Mateo 18:20",
+       "explicacion": "Las reuniones secretas de los reformados eran reconocidas por Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el destino de muchos creyentes españoles:",
+       "secuenciaCorrecta": [
+        "Se reúnen para leer la Biblia",
+        "Son delatados ante la Inquisición",
+        "Rehúsan retractarse y entregar a sus hermanos",
+        "Son condenados y mueren en el fuego"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "La lealtad a la verdad y a los hermanos pesó más que la vida.",
+       "pergamino": "Paráfrasis del capítulo 13: Los inquisidores les pidieron los nombres de los demás creyentes. Muchos callaron aun bajo tormento y entregaron la vida antes que traicionar a sus hermanos."
+      }
+     ],
+     "dibujo": [
+      "....YYYYYYYYYY....",
+      "...YYYYYYYYYYYY...",
+      "...YYWWWWWWWWYY...",
+      "..YYWWKKKKKKWWYY..",
+      "..YYWKKYYYYKKWYY..",
+      "..YYWKYYYYYYKWYY..",
+      "..YYWKKYYYYKKWYY..",
+      "..YYWWKKKKKKWWYY..",
+      "...YYWWWWWWWWYY...",
+      "....YYYYYYYYYY....",
+      ".....YYYYYYYY.....",
+      ".....YY....YY.....",
+      "....YYY....YYY....",
+      "...YYYY....YYYY..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El silencio que no fue silencio",
+     "jefe": "EL ÉXITO APARENTE DE ROMA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un cardenal sentado sobre ceniza, convencido de haber ganado.",
+      "mentira": "«España ya es nuestra: no queda un solo hereje.»",
+      "comoVencerlo": "La Palabra sembrada brota donde menos se espera (Jer 15:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo terminó el movimiento reformador en España a corto plazo?",
+       "respuestaCorrecta": "Fue sofocado por la persecución y la Inquisición",
+       "distractores": [
+        "Se impuso sobre Roma",
+        "Se convirtió en religión del estado según los escribas",
+        "Fue absorbido por la corte"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Muchos huyeron al exilio llevando consigo la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 13: La Inquisición pudo ahogar el movimiento en España, pero no la fe de sus hijos: algunos desterrados tradujeron y difundieron la Biblia castellana desde otras tierras."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 15:16):\n«Halláronse tus palabras, y yo las comí; y tu palabra me fué por gozo y por alegría de mi ____»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "alma",
+        "casa",
+        "pueblo ya"
+       ],
+       "referencia": "Jeremías 15:16",
+       "explicacion": "La Palabra alimenta incluso en los tiempos de oscuridad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La Reforma no tuvo importancia en España». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Dejó mártires fieles y una semilla que perduró en el exilio",
+       "distractores": [
+        "Tiene razón: no dejó huella según los dirigentes de la época",
+        "Solo duró unos meses",
+        "Convirtió a todo el reino"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "Quienes sufrieron dieron testimonio ante todo el país.",
+       "pergamino": "Paráfrasis del capítulo 13: Aunque pareció una derrota, la fidelidad de los mártires españoles fue un testimonio duradero. Su historia sigue enseñando que la verdad no depende de la mayoría ni del poder."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 5:39, ¿qué dan testimonio de Cristo?",
+       "respuestaCorrecta": "Las Escrituras",
+       "distractores": [
+        "Los santos",
+        "Los ángeles ya",
+        "Los reyes"
+       ],
+       "referencia": "Juan 5:39",
+       "explicacion": "Por eso la Palabra era el centro de toda la Reforma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el destino de la Reforma en España:",
+       "secuenciaCorrecta": [
+        "Se difunden los libros y la Biblia",
+        "Crece una comunidad de creyentes",
+        "La Inquisición persigue y condena",
+        "Los sobrevivientes llevan la Biblia al exilio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 13",
+       "explicacion": "La Palabra siguió su camino por otros medios.",
+       "pergamino": "Paráfrasis del capítulo 13: Cuando el movimiento fue silenciado en España, sus frutos permanecieron en la literatura bíblica y en el recuerdo de los mártires."
+      }
+     ],
+     "dibujo": [
+      "..rr.rrrrrrrr.rr..",
+      ".rRRrRRRRRRRRrRRr.",
+      "rRRRRRRRRRRRRRRRRr",
+      "rRRWRRRRRRRRRRWRRr",
+      "rRRRRRRRRRRRRRRRRr",
+      ".rRRRRRRRRRRRRRRr.",
+      "..rRRRRRRRRRRRRr..",
+      "...rRRRRRRRRRRr...",
+      "....rRRRRRRRRr....",
+      ".....rRRRRRRr.....",
+      "......rRRRRr......",
+      ".......rRRr.......",
+      "........rr........",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "nombre": "En los Países Bajos y Escandinavia",
+   "nombreCorto": "NORTE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Faro del Norte",
+   "fuente": "Capítulo 14 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "Desde Holanda hasta Escandinavia la Biblia fue sembrando fe, aun bajo el fuego.",
+   "piezaReferencia": "Romanos 10:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Tierras propicias",
+     "jefe": "LA IGNORANCIA DE LA BIBLIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote con la Biblia cerrada y los dedos en los oídos.",
+      "mentira": "«No leas la Biblia: podrías caer en herejía.»",
+      "comoVencerlo": "La fe viene por el oír la Palabra de Dios (Ro 10:17)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué temía Menno Simons antes de convertirse?",
+       "respuestaCorrecta": "Leer la Biblia, por miedo a caer en herejía",
+       "distractores": [
+        "Que lo expulsaran de su aldea según los escribas",
+        "Que lo acusaran de ser rico",
+        "Que lo castigara el papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Siendo sacerdote, ignoraba por completo la Biblia y no se atrevía a leerla.",
+       "pergamino": "Paráfrasis del capítulo 14: Menno, educado en la fe romana y ordenado sacerdote, no conocía la Biblia y evitaba leerla. Una duda sobre la doctrina lo llevó a las Escrituras, y allí halló la luz que cambió su vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 10:17):\n«Luego la fe es por el oir; y el oir por la palabra de ____.»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "los santos",
+        "la iglesia",
+        "los sabios"
+       ],
+       "referencia": "Romanos 10:17",
+       "explicacion": "La fe nace al oír la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó el hijo de una familia perseguida en Holanda al ser interrogado?",
+       "respuestaCorrecta": "Que rezaban por su rey y por los magistrados de rodillas",
+       "distractores": [
+        "Que conspiraban contra el estado como se pensaba entonces",
+        "Que ocultaban objetos",
+        "Que no oraban nunca"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Mostró que los creyentes eran gente pacífica que oraba por sus gobernantes.",
+       "pergamino": "Paráfrasis del capítulo 14: Un niño, interrogado por los inquisidores acerca de las prácticas de su familia, respondió que se arrodillaban para pedir a Dios que iluminara sus mentes, los perdonara y guardara al rey y a los magistrados. Su sencillez conmovió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Juan 1:9, ¿qué hace Dios si confesamos nuestros pecados?",
+       "respuestaCorrecta": "Es fiel y justo para perdonarnos y limpiarnos",
+       "distractores": [
+        "Nos olvida",
+        "Nos prueba más",
+        "Nos deja sin respuesta como se pensaba entonces"
+       ],
+       "referencia": "1 Juan 1:9",
+       "explicacion": "La fe sencilla de los creyentes holandeses descansaba en esta promesa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cambio de Menno Simons:",
+       "secuenciaCorrecta": [
+        "Es sacerdote y evita la Biblia",
+        "Una duda lo lleva a leerla",
+        "Descubre que las doctrinas no coinciden",
+        "Se dedica a predicar la Palabra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Una vez abierta la Biblia, ya no se puede cerrar.",
+       "pergamino": "Paráfrasis del capítulo 14: El estudio de la Palabra transformó al sacerdote en predicador fiel. Su caso muestra cómo un solo creyente, abierto a la verdad, puede ser instrumento de bendición para muchos."
+      }
+     ],
+     "dibujo": [
+      "...GGGGGGGGGGGG...",
+      "..GYYYYYYYYYYYYG..",
+      "..GYYYYYYYYYYYYG..",
+      "...rrrrrrrrrrrr...",
+      "..rFFFFFFFFFFFFr..",
+      "..rFFFKFFFFKFFFr..",
+      "..rFFFFFFFFFFFFr..",
+      "..rrFFFFFFFFFFrr..",
+      ".rrrrrrrrrrrrrrrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      "..rr.rrrrrrrr.rr..",
+      "..rr.rrrrrrrr.rr..",
+      "..bb.bbbbbbbb.bb..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Dinamarca y Suecia",
+     "jefe": "LA ORDEN DE SILENCIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un prior que encierra a un joven en una celda para que calle.",
+      "mentira": "«Tausen será nuestro mayor defensor: encerradlo hasta que obedezca.»",
+      "comoVencerlo": "El predicador es llamado a anunciar el Evangelio aunque lo encierren (Mt 5:10)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Tausen cuando el prior esperaba que defendiera a Roma?",
+       "respuestaCorrecta": "Predicó a Cristo como justicia del pecador y única esperanza",
+       "distractores": [
+        "Defendió con ardor el papado según los dirigentes de la época",
+        "Abandonó el monasterio",
+        "Se hizo soldado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Por eso lo cambiaron de monasterio y lo encerraron bajo estricta vigilancia.",
+       "pergamino": "Paráfrasis del capítulo 14: Tausen fue enviado a estudiar con la esperanza de que fuese un gran defensor de Roma. Pero allí conoció la Reforma. Al volver, predicó a Cristo como justicia de los pecadores, y sus superiores lo encerraron en una celda."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filipenses 1:29):\n«Porque á vosotros es concedido por Cristo, no sólo que creáis en él, sino también que ____ por él,»",
+       "respuestaCorrecta": "padezcáis",
+       "distractores": [
+        "viváis",
+        "reinéis ya",
+        "habléis"
+       ],
+       "referencia": "Filipenses 1:29",
+       "explicacion": "Los predicadores del norte entendieron el sufrimiento como parte del llamamiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio sostuvo un debate en Dinamarca?",
+       "respuestaCorrecta": "Que las leyes de la iglesia no obligan si contradicen la Biblia",
+       "distractores": [
+        "Que el rey es la autoridad máxima",
+        "Que solo los doctores interpretan",
+        "Que la tradición vale más como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Se afirmó que la Biblia y la Biblia sola es la regla de fe y práctica.",
+       "pergamino": "Paráfrasis del capítulo 14: En un debate público, los reformadores presentaron la Escritura como única regla. Su ejemplo mostró la clase de hombres que formaban las filas de la Reforma: sinceros, valientes y bíblicos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 119:72, ¿qué es mejor que millares de oro y plata?",
+       "respuestaCorrecta": "La ley de la boca de Dios",
+       "distractores": [
+        "La sabiduría de los hombres",
+        "La fama",
+        "El poder del rey"
+       ],
+       "referencia": "Salmos 119:72",
+       "explicacion": "La Biblia fue el tesoro de los reformadores nórdicos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la Reforma en el norte:",
+       "secuenciaCorrecta": [
+        "Estudiantes escandinavos van a Wittenberg",
+        "Regresan y predican el Evangelio",
+        "Roma intenta silenciarlos",
+        "El pueblo recibe la Biblia en su lengua"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "La fe vuelve a su tierra con quienes la conocieron.",
+       "pergamino": "Paráfrasis del capítulo 14: La Reforma llegó al norte con jóvenes que estudiaron la Biblia y se atrevieron a predicarla. Fueron perseguidos, pero su mensaje echó raíces."
+      }
+     ],
+     "dibujo": [
+      ".....SSSSSSSS.....",
+      ".....SSSSSSSS.....",
+      ".....SS....SS.....",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      "SsS............SsS",
+      "sS.S..........S.Ss",
+      "SSSSS........SSSSS",
+      "SSSSS..SSSS..SSSSS",
+      ".SSS...SSSS...SSS.",
+      ".....SSSSSSSS.....",
+      ".....SSSSSSSS.....",
+      ".....SSSSSSSS.....",
+      "....SSSSSSSSSS...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Fe en la tormenta",
+     "jefe": "EL EDICTO DEL TERROR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un magistrado que firma sentencias sin leerlas.",
+      "mentira": "«Las órdenes del rey se cumplirán aunque sufran inocentes.»",
+      "comoVencerlo": "El pueblo de Dios soporta la tribulación con paciencia (He 11:36)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondían los creyentes holandeses a las persecuciones?",
+       "respuestaCorrecta": "Con serenidad, orando por sus gobernantes",
+       "distractores": [
+        "Con revueltas armadas",
+        "Con venganza",
+        "Con huida masiva sin fe según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Aun interrogados, hablaban de su fe con sencillez.",
+       "pergamino": "Paráfrasis del capítulo 14: Los Países Bajos vieron muchos mártires. La mayoría no se rebeló: confiaron en Dios y oraron por los magistrados que los perseguían, dando un testimonio sereno y firme."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 14 con su significado:",
+       "pares": [
+        [
+         "Menno Simons",
+         "Sacerdote que descubrió la Biblia"
+        ],
+        [
+         "Tausen",
+         "Predicador danés encerrado por su fe"
+        ],
+        [
+         "Holanda",
+         "Tierra que dio muchos mártires"
+        ],
+        [
+         "La Biblia sola",
+         "Regla de fe de los reformadores"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Los tres países muestran el mismo patrón: la Palabra transforma a quien la lee.",
+       "pergamino": "Paráfrasis del capítulo 14: El capítulo destaca la sencillez de los reformadores del norte: hombres y familias que, al abrir la Palabra, hallaron gozo y fuerza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue una forma de testimonio de los creyentes ante los inquisidores?",
+       "respuestaCorrecta": "Mantener la paz y orar por quienes los acusaban",
+       "distractores": [
+        "Pagar sobornos",
+        "Negar su fe en privado como se pensaba entonces",
+        "Huir sin dejar rastro"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Mostraron que la fe verdadera no se vengaba.",
+       "pergamino": "Paráfrasis del capítulo 14: Más que argumentos, su vida convenció a algunos. La ternura de la fe en medio de la persecución fue la mejor defensa del Evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:36, ¿qué experimentaron algunos por su fe?",
+       "respuestaCorrecta": "Vituperios, azotes, prisiones y cárceles",
+       "distractores": [
+        "Honores y riquezas según muchos de ellos",
+        "Paz sin pruebas",
+        "Silencio y olvido"
+       ],
+       "referencia": "Hebreos 11:36",
+       "explicacion": "La fe de los héroes del norte se parece a la de los antiguos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de la persecución en los Países Bajos:",
+       "secuenciaCorrecta": [
+        "Se difunde la Reforma en las ciudades",
+        "Las autoridades dictan edictos severos",
+        "Los creyentes son arrestados y juzgados",
+        "Muchos sellan su testimonio con su sangre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "El sufrimiento no logró apagar la fe sino fortalecerla.",
+       "pergamino": "Paráfrasis del capítulo 14: Las leyes severas no lograron detener la luz. Los testimonios de los fieles inspiraron a otros y la Reforma fue asentándose."
+      }
+     ],
+     "dibujo": [
+      "......YGGGGY......",
+      "......YGGGGY......",
+      ".....YYGGGGYY.....",
+      "...YYYYGGGGYYYY...",
+      "..YYYYYGGGGYYYYY..",
+      ".YYYGGGGGGGGGGYYY.",
+      ".YYGGWWWWWWWWGGYY.",
+      ".YYGGWWWWWWWWGGYY.",
+      ".YYGGGGGGGGGGGGYY.",
+      "..YYGGGGGGGGGGYY..",
+      "...YYYYGGGGYYYY...",
+      "....YYYGggGYYY....",
+      ".....YYGggGYY.....",
+      "......YGggGY......"
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Un mundo que se abre",
+     "jefe": "LA REFORMA A MEDIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta entreabierta con un candado oxidado.",
+      "mentira": "«Con una reforma superficial basta: no hace falta cambiar el corazón.»",
+      "comoVencerlo": "El que cree en Cristo nace de nuevo (Jn 3:3)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia buscó la Reforma entre una religión de formas y la fe viva?",
+       "respuestaCorrecta": "Que el corazón se convierta y no solo cambie el rito",
+       "distractores": [
+        "Que se cambien los vestidos",
+        "Que se acorte el culto",
+        "Que se sustituyan los idiomas como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "La Palabra buscaba el nuevo nacimiento y no solo la reforma externa.",
+       "pergamino": "Paráfrasis del capítulo 14: El texto subraya que el Evangelio no es un cambio de forma sino de corazón. Quien lee la Palabra con fe encuentra una vida nueva que transforma a la persona y a su entorno."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:3):\n«...el que no naciere otra vez, no puede ver el ____ de Dios.»",
+       "respuestaCorrecta": "reino",
+       "distractores": [
+        "rostro",
+        "cielo",
+        "amor"
+       ],
+       "referencia": "Juan 3:3",
+       "explicacion": "El nuevo nacimiento es indispensable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Las reformas solo cambian costumbres». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Cambian el corazón por medio de la Palabra y el Espíritu",
+       "distractores": [
+        "Tiene razón: solo son externas según los dirigentes de la época",
+        "Solo cambian las leyes",
+        "Solo cambian el idioma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "Por eso los reformadores insistieron en el estudio y la fe viva.",
+       "pergamino": "Paráfrasis del capítulo 14: Si no hay conversión, hay solo una reforma de forma. Los fieles del norte entendieron esto y buscaron una experiencia viva con Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:12, ¿qué potestad da Cristo a los que le reciben?",
+       "respuestaCorrecta": "Ser hechos hijos de Dios",
+       "distractores": [
+        "Ser sacerdotes según los escribas",
+        "Ser reyes",
+        "Ser jueces"
+       ],
+       "referencia": "Juan 1:12",
+       "explicacion": "La fe verdadera nos hace familia de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la meta de la Reforma:",
+       "secuenciaCorrecta": [
+        "Se abre la Biblia",
+        "El pecador reconoce su necesidad",
+        "Recibe a Cristo por la fe",
+        "Su vida cambia y da fruto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 14",
+       "explicacion": "La verdadera reforma es la del corazón.",
+       "pergamino": "Paráfrasis del capítulo 14: El proceso del Evangelio es el mismo en toda época: la Palabra convence, la fe recibe y el Espíritu transforma."
+      }
+     ],
+     "dibujo": [
+      "...WWWWWWWWWWWW...",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWWKWWWWKKWWWWKWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWWWWKKKWWKKKWWWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      ".WWWWWWWWWWWWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "...WWWWWWWWWWWW...",
+      ".WW.WWWWWWWWWW.WW.",
+      "WW..............WW",
+      "W................W"
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "La verdad progresa en Inglaterra",
+   "nombreCorto": "INGLATERRA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Imprenta de Tyndale",
+   "fuente": "Capítulo 15 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "La Biblia en inglés, traducida por Tyndale, dio a un pueblo entero acceso directo a la Palabra.",
+   "piezaReferencia": "Salmos 119:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Tyndale y la Biblia",
+     "jefe": "EL ESTUDIOSO SIN EL EVANGELIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un erudito de toga con muchos libros y ninguna Biblia en inglés.",
+      "mentira": "«El pueblo no necesita la Biblia en su idioma.»",
+      "comoVencerlo": "La Palabra purifica el camino del joven (Sal 119:9)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra completó Tyndale respecto a la de Wiclef?",
+       "respuestaCorrecta": "Dio a sus compatriotas la Biblia en su propio idioma",
+       "distractores": [
+        "Escribió una teología nueva como se pensaba entonces",
+        "Tradujo el Corán",
+        "Fundó una iglesia estatal"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Era estudioso y sincero investigador de la verdad.",
+       "pergamino": "Paráfrasis del capítulo 15: Wiclef había iniciado la obra, pero la mayoría del pueblo seguía alejada de la Palabra. Tyndale la completó: tradujo el Nuevo Testamento al inglés y logró que circulara por todo el país."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:9):\n«¿Con qué limpiará el joven su camino? Con guardar tu ____.»",
+       "respuestaCorrecta": "palabra",
+       "distractores": [
+        "ley",
+        "senda ya",
+        "voz"
+       ],
+       "referencia": "Salmos 119:9",
+       "explicacion": "Tyndale quiso que cualquier joven la leyera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían las autoridades inglesas para impedir la entrada de la Biblia?",
+       "respuestaCorrecta": "Vigilaban los puertos, pero la Palabra llegaba de varios modos",
+       "distractores": [
+        "Permitían su entrada libre",
+        "Compraban todos los ejemplares según los dirigentes de la época",
+        "La traducían ellas mismas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "El obispo de Durham llegó a comprar ediciones para quemarlas, pero con ese dinero Tyndale hizo otras mejores.",
+       "pergamino": "Paráfrasis del capítulo 15: A pesar del control, la Biblia entraba por distintos caminos. Cada edición confiscada financiaba una nueva, y la Palabra circuló por Londres y por todo el reino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Colosenses 3:16, ¿cómo debe habitar la palabra de Cristo en nosotros?",
+       "respuestaCorrecta": "En abundancia, con toda sabiduría",
+       "distractores": [
+        "En secreto",
+        "Solo en las iglesias",
+        "Solo en los días de culto según los escribas"
+       ],
+       "referencia": "Colosenses 3:16",
+       "explicacion": "La Biblia en la lengua del pueblo hizo esto posible."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de Tyndale:",
+       "secuenciaCorrecta": [
+        "Estudia y se convence de la verdad",
+        "Traduce el Nuevo Testamento al inglés",
+        "Se imprime en el extranjero y se introduce al país",
+        "La Biblia circula entre el pueblo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Un solo hombre decidido puede abrir la Palabra a toda una nación.",
+       "pergamino": "Paráfrasis del capítulo 15: Su trabajo fue constante, bajo persecución. El fruto fue una Biblia en inglés que despertó a la nación y preparó el camino de la Reforma inglesa."
+      }
+     ],
+     "dibujo": [
+      ".EE............EE.",
+      ".EEE...EEEE...EEE.",
+      ".EEEEEEEEEEEEEEEE.",
+      ".EEEEEEEEEEEEEEEE.",
+      ".EEKKKKEEEEKKKKEE.",
+      ".EEKYYKEEEEKYYKEE.",
+      ".EEKKKKEEEEKKKKEE.",
+      "..EEEEEEEEEEEEEE..",
+      "..EEEEEEEEEEEEEE..",
+      "...EEEEEEEEEEEE...",
+      "...EEEEEEEEEEEE...",
+      "....EEEEEEEEEE....",
+      "...EEEEEEEEEEEE...",
+      "..EE..EEEEEE..EE.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los mártires de Oxford",
+     "jefe": "EL FUEGO DE LA HOGUERA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un verdugo con una antorcha frente a dos obispos ancianos.",
+      "mentira": "«Quemar a los obispos reformadores apagará la luz.»",
+      "comoVencerlo": "Con la fe firme, los mártires encendieron una llama que no se apagó (Ap 2:13)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dijo Latimer a su compañero de martirio cuando los llevaban a la hoguera?",
+       "respuestaCorrecta": "Que tuviera buen ánimo: encenderían una luz que no se apagaría",
+       "distractores": [
+        "Que se retractara",
+        "Que pidiera perdón a la reina según los dirigentes de la época",
+        "Que callara hasta el final"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Su fe en Dios y en su Palabra los sostenía.",
+       "pergamino": "Paráfrasis del capítulo 15: Latimer y Ridley murieron en Oxford por su fe. Latimer animó a su compañero con la certeza de que Dios encendería en Inglaterra una luz que nadie podría apagar. Su fe en la Palabra los sostuvo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 2:13):\n«...y retienes mi nombre, y no has negado mi ____»",
+       "respuestaCorrecta": "fe",
+       "distractores": [
+        "ley",
+        "casa",
+        "cruz"
+       ],
+       "referencia": "Apocalipsis 2:13",
+       "explicacion": "El Señor reconoce a los testigos fieles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Knox a la reina cuando lo acusó de enseñar a los súbditos contra su religión?",
+       "respuestaCorrecta": "Que la religión viene de Dios y no de los gobernantes",
+       "distractores": [
+        "Que obedecería a la reina en todo según muchos de ellos",
+        "Que se retractaría",
+        "Que abandonaría Escocia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Afirmó que los súbditos no deben amoldar su religión al gusto de sus reyes.",
+       "pergamino": "Paráfrasis del capítulo 15: El reformador escocés enfrentó a la reina con valentía: la verdadera religión no tiene su fuerza en el poder civil sino en el eterno Dios. Sostuvo el derecho de la conciencia a obedecer a Dios sobre los reyes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 14:13, ¿qué descansa con los que mueren en el Señor?",
+       "respuestaCorrecta": "Sus obras con ellos siguen",
+       "distractores": [
+        "Su memoria según los escribas",
+        "Su nombre",
+        "Su poder"
+       ],
+       "referencia": "Apocalipsis 14:13",
+       "explicacion": "Los mártires dejaron obras que siguen hablando."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de los mártires ingleses:",
+       "secuenciaCorrecta": [
+        "Se predica la Biblia con valor",
+        "Los reformadores son arrestados y juzgados",
+        "Mueren en la hoguera confiando en Dios",
+        "Su ejemplo anima a otros a continuar"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "La fe sostuvo a los hombres frente a la muerte.",
+       "pergamino": "Paráfrasis del capítulo 15: Los mártires ingleses no buscaron la gloria; buscaron fidelidad. Su ejemplo fue luz en tiempos de oscuridad."
+      }
+     ],
+     "dibujo": [
+      "...F.F.F..F.F.F...",
+      "..FFFFFFFFFFFFFF..",
+      ".FFKFFKFFFFKFFKFF.",
+      ".FFFFFFFFFFFFFFFF.",
+      ".FFFWWFFFFFFWWFFF.",
+      "..FFFFFFFFFFFFFF..",
+      "FFFFFFFFFFFFFFFFFF",
+      "FFF.FFFFFFFFFF.FFF",
+      "FF..FFFFFFFFFF..FF",
+      ".F.FFFFFFFFFFFF.F.",
+      ".FFFFFFFFFFFFFFFF.",
+      ".FFF.FFFFFFFF.FFF.",
+      ".FFF.FFFFFFFF.FFF.",
+      ".bbb.bbbbbbbb.bbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Puritanos y peregrinos",
+     "jefe": "LA UNIFORMIDAD FORZADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un clérigo con una lista de ceremonias obligatorias para todos.",
+      "mentira": "«Todos deben adorar a Dios del mismo modo y bajo la misma ley.»",
+      "comoVencerlo": "La conciencia debe ser libre para adorar a Dios (Jn 4:24)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con los que no aceptaban la imposición religiosa del estado?",
+       "respuestaCorrecta": "Sufrieron persecución y algunos tuvieron que emigrar",
+       "distractores": [
+        "Fueron honrados",
+        "Se les dio un cargo",
+        "Fueron obligados a callar sin salir según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Algunos buscaron libertad de conciencia en otras tierras.",
+       "pergamino": "Paráfrasis del capítulo 15: Los que no aceptaban las imposiciones sufrieron cárcel, multas y exilio. Muchos emigraron a nuevas tierras en busca de libertad de adorar a Dios según su conciencia."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 15 con su significado:",
+       "pares": [
+        [
+         "Tyndale",
+         "Tradujo el Nuevo Testamento al inglés"
+        ],
+        [
+         "Latimer",
+         "Mártir que animó a su compañero en la hoguera"
+        ],
+        [
+         "Knox",
+         "Reformador escocés ante la reina"
+        ],
+        [
+         "Bunyan",
+         "Escribió El peregrino en la cárcel"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "La Reforma inglesa tuvo traductores, mártires, reformadores y escritores.",
+       "pergamino": "Paráfrasis del capítulo 15: Cada uno de ellos contribuyó con lo suyo: la Biblia, el testimonio, la defensa de la conciencia y la literatura que sigue inspirando a millones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Juan Bunyan en su prisión?",
+       "respuestaCorrecta": "Escribió su alegoría del peregrino",
+       "distractores": [
+        "Se retractó de su fe ante los jueces",
+        "Fundó un convento en la ciudad de Bedford",
+        "Tradujo la Biblia al francés y al alemán"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "La cárcel fue para él un ambiente del cielo.",
+       "pergamino": "Paráfrasis del capítulo 15: En una mazmorra atestada, Bunyan escribió una obra que ha llevado el mensaje del Evangelio a incontables lectores. Su historia muestra que la persecución también sirvió para el progreso de la verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Pedro 3:15, ¿cómo debemos dar razón de nuestra esperanza?",
+       "respuestaCorrecta": "Con mansedumbre y reverencia",
+       "distractores": [
+        "Con enojo y desprecio hacia el adversario",
+        "Con silencio, sin dar razón alguna a nadie",
+        "Con la fuerza de las armas y de las leyes"
+       ],
+       "referencia": "1 Pedro 3:15",
+       "explicacion": "La defensa de la conciencia se hace con respeto y no con violencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de los peregrinos:",
+       "secuenciaCorrecta": [
+        "Rechazan la imposición religiosa",
+        "Sufren persecución en su tierra",
+        "Emigran en busca de libertad",
+        "Fundan una nación en torno a la libertad de conciencia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "La libertad de conciencia fue la base de sus decisiones.",
+       "pergamino": "Paráfrasis del capítulo 15: Los perseguidos buscaron una tierra donde poder obedecer a Dios. Su ejemplo está en el origen de una nación que, en principio, se fundó sobre el respeto a la conciencia."
+      }
+     ],
+     "dibujo": [
+      "...BBBBBBBBBBBB...",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "GGGGGGGGGGGGGGGGGG",
+      "GYYYYYYYYYYYYYYYYG",
+      "GGGGGGGGGGGGGGGGGG",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "...BbbbbBBbbbbB...",
+      "..BBbbbbBBbbbbBB..",
+      "..BBBBBBBBBBBBBB.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El avivamiento de Wesley",
+     "jefe": "EL FORMALISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una iglesia fría con las ventanas cerradas y las lámparas apagadas.",
+      "mentira": "«Basta con ir a la iglesia y cumplir las formas.»",
+      "comoVencerlo": "La fe viva calienta el corazón: Wesley experimentó la gracia (Lc 24:32)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué búsqueda comparte Wesley con Lutero en el capítulo?",
+       "respuestaCorrecta": "La pregunta de cómo puede el hombre ser justo ante Dios",
+       "distractores": [
+        "La de fundar un monasterio según los dirigentes de la época",
+        "La de gobernar a un pueblo",
+        "La de traducir la Biblia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "Intentaron obtener paz con esfuerzos propios sin lograrlo.",
+       "pergamino": "Paráfrasis del capítulo 15: Wesley buscaba una santidad que le asegurara el favor de Dios, pero sus esfuerzos fracasaban. Hasta que, al escuchar la lectura de la introducción a Romanos, sintió su corazón arder con la certeza de la salvación por Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 24:32):\n«¿No ardía nuestro ____ en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "espíritu",
+        "alma",
+        "pecho"
+       ],
+       "referencia": "Lucas 24:32",
+       "explicacion": "La Palabra enciende el corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El avivamiento fue un fervor emocional sin base». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Se apoyó en la Palabra y produjo una vida nueva en muchos",
+       "distractores": [
+        "Es cierto: fue solo emoción",
+        "Fue obra de la política",
+        "Se debió al dinero de la iglesia como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "La predicación de la gracia transformó vidas y costumbres.",
+       "pergamino": "Paráfrasis del capítulo 15: El avivamiento no fue un entusiasmo pasajero: el mensaje de la justificación por la fe cambió a multitudes, despertó la compasión y fortaleció la vida de la iglesia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Tito 3:5, ¿cómo nos salvó Dios?",
+       "respuestaCorrecta": "Por su misericordia, no por obras de justicia",
+       "distractores": [
+        "Por nuestras obras según los dirigentes de la época",
+        "Por nuestro mérito",
+        "Por nuestros ritos"
+       ],
+       "referencia": "Tito 3:5",
+       "explicacion": "Es la verdad que Wesley redescubrió."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la experiencia de Wesley:",
+       "secuenciaCorrecta": [
+        "Busca santidad por sus esfuerzos",
+        "Fracasa en alcanzar la paz",
+        "Oye hablar de la fe en Cristo",
+        "Siente su corazón arder y predica la gracia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 15",
+       "explicacion": "El avivamiento comenzó con una experiencia personal de la gracia.",
+       "pergamino": "Paráfrasis del capítulo 15: Lo que Wesley vivió, Dios quiere hacerlo realidad en cada creyente: una fe viva que se alimenta de la Palabra y se traduce en servicio."
+      }
+     ],
+     "dibujo": [
+      "...VVVVVVVVVVVV...",
+      "..VVVVVVVVVVVVVV..",
+      ".VVRVVRVVVVRVVRVV.",
+      ".VVVVVVVVVVVVVVVV.",
+      ".VVVKKKKKKKKKKVVV.",
+      ".VVKWKWKWWKWKWKVV.",
+      "..VVKKKKKKKKKKVV..",
+      "...VVVVVVVVVVVV...",
+      ".R.VVVVVVVVVVVV.R.",
+      ".RR.VVVVVVVVVV.RR.",
+      ".RRR.VVVVVVVV.RRR.",
+      "RRRRR.VVVVVV.RRRRR",
+      ".RRR..VVVVVV..RRR.",
+      "..R....VVVV....R.."
+     ]
+    }
+   ]
   }
  ]
 }

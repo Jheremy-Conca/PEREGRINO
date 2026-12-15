@@ -13134,6 +13134,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 34,
+   "nombre": "El misterio de la inmortalidad",
+   "nombreCorto": "INMORTALIDAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Árbol de la Vida",
+   "fuente": "Capítulo 34 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "La inmortalidad es un don de Dios en Cristo: la paga del pecado es muerte, pero la dádiva de Dios es vida eterna.",
+   "piezaReferencia": "Romanos 6:23",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La mentira del Edén",
+     "jefe": "LA SERPIENTE DEL EDÉN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una serpiente de lengua dulce enroscada en el árbol prohibido.",
+      "mentira": "«De seguro que no moriréis.»",
+      "comoVencerlo": "Dios dijo la verdad: el pecado trae muerte."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba Satanás al hacer caer a la primera pareja?",
+       "respuestaCorrecta": "Separarlos de Dios para apoderarse de la tierra",
+       "distractores": [
+        "Hacerles conocer el bien como se pensaba entonces",
+        "Darles vida eterna",
+        "Probar su amistad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Quería establecer su reino en oposición al Altísimo.",
+       "pergamino": "Paráfrasis del capítulo 34: Satanás resolvió hacer caer a Adán y Eva para que, separados de Dios y bajo su poder, él pudiera apoderarse de la tierra y establecer allí su reino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:19):\n«...polvo eres, y al polvo serás ____»",
+       "respuestaCorrecta": "tornado",
+       "distractores": [
+        "llevado",
+        "guardado",
+        "levantado"
+       ],
+       "referencia": "Génesis 3:19",
+       "explicacion": "El hombre vuelve al polvo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué habría salvado a Eva, según el capítulo?",
+       "respuestaCorrecta": "Rehusar entrar en discusión con el tentador",
+       "distractores": [
+        "Escuchar con atención según muchos de ellos",
+        "Preguntar a Adán",
+        "Comer con prudencia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Al dudar y discutir con él, cayó víctima de sus artificios.",
+       "pergamino": "Paráfrasis del capítulo 34: Si Eva hubiera rehusado discutir con el tentador, se habría salvado. Muchas personas son aún vencidas al dudar y discutir sobre la voluntad de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 3:4, ¿qué dijo la serpiente a la mujer?",
+       "respuestaCorrecta": "No moriréis",
+       "distractores": [
+        "Moriréis al instante",
+        "Ya moristeis",
+        "Vendrá un diluvio"
+       ],
+       "referencia": "Génesis 3:4",
+       "explicacion": "La primera mentira negó la consecuencia del pecado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tentación en el Edén:",
+       "secuenciaCorrecta": [
+        "La serpiente pregunta sobre el mandato",
+        "Eva dialoga con ella",
+        "Se declara «no moriréis»",
+        "La pareja desobedece y pierde la inocencia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "La duda abre la puerta a la desobediencia.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo muestra cómo la duda y la discusión llevaron al primer pecado y a la pérdida de la inocencia y la inmortalidad condicional."
+      }
+     ],
+     "dibujo": [
+      ".......WWWW.......",
+      "......WWWWWW......",
+      ".....WWWWWWWW.....",
+      "..FF.WWWWWWWW.FF..",
+      ".FFFF.WWWWWW.FFFF.",
+      ".FFKF..WWWW..FKFF.",
+      ".FFFF...WW...FFFF.",
+      "..FFFFFF..FFFFFF..",
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPP.PPPPPPPPPP.PPP",
+      ".P..PPP....PPP..P.",
+      ".P..bb......bb..P.",
+      ".bb.bb......bb.bb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El salario del pecado",
+     "jefe": "EL ALMA INMORTAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una llama que dice no apagarse, aunque la lluvia cae sobre ella.",
+      "mentira": "«El alma nunca muere: es inmortal por naturaleza.»",
+      "comoVencerlo": "Solo Dios tiene inmortalidad y la da a los que creen."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significaba la sentencia «al polvo serás tornado» para Adán?",
+       "respuestaCorrecta": "La extinción completa de la vida",
+       "distractores": [
+        "Un sueño consciente según los escribas",
+        "Un viaje al cielo",
+        "Un tormento sin fin"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "La inmortalidad prometida a condición de obediencia se perdió.",
+       "pergamino": "Paráfrasis del capítulo 34: La sentencia «al polvo serás tornado» entraña la extinción completa de la vida. La inmortalidad condicionada a la obediencia se perdió por la transgresión."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Inmortalidad",
+         "Don de Dios en Cristo"
+        ],
+        [
+         "Árbol de la vida",
+         "Camino guardado por querubines"
+        ],
+        [
+         "Alma que peca",
+         "Muere, según el profeta"
+        ],
+        [
+         "Muerte",
+         "Sueño hasta la resurrección"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "La Biblia presenta la vida eterna como un don.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo une el árbol de la vida, la sentencia y la esperanza de la resurrección en una sola enseñanza: la inmortalidad es un don."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Adán no pudo transmitir la inmortalidad a sus hijos?",
+       "respuestaCorrecta": "Porque la había perdido por la transgresión",
+       "distractores": [
+        "Porque nunca la tuvo",
+        "Porque Dios la quitó a su descendencia allí",
+        "Porque era un don incompleto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Nadie puede dar lo que no posee.",
+       "pergamino": "Paráfrasis del capítulo 34: Adán no podía transmitir a su posteridad lo que ya no poseía; ningún pecador tiene vida inmortal por sí mismo. Solo en Cristo se recupera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Ezequiel 18:20, ¿qué le ocurre al alma que peca?",
+       "respuestaCorrecta": "Esa morirá",
+       "distractores": [
+        "Pasa a un tormento sin fin",
+        "Vuelve a nacer",
+        "Se queda en suspenso"
+       ],
+       "referencia": "Ezequiel 18:20",
+       "explicacion": "La Biblia dice claramente que el alma que peca muere."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de la inmortalidad:",
+       "secuenciaCorrecta": [
+        "Dios ofrece vida condicionada a la obediencia",
+        "Adán desobedece y la pierde",
+        "Se cierra el camino al árbol de la vida",
+        "Cristo la devuelve a quienes creen"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "La vida eterna se recupera por Cristo.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo traza el hilo de la vida: ofrecida, perdida y devuelta por el Redentor."
+      }
+     ],
+     "dibujo": [
+      "..GGGGGGGGGGGGGG..",
+      ".GYYYYYYYYYYYYYYG.",
+      ".GYYGGGGGGGGGGYYG.",
+      ".GYYGYYYYYYYYGYYG.",
+      ".GYYGGGGGGGGGGYYG.",
+      ".GYYYYYYYYYYYYYYG.",
+      "..GGGGGGGGGGGGGG..",
+      ".....B......B.....",
+      "....BB......BB....",
+      "...BBBB....BBBB...",
+      "..BBBBBB..BBBBBB..",
+      ".BBbbbbbBBbbbbbBB.",
+      "BBbbBBbbBBbbBBbbBB",
+      "BbBBBBBBbbBBBBBBbB"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El estado de los muertos",
+     "jefe": "EL INFIERNO ETERNO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una caldera sin fondo con llamas que no se apagan nunca.",
+      "mentira": "«Dios atormentará para siempre a los que se pierden.»",
+      "comoVencerlo": "Dios es amor; su justicia terminará con el mal."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo presenta la doctrina del tormento eterno a Dios, según el capítulo?",
+       "respuestaCorrecta": "Como un tirano vengativo",
+       "distractores": [
+        "Como un Padre justo allí",
+        "Como un Rey sabio",
+        "Como un Pastor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Esa enseñanza distorsiona el carácter de Dios.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo afirma que la doctrina del tormento eterno presenta a Dios como un tirano vengativo, y que ha hecho de miles y millones de personas escépticos e incrédulos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Eclesiastés 9:5):\n«...mas los muertos nada ____, ni tienen más paga»",
+       "respuestaCorrecta": "saben",
+       "distractores": [
+        "temen",
+        "sienten",
+        "ven"
+       ],
+       "referencia": "Eclesiastés 9:5",
+       "explicacion": "Los muertos no tienen conciencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto ha tenido en muchos esa enseñanza, según el capítulo?",
+       "respuestaCorrecta": "Ha hecho escépticos e incrédulos a miles y millones",
+       "distractores": [
+        "Ha fortalecido la fe",
+        "Ha unido a las iglesias",
+        "Ha atraído a los pecadores como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Pinta a Dios con rasgos opuestos a su amor.",
+       "pergamino": "Paráfrasis del capítulo 34: Las falsas doctrinas sobre el carácter de Dios, difundidas desde el púlpito, han producido escépticos e incrédulos y son parte del vino de Babilonia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 146:4, ¿qué pasa el día en que muere el hombre?",
+       "respuestaCorrecta": "Perecen sus pensamientos",
+       "distractores": [
+        "Su alma vuela al cielo ya",
+        "Su espíritu sufre",
+        "Su mente se despierta"
+       ],
+       "referencia": "Salmos 146:4",
+       "explicacion": "El espíritu vuelve a Dios y el hombre vuelve a su tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento sobre la justicia de Dios:",
+       "secuenciaCorrecta": [
+        "Dios es amor infinito",
+        "El castigo tiene un límite justo",
+        "El pecado y el pecador tendrán fin",
+        "Se muestra su justicia ante el universo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "El amor de Dios no se concilia con un tormento sin fin.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo pregunta cómo puede un Dios de amor infinito deleitarse en tormentos eternos, y concluye que la destrucción final es consecuente con su carácter."
+      }
+     ],
+     "dibujo": [
+      ".S.S.S.S..S.S.S.S.",
+      ".S.S.S.S..S.S.S.S.",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSKSSKSSSSKSSKSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "..SKKKKSSSSKKKKS..",
+      "..SWKWKWSSWKWKWS..",
+      "...SSSSSSSSSSSS...",
+      "..S.SSSSSSSSSS.S..",
+      ".S..SSSSSSSSSS..S.",
+      "S...SSSSSSSSSS...S",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El don de Dios",
+     "jefe": "LA SALVACIÓN UNIVERSAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta ancha por la que entra una multitud sin mirar atrás.",
+      "mentira": "«Al final todos se salvarán, hagan lo que hagan.»",
+      "comoVencerlo": "La vida eterna es un don condicionado a la fe y al bien obrar."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si el alma es inmortal, todos serán salvos al fin». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que eso tuerce la Escritura y alienta la impiedad",
+       "distractores": [
+        "Que es la doctrina más bíblica según los escribas",
+        "Que es una esperanza válida",
+        "Que no tiene consecuencias"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "La inmortalidad natural lleva a ideas opuestas a la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 34: Quienes creen que el alma es inmortal por sí misma concluyen que toda la humanidad se salvará, y tuercen las Escrituras para sostenerlo; así consuelan falsamente a los impíos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 6:23):\n«...la paga del pecado es ____: mas la dádiva de Dios es vida eterna»",
+       "respuestaCorrecta": "muerte",
+       "distractores": [
+        "tormento",
+        "miseria",
+        "olvido"
+       ],
+       "referencia": "Romanos 6:23",
+       "explicacion": "La vida eterna es un don."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes ofrece Dios la inmortalidad, según el capítulo?",
+       "respuestaCorrecta": "A los que la buscan perseverando en bien hacer",
+       "distractores": [
+        "A todos sin condición como se pensaba entonces",
+        "Solo a los sacerdotes",
+        "Solo a los ricos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Es un bien inestimable que se obtiene sometiéndose a sus condiciones.",
+       "pergamino": "Paráfrasis del capítulo 34: Todo hombre puede adquirir la vida eterna si consiente en someterse a las condiciones: creer en el Hijo y perseverar en bien hacer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Timoteo 6:16, ¿quién solo tiene inmortalidad?",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "El alma humana",
+        "Los ángeles",
+        "Los patriarcas"
+       ],
+       "referencia": "1 Timoteo 6:16",
+       "explicacion": "La inmortalidad es de Dios y la comparte con los suyos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino a la vida eterna:",
+       "secuenciaCorrecta": [
+        "Reconocer la paga del pecado",
+        "Creer en el Hijo",
+        "Perseverar en el bien",
+        "Recibir la inmortalidad en su venida"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 34",
+       "explicacion": "Cristo es la fuente de la vida.",
+       "pergamino": "Paráfrasis del capítulo 34: El capítulo muestra la vida eterna como un regalo de Cristo que se recibe por fe y obediencia, no como una posesión natural del alma."
+      }
+     ],
+     "dibujo": [
+      "...NNNNNNNNNNNN...",
+      "..NNNNNNNNNNNNNN..",
+      ".NNNNNNNNNNNNNNNN.",
+      ".NNNWWWWWWWWWWNNN.",
+      ".NNWWKWWKKWWKWWNN.",
+      ".NNWWWWWWWWWWWWNN.",
+      ".NNNWWWWWWWWWWNNN.",
+      ".NNNNWWWWWWWWNNNN.",
+      "..NNNNNNNNNNNNNN..",
+      "..NNNNNNNNNNNNNN..",
+      ".NKKNNNNNNNNNNKKN.",
+      ".NKKNNNNNNNNNNKKN.",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "nombre": "¿Pueden hablarnos nuestros muertos?",
+   "nombreCorto": "ESPIRITISMO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Lámpara de la Palabra",
+   "fuente": "Capítulo 35 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "A la ley y al testimonio: los muertos nada saben y los espíritus que hablan son engañadores.",
+   "piezaReferencia": "Isaías 8:20",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los espíritus ministradores",
+     "jefe": "LA VOZ DEL DIFUNTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una silueta pálida que susurra desde una cortina de humo.",
+      "mentira": "«Tus muertos te hablan desde el más allá.»",
+      "comoVencerlo": "Los muertos nada saben; quien imita su voz es un espíritu engañador."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué puede hacer Satanás con la apariencia de los difuntos?",
+       "respuestaCorrecta": "Evocar su imagen de forma perfecta para engañar",
+       "distractores": [
+        "Nada, no tiene poder",
+        "Solo mostrarlos en sueños según muchos de ellos",
+        "Devolverlos a la vida"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "La imitación es tan perfecta que los rasgos familiares engañan.",
+       "pergamino": "Paráfrasis del capítulo 35: Satanás puede evocar la apariencia de los amigos fallecidos con una imitación perfecta: rasgos, voz y gestos, para engañar a los que sufren."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 8:19):\n«...¿Apelará por los vivos á los ____?»",
+       "respuestaCorrecta": "muertos",
+       "distractores": [
+        "ángeles",
+        "profetas",
+        "sabios"
+       ],
+       "referencia": "Isaías 8:19",
+       "explicacion": "No se debe consultar a los muertos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dicen esos supuestos visitantes sobre los injustos, según el capítulo?",
+       "respuestaCorrecta": "Que no hay diferencia entre justos e injustos",
+       "distractores": [
+        "Que todos están condenados",
+        "Que el cielo está vacío",
+        "Que todos deben arrepentirse según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Aseguran que son felices y ocupan elevados puestos.",
+       "pergamino": "Paráfrasis del capítulo 35: Los falsos visitantes aseguran que son felices en el cielo, incluso quienes murieron sin preparación, y así difunden el error de que no hay distinción entre justos e injustos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Santiago 3:15, ¿cómo es la sabiduría que no desciende de lo alto?",
+       "respuestaCorrecta": "Terrena, animal y diabólica",
+       "distractores": [
+        "Pura y pacífica",
+        "Mansa y benigna",
+        "Llena de misericordia según los escribas"
+       ],
+       "referencia": "Santiago 3:15",
+       "explicacion": "No toda sabiduría viene de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el engaño de los falsos mensajes:",
+       "secuenciaCorrecta": [
+        "Se invoca al difunto",
+        "Aparece una imagen familiar",
+        "El espíritu dice que es feliz",
+        "Se acepta que todos se salvan"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "El engaño busca consolar y confundir.",
+       "pergamino": "Paráfrasis del capítulo 35: El espiritismo alivia el dolor con una mentira: el muerto habla y asegura que está bien, sin distinguir entre el bien y el mal."
+      }
+     ],
+     "dibujo": [
+      ".....Y......Y.....",
+      "....YYY....YYY....",
+      "...YYYYY..YYYYY...",
+      "..YYYYYYYYYYYYYY..",
+      "...GGGGGGGGGGGG...",
+      "...GGGGGGGGGGGG...",
+      "....GGGGGGGGGG....",
+      ".....GGGGGGGG.....",
+      "....GGGGGGGGGG....",
+      "...GGGGGGGGGGGG...",
+      "...GYYYYYYYYYYG...",
+      "..GGGGGGGGGGGGGG..",
+      ".GGGGGGGGGGGGGGGG.",
+      "GGGGGGGGGGGGGGGGGG"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El espiritismo",
+     "jefe": "EL ESPÍRITU DE ERROR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una mesa que se mueve sola entre velas encendidas.",
+      "mentira": "«Los espíritus nos guían hacia la perfección.»",
+      "comoVencerlo": "La Biblia llama espíritus de demonios a los que hablan por los médiums."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué clase de seres son los «espíritus» que se comunican, según la Biblia?",
+       "respuestaCorrecta": "Espíritus de demonios",
+       "distractores": [
+        "Almas de los difuntos",
+        "Ángeles de Dios",
+        "Reflejos del pensamiento"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Se hacen pasar por los difuntos para engañar.",
+       "pergamino": "Paráfrasis del capítulo 35: Según la Biblia, los espíritus que se comunican son espíritus de demonios. No son los muertos, sino ángeles caídos que imitan sus voces."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Espiritismo",
+         "Comunicación con espíritus de demonios"
+        ],
+        [
+         "Nigromantes de Faraón",
+         "Imitaron milagros con ayuda satánica"
+        ],
+        [
+         "Falso evangelio",
+         "El hombre se perfecciona a sí mismo"
+        ],
+        [
+         "Ley de Dios",
+         "Verdadero modelo de perfección"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "El engaño reemplaza a Dios por la naturaleza humana.",
+       "pergamino": "Paráfrasis del capítulo 35: El capítulo muestra cómo el espiritismo cambia la justicia de Dios y su ley por un ideal humano: «el hombre se perfecciona a sí mismo»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el espiritismo sobre el hombre, según el capítulo?",
+       "respuestaCorrecta": "Que puede progresar hasta ser divino",
+       "distractores": [
+        "Que necesita un Salvador según los escribas",
+        "Que debe obedecer la ley",
+        "Que es polvo y nada más"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Es la misma mentira del Edén: «seréis como Dios».",
+       "pergamino": "Paráfrasis del capítulo 35: El espiritismo repite la mentira del Edén: el hombre es susceptible de adelanto y su destino es progresar hasta ser Dios. Así rechaza la gracia y la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 16:14, ¿qué hacen los espíritus de demonios?",
+       "respuestaCorrecta": "Hacen señales para congregar a los reyes de la tierra",
+       "distractores": [
+        "Sanan a los enfermos",
+        "Anuncian la paz",
+        "Calman a las naciones según los dirigentes de la época"
+       ],
+       "referencia": "Apocalipsis 16:14",
+       "explicacion": "Reúnen a las naciones para la batalla final."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance del espiritismo:",
+       "secuenciaCorrecta": [
+        "Llamamientos misteriosos",
+        "Se acepta como ciencia",
+        "Se introduce en iglesias y cortes",
+        "Se difunde el engaño en el mundo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "El engaño crece con apariencia de verdad.",
+       "pergamino": "Paráfrasis del capítulo 35: El capítulo señala que el espiritismo ha avanzado entre sociedades científicas, iglesias y cortes, sin ser una simple superchería."
+      }
+     ],
+     "dibujo": [
+      "...O...O..O...O...",
+      "..O.O.O.OO.O.O.O..",
+      ".O.OOOOO..OOOOO.O.",
+      "..OOOWWOOOOWWOOO..",
+      ".OOOWKKWOOWKKWOOO.",
+      "O.OOWKKWOOWKKWOO.O",
+      ".OOOWWWOOOOWWWOOO.",
+      "..OOOOOOOOOOOOOO..",
+      ".O.OOOOO..OOOOO.O.",
+      "O.O.OOO.OO.OOO.O.O",
+      ".O.O.O.O..O.O.O.O.",
+      "..O.O.O....O.O.O..",
+      ".O.....O..O.....O.",
+      "O.......OO.......O"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Magia y encantadores",
+     "jefe": "EL ADIVINO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con una esfera de cristal y una sonrisa de falsa sabiduría.",
+      "mentira": "«Consultar a los espíritus es inofensivo.»",
+      "comoVencerlo": "Dios prohíbe consultar a los adivinos y a los muertos."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prohíbe la Biblia respecto a los adivinos?",
+       "respuestaCorrecta": "Consultarlos, pues eso contamina",
+       "distractores": [
+        "Escucharlos con respeto",
+        "Contratarlos como consejeros así",
+        "Temerles"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Dios prohíbe volverse a los encantadores.",
+       "pergamino": "Paráfrasis del capítulo 35: La Biblia prohíbe consultar a adivinos, encantadores y quienes consultan a los muertos, porque eso contamina y aparta de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 19:31):\n«No os volváis á los encantadores y á los ____»",
+       "respuestaCorrecta": "adivinos",
+       "distractores": [
+        "profetas",
+        "sabios",
+        "jueces"
+       ],
+       "referencia": "Levítico 19:31",
+       "explicacion": "Dios prohíbe consultarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo pudieron los nigromantes de Faraón imitar a Dios?",
+       "respuestaCorrecta": "Con la ayuda de Satanás",
+       "distractores": [
+        "Con la ayuda de Moisés ya",
+        "Con trucos de feria",
+        "Con el poder del Nilo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Hay milagros de origen falso.",
+       "pergamino": "Paráfrasis del capítulo 35: Los magos de Faraón pudieron imitar las obras de Dios solo mediante la ayuda de Satanás, lo que muestra que existen señales sobrenaturales falsas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 7:11, ¿qué hicieron los encantadores de Egipto?",
+       "respuestaCorrecta": "Hicieron lo mismo con sus encantamientos",
+       "distractores": [
+        "No pudieron hacer nada",
+        "Adoraron al Dios de Moisés según los escribas",
+        "Huyeron del palacio"
+       ],
+       "referencia": "Éxodo 7:11",
+       "explicacion": "El poder de los magos era real, pero de otro origen."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el papel de la Biblia ante el espiritismo:",
+       "secuenciaCorrecta": [
+        "Satanás ofrece mensajes de los muertos",
+        "La Biblia dice que los muertos nada saben",
+        "Se prueba todo con la ley y el testimonio",
+        "Se rechaza el engaño"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "La Escritura es la defensa segura.",
+       "pergamino": "Paráfrasis del capítulo 35: El capítulo concluye que, a la luz de la Palabra, el espiritismo se revela como un engaño que contradice las declaraciones más claras de la Biblia."
+      }
+     ],
+     "dibujo": [
+      ".O.....O..O.....O.",
+      "OOO...OOOOOO...OOO",
+      ".OOO.OOO..OOO.OOO.",
+      "..OOOOO....OOOOO..",
+      "...OOO......OOO...",
+      "....B........B....",
+      "...BBB......BBB...",
+      "....B........B....",
+      "....B........B....",
+      "...BBB......BBB...",
+      "..BBBBB....BBBBB..",
+      "..BBBBB....BBBBB..",
+      ".BBBBBBB..BBBBBBB.",
+      ".bbbbbbb..bbbbbbb."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Señales y prodigios",
+     "jefe": "EL FALSO CRISTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre resplandeciente con una corona prestada que baja del cielo.",
+      "mentira": "«Si hace milagros, viene de Dios.»",
+      "comoVencerlo": "Los milagros se prueban con la Palabra, no al revés."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si hace milagros, viene de Dios». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que Satanás también hace milagros para engañar",
+       "distractores": [
+        "Que solo Dios hace milagros",
+        "Que ya no existen",
+        "Que los milagros siempre sanan según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Las señales falsas aumentarán antes de la venida de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 35: El capítulo advierte que antes de la segunda venida habrá manifestaciones satánicas: los milagros engañarán a muchos, que creerán a los espíritus en lugar de a la Biblia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 24:24):\n«...se levantarán falsos Cristos, y falsos ____»",
+       "respuestaCorrecta": "profetas",
+       "distractores": [
+        "reyes",
+        "sabios ya",
+        "jueces"
+       ],
+       "referencia": "Mateo 24:24",
+       "explicacion": "Habrá engaños con señales y prodigios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hasta dónde ha llegado el espiritismo, según el capítulo?",
+       "respuestaCorrecta": "A iglesias, sociedades científicas y gobiernos",
+       "distractores": [
+        "A unos pocos aislados como se pensaba entonces",
+        "Solo a los ignorantes",
+        "Solo a los paganos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "Su avance es amplio y variado.",
+       "pergamino": "Paráfrasis del capítulo 35: Con centenares de miles de adherentes, se ha abierto camino entre sociedades científicas, ha invadido iglesias y ha sido acogido en cuerpos legislativos y cortes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 13:13, ¿qué hace descender la bestia?",
+       "respuestaCorrecta": "Fuego del cielo a la tierra",
+       "distractores": [
+        "Agua de las nubes según los escribas",
+        "Una estrella",
+        "Una nube negra"
+       ],
+       "referencia": "Apocalipsis 13:13",
+       "explicacion": "Los prodigios engañarán a los habitantes de la tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa contra el engaño final:",
+       "secuenciaCorrecta": [
+        "Conocer lo que dice la Biblia sobre los muertos",
+        "Reconocer los milagros satánicos",
+        "Probar toda enseñanza con la Palabra",
+        "Permanecer fieles a Dios"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 35",
+       "explicacion": "La verdad bíblica protege del último engaño.",
+       "pergamino": "Paráfrasis del capítulo 35: Quien conoce lo que la Biblia dice sobre el estado de los muertos y sobre los milagros falsos no será arrastrado por el engaño de las últimas horas."
+      }
+     ],
+     "dibujo": [
+      "...NNNNNNNNNNNN...",
+      "..NNNNNNNNNNNNNN..",
+      ".NNNNNNNNNNNNNNNN.",
+      ".NNNppppppppppNNN.",
+      ".NNNpKKKKKKKKpNNN.",
+      ".NNNNppppppppNNNN.",
+      ".NNNNNNNNNNNNNNNN.",
+      "..NNNNNNNNNNNNNN..",
+      "...NNNNNNNNNNNN...",
+      ".....NNNNNNNN.....",
+      ".....NNNNNNNN.....",
+      "....NNNNNNNNNN....",
+      "...NNNNNNNNNNNN...",
+      "..NNNNNNNNNNNNNN.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "nombre": "La libertad de conciencia amenazada",
+   "nombreCorto": "LIBERTAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Sello de la Libertad",
+   "fuente": "Capítulo 36 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "Donde está el Espíritu del Señor, allí hay libertad: la conciencia pertenece solo a Dios.",
+   "piezaReferencia": "2 Corintios 3:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Roma y el protestantismo",
+     "jefe": "LA INDIFERENCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un centinela dormido junto a una puerta abierta.",
+      "mentira": "«Roma ya cambió: no hay motivo de temor.»",
+      "comoVencerlo": "Roma no ha renunciado a su pretensión de infalibilidad."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambió en la actitud de los protestantes hacia Roma?",
+       "respuestaCorrecta": "Mayor simpatía e indiferencia hacia sus doctrinas",
+       "distractores": [
+        "Más rechazo a sus errores",
+        "Mayor estudio de la Reforma",
+        "Mayor persecución a los católicos según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "Ya no se ve en ella el enemigo de antaño.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo observa que los protestantes miran hoy a Roma con más favor y que crece la indiferencia hacia las doctrinas que separaron a los reformadores de ella."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 14:12):\n«Hay camino que al hombre parece ____»",
+       "respuestaCorrecta": "derecho",
+       "distractores": [
+        "largo ya",
+        "justo",
+        "santo"
+       ],
+       "referencia": "Proverbios 14:12",
+       "explicacion": "Lo que parece bueno puede llevar a la muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué afirma Roma sobre su historia, según el capítulo?",
+       "respuestaCorrecta": "Que nunca erró ni errará jamás",
+       "distractores": [
+        "Que ha corregido sus errores ya",
+        "Que perdió su autoridad",
+        "Que fue fundada por reyes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "Se presenta como infalible e inmutable.",
+       "pergamino": "Paráfrasis del capítulo 36: Roma sostiene que la iglesia nunca erró ni errará jamás; lejos de renunciar a esa pretensión, la ha afirmado con más energía en el siglo XIX."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Timoteo 4:1, ¿qué harán algunos en los postreros tiempos?",
+       "respuestaCorrecta": "Apostatarán de la fe y escucharán espíritus de error",
+       "distractores": [
+        "Edificarán más templos",
+        "Predicarán a todo el mundo según los dirigentes de la época",
+        "Buscarán la unidad"
+       ],
+       "referencia": "1 Timoteo 4:1",
+       "explicacion": "La apostasía es parte de la profecía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cambio hacia Roma:",
+       "secuenciaCorrecta": [
+        "Los reformadores aborrecían el papado",
+        "Pasan los siglos",
+        "Disminuye el celo por la verdad",
+        "Se mira a Roma con favor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "El olvido de la historia facilita el acercamiento.",
+       "pergamino": "Paráfrasis del capítulo 36: Cuando se olvida lo que enseñaron los reformadores, el mundo protestante se inclina a creer que Roma ha sido calumniada."
+      }
+     ],
+     "dibujo": [
+      "..rrrrrrrrrrrrrr..",
+      ".rRRRRRRRRRRRRRRr.",
+      ".rRRWWWWWWWWWWRRr.",
+      ".rRRWKKKKKKKKWRRr.",
+      ".rRRRWWWWWWWWRRRr.",
+      "..rRRRRRRRRRRRRr..",
+      "..rrRRRRRRRRRRrr..",
+      ".rrrrrrRRRRrrrrrr.",
+      "rrrOOrrrRRrrrOOrrr",
+      "rrOOOOrrRRrrOOOOrr",
+      ".rOOYOOrrrrOOYOOr.",
+      "..rOOOrr..rrOOOr..",
+      "...rOrr....rrOr...",
+      "....r........r...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La tolerancia aparente",
+     "jefe": "EL LOBO CON PIEL DE OVEJA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un lobo que lleva una máscara de oveja con una sonrisa fija.",
+      "mentira": "«Roma es tolerante: ya no persigue a nadie.»",
+      "comoVencerlo": "Roma es tolerante solo cuando es impotente."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo es tolerante Roma, según el capítulo?",
+       "respuestaCorrecta": "Cuando es impotente",
+       "distractores": [
+        "Siempre y por principio",
+        "Cuando gobierna",
+        "Nunca"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La libertad religiosa se soporta mientras no se pueda practicar lo opuesto sin peligro.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo recoge declaraciones de que Roma es tolerante mientras es impotente, y que si recuperara su antiguo poder volverían su tiranía y sus persecuciones."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Roma",
+         "Se proclama infalible e inmutable"
+        ],
+        [
+         "Libertad de conciencia",
+         "Derecho garantizado por la Constitución"
+        ],
+        [
+         "Tolerancia aparente",
+         "Se sostiene mientras no hay poder"
+        ],
+        [
+         "Protestantismo",
+         "Fundado en la Biblia sola"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La libertad exige vigilancia.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo une la pretensión de infalibilidad, la libertad garantizada y la tolerancia condicional para mostrar por qué la libertad puede ser amenazada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué volvería a ocurrir si Roma recuperara su antiguo poder?",
+       "respuestaCorrecta": "Resucitarían su tiranía y sus persecuciones",
+       "distractores": [
+        "Aumentaría la libertad",
+        "Se acabarían las guerras",
+        "Se reconciliaría con los reformadores según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "El poder cambia la actitud, no el principio.",
+       "pergamino": "Paráfrasis del capítulo 36: Se advierte que, si se le devolviera a Roma su antiguo poder, resucitarían de inmediato su tiranía y sus persecuciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 5:1, ¿en qué debemos estar firmes?",
+       "respuestaCorrecta": "En la libertad con que Cristo nos hizo libres",
+       "distractores": [
+        "En la tradición",
+        "En el yugo antiguo según los dirigentes de la época",
+        "En el poder civil"
+       ],
+       "referencia": "Gálatas 5:1",
+       "explicacion": "La libertad en Cristo es un bien que se debe guardar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la amenaza a la libertad:",
+       "secuenciaCorrecta": [
+        "Se difunde la simpatía hacia Roma",
+        "Roma recupera influencia",
+        "Se debilita la libertad de conciencia",
+        "Aparece la persecución"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La libertad se pierde por descuido.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo muestra cómo la indiferencia de los protestantes prepara el terreno para el regreso de la intolerancia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".....CC....CC.....",
+      "....CCCC..CCCC....",
+      "...CCWCCCCCCWCC...",
+      ".CCCCKCCCCCCKCCCC.",
+      "CCCCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCCCC",
+      ".CCCCCCCCCCCCCCCC.",
+      "..CCCCCCCCCCCCCC..",
+      "..cCCCCCCCCCCCCc..",
+      ".cc.CCCCCCCCCC.cc.",
+      "cc...CCCCCCCC...cc",
+      "c.....CCCCCC.....c"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El atractivo del ritual",
+     "jefe": "LA BELLEZA ENGAÑOSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una catedral dorada con una puerta angosta y oscura al fondo.",
+      "mentira": "«Si es hermoso, es verdadero.»",
+      "comoVencerlo": "La belleza no es prueba de verdad; lo es la Palabra."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué atrae tanto el culto de Roma, según el capítulo?",
+       "respuestaCorrecta": "Por su esplendor, su música y su arte",
+       "distractores": [
+        "Por su sencillez como pensaban muchos",
+        "Por su silencio",
+        "Por su pobreza"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "Cautiva el ojo, el oído y los sentidos.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo reconoce que el culto de Roma atrae por su pompa, su arte y su música; pero la belleza externa no garantiza la verdad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 3:17):\n«...donde hay ____ del Señor, allí hay libertad»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "gloria ya",
+        "paz",
+        "fe"
+       ],
+       "referencia": "2 Corintios 3:17",
+       "explicacion": "La libertad viene del Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué valora Dios por encima de la belleza externa?",
+       "respuestaCorrecta": "La hermosura de la santidad y un espíritu manso",
+       "distractores": [
+        "La brillantez del estilo como se pensaba entonces",
+        "La riqueza del templo",
+        "La música solemne"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La hermosura de la santidad es la que tiene valor delante de Dios.",
+       "pergamino": "Paráfrasis del capítulo 36: La hermosura de la santidad, un espíritu manso y apacible, es lo que vale ante Dios; la brillantez del estilo no indica pensamientos puros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Josué 24:15, ¿qué ordena escoger Josué?",
+       "respuestaCorrecta": "A quién serviremos",
+       "distractores": [
+        "Un día festivo así",
+        "Un maestro",
+        "Una tierra"
+       ],
+       "referencia": "Josué 24:15",
+       "explicacion": "Cada uno debe decidir a quién servir."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el peligro del culto sensual:",
+       "secuenciaCorrecta": [
+        "Impresiona el oído y la vista",
+        "Satisface el gusto por lo bello",
+        "Se confunde belleza con santidad",
+        "Se pierde la verdad por el ritual"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La emoción puede reemplazar a la verdad.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo advierte que el culto que seduce los sentidos puede sustituir a la verdadera devoción."
+      }
+     ],
+     "dibujo": [
+      ".....L......L.....",
+      "....LLL....LLL....",
+      "...LLLLL..LLLLL...",
+      "..LLLLLLLLLLLLLL..",
+      ".LLLLLLLLLLLLLLLL.",
+      ".LLLLLLLLLLLLLLLL.",
+      "LLLLLLLLLLLLLLLLLL",
+      "..................",
+      "...L.L.L..L.L.L...",
+      "..L.L.L....L.L.L..",
+      ".L.L.L.L..L.L.L.L.",
+      "..L.L.L....L.L.L..",
+      ".L...L......L...L.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La conciencia libre",
+     "jefe": "EL CONFESOR HUMANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura con túnica que recibe susurros por una rejilla.",
+      "mentira": "«Es más fácil confesarse a un hombre que a Dios.»",
+      "comoVencerlo": "Solo Dios perdona; a él se confiesa el corazón."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Es más fácil confesar mis pecados a un hombre que a Dios». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que degrada al hombre y lo aparta de Dios",
+       "distractores": [
+        "Que lo acerca más a Dios según los escribas",
+        "Que lo hace más sabio",
+        "Que lo hace más libre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La naturaleza humana prefiere la penitencia a renunciar al pecado.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo advierte que confesar los pecados a un mortal pecador rebaja la dignidad y degrada los instintos nobles del alma, y aparta de abrir el corazón a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 30:19):\n«...escoge pues la ____, porque vivas tú y tu simiente»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "ley ya",
+        "paz",
+        "luz"
+       ],
+       "referencia": "Deuteronomio 30:19",
+       "explicacion": "Dios invita a escoger."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se prefiere hacer, según el capítulo, antes que renunciar al pecado?",
+       "respuestaCorrecta": "Hacer penitencia y mortificar la carne",
+       "distractores": [
+        "Orar en secreto",
+        "Leer la Biblia",
+        "Servir a los pobres según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "Es más fácil hacer penitencia que dejar los deseos carnales.",
+       "pergamino": "Paráfrasis del capítulo 36: Es más grato a la naturaleza humana hacer penitencia o mortificar la carne que renunciar al pecado; pero lo que Dios pide es un corazón convertido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 24:16, ¿qué procuraba tener Pablo siempre?",
+       "respuestaCorrecta": "Conciencia sin remordimiento ante Dios y los hombres",
+       "distractores": [
+        "Fama ante los hombres según los dirigentes de la época",
+        "Dinero para el camino",
+        "Amigos poderosos"
+       ],
+       "referencia": "Hechos 24:16",
+       "explicacion": "La conciencia limpia es don de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la conciencia libre:",
+       "secuenciaCorrecta": [
+        "Ver el pecado como lo ve Dios",
+        "Confesarlo directamente a Dios",
+        "Renunciar al mal",
+        "Vivir con la conciencia limpia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 36",
+       "explicacion": "La libertad cristiana nace del perdón de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 36: El capítulo invita a abrir el corazón directamente a Dios, sin intermediarios humanos, y a vivir libre en Cristo."
+      }
+     ],
+     "dibujo": [
+      "SS.SS.SSSSSS.SS.SS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SS.SS.SSSSSS.SS.SS",
+      "..................",
+      ".SS.SS.SSSS.SS.SS.",
+      ".S.S.S.S..S.S.S.S.",
+      ".SS.SS.SSSS.SS.SS.",
+      "..................",
+      "SS.SS.SSSSSS.SS.SS",
+      "S.S.S.S.SS.S.S.S.S",
+      "SS.SS.SSSSSS.SS.SS",
+      "..................",
+      ".SS.SS.SSSS.SS.SS.",
+      ".S.S.S.S..S.S.S.S."
+     ]
+    }
+   ]
   }
  ]
 }

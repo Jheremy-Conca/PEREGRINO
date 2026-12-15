@@ -8358,6 +8358,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 22,
+   "nombre": "Una amonestación rechazada",
+   "nombreCorto": "BABILONIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Campana de Medianoche",
+   "fuente": "Capítulo 22 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "campana",
+   "piezaTexto": "Las iglesias que rechazaron la advertencia cayeron en la amistad con el mundo; el clamor de medianoche llamó a salir al encuentro del Esposo.",
+   "piezaReferencia": "Mateo 25:6",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El rechazo de la luz",
+     "jefe": "LA AMISTAD CON EL MUNDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una iglesia lujosa con las puertas abiertas al mercado y cerradas a la Biblia.",
+      "mentira": "«Una iglesia que se lleva bien con el mundo es una iglesia próspera.»",
+      "comoVencerlo": "La amistad del mundo es enemistad con Dios (Stg 4:4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaban Miller y sus colaboradores con su predicación?",
+       "respuestaCorrecta": "Despertar a los creyentes para prepararse para el juicio",
+       "distractores": [
+        "Fundar una nueva iglesia",
+        "Obtener poder político",
+        "Conseguir adeptos para una secta como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Quisieron que los creyentes se alistaran, no dividir a las iglesias.",
+       "pergamino": "Paráfrasis del capítulo 22: Miller y los suyos solo querían estimular a los hombres a prepararse para el juicio. Esperaban que los cristianos profesos entendieran su esperanza y desearan el regreso del Señor. Aun así, muchos rechazaron el mensaje."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 4:4):\n«...¿no sabéis que la amistad del mundo es ____ con Dios?»",
+       "respuestaCorrecta": "enemistad",
+       "distractores": [
+        "cercanía",
+        "paz",
+        "semejanza"
+       ],
+       "referencia": "Santiago 4:4",
+       "explicacion": "Quien busca la amistad del mundo se aleja de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consecuencia tuvo el rechazo del mensaje por parte de muchas iglesias?",
+       "respuestaCorrecta": "Perdieron fuerza espiritual y se hundieron en la mundanalidad",
+       "distractores": [
+        "Se fortalecieron",
+        "Crecieron en fe y amor",
+        "Alcanzaron la unidad apostólica según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "El Espíritu de Dios se retira cuando se rechaza la luz.",
+       "pergamino": "Paráfrasis del capítulo 22: El capítulo ve en el rechazo del mensaje la causa de una decadencia espiritual en casi todas las iglesias. Quien no recibe la luz, la pierde, como le sucedió a los judíos del tiempo de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 14:8, ¿qué dice el segundo ángel?",
+       "respuestaCorrecta": "Ha caído Babilonia, la gran ciudad",
+       "distractores": [
+        "Ha llegado el juicio según los escribas",
+        "Ha venido el Esposo",
+        "Ha salido el sol"
+       ],
+       "referencia": "Apocalipsis 14:8",
+       "explicacion": "El capítulo relaciona este anuncio con las iglesias que rechazaron la luz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de caída espiritual:",
+       "secuenciaCorrecta": [
+        "Dios envía un mensaje de preparación",
+        "Muchas iglesias lo rechazan",
+        "Pierden la luz y la fe",
+        "Se une la iglesia al mundo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "El rechazo deliberado de la luz oscurece el entendimiento.",
+       "pergamino": "Paráfrasis del capítulo 22: El texto destaca que el abandono no es de parte de Dios sino de los hombres: quien rechaza la verdad recibe en cambio el error."
+      }
+     ],
+     "dibujo": [
+      ".....FF....FF.....",
+      "...FFFFFFFFFFFF...",
+      "..FKFFKFFFFKFFKF..",
+      "..FFFFFFFFFFFFFF..",
+      ".FFFFFFFFFFFFFFFF.",
+      "FFKFFFKFFFFKFFFKFF",
+      "FFFFFFFFFFFFFFFFFF",
+      "FFFFFFFFFFFFFFFFFF",
+      ".bbbbbbbbbbbbbbbb.",
+      "bbbbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbbbb",
+      ".bbbbbbbbbbbbbbbb.",
+      "..bbbbbbbbbbbbbb..",
+      "...bbbbbbbbbbbb..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Babilonia",
+     "jefe": "LA IGLESIA ADÚLTERA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mujer coronada de oro sentada sobre una multitud.",
+      "mentira": "«Todas las religiones son iguales: unamos fuerzas con el mundo.»",
+      "comoVencerlo": "El segundo ángel anuncia la caída de la falsa religión (Ap 14:8)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué compara la Biblia a la iglesia que busca la amistad del mundo?",
+       "respuestaCorrecta": "A una mujer adúltera que olvidó a su Esposo",
+       "distractores": [
+        "A un rebaño sin pastor",
+        "A un ejército rebelde",
+        "A un edificio en ruinas como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Se aplica a quienes dejan a Cristo por el favor del mundo.",
+       "pergamino": "Paráfrasis del capítulo 22: La Biblia usa la imagen del matrimonio: Dios es el Esposo y su pueblo, la esposa. Cuando se aparta a buscar la gracia del mundo, se llama adulterio espiritual. Este lenguaje se aplicó a Israel y a los cristianos profesos."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 22 con su significado:",
+       "pares": [
+        [
+         "Babilonia",
+         "Iglesias unidas al mundo y apartadas de la luz"
+        ],
+        [
+         "Esposo",
+         "Cristo, que viene a su pueblo"
+        ],
+        [
+         "Medianoche",
+         "Momento del clamor: ¡Aquí viene!"
+        ],
+        [
+         "Vírgenes",
+         "Quienes esperan, prudentes e insensatas"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Los símbolos describen el estado de la iglesia al acercarse la venida.",
+       "pergamino": "Paráfrasis del capítulo 22: El capítulo une las imágenes de Apocalipsis 14 y de Mateo 25 para describir el estado de la iglesia ante la llegada del Señor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se dijo de las iglesias que dieron la espalda al mensaje del primer ángel?",
+       "respuestaCorrecta": "Que se contaminaron con el mundo y la caída es progresiva",
+       "distractores": [
+        "Que se santificaron",
+        "Que se volvieron más sinceras según los dirigentes de la época",
+        "Que quedaron libres de error"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "El texto indica que la caída de Babilonia se cumple de forma gradual.",
+       "pergamino": "Paráfrasis del capítulo 22: El segundo ángel anuncia una caída que no es instantánea. Se va profundizando conforme las iglesias se alejan de la Palabra y se unen más estrechamente al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 25:5, ¿qué hicieron las vírgenes cuando se tardó el esposo?",
+       "respuestaCorrecta": "Cabecearon todas y se durmieron",
+       "distractores": [
+        "Se fueron",
+        "Pelearon",
+        "Trabajaron como pensaban muchos"
+       ],
+       "referencia": "Mateo 25:5",
+       "explicacion": "Aun los que esperaban se durmieron en la espera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el mensaje del segundo ángel:",
+       "secuenciaCorrecta": [
+        "El primer ángel llama a prepararse",
+        "Muchas iglesias lo rechazan",
+        "El segundo ángel anuncia la caída de Babilonia",
+        "El pueblo de Dios es llamado a salir"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Cuando la luz es rechazada, se separa a los que la reciben de los que la rechazan.",
+       "pergamino": "Paráfrasis del capítulo 22: El anuncio del segundo ángel no es un insulto sino una advertencia: quien persista en rechazar la verdad perderá el amparo de Dios."
+      }
+     ],
+     "dibujo": [
+      "Y.......YY.......Y",
+      ".Y.....Y..Y.....Y.",
+      "..Y.Y.Y....Y.Y.Y..",
+      "...YYYY....YYYY...",
+      "Y.YYWWYY..YYWWYY.Y",
+      ".YYWWWWY..YWWWWYY.",
+      "YYYWWWWYYYYWWWWYYY",
+      ".YYWWWWY..YWWWWYY.",
+      "Y.YYWWYY..YYWWYY.Y",
+      "...YYYY....YYYY...",
+      "..Y.Y.Y....Y.Y.Y..",
+      ".Y.....Y..Y.....Y.",
+      "Y.......YY.......Y",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La medianoche",
+     "jefe": "EL SUEÑO DEL ESPERADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una virgen dormida junto a una lámpara que se apaga.",
+      "mentira": "«Esperar es largo y cansa: mejor me duermo.»",
+      "comoVencerlo": "El clamor de medianoche despierta a quienes esperan (Mt 25:6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la tardanza del esposo en la parábola de las diez vírgenes?",
+       "respuestaCorrecta": "La espera tras la primera fecha y el desengaño de 1844",
+       "distractores": [
+        "La destrucción de Jerusalén según los dirigentes de la época",
+        "La muerte de Cristo",
+        "La resurrección"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Muchos esperaban una recompensa inmediata y no estaban preparados para la tardanza.",
+       "pergamino": "Paráfrasis del capítulo 22: Las vírgenes prudentes y las insensatas esperaron, pero cuando se demoró el esposo, todas cabecearon. La demora representa el contratiempo del movimiento adventista después de la primera fecha esperada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 25:6):\n«Y á la media noche fué oído un ____: He aquí, el esposo viene; salid á recibirle.»",
+       "respuestaCorrecta": "clamor",
+       "distractores": [
+        "canto",
+        "trueno",
+        "silbido"
+       ],
+       "referencia": "Mateo 25:6",
+       "explicacion": "El clamor de la medianoche puso a los creyentes en pie."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se dio, según el capítulo, el «clamor de medianoche»?",
+       "respuestaCorrecta": "En el verano de 1844, con el anuncio de que el Esposo vendría",
+       "distractores": [
+        "En la Edad Media",
+        "En la Reforma",
+        "En la era apostólica ya como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Despertó a muchos que dormían y los llevó a un fervoroso reavivamiento.",
+       "pergamino": "Paráfrasis del capítulo 22: A mediados del verano de 1844 se difundió con nuevo ardor el mensaje de que el Esposo vendría. La fecha se fijó para el otoño y muchos se prepararon con oraciones, confesión y humildad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 25:13, ¿qué manda el Señor sobre la hora de su venida?",
+       "respuestaCorrecta": "Velar, porque no sabemos ni el día ni la hora",
+       "distractores": [
+        "Calcular la fecha exacta como pensaban muchos",
+        "Callar sobre la venida",
+        "Ocultar el mensaje"
+       ],
+       "referencia": "Mateo 25:13",
+       "explicacion": "El énfasis es siempre la preparación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de las diez vírgenes:",
+       "secuenciaCorrecta": [
+        "Diez vírgenes salen a recibir al esposo",
+        "El esposo se tarda y todas se duermen",
+        "A medianoche resuena el clamor",
+        "Las prudentes entran con él a las bodas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "El aceite en las vasijas marcó la diferencia: una fe viva.",
+       "pergamino": "Paráfrasis del capítulo 22: La parábola ilustra la experiencia del pueblo adventista: esperanza, demora, clamor y separación entre los preparados y los no preparados."
+      }
+     ],
+     "dibujo": [
+      "..pppppppppppppp..",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPpppPPPPpppPPp.",
+      ".pPPpPPPPPPPPpPPp.",
+      ".pPPppppppppppPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPppppppppppPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pPPpPPPPPPPPpPPp.",
+      ".pPPppppppppppPPp.",
+      ".pPPPPPPPPPPPPPPp.",
+      ".pBBBBBBBBBBBBBBp.",
+      ".pBBBBBBBBBBBBBBp.",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Entre el error y la verdad",
+     "jefe": "EL FANATISMO ENTRE LOS CREYENTES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un hombre que habla en nombre del Espíritu y contradice la Biblia.",
+      "mentira": "«El Espíritu me dice algo contrario a la Escritura: debo seguirlo.»",
+      "comoVencerlo": "El Espíritu y la Palabra siempre están de acuerdo (1 Jn 4:1)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo actúa Satanás en cada despertamiento religioso, según el capítulo?",
+       "respuestaCorrecta": "Introduce a los no santificados para desacreditar la obra",
+       "distractores": [
+        "Se retira por completo",
+        "Ayuda a los predicadores según los dirigentes de la época",
+        "Rompe los púlpitos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "Aprovecha a los que no tienen el espíritu equilibrado para llevar la verdad al descrédito.",
+       "pergamino": "Paráfrasis del capítulo 22: Cuando los hijos de Dios se presentan ante el Señor, Satanás viene también. En cada reavivamiento está listo a introducir elementos de fanatismo y de exceso para que la obra sea desacreditada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:18):\n«Abre mis ojos, y miraré las maravillas de tu ____»",
+       "respuestaCorrecta": "ley",
+       "distractores": [
+        "gloria",
+        "nombre",
+        "verdad"
+       ],
+       "referencia": "Salmos 119:18",
+       "explicacion": "La luz de Dios se ve al abrir la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Todo movimiento con fervor es fanatismo». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Se prueba por la Palabra: si concuerda, es de Dios",
+       "distractores": [
+        "Tiene razón",
+        "Basta con sentirlo",
+        "Se juzga por los resultados materiales según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "El Espíritu y la Palabra están en armonía.",
+       "pergamino": "Paráfrasis del capítulo 22: El criterio para discernir está en la Escritura. Quien se juzga por la Biblia y encuentra armonía perfecta con ella puede confiar en lo recibido. El Espíritu no contradice la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 7:9, ¿cómo era el vestido del Anciano de grande edad?",
+       "respuestaCorrecta": "Blanco como la nieve",
+       "distractores": [
+        "Rojo como la sangre",
+        "Negro como la noche",
+        "Verde como la hierba"
+       ],
+       "referencia": "Daniel 7:9",
+       "explicacion": "Se prepara el escenario del juicio que se abordará a continuación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa contra el fanatismo:",
+       "secuenciaCorrecta": [
+        "Se difunde un reavivamiento sincero",
+        "Aparece un elemento exaltado",
+        "Se prueba todo con la Palabra",
+        "Se mantiene lo que concuerda con la Escritura"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 22",
+       "explicacion": "La Escritura es el único criterio para distinguir lo genuino de lo falso.",
+       "pergamino": "Paráfrasis del capítulo 22: El capítulo termina animando a no desechar la obra de Dios por los abusos de algunos, ni a aceptar lo extravagante: la Biblia es el juez."
+      }
+     ],
+     "dibujo": [
+      "..WWWWWWWWWWWWWW..",
+      "..WWWWWWWWWWWWWW..",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      ".....WWWWWWWW.....",
+      "..WWWWWWWWWWWWWW..",
+      "..WWWWWWWWWWWWWW.."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "nombre": "Profecías cumplidas",
+   "nombreCorto": "1844",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Altar del Día de Expiación",
+   "fuente": "Capítulo 23 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "El 22 de octubre de 1844 el pueblo adventista vivió su gran desengaño, y de él nació la comprensión del santuario celestial.",
+   "piezaReferencia": "Levítico 16:30",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El otoño de 1844",
+     "jefe": "LA FECHA SIN FRUTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un calendario con una fecha rodeada de tachaduras.",
+      "mentira": "«Ya pasó el día: todo fue una ilusión.»",
+      "comoVencerlo": "El tiempo fue real, aunque el acontecimiento fue distinto (Lv 16:30)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué día del calendario judío se identificó como el final de los 2300 días?",
+       "respuestaCorrecta": "El décimo día del séptimo mes: el día de la expiación",
+       "distractores": [
+        "La Pascua",
+        "Pentecostés",
+        "El año nuevo ya como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Ese día el sumo sacerdote salía a bendecir al pueblo tras la purificación del santuario.",
+       "pergamino": "Paráfrasis del capítulo 23: Siguiendo el tipo del santuario, los creyentes entendieron que los 2300 días terminarían en el día de las expiaciones, que en 1844 cayó el 22 de octubre. Esperaron que Cristo apareciera para purificar la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 16:30):\n«...seréis limpios de todos vuestros ____ delante de Jehová.»",
+       "respuestaCorrecta": "pecados",
+       "distractores": [
+        "errores",
+        "temores",
+        "males"
+       ],
+       "referencia": "Levítico 16:30",
+       "explicacion": "El día de la expiación era una fecha de purificación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vivieron los creyentes los meses previos a esa fecha?",
+       "respuestaCorrecta": "Con humillación, confesión y reconciliación entre hermanos",
+       "distractores": [
+        "Con descuido y burla",
+        "Con ambición y política a juicio de la mayoría de la gente",
+        "Con indiferencia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "La esperanza los llevó a dejar el mundo y a examinar sus corazones.",
+       "pergamino": "Paráfrasis del capítulo 23: En todas partes hubo una consagración notable. Se saldaron deudas, se hicieron restituciones, se confesaron faltas y se animaron los unos a los otros. Cesaron las controversias y se oraba con ardor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Levítico 23:27, ¿cuándo sería el día de las expiaciones?",
+       "respuestaCorrecta": "A los diez días del mes séptimo",
+       "distractores": [
+        "Al primer día del mes según los escribas",
+        "En el mes décimo",
+        "En el mes duodécimo"
+       ],
+       "referencia": "Levítico 23:27",
+       "explicacion": "Era día de aflicción y consagración."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el movimiento hacia 1844:",
+       "secuenciaCorrecta": [
+        "La fecha se precisa tras un estudio más cuidadoso",
+        "Resuena el clamor de medianoche",
+        "Los creyentes se humillan y se reconcilian",
+        "Llega el 22 de octubre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "La esperanza fue preparación para el encuentro.",
+       "pergamino": "Paráfrasis del capítulo 23: Muchos relataron que jamás habían visto tal consagración. Los hombres dejaron sus ocupaciones, cuidaron lo que les era caro y prepararon su corazón."
+      }
+     ],
+     "dibujo": [
+      "..CCCCCCCCCCCCCC..",
+      ".CCCCCCCCCCCCCCCC.",
+      "CCCCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCCCC",
+      ".CCCCCCCCCCCCCCCC.",
+      ".WC.WC.WCCW.CW.CW.",
+      ".WC.WC.WCCW.CW.CW.",
+      ".WC.WC.WCCW.CW.CW.",
+      "..W.WC.WCCW.CW.W..",
+      "..W.W..WCCW..W.W..",
+      "....W..W..W..W....",
+      ".......W..W.......",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El gran desengaño",
+     "jefe": "LA AMARGURA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una lámpara apagada junto a una mano que tantea en la oscuridad.",
+      "mentira": "«Dios nos abandonó: todo lo que esperamos era mentira.»",
+      "comoVencerlo": "El desengaño fue amargo, pero el Señor no abandonó a los suyos (Ro 8:35)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió el capítulo el momento en que pasó el día esperado?",
+       "respuestaCorrecta": "Un amargo desengaño, comparable al de los discípulos en la cruz",
+       "distractores": [
+        "Una celebración sin más como lo exigía la costumbre de entonces",
+        "Un descanso",
+        "Un día más"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "El mundo, que había esperado con desconfianza, se burló con más fuerza.",
+       "pergamino": "Paráfrasis del capítulo 23: Los creyentes habían orado con fervor: «Ven, Señor Jesús». Pero no vino. Debieron volver a afrontar las dudas y las burlas de un mundo que había observado con recelo. Fue un golpe duro para quienes lo habían entregado todo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 37:5):\n«Encomienda á Jehová tu camino, y ____ en él; y él hará.»",
+       "respuestaCorrecta": "espera",
+       "distractores": [
+        "confía",
+        "duerme",
+        "anda"
+       ],
+       "referencia": "Salmos 37:5",
+       "explicacion": "Tras el desengaño, el consejo fue seguir esperando en Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron muchos al ser tentados tras el desengaño?",
+       "respuestaCorrecta": "Abandonaron su fe, aunque algunos permanecieron firmes",
+       "distractores": [
+        "Todos permanecieron a juicio de la mayoría de la gente",
+        "Nadie se alejó",
+        "Se unieron a Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Los frutos del movimiento —humildad, examen del corazón, renuncia al mundo— mostraban que la obra era de Dios.",
+       "pergamino": "Paráfrasis del capítulo 23: Los que se mantuvieron firmes reconocieron en los frutos del movimiento la mano de Dios. No podían negar el poder que los había acompañado ni olvidar las respuestas a sus oraciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 41:13, ¿qué hace Jehová con la mano derecha de su siervo?",
+       "respuestaCorrecta": "La toma y le dice: «No temas, yo te ayudé»",
+       "distractores": [
+        "La suelta para que aprenda a caminar solo",
+        "La cubre con un velo hasta el día del juicio",
+        "La levanta contra sus adversarios, sin ayuda"
+       ],
+       "referencia": "Isaías 41:13",
+       "explicacion": "Dios sostuvo a los fieles en la prueba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desengaño:",
+       "secuenciaCorrecta": [
+        "Pasa el día de la expectativa",
+        "Los creyentes quedan perplejos",
+        "Los incrédulos se burlan",
+        "Los fieles vuelven a la Biblia con humildad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "El desengaño llevó a un estudio más hondo.",
+       "pergamino": "Paráfrasis del capítulo 23: No fue un fracaso final: fue una prueba que invitó a estudiar de nuevo qué había sucedido en el cielo ese día. De ese estudio nacería la luz sobre el santuario."
+      }
+     ],
+     "dibujo": [
+      "...YYYYY..YYYYY...",
+      "..Y.....YY.....Y..",
+      ".Y..SSS....SSS..Y.",
+      ".Y.SKKKS..SKKKS.Y.",
+      ".Y.SKKKS..SKKKS.Y.",
+      ".Y.SSSSS..SSSSS.Y.",
+      "..Y..S..YY..S..Y..",
+      "...YYSYY..YYSYY...",
+      ".....S......S.....",
+      "....sSs....sSs....",
+      "...ssSss..ssSss...",
+      "..sssSssssssSsss..",
+      ".sssSssssssssSsss.",
+      "ssssssssssssssssss"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Frutos del movimiento",
+     "jefe": "EL ESCEPTICISMO DE LOS CRÍTICOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un periodista con una lupa que no mira nada bueno.",
+      "mentira": "«Ese movimiento no produjo nada más que fanatismo y ruina.»",
+      "comoVencerlo": "Por sus frutos los conoceréis: humildad, examen y reforma de vida."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué frutos dejó el movimiento adventista, según el capítulo?",
+       "respuestaCorrecta": "Humildad, examen de corazón, renuncia al mundo y reforma de vida",
+       "distractores": [
+        "Riquezas, honra y poder allí en aquellos días de tanta confusión",
+        "Política y alianzas",
+        "Orgullo y división"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Probaban, para quienes se mantuvieron firmes, que la obra procedía de Dios.",
+       "pergamino": "Paráfrasis del capítulo 23: A pesar del error sobre el evento, el movimiento dejó huellas de piedad. Los que se apartaron del mundo y se prepararon con sinceridad reconocieron la mano de Dios y no quisieron negar lo vivido."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 23 con su significado:",
+       "pares": [
+        [
+         "22 de octubre",
+         "Día de las expiaciones de 1844"
+        ],
+        [
+         "Gran desengaño",
+         "Prueba para los fieles que esperaban"
+        ],
+        [
+         "Frutos",
+         "Humildad y reforma de vida"
+        ],
+        [
+         "Miller",
+         "Siguió confiando en la venida de Cristo"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "El movimiento dejó huellas positivas aunque la expectativa no se cumplió como se esperaba.",
+       "pergamino": "Paráfrasis del capítulo 23: El capítulo no oculta el error de interpretación ni la prueba. Subraya que la Palabra de Dios era firme y que la luz seguiría creciendo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué actitud mantuvo Miller después del desengaño?",
+       "respuestaCorrecta": "Dijo que no estaba desanimado y que su esperanza seguía firme",
+       "distractores": [
+        "Se retractó",
+        "Se enojó con Dios",
+        "Dejó de creer en la Biblia a juicio de la mayoría de la gente"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Reconoció que se había chasqueado dos veces, pero seguía esperando.",
+       "pergamino": "Paráfrasis del capítulo 23: Miller dijo que había obrado con sinceridad ante Dios y los hombres y que, de volver a hacerlo, lo repetiría. Con todo, no perdió la esperanza de la venida de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 62:5, ¿cómo se gozará Dios con su pueblo?",
+       "respuestaCorrecta": "Como el gozo del esposo con la esposa",
+       "distractores": [
+        "Como un rey con sus súbditos según los escribas",
+        "Como un pastor con su rebaño",
+        "Como un padre con un extraño"
+       ],
+       "referencia": "Isaías 62:5",
+       "explicacion": "La imagen del matrimonio sigue presente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actitud de los fieles tras el 22 de octubre:",
+       "secuenciaCorrecta": [
+        "Sufren la burla del mundo",
+        "Se mantienen firmes en la Palabra",
+        "Reconocen los frutos de su experiencia",
+        "Buscan luz para entender el cumplimiento"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "La fe se profundiza cuando se vuelve a las Escrituras.",
+       "pergamino": "Paráfrasis del capítulo 23: El libro invita a considerar a los que perseveraron como el germen de un nuevo movimiento que seguiría la luz del santuario celestial."
+      }
+     ],
+     "dibujo": [
+      ".r.....r..r.....r.",
+      ".rr...rr..rr...rr.",
+      ".rrrrrrr..rrrrrrr.",
+      ".rKrrrKr..rKrrrKr.",
+      ".rrrrrrr..rrrrrrr.",
+      ".rrWrWrr..rrWrWrr.",
+      "..rrrrr....rrrrr..",
+      ".rrrrrrr..rrrrrrr.",
+      "rrrrrrrrrrrrrrrrrr",
+      "rrr.r.rrrrrr.r.rrr",
+      "rr..r..rrrr..r..rr",
+      "r...r...rr...r...r",
+      "....r........r....",
+      "....r........r...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Luz que vendría",
+     "jefe": "LA ACUSACIÓN DEL FRACASO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un juez que dicta «fracaso» sobre un grupo de creyentes arrodillados.",
+      "mentira": "«El error de 1844 prueba que Dios no estuvo en el movimiento.»",
+      "comoVencerlo": "El error en el acontecimiento no anuló la profecía: el santuario aclararía todo (Ap 15:5)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comprensión llegaría después sobre lo ocurrido en 1844?",
+       "respuestaCorrecta": "Que Cristo entró entonces en el lugar santísimo del cielo",
+       "distractores": [
+        "Que debía venir otra vez en 1845 como se pensaba entonces",
+        "Que no hubo nada",
+        "Que el santuario era la iglesia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Se reconoció que el santuario no era la tierra sino el del cielo.",
+       "pergamino": "Paráfrasis del capítulo 23: El estudio del santuario mostró que la profecía de Daniel 8:14 se cumplió en el cielo. El día de las expiaciones simbólico corresponde a la obra de Cristo como Sumo Sacerdote que entra al lugar santísimo para una obra final."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 15:5):\n«...y he aquí el templo del tabernáculo del ____ fué abierto en el cielo;»",
+       "respuestaCorrecta": "testimonio",
+       "distractores": [
+        "pacto",
+        "juicio así",
+        "reposo"
+       ],
+       "referencia": "Apocalipsis 15:5",
+       "explicacion": "Existe un templo real en el cielo, abierto a la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El error de fecha invalida el mensaje». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "El tiempo era correcto; faltaba entender el hecho",
+       "distractores": [
+        "Tiene razón",
+        "Todo es una leyenda según los dirigentes de la época",
+        "Nadie esperó nada"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "El mensaje del tiempo fue la base de una luz mayor sobre el santuario.",
+       "pergamino": "Paráfrasis del capítulo 23: Quienes lo sostienen no ven que Dios cumple sus profecías como las ha dicho. La profecía no falló: se había interpretado mal el santuario, y el error fue instrumento de una enseñanza más completa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 4:14, ¿cómo describe a Jesús?",
+       "respuestaCorrecta": "Como un gran Pontífice que penetró los cielos",
+       "distractores": [
+        "Como un rey terrenal como se pensaba entonces",
+        "Como un profeta",
+        "Como un ángel"
+       ],
+       "referencia": "Hebreos 4:14",
+       "explicacion": "Su obra se realiza en el cielo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hacia la luz del santuario:",
+       "secuenciaCorrecta": [
+        "Pasa la fecha esperada",
+        "Los fieles estudian y oran",
+        "Descubren la enseñanza bíblica sobre el santuario",
+        "Comprenden que Cristo inició una obra final en el cielo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 23",
+       "explicacion": "Cada prueba abre una puerta a más luz.",
+       "pergamino": "Paráfrasis del capítulo 23: La experiencia de los fieles se convirtió en un camino hacia una comprensión más rica de la obra de Cristo en el cielo."
+      }
+     ],
+     "dibujo": [
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWKWWWWKKWWWWKWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "...WWWWWWWWWWWW...",
+      "..rr.WWWWWWWW.rr..",
+      ".rrrr.WWWWWW.rrrr.",
+      ".rrrr.WWWWWW.rrrr.",
+      "..rr..WWWWWW..rr..",
+      "...r..WWWWWW..r...",
+      "....r.WWWWWW.r...."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "El templo de Dios",
+   "nombreCorto": "SANTUARIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Arca del Testimonio",
+   "fuente": "Capítulo 24 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "El santuario celestial es el centro del plan de salvación: allí ministra Cristo y está la ley de Dios.",
+   "piezaReferencia": "Hebreos 8:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El modelo del cielo",
+     "jefe": "EL SANTUARIO SOLO TERRENAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una carpa con el techo roto y sin nada detrás.",
+      "mentira": "«El santuario fue solo un edificio antiguo: no tiene nada que ver con nosotros.»",
+      "comoVencerlo": "El santuario terrenal fue una figura del verdadero (Éx 25:40; He 8:5)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representaba el tabernáculo que Moisés edificó?",
+       "respuestaCorrecta": "Una sombra del santuario celestial donde ministra Cristo",
+       "distractores": [
+        "Un palacio real",
+        "Una escuela de profetas según los dirigentes de la época",
+        "Un museo religioso"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Se construyó conforme al modelo mostrado en el monte.",
+       "pergamino": "Paráfrasis del capítulo 24: Dios dio a Moisés un modelo según el cual debía edificar el tabernáculo. Era un bosquejo y una sombra de las realidades celestiales, y enseñaba el plan de la redención a través de sus ritos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 25:8):\n«Y hacerme han un santuario, y yo ____ entre ellos.»",
+       "respuestaCorrecta": "habitaré",
+       "distractores": [
+        "gobernaré",
+        "descansaré",
+        "hablaré"
+       ],
+       "referencia": "Éxodo 25:8",
+       "explicacion": "El propósito del santuario era que Dios morara con su pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contenía el lugar santísimo del santuario?",
+       "respuestaCorrecta": "El arca del pacto con las tablas de la ley y el propiciatorio",
+       "distractores": [
+        "Solo el candelero",
+        "Una mesa con panes ya como lo exigía la costumbre de entonces",
+        "El altar de bronce"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Allí Dios manifestaba su presencia sobre el propiciatorio.",
+       "pergamino": "Paráfrasis del capítulo 24: En el lugar santísimo estaba el arca con los diez mandamientos escritos por Dios. Sobre ella, el propiciatorio y los querubines: el trono de la justicia y la misericordia, símbolo del gobierno divino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 9:24, ¿adónde entró Cristo?",
+       "respuestaCorrecta": "En el mismo cielo, para presentarse por nosotros ante Dios",
+       "distractores": [
+        "En el templo de Jerusalén según los dirigentes de la época",
+        "En un monte de Galilea",
+        "En un altar de piedra"
+       ],
+       "referencia": "Hebreos 9:24",
+       "explicacion": "El santuario terrenal era figura del verdadero."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ministerio del santuario:",
+       "secuenciaCorrecta": [
+        "El pecador trae su sacrificio al atrio",
+        "El sacerdote ministra en el lugar santo",
+        "El sumo sacerdote entra una vez al año en el santísimo",
+        "Se purifica el santuario en el día de la expiación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "El ciclo del santuario enseñaba el camino del perdón y de la purificación.",
+       "pergamino": "Paráfrasis del capítulo 24: Cada paso del servicio ilustraba la obra de Cristo: la muerte del sustituto, el ministerio del Sacerdote y la purificación final del santuario."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "....P........P....",
+      "...PPP......PPP...",
+      "...PKP......PKP...",
+      "....P........P....",
+      "...ppp......ppp...",
+      "..pppPPppppPPppp..",
+      ".pppPPPppppPPPppp.",
+      ".ppppPPppppPPpppp.",
+      ".pp.pPp.pp.pPp.pp.",
+      ".pp.pPp.pp.pPp.pp.",
+      ".W..pPp....pPp..W.",
+      ".W..bbb....bbb..W.",
+      "WWWWWWWWWWWWWWWWWW"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El día de la expiación",
+     "jefe": "LA IDEA DE QUE EL JUICIO NO IMPORTA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un juez con los ojos vendados que firma sin leer.",
+      "mentira": "«Dios perdona sin mirar: el juicio es solo una palabra.»",
+      "comoVencerlo": "El día de las expiaciones era un día de juicio en que se quitaban los pecados del santuario (Lv 16)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría en el día de la expiación, según el capítulo?",
+       "respuestaCorrecta": "El sumo sacerdote entraba al santísimo y purificaba el santuario",
+       "distractores": [
+        "Se cerraban las puertas",
+        "Se reunía el pueblo a celebrar a juicio de la mayoría de la gente",
+        "Se renovaba la vestidura"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Quitaba del santuario los pecados que se habían transferido durante el año.",
+       "pergamino": "Paráfrasis del capítulo 24: Durante el año los pecados confesados se transferían simbólicamente al santuario. En el día de la expiación el sumo sacerdote los removía y los colocaba sobre el macho cabrío emisario, símbolo de Satanás."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 9:7):\n«Mas en el segundo, sólo el pontífice una vez en el ____»",
+       "respuestaCorrecta": "año",
+       "distractores": [
+        "día",
+        "mes",
+        "siglo"
+       ],
+       "referencia": "Hebreos 9:7",
+       "explicacion": "Era un servicio único y solemne."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasa con el pueblo durante el día de la expiación?",
+       "respuestaCorrecta": "Debe afligir su alma y examinarse delante de Dios",
+       "distractores": [
+        "Puede relajarse",
+        "Debe viajar",
+        "Debe celebrar con banquetes según muchos de ellos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Quien no se examinaba era separado del pueblo.",
+       "pergamino": "Paráfrasis del capítulo 24: El pueblo ayunaba y buscaba a Dios con humildad. Era un tiempo de juicio que invitaba a la reconciliación, no de terror sino de seriedad y de esperanza en el perdón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 7:10, ¿qué se abrió cuando el Juez se sentó?",
+       "respuestaCorrecta": "Los libros",
+       "distractores": [
+        "Las puertas",
+        "Los cielos",
+        "Los sellos"
+       ],
+       "referencia": "Daniel 7:10",
+       "explicacion": "La profecía de Daniel anuncia una escena de juicio celestial."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio del santuario durante el año:",
+       "secuenciaCorrecta": [
+        "El pecador confiesa sobre la víctima",
+        "La sangre se lleva al lugar santo",
+        "El pecado se transfiere simbólicamente al santuario",
+        "Al final se purifica el santuario"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "El orden del ritual revela el orden de la salvación.",
+       "pergamino": "Paráfrasis del capítulo 24: El santuario terrenal muestra con detalle cómo el pecado se confiesa, se perdona y se elimina. Cada paso apunta a la obra completa de Cristo."
+      }
+     ],
+     "dibujo": [
+      ".....FFFFFFFF.....",
+      "....FFFFFFFFFF....",
+      "..FFFFFFFFFFFFFF..",
+      ".FFFFFFFFFFFFFFFF.",
+      ".FFFFFFFGGFFFFFFF.",
+      ".FFFEEEEEEEEEEFFF.",
+      "..FFEEEEeeEEEEFF..",
+      "..FFEEEEeeEEEEFF..",
+      "...FEEEeeeeEEEF...",
+      "....FEEeeeeEEF....",
+      ".....FEeeeeEF.....",
+      "......FEeeEF......",
+      ".......FeeF.......",
+      "........FF........"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cristo, el Sumo Sacerdote",
+     "jefe": "EL SACERDOCIO HUMANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote con una túnica rota que ofrece lo que no puede cubrir.",
+      "mentira": "«Un sacerdote humano debe presentarse entre Dios y tú.»",
+      "comoVencerlo": "Tenemos un gran Pontífice a la diestra del trono (He 8:1)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde ministra Cristo ahora según el capítulo?",
+       "respuestaCorrecta": "En el santuario celestial, a la diestra del trono de Dios",
+       "distractores": [
+        "En la tierra",
+        "En el sepulcro",
+        "En un templo humano como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Desde 1844 ministra en el lugar santísimo, como lo anunciaba Daniel 8:14.",
+       "pergamino": "Paráfrasis del capítulo 24: Después de ascender, Cristo comenzó su ministerio en el lugar santo del santuario celestial. En 1844 pasó al lugar santísimo, para una obra de juicio y de purificación del registro de los pecados de su pueblo."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 24 con su significado:",
+       "pares": [
+        [
+         "Lugar santo",
+         "Primera fase del ministerio de Cristo"
+        ],
+        [
+         "Lugar santísimo",
+         "Segunda fase: juicio y purificación"
+        ],
+        [
+         "Arca",
+         "Contenía la ley de Dios"
+        ],
+        [
+         "Propiciatorio",
+         "Trono de misericordia sobre la ley"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "El santuario muestra la armonía entre justicia y misericordia.",
+       "pergamino": "Paráfrasis del capítulo 24: El capítulo presenta cómo el santuario revela la relación entre la ley, la gracia y el juicio de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se vio en el templo celestial según Apocalipsis 11:19?",
+       "respuestaCorrecta": "El arca de su testamento, que contenía la ley de Dios",
+       "distractores": [
+        "Una mesa de panes",
+        "Un candelero de oro a juicio de la mayoría de la gente",
+        "Un altar de bronce"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "La ley en el arca es la norma del juicio y la base del pacto de Dios.",
+       "pergamino": "Paráfrasis del capítulo 24: Juan vio el templo abierto y el arca. El texto resalta que la ley, incluido el cuarto mandamiento, sigue vigente: la norma por la que se juzga al mundo y el fundamento de la gracia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 11:19, ¿qué fue visto en su templo?",
+       "respuestaCorrecta": "El arca de su testamento",
+       "distractores": [
+        "La mesa de la proposición",
+        "El candelabro",
+        "El altar del incienso"
+       ],
+       "referencia": "Apocalipsis 11:19",
+       "explicacion": "Muestra la vigencia de la ley de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de Cristo en el santuario celestial:",
+       "secuenciaCorrecta": [
+        "Muere como sacrificio en la cruz",
+        "Asciende y comienza a ministrar en el lugar santo",
+        "En 1844 entra en el lugar santísimo",
+        "Concluye su obra y viene a recoger a los suyos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "El plan de salvación tiene un orden y un fin.",
+       "pergamino": "Paráfrasis del capítulo 24: La obra de Cristo es progresiva y culmina con su venida. El santuario nos ayuda a ver el orden de ese plan."
+      }
+     ],
+     "dibujo": [
+      "..BBBBBBBBBBBBBB..",
+      ".BBLLLLLLLLLLLLBB.",
+      "BBLLLLLLLLLLLLLLBB",
+      "BBLLLLLLLLLLLLLLBB",
+      "BBBBBBBBbbBBBBBBBB",
+      ".bBBBBBBbbBBBBBBb.",
+      "..bF..........Fb..",
+      "..bFF........FFb..",
+      "...FFFF....FFFF...",
+      "...FFKF....FKFF...",
+      "...FFFF....FFFF...",
+      "...FFFFFFFFFFFF...",
+      "..FFFFFFFFFFFFFF..",
+      "..FF.FF.FF.FF.FF.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La ley y el sábado",
+     "jefe": "LA LEY ABOLIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un arca vacía con las tablas rotas a un lado.",
+      "mentira": "«La ley de Dios fue abolida en la cruz: ya no hay mandamientos que guardar.»",
+      "comoVencerlo": "La ley permanece en el arca del cielo, y con ella el sábado (Éx 20:8)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué verdad sobre los mandamientos resalta la visión de Juan del arca?",
+       "respuestaCorrecta": "Que la ley de Dios sigue siendo la norma del juicio y del pacto",
+       "distractores": [
+        "Que fue abolida en la cruz",
+        "Que solo vale para los judíos a juicio de la mayoría de la gente",
+        "Que es una carga"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Si la ley estuviera abolida, no habría arca en el santuario celestial.",
+       "pergamino": "Paráfrasis del capítulo 24: La presencia del arca con la ley en el templo celestial prueba que la ley no ha sido eliminada. Su vigencia incluye el cuarto mandamiento, que ordena guardar el sábado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 20:8):\n«Acordarte has del día del ____, para santificarlo»",
+       "respuestaCorrecta": "reposo",
+       "distractores": [
+        "trabajo",
+        "sacrificio",
+        "pacto"
+       ],
+       "referencia": "Éxodo 20:8",
+       "explicacion": "El cuarto mandamiento se abre con una invitación a recordar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El sábado ya no es obligatorio». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "El mandamiento sigue en el arca del cielo y se cumple por fe",
+       "distractores": [
+        "Tiene razón: es solo para judíos según los dirigentes de la época",
+        "Fue cambiado por el domingo",
+        "Fue abolido por Cristo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "Cristo no vino a abolir sino a cumplir, y su ministerio celestial se desarrolla delante de esa ley.",
+       "pergamino": "Paráfrasis del capítulo 24: Quienes sostienen la abolición no consideran que el arca de la ley está en el cielo. El texto afirma que la guarda del sábado es parte de un llamado final a la obediencia por fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 25:21, ¿qué pondría Moisés dentro del arca?",
+       "respuestaCorrecta": "El testimonio que Dios le daría",
+       "distractores": [
+        "Las armas",
+        "El maná y el trigo",
+        "Las llaves del templo según los escribas"
+       ],
+       "referencia": "Éxodo 25:21",
+       "explicacion": "La ley es el testimonio del pacto entre Dios y su pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio del santuario sobre la ley:",
+       "secuenciaCorrecta": [
+        "Dios escribe la ley en tablas",
+        "Se guarda en el arca del santuario",
+        "Juan ve el arca en el templo celestial",
+        "La ley es norma del juicio final"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 24",
+       "explicacion": "El santuario celestial confirma la vigencia de la ley de Dios.",
+       "pergamino": "Paráfrasis del capítulo 24: El tema culmina con una invitación a volver a la ley de Dios como expresión de su carácter, con Cristo como mediador entre el cielo y la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "..........KK......",
+      "..........KKK.....",
+      ".........KKKKK....",
+      ".........KKKWKK...",
+      ".....K..KKKKKKKK..",
+      "....KKKKKKKKKKKKK.",
+      "...KKKKKKKKKKKKKK.",
+      "..KKKKKKKKKKKKKK..",
+      ".KKKKKKKKKKKKKKK..",
+      "KKKKKK...KKKKK....",
+      "K.....K..K..K....."
+     ]
+    }
+   ]
   }
  ]
 }

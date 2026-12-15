@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Deja a cada jefe con un dibujo propio, distinto en diseño (no solo en color) al de todos los demás.
-Orden de los libros: creencias, cc, dtg (y los que vengan después). Para cada jefe:
+Orden de los libros: creencias, cc, dtg, gc (y los que vengan después). Para cada jefe:
   - si su dibujo ya es único (silueta a >= MIN_KEEP casillas de cualquier otro ya aceptado) se queda tal cual;
   - si no, se le asigna un diseño nuevo: una silueta dibujada a mano (herramientas/siluetas.py) si el nombre encaja
     con una y no se usó antes, o si no un monstruo armado por herramientas/monstruos.py (cuerpo, cabeza, laterales,
     base, cara y patrón, siempre con silueta distinta a las demás).
 Los jefes de dtg se marcan con "_gen": true para no rehacerlos cada vez que se corre el script.
 Los jefes que son personas (arte_jefes.js, JEFEV) se dibujan con el sistema de héroes y no entran en la cuenta.
-Uso: python3 herramientas/jefes_unicos.py [libro ...]   (por defecto: creencias cc dtg)"""
+Uso: python3 herramientas/jefes_unicos.py [libro ...]   (por defecto: creencias cc dtg gc)"""
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from siluetas import SIL, CLAVES
@@ -18,8 +18,8 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'contenido
 JUEGO = os.path.join(RAIZ, '..', '..', 'juego', 'game', 'arte_jefes.js')
 MIN_KEEP = 26    # los dibujos originales se conservan si se distinguen en al menos tanto
 MIN_NUEVO = 36   # los nuevos tienen que distinguirse en al menos tanto
-ORDEN = ['creencias', 'cc', 'dtg']
-FORZAR = {'dtg'}  # estos libros se rehacen del todo la primera vez (sin "_gen")
+ORDEN = ['creencias', 'cc', 'dtg', 'gc']
+FORZAR = {'dtg', 'gc'}  # estos libros se rehacen del todo la primera vez (sin "_gen")
 
 
 def personas():

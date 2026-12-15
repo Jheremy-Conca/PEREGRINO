@@ -46,7 +46,7 @@ export function registrarUnidad(libro,c){
  (BIBLIOTECA[libro]||(BIBLIOTECA[libro]=[]))[c.num-1]=c
 }
 // Nombre de cada unidad en pantalla, por libro
-export const ETQ={creencias:'creencia',cc:'capítulo'};
+export const ETQ={creencias:'creencia',cc:'capítulo',gc:'capítulo'};
 // Id del jefe de un nivel (también es el nombre de su textura). En «creencias» se conserva el formato antiguo b<n>_<nivel>.
 export const JK=(libro,bi,lv)=>(libro==='creencias'?'b':libro+'_')+bi+'_'+lv;
 

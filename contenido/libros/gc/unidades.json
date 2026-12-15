@@ -89,20 +89,20 @@
       }
      ],
      "dibujo": [
-      ".....CCCCCCCC.....",
-      "...CC........CC...",
-      "..C...vvvvvv...C..",
-      "..C..vvvvvvvv..C..",
-      "..C..vFFFFFFv..C..",
-      "..C..vFKFFKFv..C..",
-      "...C.vvFFFFvv.C...",
-      "....CvvvVVvvvC....",
-      ".....vvvvvvvv.....",
-      "....vvvvvvvvvv....",
-      "...vvvvvvvvvvvv...",
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      "WWWWWWWWWWWWWWWWWW"
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
      ]
     },
     {
@@ -182,20 +182,20 @@
       }
      ],
      "dibujo": [
-      ".....YYYYYYYY.....",
-      "....YGYGYYGYGY....",
-      ".......GGGG.......",
-      ".G...vvFFFFvv...G.",
-      "GG..vvFKFFKFvv..GG",
-      "GYG.vvvFFFFvvv.GYG",
-      "GYGGvvvvvvvvvvGGYG",
-      "GYYGGvvvvvvvvGGYYG",
-      ".GYYGGvvvvvvGGYYG.",
-      "..GYYGGvvvvGGYYG..",
-      "...GYGGGvvGGGYG...",
-      "....GGg.vv.gGG....",
-      ".....gg....gg.....",
-      ".................."
+      "..................",
+      "S....WWWWWWWW....S",
+      "S...W........W...S",
+      "S.......rr.......S",
+      "S......WOOW......S",
+      "S......ROOR......S",
+      "S..WYKKKKKKKKYW..S",
+      "S....rOOOOOOr....S",
+      "S.WYYKKKKKKKKYYW.S",
+      "S..rOOOOOOOOOOr..S",
+      "WWYOOKKKKKKKKOOYWW",
+      "bOOOOOOOOOOOOOOOOb",
+      "bsAsAsAsAAsAsAsAsb",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -288,20 +288,20 @@
       }
      ],
      "dibujo": [
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSKKKKKKKKKKKKSS.",
-      ".SSSSSSKKKKSSSSSS.",
-      ".SSSSSSKKKKSSSSSS.",
-      ".SSSSSSKKKKSSSSSS.",
-      ".SSSSSSKKKKSSSSSS.",
-      ".SSSKKKKKKKKKKSSS.",
-      ".SsSSSSSSSSSSSSsS.",
-      "SsSsSSSSSSSSSSsSsS",
-      "S.SSsSSSssSSSsSS.S",
-      "SS.S.sSSssSSs.S.SS",
-      ".S..............S."
+      "........WW........",
+      ".......C..C.......",
+      ".......cuuc.......",
+      "......KWWWWK......",
+      ".....cKWWWWKc.....",
+      "WCCCcUcUUUUcUcCCCW",
+      "WW.cKWKWKKWKWKc.WW",
+      "..cUcUcUUUUcUcUc..",
+      "...cUUUUUUUUUUc...",
+      "....cUcUUUUcUc....",
+      ".....cUUUUUUc.....",
+      "......cUUUUc......",
+      ".......cUUc.......",
+      ".......KSSK......."
      ]
     },
     {
@@ -381,20 +381,20 @@
       }
      ],
      "dibujo": [
-      ".G..............G.",
-      "GGG..GG.GG.GG..GGG",
-      ".rr.rrrGGGGrrr.rr.",
-      "..rrrrrr..rrrrrr..",
-      "..rrrrrrrrrrrrrr..",
-      "...FFFFFFFFFFFF...",
-      "..FFFFFFFFFFFFFF..",
-      "..FFKFFKFFKFFKFF..",
-      "..FFFFFFFFFFFFFF..",
-      "...FFWWWWWWWWFF...",
-      "..rrrrrrrrrrrrrr..",
-      ".rrYrrYrrrrYrrYrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      "..rr..rrrrrr..rr.."
+      "..................",
+      "......rrrrrr......",
+      "........rr........",
+      "........gg........",
+      ".......gRRg.......",
+      "BB.B.KRGGGGRK.B.BB",
+      ".r.rYGKKKKKKGYr.r.",
+      ".rYBGGWGGGGWGGBYr.",
+      "..rrGGGGGGGGGGrr..",
+      "...B.gGGGGGGg.B...",
+      "...r...gGGg...r...",
+      ".......gGGg.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     }
    ]
@@ -487,20 +487,20 @@
       }
      ],
      "dibujo": [
-      ".......YGGY.......",
-      ".......YGGY.......",
-      ".......G..G.......",
-      "...rrrrrrrrrrrr...",
-      "...rrWWWWWWWWrr...",
-      "...rrWWWWWWWWrr...",
-      "...rrrrrrrrrrrr...",
-      "...rrWWWWWWWWrr...",
-      "...rrWWWWWWWWrr...",
-      "...rrrrrrrrrrrr...",
-      ".......B..B.......",
-      ".......B..B.......",
-      "......BBBBBB......",
-      ".....BBBBBBBB....."
+      "..................",
+      "....Y...YY...Y....",
+      "....O.O.YY.O.O....",
+      "....sSaSaaSaSs....",
+      "..YSaaaaaaaaaaSY..",
+      "OO.saaaaYYaaaas.OO",
+      "YYYaaKYKKKKYKaaYYY",
+      "YYY.saaaaaaaas.YYY",
+      "OO..KWKWKKWKWK..OO",
+      "....saaaaaaaas....",
+      "..YSaKKKKKKKKaSY..",
+      "....saaaaaaaas....",
+      ".....saaaaaas.....",
+      ".aaaaaaaaaaaaaaaa."
      ]
     },
     {
@@ -580,20 +580,20 @@
       }
      ],
      "dibujo": [
-      "........GG........",
-      "........GG........",
-      "......GGGGGG......",
-      ".....G......G.....",
-      "....G........G....",
-      "...GGGGGGGGGGGG...",
-      "..GGggggggggggGG..",
-      ".GGg..........gGG.",
-      ".Gg............gG.",
-      ".GgggPPPPPPPPgggG.",
-      ".GGggggGggGggggGG.",
-      "..GGGggGggGggGGG..",
-      "...GGGGGGGGGGGG...",
-      ".....ggg..ggg....."
+      ".....YYYYYYYY.....",
+      "....Y........Y....",
+      ".Y..KAAAAAAAAK..Y.",
+      ".RRAaaaKCCKaaaARR.",
+      ".RRaaaaKCCKaaaaRR.",
+      ".Y.KaKKKKKKKKaK.Y.",
+      "....KaaaYYaaaK....",
+      "......KaYYaK......",
+      ".....KaaaaaaK.....",
+      "....KaaaaaaaaK....",
+      ".....KaaaaaaK.....",
+      ".....KaaaaaaK.....",
+      "....OOYOYYOYOO....",
+      "....YO.Y..Y.OY...."
      ]
     },
     {
@@ -686,20 +686,20 @@
       }
      ],
      "dibujo": [
-      "........rr........",
-      ".......rrrr.......",
-      "......rrrrrr......",
-      ".....SSSSSSSS.....",
-      "....SSSSssSSSS....",
-      "....SsSSSSSSsS....",
-      "....SSKKKKKKSS....",
-      "....SSKFFFFKSS....",
-      "....SSKKKKKKSS....",
-      "SSSSSSSSSSSSSSSSSS",
-      "sSSSSSSSSSSSSSSSSs",
-      ".sssSSSssssSSSsss.",
-      "....sSSSssSSSs....",
-      "....ssssssssss...."
+      "R.....RRRRRR.....R",
+      "Y.......RR.......Y",
+      "bR.....KrrK.....Rb",
+      "b......KrrK......b",
+      "b.....KWYYWK.....b",
+      "b...RRKWYYWKRR...b",
+      "b...YrrrrrrrrY...b",
+      "b...KWKWKKWKWK...b",
+      "b..KrrrrrrrrrrK..b",
+      "brKrrKrrrrrrKrrKrb",
+      "brrrrrrrrrrrrrrrrb",
+      "brrrrrrrrrrrrrrrrb",
+      "bKS............SKb",
+      "bSK............KSb"
      ]
     },
     {
@@ -779,20 +779,20 @@
       }
      ],
      "dibujo": [
-      ".....PPPPPPPP.....",
-      "....PPPPPPPPPP....",
-      "....PFFFFFFFFP....",
-      "....FFFKFFKFFF....",
-      "....FFFFFFFFFF....",
-      "..KK.PPPPPPPP.KK..",
-      ".KWWKPWWWWWWPKWWK.",
-      ".KWWKPWWPPWWPKWWK.",
-      ".KKKKPWWPPWWPKKKK.",
-      ".....PPWPPWPP.....",
-      "....PPWWPPWWPP....",
-      "...PPPWWWWWWPPP...",
-      "...PpPWWWWWWPpP...",
-      "...ppppPPPPpppp..."
+      "..................",
+      ".....Y......Y.....",
+      "......R.RR.R......",
+      ".......R..R.......",
+      ".......KAAK.......",
+      "....KKWWKKWWKK....",
+      ".Y...KKaaaaKK...Y.",
+      ".R..KKaaaaaaKK..R.",
+      ".R.KKaKKKKKKaKK.R.",
+      "..RaaaKKKKKKaaaR..",
+      ".KKaaKaaaaaaKaaKK.",
+      ".KaaKaaKaaKaaKaaK.",
+      ".KRaRaRaRRaRaRaRK.",
+      ".R..............R."
      ]
     }
    ]
@@ -885,20 +885,20 @@
       }
      ],
      "dibujo": [
-      "..LLLLLLLLLLLLLL..",
-      "..LGGGGGGGGGGGGL..",
-      "...LCCCCCCCCCCL...",
-      "....LCCCCCCCCL....",
-      ".....LCCCCCCL.....",
-      "......LCCCCL......",
-      ".......LCCL.......",
-      "........LL........",
-      ".......LYYL.......",
-      "......LYYYYL......",
-      ".....LYYYYYYL.....",
-      "....LYYYYYYYYL....",
-      "..LLGGGGGGGGGGLL..",
-      "..LLLLLLLLLLLLLL.."
+      "..................",
+      ".....YYYYYYYY.....",
+      "...RY........YR...",
+      ".....KVVVVVVK.....",
+      "....KNNNNNNNNK....",
+      "Y.KVNONNNNNNONVK.Y",
+      "RVKNNKNNNNNNKNNKVR",
+      "Y......KNNK......Y",
+      "YR..KWKWKKWKWK..RY",
+      "YR.....KNNK.....RY",
+      "R.......KK.......R",
+      ".......KNNK.......",
+      ".......RRRR.......",
+      ".................."
      ]
     },
     {
@@ -978,20 +978,20 @@
       }
      ],
      "dibujo": [
-      ".....uuuuuuuu.....",
-      "...uuUUUUUUUUuu...",
-      "..uUUU......UUUu..",
-      ".uUUU........UUUu.",
-      ".uUU..........UUu.",
-      "uUUU..........UUUu",
-      "uUUU...CCCC...UUUu",
-      "uUUU..CCCCCC..UUUu",
-      "uUUU...CCCC...UUUu",
-      "uUUU....CC....UUUu",
-      ".uUUU........UUUu.",
-      ".uUUUU......UUUUu.",
-      "..uUUUUUUUUUUUUu..",
-      "....UUUUccUUUU...."
+      "..................",
+      "......O....O......",
+      ".......Y..Y.......",
+      "........YY........",
+      "...O....bb....O...",
+      "...YYLLLBBLLLYY...",
+      ".YY.KKYYKKYYKK.YY.",
+      ".OOOBBBBBBBBBBOOO.",
+      ".OOOBBBBBBBBBBOOO.",
+      ".YYBBBBBBBBBBBBYY.",
+      ".....bBBBBBBb.....",
+      ".......bBBb.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -1084,20 +1084,20 @@
       }
      ],
      "dibujo": [
-      "r.......NN.......r",
-      "rr.....NNNN.....rr",
-      ".rr...NNNNNN...rr.",
-      ".NNNNNNNNNNNNNNNN.",
-      ".NNNNNNNNNNNNNNNN.",
-      "NNNKNNNNNNNNNNKNNN",
-      "NNNKRNNNNNNNNRKNNN",
-      "NNNNNNNNNNNNNNNNNN",
-      ".NNNKKWKWWKWKKNNN.",
-      ".NNNNKWKWWKWKNNNN.",
-      "..NNNNNKKKKNNNNN..",
-      "...NNNNNNNNNNNN...",
-      "....NNNNNNNNNN....",
-      ".....NN.NN.NN....."
+      "..................",
+      ".S..............S.",
+      ".S.....YEEY.....S.",
+      ".S.....EEEE.....S.",
+      ".S......bb......S.",
+      ".S..KKOOKKOOKK..S.",
+      ".S..Y.bllllb.Y..S.",
+      ".S..EKKKKKKKKE..S.",
+      ".S..YllllllllY..S.",
+      ".S.bEKKKKKKKKEb.S.",
+      "YYY.YllllllllY.YYY",
+      ".b..EKKKKKKKKE..b.",
+      ".b....bllllb....b.",
+      "......E.EE.E......"
      ]
     },
     {
@@ -1177,20 +1177,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".......FFFF.......",
-      ".......FFFF.......",
-      ".......FFFF.......",
-      "......FFFFFF......",
-      "......FFFFFF......",
-      "..FF.FFFFFFFF.FF..",
-      ".FFFFFFFFFFFFFFFF.",
-      ".FFFFFFFFFFFFFFFF.",
-      ".FFFFFFFFFFFFFFFF.",
-      "..FFFFFFFFFFFFFF..",
-      "..FFFFFFFFFFFFFF..",
-      "..RRRRRRRRRRRRRR..",
-      "..rrrrrrrrrrrrrr.."
+      ".......KKKK.......",
+      "......rrrrrr......",
+      ".....rrrrrrrr.....",
+      ".LPPPppppppppPPPL.",
+      "rppppYppppppYppppr",
+      "rrpppppppppppppprr",
+      "KKK.LKKKKKKKKL.KKK",
+      "KKK..KKKKKKKK..KKK",
+      "rr....WKKKKW....rr",
+      ".......LppL.......",
+      ".....KKKKKKKK.....",
+      "......LppppL......",
+      "......LppppL......",
+      ".................."
      ]
     }
    ]
@@ -1283,20 +1283,20 @@
       }
      ],
      "dibujo": [
-      ".......rrrr.......",
-      ".......rrrr.......",
-      "......rrrrrr......",
-      ".....BBBBBBBB.....",
-      "....BBBBBBBBBB....",
-      "...BBBBBBBBBBBB...",
-      "..BBBBBBBBBBBBBB..",
-      ".BBBBBBBBBBBBBBBB.",
-      "BBBBBBBBBBBBBBBBBB",
-      ".LLBBYYBBBBYYBBLL.",
-      ".LLBBYYBBBBYYBBLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLBKKBBBBBBKKBLL.",
-      ".bbbKKbbbbbbKKbbb."
+      ".G..G.G....G.G..G.",
+      ".Y...G.G..G.G...Y.",
+      ".b...NVvVVvVN...b.",
+      ".b.YY.NvvvvN.YY.b.",
+      ".b..G.NvOOvN.G..b.",
+      ".b..GKOKKKKOKG..b.",
+      ".b...GvvvvvvG...b.",
+      ".b....KKKKKK....b.",
+      ".b....NKKKKN....b.",
+      ".b....KKKKKK....b.",
+      ".b....NvvvvN....b.",
+      ".b....NvvvvN....b.",
+      ".b....G.GG.G....b.",
+      ".b...Y......Y...b."
      ]
     },
     {
@@ -1376,20 +1376,20 @@
       }
      ],
      "dibujo": [
-      "....SSSSSSSSSS....",
-      ".S..SsSSSSSSsS..S.",
-      "SSS.SSSSSSSSSS.SSS",
-      "SSSSSS......SSSSSS",
-      ".SsSSS......SSSsS.",
-      "..sSSSSSSSSSSSSs..",
-      ".SSSsSsSSSSsSsSSS.",
-      "SSSSSSsSSSSsSSSSSS",
-      "SS..SSSSSSSSSS..SS",
-      "SS..SSsSSSSsSS..SS",
-      ".SS.SSSSSSSSSS.SS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      ".....SSSSSSSS....."
+      "Y................Y",
+      "O................O",
+      "bY..............Yb",
+      "bY..............Yb",
+      "brRRRRRRRRRRRRRRrb",
+      "brrrKKOOKKOOKKrrrb",
+      "b.KrrrrrrrrrrrrK.b",
+      "b.....KrrrrK.....b",
+      "b.....KKKKKK.....b",
+      "b.....YKKKKY.....b",
+      "b.....KrrrrK.....b",
+      "b.....KrrrrK.....b",
+      "b.....KrrrrK.....b",
+      "b................b"
      ]
     },
     {
@@ -1482,20 +1482,20 @@
       }
      ],
      "dibujo": [
-      "........YY........",
-      ".......YYYY.......",
-      ".......LLLL.......",
-      ".......LLLL.......",
-      "......LLLLLL......",
-      "......LKLLKL......",
-      ".....LLLLLLLL.....",
-      "....LLLLLLLLLL....",
-      "....LpLpLLpLpL....",
-      "...LLLLLLLLLLLL...",
-      "..LLLKKLLLLKKLLL..",
-      "..LpLKKpLLpKKLpL..",
-      ".LLLLKKLLLLKKLLLL.",
-      "LLLLLLLLLLLLLLLLLL"
+      ".....Y.Y..Y.Y.....",
+      ".S....Y.YY.Y....S.",
+      ".S....KAssAK....S.",
+      ".S.WAAssssssAAW.S.",
+      ".SAsKKOOKKOOKKsAS.",
+      ".SssssssssssssssS.",
+      ".SssssssssssssssS.",
+      ".S...WKKKKKKW...S.",
+      ".S.....KKKK.....S.",
+      ".S....WssssW....S.",
+      "WWW....KssK....WWW",
+      ".b.....KssK.....b.",
+      ".b.....YYYY.....b.",
+      ".......Y..Y......."
      ]
     },
     {
@@ -1575,20 +1575,20 @@
       }
      ],
      "dibujo": [
-      "rr..............rr",
-      "rrr..NNNNNNNN..rrr",
-      ".rrNNNNNNNNNNNNrr.",
-      ".rNNNKKKKKKKKNNNr.",
-      ".rNNNKKKKKKKKNNNr.",
-      ".rNNNKKKKKKKKNNNr.",
-      ".rrNNNNNNNNNNNNrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      ".rrNNNNNNNNNNNNrr.",
-      ".NNNNNNNNNNNNNNNN.",
-      ".N.N...YYYY...N.N.",
-      ".N.N..YGGGGY..N.N.",
-      ".N.N...YYYY...N.N.",
-      "KKKKKKKKKKKKKKKKKK"
+      "..................",
+      "......YO..OY......",
+      "......OO..OO......",
+      "...Y.Y.sSSs.Y.Y...",
+      "...O.OOaWWaOO.O...",
+      "...O.KWaaaaWK.O...",
+      "....OaaaaaaaaO....",
+      ".....saaaaaas.....",
+      "...sSaaaaaaaaSs...",
+      "...saaaaaaaaaas...",
+      ".sSaaaaaaaaaaaaSs.",
+      ".saaaaaaaaaaaaaas.",
+      ".O.O..........O.O.",
+      "Y...Y........Y...Y"
      ]
     }
    ]
@@ -1681,20 +1681,20 @@
       }
      ],
      "dibujo": [
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS..",
-      ".SS..S..SS..S..SS.",
-      ".S.S.S.S..S.S.S.S.",
-      "SS..SSS....SSS..SS",
-      "S...SSSSSSSSSS...S",
-      "SSSSSSSSSSSSSSSSSS",
-      "S...SSSSSSSSSS...S",
-      "SS..SSS....SSS..SS",
-      ".S.S.S.S..S.S.S.S.",
-      ".SS..S..SS..S..SS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      "......ssssss......"
+      ".......BBBB.......",
+      "......rrrrrr......",
+      ".....rrrrrrrr.....",
+      "rYYYYGGGGGGGGYYYYr",
+      "rrrGGGKWWWWKGGGrrr",
+      ".BrrGGKWWWWKGGrrB.",
+      ".BrrrGGGGGGGGrrrB.",
+      ".....BKKKKKKB.....",
+      ".......KKKK.......",
+      "........gg........",
+      "......gYGGYg......",
+      "...gYYGGGGGGYYg...",
+      "...grGrGrrGrGrg...",
+      "...r..........r..."
      ]
     },
     {
@@ -1774,20 +1774,20 @@
       }
      ],
      "dibujo": [
-      "GGGGGGGGGGGGGGGGGG",
-      "GrrrrrrrGGrrrrrrrG",
-      ".rrRrrrrrrrrrrRrr.",
-      ".rrRrrrr..rrrrRrr.",
-      ".rrrrrr....rrrrrr.",
-      ".rrrrr......rrrrr.",
-      ".rrrr........rrrr.",
-      ".rrrr...rr...rrrr.",
-      ".rrrrr..rr..rrrrr.",
-      ".rrrrrr.rr.rrrrrr.",
-      ".rrRrrrrrrrrrrRrr.",
-      ".rrRrrrrrrrrrrRrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      ".rrrrrrrrrrrrrrrr."
+      "..................",
+      ".S..............S.",
+      ".SrrrrrrrrrrrrrrS.",
+      ".YrrrrKWOOWKrrrrY.",
+      ".SrrrrKWOOWKrrrrS.",
+      ".SYrrrrrKKrrrrrYS.",
+      ".S.KrrrrKKrrrrK.S.",
+      ".S.YrrrrKKrrrrY.S.",
+      ".S...KrrKKrrK...S.",
+      ".S.YrrrKKKKrrrY.S.",
+      "YYY...KKKKKK...YYY",
+      ".b....YrKKrY....b.",
+      ".b.....KrrK.....b.",
+      ".................."
      ]
     },
     {
@@ -1880,20 +1880,20 @@
       }
      ],
      "dibujo": [
-      "........YY........",
-      ".......YYYY.......",
-      "......YGYYGY......",
-      ".....YGGYYGGY.....",
-      "....YGGGYYGGGY....",
-      "....GYYYYYYYYG....",
-      "...GGGGGGGGGGGG...",
-      "..GYGYGYGGYGYGYG..",
-      ".GGYGYGYGGYGYGYGG.",
-      ".GGGGGGGGGGGGGGGG.",
-      ".GGWWWWWGGWWWWWGG.",
-      ".PGWrrWWGGWWrrWGP.",
-      ".PPPPPPPPPPPPPPPP.",
-      ".P.P.P.P..P.P.P.P."
+      "..................",
+      "........OO........",
+      ".......Y..Y.......",
+      ".......Y..Y.......",
+      "OO.....eEEe.....OO",
+      ".Y....eKWWKe....Y.",
+      ".YO.eEEKWWKEEe.OY.",
+      "..YEEKKKKKKKKEEY..",
+      "..OEEKKKKKKKKEEO..",
+      "..Y.eKKKKKKKKe.Y..",
+      "..O...eEEEEe...O..",
+      "..Y....eEEe....Y..",
+      "..................",
+      ".................."
      ]
     },
     {
@@ -1973,20 +1973,20 @@
       }
      ],
      "dibujo": [
-      ".O..............O.",
-      "OOO............OOO",
-      "OOOO...OOOO...OOOO",
-      "OOOOOOOOOOOOOOOOOO",
-      "OOOOOOOOOOOOOOOOOO",
-      "OOOWOOOOOOOOOOWOOO",
-      "OOKKOOOOOOOOOOKKOO",
-      "OOOOOOOWWWWOOOOOOO",
-      "OOOOOOOOWWOOOOOOOO",
-      ".OOOOOOWWWWOOOOOO.",
-      "..OOOOKKKKKKOOOO..",
-      "...OOOOOOOOOOOO...",
-      "....OOOOOOOOOO....",
-      ".....OOOOOOOO....."
+      "..................",
+      "......WC..CW......",
+      "......CC..CC......",
+      ".....O.KvvK.O.....",
+      "......KONNOK......",
+      "....CC.KNNK.CC....",
+      "....KWKWKKWKWK....",
+      "....WWWNNNNWWW....",
+      "....CCNKNNKNCC....",
+      ".....KKNNNNKK.....",
+      ".....KNNNNNNK.....",
+      "......KKNNKK......",
+      "......CCCCCC......",
+      ".................."
      ]
     }
    ]
@@ -2079,20 +2079,20 @@
       }
      ],
      "dibujo": [
-      "....PPPPPPPPPP....",
-      "..PPpppPPPPpppPP..",
-      ".PPpWWWWPPWWWWpPP.",
-      ".PpWWWWWppWWWWWpP.",
-      ".PpWWWWWppWWWWWpP.",
-      ".PPpWWWWppWWWWpPP.",
-      "..PPpppPPPPpppPP..",
-      "...PPPPPPPPPPPP...",
-      "...pL........Lp...",
-      "...pL.KKKKKK.Lp...",
-      "..pLL.KKKKKK.LLp..",
-      "..pLL.KWWWWK.LLp..",
-      ".pLLLLKKKKKKLLLLp.",
-      ".pLLLLLLLLLLLLLLp."
+      "..................",
+      "Y.Y............Y.Y",
+      ".Y.Y..........Y.Y.",
+      "YcCWCCCCCCCCCCWCcY",
+      "YWcccWccccccWcccWY",
+      "WYYcUccUccUccUcYYW",
+      ".WWcccUccccUcccWW.",
+      "...WcUccccccUcW...",
+      "....WccUccUccW....",
+      ".....UUccccUU.....",
+      ".....WccccccW.....",
+      ".......UccU.......",
+      ".......KSSK.......",
+      ".......SKKS......."
      ]
     },
     {
@@ -2172,20 +2172,20 @@
       }
      ],
      "dibujo": [
-      "..G.G.G.GG.G.G.G..",
-      "..GGGGGGGGGGGGGG..",
-      "..GYYYYYYYYYYYYG..",
-      "...rrrrrrrrrrrr...",
-      "...rFFFFFFFFFFr...",
-      "...rFKFFKKFFKFr...",
-      "...rFFFFFFFFFFr...",
-      "..rrrFWWWWWWFrrr..",
-      ".rrrrrFFFFFFrrrrr.",
-      "rrrGrrrrrrrrrrGrrr",
-      "rrrGrKrrrrrrKrGrrr",
-      ".rrGrrrrrrrrrrGrr.",
-      "..rrrKKrrrrKKrrr..",
-      "..bbbKKbbbbKKbbb.."
+      "..................",
+      ".....WWWWWWWW.....",
+      "....W........W....",
+      ".......rYYr.......",
+      ".....rYOOOOYr.....",
+      "..KKKKWOOOOWKKKK..",
+      "..WWWOOrrrrOOWWW..",
+      "..WWWOOOrrOOOWWW..",
+      "..KKOKKKKKKKKOKK..",
+      "...rOOOOrrOOOOr...",
+      "...rOOOOOOOOOOr...",
+      "...rKOKOKKOKOKr...",
+      "...K..........K...",
+      ".................."
      ]
     },
     {
@@ -2278,20 +2278,20 @@
       }
      ],
      "dibujo": [
-      ".....PPPPPPPP.....",
-      "....PPPPPPPPPP....",
-      "...PPPPPPPPPPPP...",
-      "...PFFFFFFFFFFP...",
-      "...PFFKFFFFKFFP...",
-      "..bbFFFFFFFFFFbb..",
-      "..bbFFFFFFFFFFbb..",
-      ".bbbbWWWWWWWWbbbb.",
-      ".bbbbWWWWWWWWbbbb.",
-      ".bbbbbWWWWWWbbbbb.",
-      ".bbbbbbWWWWbbbbbb.",
-      ".bbbbbbWWWWbbbbbb.",
-      ".bbbbbbbWWbbbbbbb.",
-      ".bbbbbbbbbbbbbbbb."
+      "..................",
+      ".S..............S.",
+      ".SppppppppppppppS.",
+      ".S.blKKllllKKlb.S.",
+      "ESElllKllllKlllESE",
+      "YS...bllllllb...SY",
+      "YS...bllllllb...SY",
+      ".S.....bllb.....S.",
+      ".S......YY......S.",
+      ".S......bb......S.",
+      "YYY.....bb.....YYY",
+      ".b.....bllb.....b.",
+      ".b.bpppllllpppb.b.",
+      "...KS........SK..."
      ]
     },
     {
@@ -2371,20 +2371,20 @@
       }
      ],
      "dibujo": [
-      "..O...O.OO.O...O..",
-      ".OO..OOORROOO..OO.",
-      ".OOOOOOORROOOOOOO.",
-      "..OrrrrRRRRrrrrO..",
-      ".rrrrrrKKKKrrrrrr.",
-      "rrrKKrrKrrKrrKKrrr",
-      "rrrKYrrrrrrrrYKrrr",
-      "rrrrrrrrrrrrrrrrrr",
-      ".rrrKKKKKKKKKKrrr.",
-      ".rrKWKWKWWKWKWKrr.",
-      "..rrrrrrrrrrrrrr..",
-      "...rrrrrOOrrrrr...",
-      "..O.rrrrOOrrrr.O..",
-      ".OO.rrrOOOOrrr.OO."
+      ".r......KK......r.",
+      ".K......rr......K.",
+      ".b......rr......b.",
+      ".b......LL......b.",
+      ".b....KWWWWK....b.",
+      ".b...LKWWWWKL...b.",
+      ".b.LPpKKKKKKpPL.b.",
+      ".b.LpppKKKKpppL.b.",
+      ".b...LppppppL...b.",
+      ".b....LppppL....b.",
+      ".b......LL......b.",
+      ".b......rr......b.",
+      ".b......rr......b.",
+      ".b..............b."
      ]
     }
    ]
@@ -2477,20 +2477,20 @@
       }
      ],
      "dibujo": [
-      "...AAAAAAAAAAAA...",
-      "..AAAAAAAAAAAAAA..",
-      ".AAAAAAAAAAAAAAAA.",
-      ".AAFFFFFFFFFFFFAA.",
-      ".AFFFFFFFFFFFFFFA.",
-      ".AFFKKFKKKKFKKFFA.",
-      ".AFFFFFFFFFFFFFFA.",
-      ".AAFFFFFFFFFFFFAA.",
-      ".AAAAAAAAAAAAAAAA.",
-      "AAAAAAAAAAAAAAAAAA",
-      "AA.AAAAAAAAAAAA.AA",
-      "A..AAbbbbbbbbAA..A",
-      "...AAb......bAA...",
-      "...AAb......bAA..."
+      "..................",
+      "..OY..........YO..",
+      "...Y..........Y...",
+      "...Y..........Y...",
+      "..KrRRRRRRRRRRrK..",
+      "...KrrrrOOrrrrK...",
+      "..YO.KOrrrrOK.OY..",
+      "..OYO..KrrK..OYO..",
+      "..OOKWKWKKWKWKOO..",
+      "..YY...KrrK...YY..",
+      "...ORRRrrrrRRRO...",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As...",
+      ".................."
      ]
     },
     {
@@ -2570,20 +2570,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".....CCCCCCCC.....",
-      "....CWCCuuCCWC....",
-      "...CWCCCuuCCCWC...",
-      "..CWCCCCuuCCCCWC..",
-      ".CCCCCCCuuCCCCCCC.",
-      "CCCCCCCCuuCCCCCCCC",
-      "uCCCCCCCuuCCCCCCCu",
-      ".uCCCCCCuuCCCCCCu.",
-      "..uCCCCCuuCCCCCu..",
-      "...uCCCCuuCCCCu...",
-      "....uCCCuuCCCu....",
-      ".....uCCuuCCu.....",
-      "......uuuuuu......"
+      "....RRY....YRR....",
+      "....RRRYYYYRRR....",
+      ".Y..KNNNNNNNNK..Y.",
+      ".RRVNKKNNNNKKNVRR.",
+      "RRRNNNKNNNNKNNNRRR",
+      "YYYNNNNNNNNNNNNYYY",
+      "YYY.KKKKKKKKKK.YYY",
+      "RR...KNNNNNNK...RR",
+      "....KNNNNNNNNK....",
+      "....KNNNNNNNNK....",
+      "...KNNNNNNNNNNK...",
+      "....KNNNNNNNNK....",
+      ".....KNNNNNNK.....",
+      ".....YNN..NNY....."
      ]
     },
     {
@@ -2676,20 +2676,20 @@
       }
      ],
      "dibujo": [
-      "...ppppPPPPpppp...",
-      "..pPPPPPPPPPPPPp..",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPrrrrrrrrrrPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      "..pPPPPPPPPPPPPp..",
-      "..pPPFFFFFFFFPPp..",
-      ".ppPPFFFKKFFFPPpp.",
-      ".pPPPFFFFFFFFPPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".ppPPPPPPPPPPPPpp.",
-      "..pppppPppPppppp.."
+      "..................",
+      "........WW........",
+      "........YY........",
+      "........YY........",
+      ".UCCCCCCccCCCCCCU.",
+      ".UccccccccccccccU.",
+      "WccUccKWWWWKccUccW",
+      "Y.....KWWWWK.....Y",
+      "W.....UUccUU.....W",
+      "Y.....UccccU.....Y",
+      "W.....UccccU.....W",
+      "Y.....UUccUU.....Y",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -2769,20 +2769,20 @@
       }
      ],
      "dibujo": [
-      "...SSSSSSSSSSSS...",
-      "..SS..........SS..",
-      ".SS............SS.",
-      ".SS............SS.",
-      ".SS............SS.",
-      ".SS............SS.",
-      "SSSSSSSSSSSSSSSSSS",
-      "SssSSSSSSSSSSSSssS",
-      "SsSSSSSSSSSSSSSSsS",
-      "SsSSSKKKKKKKKSSSsS",
-      "SsSSSSKKKKKKSSSSsS",
-      "SsSSSSKKKKKKSSSSsS",
-      "SssSSSSSSSSSSSSssS",
-      "SSSSSSSSSSSSSSSSSS"
+      "..................",
+      "S.......OO.......S",
+      "S.......YY.......S",
+      "S..C....ee....C..S",
+      "S....C..ee..C....S",
+      "OO....eEEEEe....OO",
+      "SY...eEEEEEEe...YS",
+      "SY..eEKKKKKKEe..YS",
+      "S.YEEEEKKKKEEEEY.S",
+      "S...eEEEEEEEEe...S",
+      "OO...eEEEEEEe...OO",
+      "b....eEEEEEEe....b",
+      "b....KS....SK....b",
+      ".....SK....KS....."
      ]
     }
    ]
@@ -2875,20 +2875,20 @@
       }
      ],
      "dibujo": [
-      "...V...V..V...V...",
-      "..VV...VVVV...VV..",
-      "..VVVVVVVVVVVVVV..",
-      "..VVWVVWVVWVVWVV..",
-      "..VVKVVKVVKVVKVV..",
-      "...VVVVVVVVVVVV...",
-      "..VVVKKKKKKKKVVV..",
-      ".VVVVVVVVVVVVVVVV.",
-      ".VVVVVVVVVVVVVVVV.",
-      "VVV.VVVVVVVVVV.VVV",
-      "V...vVVVVVVVVv...V",
-      ".....vVVVVVVv.....",
-      "......vVVVVv......",
-      ".......vvvv......."
+      "..................",
+      "..................",
+      ".....Br....rB.....",
+      ".....rr....rr.....",
+      "......gYYYYg......",
+      ".....RGGGGGGR.....",
+      ".....gGRGGRGg.....",
+      "....gGGGGGGGGg....",
+      "...gGGGGGGGGGGg...",
+      "...gGKKKKKKKKGg...",
+      "..gGGGGGGGGGGGGg..",
+      "..................",
+      "..................",
+      ".................."
      ]
     },
     {
@@ -2968,20 +2968,20 @@
       }
      ],
      "dibujo": [
-      ".....YYYYYYYY.....",
-      "....YYYYYYYYYY....",
-      "...YYWWWWWWWWYY...",
-      "..YYWWKKKKKKWWYY..",
-      "..YYWKKKKKKKKWYY..",
-      "..YYWKKKKKKKKWYY..",
-      "..YYWKKKKKKKKWYY..",
-      "..YYWKKKKKKKKWYY..",
-      "...YYWKKKKKKWYY...",
-      "....YYWWWWWWYY....",
-      "....YYYYYYYYYY....",
-      "..YY.YYYYYYYY.YY..",
-      ".YYY..YYYYYY..YYY.",
-      ".Y.....YYYY.....Y."
+      ".......EEE........",
+      "......EEEEE.......",
+      ".....EEYEYEE......",
+      ".....EEEEEEE......",
+      "......EEKKE.......",
+      ".......EEE........",
+      "......EEE.........",
+      ".....EEEEEE.......",
+      "....EEEeeEEE......",
+      "...EEEEEEEEEE.....",
+      "..EEeeeeeeeeEE....",
+      "..EEEEEEEEEEEE....",
+      "...eeEEEEEEEee....",
+      ".....eeeeeeee....."
      ]
     },
     {
@@ -3074,20 +3074,20 @@
       }
      ],
      "dibujo": [
-      "....rrrrrrrrrr....",
-      "...rrRRRRRRRRrr...",
-      "..rrRRRRRRRRRRrr..",
-      ".rrRRRRRRRRRRRRrr.",
-      ".rrRRYYYYYYYYRRrr.",
-      ".rrRRYGGGGGGYRRrr.",
-      ".rrRRYGGGGGGYRRrr.",
-      ".rrRRYGGGGGGYRRrr.",
-      ".rrRRYYYYYYYYRRrr.",
-      "..rrRRRRRRRRRRrr..",
-      "...rrRRRRRRRRrr...",
-      "....rrrrrrrrrr....",
-      "..GGG..GGGG..GGG..",
-      ".GYYGGGGggGGGGYYG."
+      "..................",
+      ".......B..B.......",
+      ".......rBBr.......",
+      ".......gGGg.......",
+      "......gKKKKg......",
+      ".....gGKKKKGg.....",
+      ".rrYYKKKKKKKKYYrr.",
+      ".BGGGGGKKKKGGGGGB.",
+      "...gGKKKKKKKKGg...",
+      ".....gGGGGGGg.....",
+      "......KKKKKK......",
+      ".......gGGg.......",
+      ".......r..r.......",
+      "......B....B......"
      ]
     },
     {
@@ -3167,20 +3167,20 @@
       }
      ],
      "dibujo": [
-      "SSSSSSSSSSSSSSSSSS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SsSsSsSsSSsSsSsSsS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SsSsSsSsSSsSsSsSsS",
-      "S.S.S.S.SS.S.S.S.S",
-      "S.S.S.S.SS.S.S.S.S",
-      "SsSsSsSsSSsSsSsSsS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SsSsSsSsSSsSsSsSsS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SSSSSSSSSSSSSSSSSS",
-      "KKKKKKKKKKKKKKKKKK",
-      "ssssssssssssssssss"
+      "..................",
+      "........YY........",
+      "........RR........",
+      "........RR........",
+      ".KAAAAAAaaAAAAAAK.",
+      ".....KaaaaaaK.....",
+      "..RR.KaKYYKaK.RR..",
+      "..YYY..KYYK..YYY..",
+      "..YYYRRRYYRRRYYY..",
+      "..RRaaKKKKKKaaRR..",
+      "..KaaaaKKKKaaaaK..",
+      "...Ka........aK...",
+      "..Yaa........aaY..",
+      ".................."
      ]
     }
    ]
@@ -3273,20 +3273,20 @@
       }
      ],
      "dibujo": [
-      "GGGGGGGGGGGGGGGGGG",
-      "GYGYGYGYGGYGYGYGYG",
-      "GYYYYYYYYYYYYYYYYG",
-      "GYYrYYYrYYrYYYrYYG",
-      "GYYYYYYYYYYYYYYYYG",
-      "GGGGGGGGGGGGGGGGGG",
-      "..FFFFFFFFFFFFFF..",
-      "..FFKFFKFFKFFKFF..",
-      "..FFFFFFFFFFFFFF..",
-      "...rrrrrrrrrrrr...",
-      "..rrrrrrrrrrrrrr..",
-      "..rr.rrrrrrrr.rr..",
-      "..rr.rrrrrrrr.rr..",
-      "..bb.bbbbbbbb.bb.."
+      "..................",
+      ".....B......B.....",
+      "......r.rr.r......",
+      ".......r..r.......",
+      ".B..B..gYYg..B..B.",
+      ".r..rrYGRRGYrr..r.",
+      ".r.gGKRGGGGRKGg.r.",
+      "..rGGGGGGGGGGGGr..",
+      "..gGGGGGGGGGGGGg..",
+      "...rrrrrBBrrrrr...",
+      ".....gGGGGGGg.....",
+      "......gGGGGg......",
+      ".......gGGg.......",
+      ".......B..B......."
      ]
     },
     {
@@ -3367,19 +3367,19 @@
      ],
      "dibujo": [
       "..................",
-      ".......WWWW.......",
-      "......WWWWWW......",
-      ".....WWWWWWWW.....",
-      "....SWWWSSWWWS....",
-      "...SSSSSSSSSSSS...",
-      "...SSsSSSSSSsSS...",
-      "..SSSsSSSSSSsSSS..",
-      "..SSSsSSssSSsSSS..",
-      ".SSSSSsSssSsSSSSS.",
-      ".SSSSSSSssSSSSSSS.",
-      "SSSSSSSSssSSSSSSSS",
-      "SSSSSSSssssSSSSSSS",
-      "SSSSSsssSSsssSSSSS"
+      "...WW........WW...",
+      "...CCW.WWWW.WCC...",
+      ".WWCCCWCCCCWCCCWW.",
+      "WUUUUUUUUUUUUUUUUW",
+      "CCUUUUURUURUUUUUCC",
+      ".C.cUUUUUUUUUUc.C.",
+      "....ccUUUUUUcc....",
+      "....cUUUUUUUUc....",
+      "......ccUUcc......",
+      "......cUUUUc......",
+      ".......cUUc.......",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -3472,20 +3472,20 @@
       }
      ],
      "dibujo": [
-      "...YYYYYYYYYYYY...",
-      "..YYYYYYYYYYYYYY..",
-      ".YYWWWWWWWWWWWWYY.",
-      "YYWWWWWWWWWWWWWWYY",
-      ".YWWKKKKKKKKKKWWY.",
-      ".YWWKWWWWWWWWKWWY.",
-      ".YWWKWWWWWWWWKWWY.",
-      "..YWKKKKWWKKKKWY..",
-      "..YYWWWWWWWWWWYY..",
-      "...YYYYYYYYYYYY...",
-      "..V.YYYYYYYYYY.V..",
-      "..VV..YYYYYY..VV..",
-      "...VVV..YY..VVV...",
-      "....VVVV..VVVV...."
+      ".......WWWW.......",
+      ".W.....CCCC.....W.",
+      ".bC...WCCCCW...Cb.",
+      ".b....KNNNNK....b.",
+      ".b..KvNKYYKNvK..b.",
+      ".bvvNNNKYYKNNNvvb.",
+      ".bNKNKKKKKKKKNKNb.",
+      ".bNNNNWNNNNWNNNNb.",
+      ".b.....KNNK.....b.",
+      ".b.....KNNK.....b.",
+      ".b....KNNNNK....b.",
+      ".b.....KNNK.....b.",
+      ".b.....KNNK.....b.",
+      ".b.....KCCK.....b."
      ]
     },
     {
@@ -3565,20 +3565,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "...CCCCC..CCCCC...",
-      "..CCCCCCCCCCCCCC..",
-      ".CCCCCCCCCCCCCCCC.",
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCCCCCCCCCCCCC",
-      ".cccccccccccccccc.",
-      "..cc..FFFFFF..cc..",
-      "..c..FFFFFFFF..c..",
-      "..c..FFKFFKFF..c..",
-      "...c.FFFFFFFF.c...",
-      ".....bbbbbbbb.....",
-      "....bbbbbbbbbb....",
-      "...bbbbbbbbbbbb..."
+      "....YR......RY....",
+      ".....R......R.....",
+      "....OaAAAAAAaO....",
+      "..YAaaOaaaaOaaAY..",
+      "...KaaaaaaaaaaK...",
+      "..YaKaaKaaKaaKaY..",
+      "....KaaaaaaaaK....",
+      ".....YaKaaKaY.....",
+      ".....KaaaaaaK.....",
+      "..YAKaaKaaKaaKAY..",
+      "....KaaaaaaaaK....",
+      ".....KaaaaaaK.....",
+      "....YOYYYYYYOY....",
+      ".....Y......Y....."
      ]
     }
    ]
@@ -3671,20 +3671,20 @@
       }
      ],
      "dibujo": [
-      ".....rrrrrrrr.....",
-      "....rrrrrrrrrr....",
-      "....rrRRRRRRrr....",
-      "...rrRRRRRRRRrr...",
-      "..rrRRRRRRRRRRrr..",
-      "..rrRRYYYYYYRRrr..",
-      "..rrRRYYYYYYRRrr..",
-      "..rrRRRRRRRRRRrr..",
-      "...rrRRRRRRRRrr...",
-      "...rRRRRRRRRRRr...",
-      "..rrrRRRRRRRRrrr..",
-      "..rrrrRRRRRRrrrr..",
-      ".rrr.rrRRRRrr.rrr.",
-      "rrr...rrrrrr...rrr"
+      "Y.....W....W.....Y",
+      "W......Y..Y......W",
+      "b......Y..Y......b",
+      "b......UCCU......b",
+      "b.....UccccU.....b",
+      "b......KCCK......b",
+      "bCCCCCCKCCKCCCCCCb",
+      "bccccccccccccccccb",
+      "b.....KKKKKK.....b",
+      "b.....WccccW.....b",
+      "b......UccU......b",
+      "b......KSSK......b",
+      "b......SKKS......b",
+      "b................b"
      ]
     },
     {
@@ -3764,20 +3764,20 @@
       }
      ],
      "dibujo": [
-      ".....GGGGGGGG.....",
-      ".....GYYYYYYG.....",
-      ".....GYYYYYYG.....",
-      ".....GYYYYYYG.....",
-      ".GGGGGGYYYYGGGGGG.",
-      "GGYYYYYYYYYYYYYYGG",
-      "GGYYYYYYYYYYYYYYGG",
-      ".GGGGGGYYYYGGGGGG.",
-      ".....GYYYYYYG.....",
-      "....GGYYYYYYGG....",
-      "....GYYYYYYYYG....",
-      "....GYYYYYYYYG....",
-      "....GGGGGGGGGG....",
-      ".....GGggggGG....."
+      ".....Kr....rK.....",
+      "......r....r......",
+      ".....LpPPPPpL.....",
+      ".....KOppppOK.....",
+      "..rr.LppppppL.rr..",
+      "..KKKppppppppKKK..",
+      "..KKKppppppppKKK..",
+      "..rrpppppppppprr..",
+      "..LppppppppppppL..",
+      "...LppppppppppL...",
+      "..LppppppppppppL..",
+      "..LppppppppppppL..",
+      "...Lp........pL...",
+      "..Kpp........ppK.."
      ]
     },
     {
@@ -3871,19 +3871,19 @@
      ],
      "dibujo": [
       "..................",
-      "..................",
-      "........EE........",
-      ".......EEEE.......",
-      "......Ee..eE......",
-      ".....Ee....eE.....",
-      "....EeE....EeE....",
-      "...EeEE.EE.EEeE...",
-      "..EeEE.EEEE.EEeE..",
-      ".EeEE.EEeeEE.EEeE.",
-      "EeEE.EEe..eEE.EEeE",
-      "eEE.EEe....eEE.EEe",
-      "EE.EEe......eEE.EE",
-      "E.EEe........eEE.E"
+      ".O...OOOOOOOO...O.",
+      ".b..O........O..b.",
+      ".b.....KRRK.....b.",
+      ".b...R.KrrK.R...b.",
+      ".b....KrrrrK....b.",
+      ".b..KKrrrrrrKK..b.",
+      ".b.KrrrrrrrrrrK.b.",
+      ".b.KKrrKrrKrrKK.b.",
+      ".b..KrrrrrrrrK..b.",
+      ".b...KKrrrrKK...b.",
+      ".b....KrrrrK....b.",
+      ".b.....KrrK.....b.",
+      ".sAsAsAsAAsAsAsAs."
      ]
     },
     {
@@ -3963,20 +3963,20 @@
       }
      ],
      "dibujo": [
-      ".......GGGG.......",
-      "......GYYYYG......",
-      ".....GYYGGYYG.....",
-      "....GYYG..GYYG....",
-      "...GYYG....GYYG...",
-      "..GYYGGGGGGGGYYG..",
-      "..GGYYYYYYYYYYGG..",
-      "....GYYG..GYYG....",
-      "...GYYG....GYYG...",
-      "..GYYG......GYYG..",
-      ".GYYG........GYYG.",
-      ".GGG..........GGG.",
-      ".GG...rr..rr...GG.",
-      ".G...rRR..RRr...G."
+      "C.C.C........C.C.C",
+      "W..C.C......C.C..W",
+      "b..KvNvvvvvvNvK..b",
+      "b.WNNNNNNNNNNNNW.b",
+      "b.CNNNNKWWKNNNNC.b",
+      "b.CNNNNKWWKNNNNC.b",
+      "b..CNKKKKKKKKNC..b",
+      "b......CWWC......b",
+      "b....KvNNNNvK....b",
+      "b...KNNNNNNNNK...b",
+      "b..KNNNNNNNNNNK..b",
+      "b....KNNNNNNK....b",
+      "b....CCC..CCC....b",
+      "b....CC....CC....b"
      ]
     }
    ]
@@ -4069,20 +4069,20 @@
       }
      ],
      "dibujo": [
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      "WWBBBBBBBBBBBBBBWW",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWBBBBBBBBBBBBBBWW",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      "..WWWWWWWWWWWWWW..",
-      "..W.W.W.WW.W.W.W..",
-      "..W.W.W.WW.W.W.W..",
-      "..Y.Y.Y.YY.Y.Y.Y.."
+      "..................",
+      ".......YYYY.......",
+      "......OOOOOO......",
+      ".....OOOOOOOO.....",
+      ".sSSSaaaaaaaaSSSs.",
+      "OaaaaaKKaaKKaaaaaO",
+      "...YOaaKaaKaaOY...",
+      "...OOOKKKKKKOOO...",
+      "...YYOaKKKKaOYY...",
+      "...O.YaaaaaaY.O...",
+      "...Y..saaaas..Y...",
+      "...O...s..s...O...",
+      "......Ya..aY......",
+      ".................."
      ]
     },
     {
@@ -4162,20 +4162,20 @@
       }
      ],
      "dibujo": [
-      "...GGGGGGGGGGGG...",
-      "..GYGYGYGGYGYGYG..",
-      "..GYYYYYYYYYYYYG..",
-      "...GGGGGGGGGGGG...",
-      "..................",
-      "......PPPPPP......",
-      "....PPPPPPPPPP....",
-      "...PPPFFFFFFPPP...",
-      "...PPFFFKKFFFPP...",
-      "...PPPFFFFFFPPP...",
-      "....PPPPPPPPPP....",
-      "...PpPPPPPPPPpP...",
-      "..PPpPPPPPPPPpPP..",
-      "..PPpPPPPPPPPpPP.."
+      ".....WWWWWWWW.....",
+      "....W........W....",
+      "..W.....KK.....W..",
+      "..C..KYvNNvYK..C..",
+      "..C.....KK.....C..",
+      "...CvvvvNNvvvvC...",
+      "....KKKKKKKKKK....",
+      "....CCCCWWCCCC....",
+      ".KvvNNNNNNNNNNvvK.",
+      ".KNNNNNNNNNNNNNNK.",
+      ".KNNNNNNNNNNNNNNK.",
+      ".KNNNNNNNNNNNNNNK.",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -4268,20 +4268,20 @@
       }
      ],
      "dibujo": [
-      "..O............O..",
-      ".OO............OO.",
-      ".OOO..........OOO.",
-      ".OKKO........OKKO.",
-      ".OKKOSSSSSSSSOKKO.",
-      ".OOOSSSSSSSSSSOOO.",
-      "..OSSSKKKKKKSSSO..",
-      "..SSSSWKKKKWSSSS..",
-      "...SSSKKKKKKSSS...",
-      "....SSSSSSSSSS....",
-      ".....SSSSSSSS.....",
-      "......SSSSSS......",
-      ".....SSSSSSSS.....",
-      "....ssSSSSSSss...."
+      ".......O..O.......",
+      ".......Y..Y.......",
+      ".......Y..Y.......",
+      "....O..eEEe..O....",
+      "....YYEEEEEEYY....",
+      "....eYEEEEEEYe....",
+      "....eEEEEEEEEe....",
+      "...eEEKKKKKKEEe...",
+      "...eEEEKKKKEEEe...",
+      "..eEEEEEEEEEEEEe..",
+      ".eEEEEEEEEEEEEEEe.",
+      "OOOOOOOOOOOOOOOOOO",
+      "OOOO.OOO..OOO.OOOO",
+      "..O..O......O..O.."
      ]
     },
     {
@@ -4361,20 +4361,20 @@
       }
      ],
      "dibujo": [
-      ".....SSSSSSSS.....",
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS...",
-      "..SSssssssssssSS..",
-      "..SSsSSSSSSSSsSS..",
-      ".SSsSSSSSSSSSSsSS.",
-      ".SSsSSKKKKKKSSsSS.",
-      ".SSsSSKKKKKKSSsSS.",
-      ".SSsSSSSSSSSSSsSS.",
-      ".SSsSSSSSSSSSSsSS.",
-      ".SSsSGGGGGGGGSsSS.",
-      ".SSsSGGGGGGGGSsSS.",
-      ".SSsSSSSSSSSSSsSS.",
-      ".SSSSSSSSSSSSSSSS."
+      "..................",
+      "...YG........GY...",
+      "....G........G....",
+      "....G........G....",
+      ".Y.NvVVVVVVVVvN.Y.",
+      "YGGvvvvvvvvvvvvGGY",
+      "YGG.NWvvvvvvWN.GGY",
+      ".....NvvvvvvN.....",
+      "....KWKWKKWKWK....",
+      "........NN........",
+      "........NN........",
+      "......NVvvVN......",
+      "..NVVVvvvvvvVVVN..",
+      ".................."
      ]
     }
    ]
@@ -4467,20 +4467,20 @@
       }
      ],
      "dibujo": [
-      "Y.......YY.......Y",
-      ".Y..Y..Y..Y..Y..Y.",
-      "..Y.YY.Y..Y.YY.Y..",
-      "...YYYYY..YYYYY...",
-      "YY.YWWWWWWWWWWY.YY",
-      "..YYWWWWWWWWWWYY..",
-      "YYYYWWOOOOOOWWYYYY",
-      "..YYWWOOOOOOWWYY..",
-      "YY.YWWWWWWWWWWY.YY",
-      "...YYYYYYYYYYYY...",
-      "..Y.YY.Y..Y.YY.Y..",
-      ".Y..Y...YY...Y..Y.",
-      "Y.......YY.......Y",
-      ".................."
+      "......WC..CW......",
+      ".W....CC..CC....W.",
+      ".bC....KvvK....Cb.",
+      ".b.....KNNK.....b.",
+      ".b.....KOOK.....b.",
+      ".b.KvKOKKKKOKvK.b.",
+      ".bvNNNNNNNNNNNNvb.",
+      ".bNNNKKKKKKKKNNNb.",
+      ".b.....KNNK.....b.",
+      ".b.....KKKK.....b.",
+      ".b.....KNNK.....b.",
+      ".b.....KNNK.....b.",
+      ".sAsAsAsAAsAsAsAs.",
+      ".b.sA.s....s.As.b."
      ]
     },
     {
@@ -4560,20 +4560,20 @@
       }
      ],
      "dibujo": [
-      "..EEEEEEEEEEEEEE..",
-      ".EEEEEEEEEEEEEEEE.",
-      "EEEEEEEEEEEEEEEEEE",
-      "EEEEeEEEEEEEEeEEEE",
-      ".EEEEEeEEEEeEEEEE.",
-      "..EEEeEEEEEEeEEE..",
-      ".....BBB..BBB.....",
-      "....BBBB..BBBB....",
-      ".....BBB..BBB.....",
-      ".....BBB..BBB.....",
-      ".....BBB..BBB.....",
-      "...B.BBB..BBB.B...",
-      "..BBBBBBBBBBBBBB..",
-      ".BBb.bbbbbbbb.bBB."
+      "..K............K..",
+      "...r.r......r.r...",
+      "....r.r....r.r....",
+      "....LPpPPPPpPL....",
+      "...LppppppppppL...",
+      "rrrpppKWppWKppprrr",
+      "K..LppppppppppL..K",
+      "K...LpppKKpppL...K",
+      "......LpKKpL......",
+      ".....LppppppL.....",
+      "...LPppppppppPL...",
+      "....LppppppppL....",
+      "....LppppppppL....",
+      "....rrr.rr.rrr...."
      ]
     },
     {
@@ -4666,20 +4666,20 @@
       }
      ],
      "dibujo": [
-      "...RRRRRRRRRRRR...",
-      "..RrrrrRRRRrrrrR..",
-      ".RrWWrrRRRRrrWWrR.",
-      ".RrWKrrrRRrrrKWrR.",
-      ".RrrrrrrRRrrrrrrR.",
-      "..RrrrWWRRWWrrrR..",
-      "..RRrrrrRRrrrrRR..",
-      "...RRRRRRRRRRRR...",
-      "....bbbbbbbbbb....",
-      "....b........b....",
-      "....bb......bb....",
-      ".....b......b.....",
-      ".....bb....bb.....",
-      "......bbbbbb......"
+      "..................",
+      "S................S",
+      "S....OOOOOOOO....S",
+      "S..YO........OY..S",
+      "S......KRRK......S",
+      "S.....OrrrrO.....S",
+      "S.OYKKCCKKCCKKYO.S",
+      "S...OYrrrrrrYO...S",
+      "S.ORrrrrrrrrrrRO.S",
+      "S..KrKKKKKKKKrK..S",
+      "OORrrrrrrrrrrrrROO",
+      "brrrrrrrrrrrrrrrrb",
+      "brYrYrYrYYrYrYrYrb",
+      ".Y..............Y."
      ]
     },
     {
@@ -4759,20 +4759,20 @@
       }
      ],
      "dibujo": [
-      "...N.N.N..N.N.N...",
-      "...N.N.N..N.N.N...",
-      "..NNNNNNNNNNNNNN..",
-      ".NNNNNNNNNNNNNNNN.",
-      "NNNKKNNKKKKNNKKNNN",
-      "NNNNNNNNNNNNNNNNNN",
-      "NNNNKKKKNNKKKKNNNN",
-      "NNNKNNNNKKNNNNKNNN",
-      ".NNNNNNNNNNNNNNNN.",
-      "..NNNNNNNNNNNNNN..",
-      "...N.N.N..N.N.N...",
-      "...N.N.N..N.N.N...",
-      "..................",
-      ".................."
+      ".......YGGY.......",
+      ".......GGGG.......",
+      "........NN........",
+      "YG....O.NN.O....GY",
+      "YG.....NvvN.....GY",
+      "....NVVvvvvVVN....",
+      "GGGVvKKKKKKKKvVGGG",
+      "Y.NvvvWvYYvWvvvN.Y",
+      "Y...NvvvYYvvvN...Y",
+      "...NvvvvvvvvvvN...",
+      "......NvvvvN......",
+      ".......NvvN.......",
+      "........NN........",
+      "........GG........"
      ]
     }
    ]
@@ -4865,20 +4865,20 @@
       }
      ],
      "dibujo": [
-      "....Y.Y.YY.Y.Y....",
-      "...YYYYYYYYYYYY...",
-      "..GYGGGGYYGGGGYG..",
       "..................",
-      "GGGGGGGGGGGGGGGGGG",
-      "GYYYYYYYYYYYYYYYYG",
-      "GYGGGGGGGGGGGGGGYG",
-      "GGGGGGGGGGGGGGGGGG",
-      ".BBBBBBBBBBBBBBBB.",
-      ".BbbbbbbBBbbbbbbB.",
-      ".BB.....BB.....BB.",
-      ".BB.....BB.....BB.",
-      ".BB.....BB.....BB.",
-      ".BB.....BB.....BB."
+      "........WW........",
+      "........CC........",
+      "........CC........",
+      "........cc........",
+      ".......KYYK.......",
+      "......cKYYKc......",
+      "....cuUUWWUUuc....",
+      "...cUUKKKKKKUUc...",
+      "....cUUKKKKUUc....",
+      "....cUUUUUUUUc....",
+      ".....cUUUUUUc.....",
+      ".....cCUCCUCc.....",
+      ".....C......C....."
      ]
     },
     {
@@ -4958,20 +4958,20 @@
       }
      ],
      "dibujo": [
-      ".......SSSS.......",
-      "......SSSSSS......",
-      ".....SSSSSSSS.....",
-      "....SSssSSssSS....",
-      "...SSssSSSSssSS...",
-      "..SSssSSSSSSssSS..",
-      ".SSssSSSSSSSSssSS.",
-      "SSssSSSSSSSSSSssSS",
-      "SssSSSSSSSSSSSSssS",
-      ".sSSSSSSSSSSSSSSs.",
-      "..sSSSSSSSSSSSSs..",
-      "...sSSSSSSSSSSs...",
-      "....sSSSSSSSSs....",
-      ".....sSSSSSSs....."
+      "...r.r......r.r...",
+      "....r.r....r.r....",
+      "....gYGYYYYGYg....",
+      "...gGGGGGGGGGGg...",
+      ".B.gGGGWGGWGGGg.B.",
+      ".r.gGGGGGGGGGGg.r.",
+      ".B...gGGGGGGg...B.",
+      ".r....gGGGGg....r.",
+      ".B...gGGGGGGg...B.",
+      ".rYYYGGGGGGGGYYYr.",
+      "....gGGGGGGGGg....",
+      ".....gGGGGGGg.....",
+      "......gG..Gg......",
+      ".....BGG..GGB....."
      ]
     },
     {
@@ -5064,20 +5064,20 @@
       }
      ],
      "dibujo": [
-      "....YYYYYYYYYY....",
-      "...YYYYYYYYYYYY...",
-      "...YYWWWWWWWWYY...",
-      "..YYWWKKKKKKWWYY..",
-      "..YYWKKYYYYKKWYY..",
-      "..YYWKYYYYYYKWYY..",
-      "..YYWKKYYYYKKWYY..",
-      "..YYWWKKKKKKWWYY..",
-      "...YYWWWWWWWWYY...",
-      "....YYYYYYYYYY....",
-      ".....YYYYYYYY.....",
-      ".....YY....YY.....",
-      "....YYY....YYY....",
-      "...YYYY....YYYY..."
+      "..................",
+      "Y.Y............Y.Y",
+      "b..R..........R..b",
+      "b..R..........R..b",
+      "b..KAAAAAAAAAAK..b",
+      "bR.KaaKCaaCKaaK.Rb",
+      "bR...KaaaaaaK...Rb",
+      "b.....KKKKKK.....b",
+      "b......KKKK......b",
+      "b......KaaK......b",
+      "b..KAAAaaaaAAAK..b",
+      "b..KS........SK..b",
+      "b..SK........KS..b",
+      "b................b"
      ]
     },
     {
@@ -5157,20 +5157,20 @@
       }
      ],
      "dibujo": [
-      "..rr.rrrrrrrr.rr..",
-      ".rRRrRRRRRRRRrRRr.",
-      "rRRRRRRRRRRRRRRRRr",
-      "rRRWRRRRRRRRRRWRRr",
-      "rRRRRRRRRRRRRRRRRr",
-      ".rRRRRRRRRRRRRRRr.",
-      "..rRRRRRRRRRRRRr..",
-      "...rRRRRRRRRRRr...",
-      "....rRRRRRRRRr....",
-      ".....rRRRRRRr.....",
-      "......rRRRRr......",
-      ".......rRRr.......",
-      "........rr........",
-      ".................."
+      "..................",
+      ".Br............rB.",
+      "..r............r..",
+      "..r............r..",
+      ".gGYYYYYYYYYYYYGg.",
+      "rGGGGGGWGGWGGGGGGr",
+      "rGGGGGGGGGGGGGGGGr",
+      ".......gBBg.......",
+      "......gGBBGg......",
+      "......gGGGGg......",
+      ".....gGGGGGGg.....",
+      "......gGGGGg......",
+      "......rGrrGr......",
+      "......r....r......"
      ]
     }
    ]
@@ -5263,20 +5263,20 @@
       }
      ],
      "dibujo": [
-      "...GGGGGGGGGGGG...",
-      "..GYYYYYYYYYYYYG..",
-      "..GYYYYYYYYYYYYG..",
-      "...rrrrrrrrrrrr...",
-      "..rFFFFFFFFFFFFr..",
-      "..rFFFKFFFFKFFFr..",
-      "..rFFFFFFFFFFFFr..",
-      "..rrFFFFFFFFFFrr..",
-      ".rrrrrrrrrrrrrrrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      "..rr.rrrrrrrr.rr..",
-      "..rr.rrrrrrrr.rr..",
-      "..bb.bbbbbbbb.bb..",
-      "..bbbbbbbbbbbbbb.."
+      "..................",
+      "....WY......YW....",
+      ".....Y......Y.....",
+      ".....Y......Y.....",
+      "....UcCCCCCCcU....",
+      "...UKKRRKKRRKKU...",
+      "YYCccccccccccccCYY",
+      "WWW.KWKWKKWKWK.WWW",
+      "WWW...UccccU...WWW",
+      "YY..UCccccccCU..YY",
+      "....UccccccccU....",
+      ".....UccccccU.....",
+      ".....KS....SK.....",
+      ".....SK....KS....."
      ]
     },
     {
@@ -5356,20 +5356,20 @@
       }
      ],
      "dibujo": [
-      ".....SSSSSSSS.....",
-      ".....SSSSSSSS.....",
-      ".....SS....SS.....",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      "SsS............SsS",
-      "sS.S..........S.Ss",
-      "SSSSS........SSSSS",
-      "SSSSS..SSSS..SSSSS",
-      ".SSS...SSSS...SSS.",
-      ".....SSSSSSSS.....",
-      ".....SSSSSSSS.....",
-      ".....SSSSSSSS.....",
-      "....SSSSSSSSSS...."
+      "..................",
+      ".S......YY......S.",
+      ".S......KK......S.",
+      "YS.....KNNK.....SY",
+      "RS....KWNNWK....SR",
+      "RS.KVKKKKKKKKVK.SR",
+      ".SVNNNNNNNNNNNNVS.",
+      ".S.KNKKKKKKKKNK.S.",
+      ".S...KWNNNNWK...S.",
+      ".S.....KKKK.....S.",
+      "YYY.....KK.....YYY",
+      ".sAsAsAsAAsAsAsAs.",
+      ".b.sA.s....s.As.b.",
+      ".................."
      ]
     },
     {
@@ -5462,20 +5462,20 @@
       }
      ],
      "dibujo": [
-      "......YGGGGY......",
-      "......YGGGGY......",
-      ".....YYGGGGYY.....",
-      "...YYYYGGGGYYYY...",
-      "..YYYYYGGGGYYYYY..",
-      ".YYYGGGGGGGGGGYYY.",
-      ".YYGGWWWWWWWWGGYY.",
-      ".YYGGWWWWWWWWGGYY.",
-      ".YYGGGGGGGGGGGGYY.",
-      "..YYGGGGGGGGGGYY..",
-      "...YYYYGGGGYYYY...",
-      "....YYYGggGYYY....",
-      ".....YYGggGYY.....",
-      "......YGggGY......"
+      "......WY..YW......",
+      ".S.....Y..Y.....S.",
+      ".S.....Y..Y.....S.",
+      ".S....KsAAsK....S.",
+      ".S..KAssssssAK..S.",
+      ".SAAssKWCCWKssAAS.",
+      ".SKsKsKWCCWKsKsKS.",
+      ".S.....KssK.....S.",
+      ".S.....KssK.....S.",
+      ".S.....KssK.....S.",
+      "WWW....KssK....WWW",
+      ".b....OOWWOO....b.",
+      ".b....OW..WO....b.",
+      "......W....W......"
      ]
     },
     {
@@ -5555,20 +5555,20 @@
       }
      ],
      "dibujo": [
-      "...WWWWWWWWWWWW...",
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWWKWWWWKKWWWWKWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWWWWKKKWWKKKWWWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      ".WWWWWWWWWWWWWWWW.",
-      "..WWWWWWWWWWWWWW..",
-      "...WWWWWWWWWWWW...",
-      ".WW.WWWWWWWWWW.WW.",
-      "WW..............WW",
-      "W................W"
+      "..................",
+      "......Y....Y......",
+      ".......R..R.......",
+      ".......KrrK.......",
+      "...Y...KrrK...Y...",
+      "...RRR.KRRK.RRR...",
+      "...RYYYKRRKYYYR...",
+      "....RKKKKKKKKR....",
+      "...KRRWKrrKWRRK...",
+      "...KrrrrrrrrrrK...",
+      ".KrKrKrKrrKrKrKrK.",
+      ".KrrrrrrrrrrrrrrK.",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     }
    ]
@@ -5661,20 +5661,20 @@
       }
      ],
      "dibujo": [
-      ".EE............EE.",
-      ".EEE...EEEE...EEE.",
-      ".EEEEEEEEEEEEEEEE.",
-      ".EEEEEEEEEEEEEEEE.",
-      ".EEKKKKEEEEKKKKEE.",
-      ".EEKYYKEEEEKYYKEE.",
-      ".EEKKKKEEEEKKKKEE.",
-      "..EEEEEEEEEEEEEE..",
-      "..EEEEEEEEEEEEEE..",
-      "...EEEEEEEEEEEE...",
-      "...EEEEEEEEEEEE...",
-      "....EEEEEEEEEE....",
-      "...EEEEEEEEEEEE...",
-      "..EE..EEEEEE..EE.."
+      "......C.CC.C......",
+      "S......C..C......S",
+      "S......cuuc......S",
+      "S...KKuUUUUuKK...S",
+      "S..CCKUUUUUUKCC..S",
+      "S..WWWcUUUUcWWW..S",
+      "S..WWWUUUUUUWWW..S",
+      "S..CCUcUUUUcUCC..S",
+      "S..cUUUUUUUUUUc..S",
+      "S..cUcUcUUcUcUc..S",
+      "WWuUUUUUUUUUUUUuWW",
+      "b.cUcUcUUUUcUcUc.b",
+      "buUUUUUUUUUUUUUUub",
+      ".KS............SK."
      ]
     },
     {
@@ -5754,20 +5754,20 @@
       }
      ],
      "dibujo": [
-      "...F.F.F..F.F.F...",
-      "..FFFFFFFFFFFFFF..",
-      ".FFKFFKFFFFKFFKFF.",
-      ".FFFFFFFFFFFFFFFF.",
-      ".FFFWWFFFFFFWWFFF.",
-      "..FFFFFFFFFFFFFF..",
-      "FFFFFFFFFFFFFFFFFF",
-      "FFF.FFFFFFFFFF.FFF",
-      "FF..FFFFFFFFFF..FF",
-      ".F.FFFFFFFFFFFF.F.",
-      ".FFFFFFFFFFFFFFFF.",
-      ".FFF.FFFFFFFF.FFF.",
-      ".FFF.FFFFFFFF.FFF.",
-      ".bbb.bbbbbbbb.bbb."
+      "..................",
+      "S................S",
+      "S......W..W......S",
+      "S......KWWK......S",
+      "S......rOOr......S",
+      "S.....rOOOOr.....S",
+      "S....rOKWWKOr....S",
+      "S...rOrKWWKrOr...S",
+      "S..rOOOOOOOOOOr..S",
+      "S.rOrOrOOOOrOrOr.S",
+      "WWOOOOOOOOOOOOOOWW",
+      "bKKKKKKK..KKKKKKKb",
+      "b..K.KK....KK.K..b",
+      ".....K......K....."
      ]
     },
     {
@@ -5860,20 +5860,20 @@
       }
      ],
      "dibujo": [
-      "...BBBBBBBBBBBB...",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "GGGGGGGGGGGGGGGGGG",
-      "GYYYYYYYYYYYYYYYYG",
-      "GGGGGGGGGGGGGGGGGG",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "...BbbbbBBbbbbB...",
-      "..BBbbbbBBbbbbBB..",
-      "..BBBBBBBBBBBBBB.."
+      "C................C",
+      "W.....CCCCCC.....W",
+      "b.......CC.......b",
+      "b.......cc.......b",
+      "b......cUUc......b",
+      "b...KCuUUUUuCK...b",
+      "b....cUUUUUUc....b",
+      "b..cuUKKKKKKUuc..b",
+      "b..cUUUKKKKUUUc..b",
+      "b..cUUUUUUUUUUc..b",
+      "b...cUUUUUUUUc...b",
+      "b...cUUUUUUUUc...b",
+      "b...cUUUUUUUUc...b",
+      "b...CUCUCCUCUC...b"
      ]
     },
     {
@@ -5953,20 +5953,20 @@
       }
      ],
      "dibujo": [
-      "...VVVVVVVVVVVV...",
-      "..VVVVVVVVVVVVVV..",
-      ".VVRVVRVVVVRVVRVV.",
-      ".VVVVVVVVVVVVVVVV.",
-      ".VVVKKKKKKKKKKVVV.",
-      ".VVKWKWKWWKWKWKVV.",
-      "..VVKKKKKKKKKKVV..",
-      "...VVVVVVVVVVVV...",
-      ".R.VVVVVVVVVVVV.R.",
-      ".RR.VVVVVVVVVV.RR.",
-      ".RRR.VVVVVVVV.RRR.",
-      "RRRRR.VVVVVV.RRRRR",
-      ".RRR..VVVVVV..RRR.",
-      "..R....VVVV....R.."
+      "..................",
+      "..................",
+      "......YE..EY......",
+      "......EE..EE......",
+      "....Y..bppb..Y....",
+      "....EYpllllpYE....",
+      ".....W.bllb.W.....",
+      "...YplpllllplpY...",
+      "....bllllllllb....",
+      "YEEEEKKKKKKKKEEEEY",
+      ".bllllllllllllllb.",
+      "YllllllllllllllllY",
+      "..bllllllllllllb..",
+      "..KS..........SK.."
      ]
     }
    ]
@@ -6059,20 +6059,20 @@
       }
      ],
      "dibujo": [
-      "SS.SS.SS..SS.SS.SS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SsSSSSSsSSsSSSSSsS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SSSKKSSSSSSSSKKSSS",
-      "SSSKKSSSSSSSSKKSSS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SSsSSSSSssSSSSSsSS",
-      "SSSSSSSSSSSSSSSSSS",
-      ".SSSSSSSSSSSSSSSS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      "....SSSSSSSSSS....",
-      ".....SSSSSSSS....."
+      "..YYYY..YY..YYYY..",
+      "..OOOOY.OO.YOOOO..",
+      "..OOOOOYOOYOOOOO..",
+      "..saaaaaaaaaaaas..",
+      "....saaaaaaaas....",
+      "...Y.KKaaaaKK.Y...",
+      "...O..KaaaaK..O...",
+      "...Y..saaaas..Y...",
+      "...O..OOYYOO..O...",
+      "...Y.saaaaaas.Y...",
+      "...OSaaaaaaaaSO...",
+      "..saaaaaaaaaaaas..",
+      "..O.O.OOOOOO.O.O..",
+      "....O.OOOOOO.O...."
      ]
     },
     {
@@ -6153,19 +6153,19 @@
      ],
      "dibujo": [
       "..................",
+      ".......FFFF.......",
+      ".FFF...FKKF...FFF.",
+      ".FKF...FFFF...FKF.",
+      ".FFF...FFFF...FFF.",
+      ".RRR..RRRRRR..RRR.",
+      "RRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRR",
+      "RrRRRRrRRRRrRRRRrR",
+      "RRRRRRRRRRRRRRRRRR",
+      "rrrrrrrrrrrrrrrrrr",
       "..................",
-      "..CCCCCCCCCCCCCC..",
-      ".cCCCCCCCCCCCCCCc.",
-      ".c.CCCCCCCCCCCC.c.",
-      ".c.CCCCCCCCCCCC.c.",
-      ".c.CCCCCCCCCCCC.c.",
-      ".c.....CCCC.....c.",
-      ".c..............c.",
-      ".cCCCCCCCCCCCCCCc.",
-      ".cCCCCCCCCCCCCCCc.",
-      "..cCCCCCCCCCCCCc..",
-      "..cccccCCCCccccc..",
-      "...ccccCCCCcccc..."
+      "..................",
+      ".................."
      ]
     },
     {
@@ -6258,20 +6258,20 @@
       }
      ],
      "dibujo": [
-      "......Y.YY.Y......",
-      ".....YYYYYYYY.....",
-      ".....SSSSSSSS.....",
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS...",
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS..",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      "SSSSSSSSSSSSSSSSSS",
-      "SsssssSSSSSSsssssS",
-      "SSSSSSSSSSSSSSSSSS",
-      ".....KKKKKKKK....."
+      "Y......WYYW......Y",
+      "W.......YY.......W",
+      "b......UccU......b",
+      "b.......UU.......b",
+      "b......UOOU......b",
+      "bCCCCKOccccOKCCCCb",
+      "bccccccccccccccccb",
+      "b...YYYYWWYYYY...b",
+      "b......UccU......b",
+      "b......UccU......b",
+      "b......UccU......b",
+      "b......YYYY......b",
+      "b.......YY.......b",
+      "b................b"
      ]
     },
     {
@@ -6351,20 +6351,20 @@
       }
      ],
      "dibujo": [
-      ".......YYYY.......",
-      "......YYYYYY......",
-      ".....YYYGGYYY.....",
-      "....YYYGGGGYYY....",
-      ".....YYYGGYYY.....",
-      ".....YYY..YYY.....",
-      ".......YYYY.......",
-      "......YYYYYY......",
-      ".....YYYGGYYY.....",
-      "....YYYGGGGYYY....",
-      ".....YYYGGYYY.....",
-      "......YYYYYY......",
-      ".......Y..Y.......",
-      ".......B..B......."
+      "..................",
+      "..........CCC.....",
+      "........CCCCCC....",
+      ".......CCuuuCCC...",
+      "......CCu...uCCC..",
+      ".....CCu.....CCC..",
+      "C...CCCu....cCC...",
+      "CCCCCCcc..ccCC.CC.",
+      "CcCCCcccccccCCCCCC",
+      "cCcccccccccccccccc",
+      "cccccccccccccccccc",
+      "cccccccccccccccccc",
+      ".cccccccccccccccc.",
+      ".................."
      ]
     }
    ]
@@ -6457,20 +6457,20 @@
       }
      ],
      "dibujo": [
-      "..BBBBBBBBBBBBBB..",
-      ".BBLLLLLLLLLLLLBB.",
-      ".BLLLLLLLLLLLLLLB.",
-      ".BLLLKLLKKLLKLLLB.",
-      ".BLLLLLLLLLLLLLLB.",
-      ".BLLLLLLLLLLLLLLB.",
-      "..BLLKKKKKKKKLLB..",
-      "..BLLLLLLLLLLLLB..",
-      "..BBLLLLLLLLLLBB..",
-      ".BBBBbbbbbbbbBBBB.",
-      "BBBBBbbbbbbbbBBBBB",
-      "BB.BBbbbbbbbbBB.BB",
-      "B..BBbbbbbbbbBB..B",
-      "...bbbbbbbbbbbb..."
+      "..................",
+      ".OY............YO.",
+      ".YY............YY.",
+      ".OBLLLLLLLLLLLLBO.",
+      "OYYBKKCCKKCCKKBYYO",
+      "...OYBBBBBBBBYO...",
+      ".....OKKKKKKO.....",
+      "......WBBBBW......",
+      "......bBBBBb......",
+      ".....bBBBBBBb.....",
+      "....bBbBBBBbBb....",
+      "...bBBBBBBBBBBb...",
+      "...YYYYYYYYYYYY...",
+      "...Y.Y.YYYY.Y.Y..."
      ]
     },
     {
@@ -6563,20 +6563,20 @@
       }
      ],
      "dibujo": [
-      "...PPPPPPPPPPPP...",
-      "..PPPPPPPPPPPPPP..",
-      "..PPpppPPPPpppPP..",
-      "..PPpKKKKKKKKpPP..",
-      "..PPpKKKKKKKKpPP..",
-      "..PPpppPPPPpppPP..",
-      "..PPPPPPPPPPPPPP..",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSsssSSSSSSsssSS.",
-      ".SSsSSSSSSSSSSsSS.",
-      ".SSsSSSSSSSSSSsSS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS..."
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      "YY...sSSSSSSs...YY",
+      "OOOSSaWaaaaWaSSOOO",
+      "OaOaaaaaaaaaaaaOaO",
+      ".OasaasaaaasaasaO.",
+      ".....KKKKKKKK.....",
+      ".......saas.......",
+      ".......saas.......",
+      ".......saas.......",
+      ".......KSSK.......",
+      ".......SKKS......."
      ]
     },
     {
@@ -6656,20 +6656,20 @@
       }
      ],
      "dibujo": [
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      "SSWWWWWWWWWWWWWWSS",
-      "SWWWWWWWWWWWWWWWWS",
-      "SWWWWOOOOOOOOWWWWS",
-      "SWWWWOKKKKKKOWWWWS",
-      "SWWWWOKKKKKKOWWWWS",
-      "SWWWWOOOOOOOOWWWWS",
-      "SWWWWWWWWWWWWWWWWS",
-      ".SWWWWWWWWWWWWWWS.",
-      "..SSSSSSSSSSSSSS..",
-      "......SSSSSS......",
-      ".....SSSSSSSS.....",
-      "....SSSSSSSSSS...."
+      "...R.R.Y..Y.R.R...",
+      "Y.YRYRYRYYRYRYRY.Y",
+      "bRNNNNNNNNNNNNNNRb",
+      "b..KNNNWNNWNNNK..b",
+      "bRR.KNNNNNNNNK.RRb",
+      "bYYY.KNKNNKNK.YYYb",
+      "bYYY.KKKKKKKK.YYYb",
+      "bRR...WKNNKW...RRb",
+      "b.....KNNNNK.....b",
+      "b....KNKNNKNK....b",
+      "b...KNNNNNNNNK...b",
+      "b..KNKNKNNKNKNK..b",
+      "b.KNNNNNNNNNNNNK.b",
+      "baaaaaaaaaaaaaaaab"
      ]
     },
     {
@@ -6749,20 +6749,20 @@
       }
      ],
      "dibujo": [
-      "..PPP.PPPPPP.PPP..",
-      "..PpP.PpPPpP.PpP..",
-      "..PPP.PPPPPP.PPP..",
-      "..PFPPPFPPFPPPFP..",
-      "...FFFFFFFFFFFF...",
-      "...FFFFFFFFFFFF...",
-      "..FFFFFFFFFFFFFF..",
-      "..FFFGGGGGGGGFFF..",
-      ".FFFFGYYGGYYGFFFF.",
-      ".FFFFGGGGGGGGFFFF.",
-      "..FFFFFFFFFFFFFF..",
-      "...bbbbbbbbbbbb...",
-      "..bbbbbbbbbbbbbb..",
-      ".bbbbbbbbbbbbbbbb."
+      "......W....W......",
+      ".S....Y....Y....S.",
+      ".S....KAAAAK....S.",
+      ".S..KKYYKKYYKK..S.",
+      ".S.....KssK.....S.",
+      ".S...KKKKKKKK...S.",
+      ".S....KssssK....S.",
+      ".S....KssssK....S.",
+      ".S...KssssssK...S.",
+      ".S...KsKssKsK...S.",
+      "WWW..KssssssK..WWW",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     }
    ]
@@ -6856,18 +6856,18 @@
      ],
      "dibujo": [
       "..................",
-      "..pppp......pppp..",
-      ".pPPPPppppppPPPPp.",
-      ".pPPPPPPppPPPPPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      "pppppppppppppppppp",
-      "bbbbbbbbbbbbbbbbbb",
-      "bBBBBBBBBBBBBBBBBb",
-      ".b.bbbbbbbbbbbb.b.",
-      ".b..b.b.bb.b.b..b.",
-      ".b.....bbbb.....b.",
-      ".b..............b.",
-      "..................",
+      "S......YEEY......S",
+      "S.......EE.......S",
+      "S.......EE.......S",
+      "S......bllb......S",
+      "S......KWWK......S",
+      "S.....bKWWKb.....S",
+      "YE....bbbbbb....EY",
+      "YE....KKKKKK....EY",
+      "S.....WlbblW.....S",
+      "YY...bllllllb...YY",
+      "b....bElEElEb....b",
+      "b....E......E....b",
       ".................."
      ]
     },
@@ -6948,20 +6948,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".BBBBBBBBBBBBBBBB.",
-      "BBLLLLLLLLLLLLLLBB",
-      "BLLLLLLLLLLLLLLLLB",
-      "BBBbbbbbbbbbbbbBBB",
-      "..Bb..........bB..",
-      "..Bb..........bB..",
-      "..BbBBBBBBBBBBbB..",
-      "..BbBLLLLLLLLBbB..",
-      "..BbBLLLLLLLLBbB..",
-      "..BbBBBBBBBBBBbB..",
-      "..Bb..........bB..",
-      "..Bb..........bB..",
-      "..bb..........bb.."
+      ".YE............EY.",
+      ".EE............EE.",
+      "..bppppppppppppb..",
+      ".YllllllllllllllY.",
+      "EEllKKYYKKYYKKllEE",
+      "YYYllllbbbbllllYYY",
+      "YYYlllKKKKKKlllYYY",
+      "EE.YlllKKKKlllY.EE",
+      ".....blbbbblb.....",
+      "....YlllbblllY....",
+      "......bbbbbb......",
+      ".....YllbbllY.....",
+      ".......bllb.......",
+      ".aaaaaaaaaaaaaaaa."
      ]
     },
     {
@@ -7054,20 +7054,20 @@
       }
      ],
      "dibujo": [
-      ".....GGGGGGGG.....",
-      ".....GYYYYYYG.....",
-      "...GGGGYYYYGGGG...",
-      "..GYYYYYYYYYYYYG..",
-      "..GYYYYYYYYYYYYG..",
-      ".GGGYYYYYYYYYYGGG.",
-      ".GGGGGGGGGGGGGGGG.",
-      "..rrrrrrrrrrrrrr..",
-      "..rrSSSSSSSSSSrr..",
-      "..rrSssssssssSrr..",
-      "..rrSSSSSSSSSSrr..",
-      "..rrrrrrrrrrrrrr..",
-      "..rrrrrrrrrrrrrr..",
-      "..rrrrrrrrrrrrrr.."
+      "..................",
+      "S.......WW.......S",
+      "S.......CC.......S",
+      "S.....KvNNvK.....S",
+      "S...KONNNNNNOK...S",
+      "W.KvNNNNNNNNNNvK.W",
+      "CvNNNNNKKKKNNNNNvC",
+      "W......KKKK......W",
+      "C......KKKK......C",
+      "W......KKKK......W",
+      "CW.....KKKK.....WC",
+      "b......KNNK......b",
+      "bsAsAsAsAAsAsAsAsb",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -7147,20 +7147,20 @@
       }
      ],
      "dibujo": [
-      "...NNNNNNNNNNNN...",
-      "..NNNNNNNNNNNNNN..",
-      ".NNKKKKKKKKKKKKNN.",
-      ".NNKKKKKKKKKKKKNN.",
-      ".NNNNNNNNNNNNNNNN.",
-      ".NSSSSSSSSSSSSSSN.",
-      ".NSsssssSSsssssSN.",
-      ".NSSSSSSSSSSSSSSN.",
-      ".NNNNNNNNNNNNNNNN.",
-      ".NbbbbbbBBbbbbbbN.",
-      ".NbbbbbbBBbbbbbbN.",
-      ".NbbbbbbBBbbbbbbN.",
-      ".NNNNNNNNNNNNNNNN.",
-      ".bbbbbbbbbbbbbbbb."
+      "..................",
+      "........WW........",
+      "........KK........",
+      ".....W.rOOr.W.....",
+      ".....KKOOOOKK.....",
+      ".....KR.rr.RK.....",
+      "WK..rOOYOOYOOr..KW",
+      "WK..rOKKKKKKOr..KW",
+      ".KKKKKKKKKKKKKKKK.",
+      ".rOOOOOOOOOOOOOOr.",
+      ".rOOOOOOOOOOOOOOr.",
+      ".rOOOOOOOOOOOOOOr.",
+      ".K.KKKKK..KKKKK.K.",
+      ".K.KKK......KKK.K."
      ]
     }
    ]
@@ -7253,20 +7253,20 @@
       }
      ],
      "dibujo": [
-      "SS.SS.SSSSSS.SS.SS",
-      "S.S.S.S.SS.S.S.S.S",
-      "S.S.S.S.SS.S.S.S.S",
-      "S.S.S.S.SS.S.S.S.S",
-      "S.S.S.S.SS.S.S.S.S",
-      "S.SSFFFFFFFFFFSS.S",
-      "S.SFFFFFFFFFFFFS.S",
-      "S.SFFKFFKKFFKFFS.S",
-      "S.SFFFFFFFFFFFFS.S",
-      "S.S.FFFFFFFFFF.S.S",
-      "S.S.F........F.S.S",
-      "S.S.FFFFFFFFFF.S.S",
-      "S.S.F...FF...F.S.S",
-      "SSSSSSSSSSSSSSSSSS"
+      "..................",
+      ".....YYYYYYYY.....",
+      "....Y........Y....",
+      "..Y....KAAK....Y..",
+      "..R...KaaaaK...R..",
+      "..R..KKKaaKKK..R..",
+      "...RAaaKKKKaaAR...",
+      "....KaaKKKKaaK....",
+      "YR.KaaaaKKaaaaK.RY",
+      "YRAaaaaKKKKaaaaARY",
+      "..KaaaaaKKaaaaaK..",
+      ".KaaaaaaaaaaaaaaK.",
+      ".KS............SK.",
+      ".SK............KS."
      ]
     },
     {
@@ -7346,20 +7346,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".....WWW..WWW.....",
-      "....WWWWWWWWWW....",
-      "...WWWWWWWWWWWW...",
-      "..WWWWWWWWWWWWWW..",
-      "..WWWWKWWWWKWWWW..",
-      "..WWWKKKWWKKKWWW..",
-      "..WWWWWWWWWWWWWW..",
-      "...WWWWWWWWWWWW...",
-      "...WWWWWWWWWWWW...",
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWsWWWWWWWWWWsWW.",
-      ".WWsWWWWWWWWWWsWW."
+      "........WW........",
+      "........YY........",
+      ".UCCCCCCccCCCCCCU.",
+      "..UccOccccccOccU..",
+      "YYYccccOccOccccYYY",
+      "W..UccccccccccU..W",
+      "W...UccccccccU...W",
+      ".....YYYWWYYY.....",
+      ".....UccccccU.....",
+      "......UccccU......",
+      ".......UccU.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     },
     {
@@ -7452,20 +7452,20 @@
       }
      ],
      "dibujo": [
-      ".......EEEE.......",
-      "......EEEEEE......",
-      ".....EEE..EEE.....",
-      ".....EE....EE.....",
-      "....EEE....EEE....",
-      "....EE......EE....",
-      "...EEE......EEE...",
-      "...EE..EEEE..EE...",
-      "...EE.EEEEEE.EE...",
-      "...EEEEE..EEEEE...",
-      "...EEEE....EEEE...",
-      "...EEE......EEE...",
-      "...EE........EE...",
-      "...ee........ee..."
+      "........YY........",
+      "........EE........",
+      "......bpllpb......",
+      ".....YllllllY.....",
+      "....Y.blYYlb.Y....",
+      "....EKYllllYKE....",
+      "....YKKKKKKKKY....",
+      "....EYllllllYE....",
+      "....Y..bllb..Y....",
+      "....EYpllllpYE....",
+      "......bllllb......",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As...",
+      ".................."
      ]
     },
     {
@@ -7545,20 +7545,20 @@
       }
      ],
      "dibujo": [
-      "...rrrrrrrrrrrr...",
-      "...rRRRRRRRRRRr...",
-      "...rrRRRRRRRRrr...",
-      "....rrrrrrrrrr....",
-      ".....rrrrrrrr.....",
-      "......rrrrrr......",
-      ".......rrrr.......",
-      ".......rrrr.......",
-      ".......rrrr.......",
-      "......rrrrrr......",
-      ".....rrrrrrrr.....",
-      "...rrrrrrrrrrrr...",
-      "..rrrrrrrrrrrrrr..",
-      ".rrrrrrrrrrrrrrrr."
+      "....YR......RY....",
+      ".....R......R.....",
+      ".....R......R.....",
+      "....KNVVVVVVNK....",
+      "...KNNKWCCWKNNK...",
+      "....KNKWCCWKNK....",
+      "...KKWKWKKWKWKK...",
+      ".RRRNNNNNNNNNNRRR.",
+      ".Y....KNNNNK....Y.",
+      ".....KNNNNNNK.....",
+      "...KVNNNNNNNNVK...",
+      "....KNNNNNNNNK....",
+      ".....KNNNNNNK.....",
+      ".....R.R..R.R....."
      ]
     }
    ]
@@ -7651,20 +7651,20 @@
       }
      ],
      "dibujo": [
-      "....CCCCCCCCCC....",
-      "...CWWWWWWWWWWC...",
-      "..CWWWWWWWWWWWWC..",
-      ".CWWWWKWWWWKWWWWC.",
-      ".CWWWWKWWWWKWWWWC.",
-      "CWWWWWKKKKKKWWWWWC",
-      "CWWWWWWWWWWWWWWWWC",
-      "CWWWWWWWWWWWWWWWWC",
-      ".CWWWWWWWWWWWWWWC.",
-      ".CWWWWWWWWWWWWWWC.",
-      "..CWWWWWWWWWWWWC..",
-      "...CWWWWWWWWWWC...",
-      "....CCCCCCCCCC....",
-      ".................."
+      "........YY........",
+      "S.......GG.......S",
+      "S.......GG.......S",
+      "S......NvvN......S",
+      "S...KKOOKKOOKK...S",
+      "GGGGvvvvvvvvvvGGGG",
+      "YGGvvvvvvvvvvvvGGY",
+      "GGGvvKKKKKKKKvvGGG",
+      "SYGvvvWvYYvWvvvGYS",
+      "S.YvvvvvvvvvvvvY.S",
+      "YY...NvvvvvvN...YY",
+      "b.....NvvvvN.....b",
+      "baaaaaaaaaaaaaaaab",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -7744,20 +7744,20 @@
       }
      ],
      "dibujo": [
-      ".PPPPPPPPPPPPPPPP.",
-      "PPPPPPPPPPPPPPPPPP",
-      "PPppppppppppppppPP",
-      "PPPPPPPPPPPPPPPPPP",
-      "PPppppppppppppppPP",
-      "PPPPPPPPPPPPPPPPPP",
-      "PPppppppppppppppPP",
-      "PPPPPPPPPPPPPPPPPP",
-      "PPppppppppppppppPP",
-      "PPPPPPPPPPPPPPPPPP",
-      ".PPPPPPPPPPPPPPPP.",
       "..................",
-      "BBBBBBBBBBBBBBBBBB",
-      "BbbbbbbbBBbbbbbbbB"
+      "..................",
+      "..................",
+      "...YYVVVVVVVVYY...",
+      "...KRKRNNNNRKRK...",
+      "..RRRNNNNNNNNRRR..",
+      "..Y..RNNNNNNR..Y..",
+      "..Y....KNNK....Y..",
+      "......KNNNNK......",
+      ".....KNNNNNNK.....",
+      "...KVNNNNNNNNVK...",
+      "..KNNNNNNNNNNNNK..",
+      "..KS..........SK..",
+      "..SK..........KS.."
      ]
     },
     {
@@ -7850,20 +7850,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".....PPP..PPP.....",
-      "....PPPPPPPPPP....",
-      "..PP.PFKFFKFP.PP..",
-      ".PWWP.FFFFFF.PWWP.",
-      "PWWWWP.FFFF.PWWWWP",
-      "PWWWWPPPPPPPPWWWWP",
-      "PWWWWPPPPPPPPWWWWP",
-      ".PWWPPbbbbbbPPWWP.",
-      "..PPPPbbbbbbPPPP..",
-      ".....PbbbbbbP.....",
-      ".....PbbbbbbP.....",
-      "....bbbbbbbbbb....",
-      "....bbbbbbbbbb...."
+      ".......WYYW.......",
+      "........YY........",
+      "........YY........",
+      ".....W.KssK.W.....",
+      ".....YYssssYY.....",
+      "....YYYKCCKYYY....",
+      "...KWWWKCCKWWWK...",
+      ".KAsWWWssssWWWsAK.",
+      ".KssYYKKKKKKYYssK.",
+      ".......KKKK.......",
+      ".......KssK.......",
+      ".......KssK.......",
+      ".......KssK.......",
+      ".......W..W......."
      ]
     },
     {
@@ -7943,20 +7943,20 @@
       }
      ],
      "dibujo": [
-      "..vvvvvvvvvvvvvv..",
-      ".vvvvvvvvvvvvvvvv.",
-      ".vvv..........vvv.",
-      ".vvvvvvvvvvvvvvvv.",
-      "..vvvvvvvvvvvvvv..",
-      "......vvvvvv......",
-      ".....vvvvvvvv.....",
-      ".W...vvvvvvvv...W.",
-      "WWW..vvvvvvvv..WWW",
-      ".W..............W.",
-      "....Y........Y....",
-      "...YYY......YYY...",
-      "....Y........Y....",
-      ".................."
+      "......O....O......",
+      "......OYYYYO......",
+      "......saaaas......",
+      "...sSSaaaaaaSSs...",
+      "OOSaaaKWCCWKaaaSOO",
+      "YYYaaaKWCCWKaaaYYY",
+      "YYYaaaaaYYaaaaaYYY",
+      "OO..KWKWKKWKWK..OO",
+      ".......saas.......",
+      ".......saas.......",
+      ".......saas.......",
+      ".......saas.......",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     }
    ]
@@ -8049,20 +8049,20 @@
       }
      ],
      "dibujo": [
-      "..LLLLLLLLLLLLLL..",
-      ".LLLLLLLLLLLLLLLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LBBBBBBBBBBBBBBL.",
-      ".LBBBBBBBBBBBBBBL.",
-      ".LBBbbbbbbbbbbBBL.",
-      ".LBBbKKKKKKKKbBBL.",
-      ".LBBbKKKKKKKKbBBL.",
-      ".LBBbKKKKKKKKbBBL.",
-      ".LBBbbbbbbbbbbBBL.",
-      ".LBBBBBBBBBBBBBBL.",
-      ".LBBBBBBBBBBBBBBL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLLLLLLLLLLLLLLL."
+      "R................R",
+      "Y................Y",
+      "b.Y...Y....Y...Y.b",
+      "b.R.R.R.YY.R.R.R.b",
+      "b.YAaAaAaaAaAaAY.b",
+      "b.RRaaaaaaaaaaRR.b",
+      "b..RKKOOKKOOKKR..b",
+      "b.....KaaaaK.....b",
+      "b....KKKKKKKK....b",
+      "b....KaKaaKaK....b",
+      "b.KAAaaaaaaaaAAK.b",
+      "b.KaKaKaaaaKaKaK.b",
+      "b.R.R........R.R.b",
+      "bY...Y......Y...Yb"
      ]
     },
     {
@@ -8142,20 +8142,20 @@
       }
      ],
      "dibujo": [
-      "....rrrrrrrrrr....",
-      "...rrrrrrrrrrrr...",
-      "..rrYYYYYYYYYYrr..",
-      "..rrYYYYYYYYYYrr..",
-      "..rrrrrrrrrrrrrr..",
-      ".RRRRRRRRRRRRRRRR.",
-      ".RrrrrWWWWWWrrrrR.",
-      ".RrrrrWKWWKWrrrrR.",
-      ".RrrrrWWWWWWrrrrR.",
-      "..RRRRRRRRRRRRRR..",
-      "...rrrrrrrrrrrr...",
-      "...rrrrrrrrrrrr...",
-      "..rr.rrrrrrrr.rr..",
-      "..rr.rrrrrrrr.rr.."
+      ".......OOOO.......",
+      "......YYYYYY......",
+      ".eEEEEEEEEEEEEEEe.",
+      "OEEEEEKWEEWKEEEEEO",
+      "YYEEEEEEEEEEEEEEYY",
+      "OOO..OEEEEEEO..OOO",
+      "OOO...eEEEEe...OOO",
+      "YY...OEEEEEEO...YY",
+      "......eEEEEe......",
+      ".....OEEEEEEO.....",
+      "......eEEEEe......",
+      ".....eEEEEEEe.....",
+      "..................",
+      ".................."
      ]
     },
     {
@@ -8248,20 +8248,20 @@
       }
      ],
      "dibujo": [
-      ".rr............rr.",
-      "rrr.rrr....rrr.rrr",
-      "rrrrrrrr..rrrrrrrr",
-      "rKrrrKrr..rrKrrrKr",
-      "rrrrrrrrrrrrrrrrrr",
-      ".rrrr.rrrrrr.rrrr.",
-      ".rrrr.rrrrrr.rrrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      "..rrrrrrrrrrrrrr..",
-      "..rrrrrrrrrrrrrr..",
-      "..rrrrrrrrrrrrrr..",
-      "...rrrrrrrrrrrr...",
-      "...rrrrrrrrrrrr...",
-      "....rrrrrrrrrr...."
+      "..................",
+      "..................",
+      "..................",
+      "EppppppppppppppppE",
+      "ElllKKYYKKYYKKlllE",
+      "bllllllllllllllllb",
+      "....KWKWKKWKWK....",
+      ".....YllllllY.....",
+      "......EEYYEE......",
+      "......bllllb......",
+      "......bllllb......",
+      "......bllllb......",
+      "......E.EE.E......",
+      ".....Y......Y....."
      ]
     },
     {
@@ -8341,20 +8341,20 @@
       }
      ],
      "dibujo": [
-      "PPPPPPPPPPPPPPPPPP",
-      "PpppppppPPpppppppP",
-      "PpPPPPPPPPPPPPPPpP",
-      "PpPppppppppppppPpP",
-      "PpPpPPPPPPPPPPpPpP",
-      "PpPpPKKKKKKKKPpPpP",
-      "PpPpPKKKKKKKKPpPpP",
-      "PpPpPPPPPPPPPPpPpP",
-      "PpPppppp..pppppPpP",
-      "PpPPPPPPPPPPPPPPpP",
-      "PppppppppppppppppP",
-      "PPPPPPPPPPPPPPPPPP",
-      "..................",
-      "BBBBBBBBBBBBBBBBBB"
+      "r......BBBB......r",
+      "B.....rrrrrr.....B",
+      "br......gg......rb",
+      "bB.....gGGg.....Bb",
+      "br...gYKKKKYg...rb",
+      "br...gGKKKKGg...rb",
+      "b.rYYGGGggGGGYYr.b",
+      "b..gGGGggggGGGg..b",
+      "b...gGGggggGGg...b",
+      "b....gGGggGGg....b",
+      "b......gggg......b",
+      "b.......gg.......b",
+      "bsAsAsAsAAsAsAsAsb",
+      "b..sA.s....s.As..b"
      ]
     }
    ]
@@ -8366,7 +8366,7 @@
    "aliadoQueDesbloquea": "",
    "piezaDeSion": "Campana de Medianoche",
    "fuente": "Capítulo 22 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
-   "piezaIcono": "campana",
+   "piezaIcono": "antorcha",
    "piezaTexto": "Las iglesias que rechazaron la advertencia cayeron en la amistad con el mundo; el clamor de medianoche llamó a salir al encuentro del Esposo.",
    "piezaReferencia": "Mateo 25:6",
    "niveles": [
@@ -8447,20 +8447,20 @@
       }
      ],
      "dibujo": [
-      ".....FF....FF.....",
-      "...FFFFFFFFFFFF...",
-      "..FKFFKFFFFKFFKF..",
-      "..FFFFFFFFFFFFFF..",
-      ".FFFFFFFFFFFFFFFF.",
-      "FFKFFFKFFFFKFFFKFF",
-      "FFFFFFFFFFFFFFFFFF",
-      "FFFFFFFFFFFFFFFFFF",
-      ".bbbbbbbbbbbbbbbb.",
-      "bbbbbbbbbbbbbbbbbb",
-      "bbbbbbbbbbbbbbbbbb",
-      ".bbbbbbbbbbbbbbbb.",
-      "..bbbbbbbbbbbbbb..",
-      "...bbbbbbbbbbbb..."
+      "..r.r.r.BB.r.r.r..",
+      ".SrBrBrBrrBrBrBrS.",
+      ".SGGGGGGGGGGGGGGS.",
+      ".S.gKRGGGGGGRKg.S.",
+      ".S...gGGGGGGg...S.",
+      ".S...KKKKKKKK...S.",
+      ".S.....gGGg.....S.",
+      ".S....gGGGGg....S.",
+      ".S...gGGGGGGg...S.",
+      ".S..gGGGGGGGGg..S.",
+      "BBBYGGGGGGGGGGYBBB",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     },
     {
@@ -8553,20 +8553,20 @@
       }
      ],
      "dibujo": [
-      "Y.......YY.......Y",
-      ".Y.....Y..Y.....Y.",
-      "..Y.Y.Y....Y.Y.Y..",
-      "...YYYY....YYYY...",
-      "Y.YYWWYY..YYWWYY.Y",
-      ".YYWWWWY..YWWWWYY.",
-      "YYYWWWWYYYYWWWWYYY",
-      ".YYWWWWY..YWWWWYY.",
-      "Y.YYWWYY..YYWWYY.Y",
-      "...YYYY....YYYY...",
-      "..Y.Y.Y....Y.Y.Y..",
-      ".Y.....Y..Y.....Y.",
-      "Y.......YY.......Y",
-      ".................."
+      "..................",
+      "S................S",
+      "S................S",
+      "S................S",
+      "S....CSSSSSSC....S",
+      "S.....sCaaCs.....S",
+      "S.....saaaas.....S",
+      "S.....sassas.....S",
+      "S.....KKKKKK.....S",
+      "S.....sKKKKs.....S",
+      "YY....sassas....YY",
+      "b.....saaaas.....b",
+      "b....OOOOOOOO....b",
+      ".....OOOYYOOO....."
      ]
     },
     {
@@ -8646,20 +8646,20 @@
       }
      ],
      "dibujo": [
-      "..pppppppppppppp..",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPpppPPPPpppPPp.",
-      ".pPPpPPPPPPPPpPPp.",
-      ".pPPppppppppppPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPppppppppppPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pPPpPPPPPPPPpPPp.",
-      ".pPPppppppppppPPp.",
-      ".pPPPPPPPPPPPPPPp.",
-      ".pBBBBBBBBBBBBBBp.",
-      ".pBBBBBBBBBBBBBBp.",
-      "..bbbbbbbbbbbbbb.."
+      ".....Y......Y.....",
+      "YS....G.GG.G....SY",
+      "bS.....G..G.....Sb",
+      "bS.....NVVN.....Sb",
+      "bS....NKRRKN....Sb",
+      "bS...NvKRRKvN...Sb",
+      "bS.NKWKWKKWKWKN.Sb",
+      "bSVvvvvvvvvvvvvVSb",
+      "bSvvvvvvvvvvvvvvSb",
+      "bS...NvvvvvvN...Sb",
+      "bYY...NvvvvN...YYb",
+      "bb.....NvvN.....bb",
+      "bb.....G..G.....bb",
+      "b.....Y....Y.....b"
      ]
     },
     {
@@ -8739,20 +8739,20 @@
       }
      ],
      "dibujo": [
-      "..WWWWWWWWWWWWWW..",
-      "..WWWWWWWWWWWWWW..",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      ".....WWWWWWWW.....",
-      "..WWWWWWWWWWWWWW..",
-      "..WWWWWWWWWWWWWW.."
+      "..................",
+      "WS.....WWWW.....SW",
+      "bS....CCCCCC....Sb",
+      "bS...CCCCCCCC...Sb",
+      "bS......cc......Sb",
+      "bS....cuUUuc....Sb",
+      "bS..cuUUCCUUuc..Sb",
+      "bSuuUKCccccCKUuuSb",
+      "bS..cKKKKKKKKc..Sb",
+      "bS....cccccc....Sb",
+      "bWW.....cc.....WWb",
+      "bb......CC......bb",
+      "bb......CC......bb",
+      "b.......CC.......b"
      ]
     }
    ]
@@ -8845,19 +8845,19 @@
       }
      ],
      "dibujo": [
-      "..CCCCCCCCCCCCCC..",
-      ".CCCCCCCCCCCCCCCC.",
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCCCCCCCCCCCCC",
-      ".CCCCCCCCCCCCCCCC.",
-      ".WC.WC.WCCW.CW.CW.",
-      ".WC.WC.WCCW.CW.CW.",
-      ".WC.WC.WCCW.CW.CW.",
-      "..W.WC.WCCW.CW.W..",
-      "..W.W..WCCW..W.W..",
-      "....W..W..W..W....",
-      ".......W..W.......",
       "..................",
+      "......YYYYYY......",
+      "......YYYYYY......",
+      ".....eEEEEEEe.....",
+      "OY.eEEEEEEEEEEe.YO",
+      "OYEEKKCCKKCCKKEEYO",
+      "..eEEEEEEEEEEEEe..",
+      "......KKKKKK......",
+      ".......KKKK.......",
+      "........ee........",
+      ".......eEEe.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
       ".................."
      ]
     },
@@ -8938,20 +8938,20 @@
       }
      ],
      "dibujo": [
-      "...YYYYY..YYYYY...",
-      "..Y.....YY.....Y..",
-      ".Y..SSS....SSS..Y.",
-      ".Y.SKKKS..SKKKS.Y.",
-      ".Y.SKKKS..SKKKS.Y.",
-      ".Y.SSSSS..SSSSS.Y.",
-      "..Y..S..YY..S..Y..",
-      "...YYSYY..YYSYY...",
-      ".....S......S.....",
-      "....sSs....sSs....",
-      "...ssSss..ssSss...",
-      "..sssSssssssSsss..",
-      ".sssSssssssssSsss.",
-      "ssssssssssssssssss"
+      "E...E...EE...E...E",
+      ".E.E.E.E..E.E.E.E.",
+      "..EEEEEE..EEEEEE..",
+      "E.EeEeEEEEEEeEeE.E",
+      ".EEEEEEEEEEEEEEEE.",
+      "..EeEEeEEEEeEEeE..",
+      "E.EEEEEEEEEEEEEE.E",
+      ".EEeEEEEeeEEEEeEE.",
+      "..EEEEEEEEEEEEEE..",
+      "E.EeEeEEeeEEeEeE.E",
+      ".EEEEEEEEEEEEEEEE.",
+      "..E.EE.E..E.EE.E..",
+      ".E.....E..E.....E.",
+      "E.......EE.......E"
      ]
     },
     {
@@ -9044,20 +9044,20 @@
       }
      ],
      "dibujo": [
-      ".r.....r..r.....r.",
-      ".rr...rr..rr...rr.",
-      ".rrrrrrr..rrrrrrr.",
-      ".rKrrrKr..rKrrrKr.",
-      ".rrrrrrr..rrrrrrr.",
-      ".rrWrWrr..rrWrWrr.",
-      "..rrrrr....rrrrr..",
-      ".rrrrrrr..rrrrrrr.",
-      "rrrrrrrrrrrrrrrrrr",
-      "rrr.r.rrrrrr.r.rrr",
-      "rr..r..rrrr..r..rr",
-      "r...r...rr...r...r",
-      "....r........r....",
-      "....r........r...."
+      "..OO..........OO..",
+      "..YY.OOOOOOOO.YY..",
+      ".OYYOYYYYYYYYOYYO.",
+      ".eEEEEEEEEEEEEEEe.",
+      "..eEEEEEEEEEEEEe..",
+      ".eEEEEKKEEKKEEEEe.",
+      "......eKEEKe......",
+      "....KWKWKKWKWK....",
+      "......YYOOYY......",
+      "......eEEEEe......",
+      "......eEEEEe......",
+      "......eEEEEe......",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -9137,20 +9137,20 @@
       }
      ],
      "dibujo": [
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWKWWWWKKWWWWKWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      "..WWWWWWWWWWWWWW..",
-      "...WWWWWWWWWWWW...",
-      "..rr.WWWWWWWW.rr..",
-      ".rrrr.WWWWWW.rrrr.",
-      ".rrrr.WWWWWW.rrrr.",
-      "..rr..WWWWWW..rr..",
-      "...r..WWWWWW..r...",
-      "....r.WWWWWW.r...."
+      "..................",
+      "S..YO........OY..S",
+      "S..OO........OO..S",
+      "S...sSSSSSSSSs...S",
+      "S..WaaaaaaaaaaW..S",
+      "SO.saWaaaaaaWas.OS",
+      "SYYaaaassssaaaaYYS",
+      "SYYaaaassssaaaaYYS",
+      "SOaaaaKKKKKKaaaaOS",
+      "SaaaaaaKKKKaaaaaaS",
+      "YYaaaaassssaaaaaYY",
+      "baaaaaaaaaaaaaaaab",
+      "b.sa..........as.b",
+      ".Yaa..........aaY."
      ]
     }
    ]
@@ -9243,20 +9243,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "....P........P....",
-      "...PPP......PPP...",
-      "...PKP......PKP...",
-      "....P........P....",
-      "...ppp......ppp...",
-      "..pppPPppppPPppp..",
-      ".pppPPPppppPPPppp.",
-      ".ppppPPppppPPpppp.",
-      ".pp.pPp.pp.pPp.pp.",
-      ".pp.pPp.pp.pPp.pp.",
-      ".W..pPp....pPp..W.",
-      ".W..bbb....bbb..W.",
-      "WWWWWWWWWWWWWWWWWW"
+      "....OY......YO....",
+      ".....Y......Y.....",
+      ".....Y......Y.....",
+      "....KrRRRRRRrK....",
+      "...KrKKrrrrKKrK...",
+      "YYRrrrKrrrrKrrrRYY",
+      "OOOrrrrrrrrrrrrOOO",
+      "OOO..KrrrrrrK..OOO",
+      "OY...YYYOOYYY...YO",
+      "OY..KrrrrrrrrK..YO",
+      "....KrrrrrrrrK....",
+      ".....KrrrrrrK.....",
+      "....OOOOOOOOOO....",
+      "....OOO.OO.OOO...."
      ]
     },
     {
@@ -9336,20 +9336,20 @@
       }
      ],
      "dibujo": [
-      ".....FFFFFFFF.....",
-      "....FFFFFFFFFF....",
-      "..FFFFFFFFFFFFFF..",
-      ".FFFFFFFFFFFFFFFF.",
-      ".FFFFFFFGGFFFFFFF.",
-      ".FFFEEEEEEEEEEFFF.",
-      "..FFEEEEeeEEEEFF..",
-      "..FFEEEEeeEEEEFF..",
-      "...FEEEeeeeEEEF...",
-      "....FEEeeeeEEF....",
-      ".....FEeeeeEF.....",
-      "......FEeeEF......",
-      ".......FeeF.......",
-      "........FF........"
+      "..................",
+      ".......GGGG.......",
+      ".......SSSS.......",
+      "SSSSSSSSSSSSSSSSSS",
+      "S.......SS.......S",
+      "S.......SS.......S",
+      ".S......SS......S.",
+      "SSSS....SS....SSSS",
+      "GGGG....SS....GGGG",
+      ".GG.....SS.....GG.",
+      "........SS........",
+      ".......SSSS.......",
+      ".ssssssssssssssss.",
+      ".................."
      ]
     },
     {
@@ -9442,20 +9442,20 @@
       }
      ],
      "dibujo": [
-      "..BBBBBBBBBBBBBB..",
-      ".BBLLLLLLLLLLLLBB.",
-      "BBLLLLLLLLLLLLLLBB",
-      "BBLLLLLLLLLLLLLLBB",
-      "BBBBBBBBbbBBBBBBBB",
-      ".bBBBBBBbbBBBBBBb.",
-      "..bF..........Fb..",
-      "..bFF........FFb..",
-      "...FFFF....FFFF...",
-      "...FFKF....FKFF...",
-      "...FFFF....FFFF...",
-      "...FFFFFFFFFFFF...",
-      "..FFFFFFFFFFFFFF..",
-      "..FF.FF.FF.FF.FF.."
+      ".Y......OO......Y.",
+      ".O......YY......O.",
+      ".b......YY......b.",
+      ".b...O.bBBb.O...b.",
+      ".b...YYBBBBYY...b.",
+      ".b....R.bb.R....b.",
+      ".b...bBLBBLBb...b.",
+      ".b...KKKKKKKK...b.",
+      ".b.bLBBBBBBBBLb.b.",
+      ".bLBBBBBBBBBBBBLb.",
+      ".bBBBBBBBBBBBBBBb.",
+      ".bBBBBBBBBBBBBBBb.",
+      ".bBBBBBBBBBBBBBBb.",
+      ".bYBYBYBYYBYBYBYb."
      ]
     },
     {
@@ -9537,18 +9537,18 @@
      "dibujo": [
       "..................",
       "..................",
+      "......EEEEEE......",
+      "....EEEEEEEEEE....",
+      "...bllllllllllb...",
+      "..YlllllYYlllllY..",
+      "....bKYllllYKb....",
+      "....YlllYYlllY....",
+      "........YY........",
+      ".......YllY.......",
+      ".......bllb.......",
+      "...bpppllllpppb...",
       "..................",
-      "..........KK......",
-      "..........KKK.....",
-      ".........KKKKK....",
-      ".........KKKWKK...",
-      ".....K..KKKKKKKK..",
-      "....KKKKKKKKKKKKK.",
-      "...KKKKKKKKKKKKKK.",
-      "..KKKKKKKKKKKKKK..",
-      ".KKKKKKKKKKKKKKK..",
-      "KKKKKK...KKKKK....",
-      "K.....K..K..K....."
+      ".................."
      ]
     }
    ]
@@ -9641,20 +9641,20 @@
       }
      ],
      "dibujo": [
-      "..SSSSSSSSSSSSSS..",
-      ".SSssssssssssssSS.",
-      ".SSsKKKKKKKKKKsSS.",
-      ".SSsKKKKKKKKKKsSS.",
-      ".SSsssssSSsssssSS.",
-      "..SSSSSSSSSSSSSS..",
-      "...GGG......GGG...",
-      "..GYYGGGGGGGGYYG..",
-      "..GYYGYYGGYYGYYG..",
-      "..GGGGYYGGYYGGGG..",
-      "..BB.GGGGGGGG.BB..",
-      "..bb..........bb..",
-      "..bbbbbbbbbbbbbb..",
-      "..bbbbbbbbbbbbbb.."
+      ".....YYYYYYYY.....",
+      "...GY........YG...",
+      ".......NVVN.......",
+      ".....KYvvvvYK.....",
+      "......NvvvvN......",
+      "....NVvvvvvvVN....",
+      "....NKKKKKKKKN....",
+      "....GGWGYYGWGG....",
+      "...NvvvvvvvvvvN...",
+      "..NvvvvvvvvvvvvN..",
+      "..NvvvvvvvvvvvvN..",
+      ".NvvvvvvvvvvvvvvN.",
+      "..Nv..........vN..",
+      ".Yvv..........vvY."
      ]
     },
     {
@@ -9747,20 +9747,20 @@
       }
      ],
      "dibujo": [
-      "..PPPPPPPPPPPPPP..",
-      ".PPPPPPPPPPPPPPPP.",
-      ".PPrrrrrrrrrrrrPP.",
-      ".PPrRRRRRRRRRRrPP.",
-      ".PPrRRRRRRRRRRrPP.",
-      ".PPrrrrrrrrrrrrPP.",
-      ".PPPPPPPPPPPPPPPP.",
-      ".BBBBBBBBBBBBBBBB.",
-      ".BbbbbbbBBbbbbbbB.",
-      ".Bb.....BB.....bB.",
-      ".Bb.....BB.....bB.",
-      ".Bb.....BB.....bB.",
-      ".Bb..SSSSSSSS..bB.",
-      ".BB..KKSSSSKK..BB."
+      "..YR..........RY..",
+      "...R..........R...",
+      "...R..........R...",
+      "..KNVVVVVVVVVVNK..",
+      "..KNNNKYNNYKNNNK..",
+      "...Y.KNNNNNNK.Y...",
+      "...R..KNKKNK..R...",
+      "...YKWKWKKWKWKY...",
+      "YR.R..KKKKKK..R.RY",
+      "YR.Y.KNKKKKNK.Y.RY",
+      "...RVNNKKKKNNVR...",
+      "..KNNNNNNNNNNNNK..",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -9841,19 +9841,19 @@
      ],
      "dibujo": [
       "..................",
-      "..................",
-      "..................",
-      "..................",
-      ".......WWWW.......",
-      "WWWWWWWWWWWWWWWWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      ".WWWWWWWWWWWWWWWW.",
-      "..WWWWWWWWWWWWWW..",
-      "...WWWWWWWWWWWW...",
-      "....pppppppppp....",
-      ".....SSSSSSSS.....",
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS..."
+      ".bbbbbbbbbbbbbbbb.",
+      "..CCCCCCCCCCCCCC..",
+      "..CYYYYYYYYYYYYC..",
+      "...CYYYYYYYYYYC...",
+      "....CCYYYYYYCC....",
+      ".....CCYYYYCC.....",
+      ".....CCYYYYCC.....",
+      "....CYYYYYYYYC....",
+      "...CYYYYYYYYYYC...",
+      "..CYYYYYYYYYYYYC..",
+      "..CYYYYYYYYYYYYC..",
+      ".bbbbbbbbbbbbbbbb.",
+      ".................."
      ]
     },
     {
@@ -9933,20 +9933,20 @@
       }
      ],
      "dibujo": [
-      ".....BBB..BBB.....",
-      "....BbBB..BBbB....",
-      ".....BB....BB.....",
-      "...BBBBBBBBBBBB...",
-      "..BLLLLLLLLLLLLB..",
-      ".BLLLLLLLLLLLLLLB.",
-      "BLLbLLLLLLLLLLbLLB",
-      "BLLLLLbLLLLbLLLLLB",
-      "BLLLLLLLLLLLLLLLLB",
-      "BLLbLLLLLLLLLLbLLB",
-      ".BLLLLLLLLLLLLLLB.",
-      ".BLLLLbLLLLbLLLLB.",
-      "..BBLLLLLLLLLLBB..",
-      "...BBBBBBBBBBBB..."
+      ".E..............E.",
+      ".Y..............Y.",
+      ".b..Y...YY...Y..b.",
+      ".b..E.E.YY.E.E..b.",
+      ".b..bplpllplpb..b.",
+      ".b.bllllllllllb.b.",
+      ".bplllllOOlllllpb.",
+      ".b.blKOllllOKlb.b.",
+      ".b...KKKKKKKK...b.",
+      ".b..bllllllllb..b.",
+      ".b..bllllllllb..b.",
+      ".b...bllllllb...b.",
+      ".b..............b.",
+      ".b..............b."
      ]
     }
    ]
@@ -10039,20 +10039,20 @@
       }
      ],
      "dibujo": [
-      "....YYYYYYYYYY....",
-      "...YYYYYYYYYYYY...",
-      "..YYYYYYYYYYYYYY..",
-      "...YYYYYYYYYYYY...",
-      ".YY.YYYYYYYYYY.YY.",
-      ".YY..YYYYYYYY..YY.",
       "..................",
-      "bbbbbbbbbbbbbbbbbb",
-      "bBBBBBBBBBBBBBBBBb",
-      "BBBBBBBBBBBBBBBBBB",
-      "BBBBBBBBBBBBBBBBBB",
-      "BBBBBBBBBBBBBBBBBB",
-      ".BBBBBBBBBBBBBBBB.",
-      "..bbbbbbbbbbbbbb.."
+      "......EEEEEE......",
+      "..EEEEEEEEEEEEEE..",
+      ".bllllllllllllllb.",
+      ".blllRllllllRlllb.",
+      ".blllllRllRlllllb.",
+      "......bllllb......",
+      "...EEEllllllEEE...",
+      "...Y..EEYYEE..Y...",
+      "...Y..bllllb..Y...",
+      "......bllllb......",
+      ".....bllllllb.....",
+      "..................",
+      ".................."
      ]
     },
     {
@@ -10145,20 +10145,20 @@
       }
      ],
      "dibujo": [
-      ".....KKKKKKKK.....",
-      "....KKKKKKKKKK....",
-      "...KKPPPPPPPPKK...",
-      "...KPPPPPPPPPPK...",
-      "..KKPPKKKKKKPPKK..",
-      "..KPPPPPPPPPPPPK..",
-      "..KPPPKKKKKKPPPK..",
-      "..KPPPPPPPPPPPPK..",
-      "..KKPPPPPPPPPPKK..",
-      "...KKRRRRRRRRKK...",
-      "....KKRRRRRRKK....",
-      ".....KRRRRRRK.....",
-      ".....KRRRRRRK.....",
-      "....KKKRRRRKKK...."
+      "..WC..........CW..",
+      "...C..........C...",
+      "...C..........C...",
+      "..cUCuuuuuuuuCUc..",
+      "WC.cUUCUUUUCUUc.CW",
+      "WC...cUUUUUUc...CW",
+      ".......cUUc.......",
+      ".......cUUc.......",
+      "......cUUUUc......",
+      ".....cUUUUUUc.....",
+      "...cuUUUUUUUUuc...",
+      "..cUUUUUUUUUUUUc..",
+      "..C.C........C.C..",
+      ".W..............W."
      ]
     },
     {
@@ -10238,20 +10238,20 @@
       }
      ],
      "dibujo": [
-      ".....rrRRRRrr.....",
-      "....rrRRRRRRrr....",
-      "...rrRRRRRRRRrr...",
-      "..rrRRRRRRRRRRrr..",
-      "..rrRRRRRRRRRRrr..",
-      "..rrRRRRRRRRRRrr..",
-      "...rrRRRRRRRRrr...",
-      "....rrRRRRRRrr....",
-      ".....rrRRRRrr.....",
-      "......rrRRrr......",
       "..................",
-      "...rr........rr...",
-      "..rRRr......rRRr..",
-      "...rr........rr..."
+      "....Y........Y....",
+      "..YYRYY....YYRYY..",
+      ".YRRRRRYYYYRRRRRY.",
+      ".KaaaaaaaaaaaaaaK.",
+      "..KaaaaaaaaaaaaK..",
+      ".Y.KaaKKaaKKaaK.Y.",
+      ".R.KaaaKKKKaaaK.R.",
+      ".Y.KaaaKKKKaaaK.Y.",
+      "YR...KaKKKKaK...RY",
+      "YY...KaaKKaaK...YY",
+      ".R....KKKKKK....R.",
+      "......KaaaaK......",
+      "......RRRRRR......"
      ]
     },
     {
@@ -10331,20 +10331,20 @@
       }
      ],
      "dibujo": [
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSKKKKKKKKKKKKSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSKKKKKKKKKKKKSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSKKKKKKKKKKKKSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      "..SSSSSSSSSSSSSS..",
-      ".R......RR......R.",
-      "..R....R..R....R..",
-      "...R..R....R..R...",
-      "....RR......RR....",
-      "...R..R....R..R..."
+      "..................",
+      "..................",
+      "Kr..............rK",
+      "rr..............rr",
+      ".LPPPPPPPPPPPPPPL.",
+      "KrpppppppppppppprK",
+      "Kr.LpppCppCpppL.rK",
+      "....LppppppppL....",
+      "....rrrrKKrrrr....",
+      "....KWKWKKWKWK....",
+      "......LppppL......",
+      ".......LppL.......",
+      "..................",
+      ".................."
      ]
     }
    ]
@@ -10437,20 +10437,20 @@
       }
      ],
      "dibujo": [
-      ".....Y......Y.....",
-      "....SSS....SSS....",
-      "...SSSSS..SSSSS...",
-      ".S.SKSKS..SKSKS.S.",
-      ".SSSSSSS..SSSSSSS.",
-      ".SKSSKSSKKSSKSSKS.",
-      "SSSSSSSSSSSSSSSSSS",
-      "SKSKSSKSKKSKSSKSKS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SKSSKSKSSSSKSKSSKS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SsSKSSSKSSKSSSKSsS",
-      "SSSSSSSSSSSSSSSSSS",
-      "ssssssssssssssssss"
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".KvvvvvvvvvvvvvvK.",
+      ".KNNNWNNNNNNWNNNK.",
+      ".....KNNNNNNK.....",
+      "......KNWWNK......",
+      ".....KKKKKKKK.....",
+      "WC....KNNNNK....CW",
+      "WC....KNNNNK....CW",
+      ".....OOOOOOOO.....",
+      ".....OWOWWOWO.....",
+      ".....W.W..W.W....."
      ]
     },
     {
@@ -10543,20 +10543,20 @@
       }
      ],
      "dibujo": [
-      "....CCCCCCCCCC....",
-      "...CCCCCCCCCCCC...",
-      "..CCCCCCCCCCCCCC..",
-      "..CCCCCCCCCCCCCC..",
-      "..CCCCCCCCCCCCCC..",
-      "..CCCCCCCCCCCCCC..",
-      "..CCCCCCCCCCCCCC..",
-      "..CCCCCCCCCCCCCC..",
       "..................",
-      "..ssssssssssssss..",
-      "..ssssssssssssss..",
-      "..ssssssssssssss..",
-      "..ssssssssssssss..",
-      ".ssssssssssssssss."
+      "..................",
+      "........YY........",
+      "........RR........",
+      "....KVVVNNVVVK....",
+      "..YVNNNNNNNNNNVY..",
+      "..KNNNONNNNONNNK..",
+      "YVNNNNNNYYNNNNNNVY",
+      ".KNNNNNNYYNNNNNNK.",
+      "KNNNNNNNNNNNNNNNNK",
+      "KNNNNNNNNNNNNNNNNK",
+      ".KNNNNNNNNNNNNNNK.",
+      ".R.R..........R.R.",
+      "Y................Y"
      ]
     },
     {
@@ -10636,20 +10636,20 @@
       }
      ],
      "dibujo": [
-      "...RRRRRRRRRRRR...",
-      "..RrrrrrRRrrrrrR..",
-      ".RrrrrrrRRrrrrrrR.",
-      ".RrrWWWWRRWWWWrrR.",
-      ".RrrWWWWRRWWWWrrR.",
-      "..RrrrrrRRrrrrrR..",
-      "...RRRRRRRRRRRR...",
-      "....RRRrrrrRRR....",
-      ".....RRrrrrRR.....",
-      "SSS...RRrrRR...SSS",
-      ".SS...SRrrRS...SS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS.."
+      "..................",
+      ".....YYYYYYYY.....",
+      "...EY........YE...",
+      "...Y...bppb...Y...",
+      "YEEEEEpllllpEEEEEY",
+      ".YEEEEKWRRWKEEEEY.",
+      ".YEEElKWRRWKlEEEY.",
+      ".YEEllllllllllEEY.",
+      "..YElKKKKKKKKlEY..",
+      "..YllllllllllllY..",
+      "..bbllbllllbllbb..",
+      "..bllllllllllllb..",
+      ".bllllllllllllllb.",
+      ".Yll..........llY."
      ]
     },
     {
@@ -10729,20 +10729,20 @@
       }
      ],
      "dibujo": [
-      ".CCCCCCCCCCCCCCCC.",
-      ".C.....CCCC.....C.",
-      ".C.....CCCC.....C.",
-      ".C.....CCCC.....C.",
-      ".C.....CCCC.....C.",
-      ".C.....CCCC.....C.",
-      ".C.CCCCCCCCCCCC.C.",
-      ".C.CCCCCCCCCCCC.C.",
-      ".C.CCCCCCCCCCCC.C.",
-      ".CCCCCCCCCCCCCCCC.",
-      "..CCCCCCCCCCCCCC..",
-      "...CCCCCCCCCCCC...",
-      "....CCCCCCCCCC....",
-      "..CCCCCCCCCCCCCC.."
+      "......YR..RY......",
+      "......RR..RR......",
+      ".......KrrK.......",
+      "......YrrrrY......",
+      ".....KCrrrrCK.....",
+      ".....RYrrrrYR.....",
+      ".KrrrYrrrrrrYrrrK.",
+      "YrrrrRrrrrrrRrrrrY",
+      ".KrrrYrrrrrrYrrrK.",
+      ".....RYrrrrYR.....",
+      ".......KrrK.......",
+      "......YrrrrY......",
+      ".......KrrK.......",
+      ".sAsAsAsAAsAsAsAs."
      ]
     }
    ]
@@ -10836,19 +10836,19 @@
      ],
      "dibujo": [
       "..................",
-      ".....Y......Y.....",
-      "....YGY....YGY....",
-      "..Y.YGY.YY.YGY.Y..",
-      ".YGYYGYYGGYYGYYGY.",
-      "YGGYYGYYGGYYGYYGGY",
-      "GYGYYGYYGGYYGYYGYG",
-      "GYGGYGYGYYGYGYGGYG",
-      "GGGGYGGGYYGGGYGGGG",
-      ".GGGGGGGGGGGGGGGG.",
-      "..GGEEEEEEEEEEGG..",
-      "...GEUUUUUUUUEG...",
-      "....EEEEEEEEEE....",
-      "......BBBBBB......"
+      ".Y..............Y.",
+      "Eb..............bE",
+      "bbppppppppppppppbb",
+      "EbllllKWCCWKllllbE",
+      "EbllllKWCCWKllllbE",
+      ".b...blbbbblb...b.",
+      ".b....blbblb....b.",
+      ".b.....bbbb.....b.",
+      ".b....blbblb....b.",
+      ".b....bbbbbb....b.",
+      ".b....blbblb....b.",
+      ".b....bllllb....b.",
+      ".b....E.EE.E....b."
      ]
     },
     {
@@ -10941,20 +10941,20 @@
       }
      ],
      "dibujo": [
-      "...rrrrrrrrrrrr...",
-      "..rRRRRRRRRRRRRr..",
-      ".rRRRRRRRRRRRRRRr.",
-      ".rRRRrrrrrrrrRRRr.",
-      "..rRRRRRrrRRRRRr..",
-      "...rRRRRRRRRRRr...",
-      "....rRRRRRRRRr....",
-      ".rr..rRRRRRRr..rr.",
-      "rRRr..rRRRRr..rRRr",
-      "rRRRr.rRRRRr.rRRRr",
-      ".rRRRrrRRRRrrRRRr.",
-      "..rRRRRRRRRRRRRr..",
-      "...rRRRRRRRRRRr...",
-      "....rrrrrrrrrr...."
+      "R.....R.RR.R.....R",
+      "Y......R..R......Y",
+      "bR.....KVVK.....Rb",
+      "b......KNNK......b",
+      "b......KYYK......b",
+      "b....KYNNNNYK....b",
+      "b.....KNNNNK.....b",
+      "b.....KKKKKK.....b",
+      "b.....WNNNNW.....b",
+      "b....KNNNNNNK....b",
+      "b....KNNNNNNK....b",
+      "b....KNNNNNNK....b",
+      "b...OOOOYYOOOO...b",
+      "b...OYOY..YOYO...b"
      ]
     },
     {
@@ -11035,18 +11035,18 @@
      ],
      "dibujo": [
       "..................",
-      "..W............W..",
-      ".WWW...WWWW...WWW.",
-      "WWWWW.WWWWWW.WWWWW",
-      "WWWPPPPPPPPPPPPWWW",
-      "WWPPPPPPPPPPPPPPWW",
-      ".WPPPpPPPPPPpPPPW.",
-      "..PPPpPPPPPPpPPP..",
-      "..PPPpPPPPPPpPPP..",
-      "..PPPpPPPPPPpPPP..",
-      "..pPPpPPPPPPpPPp..",
-      "...ppppPPPPpppp...",
-      "..................",
+      ".......YRRY.......",
+      ".......RRRR.......",
+      "........KK........",
+      "......KWCCWK......",
+      "...Y.KKWCCWKK.Y...",
+      "...RKNNKNNKNNKR...",
+      "...YNNNNNNNNNNY...",
+      "...R.KKNNNNKK.R...",
+      "...Y..KNNNNK..Y...",
+      "...R....KK....R...",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As...",
       ".................."
      ]
     },
@@ -11127,20 +11127,20 @@
       }
      ],
      "dibujo": [
-      ".....YYYYYYYY.....",
-      "....YYYYYYYYYY....",
-      "...YYYYYYYYYYYY...",
-      "..YYYYYYYYYYYYYY..",
-      ".YYYYYYYYYYYYYYYY.",
-      ".YYYYYYYYYYYYYYYY.",
-      "YYYYYYYYYYYYYYYYYY",
-      "YYYYYYYYYYYYYYYYYY",
-      "YYYYYYYYYYYYYYYYYY",
-      "YgYYYYYgYYgYYYYYgY",
-      "YYYYYYYYYYYYYYYYYY",
-      "gYYYgYYYggYYYgYYYg",
-      "YYYYYYYYYYYYYYYYYY",
-      "gggggggggggggggggg"
+      ".....YO....OY.....",
+      ".....OO....OO.....",
+      "...Y..sSSSSs..Y...",
+      "...YOYaaaaaaYOY...",
+      "..saOYaaaaaaYOas..",
+      ".saaaOKKKKKKOaaas.",
+      "......OaaaaO......",
+      ".......KKKK.......",
+      ".......saas.......",
+      ".......KKKK.......",
+      ".......saas.......",
+      ".......KSSK.......",
+      ".......SKKS.......",
+      ".................."
      ]
     }
    ]
@@ -11234,18 +11234,18 @@
      ],
      "dibujo": [
       "..................",
-      "..................",
-      "SS.....SSSS.....SS",
-      "SSS...SSSSSS...SSS",
-      ".SSS.SSS..SSS.SSS.",
-      "..SSSSS....SSSSS..",
-      "...SSS......SSS...",
-      "..SSSSS....SSSSS..",
-      ".SSS.SSS..SSS.SSS.",
-      "SSS...SSSSSS...SSS",
-      "SS.....SSSS.....SS",
-      "..................",
-      "..................",
+      "S................S",
+      "S....KKKKKKKK....S",
+      "S...K........K...S",
+      "S.......LL.......S",
+      "S......LppL......S",
+      "S....Y.LppL.Y....S",
+      "S....LPppppPL....S",
+      "S...LpKKKKKKpL...S",
+      "S..rrrrKKKKrrrr..S",
+      "KK..LppppppppL..KK",
+      "b...LppppppppL...b",
+      "b...LppppppppL...b",
       ".................."
      ]
     },
@@ -11339,20 +11339,20 @@
       }
      ],
      "dibujo": [
-      "....SSSSSSSSSS....",
-      "....SSSSSSSSSS....",
-      "....SSSS..SSSS....",
-      ".....SS....SS.....",
-      "SSSSSSSSSSSSSSSSSS",
-      ".sSSSSSSSSSSSSSSs.",
-      "S.S..SSS..SSS..S.S",
-      "S.S..S.S..S.S..S.S",
-      "S.S..S.S..S.S..S.S",
-      "S.S..S.S..S.S..S.S",
-      "SSS..S.S..S.S..SSS",
-      ".S...SSS..SSS...S.",
-      ".....S......S.....",
-      "..SSSSSSSSSSSSSS.."
+      "..................",
+      ".......B..B.......",
+      ".......rBBr.......",
+      ".......gGGg.......",
+      "......KRGGRK......",
+      "..B.gYGGGGGGYg.B..",
+      "..rYGKKKKKKKKGYr..",
+      "..BGGGWGGGGWGGGB..",
+      "..r.gGGGGGGGGg.r..",
+      "..B...gGGGGg...B..",
+      "..r....gGGg....r..",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     },
     {
@@ -11432,20 +11432,20 @@
       }
      ],
      "dibujo": [
-      "..Y..Y..YY..Y..Y..",
-      "...Y.Y.Y..Y.Y.Y...",
-      "....YYY....YYY....",
-      "YYYYYYYYYYYYYYYYYY",
-      "....YYY....YYY....",
-      "...Y.Y.Y..Y.Y.Y...",
-      "..Y..Y..YY..Y..Y..",
-      "SSSSSSSSSSSSSSSSSS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SssSSSssSSssSSSssS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SSSSSSSSSSSSSSSSSS",
-      "SssSSSssSSssSSSssS",
-      "SSSSSSSSSSSSSSSSSS"
+      "..................",
+      "......OY..YO......",
+      ".......Y..Y.......",
+      ".......Y..Y.......",
+      "......KrRRrK......",
+      ".....OrrRRrrO.....",
+      "...YYKRrrrrRKYY...",
+      "...O.OrrrrrrO.O...",
+      "...O..KKKKKK..O...",
+      ".....OrKKKKrO.....",
+      "......KrrrrK......",
+      "......KrrrrK......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -11525,20 +11525,20 @@
       }
      ],
      "dibujo": [
-      "...PPPPPPPPPPPP...",
-      "..PPPPPPPPPPPPPP..",
-      "..PPPPPPPPPPPPPP..",
-      "..PPKKPKKKKPKKPP..",
-      "..PPKKPKKKKPKKPP..",
-      "..PPPPPPPPPPPPPP..",
-      "...PPPKPKKPKPPP...",
-      "....PPPPPPPPPP....",
-      "....PWPWPPWPWP....",
-      "....PPPPPPPPPP....",
-      ".PP.PPPPPPPPPP.PP.",
-      "PP..SSSSSSSSSS..PP",
-      "P...SSSSSSSSSS...P",
-      "...SSSSSSSSSSSS..."
+      ".K..............K.",
+      ".W.....W..W.....W.",
+      ".bK....K..K....Kb.",
+      ".b.....K..K.....b.",
+      ".b.....rYYr.....b.",
+      ".b.....KWWK.....b.",
+      ".b..KK.KWWK.KK..b.",
+      ".b..WWKKKKKKWW..b.",
+      ".b..WWWKKKKWWW..b.",
+      ".bYYKKOOOOOOKKYYb.",
+      ".bOOOOOOOOOOOOOOb.",
+      ".bOOOOOOOOOOOOOOb.",
+      ".b..............b.",
+      ".b..............b."
      ]
     }
    ]
@@ -11631,20 +11631,20 @@
       }
      ],
      "dibujo": [
-      ".......GGGG.......",
-      "......GYYYYG......",
-      "......GYGGYG......",
-      ".....KKKKKKKK.....",
-      "....KKFFKKFFKK....",
-      "....KFKFKKFKFK....",
-      "....KKFFKKFFKK....",
-      ".....KKKKKKKK.....",
-      "....KKKKKKKKKK....",
-      "....KKBKKKKBKK....",
-      "...BKKBKKKKBKKB...",
-      ".....KKBBBBKK.....",
-      ".....KKB..BKK.....",
-      "....bbbb..bbbb...."
+      ".....OOOOOOOO.....",
+      "...YO........OY...",
+      ".....O..ee..O.....",
+      "OY...WYEEEEYW...YO",
+      "OY....YEEEEY....YO",
+      ".......KKKK.......",
+      "....eEKKKKKKEe....",
+      "...eEKKKKKKKKEe...",
+      "....eEEEEEEEEe....",
+      ".eEEEKKKKKKKKEEEe.",
+      ".eEEEEEEEEEEEEEEe.",
+      ".eEEEKKKKKKKKEEEe.",
+      ".eEEEEEEEEEEEEEEe.",
+      ".aaaaaaaaaaaaaaaa."
      ]
     },
     {
@@ -11737,20 +11737,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "..GGGGGGGGGGGGGG..",
-      ".GYYYYYYYYYYYYYYG.",
-      ".GYSSSSSSSSSSSSYG.",
-      ".GYSssssssssssSYG.",
-      ".GYSsKKKKKKKKsSYG.",
-      ".GYSsKKKKKKKKsSYG.",
-      ".GYSssssssssssSYG.",
-      ".GYSSSSSSSSSSSSYG.",
-      ".GYYYYYYYYYYYYYYG.",
-      "..GGGGGGGGGGGGGG..",
-      "....r........r....",
-      "...rrr......rrr...",
-      "..rrrrr....rrrrr.."
+      "r................r",
+      "B................B",
+      "b.....B....B.....b",
+      "b......r..r......b",
+      "b......gYYg......b",
+      "b......gGGg......b",
+      "b....gYGWWGYg....b",
+      "b....KWGBBGWK....b",
+      "b..gYGGGBBGGGYg..b",
+      "bYYGGGKKKKKKGGGYYb",
+      "bBGGGGWGGGGWGGGGBb",
+      "OOOOOOBBOOBBOOOOOO",
+      "OBOBOB..OO..BOBOBO",
+      "B.B.B...BB...B.B.B"
      ]
     },
     {
@@ -11830,20 +11830,20 @@
       }
      ],
      "dibujo": [
-      "..CCCCCCCCCCCCCC..",
-      ".C..............C.",
-      "C................C",
-      "C.....CCCCCC.....C",
-      "C....C......C....C",
-      "C....C.CCCC.C....C",
-      "C....C..CC..C....C",
-      "C....C.CCCC.C....C",
-      "C.....CC..CC.....C",
-      "C................C",
-      ".C..............C.",
-      "..CCCCCCCCCCCCCC..",
       "..................",
-      ".................."
+      ".YYG..........GYY.",
+      ".bGG..........GGb.",
+      ".b.G..........G.b.",
+      ".bVvVVVVVVVVVVvVb.",
+      ".bvvvvvvvvvvvvvvb.",
+      ".bGGvYvvvvvvYvGGb.",
+      ".b...NNvvvvNN...b.",
+      ".b......NN......b.",
+      ".b......NN......b.",
+      ".b....NVvvVN....b.",
+      ".b.NVVvvvvvvVVN.b.",
+      ".b..Nv......vN..b.",
+      ".b.Yvv......vvY.b."
      ]
     },
     {
@@ -11923,20 +11923,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "..................",
-      ".....pp....pp.....",
-      "....pppp..pppp....",
-      "...pppppppppppp...",
-      "..pppppppppppppp..",
-      ".pppppppppppppppp.",
-      "pppppppFFFFppppppp",
-      "ppppppFFFFFFpppppp",
-      "pppppppFFFFppppppp",
-      ".pppppppppppppppp.",
-      "..pppppPPPPppppp..",
-      "...pppppppppppp...",
-      "..pppppPPPPppppp.."
+      ".K..............K.",
+      ".W..............W.",
+      ".bK..WWWWWWWW..Kb.",
+      ".b.KW........WK.b.",
+      ".b....rYYYYr....b.",
+      ".b....ROOOOR....b.",
+      ".b..W.rOOOOr.W..b.",
+      ".b..K.KKKKKK.K..b.",
+      ".b..W..KKKK..W..b.",
+      ".b..K..rOOr..K..b.",
+      ".b..W.rOOOOr.W..b.",
+      ".b..K.rOOOOr.K..b.",
+      ".b....KS..SK....b.",
+      ".b....SK..KS....b."
      ]
     }
    ]
@@ -12029,20 +12029,20 @@
       }
      ],
      "dibujo": [
-      ".....SSSSSSSS.....",
-      "....S........S....",
-      "...S..........S...",
-      "...S..........S...",
-      "...S..........S...",
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSsSSSSSSSSsSSS.",
-      ".SSSsKSSSSSSKsSSS.",
-      "SSSSSSSSSSSSSSSSSS",
-      "SSSSSSSSSSSSSSSSSS",
-      "sSSSSSSSSSSSSSSSSs",
-      "ssssssssssssssssss"
+      ".Y......OO......Y.",
+      ".O......YY......O.",
+      ".bLLLLLLBBLLLLLLb.",
+      ".bBBBBKKBBKKBBBBb.",
+      "ObBBBBBKBBKBBBBBbO",
+      "Yb....bBBBBb....bY",
+      "Ob..KWKWKKWKWK..bO",
+      "Yb....bBBBBb....bY",
+      "Ob....bBBBBb....bO",
+      "Yb....bBBBBb....bY",
+      ".b....bBBBBb....b.",
+      ".b....Y.YY.Y....b.",
+      ".b...O......O...b.",
+      ".b..............b."
      ]
     },
     {
@@ -12135,20 +12135,20 @@
       }
      ],
      "dibujo": [
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS...",
-      "..SS..........SS..",
-      "..SS..........SS..",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      "..FFF........FFF..",
-      "..FFKF......FKFF..",
-      "..FFFFFF..FFFFFF..",
-      ".SFFFFFFFFFFFFFFS.",
-      "SSSFFFFFFFFFFFFSSS",
-      ".S.FFFFFFFFFFFF.S.",
-      ".S.bbbbbbbbbbbb.S.",
-      ".S.bbbbbbbbbbbb.S."
+      "RRR............RRR",
+      ".Y.R..........R.Y.",
+      ".bRrrrrrrrrrrrrRb.",
+      ".brYYrrrrrrrrYYrb.",
+      ".brrRrrKWWKrrRrrb.",
+      ".b..R.KKWWKK.R..b.",
+      ".b...RrKKKKrR...b.",
+      ".b....KKKKKK....b.",
+      ".b.....KKKK.....b.",
+      ".b....KrKKrK....b.",
+      ".b....KKKKKK....b.",
+      ".b....KrrrrK....b.",
+      ".b....RrRRrR....b.",
+      ".b....R....R....b."
      ]
     },
     {
@@ -12228,20 +12228,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "..................",
-      "......PPPPPP......",
-      ".....PPYYYYPP.....",
-      "....PPYYYYYYPP....",
-      "....PPYYYYYYPP....",
-      "....PPYYYYYYPP....",
-      ".....PPYYYYPP.....",
-      ".....GGGGGGGG.....",
-      "......G....G......",
-      "......G....G......",
-      ".....EG....GE.....",
-      "....EEG....GEE....",
-      ".EEEEEEEEEEEEEEEE."
+      "K.......WW.......K",
+      "W.......KK.......W",
+      "b..K.rYYOOYYr.K..b",
+      "b....KOOOOOOK....b",
+      "b..W.rOOOOOOr.W..b",
+      "b..K.rOrOOrOr.K..b",
+      "b..WYOrOOOOrOYW..b",
+      "b..KOrOOOOOOrOK..b",
+      "b..WrOOrOOrOOrW..b",
+      "b..KOOrOOOOrOOK..b",
+      "b.rOOrOOOOOOrOOr.b",
+      "bsAsAsAsAAsAsAsAsb",
+      "b..sA.s....s.As..b",
+      "b................b"
      ]
     },
     {
@@ -12321,20 +12321,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "..V..V.V..V.V..V..",
-      ".VVVVVVVVVVVVVVVV.",
-      "VVVVVVVVVVVVVVVVVV",
-      "VVWVVVWVVVVWVVVWVV",
-      "VVKVVVKVVVVKVVVKVV",
-      "VVVVVVVVVVVVVVVVVV",
-      ".VVVKKKVVVVKKKVVV.",
-      "..VVKWKVVVVKWKVV..",
-      "...VVVVVVVVVVVV...",
-      ".V..VVVVVVVVVV..V.",
-      "VV..VV.VVVV.VV..VV",
-      "V...V...VV...V...V",
-      ".................."
+      ".......rBBr.......",
+      ".S.....rrrr.....S.",
+      ".S.....gGGg.....S.",
+      ".S..KKWWKKWWKK..S.",
+      ".S.....gGGg.....S.",
+      ".S...gKKKKKKg...S.",
+      ".S..gGgKKKKgGg..S.",
+      ".S..ggGGGGGGgg..S.",
+      ".S.ggGGgGGgGGgg.S.",
+      ".S.gGGgGGGGgGGg.S.",
+      "BBBGGgGGGGGGgGGBBB",
+      ".bGGgGGgGGgGGgGGb.",
+      ".bGgGGgGGGGgGGgGb.",
+      ".KS............SK."
      ]
     }
    ]
@@ -12427,20 +12427,20 @@
       }
      ],
      "dibujo": [
-      "...ssssssssssss...",
-      "..ssSSSSSSSSSSss..",
-      ".ssSSSSSSSSSSSSss.",
-      ".ssSSSSSSSSSSSSss.",
-      "..ssssssssssssss..",
-      ".....Y......Y.....",
-      "....YY......YY....",
-      "...YYY......YYY...",
-      "....YYY....YYY....",
-      ".....Y......Y.....",
       "..................",
-      "cccccccCCCCccccccc",
-      "CCcCCCCCCCCCCCCcCC",
-      "ccCCCCccCCccCCCCcc"
+      "..Y...Y....Y...Y..",
+      "..R.R.R.YY.R.R.R..",
+      "..KrrrrrrrrrrrrK..",
+      "...KKRrrrrrrRKK...",
+      "...Y.KrrrrrrK.Y...",
+      "...R..KrrrrK..R...",
+      "...Y.KKKKKKKK.Y...",
+      "...R.KrrrrrrK.R...",
+      "...YrrrrrrrrrrY...",
+      "..KRrrrrrrrrrrRK..",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As...",
+      ".................."
      ]
     },
     {
@@ -12533,20 +12533,20 @@
       }
      ],
      "dibujo": [
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWKKWWKKKKWWKKWW.",
-      ".WWKWWWKWWKWWWKWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWKKKKKKKKWWWW.",
-      ".WWWWKWWWWWWKWWWW.",
-      "..WWWWKKKKKKWWWW..",
-      "...WWWWWWWWWWWW...",
-      "..WW.WWWWWWWW.WW..",
-      ".WW..WWWWWWWW..WW.",
-      "WW....WWWWWW....WW",
-      "W......WWWW......W",
-      ".................."
+      "........OO........",
+      "O.......YY.......O",
+      "b.......YY.......b",
+      "b.OYYYYYrrYYYYYO.b",
+      "b.OYYYYrrrrYYYYO.b",
+      "b..OYYRrrrrRYYO..b",
+      "bOYYrrrrKKrrrrYYOb",
+      "b.OYrrrrKKrrrrYO.b",
+      "b.OrrrrKKKKrrrrO.b",
+      "b...KrrKKKKrrK...b",
+      "b...KrrKKKKrrK...b",
+      "b....KrrrrrrK....b",
+      "b.....Kr..rK.....b",
+      "b....Orr..rrO....b"
      ]
     },
     {
@@ -12626,20 +12626,20 @@
       }
      ],
      "dibujo": [
-      "VV.VV.VV..VV.VV.VV",
-      "VVVVVVVVVVVVVVVVVV",
-      "VKVVKVVKVVKVVKVVKV",
-      "VVVVVVVVVVVVVVVVVV",
-      ".VV.VV.VVVV.VV.VV.",
-      "VVVVVVVVVVVVVVVVVV",
-      "VKVVKVVKVVKVVKVVKV",
-      "VVVVVVVVVVVVVVVVVV",
-      "vvvvvvvvvvvvvvvvvv",
-      "vKvvKvvKvvKvvKvvKv",
-      "vvvvvvvvvvvvvvvvvv",
-      ".vv.vv.vvvv.vv.vv.",
-      ".vv.vv.vvvv.vv.vv.",
-      ".................."
+      ".......WYYW.......",
+      ".S......YY......S.",
+      ".S......YY......S.",
+      ".S.....KssK.....S.",
+      ".S...KRssssRK...S.",
+      ".SW.KssssssssK.WS.",
+      ".SYAsKKKKKKKKsAYS.",
+      ".SWsssWssssWsssWS.",
+      ".SYssKKKKKKKKssYS.",
+      ".SWssssssssssssWS.",
+      "WWW..KKKKKKKK..WWW",
+      ".b....KssssK....b.",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -12719,20 +12719,20 @@
       }
      ],
      "dibujo": [
-      "....YYYYYYYYYY....",
-      "...YGGGGGGGGGGY...",
-      "..YGGYYYYYYYYGGY..",
-      ".YGGYGGGGGGGGYGGY.",
-      ".YGGYGGGGGGGGYGGY.",
-      ".YGGYYYYGGYYYYGGY.",
-      ".YGGGGGGGGGGGGGGY.",
-      "..YGGGGGGGGGGGGY..",
-      "...YYYYYYYYYYYY...",
-      "...B..........B...",
-      "..BB..........BB..",
-      ".BBBB........BBBB.",
-      "BBBBBBBBBBBBBBBBBB",
-      ".................."
+      ".......OOOO.......",
+      "......YYYYYY......",
+      "......KrrrrK......",
+      "...OYRrrrrrrRYO...",
+      "...KrrYrrrrYrrK...",
+      "YRRrrKKKKKKKKrrRRY",
+      "..KrrrrrrrrrrrrK..",
+      "......OKKKKO......",
+      ".......KrrK.......",
+      ".......OKKO.......",
+      ".......KrrK.......",
+      "......OKKKKO......",
+      ".......KrrK.......",
+      ".......YYYY......."
      ]
     }
    ]
@@ -12825,20 +12825,20 @@
       }
      ],
      "dibujo": [
-      ".....KKKKKKKK.....",
-      "....KKWWWWWWKK....",
-      "...KKWWWWWWWWKK...",
-      "..KKWWWWWWWWWWKK..",
-      ".KKWWWWWWWWWWWWKK.",
-      ".KWWWWWWWWWWWWWWK.",
-      ".KWWWWWWKKWWWWWWK.",
-      ".KWWWWWKKKKWWWWWK.",
-      ".KWWWWKKKKKKWWWWK.",
-      ".KKWWWWKKKKWWWWKK.",
-      "..KKWWWWWWWWWWKK..",
-      "...KKWWWWWWWWKK...",
-      "....KKWWWWWWKK....",
-      ".....KKKKKKKK....."
+      "G................G",
+      "Y................Y",
+      "b................b",
+      "b.......NN.......b",
+      "b.....NVvvVN.....b",
+      "b...Y.KRvvRK.Y...b",
+      "b..NGKKKKKKKKGN..b",
+      "b..NYvKKKKKKvYN..b",
+      "b...GKKKKKKKKG...b",
+      "b...YvvvvvvvvY...b",
+      "b...G.NvvvvN.G...b",
+      "b.....KS..SK.....b",
+      "b.....SK..KS.....b",
+      "b................b"
      ]
     },
     {
@@ -12931,20 +12931,20 @@
       }
      ],
      "dibujo": [
-      "....PPPPPPPPPP....",
-      "...PPPPPPPPPPPP...",
-      "...PPKPPKKPPKPP...",
-      "...PPPPPPPPPPPP...",
-      "....PPPPPPPPPP....",
-      "...pPPPPPPPPPPp...",
-      "..pPPPPpPPpPPPPp..",
-      ".pPPPPPpPPpPPPPPp.",
-      "Lp.PPPPPppPPPPP.pL",
-      "L..pPPPpPPpPPPp..L",
-      "L..PPPPPppPPPPP..L",
-      "L..PPPpPPPPpPPP..L",
-      "L...pPPPPPPPPp...L",
-      "L...pppppppppp...L"
+      "..................",
+      "..................",
+      "......GGGGGG......",
+      "........GG........",
+      "YY......NN......YY",
+      ".G....NVvvVN....G.",
+      ".G...RNvvvvNR...G.",
+      "..GVVNvvvvvvNVVG..",
+      "...NNvvNvvNvvNN...",
+      ".....NNvvvvNN.....",
+      "......NvvvvN......",
+      "........NN........",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -13024,20 +13024,20 @@
       }
      ],
      "dibujo": [
-      "..GGGGGGGGGGGGGG..",
-      ".GYYYYYYYYYYYYYYG.",
-      "GYYGGGGGGGGGGGGYYG",
-      "GYGYYYYYYYYYYYYGYG",
-      "GYGYGGGGGGGGGGYGYG",
-      "GYGYGYYYYYYYYGYGYG",
-      "GYGYYGGGGGGGGYYGYG",
-      "GYYGGYYYYYYYYGGYYG",
-      ".GYYYYYYYYYYYYYYG.",
-      "..GGGGGGGGGGGGGG..",
-      "...r..r....r..r...",
-      "...rr.rr..rr.rr...",
-      "...rr.rr..rr.rr...",
-      "....rrrr..rrrr...."
+      "........WW........",
+      ".S......YY......S.",
+      ".S......YY......S.",
+      ".S.....UccU.....S.",
+      ".S..KKCccccCKK..S.",
+      ".S...KccccccK...S.",
+      ".S.WCKKKKKKKKCW.S.",
+      ".S..UccccccccU..S.",
+      ".SWCcKKKKKKKKcCWS.",
+      ".S.UccccccccccU.S.",
+      "WWWccccccccccccWWW",
+      ".bYcYcYcYYcYcYcYb.",
+      ".bY............Yb.",
+      ".................."
      ]
     },
     {
@@ -13117,20 +13117,20 @@
       }
      ],
      "dibujo": [
-      "..Y.Y.Y.YY.Y.Y.Y..",
-      "..YYYYYYYYYYYYYY..",
-      "...bbbbbbbbbbbb...",
-      "..bFFFFFFFFFFFFb..",
-      "..bFKFFKFFKFFKFb..",
-      "..bFFFFFFFFFFFFb..",
-      "...bFFFFFFFFFFb...",
-      "..bbbbbbbbbbbbbb..",
-      ".bbbPPPPPPPPPPbbb.",
-      ".bbPPPPPPPPPPPPbb.",
-      ".bbPPFFFFFFFFPPbb.",
-      ".bb.PPPPPPPPPP.bb.",
-      ".bb.PP......PP.bb.",
-      ".bb.PP......PP.bb."
+      "........YY........",
+      "........RR........",
+      ".......KrrK.......",
+      "YR....YrrrrY....RY",
+      "YR...KrrrrrrK...RY",
+      "...KrrrrrrrrrrK...",
+      "..KrrrrrYYrrrrrK..",
+      "...KrrrrYYrrrrK...",
+      ".....KrrrrrrK.....",
+      "......KrrrrK......",
+      ".......KrrK.......",
+      "..................",
+      "..................",
+      ".................."
      ]
     }
    ]
@@ -13223,20 +13223,20 @@
       }
      ],
      "dibujo": [
-      ".......WWWW.......",
-      "......WWWWWW......",
-      ".....WWWWWWWW.....",
-      "..FF.WWWWWWWW.FF..",
-      ".FFFF.WWWWWW.FFFF.",
-      ".FFKF..WWWW..FKFF.",
-      ".FFFF...WW...FFFF.",
-      "..FFFFFF..FFFFFF..",
-      ".PPPPPPPPPPPPPPPP.",
-      "PPPPPPPPPPPPPPPPPP",
-      "PPP.PPPPPPPPPP.PPP",
-      ".P..PPP....PPP..P.",
-      ".P..bb......bb..P.",
-      ".bb.bb......bb.bb."
+      "..................",
+      "S.....YYYYYY.....S",
+      "S.......YY.......S",
+      "S...W...UU...W...S",
+      "S...YKKCccCKKY...S",
+      "S....YKccccKY....S",
+      "S...UccccccccU...S",
+      "S..UcKKKKKKKKcU..S",
+      "S...UccccccccU...S",
+      "S...UccccccccU...S",
+      "WW...UccccccU...WW",
+      "b....YYY..YYY....b",
+      "b....Y......Y....b",
+      ".................."
      ]
     },
     {
@@ -13329,20 +13329,20 @@
       }
      ],
      "dibujo": [
-      "..GGGGGGGGGGGGGG..",
-      ".GYYYYYYYYYYYYYYG.",
-      ".GYYGGGGGGGGGGYYG.",
-      ".GYYGYYYYYYYYGYYG.",
-      ".GYYGGGGGGGGGGYYG.",
-      ".GYYYYYYYYYYYYYYG.",
-      "..GGGGGGGGGGGGGG..",
-      ".....B......B.....",
-      "....BB......BB....",
-      "...BBBB....BBBB...",
-      "..BBBBBB..BBBBBB..",
-      ".BBbbbbbBBbbbbbBB.",
-      "BBbbBBbbBBbbBBbbBB",
-      "BbBBBBBBbbBBBBBBbB"
+      "..................",
+      "S.......WW.......S",
+      "S.......YY.......S",
+      "S.UCCCCCccCCCCCU.S",
+      "S..UKKYYKKYYKKU..S",
+      "SYY.UccccccccU.YYS",
+      "SWWW.UUccccUU.WWWS",
+      "SWWWKWKWKKWKWKWWWS",
+      "SYY.....UU.....YYS",
+      "S.......UU.......S",
+      "WW.....UccU.....WW",
+      "b..UCCCccccCCCU..b",
+      "bsAsAsAsAAsAsAsAsb",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -13422,20 +13422,20 @@
       }
      ],
      "dibujo": [
-      ".S.S.S.S..S.S.S.S.",
-      ".S.S.S.S..S.S.S.S.",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSKSSKSSSSKSSKSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSSSSSSSSSSSSSSS.",
-      "..SKKKKSSSSKKKKS..",
-      "..SWKWKWSSWKWKWS..",
-      "...SSSSSSSSSSSS...",
-      "..S.SSSSSSSSSS.S..",
-      ".S..SSSSSSSSSS..S.",
-      "S...SSSSSSSSSS...S",
-      "....SSSSSSSSSS....",
-      "...SSSSSSSSSSSS..."
+      "..................",
+      ".......WWWW.......",
+      "......YYYYYY......",
+      ".....YYYYYYYY.....",
+      ".......KssK.......",
+      ".......KRRK.......",
+      "....YY.KRRK.YY....",
+      "YAAAWWKKKKKKWWAAAY",
+      "KsssWWWssssWWWsssK",
+      "....YY.KssK.YY....",
+      ".......KssK.......",
+      ".......KssK.......",
+      "......OOWWOO......",
+      "......OW..WO......"
      ]
     },
     {
@@ -13515,20 +13515,20 @@
       }
      ],
      "dibujo": [
-      "...NNNNNNNNNNNN...",
-      "..NNNNNNNNNNNNNN..",
-      ".NNNNNNNNNNNNNNNN.",
-      ".NNNWWWWWWWWWWNNN.",
-      ".NNWWKWWKKWWKWWNN.",
-      ".NNWWWWWWWWWWWWNN.",
-      ".NNNWWWWWWWWWWNNN.",
-      ".NNNNWWWWWWWWNNNN.",
-      "..NNNNNNNNNNNNNN..",
-      "..NNNNNNNNNNNNNN..",
-      ".NKKNNNNNNNNNNKKN.",
-      ".NKKNNNNNNNNNNKKN.",
-      ".NNNNNNNNNNNNNNNN.",
-      "..NNNNNNNNNNNNNN.."
+      "......rrrrrr......",
+      "S......rrrr......S",
+      "S..W..LppppL..W..S",
+      "S....WKppppKW....S",
+      "S.....LppppL.....S",
+      "S....KKKKKKKK....S",
+      "S.....WppppW.....S",
+      "S....KpLppLpK....S",
+      "S.....LppppL.....S",
+      "S....KpLppLpK....S",
+      "KK.....LppL.....KK",
+      "b....KPLppLPK....b",
+      "b.....LppppL.....b",
+      ".aaaaaaaaaaaaaaaa."
      ]
     }
    ]
@@ -13621,20 +13621,20 @@
       }
      ],
      "dibujo": [
-      ".....Y......Y.....",
-      "....YYY....YYY....",
-      "...YYYYY..YYYYY...",
-      "..YYYYYYYYYYYYYY..",
-      "...GGGGGGGGGGGG...",
-      "...GGGGGGGGGGGG...",
-      "....GGGGGGGGGG....",
-      ".....GGGGGGGG.....",
-      "....GGGGGGGGGG....",
-      "...GGGGGGGGGGGG...",
-      "...GYYYYYYYYYYG...",
-      "..GGGGGGGGGGGGGG..",
-      ".GGGGGGGGGGGGGGGG.",
-      "GGGGGGGGGGGGGGGGGG"
+      "Y................Y",
+      "W.W.W..W..W..W.W.W",
+      "bYY.Y..YWWY..Y.YYb",
+      "b.YWYWWYYYYWWYWY.b",
+      "b.KWssssssssssWK.b",
+      "b..YRssssssssRY..b",
+      "b..YssRssssRssY..b",
+      "b...YsssKKsssY...b",
+      "b...KWKWKKWKWK...b",
+      "b.......KK.......b",
+      "b......KKKK......b",
+      "b..KAAAssssAAAK..b",
+      "bsAsAsAsAAsAsAsAsb",
+      "b..sA.s....s.As..b"
      ]
     },
     {
@@ -13727,20 +13727,20 @@
       }
      ],
      "dibujo": [
-      "...O...O..O...O...",
-      "..O.O.O.OO.O.O.O..",
-      ".O.OOOOO..OOOOO.O.",
-      "..OOOWWOOOOWWOOO..",
-      ".OOOWKKWOOWKKWOOO.",
-      "O.OOWKKWOOWKKWOO.O",
-      ".OOOWWWOOOOWWWOOO.",
-      "..OOOOOOOOOOOOOO..",
-      ".O.OOOOO..OOOOO.O.",
-      "O.O.OOO.OO.OOO.O.O",
-      ".O.O.O.O..O.O.O.O.",
-      "..O.O.O....O.O.O..",
-      ".O.....O..O.....O.",
-      "O.......OO.......O"
+      ".......WKKW.......",
+      "W.......KK.......W",
+      "b.....WYOOYW.....b",
+      "b...WKKWWWWKKW...b",
+      "bWKKOOKWWWWKOOKKWb",
+      "bWKOOOOOOOOOOOOKWb",
+      "b..WKWKWKKWKWKW..b",
+      "b..rOOOOOOOOOOr..b",
+      "b..rOOOOOOOOOOr..b",
+      "b...rOOOOOOOOr...b",
+      "b....rOOOOOOr....b",
+      "b.....rOOOOr.....b",
+      "bsAsAsAsAAsAsAsAsb",
+      "b..sA.s....s.As..b"
      ]
     },
     {
@@ -13820,20 +13820,20 @@
       }
      ],
      "dibujo": [
-      ".O.....O..O.....O.",
-      "OOO...OOOOOO...OOO",
-      ".OOO.OOO..OOO.OOO.",
-      "..OOOOO....OOOOO..",
-      "...OOO......OOO...",
-      "....B........B....",
-      "...BBB......BBB...",
-      "....B........B....",
-      "....B........B....",
-      "...BBB......BBB...",
-      "..BBBBB....BBBBB..",
-      "..BBBBB....BBBBB..",
-      ".BBBBBBB..BBBBBBB.",
-      ".bbbbbbb..bbbbbbb."
+      "..................",
+      "S.......YY.......S",
+      "SY...Y.YGGY.Y...YS",
+      "SGYYYGYGGGGYGYYYGS",
+      "SvvvvvvvvvvvvvvvvS",
+      "SvvvvvvvvvvvvvvvvS",
+      "SvvvvvvvOOvvvvvvvS",
+      "S....KOvvvvOK....S",
+      "S...KWKWKKWKWK...S",
+      "S.....NvvvvN.....S",
+      "YY....NvvvvN....YY",
+      "b.....NvvvvN.....b",
+      "b....OYYOOYYO....b",
+      ".....Y..OO..Y....."
      ]
     },
     {
@@ -13913,20 +13913,20 @@
       }
      ],
      "dibujo": [
-      "...NNNNNNNNNNNN...",
-      "..NNNNNNNNNNNNNN..",
-      ".NNNNNNNNNNNNNNNN.",
-      ".NNNppppppppppNNN.",
-      ".NNNpKKKKKKKKpNNN.",
-      ".NNNNppppppppNNNN.",
-      ".NNNNNNNNNNNNNNNN.",
-      "..NNNNNNNNNNNNNN..",
-      "...NNNNNNNNNNNN...",
-      ".....NNNNNNNN.....",
-      ".....NNNNNNNN.....",
-      "....NNNNNNNNNN....",
-      "...NNNNNNNNNNNN...",
-      "..NNNNNNNNNNNNNN.."
+      "..................",
+      "S................S",
+      "S.Y...Y....Y...Y.S",
+      "S.G.G.G.YY.G.G.G.S",
+      "S.NVvVvVvvVvVvVN.S",
+      "S..NvvvvvvvvvvN..S",
+      "S....NKWOOWKN....S",
+      "S.....KWOOWK.....S",
+      "S.......NN.......S",
+      "S...KWKWKKWKWK...S",
+      "YY.NvvvvvvvvvvN.YY",
+      "b................b",
+      "b................b",
+      ".................."
      ]
     }
    ]
@@ -14019,20 +14019,20 @@
       }
      ],
      "dibujo": [
-      "..rrrrrrrrrrrrrr..",
-      ".rRRRRRRRRRRRRRRr.",
-      ".rRRWWWWWWWWWWRRr.",
-      ".rRRWKKKKKKKKWRRr.",
-      ".rRRRWWWWWWWWRRRr.",
-      "..rRRRRRRRRRRRRr..",
-      "..rrRRRRRRRRRRrr..",
-      ".rrrrrrRRRRrrrrrr.",
-      "rrrOOrrrRRrrrOOrrr",
-      "rrOOOOrrRRrrOOOOrr",
-      ".rOOYOOrrrrOOYOOr.",
-      "..rOOOrr..rrOOOr..",
-      "...rOrr....rrOr...",
-      "....r........r...."
+      ".....YYYYYYYY.....",
+      "...RY........YR...",
+      ".YrrrrrrrrrrrrrrY.",
+      ".YRrrrrrrrrrrrrRY.",
+      ".YRRrrKWYYWKrrRRY.",
+      "....YRKWYYWKRY....",
+      ".....YKKKKKKY.....",
+      "......YKKKKY......",
+      "......KrrrrK......",
+      "....YrrrrrrrrY....",
+      "....KrrrrrrrrK....",
+      "..YrrrrrrrrrrrrY..",
+      "..KrrrrrrrrrrrrK..",
+      "..RRR.R.RR.R.RRR.."
      ]
     },
     {
@@ -14126,19 +14126,19 @@
      ],
      "dibujo": [
       "..................",
-      "..................",
-      ".....CC....CC.....",
-      "....CCCC..CCCC....",
-      "...CCWCCCCCCWCC...",
-      ".CCCCKCCCCCCKCCCC.",
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCCCCCCCCCCCCC",
-      ".CCCCCCCCCCCCCCCC.",
-      "..CCCCCCCCCCCCCC..",
-      "..cCCCCCCCCCCCCc..",
-      ".cc.CCCCCCCCCC.cc.",
-      "cc...CCCCCCCC...cc",
-      "c.....CCCCCC.....c"
+      "SW..............WS",
+      "Sb..............bS",
+      "Sb..............bS",
+      "Sb......UU......bS",
+      "Sb..KK.UccU.KK..bS",
+      "Sb...KCccccCK...bS",
+      "Sb..UccccccccU..bS",
+      "Sb.YYYYYWWYYYYY.bS",
+      "Sb..UccccccccU..bS",
+      "WW..UccccccccU..WW",
+      "bb...UccccccU...bb",
+      "bsAsAsAsAAsAsAsAsb",
+      ".b.sA.s....s.As.b."
      ]
     },
     {
@@ -14218,19 +14218,19 @@
       }
      ],
      "dibujo": [
-      ".....L......L.....",
-      "....LLL....LLL....",
-      "...LLLLL..LLLLL...",
-      "..LLLLLLLLLLLLLL..",
-      ".LLLLLLLLLLLLLLLL.",
-      ".LLLLLLLLLLLLLLLL.",
-      "LLLLLLLLLLLLLLLLLL",
       "..................",
-      "...L.L.L..L.L.L...",
-      "..L.L.L....L.L.L..",
-      ".L.L.L.L..L.L.L.L.",
-      "..L.L.L....L.L.L..",
-      ".L...L......L...L.",
+      ".....Y......Y.....",
+      "......G.GG.G......",
+      ".......G..G.......",
+      ".......NVVN.......",
+      "...NVVVvvvvVVVN...",
+      ".NVvKKvvvvvvKKvVN.",
+      ".....K.NvvN.K.....",
+      ".......GYYG.......",
+      "....KWKWKKWKWK....",
+      ".......NvvN.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
       ".................."
      ]
     },
@@ -14311,20 +14311,20 @@
       }
      ],
      "dibujo": [
-      "SS.SS.SSSSSS.SS.SS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SS.SS.SSSSSS.SS.SS",
       "..................",
-      ".SS.SS.SSSS.SS.SS.",
-      ".S.S.S.S..S.S.S.S.",
-      ".SS.SS.SSSS.SS.SS.",
-      "..................",
-      "SS.SS.SSSSSS.SS.SS",
-      "S.S.S.S.SS.S.S.S.S",
-      "SS.SS.SSSSSS.SS.SS",
-      "..................",
-      ".SS.SS.SSSS.SS.SS.",
-      ".S.S.S.S..S.S.S.S."
+      "........BB........",
+      "........rr........",
+      ".....B.gGGg.B.....",
+      ".BrrrrrGWWGrrrrrB.",
+      "..BrrKWGGGGWKrrB..",
+      "rYGGGGGGGGGGGGGGYr",
+      "rGGGGGGGGGGGGGGGGr",
+      "..BrrrrrBBrrrrrB..",
+      "......BGGGGB......",
+      ".......gGGg.......",
+      "......gGGGGg......",
+      "......rGrrGr......",
+      "......r....r......"
      ]
     }
    ]
@@ -14417,19 +14417,19 @@
       }
      ],
      "dibujo": [
-      "G...G...GG...G...G",
-      "GG.GGG.GGGG.GGG.GG",
-      "GYGGYGGYGGYGGYGGYG",
-      "GYYGYYGYYYYGYYGYYG",
-      "GYYYYYYYYYYYYYYYYG",
-      "GGGGGGGGGGGGGGGGGG",
-      ".FFFFFFFFFFFFFFFF.",
-      "FFKFFKFFKKFFKFFKFF",
-      "FFFFFFFFFFFFFFFFFF",
-      ".FFFFFFFFFFFFFFFF.",
-      ".bbbbbbbbbbbbbbbb.",
-      "bbbbbbbbbbbbbbbbbb",
-      "bbbbbbbbbbbbbbbbbb",
+      "..YE..........EY..",
+      "...E..........E...",
+      "..blpppppppppplb..",
+      "...bKKCCKKCCKKb...",
+      "...blYllllllYlb...",
+      "....bEllllllEb....",
+      ".....EllllllE.....",
+      "......EllllE......",
+      "........bb........",
+      "........bb........",
+      "........bb........",
+      ".......bllb.......",
+      "...bpppllllpppb...",
       ".................."
      ]
     },
@@ -14523,20 +14523,20 @@
       }
      ],
      "dibujo": [
-      "......WWWWWW......",
-      ".....WWWWWWWW.....",
-      "....WWKWWWWKWW....",
-      "....WWWWWWWWWW....",
-      "....WWWWWWWWWW....",
-      ".RR.WWWWWWWWWW.RR.",
-      "RRRR.WWWWWWWW.RRRR",
-      "RRRRR.WWWWWW.RRRRR",
-      "RRRRRR.WWWW.RRRRRR",
-      ".RRRRRR.WW.RRRRRR.",
-      "..rrrrrr..rrrrrr..",
-      "...rrrrr..rrrrr...",
-      "....rrrrrrrrrr....",
-      ".....rrrrrrrr....."
+      "........WW........",
+      "........CC........",
+      ".......cUUc.......",
+      "WC...cuUUUUuc...CW",
+      "WC...cKWCCWKc...CW",
+      "...ccUKWCCWKUcc...",
+      "...cUKKKKKKKKUc...",
+      "...ccUWcUUcWUcc...",
+      "...cUUUUUUUUUUc...",
+      "....ccUUUUUUcc....",
+      ".....cUUUUUUc.....",
+      "......cUUUUc......",
+      ".sAsAsAsAAsAsAsAs.",
+      "...sA.s....s.As..."
      ]
     },
     {
@@ -14616,20 +14616,20 @@
       }
      ],
      "dibujo": [
-      "....KKKKKKKKKK....",
-      "...KKKKKKKKKKKK...",
-      "..KKKKKKKKKKKKKK..",
-      "..KKKKKKKKKKKKKK..",
-      "..KKKKKKKKKKKKKK..",
-      "...KKKKKKKKKKKK...",
-      "....KKKKKKKKKK....",
-      ".....KKKKKKKK.....",
-      ".....KKKKKKKK.....",
-      "....KKKKKKKKKK....",
-      "...KKKKKKKKKKKK...",
-      "..KKKKKKKKKKKKKK..",
-      ".KKKKKKKKKKKKKKKK.",
-      "KKKKKKKKKKKKKKKKKK"
+      ".Y..............Y.",
+      ".O..............O.",
+      "ObY............YbO",
+      "Yb..............bY",
+      ".bLLLLLLLLLLLLLLb.",
+      ".bBBBWBBBBBBWBBBb.",
+      ".b...bBWBBWBb...b.",
+      ".b....bbBBbb....b.",
+      ".b....bBBBBb....b.",
+      ".b..KWKWKKWKWK..b.",
+      ".b....bBBBBb....b.",
+      ".b.....b..b.....b.",
+      ".b....OB..BO....b.",
+      ".b..............b."
      ]
     },
     {
@@ -14709,20 +14709,20 @@
       }
      ],
      "dibujo": [
-      "FF..............FF",
-      "FFF............FFF",
-      ".FFF..........FFF.",
-      "..FFF.FFFFFF.FFF..",
-      "...FFFFFFFFFFFF...",
-      "....FFKFFFFKFF....",
-      "....FFFFFFFFFF....",
-      "...rrrrrrrrrrrr...",
-      ".rrrrrrrrrrrrrrrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      ".rrrrrrrrrrrrrrrr.",
-      "...rrrrrrrrrrrr...",
-      "...rr.rrrrrr.rr...",
-      "...bb.bbbbbb.bb..."
+      "Y.Y............Y.Y",
+      ".Y.Y..........Y.Y.",
+      ".ORrRORRRRRRORrRO.",
+      "YYrrrrrOrrOrrrrrYY",
+      ".YYrrrrrrrrrrrrYY.",
+      "YYYrKWKWKKWKWKrYYY",
+      "..OYYrrrOOrrrYYO..",
+      "...OYrrrOOrrrYO...",
+      "....OrrrrrrrrO....",
+      "......KrrrrK......",
+      "........KK........",
+      "..................",
+      "........OO........",
+      ".................."
      ]
     }
    ]
@@ -14815,20 +14815,20 @@
       }
      ],
      "dibujo": [
-      ".......FFFF.......",
-      "......FFFFFF......",
-      ".....FFKFFKFF.....",
-      "......FFFFFF......",
-      ".....FFFFFFFF.....",
-      "...FFFFFFFFFFFF...",
-      "..FFFFFFFFFFFFFF..",
-      ".FFFFFFFFFFFFFFFF.",
-      "FFFFFFFFFFFFFFFFFF",
-      "FFFFFFFWWWWFFFFFFF",
-      "FFFFFFWWWWWWFFFFFF",
-      ".FFFFFFWWWWFFFFFF.",
-      "..FFFFFFFFFFFFFF..",
-      "...FF.FFFFFF.FF..."
+      "..................",
+      ".....WWWWWWWW.....",
+      "...YW........WY...",
+      ".......UCCU.......",
+      "......UcWWcU......",
+      "...W.KWUccUWK.W...",
+      "...YCcUccccUcCY...",
+      "...WcUccccccUcW...",
+      "...YUccUccUccUY...",
+      "..UWccUccccUccWU..",
+      ".UUYcUccccccUcYUU.",
+      ".KS............SK.",
+      ".SK............KS.",
+      ".................."
      ]
     },
     {
@@ -14921,20 +14921,20 @@
       }
      ],
      "dibujo": [
-      ".....GGGGGGGG.....",
-      "....GYYYYYYYYG....",
-      "...GY........YG...",
-      "...GY.YYYYYY.YG...",
-      "...GY.Y....Y.YG...",
-      "...GYGG....GGYG...",
-      "....GY......YG....",
-      "....GY......YG....",
-      "....GY......YG....",
-      "....GY......YG....",
-      "....GY......YG....",
-      "....GY......YG....",
-      "...GGY......YGG...",
-      "..GGGGG....GGGGG.."
+      ".....WWWWWWWW.....",
+      "W..YW........WY..W",
+      "bCCccCCCCCCCCccCCb",
+      "bccCccccccccccCccb",
+      "WccccCccccccCccccW",
+      "Y....UccccccU....Y",
+      "W.....KKKKKK.....W",
+      "Y......KKKK......Y",
+      "W.....UccccU.....W",
+      "Y.....UccccU.....Y",
+      "b.....UccccU.....b",
+      "b.....UccccU.....b",
+      "b.....YcYYcY.....b",
+      "b.....Y....Y.....b"
      ]
     },
     {
@@ -15014,20 +15014,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "...............WW.",
-      "..............WWWW",
-      ".............WWWWW",
-      "............WWWWW.",
-      "...........WWWWW..",
-      "..........WWWWW...",
-      ".........PWWWW....",
-      "........PPWWW.....",
-      ".......PPPW.......",
-      "......PPP.........",
-      ".....KP...........",
-      "...KKK............",
-      "..KKK............."
+      "......Y.YY.Y......",
+      "S......Y..Y......S",
+      "S..OYYYBLLBYYYO..S",
+      "S...OYYBBBBYYO...S",
+      "S..OYYBYBBYBYYO..S",
+      "S..OBBBBBBBBBBO..S",
+      "S...bBBBBBBBBb...S",
+      "SYYYYKKKKKKKKYYYYS",
+      "SBBBBBBBBBBBBBBBBS",
+      "S.bBBBBBBBBBBBBb.S",
+      "OOBBBBBBBBBBBBBBOO",
+      "b.bB..........Bb.b",
+      "bOBB..........BBOb",
+      ".................."
      ]
     },
     {
@@ -15107,19 +15107,19 @@
       }
      ],
      "dibujo": [
-      ".....PPPPPPPP.....",
-      "....PPPPPPPPPP....",
-      "....PPPKPPKPPP....",
-      "....PPPPPPPPPP....",
-      "....PPPPPPPPPP....",
-      "...PPPPPbbPPPPP...",
-      "..PPPPbbbbbbPPPP..",
-      ".PPPPbbBBBBbbPPPP.",
-      "PPPbbBBBBBBBBbbPPP",
-      "PPbbBBBBBBBBBBbbPP",
-      ".bbBBBBBBBBBBBBbb.",
-      ".bBBBBB....BBBBBb.",
-      "..BBB........BBB..",
+      "........YY........",
+      "........GG........",
+      "........GG........",
+      "....NVVVvvVVVN....",
+      "...NvvvvYYvvvvN...",
+      ".Y.NvKYvvvvYKvN.Y.",
+      "GGVvvvvvvvvvvvvVGG",
+      ".YvvvvvvvvvvvvvvY.",
+      ".GvvvvvvvvvvvvvvG.",
+      "NYvvvvvvvvvvvvvvYN",
+      ".GvvvvvvvvvvvvvvG.",
+      ".KS............SK.",
+      ".SK............KS.",
       ".................."
      ]
     }
@@ -15214,19 +15214,19 @@
      ],
      "dibujo": [
       "..................",
-      "....C........C....",
-      "...CCC......CCC...",
-      "....C........C....",
-      ".....Y......Y.....",
-      ".....Y......Y.....",
-      "...YYYYY..YYYYY...",
-      "..YYYYYYYYYYYYYY..",
-      "..YYYYYYYYYYYYYY..",
-      "...YYYYYYYYYYYY...",
-      "....YYYYYYYYYY....",
-      ".....YYYYYYYY.....",
-      ".....YYYYYYYY.....",
-      "......YYYYYY......"
+      "..................",
+      "......OOOOOO......",
+      "........OO........",
+      "........ss........",
+      "......KKaaKK......",
+      ".....saKaaKas.....",
+      "...sSKKKKKKKKSs...",
+      "OOOaaaWaaaaWaaaOOO",
+      "Y..saKKKKKKKKas..Y",
+      "Y....saaaaaas....Y",
+      ".......KKKK.......",
+      "........ss........",
+      "........OO........"
      ]
     },
     {
@@ -15319,20 +15319,20 @@
       }
      ],
      "dibujo": [
-      ".......Y..Y.......",
-      ".......YYYY.......",
-      "......YYYYYY......",
-      "......YYYYYY......",
-      ".....YFFYYFFY.....",
-      ".....FFFFFFFF.....",
-      "....FFFFFFFFFF....",
-      "....FFFFFFFFFF....",
-      "...FFFFFFFFFFFF...",
-      "...FFFFFFFFFFFF...",
-      "..FFFFFFFFFFFFFF..",
-      ".FFbbbbbbbbbbbbFF.",
-      ".bbbbbbbbbbbbbbbb.",
-      "bbbbbbbbbbbbbbbbbb"
+      ".C..............C.",
+      ".W...WWWWWWWW...W.",
+      ".bCCW........WCCb.",
+      ".b.....cuuc.....b.",
+      ".b...cuUUUUuc...b.",
+      ".b...cUUCCUUc...b.",
+      ".b..cKCUccUCKc..b.",
+      ".b.cUUKKKKKKUUc.b.",
+      ".b.cUUUKKKKUUUc.b.",
+      ".buUUUUUccUUUUUub.",
+      ".bUUUUUUUUUUUUUUb.",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".b..............b."
      ]
     },
     {
@@ -15412,20 +15412,20 @@
       }
      ],
      "dibujo": [
-      "...WWWWWWWWWWWW...",
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      ".WWWWWWWWWWWWWWWW.",
-      "..WWWWWWWWWWWWWW..",
       "..................",
-      "..................",
-      "..bb.bbbbbbbb.bb..",
-      ".bbbbbbbbbbbbbbbb.",
-      ".bbbbbbbbbbbbbbbb."
+      ".....SSSSSSSS.....",
+      "...SSSssssssSSS...",
+      "..SSs........sSS..",
+      ".SSs..........sSS.",
+      ".Ss............sS.",
+      ".Ss............sS.",
+      ".Ss............sS.",
+      ".Ss............sS.",
+      ".SSs..........sSS.",
+      "..SSs........sSS..",
+      "...SSSssssssSSS...",
+      ".....SSSSSSSS.....",
+      ".................."
      ]
     },
     {
@@ -15505,20 +15505,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "...LLLLLLLLLLLL...",
-      "..LLLLLLLLLLLLLL..",
-      ".LLLBBBBBBBBBBLLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLLBBBBBBBBBBLLL.",
-      "..LLLLLLLLLLLLLL..",
-      "...LLLLLLLLLLLL...",
-      "..................",
-      ".....L......L.....",
-      "....LLL....LLL....",
-      "...LLLLL..LLLLL..."
+      "......Y....Y......",
+      "S.....YOOOOY.....S",
+      "S.....eEEEEe.....S",
+      "S..OEEEERREEEEO..S",
+      "S...eKREEEERKe...S",
+      "SEeEEeEEEEEEeEEeES",
+      "S.eEEEKKKKKKEEEe.S",
+      "S.....OKKKKO.....S",
+      "S.......ee.......S",
+      "S......OEEO......S",
+      "OO.....eEEe.....OO",
+      "b.....OEEEEO.....b",
+      "b......eEEe......b",
+      "......OOOOOO......"
      ]
     }
    ]
@@ -15612,19 +15612,19 @@
      ],
      "dibujo": [
       "..................",
-      "SS..............SS",
-      "SSrrrrrrrrrrrrrrSS",
-      "SSWWrrWWrrWWrrWWSS",
-      "SSrrrrrrrrrrrrrrSS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "SS..............SS",
-      "ssss..........ssss"
+      "K.K............K.K",
+      ".K.K..........K.K.",
+      ".WYOYYYYYYYYYYOYW.",
+      ".KKOOOOOKKOOOOOKK.",
+      "..K.rKKOOOOKKr.K..",
+      ".....rKKKKKKr.....",
+      "......WOOOOW......",
+      "........rr........",
+      "........rr........",
+      "......rYOOYr......",
+      "...rYYOOOOOOYYr...",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     },
     {
@@ -15717,20 +15717,20 @@
       }
      ],
      "dibujo": [
-      ".....GGGGGGGG.....",
-      "....GGGGGGGGGG....",
-      "....GGGGGGGGGG....",
-      "...GGGGGGGGGGGG...",
-      "..GGGGGGGGGGGGGG..",
-      "..GGgGGGGGGGGgGG..",
-      ".GGGgGGGGGGGGgGGG.",
-      ".GGGgGGGGGGGGgGGG.",
-      "GGGGgGGGGGGGGgGGGG",
-      "GGGGGGGGGGGGGGGGGG",
-      "GGggggggggggggggGG",
-      ".......WWWW.......",
-      "......WWWWWW......",
-      ".......WWWW......."
+      "......YYYYYY......",
+      "...YYYYYYYYYYYY...",
+      "..UccccccccccccU..",
+      "...UccccccccccU...",
+      "...UccccOOccccU...",
+      "....UKOccccOKU....",
+      ".....UccccccU.....",
+      "WY...UUccccUU...YW",
+      "WY......UU......YW",
+      "........UU........",
+      "........UU........",
+      ".....UUCccCUU.....",
+      "...UCccccccccCU...",
+      "...UYcYcYYcYcYU..."
      ]
     },
     {
@@ -15810,20 +15810,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      "..................",
-      "......BBBBBB......",
-      "......BBBBBB......",
-      "......BBBBBB......",
-      "......BBBBBB......",
-      "......BBBBBB......",
-      ".....BBBBBBBB.....",
-      ".BBBBBBBBBBBBBBBB.",
-      "BBBBBBBBBBBBBBBBBB",
-      "BBLLLLLLLLLLLLLLBB",
-      "BBBBBBBBBBBBBBBBBB",
-      "bbbbbbbbbbbbbbbbbb",
-      "bbbbbbbbbbbbbbbbbb"
+      ".....K......K.....",
+      "......r.rr.r......",
+      ".......r..r.......",
+      ".......LPPL.......",
+      ".......LppL.......",
+      "......KWOOWK......",
+      "....LPKWOOWKPL....",
+      "....LKKKKKKKKL....",
+      "rPPPLpWLppLWpLPPPr",
+      "..LLppLppppLppLL..",
+      ".LLppLppppppLppLL.",
+      ".rrr.rrrrrrrr.rrr.",
+      "...r.rr.rr.rr.r...",
+      ".....r......r....."
      ]
     },
     {
@@ -15903,20 +15903,20 @@
       }
      ],
      "dibujo": [
-      "..YYYYYYYYYYYYYY..",
-      ".YGGGGGGGGGGGGGGY.",
-      "YGG...GGGGGG...GGY",
-      "YG.....GGGG.....GY",
-      "YG.....GGGG.....GY",
-      "YGG...GGGGGG...GGY",
-      ".YGGGGGGGGGGGGGGY.",
-      "..YGGGGGGGGGGGGY..",
-      "...YGGGGGGGGGGY...",
-      "....YGGGGGGGGY....",
-      "....YGGGGGGGGY....",
-      "....YGGYGGYGGY....",
-      "....YGGYGGYGGY....",
-      "....YGGYGGYGGY...."
+      ".......WWWW.......",
+      "W.....CCCCCC.....W",
+      "b....CCCCCCCC....b",
+      "b.KvONNNNNNNNOvK.b",
+      "b..KNNONNNNONNK..b",
+      "b..CCNNNNNNNNCC..b",
+      "b..W..KNNNNK..W..b",
+      "b..W.KKKKKKKK.W..b",
+      "b.....WNNNNW.....b",
+      "b....KNNNNNNK....b",
+      "b..KvNNNNNNNNvK..b",
+      "b.KNNNNNNNNNNNNK.b",
+      "b.KS..........SK.b",
+      "b.SK..........KS.b"
      ]
     }
    ]
@@ -16009,20 +16009,20 @@
       }
      ],
      "dibujo": [
-      "...SSSSSSSSSSSS...",
-      "..SSSSSSSSSSSSSS..",
-      ".SSSSSSSSSSSSSSSS.",
-      ".SSssssssssssssSS.",
-      "SSSsSSSSSSSSSSsSSS",
-      "SSSsSSSSssSSSSsSSS",
-      "SSSsSSssSSssSSsSSS",
-      "SSSsSSsSSSSsSSsSSS",
-      ".SSSsSSsSSsSSsSSS.",
-      ".SSSSsssSSsssSSSS.",
-      "..SSSSSSSSSSSSSS..",
-      "...SSSSSSSSSSSS...",
-      "....SSSSSSSSSS....",
-      ".....SSSSSSSS....."
+      "..................",
+      ".S.....OOOO.....S.",
+      ".S....YYYYYY....S.",
+      ".S...YYYYYYYY...S.",
+      ".S.O...KrrK...O.S.",
+      ".S...ORrrrrRO...S.",
+      ".S.KRrrrrrrrrRK.S.",
+      ".S.KrrrrrrrrrrK.S.",
+      ".S.KKWKWKKWKWKK.S.",
+      ".S..KrrrrrrrrK..S.",
+      "OOO...KrrrrK...OOO",
+      ".b...OOOOOOOO...b.",
+      ".b...O.OOOO.O...b.",
+      "........OO........"
      ]
     },
     {
@@ -16115,20 +16115,20 @@
       }
      ],
      "dibujo": [
-      "BBBBBBBBBBBBBBBBBB",
-      "BLLLLLLLLLLLLLLLLB",
-      "B.......BB.......B",
-      "BBBBBBBBBBBBBBBBBB",
-      "B.Y..Y.YBBY.Y..Y.B",
-      "BBBBBBBBBBBBBBBBBB",
-      "B..Y..Y.BB.Y..Y..B",
-      "BBBBBBBBBBBBBBBBBB",
-      "BY..Y.YYBBYY.Y..YB",
-      "BBBBBBBBBBBBBBBBBB",
-      "B.Y.Y...BB...Y.Y.B",
-      "BBBBBBBBBBBBBBBBBB",
-      "BLLLLLLLLLLLLLLLLB",
-      "BBBBBBBBBBBBBBBBBB"
+      "..................",
+      ".WY............YW.",
+      ".YY............YY.",
+      "..UCCCCCCCCCCCCU..",
+      "...UccKCccCKccU...",
+      ".....UcUccUcU.....",
+      "......UccccU......",
+      "....YYYccccYYY....",
+      "....WccUccUccW....",
+      "...UWcUccccUcWU...",
+      "..UccUccccccUccU..",
+      "..KS..........SK..",
+      "..SK..........KS..",
+      ".................."
      ]
     },
     {
@@ -16208,20 +16208,20 @@
       }
      ],
      "dibujo": [
-      "..................",
-      ".rr.rr......rr.rr.",
-      ".rrrrr......rrrrr.",
-      ".rrrrrr....rrrrrr.",
-      ".FFFFrr....rrFFFF.",
-      ".FKFFFF....FFFFKF.",
-      ".FFFFFF....FFFFFF.",
-      "..FFFFFF..FFFFFF..",
-      "...rrFFFFFFFFrr...",
-      "..rrrrFFFFFFrrrr..",
-      ".rrrrFFFFFFFFrrrr.",
-      ".rrr.WWWWWWWW.rrr.",
-      "rr...WWW..WWW...rr",
-      ".................."
+      "Y................Y",
+      "W....WY....YW....W",
+      "bY...YY....YY...Yb",
+      "b.....UCCCCU.....b",
+      "WY..UCWccccWCU..YW",
+      "WYCCccccccccccCCYW",
+      "b..UcKKKKKKKKcU..b",
+      "b.......UU.......b",
+      "b......UUUU......b",
+      "b......UUUU......b",
+      "b......UccU......b",
+      "b................b",
+      "b................b",
+      "b................b"
      ]
     },
     {
@@ -16301,20 +16301,20 @@
       }
      ],
      "dibujo": [
-      "..P.P.P....P.P.P..",
-      ".PPPPPPP..PPPPPPP.",
-      "PPpPPpPPPPPPpPPpPP",
-      ".PPPPPPPPPPPPPPPP.",
-      "..CCCCCCCCCCCCCC..",
-      ".CcccccCCCCcccccC.",
-      ".CcccccCCCCcccccC.",
-      "CCcccccCCCCcccccCC",
-      "CCcccccCCCCcccccCC",
-      "CCcPPPcCCCCcPPPcCC",
-      "CCcPpPcCCCCcPpPcCC",
-      "CCcccccCCCCcccccCC",
-      ".CCCCCCCCCCCCCCCC.",
-      "..CCCCCCCCCCCCCC.."
+      "OY..............YO",
+      "YY..............YY",
+      ".eEEEEEEEEEEEEEEe.",
+      ".OEEEEEEEEEEEEEEO.",
+      "..eEKKOOKKOOKKEe..",
+      "..OEEKKKKKKKKEEO..",
+      "...eEEEEEEEEEEe...",
+      "OY.OEKKKKKKKKEO.YO",
+      "OY...eEEEEEEe...YO",
+      ".....OKKKKKKO.....",
+      "......eEEEEe......",
+      ".......eEEe.......",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss"
      ]
     }
    ]
@@ -16407,20 +16407,20 @@
       }
      ],
      "dibujo": [
-      ".WWWWWWWWWWWWWWWW.",
-      "WWWKKKKWWWWKKKKWWW",
-      "WWWWWKWWWWWWKWWWWW",
-      "WWWWKKWWWWWWKKWWWW",
-      "WWWWWWWWWWWWWWWWWW",
-      ".WWWWWWWWWWWWWWWW.",
-      "..W.....WW.....W..",
-      "..WW...WWWW...WW..",
-      ".....WWWWWWWW.....",
-      "....WWKWWWWKWW....",
-      "....WWWWWWWWWW....",
-      "...WWWKKWWKKWWW...",
-      "....WWWWWWWWWW....",
-      ".....WW....WW....."
+      "..................",
+      "S................S",
+      "S................S",
+      "S......KVVK......S",
+      "S.....YNNNNY.....S",
+      "S..YKKWWKKWWKKY..S",
+      "SYRRNNNNNNNNNNRRYS",
+      "S.YRNNNNNNNNNNRY.S",
+      "S..YNNKKKKKKNNY..S",
+      "SVVNNNNKKKKNNNNVVS",
+      "YYNNNNNNNNNNNNNNYY",
+      "bNNNNNNNNNNNNNNNNb",
+      "bNNNNNNNNNNNNNNNNb",
+      ".RRRRR.RRRR.RRRRR."
      ]
     },
     {
@@ -16513,20 +16513,20 @@
       }
      ],
      "dibujo": [
-      "..O..O..OO..O..O..",
-      "..OO.O.OOOO.O.OO..",
-      "..OOOOOOOOOOOOOO..",
-      ".rrrrrrrrrrrrrrrr.",
-      "rrKKKKKKKKKKKKKKrr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rKKOKOKOKKOKOKOKKr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rKKKKKKKKKKKKKKKKr",
-      "rrrrrrrrrrrrrrrrrr",
-      "RRRRRRRRRRRRRRRRRR"
+      "..................",
+      "..................",
+      ".....YYYYYYYY.....",
+      "...RY........YR...",
+      "......YVVVVY......",
+      "..YRRRRNNNNRRRRY..",
+      "RRNKNNKKOOKKNNKNRR",
+      "RNKNNKNKOOKNKNNKNR",
+      ".....RKKKKKKR.....",
+      ".....YWNNNNWY.....",
+      ".....Y.KNNK.Y.....",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     },
     {
@@ -16606,20 +16606,20 @@
       }
      ],
      "dibujo": [
-      "....EEEEEEEEEE....",
-      "...EEEEEEEEEEEE...",
-      "...EEKEEKKEEKEE...",
-      "...EEEEEEEEEEEE...",
-      "....EEEEEEEEEE....",
-      ".....EEEEEEEE.....",
-      "....EEEE..EEEE....",
-      "...EEEE....EEEE...",
-      "..EEEE......EEEE..",
-      "..EEEE......EEEE..",
-      "...EEEEE..EEEEE...",
-      "....EEEEEEEEEE....",
-      "..R..EEEEEEEE..R..",
-      ".RR.EEEE..EEEE.RR."
+      ".....WWWWWWWW.....",
+      "...YW........WY...",
+      "......KAAAAK......",
+      "......KssssK......",
+      "....KCssssssCK....",
+      "WY....KssssK....YW",
+      "WY..YYKKKKKKYY..YW",
+      "....W.YKKKKY.W....",
+      "....W.KssssK.W....",
+      "......KssssK......",
+      "......KssssK......",
+      "......KssssK......",
+      "......Y.YY.Y......",
+      ".....W......W....."
      ]
     },
     {
@@ -16699,20 +16699,20 @@
       }
      ],
      "dibujo": [
-      ".....BBBBBBBB.....",
-      ".....BBBBBBBB.....",
-      ".....BBBBBBBB.....",
-      ".....BBBBBBBB.....",
-      "BBBBBBBBBBBBBBBBBB",
-      "BWWWWWWWWWWWWWWWWB",
-      "BWWWWWWWWWWWWWWWWB",
-      ".BWWWWWWWWWWWWWWB.",
-      ".....BWWWWWWB.....",
-      ".....BWWWWWWB.....",
-      ".....BWWWWWWB.....",
-      "....BWWWWWWWWB....",
-      "....BWWWWWWWWB....",
-      "....bbbbbbbbbb...."
+      "R.....RRRRRR.....R",
+      "Y......RRRR......Y",
+      "b.....KrrrrK.....b",
+      "b.....KrrrrK.....b",
+      "b...RRWrrrrWRR...b",
+      "b...YYYrrrrYYY...b",
+      "b...YYYrrrrYYY...b",
+      "b...RKKKKKKKKR...b",
+      "b....KWrrrrWK....b",
+      "b....KrKrrKrK....b",
+      "b....KrrrrrrK....b",
+      "b...KrKrrrrKrK...b",
+      "b..OOYYOOOOYYOO..b",
+      "b..YY..YYYY..YY..b"
      ]
     }
    ]
@@ -16806,19 +16806,19 @@
      ],
      "dibujo": [
       "..................",
-      "..................",
-      ".....LL....LL.....",
-      "....LLLL..LLLL....",
-      "...LLLLLLLLLLLL...",
-      "...LLLLLLLLLLLL...",
-      "..LLLLLLLLLLLLLL..",
-      "..LLbLLLLLLLLbLL..",
-      ".LLbbLLLLLLLLbbLL.",
-      ".LbbbbLLLLLLbbbbL.",
-      "LLbbbbbLLLLbbbbbLL",
-      "LbbbbbbbLLbbbbbbbL",
-      "bbbbbbbbbbbbbbbbbb",
-      "bbbbbbbbbbbbbbbbbb"
+      ".Y.....YYYY.....Y.",
+      ".b....GGGGGG....b.",
+      ".b...GGGGGGGG...b.",
+      "GGVVVvvvvvvvvVVVGG",
+      ".YGvvvKWRRWKvvvGY.",
+      ".bYGGvKWRRWKvGGYb.",
+      ".b..YGKKKKKKGY..b.",
+      ".b....WvvvvW....b.",
+      ".b...NvNvvNvN...b.",
+      ".b...NvvvvvvN...b.",
+      ".b.NVNvNvvNvNVN.b.",
+      ".bVvvvvvvvvvvvvVb.",
+      ".bKS..........SKb."
      ]
     },
     {
@@ -16911,20 +16911,20 @@
       }
      ],
      "dibujo": [
-      "..N.....NN.....N..",
-      ".NNN...NNNN...NNN.",
-      ".NNNN.NNNNNN.NNNN.",
-      ".NNKKNKKNNKKNKKNN.",
-      ".NNKKNKKNNKKNKKNN.",
-      ".NNNNNNNNNNNNNNNN.",
-      "..NNWWWW..WWWWNN..",
-      "..NNWKKW..WKKWNN..",
-      "...NWWWW..WWWWN...",
-      "..NNNNNN..NNNNNN..",
-      ".NNN.NNN..NNN.NNN.",
-      "NNN...NNNNNN...NNN",
-      "NN.....NNNN.....NN",
-      "N.......NN.......N"
+      "........BB........",
+      "........rr........",
+      "........rr........",
+      "......gYGGYg......",
+      "Br....gGGGGg....rB",
+      "Br..rrKKGGKKrr..rB",
+      "....B.gGggGg.B....",
+      "....KWKWKKWKWK....",
+      "......gGggGg......",
+      "......gggggg......",
+      "......gGggGg......",
+      "......gGGGGg......",
+      ".......g..g.......",
+      "......BG..GB......"
      ]
     },
     {
@@ -17004,20 +17004,20 @@
       }
      ],
      "dibujo": [
-      ".......YYYY.......",
-      "......YYYYYY......",
-      ".....YYYYYYYY.....",
-      "....GYYYGGYYYG....",
-      "....GGGGGGGGGG....",
-      "...WWWWWWWWWWWW...",
-      "..WWWWWWWWWWWWWW..",
-      ".WWWWWWWWWWWWWWWW.",
-      "WWWWWWWWWWWWWWWWWW",
-      "..................",
-      ".WWWWWWWWWWWWWWWW.",
-      "..................",
-      "...BBBBBBBBBBBB...",
-      "..BBBBBBBBBBBBBB.."
+      "........WW........",
+      ".......WKKW.......",
+      ".......KKKK.......",
+      ".......rOOr.......",
+      "......KOOOOK......",
+      "......rOOOOr......",
+      "...KKKOOOOOOKKK...",
+      "...W..KKKKKK..W...",
+      "...W..rKKKKr..W...",
+      ".....rOOOOOOr.....",
+      ".....rOOOOOOr.....",
+      ".aaaaaaaaaaaaaaaa.",
+      "ssssssssssssssssss",
+      ".................."
      ]
     },
     {
@@ -17097,20 +17097,20 @@
       }
      ],
      "dibujo": [
-      ".......L..L.......",
-      "......LLLLLL......",
-      ".....LLLLLLLL.....",
-      "....LLLLLLLLLL....",
-      "...LLLLLLLLLLLL...",
-      "..LLLLLLLLLLLLLL..",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".LLBBKKKKKKKKBBLL.",
-      ".LLBBKKKKKKKKBBLL.",
-      ".LLBBBBBBBBBBBBLL.",
-      ".llllllllllllllll.",
-      "..................",
-      ".................."
+      ".O..............O.",
+      ".Y..............Y.",
+      ".eEEEEEEEEEEEEEEe.",
+      ".eEEEEKCEECKEEEEe.",
+      "OEEEEEEEEEEEEEEEEO",
+      "Y..eeEEeEEeEEee..Y",
+      "O.....eEEEEe.....O",
+      "YY....eeEEee....YY",
+      "OY....eEEEEe....YO",
+      "Y.....eeEEee.....Y",
+      "......eEEEEe......",
+      "......eeEEee......",
+      "......eEEEEe......",
+      ".....OOOOOOOO....."
      ]
     }
    ]

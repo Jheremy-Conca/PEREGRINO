@@ -63,11 +63,11 @@ El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados
 | Las 28 creencias | 28 | completo |
 | El camino a Cristo | 13 | completo |
 | El Deseado de todas las gentes | 87 de 87 capítulos | completo |
-| El conflicto de los siglos | — | pendiente |
+| El conflicto de los siglos | 43 de 43 capítulos | completo |
 
 Jesús acompaña como guía: sus palabras (RV1909) aparecen al empezar cada capítulo de *El Deseado* y al ganar una unidad o un Juicio.
 
-Hoy hay 139 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
+Hoy hay 182 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
 
 **Derechos de autor.** El texto bíblico es Reina-Valera 1909 (dominio público). Los libros de Elena G. de White **no se copian**: las preguntas y los pergaminos son paráfrasis propias con la referencia del capítulo. Los PDF de los libros no están en el repositorio y no deben subirse (`*.pdf` está en `.gitignore`).
 
@@ -129,7 +129,6 @@ Para buscar el texto de un versículo: `python3 herramientas/texto_biblico.py "J
 ## Estado y pendientes
 
 - Probar en un móvil real: saltos, esquivar, tamaños de letra.
-- *El conflicto de los siglos*.
 - Más diseños de jefes: cada jefe tiene un diseño propio (silueta distinta, no solo otro color). `herramientas/jefes_unicos.py` rehace cualquier jefe repetido con una silueta a mano (`siluetas.py`, 33 diseños) o un monstruo armado con piezas (`monstruos.py` (relleno) y `herramientas/dibujos/*.txt` (un dibujo a mano por jefe, según su nombre y capítulo; `cercanos.py` lista siluetas parecidas)); se puede dibujar a mano cualquiera que se quiera mejorar.
 - Cuentas y progreso en la nube (Supabase) y app nativa (Capacitor).
 

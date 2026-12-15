@@ -36,8 +36,12 @@ export default defineNuxtConfig({
     }
   },
   nitro: { preset: 'static', prerender: { routes: ['/'] } },
-  // Phaser va en su propio archivo: el del juego pasaba de 2 MiB y el service worker no lo precargaba
-  vite: { build: { rollupOptions: { output: { manualChunks: id => (id.includes('node_modules/phaser') ? 'phaser' : undefined) } } } },
+  // Phaser y el contenido de cada libro van en archivos propios: uno solo pasaba de 2 MiB y el service worker no lo precargaba
+  vite: { build: { rollupOptions: { output: { manualChunks: id => {
+    if (id.includes('node_modules/phaser')) return 'phaser'
+    const m = id.match(/game\/libros\/([a-z]+)\/unidad-/)
+    return m ? 'libro-' + m[1] : undefined
+  } } } } },
   // PWA: instalable y con el juego guardado para jugar sin conexión.
   pwa: {
     registerType: 'autoUpdate',

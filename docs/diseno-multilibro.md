@@ -26,7 +26,7 @@ Regla de oro: *un libro nuevo es contenido, no código.* Si agregar un libro obl
 |---|---|---|---|---|
 | `creencias` | Las 28 creencias fundamentales | 28 | Doctrinal: tema → pasajes bíblicos | Errores y personajes que los encarnan (ya hecho) |
 | `dtg` | El Deseado de todas las gentes | 87 capítulos | Narrativo: vida de Cristo | Herodes, el tentador, los fariseos, Judas, Pilato… |
-| `gc` | El conflicto de los siglos | 42 capítulos | Histórico/profético | Roma papal, la Inquisición, el falso reavivamiento, el sello de la bestia… |
+| `gc` | El conflicto de los siglos | 43 capítulos (hecho) | Histórico/profético | Roma papal, la Inquisición, el falso reavivamiento, el sello de la bestia… |
 | `pp` | Patriarcas y profetas | 73 | Narrativo: Edén a David | Caín, Faraón, Coré, Balaam… |
 | `hch` | Hechos de los apóstoles | 59 | Narrativo | Simón el mago, Saulo, Nerón… |
 | `cc` | El camino a Cristo | 13 | Devocional | Dudas y obstáculos del corazón |

@@ -12,7 +12,7 @@ import {abrirCuenta} from '../nube_ui.js'
 export const CATALOGO=[
  {id:'creencias',t:'LAS 28 CREENCIAS',sub:'Lo que cree la iglesia, con la Biblia abierta',col:0xf2b632,total:28,on:1,tag:'DOCTRINA'},
  {id:'cc',t:'EL CAMINO A CRISTO',sub:'Los pasos de la fe, del amor de Dios a la alegría',col:0x3fd1b0,total:13,on:1,tag:'DEVOCIONAL'},
- {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:42,on:0,tag:'HISTORIA Y PROFECÍA'},
+ {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:43,on:1,tag:'HISTORIA Y PROFECÍA'},
  {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:1,tag:'VIDA DE JESÚS'}];
 // avance de un libro: unidades completas (nivel 4 con estrellas) y estrellas ganadas
 export function avanceLibro(id){

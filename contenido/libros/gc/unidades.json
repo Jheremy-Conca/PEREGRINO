@@ -9552,6 +9552,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 25,
+   "nombre": "Jesucristo nuestro abogado",
+   "nombreCorto": "EL ABOGADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Mitra del Sumo Sacerdote",
+   "fuente": "Capítulo 25 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Cristo ministra por nosotros en el santuario celestial: abogado fiel ante el Padre hasta que termine el juicio.",
+   "piezaReferencia": "Hebreos 7:25",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El santuario aclara el desengaño",
+     "jefe": "LA DESESPERACIÓN DE LOS DESENGAÑADOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra encorvada junto a un sepulcro vacío, que busca a su Señor.",
+      "mentira": "«Pasó la fecha y no vino nadie: todo fue un error.»",
+      "comoVencerlo": "El santuario muestra que Cristo entró al lugar santísimo en 1844."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué aclaró el misterio del desengaño de 1844?",
+       "respuestaCorrecta": "El asunto del santuario celestial",
+       "distractores": [
+        "Un nuevo cálculo de la fecha allí",
+        "La caída de Roma",
+        "El avivamiento de Inglaterra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "El santuario reveló un sistema armónico de verdades y la mano de Dios en el movimiento.",
+       "pergamino": "Paráfrasis del capítulo 25: El tema del santuario fue la clave que explicó el desengaño. Mostró que la mano de Dios había guiado el gran movimiento y reveló el deber presente del pueblo de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 7:25):\n«...viviendo siempre para ____ por ellos.»",
+       "respuestaCorrecta": "interceder",
+       "distractores": [
+        "rogar",
+        "reinar así",
+        "juzgar"
+       ],
+       "referencia": "Hebreos 7:25",
+       "explicacion": "Cristo vive siempre para interceder por los que se allegan a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde contemplaron los creyentes a Jesús tras el desengaño?",
+       "respuestaCorrecta": "En el lugar santísimo, como su compasivo Sumo Sacerdote",
+       "distractores": [
+        "En el lugar santo sin cambio según los dirigentes de la época",
+        "Ya de regreso en la tierra",
+        "En el sepulcro del huerto"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "Como María junto a la tumba, habían perdido de vista a su Señor; lo hallaron otra vez en el santuario.",
+       "pergamino": "Paráfrasis del capítulo 25: El capítulo compara a los desengañados con María junto al sepulcro: creyeron haber perdido al Señor, pero lo encontraron como Sumo Sacerdote en el lugar santísimo, listo para volver como Rey."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 8:2, ¿de qué es ministro Cristo?",
+       "respuestaCorrecta": "Del santuario y del verdadero tabernáculo",
+       "distractores": [
+        "De un templo hecho por hombres según los escribas",
+        "De la sinagoga de Nazaret",
+        "De un reino en la tierra"
+       ],
+       "referencia": "Hebreos 8:2",
+       "explicacion": "El verdadero tabernáculo lo asentó el Señor, no un hombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se aclaró el desengaño:",
+       "secuenciaCorrecta": [
+        "Pasa la fecha y llega el desengaño",
+        "Los fieles siguen escudriñando la Biblia",
+        "Descubren el ministerio de Cristo en el santuario",
+        "Renace la esperanza con nueva luz"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "La fidelidad en la prueba abrió el camino a más luz.",
+       "pergamino": "Paráfrasis del capítulo 25: Los que no se apartaron de la Biblia hallaron la explicación: el acontecimiento anunciado no era la venida a la tierra, sino la entrada de Cristo a la obra final en el santuario."
+      }
+     ],
+     "dibujo": [
+      "..SSSSSSSSSSSSSS..",
+      ".SSssssssssssssSS.",
+      ".SSsKKKKKKKKKKsSS.",
+      ".SSsKKKKKKKKKKsSS.",
+      ".SSsssssSSsssssSS.",
+      "..SSSSSSSSSSSSSS..",
+      "...GGG......GGG...",
+      "..GYYGGGGGGGGYYG..",
+      "..GYYGYYGGYYGYYG..",
+      "..GGGGYYGGYYGGGG..",
+      "..BB.GGGGGGGG.BB..",
+      "..bb..........bb..",
+      "..bbbbbbbbbbbbbb..",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El Anciano de días",
+     "jefe": "EL ACUSADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ser de aspecto sombrío al lado derecho del sumo sacerdote, que señala sus vestiduras.",
+      "mentira": "«Eres demasiado indigno: no hay abogado que te defienda.»",
+      "comoVencerlo": "Cristo es nuestro abogado y su sangre limpia al que confía."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hacia dónde viene el Hijo del hombre en la visión de Daniel 7?",
+       "respuestaCorrecta": "Hacia el Anciano de días, no hacia la tierra",
+       "distractores": [
+        "Al monte de los Olivos",
+        "Al templo terrenal de Jerusalén según los escribas",
+        "A las nubes sobre Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "La visión muestra una venida al cielo, a recibir el reino.",
+       "pergamino": "Paráfrasis del capítulo 25: La venida del Hijo del hombre al Anciano de días no es la segunda venida a la tierra: es la llegada de Cristo ante el Padre para recibir el reino, tras la obra del juicio."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Lugar santo",
+         "Ministerio diario de intercesión"
+        ],
+        [
+         "Lugar santísimo",
+         "Obra final de purificación"
+        ],
+        [
+         "Día de expiación",
+         "Figura del juicio final"
+        ],
+        [
+         "Sumo sacerdote",
+         "Cristo, nuestro mediador"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "El servicio terrenal anunciaba el ministerio de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 25: El santuario terrenal era una sombra de lo celestial: el servicio diario figuraba la intercesión de Cristo y el día de expiación, la obra final de purificación y juicio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre en el cielo antes de las bodas del Cordero?",
+       "respuestaCorrecta": "El Rey examina a los invitados y sus vestiduras",
+       "distractores": [
+        "Se cierra el cielo sin examen",
+        "Se reparten coronas sin juicio según los escribas",
+        "Se destruye el santuario"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "Antes de la boda, el rey entra a ver si todos tienen el manto de bodas.",
+       "pergamino": "Paráfrasis del capítulo 25: El juicio investigador se realiza antes de las bodas: el Rey examina a los huéspedes para ver si llevan el manto inmaculado del carácter, lavado en la sangre del Cordero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Malaquías 3:1, ¿a dónde vendrá repentinamente el Señor?",
+       "respuestaCorrecta": "A su templo",
+       "distractores": [
+        "A su trono en la tierra",
+        "A Jerusalén para reinar",
+        "A los montes de Israel"
+       ],
+       "referencia": "Malaquías 3:1",
+       "explicacion": "El texto anuncia la venida del Ángel del pacto a su templo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio típico del día de expiación:",
+       "secuenciaCorrecta": [
+        "El sacerdote ministra a diario en el lugar santo",
+        "Llega el día de expiación",
+        "El sumo sacerdote entra al lugar santísimo",
+        "El pueblo espera con humildad fuera"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "El pueblo esperaba mientras el sumo sacerdote hacía expiación.",
+       "pergamino": "Paráfrasis del capítulo 25: En el tipo, nadie podía estar en el tabernáculo mientras el sumo sacerdote hacía expiación dentro. Del mismo modo, hoy se espera con reverencia mientras Cristo termina su obra."
+      }
+     ],
+     "dibujo": [
+      "..PPPPPPPPPPPPPP..",
+      ".PPPPPPPPPPPPPPPP.",
+      ".PPrrrrrrrrrrrrPP.",
+      ".PPrRRRRRRRRRRrPP.",
+      ".PPrRRRRRRRRRRrPP.",
+      ".PPrrrrrrrrrrrrPP.",
+      ".PPPPPPPPPPPPPPPP.",
+      ".BBBBBBBBBBBBBBBB.",
+      ".BbbbbbbBBbbbbbbB.",
+      ".Bb.....BB.....bB.",
+      ".Bb.....BB.....bB.",
+      ".Bb.....BB.....bB.",
+      ".Bb..SSSSSSSS..bB.",
+      ".BB..KKSSSSKK..BB."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La puerta de misericordia",
+     "jefe": "EL TIEMPO SIN FIN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena con arena infinita bajo una puerta entreabierta.",
+      "mentira": "«Siempre habrá tiempo para arreglar cuentas con Dios.»",
+      "comoVencerlo": "La puerta se cierra al terminar el examen de los profesos."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se cierra la puerta de misericordia, según el capítulo?",
+       "respuestaCorrecta": "Al terminar el examen de los profesos de todos los siglos",
+       "distractores": [
+        "Cuando muera cada persona sin falta según muchos de ellos",
+        "Al comenzar el milenio",
+        "Cuando caiga la última nación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "Entonces habrá terminado el tiempo de gracia.",
+       "pergamino": "Paráfrasis del capítulo 25: Cuando haya terminado el examen y se haya fallado respecto de los que en todos los siglos han profesado ser discípulos de Cristo, terminará el tiempo de gracia y será cerrada la puerta de misericordia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 7:13):\n«...como un hijo de hombre que venía, y llegó hasta el ____ de grande edad»",
+       "respuestaCorrecta": "Anciano",
+       "distractores": [
+        "Señor ya",
+        "Juez",
+        "Rey"
+       ],
+       "referencia": "Daniel 7:13",
+       "explicacion": "El Hijo del hombre llega ante el Anciano de grande edad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la parábola de las bodas sobre la vestidura del invitado?",
+       "respuestaCorrecta": "Que el carácter debe estar lavado en la sangre del Cordero",
+       "distractores": [
+        "Que basta el nombre de cristiano según los dirigentes de la época",
+        "Que se compra con obras",
+        "Que cada uno elige su color"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "El manto es el carácter limpio por la sangre de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 25: El manto de bodas representa el carácter inmaculado que se obtiene por la fe en la sangre del Cordero. Quien no lo lleva no puede permanecer en la fiesta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 9:23, ¿con qué fueron purificadas las cosas celestiales?",
+       "respuestaCorrecta": "Con mejores sacrificios que los de la ley",
+       "distractores": [
+        "Con aceite y vino",
+        "Con el fuego del altar",
+        "Con oraciones de los fieles según los escribas"
+       ],
+       "referencia": "Hebreos 9:23",
+       "explicacion": "El sacrificio de Cristo es superior a los de la sombra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del tiempo de gracia:",
+       "secuenciaCorrecta": [
+        "Cristo ministra en el lugar santísimo",
+        "Se examinan los casos de los profesos",
+        "Se decide quiénes están preparados",
+        "Se cierra la puerta de misericordia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "El juicio termina con una decisión que ya no cambia.",
+       "pergamino": "Paráfrasis del capítulo 25: El capítulo advierte que la obra del juicio no es eterna: al terminar, se cierra la puerta de la gracia y cada caso queda definido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "..................",
+      "..................",
+      ".......WWWW.......",
+      "WWWWWWWWWWWWWWWWWW",
+      "WWWWWWWWWWWWWWWWWW",
+      ".WWWWWWWWWWWWWWWW.",
+      "..WWWWWWWWWWWWWW..",
+      "...WWWWWWWWWWWW...",
+      "....pppppppppp....",
+      ".....SSSSSSSS.....",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sin mediador",
+     "jefe": "LA VESTIDURA PROPIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un manto de retazos cosidos a mano que brilla con luz falsa.",
+      "mentira": "«Mi justicia basta: no necesito mediador ni sangre.»",
+      "comoVencerlo": "Solo la sangre de Cristo purifica el carácter."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Siempre podré arreglarme con Dios al final». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que al cesar la intercesión de Cristo no habrá mediador",
+       "distractores": [
+        "Que Dios siempre esperará",
+        "Que bastará un arrepentimiento tardío según los escribas",
+        "Que los santos intercederán por él"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "Quienes vivan entonces estarán de pie ante Dios sin mediador.",
+       "pergamino": "Paráfrasis del capítulo 25: Los que vivan cuando cese la intercesión de Cristo deberán estar en pie en la presencia de Dios sin mediador. Por eso se necesita un carácter ya purificado por la sangre de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 2:1):\n«...y si alguno hubiere pecado, ____ tenemos para con el Padre»",
+       "respuestaCorrecta": "abogado",
+       "distractores": [
+        "perdón",
+        "testigos",
+        "un sacerdote"
+       ],
+       "referencia": "1 Juan 2:1",
+       "explicacion": "Jesucristo el justo es nuestro abogado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deben tener quienes vivan cuando cese la intercesión de Cristo?",
+       "respuestaCorrecta": "Un carácter purificado de todo pecado por su sangre",
+       "distractores": [
+        "Una fecha segura de su venida",
+        "Un cargo en la iglesia",
+        "Un acuerdo con las autoridades como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "Las vestiduras deben estar sin mácula.",
+       "pergamino": "Paráfrasis del capítulo 25: Sus vestiduras deberán estar sin mancha y sus caracteres, limpios por la sangre de Cristo. Esta preparación se hace ahora, mientras el Abogado intercede."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Eclesiastés 12:14, ¿qué traerá Dios a juicio?",
+       "respuestaCorrecta": "Toda obra, aun la oculta",
+       "distractores": [
+        "Solo las obras públicas ya",
+        "Solo las palabras",
+        "Solo la nación entera"
+       ],
+       "referencia": "Eclesiastés 12:14",
+       "explicacion": "Nada queda fuera del juicio de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación del creyente:",
+       "secuenciaCorrecta": [
+        "Seguir por fe al Sumo Sacerdote en el santuario",
+        "Confesar y abandonar el pecado",
+        "Recibir un carácter limpio por su sangre",
+        "Esperar al Rey sin mancha"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 25",
+       "explicacion": "La preparación nace de la fe en el ministerio de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 25: El capítulo invita a seguir por fe a Cristo en su obra celestial, apropiarse de su sangre y prepararse con los mensajes de Apocalipsis 14 para estar listos cuando venga."
+      }
+     ],
+     "dibujo": [
+      ".....BBB..BBB.....",
+      "....BbBB..BBbB....",
+      ".....BB....BB.....",
+      "...BBBBBBBBBBBB...",
+      "..BLLLLLLLLLLLLB..",
+      ".BLLLLLLLLLLLLLLB.",
+      "BLLbLLLLLLLLLLbLLB",
+      "BLLLLLbLLLLbLLLLLB",
+      "BLLLLLLLLLLLLLLLLB",
+      "BLLbLLLLLLLLLLbLLB",
+      ".BLLLLLLLLLLLLLLB.",
+      ".BLLLLbLLLLbLLLLB.",
+      "..BBLLLLLLLLLLBB..",
+      "...BBBBBBBBBBBB..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "Los Estados Unidos en la profecía",
+   "nombreCorto": "LA SEGUNDA BESTIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Arca del Pacto",
+   "fuente": "Capítulo 26 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "El arca del pacto se abrió a la vista: la ley de Dios permanece y su día de reposo sigue siendo señal del Creador.",
+   "piezaReferencia": "Éxodo 20:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El arca del pacto",
+     "jefe": "LA LEY ABOLIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dos tablas de piedra partidas y clavadas en una cruz vacía.",
+      "mentira": "«La ley fue clavada en la cruz: ya no obliga a nadie.»",
+      "comoVencerlo": "El arca del cielo guarda la misma ley que Moisés copió."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vieron los fieles al seguir a Cristo al lugar santísimo en 1844?",
+       "respuestaCorrecta": "El arca de su pacto con la ley de Dios",
+       "distractores": [
+        "La tumba vacía de José",
+        "El trono de Satanás",
+        "El altar del incienso apagado según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "El arca estaba en el segundo departamento del santuario.",
+       "pergamino": "Paráfrasis del capítulo 26: Cuando se abrió el lugar santísimo, se vio el arca del pacto. En ella estaba la ley divina que da al arca su carácter sagrado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:7):\n«...el que abre y ninguno ____, y cierra y ninguno abre»",
+       "respuestaCorrecta": "cierra",
+       "distractores": [
+        "entra ya",
+        "sale",
+        "ve"
+       ],
+       "referencia": "Apocalipsis 3:7",
+       "explicacion": "Cristo abrió la puerta del lugar santísimo y nadie puede cerrarla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué daba su carácter sagrado al arca del pacto, según el capítulo?",
+       "respuestaCorrecta": "La ley divina que guardaba en su interior",
+       "distractores": [
+        "El oro con que estaba cubierta según los escribas",
+        "El lugar donde se colocó",
+        "Los sacerdotes que la cuidaban"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "El arca era un receptáculo; su valor venía de la ley.",
+       "pergamino": "Paráfrasis del capítulo 26: El arca era un mero receptáculo de las tablas de la ley. Era esta ley divina la que le daba valor y carácter sagrado. La ley del cielo es el original de la que Moisés copió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 20:11, ¿por qué bendijo Dios el día de reposo?",
+       "respuestaCorrecta": "Porque en él reposó tras crear el cielo y la tierra",
+       "distractores": [
+        "Porque lo ganó Israel en guerra",
+        "Porque se lo pidieron los profetas según los escribas",
+        "Porque lo heredaron los reyes"
+       ],
+       "referencia": "Éxodo 20:11",
+       "explicacion": "El sábado nace de la creación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descubrimiento de los fieles:",
+       "secuenciaCorrecta": [
+        "Se abre el lugar santísimo en el cielo",
+        "Los fieles ven el arca con la ley",
+        "Estudian el cuarto mandamiento",
+        "Reconocen el sábado como día de reposo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "Aceptar el santuario implica reconocer las exigencias de la ley.",
+       "pergamino": "Paráfrasis del capítulo 26: Quienes entendieron el santuario celestial reconocieron la fuerza de la ley divina. Al estudiar el cuarto mandamiento, hallaron que nunca se había revocado la bendición del séptimo día."
+      }
+     ],
+     "dibujo": [
+      "....YYYYYYYYYY....",
+      "...YYYYYYYYYYYY...",
+      "..YYYYYYYYYYYYYY..",
+      "...YYYYYYYYYYYY...",
+      ".YY.YYYYYYYYYY.YY.",
+      ".YY..YYYYYYYY..YY.",
+      "..................",
+      "bbbbbbbbbbbbbbbbbb",
+      "bBBBBBBBBBBBBBBBBb",
+      "BBBBBBBBBBBBBBBBBB",
+      "BBBBBBBBBBBBBBBBBB",
+      "BBBBBBBBBBBBBBBBBB",
+      ".BBBBBBBBBBBBBBBB.",
+      "..bbbbbbbbbbbbbb.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La triple amonestación",
+     "jefe": "EL JUICIO APLAZADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un tribunal vacío con el martillo cubierto de polvo.",
+      "mentira": "«El juicio está lejos: no hay prisa para decidirse.»",
+      "comoVencerlo": "El primer ángel proclama que ya llegó la hora del juicio."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anuncia el mensaje del primer ángel sobre el juicio?",
+       "respuestaCorrecta": "Que ha llegado la hora de su juicio",
+       "distractores": [
+        "Que el juicio ya terminó",
+        "Que el juicio nunca se hará",
+        "Que el juicio es solo para los incrédulos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "El mensaje prepara a la tierra para la segunda venida.",
+       "pergamino": "Paráfrasis del capítulo 26: Los mensajes de Apocalipsis 14 son una triple amonestación para preparar a los habitantes de la tierra. El primero anuncia que ha llegado la hora del juicio."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su sentido en el juicio:",
+       "pares": [
+        [
+         "Arca del pacto",
+         "Contiene la ley de Dios"
+        ],
+        [
+         "Cuarto mandamiento",
+         "Sello del Creador sobre la ley"
+        ],
+        [
+         "Primer ángel",
+         "Llama a temer a Dios y adorarle"
+        ],
+        [
+         "Piedra de toque",
+         "La ley como norma del juicio"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "Todo gira en torno a la ley y al Creador.",
+       "pergamino": "Paráfrasis del capítulo 26: El capítulo une el arca, la ley, el sábado y el mensaje del primer ángel: la ley será la norma con la que se mida a cada persona."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hasta cuándo se extiende la obra del juicio, según el capítulo?",
+       "respuestaCorrecta": "Hasta que sean falladas las causas de vivos y muertos",
+       "distractores": [
+        "Hasta la muerte del último papa",
+        "Hasta que acabe el siglo",
+        "Hasta que cierre la última iglesia según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "Se extiende hasta el fin del tiempo de gracia.",
+       "pergamino": "Paráfrasis del capítulo 26: El juicio no es instantáneo: abarca las causas de todos los hombres, vivos y muertos, y se extiende hasta el fin del tiempo de gracia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 96:5, ¿qué son los dioses de los pueblos?",
+       "respuestaCorrecta": "Ídolos, pero Jehová hizo los cielos",
+       "distractores": [
+        "Reyes de la tierra según los escribas",
+        "Ángeles de luz",
+        "Profetas de Dios"
+       ],
+       "referencia": "Salmos 96:5",
+       "explicacion": "El Creador se distingue de los dioses falsos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el mensaje del primer ángel:",
+       "secuenciaCorrecta": [
+        "Se anuncia el evangelio eterno",
+        "Se llama a temer a Dios",
+        "Se declara que llegó la hora del juicio",
+        "Se invita a adorar al Creador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "El mensaje prepara a todo pueblo para el juicio.",
+       "pergamino": "Paráfrasis del capítulo 26: El primer ángel proclama el evangelio eterno, llama a temer a Dios y a darle gloria, anuncia el juicio e invita a adorar al que hizo los cielos y la tierra."
+      }
+     ],
+     "dibujo": [
+      ".....KKKKKKKK.....",
+      "....KKKKKKKKKK....",
+      "...KKPPPPPPPPKK...",
+      "...KPPPPPPPPPPK...",
+      "..KKPPKKKKKKPPKK..",
+      "..KPPPPPPPPPPPPK..",
+      "..KPPPKKKKKKPPPK..",
+      "..KPPPPPPPPPPPPK..",
+      "..KKPPPPPPPPPPKK..",
+      "...KKRRRRRRRRKK...",
+      "....KKRRRRRRKK....",
+      ".....KRRRRRRK.....",
+      ".....KRRRRRRK.....",
+      "....KKKRRRRKKK...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El Creador y su día",
+     "jefe": "EL OLVIDO DEL CREADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre arrodillado ante una estatua que da la espalda a un cielo estrellado.",
+      "mentira": "«Todo vino por casualidad: no hay a quién adorar.»",
+      "comoVencerlo": "Dios se distingue de los ídolos por su poder creador."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prueba de su derecho a ser adorado destaca la Biblia una y otra vez?",
+       "respuestaCorrecta": "Su poder creador sobre los cielos y la tierra",
+       "distractores": [
+        "Sus victorias militares",
+        "Su antigüedad entre las religiones según los escribas",
+        "Su riqueza en el templo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "Quien creó todo merece reverencia y adoración.",
+       "pergamino": "Paráfrasis del capítulo 26: Cada vez que la Biblia presenta el derecho de Jehová a nuestra adoración frente a los dioses paganos, menciona las pruebas de su poder creador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 95:6):\n«Venid, adoremos... arrodillémonos delante de Jehová nuestro ____»",
+       "respuestaCorrecta": "hacedor",
+       "distractores": [
+        "rey",
+        "juez",
+        "pastor ya"
+       ],
+       "referencia": "Salmos 95:6",
+       "explicacion": "Adoramos a Dios porque nos hizo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es la ley en el juicio, según el capítulo?",
+       "respuestaCorrecta": "La piedra de toque con la que se medirá a todos",
+       "distractores": [
+        "Una norma solo para Israel",
+        "Un recuerdo histórico sin vigencia según los escribas",
+        "Una carga que Cristo quitó"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "La obediencia a la ley acompaña a la adoración.",
+       "pergamino": "Paráfrasis del capítulo 26: El capítulo enseña que la ley de Dios será la piedra de toque en el juicio. Sin obediencia a sus mandamientos ninguna adoración puede agradarle."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Eclesiastés 12:13, ¿cuál es el deber de todo hombre?",
+       "respuestaCorrecta": "Temer a Dios y guardar sus mandamientos",
+       "distractores": [
+        "Acumular sabiduría humana según los escribas",
+        "Edificar templos",
+        "Descansar de toda obra"
+       ],
+       "referencia": "Eclesiastés 12:13",
+       "explicacion": "El sabio resume el deber humano."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento del capítulo sobre la adoración:",
+       "secuenciaCorrecta": [
+        "Dios es el Creador de todo",
+        "Tiene derecho a ser adorado",
+        "Adorarle implica obedecer su ley",
+        "Su ley incluye el sábado del Creador"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "La adoración verdadera se une a la obediencia.",
+       "pergamino": "Paráfrasis del capítulo 26: El capítulo enlaza creación, adoración y obediencia: el cuarto mandamiento es el memorial del Creador y señal de su autoridad."
+      }
+     ],
+     "dibujo": [
+      ".....rrRRRRrr.....",
+      "....rrRRRRRRrr....",
+      "...rrRRRRRRRRrr...",
+      "..rrRRRRRRRRRRrr..",
+      "..rrRRRRRRRRRRrr..",
+      "..rrRRRRRRRRRRrr..",
+      "...rrRRRRRRRRrr...",
+      "....rrRRRRRRrr....",
+      ".....rrRRRRrr.....",
+      "......rrRRrr......",
+      "..................",
+      "...rr........rr...",
+      "..rRRr......rRRr..",
+      "...rr........rr..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La bestia que sube de la tierra",
+     "jefe": "EL CORDERO QUE HABLA COMO DRAGÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un cordero de dos cuernos cuya sombra proyecta la silueta de un dragón.",
+      "mentira": "«Una nación libre nunca perseguirá a nadie por su fe.»",
+      "comoVencerlo": "Los cuernos de cordero no ocultan la voz de dragón: hay que vigilar las leyes."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nación identifica el capítulo con la bestia de dos cuernos?",
+       "respuestaCorrecta": "Los Estados Unidos, nación joven y libre",
+       "distractores": [
+        "Francia revolucionaria",
+        "Inglaterra de los Tudor según los escribas",
+        "Roma imperial"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "Surge de la tierra, con cuernos de cordero: libertad civil y religiosa.",
+       "pergamino": "Paráfrasis del capítulo 26: La bestia que sube de la tierra representa a una nación que crece de forma pacífica, con cuernos como de cordero: el republicanismo y el protestantismo, principios de su grandeza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 13:11):\n«...y tenía dos cuernos semejantes á los de un ____, mas hablaba como un dragón»",
+       "respuestaCorrecta": "cordero",
+       "distractores": [
+        "león",
+        "carnero",
+        "pastor"
+       ],
+       "referencia": "Apocalipsis 13:11",
+       "explicacion": "Parece mansa, pero habla como dragón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Esa nación nunca violará la libertad religiosa». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que la bestia hablará como dragón y la violará",
+       "distractores": [
+        "Que está garantizada para siempre",
+        "Que su constitución lo impide siempre según los escribas",
+        "Que solo ocurrirá fuera del país"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "El profeta anuncia una contradicción entre lo que profesa y lo que hace.",
+       "pergamino": "Paráfrasis del capítulo 26: Los cuernos de cordero y la voz de dragón indican una contradicción entre lo que la nación profesa y lo que practica: el «hablar» son los actos de sus autoridades legislativas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 2:12, ¿por qué serán juzgados los que pecaron en la ley?",
+       "respuestaCorrecta": "Por la ley",
+       "distractores": [
+        "Por la tradición de los padres",
+        "Por el voto de la mayoría",
+        "Por los gobernantes"
+       ],
+       "referencia": "Romanos 2:12",
+       "explicacion": "La ley es la norma del juicio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se formaría la imagen de la bestia:",
+       "secuenciaCorrecta": [
+        "La iglesia apostata de la sencillez del evangelio",
+        "Busca el apoyo del poder civil",
+        "El estado impone leyes religiosas",
+        "Se persigue a quienes disienten"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 26",
+       "explicacion": "La imagen se forma cuando el poder religioso domina al civil.",
+       "pergamino": "Paráfrasis del capítulo 26: Para formar una imagen de la bestia, el poder religioso debe dominar de tal manera al gobierno civil que el estado sea usado por la iglesia para cumplir sus fines."
+      }
+     ],
+     "dibujo": [
+      "..SSSSSSSSSSSSSS..",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSKKKKKKKKKKKKSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSKKKKKKKKKKKKSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      ".SSKKKKKKKKKKKKSS.",
+      ".SSSSSSSSSSSSSSSS.",
+      "..SSSSSSSSSSSSSS..",
+      ".R......RR......R.",
+      "..R....R..R....R..",
+      "...R..R....R..R...",
+      "....RR......RR....",
+      "...R..R....R..R..."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "nombre": "Una obra de reforma",
+   "nombreCorto": "REPARADOR DE PORTILLOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Muralla Reparada",
+   "fuente": "Capítulo 27 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "muralla",
+   "piezaTexto": "El pueblo de Dios es llamado a reparar el portillo: restaurar el sábado y obedecer la ley del Creador.",
+   "piezaReferencia": "Isaías 58:12",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Reparador de portillos",
+     "jefe": "EL PORTILLO ABIERTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un muro derribado con un hueco por el que entra la niebla.",
+      "mentira": "«El sábado dejó de importar: cualquier día sirve.»",
+      "comoVencerlo": "Repara el portillo restaurando el día que Dios santificó."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué predice el capítulo sobre el sábado en los últimos días?",
+       "respuestaCorrecta": "Una obra de restauración del día de reposo",
+       "distractores": [
+        "Su abolición definitiva",
+        "Su traslado al primer día",
+        "Su uso solo para los judíos según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Los profetas anunciaron una reforma tocante al sábado.",
+       "pergamino": "Paráfrasis del capítulo 27: La obra de reforma tocante al sábado como día santificado de reposo, que debía cumplirse en los últimos días, está predicha en los profetas, que hablan de un pueblo que lo guardará."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 58:12):\n«...serás llamado ____ de portillos, restaurador de calzadas para habitar»",
+       "respuestaCorrecta": "reparador",
+       "distractores": [
+        "constructor",
+        "guardián",
+        "vigía"
+       ],
+       "referencia": "Isaías 58:12",
+       "explicacion": "El pueblo fiel repara lo que estaba derribado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contiene el cuarto mandamiento que ningún otro tiene?",
+       "respuestaCorrecta": "El nombre y el título del Legislador",
+       "distractores": [
+        "La pena de muerte",
+        "La fecha de la creación",
+        "La orden de ofrecer sacrificios allí"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Allí está el sello de la ley de Dios.",
+       "pergamino": "Paráfrasis del capítulo 27: El cuarto mandamiento es el único de los diez que contiene el nombre y el título del Legislador: declara que es el Creador del cielo y de la tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 56:2, ¿qué hace el bienaventurado con el sábado?",
+       "respuestaCorrecta": "Lo guarda de profanarlo",
+       "distractores": [
+        "Lo traslada a otro día",
+        "Lo reserva para las fiestas",
+        "Lo deja a su conveniencia"
+       ],
+       "referencia": "Isaías 56:2",
+       "explicacion": "La bendición se promete a quien lo guarda."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la restauración del sábado:",
+       "secuenciaCorrecta": [
+        "Dios santifica el día de reposo en la creación",
+        "Los hombres lo olvidan o lo cambian",
+        "Un pueblo estudia la Escritura y lo redescubre",
+        "Se restaura y se proclama en los últimos días"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "La verdad perdida es restaurada por quienes estudian la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo presenta el sábado como memorial de la creación, guardado por los patriarcas, descuidado después y restaurado como parte del último mensaje."
+      }
+     ],
+     "dibujo": [
+      ".....Y......Y.....",
+      "....SSS....SSS....",
+      "...SSSSS..SSSSS...",
+      ".S.SKSKS..SKSKS.S.",
+      ".SSSSSSS..SSSSSSS.",
+      ".SKSSKSSKKSSKSSKS.",
+      "SSSSSSSSSSSSSSSSSS",
+      "SKSKSSKSKKSKSSKSKS",
+      "SSSSSSSSSSSSSSSSSS",
+      "SKSSKSKSSSSKSKSSKS",
+      "SSSSSSSSSSSSSSSSSS",
+      "SsSKSSSKSSKSSSKSsS",
+      "SSSSSSSSSSSSSSSSSS",
+      "ssssssssssssssssss"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El sello de la ley",
+     "jefe": "EL SELLO BORRADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un sello de cera con el nombre raspado.",
+      "mentira": "«El sábado es un detalle: la ley no tiene sello.»",
+      "comoVencerlo": "El sello del Legislador está en el cuarto mandamiento."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mandamiento contiene el sello de la ley de Dios, según el capítulo?",
+       "respuestaCorrecta": "El cuarto mandamiento",
+       "distractores": [
+        "El primer mandamiento",
+        "El sexto mandamiento",
+        "El décimo mandamiento"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Allí se encuentran el nombre, el título y el territorio del Legislador.",
+       "pergamino": "Paráfrasis del capítulo 27: El sello de la ley se encuentra en el cuarto mandamiento, porque es el único que declara quién es el Legislador y por qué merece obediencia."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Sello",
+         "Nombre y título del Legislador"
+        ],
+        [
+         "Sábado",
+         "Señal entre Dios y su pueblo"
+        ],
+        [
+         "Reparador de portillos",
+         "Quien restaura la ley derribada"
+        ],
+        [
+         "Último mensaje",
+         "Amonestación antes de la venida"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Cada símbolo apunta al Creador y a su ley.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo une el sello, el sábado y la reforma: un pueblo repara el portillo y anuncia el mensaje final."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no sirve la excusa «así lo hicieron nuestros padres»?",
+       "respuestaCorrecta": "Cada generación responde por la luz que recibió",
+       "distractores": [
+        "Porque los padres siempre se equivocan según los escribas",
+        "Porque Dios aprueba toda tradición",
+        "Porque la luz cambia según la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Los judíos usaron esa excusa para rechazar a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo recuerda que los hijos de los que rechazaron a Cristo pensaron salvarse por el camino de sus padres, y que lo mismo se dijo en la Reforma. Cada persona responde por la luz que recibió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 31:13, ¿qué es el sábado entre Dios y su pueblo?",
+       "respuestaCorrecta": "Una señal de que él los santifica",
+       "distractores": [
+        "Una ceremonia solo de sacerdotes ya",
+        "Un rito para el desierto",
+        "Una carga pesada"
+       ],
+       "referencia": "Éxodo 31:13",
+       "explicacion": "El sábado es señal del pacto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento del sábado como sello:",
+       "secuenciaCorrecta": [
+        "Dios es el Creador",
+        "Instituye el reposo del séptimo día",
+        "Lo incluye en su ley como señal",
+        "El sello se halla en el cuarto mandamiento"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "El sábado identifica al Legislador.",
+       "pergamino": "Paráfrasis del capítulo 27: La ley no es un conjunto de reglas sueltas: tiene un sello que identifica a su autor y su autoridad."
+      }
+     ],
+     "dibujo": [
+      "....CCCCCCCCCC....",
+      "...CCCCCCCCCCCC...",
+      "..CCCCCCCCCCCCCC..",
+      "..CCCCCCCCCCCCCC..",
+      "..CCCCCCCCCCCCCC..",
+      "..CCCCCCCCCCCCCC..",
+      "..CCCCCCCCCCCCCC..",
+      "..CCCCCCCCCCCCCC..",
+      "..................",
+      "..ssssssssssssss..",
+      "..ssssssssssssss..",
+      "..ssssssssssssss..",
+      "..ssssssssssssss..",
+      ".ssssssssssssssss."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los que no quisieron escuchar",
+     "jefe": "LA TRADICIÓN CÓMODA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un anciano con un libro cerrado sobre las rodillas y los oídos tapados.",
+      "mentira": "«Siempre se hizo así: no hay que escudriñar nada.»",
+      "comoVencerlo": "Quien escudriña por sí mismo no depende de la tradición."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes suele llamar Dios para dirigir los movimientos de reforma?",
+       "respuestaCorrecta": "A personas humildes que no confían en sus credos",
+       "distractores": [
+        "Solo a eruditos de gran fama",
+        "A jerarcas de las grandes iglesias según los escribas",
+        "A príncipes y gobernantes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Los de saber a veces confían en sus sistemas y no sienten necesidad de ser enseñados.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo observa que Dios no escoge con frecuencia a hombres encumbrados porque confían en sus credos y teorías y no sienten la necesidad de ser enseñados por él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 8:16):\n«Ata el ____, sella la ley entre mis discípulos»",
+       "respuestaCorrecta": "testimonio",
+       "distractores": [
+        "rollo",
+        "pacto",
+        "mensaje ya"
+       ],
+       "referencia": "Isaías 8:16",
+       "explicacion": "La ley sellada está entre los discípulos de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué compara el capítulo la prueba de fe tras el desengaño?",
+       "respuestaCorrecta": "Con la de los hebreos junto al Mar Rojo",
+       "distractores": [
+        "Con la caída de Jericó",
+        "Con la torre de Babel",
+        "Con el diluvio en tiempos de Noé según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Dios los había guiado como sacó a Israel de Egipto.",
+       "pergamino": "Paráfrasis del capítulo 27: Dios dirigió a su pueblo en el movimiento adventista como sacó a los israelitas de Egipto. En el desengaño, su fe fue probada como la de los hebreos junto al Mar Rojo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 2:27, ¿para quién fue hecho el sábado?",
+       "respuestaCorrecta": "Para el hombre",
+       "distractores": [
+        "Solo para los levitas",
+        "Solo para Israel",
+        "Para los ángeles"
+       ],
+       "referencia": "Marcos 2:27",
+       "explicacion": "El sábado es un don para la humanidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo algunos rechazan la luz:",
+       "secuenciaCorrecta": [
+        "Se presenta la verdad con la Biblia",
+        "Se invoca la tradición de los padres",
+        "Se evita escudriñar por sí mismos",
+        "Se rechaza la luz y se pierde"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "Rechazar la luz lleva a perderla.",
+       "pergamino": "Paráfrasis del capítulo 27: Quienes no escudriñan las Escrituras se contentan con aceptar conclusiones conformes con sus deseos. Así, con argumentos y tradiciones, muchos rechazan la verdad."
+      }
+     ],
+     "dibujo": [
+      "...RRRRRRRRRRRR...",
+      "..RrrrrrRRrrrrrR..",
+      ".RrrrrrrRRrrrrrrR.",
+      ".RrrWWWWRRWWWWrrR.",
+      ".RrrWWWWRRWWWWrrR.",
+      "..RrrrrrRRrrrrrR..",
+      "...RRRRRRRRRRRR...",
+      "....RRRrrrrRRR....",
+      ".....RRrrrrRR.....",
+      "SSS...RRrrRR...SSS",
+      ".SS...SRrrRS...SS.",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La prueba de la obediencia",
+     "jefe": "EL VIEJO DESÁNIMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un viento helado que apaga una vela en un camino de piedras.",
+      "mentira": "«Ya fallaste una vez: no vale la pena obedecer otra vez.»",
+      "comoVencerlo": "Dios sigue guiando a quien obedece, aun tras un desengaño."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvo el fijar fecha tras fecha para la venida?",
+       "respuestaCorrecta": "Su fe quedó herida y el mensaje perdió fuerza",
+       "distractores": [
+        "Se creyó más en la Biblia",
+        "Se estudió con más cuidado",
+        "Se unieron todos los cristianos según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "El señalar fechas repetidas defraudó a muchos.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo señala que, al fijar fecha tras fecha, la fe de muchos recibió tales golpes que fue casi imposible que las grandes verdades de la profecía hicieran impresión en ellos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 58:13):\n«...y al sábado llamares ____, santo, glorioso de Jehová»",
+       "respuestaCorrecta": "delicias",
+       "distractores": [
+        "descanso",
+        "día de paz",
+        "fiesta"
+       ],
+       "referencia": "Isaías 58:13",
+       "explicacion": "El sábado es un día de gozo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El sábado ya no importa: lo que cuenta es el amor». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que el amor a Dios se muestra obedeciendo su ley",
+       "distractores": [
+        "Que el amor sustituye a la ley",
+        "Que la ley es opcional si hay fe",
+        "Que la obediencia es solo externa según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "El amor a Dios y la obediencia no se oponen.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo describe a un pueblo que se cree justo pero descuida el sábado. Ama de verdad quien obedece a Dios, no quien lo reemplaza con palabras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 4:9, ¿qué queda para el pueblo de Dios?",
+       "respuestaCorrecta": "Un reposo",
+       "distractores": [
+        "Un exilio",
+        "Un desierto",
+        "Un castigo"
+       ],
+       "referencia": "Hebreos 4:9",
+       "explicacion": "Queda un reposo para el pueblo de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino del reparador de portillos:",
+       "secuenciaCorrecta": [
+        "Descubre la verdad en la Escritura",
+        "Obedece aunque cueste",
+        "Anuncia el mensaje a su pueblo",
+        "Ve restaurado lo que estaba derribado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 27",
+       "explicacion": "La reforma comienza con el estudio y se expresa en obediencia.",
+       "pergamino": "Paráfrasis del capítulo 27: El capítulo anima a quienes han recibido la luz a obedecer y a compartirla, restaurando la verdad que el mundo había olvidado."
+      }
+     ],
+     "dibujo": [
+      ".CCCCCCCCCCCCCCCC.",
+      ".C.....CCCC.....C.",
+      ".C.....CCCC.....C.",
+      ".C.....CCCC.....C.",
+      ".C.....CCCC.....C.",
+      ".C.....CCCC.....C.",
+      ".C.CCCCCCCCCCCC.C.",
+      ".C.CCCCCCCCCCCC.C.",
+      ".C.CCCCCCCCCCCC.C.",
+      ".CCCCCCCCCCCCCCCC.",
+      "..CCCCCCCCCCCCCC..",
+      "...CCCCCCCCCCCC...",
+      "....CCCCCCCCCC....",
+      "..CCCCCCCCCCCCCC.."
+     ]
+    }
+   ]
   }
  ]
 }

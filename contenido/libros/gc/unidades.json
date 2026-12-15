@@ -7164,6 +7164,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 19,
+   "nombre": "Una profecía significativa",
+   "nombreCorto": "MILLER",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Reloj de las 2300 tardes",
+   "fuente": "Capítulo 19 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre2",
+   "piezaTexto": "Un agricultor que estudió la Biblia versículo por versículo descubrió el tiempo de la profecía de Daniel.",
+   "piezaReferencia": "Daniel 8:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El agricultor de Nueva York",
+     "jefe": "LA DUDA ESCÉPTICA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre con la Biblia cerrada que murmura: «Todo esto es fábula».",
+      "mentira": "«La Biblia se contradice: no merece confianza.»",
+      "comoVencerlo": "La Palabra se explica a sí misma cuando se la estudia con sinceridad (Ro 15:4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue el hombre escogido para iniciar el anuncio de la segunda venida en este capítulo?",
+       "respuestaCorrecta": "Guillermo Miller, un agricultor que había dudado de la Escritura",
+       "distractores": [
+        "Un obispo de Roma",
+        "Un príncipe alemán por entonces según los dirigentes de la época",
+        "Un rey inglés"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Era un hombre íntegro que deseaba sinceramente conocer la verdad.",
+       "pergamino": "Paráfrasis del capítulo 19: Miller fue un agricultor honrado que había llegado a dudar de la autoridad divina de la Biblia. Su búsqueda sincera lo llevó a estudiarla con más profundidad, y allí halló respuestas y una esperanza que cambió su vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 15:4):\n«Porque las cosas que antes fueron escritas, para nuestra enseñanza fueron ____»",
+       "respuestaCorrecta": "escritas",
+       "distractores": [
+        "dichas",
+        "vividas",
+        "cantadas"
+       ],
+       "referencia": "Romanos 15:4",
+       "explicacion": "Las profecías cronológicas también son parte de la enseñanza de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estudiaba Miller la Biblia?",
+       "respuestaCorrecta": "Comparando pasaje con pasaje, sin comentarios, desde Génesis",
+       "distractores": [
+        "Leyendo solo comentarios de sabios",
+        "Siguiendo a su iglesia sin cuestionar como se pensaba entonces",
+        "Estudiando solo el Apocalipsis"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Con ayuda de referencias marginales y concordancia, no pasaba adelante hasta aclarar cada punto.",
+       "pergamino": "Paráfrasis del capítulo 19: Su método fue sencillo y ordenado: leer desde Génesis, versículo por versículo, y dejar que la Biblia se interpretara a sí misma. Cuando algo era oscuro, lo comparaba con otros textos hasta entenderlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Amós 3:7, ¿a quiénes revela Dios sus secretos?",
+       "respuestaCorrecta": "A sus siervos los profetas",
+       "distractores": [
+        "A los reyes",
+        "A los sabios del mundo",
+        "A los ancianos de la ciudad"
+       ],
+       "referencia": "Amós 3:7",
+       "explicacion": "Dios no deja a su pueblo sin luz sobre lo que viene."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Miller:",
+       "secuenciaCorrecta": [
+        "Duda de la autoridad de la Biblia",
+        "Estudia versículo por versículo",
+        "Descubre armonía entre las partes de la Escritura",
+        "Se convence de la segunda venida y de su deber de anunciarla"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "El estudio sincero le devolvió la fe.",
+       "pergamino": "Paráfrasis del capítulo 19: La Biblia le fue un libro nuevo: lo que parecía oscuro se aclaró con otros pasajes. Así encontró una esperanza viva y una carga: anunciar lo que había aprendido."
+      }
+     ],
+     "dibujo": [
+      "SS.SS.SSSSSS.SS.SS",
+      "S.S.S.S.SS.S.S.S.S",
+      "S.S.S.S.SS.S.S.S.S",
+      "S.S.S.S.SS.S.S.S.S",
+      "S.S.S.S.SS.S.S.S.S",
+      "S.SSFFFFFFFFFFSS.S",
+      "S.SFFFFFFFFFFFFS.S",
+      "S.SFFKFFKKFFKFFS.S",
+      "S.SFFFFFFFFFFFFS.S",
+      "S.S.FFFFFFFFFF.S.S",
+      "S.S.F........F.S.S",
+      "S.S.FFFFFFFFFF.S.S",
+      "S.S.F...FF...F.S.S",
+      "SSSSSSSSSSSSSSSSSS"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las 2300 tardes y mañanas",
+     "jefe": "EL ERROR DEL MILENIO TERRENAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mundo dorado que se corona a sí mismo antes de la venida.",
+      "mentira": "«El mundo será convertido y llegará una era de paz antes del regreso de Cristo.»",
+      "comoVencerlo": "La Biblia no enseña la conversión del mundo antes de la venida (Dn 8:14)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el periodo profético que Miller encontró en Daniel 8:14?",
+       "respuestaCorrecta": "Los 2300 días de tarde y mañana hasta purificarse el santuario",
+       "distractores": [
+        "Los 1260 días de los dos testigos",
+        "Los 70 años de cautiverio",
+        "Los 42 meses del cuerno pequeño según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Daniel 9 explicaba la parte del tiempo: las setenta semanas están determinadas sobre su pueblo.",
+       "pergamino": "Paráfrasis del capítulo 19: Miller notó que, en la visión de Daniel 8, la explicación del ángel dejaba sin aclarar el tema del tiempo. En el capítulo siguiente el ángel retoma esa cuestión y presenta las setenta semanas como la primera parte de los 2300 días."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 9:24):\n«Setenta ____ están determinadas sobre tu pueblo y sobre tu santa ciudad»",
+       "respuestaCorrecta": "semanas",
+       "distractores": [
+        "años",
+        "días",
+        "meses ya"
+       ],
+       "referencia": "Daniel 9:24",
+       "explicacion": "Este período se cuenta como parte de los 2300."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Desde cuándo se contaba, según el capítulo, el decreto para restaurar Jerusalén?",
+       "respuestaCorrecta": "Desde el año 457 a. C., con la orden de Artajerjes",
+       "distractores": [
+        "Desde el año 70 d. C.",
+        "Desde la fundación de Roma",
+        "Desde el nacimiento de Cristo como pensaban muchos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Desde ese punto, los 490 años llegaban al Mesías y la cruz.",
+       "pergamino": "Paráfrasis del capítulo 19: El decreto de Artajerjes en 457 a. C. es el punto de partida. Siete semanas más sesenta y dos conducen al Mesías, y la semana restante abarca su ministerio y el fin del sistema sacrificial. De ese mismo punto se cuentan los 2300 años."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 9:25, ¿hasta quién habría siete semanas y sesenta y dos semanas?",
+       "respuestaCorrecta": "Hasta el Mesías Príncipe",
+       "distractores": [
+        "Hasta el último rey",
+        "Hasta el sumo sacerdote ya",
+        "Hasta el fin del templo"
+       ],
+       "referencia": "Daniel 9:25",
+       "explicacion": "La profecía anunció con exactitud el tiempo del Mesías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los hitos de los 2300 años según el capítulo:",
+       "secuenciaCorrecta": [
+        "457 a. C.: decreto de Artajerjes",
+        "27 d. C.: bautismo y unción de Jesús",
+        "31 d. C.: la cruz pone fin a los sacrificios",
+        "1844: fin de los 2300 días"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Una misma línea de tiempo une el Mesías y el santuario.",
+       "pergamino": "Paráfrasis del capítulo 19: El capítulo muestra cómo la profecía de las 70 semanas se cumplió exactamente en el ministerio de Cristo. Con esa misma base se llegaba a 1844, año en que terminarían los 2300 días y se purificaría el santuario."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....WWW..WWW.....",
+      "....WWWWWWWWWW....",
+      "...WWWWWWWWWWWW...",
+      "..WWWWWWWWWWWWWW..",
+      "..WWWWKWWWWKWWWW..",
+      "..WWWKKKWWKKKWWW..",
+      "..WWWWWWWWWWWWWW..",
+      "...WWWWWWWWWWWW...",
+      "...WWWWWWWWWWWW...",
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWsWWWWWWWWWWsWW.",
+      ".WWsWWWWWWWWWWsWW."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El mensaje al mundo",
+     "jefe": "LA CARGA SILENCIADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre con la mano sobre la boca mientras un mensaje arde en su pecho.",
+      "mentira": "«No digas nada; esperarás a que alguien más hable.»",
+      "comoVencerlo": "Quien oye el mensaje debe darlo: nadie puede callar lo que Dios le encarga (Ez 33:6)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos años esperó Miller antes de comenzar a predicar públicamente?",
+       "respuestaCorrecta": "Nueve años, hasta 1831",
+       "distractores": [
+        "Un año",
+        "Quince años según los escribas",
+        "Veinte años"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "La carga lo seguía y no lo dejaba: «Anda y anúncialo al mundo».",
+       "pergamino": "Paráfrasis del capítulo 19: Miller estaba convencido, pero dudaba de ser él quien debía hablar. Durante nueve años esperó y estudió más, hasta que en 1831 comenzó a presentar públicamente las razones de su fe. Desde entonces su mensaje creció."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 19 con su significado:",
+       "pares": [
+        [
+         "Miller",
+         "Agricultor que estudió la profecía de Daniel"
+        ],
+        [
+         "457 a. C.",
+         "Año del decreto de Artajerjes"
+        ],
+        [
+         "1831",
+         "Año en que Miller empezó a predicar"
+        ],
+        [
+         "1833",
+         "Gran lluvia de estrellas fugaces"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Los hechos confirmaban el llamado a velar.",
+       "pergamino": "Paráfrasis del capítulo 19: Los acontecimientos del siglo XIX fueron señales que reforzaron el mensaje de que el fin está cerca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue recibido Miller por muchos?",
+       "respuestaCorrecta": "Con burlas, mentiras y calumnias de quienes no creían",
+       "distractores": [
+        "Con honores universales",
+        "Con indiferencia absoluta",
+        "Con apoyo de todas las iglesias según muchos de ellos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Las mofas llegaron hasta la prensa, aunque incluso la gente del mundo se interesó en el mensaje.",
+       "pergamino": "Paráfrasis del capítulo 19: Quienes anunciaban la venida inminente fueron llamados fanáticos y mentirosos. Como en los días de Noé, el mensaje se tomó como cuento. Con todo, miles de personas oyeron y se prepararon."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 6:3, ¿cuántos años dio Dios a la humanidad antes del diluvio?",
+       "respuestaCorrecta": "Ciento veinte",
+       "distractores": [
+        "Cuarenta",
+        "Setenta",
+        "Doscientos ya"
+       ],
+       "referencia": "Génesis 6:3",
+       "explicacion": "Durante ese tiempo Noé predicó y casi nadie lo creyó."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la predicación del primer mensaje:",
+       "secuenciaCorrecta": [
+        "Miller se convence con el estudio",
+        "Siente la carga de anunciarlo",
+        "Empieza a predicar en 1831",
+        "Multitudes se interesan y otros se suman"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "El movimiento creció porque estaba apoyado en la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 19: La obra de Miller, como la de los reformadores, apelaba al entendimiento y a la conciencia, sin excitación desordenada. Con la ayuda de otros ministros, el mensaje se extendió."
+      }
+     ],
+     "dibujo": [
+      ".......EEEE.......",
+      "......EEEEEE......",
+      ".....EEE..EEE.....",
+      ".....EE....EE.....",
+      "....EEE....EEE....",
+      "....EE......EE....",
+      "...EEE......EEE...",
+      "...EE..EEEE..EE...",
+      "...EE.EEEEEE.EE...",
+      "...EEEEE..EEEEE...",
+      "...EEEE....EEEE...",
+      "...EEE......EEE...",
+      "...EE........EE...",
+      "...ee........ee..."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Cuando el cielo habló",
+     "jefe": "LA INDIFERENCIA DE LOS RELIGIOSOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ministro de rostro cansado que cierra el libro de Daniel.",
+      "mentira": "«Las profecías de Daniel y Apocalipsis son un misterio: déjalas.»",
+      "comoVencerlo": "La Palabra bendice a quien la lee y la guarda: el tiempo está cerca (Ap 1:3)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondían muchos ministros sobre las profecías de Daniel y Apocalipsis?",
+       "respuestaCorrecta": "Que no podían ser entendidas",
+       "distractores": [
+        "Que ya se habían cumplido todas",
+        "Que se referían solo a Israel",
+        "Que eran fábulas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Así negaban al pueblo parte de la Palabra, como lo hacía Roma con la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 19: Los ministros y el pueblo declaraban que estas profecías eran un misterio. Aunque no negaban la Biblia como lo hacía Roma, en la práctica la dejaban sin leer, y con ello privaban a muchos de la luz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 1:3):\n«Bienaventurado el que lee, y los que oyen las palabras de esta ____»",
+       "respuestaCorrecta": "profecía",
+       "distractores": [
+        "historia",
+        "carta",
+        "ley"
+       ],
+       "referencia": "Apocalipsis 1:3",
+       "explicacion": "Dios bendice a quien se acerca a este libro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Miller y sus compañeros eran fanáticos sin base». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Se apoyaron en la Biblia, y los hechos confirmaron sus principios",
+       "distractores": [
+        "Tiene razón: sus ideas eran emocionales así según muchos de ellos",
+        "Solo seguían tradiciones",
+        "Eran enviados del papa"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Hechos como la estrella fugaz de 1833 y la sujeción del imperio otomano reforzaron su interpretación.",
+       "pergamino": "Paráfrasis del capítulo 19: El texto subraya que el movimiento no se basó en emociones sino en la interpretación sobria de la profecía. Muchos se convencieron al ver cumplirse lo que habían señalado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Ezequiel 33:6, ¿qué ocurre si el atalaya no toca la trompeta cuando ve venir la espada?",
+       "respuestaCorrecta": "Dios demandará la sangre de mano del atalaya",
+       "distractores": [
+        "Nada sucede",
+        "El pueblo se salva igual",
+        "Se castiga al pueblo solo según los escribas"
+       ],
+       "referencia": "Ezequiel 33:6",
+       "explicacion": "La responsabilidad del mensajero es grave."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el movimiento adventista de este capítulo:",
+       "secuenciaCorrecta": [
+        "Miller descubre la profecía de los 2300 días",
+        "Predica el mensaje de la venida",
+        "La gente se despierta y se interesa",
+        "Surgen oposición y burlas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 19",
+       "explicacion": "Los grandes movimientos suscitan fuerte oposición.",
+       "pergamino": "Paráfrasis del capítulo 19: El mensaje tocó corazones y generó discusiones en todas partes. A pesar de las burlas, miles se prepararon para encontrar a su Señor."
+      }
+     ],
+     "dibujo": [
+      "...rrrrrrrrrrrr...",
+      "...rRRRRRRRRRRr...",
+      "...rrRRRRRRRRrr...",
+      "....rrrrrrrrrr....",
+      ".....rrrrrrrr.....",
+      "......rrrrrr......",
+      ".......rrrr.......",
+      ".......rrrr.......",
+      ".......rrrr.......",
+      "......rrrrrr......",
+      ".....rrrrrrrr.....",
+      "...rrrrrrrrrrrr...",
+      "..rrrrrrrrrrrrrr..",
+      ".rrrrrrrrrrrrrrrr."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "nombre": "Luz a través de las tinieblas",
+   "nombreCorto": "LA PRUEBA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Vela del Desengaño",
+   "fuente": "Capítulo 20 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "incienso",
+   "piezaTexto": "Aun el desengaño tuvo propósito: probó y purificó a quienes esperaban con fe.",
+   "piezaReferencia": "Habacuc 2:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El mismo patrón",
+     "jefe": "LA CEGUERA DE LOS DISCÍPULOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un discípulo con la mirada fija en un trono de oro que no existe.",
+      "mentira": "«El Mesías vendrá a reinar como un rey de este mundo.»",
+      "comoVencerlo": "Los discípulos de Jesús esperaban mal, pero el mensaje que predicaron era verdadero (Mc 1:15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué analogía establece el capítulo entre los discípulos del siglo I y los creyentes de 1844?",
+       "respuestaCorrecta": "Ambos predicaron un mensaje verdadero y sufrieron un desengaño",
+       "distractores": [
+        "Ambos fueron perseguidos por Roma",
+        "Ambos se dispersaron para siempre",
+        "Ambos fundaron un reino político según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Los discípulos comprendieron mal el alcance del anuncio, y aun así Dios los usó.",
+       "pergamino": "Paráfrasis del capítulo 20: El capítulo muestra que la obra de Dios sigue un patrón: un mensaje claro, malas expectativas y una prueba que purifica. Los discípulos esperaban un reino terrenal y sufrieron una crisis; después fueron comisionados para el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 1:15):\n«El tiempo es cumplido, y el reino de Dios está ____»",
+       "respuestaCorrecta": "cerca",
+       "distractores": [
+        "lejos",
+        "oculto",
+        "sellado"
+       ],
+       "referencia": "Marcos 1:15",
+       "explicacion": "El mensaje de Jesús al inicio de su ministerio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaban los discípulos aun en la Cena, según el capítulo 20?",
+       "respuestaCorrecta": "Quién de ellos sería el mayor en el reino",
+       "distractores": [
+        "Cómo huir de Jerusalén",
+        "Cómo esconderse de los romanos según los escribas",
+        "Cómo repartir su dinero"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Veían el trono y la gloria, no el oprobio de la cruz.",
+       "pergamino": "Paráfrasis del capítulo 20: Aun en el aposento alto discutieron sobre quién sería mayor. No entendían que lo que Jesús tenía por delante era cruz y agonía. Su visión era tan limitada que quedaron desconcertados cuando murió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 22:24, ¿qué hubo entre los discípulos?",
+       "respuestaCorrecta": "Una contienda sobre quién parecía ser el mayor",
+       "distractores": [
+        "Una alegría general",
+        "Un acuerdo de unidad",
+        "Un silencio de oración como se pensaba entonces"
+       ],
+       "referencia": "Lucas 22:24",
+       "explicacion": "Su error no impidió que el Señor los usara."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la experiencia de los discípulos:",
+       "secuenciaCorrecta": [
+        "Anuncian que el reino está cerca",
+        "Esperan un reino terrenal",
+        "Ven morir a su Señor",
+        "Reciben nueva luz y son enviados al mundo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Del desengaño nació la comprensión plena.",
+       "pergamino": "Paráfrasis del capítulo 20: Pasado el choque, el Señor resucitado los condujo a las Escrituras y les mostró lo que de él decían. Su ánimo se renovó y entendieron su misión."
+      }
+     ],
+     "dibujo": [
+      "....CCCCCCCCCC....",
+      "...CWWWWWWWWWWC...",
+      "..CWWWWWWWWWWWWC..",
+      ".CWWWWKWWWWKWWWWC.",
+      ".CWWWWKWWWWKWWWWC.",
+      "CWWWWWKKKKKKWWWWWC",
+      "CWWWWWWWWWWWWWWWWC",
+      "CWWWWWWWWWWWWWWWWC",
+      ".CWWWWWWWWWWWWWWC.",
+      ".CWWWWWWWWWWWWWWC.",
+      "..CWWWWWWWWWWWWC..",
+      "...CWWWWWWWWWWC...",
+      "....CCCCCCCCCC....",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El error de Daniel 8:14",
+     "jefe": "EL SANTUARIO ERRADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una tierra en llamas que se toma por el santuario.",
+      "mentira": "«El santuario que se purificará es la tierra: por eso Cristo viene en 1844.»",
+      "comoVencerlo": "El santuario del cielo era la clave que aún no entendían (He 9:12)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué malinterpretaron los adventistas de 1844 sobre Daniel 8:14?",
+       "respuestaCorrecta": "Que el santuario era la tierra y la purificación sería la venida",
+       "distractores": [
+        "Que el santuario era Jerusalén a juicio de la mayoría de la gente",
+        "Que no habría cumplimiento",
+        "Que se trataba de un solo día"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "La fecha era correcta, pero no el acontecimiento que la profecía anunciaba.",
+       "pergamino": "Paráfrasis del capítulo 20: Los creyentes entendieron que el santuario de Daniel 8:14 era la tierra y su purificación, el fuego del último día. Por eso esperaron que Cristo viniera en 1844. El error no estaba en la cronología sino en el acontecimiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 9:12):\n«...mas por su propia sangre, entró una sola vez en el ____, habiendo obtenido eterna redención.»",
+       "respuestaCorrecta": "santuario",
+       "distractores": [
+        "templo ya",
+        "altar",
+        "cielo"
+       ],
+       "referencia": "Hebreos 9:12",
+       "explicacion": "El ministerio de Cristo se cumple en el santuario celestial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué propósito tuvo la prueba de la espera, según el capítulo?",
+       "respuestaCorrecta": "Revelar lo que había en los corazones y purificar a la iglesia",
+       "distractores": [
+        "Castigar a los creyentes",
+        "Dividirlos",
+        "Hacerlos desistir de su fe en aquellos días de tanta confusión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Los hombres debían ver si sus afectos estaban en este mundo o en Cristo.",
+       "pergamino": "Paráfrasis del capítulo 20: El mensaje tuvo un fin: probar y purificar. Quienes amaban sinceramente al Señor persistieron, aun entre lágrimas, y su fe salió fortalecida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Habacuc 2:3, ¿qué debe hacer quien espera la visión aunque se tarde?",
+       "respuestaCorrecta": "Esperarla, porque sin duda vendrá",
+       "distractores": [
+        "Olvidarla como se pensaba entonces",
+        "Cambiarla",
+        "Callarla"
+       ],
+       "referencia": "Habacuc 2:3",
+       "explicacion": "La paciencia es parte de la fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la experiencia de 1844:",
+       "secuenciaCorrecta": [
+        "Se predica que los 2300 días terminan en 1844",
+        "Se espera la venida de Cristo",
+        "Pasa la fecha y viene el desengaño",
+        "Los fieles estudian y descubren el santuario celestial"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "El desengaño llevó a un estudio más profundo del santuario.",
+       "pergamino": "Paráfrasis del capítulo 20: Quienes permanecieron firmes descubrieron que Cristo había entrado en el lugar santísimo del santuario celestial, para una obra final de juicio. La luz vino a través de la prueba."
+      }
+     ],
+     "dibujo": [
+      ".PPPPPPPPPPPPPPPP.",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPppppppppppppppPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPppppppppppppppPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPppppppppppppppPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "PPppppppppppppppPP",
+      "PPPPPPPPPPPPPPPPPP",
+      ".PPPPPPPPPPPPPPPP.",
+      "..................",
+      "BBBBBBBBBBBBBBBBBB",
+      "BbbbbbbbBBbbbbbbbB"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La esperanza confirmada",
+     "jefe": "EL DESÁNIMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una vela temblorosa con la cera casi extinguida.",
+      "mentira": "«Ya nada tiene sentido: todo fue en vano.»",
+      "comoVencerlo": "Nada nos separa del amor de Cristo; la fe sigue (Ro 8:35 y 39)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consuelo hallaron los discípulos tras la resurrección?",
+       "respuestaCorrecta": "Las Escrituras les mostraron que todo estaba profetizado",
+       "distractores": [
+        "Que se había cancelado la cruz según los dirigentes de la época",
+        "Que habían sido engañados",
+        "Que el reino sería inmediato"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Jesús los llevó a Moisés y a todos los profetas.",
+       "pergamino": "Paráfrasis del capítulo 20: Jesús resucitado abrió las Escrituras y les enseñó que su sufrimiento y su gloria estaban anunciados. Con esa luz se disipó la confusión y comenzaron la misión que cambió el mundo."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 20 con su significado:",
+       "pares": [
+        [
+         "Discípulos",
+         "Esperaban un reino político y sufrieron desengaño"
+        ],
+        [
+         "1844",
+         "Fin de los 2300 días y prueba de los fieles"
+        ],
+        [
+         "Santuario",
+         "Cielo, donde Cristo ministra por nosotros"
+        ],
+        [
+         "Escrituras",
+         "Fuente que aclara y consuela"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "En ambos casos, la Palabra despejó la oscuridad.",
+       "pergamino": "Paráfrasis del capítulo 20: El patrón se repite: error humano, prueba, luz nueva de la Escritura y fortalecimiento para la misión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Dios con quienes se desengañaron, según el capítulo?",
+       "respuestaCorrecta": "Les dio nuevo ánimo y una tarea más amplia",
+       "distractores": [
+        "Los dejó atrás según los dirigentes de la época",
+        "Los condenó",
+        "Los dispersó"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "La prueba preparó a los discípulos para una obra mayor.",
+       "pergamino": "Paráfrasis del capítulo 20: El Señor no abandonó a los que esperaron con sinceridad. Los encargó de una misión mundial, como antes lo hizo con los discípulos del primer siglo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 24:27, ¿qué hizo Jesús comenzando desde Moisés?",
+       "respuestaCorrecta": "Les declaró en todas las Escrituras lo que de él decían",
+       "distractores": [
+        "Les prohibió hablar en aquellos días de tanta confusión",
+        "Les mostró un mapa",
+        "Les dio una moneda"
+       ],
+       "referencia": "Lucas 24:27",
+       "explicacion": "La Palabra interpreta los hechos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el consuelo de la Escritura:",
+       "secuenciaCorrecta": [
+        "Los discípulos sufren desengaño",
+        "Jesús resucitado se les aparece",
+        "Abre las Escrituras sobre sí mismo",
+        "Reciben misión para el mundo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "La luz de la Biblia vence la desolación.",
+       "pergamino": "Paráfrasis del capítulo 20: Lo que Jesús hizo en el camino a Emaús es el modelo: la Escritura da sentido a lo que parece una derrota."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      ".....PPP..PPP.....",
+      "....PPPPPPPPPP....",
+      "..PP.PFKFFKFP.PP..",
+      ".PWWP.FFFFFF.PWWP.",
+      "PWWWWP.FFFF.PWWWWP",
+      "PWWWWPPPPPPPPWWWWP",
+      "PWWWWPPPPPPPPWWWWP",
+      ".PWWPPbbbbbbPPWWP.",
+      "..PPPPbbbbbbPPPP..",
+      ".....PbbbbbbP.....",
+      ".....PbbbbbbP.....",
+      "....bbbbbbbbbb....",
+      "....bbbbbbbbbb...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El propósito de la prueba",
+     "jefe": "LA ACUSACIÓN CONTRA LOS FIELES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un burlón que señala los calendarios rotos de los creyentes.",
+      "mentira": "«Se equivocaron en la fecha: queda probado que todo era un engaño.»",
+      "comoVencerlo": "Una prueba no anula el mensaje: purifica a quienes lo aman (Lc 24:25)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección ve el capítulo en que el desengaño fue permitido por Dios?",
+       "respuestaCorrecta": "Que probó y purificó a su pueblo, y no anuló el mensaje",
+       "distractores": [
+        "Que Dios cometió un error",
+        "Que el mensaje era falso",
+        "Que los creyentes eran culpables de todo según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "El mensaje tenía por objeto examinar si el corazón amaba al mundo o al cielo.",
+       "pergamino": "Paráfrasis del capítulo 20: Aunque los discípulos de 1844 comprendieron mal el acontecimiento, su fe y su obediencia fueron honradas. La prueba reveló la sinceridad de los corazones y preparó el mensaje que vendría."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 24:25):\n«¡Oh insensatos, y tardos de corazón para creer todo lo que los ____ han dicho!»",
+       "respuestaCorrecta": "profetas",
+       "distractores": [
+        "sabios",
+        "sacerdotes",
+        "jueces"
+       ],
+       "referencia": "Lucas 24:25",
+       "explicacion": "La corrección vino con ternura y condujo a la luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Si hubo un error, nada de todo eso vale». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "El mensaje era verdadero en el tiempo; el error fue en el evento",
+       "distractores": [
+        "Tiene razón: no vale nada como lo exigía la costumbre de entonces",
+        "Todo debe empezar de nuevo",
+        "El mensaje fue un fraude"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "Dios honró su obediencia y los guió a ver el santuario celestial.",
+       "pergamino": "Paráfrasis del capítulo 20: El libro sostiene que el cumplimiento del tiempo fue real, y que lo que faltaba era entender qué evento marcaba: la entrada de Cristo en la obra final del santuario celestial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 24:37, ¿a qué se compara la venida del Hijo del hombre?",
+       "respuestaCorrecta": "A los días de Noé",
+       "distractores": [
+        "A los días de Moisés",
+        "A los días de David",
+        "A los días de Josías"
+       ],
+       "referencia": "Mateo 24:37",
+       "explicacion": "El mundo seguirá su rutina hasta el último instante."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el valor de la prueba:",
+       "secuenciaCorrecta": [
+        "Dios envía un mensaje al mundo",
+        "Su pueblo lo anuncia con sinceridad",
+        "Pasa el tiempo y llega la crisis",
+        "Se aclara el santuario y se renueva la misión"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 20",
+       "explicacion": "La fe sale refinada de la prueba.",
+       "pergamino": "Paráfrasis del capítulo 20: El capítulo termina con la certeza de que la Palabra de Dios es firme: aun las pruebas sirven para que el pueblo de Dios conozca más de su plan y se prepare."
+      }
+     ],
+     "dibujo": [
+      "..vvvvvvvvvvvvvv..",
+      ".vvvvvvvvvvvvvvvv.",
+      ".vvv..........vvv.",
+      ".vvvvvvvvvvvvvvvv.",
+      "..vvvvvvvvvvvvvv..",
+      "......vvvvvv......",
+      ".....vvvvvvvv.....",
+      ".W...vvvvvvvv...W.",
+      "WWW..vvvvvvvv..WWW",
+      ".W..............W.",
+      "....Y........Y....",
+      "...YYY......YYY...",
+      "....Y........Y....",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "nombre": "Un gran despertar religioso",
+   "nombreCorto": "DESPERTAR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Campana del Primer Ángel",
+   "fuente": "Capítulo 21 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "El mensaje del primer ángel se extendió por muchos países por medio de siervos y de niños.",
+   "piezaReferencia": "Apocalipsis 14:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El primer ángel",
+     "jefe": "LA HORA DESCUIDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj sin manecillas colgado de una torre sin campanas.",
+      "mentira": "«No hay juicio: el mundo seguirá igual para siempre.»",
+      "comoVencerlo": "La hora de su juicio ha llegado: temed a Dios y dadle honra (Ap 14:7)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anuncia el primer ángel de Apocalipsis 14?",
+       "respuestaCorrecta": "El evangelio eterno y que la hora del juicio ha llegado",
+       "distractores": [
+        "Que Babilonia ha caído",
+        "Que se ha puesto la marca de la bestia según los escribas",
+        "Que se abrió el sexto sello"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Predice un gran despertamiento religioso al proclamarse la próxima venida de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 21: El capítulo ve en el primer mensaje angélico la predicción de un gran movimiento mundial. El ángel anuncia el evangelio eterno a toda nación, tribu, lengua y pueblo, y llama a temer a Dios y adorarlo como Creador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 14:7):\n«Temed á Dios, y dadle honra; porque la hora de su ____ es venida»",
+       "respuestaCorrecta": "juicio",
+       "distractores": [
+        "ira",
+        "gloria",
+        "paz"
+       ],
+       "referencia": "Apocalipsis 14:7",
+       "explicacion": "El mensaje pone la hora del juicio en el centro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se difundió el mensaje del primer ángel?",
+       "respuestaCorrecta": "Por muchos siervos de Dios en diversos países, no solo en América",
+       "distractores": [
+        "Solo por Miller",
+        "Solo por la iglesia de Roma ya a juicio de la mayoría de la gente",
+        "Solo por escritos secretos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Se anunció en Inglaterra, Alemania, Suiza, Francia, Escandinavia y otros lugares.",
+       "pergamino": "Paráfrasis del capítulo 21: El movimiento fue mundial. En cada región surgieron personas, más allá de Miller, que proclamaron la próxima venida del Señor, al conjuro del estudio de la profecía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 14:6, ¿a quiénes llega el evangelio eterno?",
+       "respuestaCorrecta": "A toda nación, tribu, lengua y pueblo",
+       "distractores": [
+        "Solo a los judíos",
+        "Solo a los príncipes",
+        "Solo a los sacerdotes según los escribas"
+       ],
+       "referencia": "Apocalipsis 14:6",
+       "explicacion": "El mensaje tiene alcance universal."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance del primer mensaje:",
+       "secuenciaCorrecta": [
+        "Se estudia la profecía de Daniel y Apocalipsis",
+        "Se anuncia la próxima venida de Cristo",
+        "Cunde el despertar en muchos países",
+        "Surge oposición y se silencia a muchos predicadores"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "La profecía se cumplía a medida que se proclamaba.",
+       "pergamino": "Paráfrasis del capítulo 21: El movimiento no se limitó a un lugar. Allí donde se abría la Biblia con sinceridad, el mensaje resonaba y despertaba conciencias."
+      }
+     ],
+     "dibujo": [
+      "..LLLLLLLLLLLLLL..",
+      ".LLLLLLLLLLLLLLLL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LBBBBBBBBBBBBBBL.",
+      ".LBBBBBBBBBBBBBBL.",
+      ".LBBbbbbbbbbbbBBL.",
+      ".LBBbKKKKKKKKbBBL.",
+      ".LBBbKKKKKKKKbBBL.",
+      ".LBBbKKKKKKKKbBBL.",
+      ".LBBbbbbbbbbbbBBL.",
+      ".LBBBBBBBBBBBBBBL.",
+      ".LBBBBBBBBBBBBBBL.",
+      ".LLBBBBBBBBBBBBLL.",
+      ".LLLLLLLLLLLLLLLL."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Wolff y otros mensajeros",
+     "jefe": "EL DESPRECIO DE LA PROFECÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un erudito que dice: «La profecía no es para nosotros».",
+      "mentira": "«Los judíos se refieren a la iglesia y Jerusalén al cielo: todo es alegoría.»",
+      "comoVencerlo": "Cristo reinará en la tierra nueva; creer así es seguir el sentido llano de la Biblia (Dn 2:44)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue José Wolff, según el capítulo?",
+       "respuestaCorrecta": "Un judío convertido que anunció la venida en muchos países",
+       "distractores": [
+        "Un rey de Persia",
+        "Un monje de Roma",
+        "Un militar francés como lo exigía la costumbre de entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Salió descalzo entre los hielos y llevaba como armas la oración y la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 21: Wolff nació en una familia judía y fue expulsado de su casa por interesarse en el cristianismo. Estudió y se dedicó a proclamar el regreso de Cristo por Europa, Asia y África, con la Biblia en la mano y el amor de Dios en el corazón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 2:44):\n«...levantará el Dios del cielo un reino que nunca jamás se ____»",
+       "respuestaCorrecta": "corromperá",
+       "distractores": [
+        "conquistará",
+        "dividirá",
+        "olvidará"
+       ],
+       "referencia": "Daniel 2:44",
+       "explicacion": "El reino eterno de Cristo reemplazará los reinos terrenales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los niños en Suecia según el capítulo?",
+       "respuestaCorrecta": "Anunciaron la venida cuando silenciaron a los adultos",
+       "distractores": [
+        "Fundaron una escuela",
+        "Se unieron al ejército según los dirigentes de la época",
+        "Huyeron a otro país"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "La ley del estado no podía impedir que hablaran por ser menores.",
+       "pergamino": "Paráfrasis del capítulo 21: Cuando el estado silenció a los predicadores adultos, Dios envió el mensaje por medio de niños. Hablaban con convicción y, siendo menores, las leyes no podían callarlos. Muchos se convirtieron al oírlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 21:16, ¿qué había perfeccionado Dios de la boca de los niños?",
+       "respuestaCorrecta": "La alabanza",
+       "distractores": [
+        "La guerra",
+        "La ley",
+        "La fe de los reyes"
+       ],
+       "referencia": "Mateo 21:16",
+       "explicacion": "El Señor usa a los más pequeños."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Wolff:",
+       "secuenciaCorrecta": [
+        "Es expulsado de su familia por interesarse en Cristo",
+        "Abraza la fe cristiana",
+        "Viaja por muchos países",
+        "Anuncia la venida de Cristo con la Biblia en la mano"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Con valor y sencillez llevó el mensaje a lugares remotos.",
+       "pergamino": "Paráfrasis del capítulo 21: Su ejemplo muestra que, aunque la tarea parezca imposible, Dios provee a sus mensajeros."
+      }
+     ],
+     "dibujo": [
+      "....rrrrrrrrrr....",
+      "...rrrrrrrrrrrr...",
+      "..rrYYYYYYYYYYrr..",
+      "..rrYYYYYYYYYYrr..",
+      "..rrrrrrrrrrrrrr..",
+      ".RRRRRRRRRRRRRRRR.",
+      ".RrrrrWWWWWWrrrrR.",
+      ".RrrrrWKWWKWrrrrR.",
+      ".RrrrrWWWWWWrrrrR.",
+      "..RRRRRRRRRRRRRR..",
+      "...rrrrrrrrrrrr...",
+      "...rrrrrrrrrrrr...",
+      "..rr.rrrrrrrr.rr..",
+      "..rr.rrrrrrrr.rr.."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Europa y los niños",
+     "jefe": "LA LEY CONTRA LA PREDICACIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un magistrado con un edicto: «Se prohíbe hablar de la venida».",
+      "mentira": "«Silenciad a los predicadores: nadie volverá a hablar del tema.»",
+      "comoVencerlo": "Dios usa lo débil para avergonzar a lo fuerte: las piedras clamarían (Lc 19:40)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los gobernantes cuando se anunciaba la venida de Cristo en Suecia?",
+       "respuestaCorrecta": "Silenciaron a los predicadores y los encarcelaron",
+       "distractores": [
+        "Los honraron",
+        "Los enviaron como embajadores como pensaban muchos",
+        "Los dejaron en libertad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Entonces Dios envió el mensaje por medio de niños pequeños.",
+       "pergamino": "Paráfrasis del capítulo 21: Al ser silenciados los predicadores, el mensaje llegó por la boca de pequeños. Su sencillez y su convicción causaron gran impresión en las humildes viviendas de los trabajadores."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento del capítulo 21 con su significado:",
+       "pares": [
+        [
+         "Wolff",
+         "Misionero judío convertido"
+        ],
+        [
+         "Gaussen",
+         "Predicó profecía en Ginebra"
+        ],
+        [
+         "Niños suecos",
+         "Dieron el mensaje cuando silenciaron a los adultos"
+        ],
+        [
+         "Primer ángel",
+         "Anuncia juicio y llama a adorar a Dios"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "El mismo mensaje fue llevado por manos muy distintas.",
+       "pergamino": "Paráfrasis del capítulo 21: El texto destaca la diversidad de mensajeros: eruditos, viajeros y niños. Dios no depende de los medios humanos para extender su Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvo la predicación de Gaussen en Ginebra?",
+       "respuestaCorrecta": "Las iglesias se llenaron de oyentes y el mensaje se extendió",
+       "distractores": [
+        "Se cerraron los templos como lo exigía la costumbre de entonces",
+        "Se dividió la ciudad",
+        "No tuvo ningún eco"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Gaussen publicó sus lecciones para promover el estudio de la profecía.",
+       "pergamino": "Paráfrasis del capítulo 21: Su ministerio atrajo a gente de posición y a viajeros que luego llevaron el mensaje a otros lugares. Su esfuerzo mostró que la profecía puede enseñarse con claridad y buena fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 19:40, ¿qué harían las piedras si callaban los discípulos?",
+       "respuestaCorrecta": "Clamarían",
+       "distractores": [
+        "Se romperían",
+        "Caerían",
+        "Se derretirían"
+       ],
+       "referencia": "Lucas 19:40",
+       "explicacion": "Dios asegura que su verdad se oiga."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance del mensaje en Suecia:",
+       "secuenciaCorrecta": [
+        "Los predicadores adultos son silenciados",
+        "Dios mueve a los niños a hablar",
+        "El pueblo oye sus palabras sencillas",
+        "El mensaje se difunde en toda la región"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "La sencillez sirvió de vehículo a la verdad.",
+       "pergamino": "Paráfrasis del capítulo 21: Las leyes no pudieron frenar lo que Dios quería decir. El despertar creció con la ayuda de los más pequeños."
+      }
+     ],
+     "dibujo": [
+      ".rr............rr.",
+      "rrr.rrr....rrr.rrr",
+      "rrrrrrrr..rrrrrrrr",
+      "rKrrrKrr..rrKrrrKr",
+      "rrrrrrrrrrrrrrrrrr",
+      ".rrrr.rrrrrr.rrrr.",
+      ".rrrr.rrrrrr.rrrr.",
+      ".rrrrrrrrrrrrrrrr.",
+      "..rrrrrrrrrrrrrr..",
+      "..rrrrrrrrrrrrrr..",
+      "..rrrrrrrrrrrrrr..",
+      "...rrrrrrrrrrrr...",
+      "...rrrrrrrrrrrr...",
+      "....rrrrrrrrrr...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Un mundo que despierta",
+     "jefe": "LA INDIFERENCIA ECLESIÁSTICA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un pastor que no alcanza a oír la campana de su propia iglesia.",
+      "mentira": "«La fe de los antiguos ya no es necesaria: basta con una religión cómoda.»",
+      "comoVencerlo": "El mensaje llama a volver a Dios y a su Palabra (Ap 14:6)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba la apostasía del hombre de pecado, según el capítulo?",
+       "respuestaCorrecta": "Que antes del Señor debía manifestarse el hombre de pecado",
+       "distractores": [
+        "Que el reino llegaría en seguida",
+        "Que el papa dejaría de existir",
+        "Que la tierra se convirtiera por completo desde el principio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Pablo afirmó que la apostasía y el hombre de pecado preceden a la venida.",
+       "pergamino": "Paráfrasis del capítulo 21: Los predicadores del primer mensaje debían explicar que la venida del Señor sucedería después de la gran apostasía y del largo período del hombre de pecado. De ahí la importancia del tiempo profético."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 3:3):\n«Sabiendo primero esto, que en los postrimeros días vendrán ____, andando según sus propias concupiscencias,»",
+       "respuestaCorrecta": "burladores",
+       "distractores": [
+        "profetas ya",
+        "maestros",
+        "jueces"
+       ],
+       "referencia": "2 Pedro 3:3",
+       "explicacion": "El mensaje de la venida enfrentaría burlas, como estaba anunciado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El despertar adventista fue solo un movimiento americano». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Fue mundial: se predicó en Europa, Asia y muchos otros lugares",
+       "distractores": [
+        "Tiene razón: solo en América a juicio de la mayoría de la gente",
+        "Solo en Inglaterra",
+        "Solo en Roma"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Como los reformadores del siglo XVI, los heraldos surgieron en muchos países.",
+       "pergamino": "Paráfrasis del capítulo 21: Quienes lo sostienen olvidan que el mensaje fue anunciado por voces diversas en todo el mundo. Es una de las razones por las que se lo ve como cumplimiento profético."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 24:14, ¿qué debe ocurrir antes del fin?",
+       "respuestaCorrecta": "Predicarse el evangelio del reino en todo el mundo",
+       "distractores": [
+        "Cerrarse los templos según los dirigentes de la época",
+        "Unirse las naciones",
+        "Venir los ángeles"
+       ],
+       "referencia": "Mateo 24:14",
+       "explicacion": "El mensaje de Dios debe recorrer toda la tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el alcance del mensaje:",
+       "secuenciaCorrecta": [
+        "Surge el primer mensaje del ángel",
+        "Se difunde en muchos países",
+        "Se enfrenta con oposición y leyes adversas",
+        "El mundo es despertado a esperar al Señor"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 21",
+       "explicacion": "Ni la oposición ni las leyes pudieron detener el mensaje.",
+       "pergamino": "Paráfrasis del capítulo 21: El despertar del siglo XIX se unió a una larga historia de reformas. Preparó el camino para los mensajes siguientes y para el pueblo que esperaría el regreso de su Señor."
+      }
+     ],
+     "dibujo": [
+      "PPPPPPPPPPPPPPPPPP",
+      "PpppppppPPpppppppP",
+      "PpPPPPPPPPPPPPPPpP",
+      "PpPppppppppppppPpP",
+      "PpPpPPPPPPPPPPpPpP",
+      "PpPpPKKKKKKKKPpPpP",
+      "PpPpPKKKKKKKKPpPpP",
+      "PpPpPPPPPPPPPPpPpP",
+      "PpPppppp..pppppPpP",
+      "PpPPPPPPPPPPPPPPpP",
+      "PppppppppppppppppP",
+      "PPPPPPPPPPPPPPPPPP",
+      "..................",
+      "BBBBBBBBBBBBBBBBBB"
+     ]
+    }
+   ]
   }
  ]
 }

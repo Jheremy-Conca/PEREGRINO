@@ -11940,6 +11940,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 31,
+   "nombre": "El peor enemigo del hombre",
+   "nombreCorto": "EL ENEMIGO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Armadura de Dios",
+   "fuente": "Capítulo 31 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "muralla",
+   "piezaTexto": "Desde el Edén hay enemistad entre la serpiente y la simiente de la mujer; el creyente vence vestido con la armadura de Dios.",
+   "piezaReferencia": "Efesios 6:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La primera profecía",
+     "jefe": "LA SERPIENTE ANTIGUA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una serpiente de ojos brillantes enroscada en un árbol del huerto.",
+      "mentira": "«No hay enemigo: eso es cuento de otros tiempos.»",
+      "comoVencerlo": "Dios mismo declaró la enemistad desde el principio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció Dios a Satanás tras la caída, según el capítulo?",
+       "respuestaCorrecta": "Una enemistad entre su simiente y la de la mujer",
+       "distractores": [
+        "Un perdón inmediato",
+        "Un reino compartido",
+        "Un destierro sin esperanza según muchos de ellos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Es la primera promesa del evangelio.",
+       "pergamino": "Paráfrasis del capítulo 31: La sentencia contra Satanás fue también la primera profecía mesiánica: anunció la enemistad entre él y la simiente de la mujer, que culminaría en la victoria de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 3:15):\n«Enemistad pondré entre ti y la ____, y entre tu simiente y la simiente suya»",
+       "respuestaCorrecta": "mujer",
+       "distractores": [
+        "tierra",
+        "serpiente",
+        "casa"
+       ],
+       "referencia": "Génesis 3:15",
+       "explicacion": "La enemistad fue puesta por Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enciende la enemistad de Satanás contra la raza humana?",
+       "respuestaCorrecta": "Que por Cristo es objeto del amor de Dios",
+       "distractores": [
+        "Que posee grandes riquezas",
+        "Que gobierna las naciones",
+        "Que ha vencido a los ángeles según los escribas"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Quiere oponerse al plan de la redención.",
+       "pergamino": "Paráfrasis del capítulo 31: Satanás odia a la raza humana porque, por medio de Cristo, es objeto del amor y de la misericordia de Dios. Quiere frustrar el plan de redención."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Pedro 5:8, ¿a qué se parece el diablo?",
+       "respuestaCorrecta": "A un león rugiente",
+       "distractores": [
+        "A una serpiente dormida",
+        "A un lobo manso",
+        "A un águila real"
+       ],
+       "referencia": "1 Pedro 5:8",
+       "explicacion": "Anda buscando a quién devorar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el origen del conflicto con el hombre:",
+       "secuenciaCorrecta": [
+        "Satanás tienta al hombre a pecar",
+        "Dios anuncia enemistad contra él",
+        "Cristo vence en la cruz",
+        "Satanás combate a los redimidos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "El conflicto continúa hasta el fin de los tiempos.",
+       "pergamino": "Paráfrasis del capítulo 31: El capítulo recuerda que la enemistad anunciada en el Edén dura hasta el fin: Satanás reúne todas sus fuerzas contra los seguidores de Cristo."
+      }
+     ],
+     "dibujo": [
+      ".....SSSSSSSS.....",
+      "....S........S....",
+      "...S..........S...",
+      "...S..........S...",
+      "...S..........S...",
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SSSSSSSSSSSSSS..",
+      ".SSSsSSSSSSSSsSSS.",
+      ".SSSsKSSSSSSKsSSS.",
+      "SSSSSSSSSSSSSSSSSS",
+      "SSSSSSSSSSSSSSSSSS",
+      "sSSSSSSSSSSSSSSSSs",
+      "ssssssssssssssssss"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La enemistad contra Cristo",
+     "jefe": "EL ODIO AL SALVADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que atraviesa una multitud con una piedra en la mano.",
+      "mentira": "«Cristo es inofensivo: nadie lo odia.»",
+      "comoVencerlo": "Quien sigue a Cristo comparte el oprobio de la cruz."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué rechazaron los judíos a Jesús, según el capítulo?",
+       "respuestaCorrecta": "Porque su santidad reprendía su pecado y su orgullo",
+       "distractores": [
+        "Porque era demasiado pobre",
+        "Porque predicaba contra Roma como se pensaba entonces",
+        "Porque no hacía milagros"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "No fue por su falta de pompa.",
+       "pergamino": "Paráfrasis del capítulo 31: El rechazo no se debió solo a su pobreza: su pureza y su poder reprendían el pecado, y todos los poderes de la apostasía conspiraron contra el Defensor de la verdad."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Simiente de la mujer",
+         "Cristo y sus seguidores"
+        ],
+        [
+         "Simiente de la serpiente",
+         "Los que siguen a Satanás"
+        ],
+        [
+         "Enemistad",
+         "Conflicto que despierta la gracia"
+        ],
+        [
+         "Oprobio de la cruz",
+         "Desprecio que sufre el fiel"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "La primera profecía describe dos bandos.",
+       "pergamino": "Paráfrasis del capítulo 31: El capítulo explica que la enemistad continúa entre quienes siguen a Cristo y quienes sirven a Satanás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué produce en el alma la gracia que Cristo comunica?",
+       "respuestaCorrecta": "Un conflicto donde antes reinaba la paz con el pecado",
+       "distractores": [
+        "Una indiferencia tranquila según los dirigentes de la época",
+        "Una amistad con el mal",
+        "Un olvido del pasado"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "El nuevo principio crea un conflicto interior.",
+       "pergamino": "Paráfrasis del capítulo 31: La gracia de Cristo crea un conflicto allí donde antes reinaba la paz con el pecado: el poder que Cristo comunica capacita al hombre para resistir al tirano usurpador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Santiago 4:7, ¿qué debemos hacer ante el diablo?",
+       "respuestaCorrecta": "Resistirlo, y huirá de nosotros",
+       "distractores": [
+        "Ignorarlo y callar según los escribas",
+        "Negociar con él",
+        "Huir sin resistir"
+       ],
+       "referencia": "Santiago 4:7",
+       "explicacion": "La sumisión a Dios es la clave."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reacción del mundo ante Cristo:",
+       "secuenciaCorrecta": [
+        "Cristo viene como Salvador",
+        "Los poderes de la apostasía conspiran",
+        "Lo rechazan y lo crucifican",
+        "El odio pasa a sus discípulos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "La enemistad contra el Maestro alcanza a sus discípulos.",
+       "pergamino": "Paráfrasis del capítulo 31: La misma enemistad que se manifestó contra el Maestro se manifiesta contra los discípulos: quien se da cuenta del carácter del pecado y lo resiste sufre oposición."
+      }
+     ],
+     "dibujo": [
+      "....SSSSSSSSSS....",
+      "...SSSSSSSSSSSS...",
+      "..SS..........SS..",
+      "..SS..........SS..",
+      "..SSSSSSSSSSSSSS..",
+      "...SSSSSSSSSSSS...",
+      "..FFF........FFF..",
+      "..FFKF......FKFF..",
+      "..FFFFFF..FFFFFF..",
+      ".SFFFFFFFFFFFFFFS.",
+      "SSSFFFFFFFFFFFFSSS",
+      ".S.FFFFFFFFFFFF.S.",
+      ".S.bbbbbbbbbbbb.S.",
+      ".S.bbbbbbbbbbbb.S."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El dios de este siglo",
+     "jefe": "EL OCULTAMIENTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura encapuchada que sonríe tras una máscara risueña.",
+      "mentira": "«Satanás es un símbolo; no existe como persona.»",
+      "comoVencerlo": "Quien niega al enemigo queda a merced de sus engaños."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué es peligroso negar la existencia del diablo?",
+       "respuestaCorrecta": "Porque quien lo ignora cae más fácilmente en su poder",
+       "distractores": [
+        "Porque se ofende a Dios sin motivo según los escribas",
+        "Porque se pierde la tradición",
+        "Porque pocos lo creen"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Satanás teme que se conozcan sus artimañas.",
+       "pergamino": "Paráfrasis del capítulo 31: Nadie está en mayor peligro de caer bajo la influencia de los espíritus malos que quienes niegan su existencia. Mientras se ignoren sus artimañas, el adversario tiene ventaja."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 4:4):\n«...el dios de este ____ cegó los entendimientos de los incrédulos»",
+       "respuestaCorrecta": "siglo",
+       "distractores": [
+        "mundo",
+        "tiempo",
+        "reino"
+       ],
+       "referencia": "2 Corintios 4:4",
+       "explicacion": "Satanás ciega la mente para que no brille el evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se disfraza Satanás para no despertar temor?",
+       "respuestaCorrecta": "Se hace representar de modo que no cause alarma",
+       "distractores": [
+        "Se muestra siempre abiertamente",
+        "Se confunde con los ángeles buenos según los escribas",
+        "Se retira de la tierra"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Su táctica consiste en esconderse y obrar solapadamente.",
+       "pergamino": "Paráfrasis del capítulo 31: La mejor táctica del enemigo es esconderse y obrar solapadamente. Para encubrir su carácter, se ha hecho representar de modo que no despierte temor ni sospecha."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 3:1, ¿cómo era la serpiente?",
+       "respuestaCorrecta": "Astuta, más que todos los animales del campo",
+       "distractores": [
+        "Torpe y temerosa",
+        "Fuerte y orgullosa según los dirigentes de la época",
+        "Muda y escondida"
+       ],
+       "referencia": "Génesis 3:1",
+       "explicacion": "Desde el Edén el engaño comenzó con una pregunta."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo cae el que ignora al enemigo:",
+       "secuenciaCorrecta": [
+        "Niega su existencia",
+        "Se confía en su seguridad",
+        "Se expone a malas compañías",
+        "Queda atrapado en la tentación"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "La ignorancia del adversario ayuda a su obra.",
+       "pergamino": "Paráfrasis del capítulo 31: Quien se coloca a merced de la tentación cae tarde o temprano; la protección de Dios se asegura cuando se permanece en el camino del deber."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      "......PPPPPP......",
+      ".....PPYYYYPP.....",
+      "....PPYYYYYYPP....",
+      "....PPYYYYYYPP....",
+      "....PPYYYYYYPP....",
+      ".....PPYYYYPP.....",
+      ".....GGGGGGGG.....",
+      "......G....G......",
+      "......G....G......",
+      ".....EG....GE.....",
+      "....EEG....GEE....",
+      ".EEEEEEEEEEEEEEEE."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Principados y potestades",
+     "jefe": "LA ARMADURA OLVIDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un soldado sin armadura que camina bajo una lluvia de flechas.",
+      "mentira": "«No necesitas armadura: tus fuerzas bastan.»",
+      "comoVencerlo": "Se vence con oración, Palabra y confianza en Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Mi compañía no me afecta: soy firme». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que asociarse con los impíos expone a la tentación",
+       "distractores": [
+        "Que la firmeza evita todo daño como pensaban muchos",
+        "Que solo daña a los débiles",
+        "Que es indiferente"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Satanás pone su venda sobre los ojos sin que se note.",
+       "pergamino": "Paráfrasis del capítulo 31: Quienes se rodean de impíos se exponen a la tentación. Satanás se oculta y les pone una venda engañosa; mientras más se asemejan al mundo, menos ven el peligro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 6:12):\n«...no tenemos lucha contra sangre y ____»",
+       "respuestaCorrecta": "carne",
+       "distractores": [
+        "hombres",
+        "espadas",
+        "pueblos"
+       ],
+       "referencia": "Efesios 6:12",
+       "explicacion": "La lucha es contra potestades espirituales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace falta para resistir al adversario, según el capítulo?",
+       "respuestaCorrecta": "Fervorosa oración y entera confianza en Dios",
+       "distractores": [
+        "Fuerza de voluntad propia según los escribas",
+        "Aislarse de toda gente",
+        "Cálculo y estrategia"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "Con oración y fe se resiste al enemigo.",
+       "pergamino": "Paráfrasis del capítulo 31: Por medio de fervorosa oración y entera confianza en Dios, el cristiano resiste a Satanás. Los creyentes no deben olvidar que su lucha es contra potestades espirituales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Corintios 10:13, ¿qué da Dios junto con la tentación?",
+       "respuestaCorrecta": "La salida, para que podamos aguantar",
+       "distractores": [
+        "Un castigo seguro",
+        "Un olvido total",
+        "Un consejo de amigos según los escribas"
+       ],
+       "referencia": "1 Corintios 10:13",
+       "explicacion": "Dios no permite más de lo que podemos soportar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación del soldado de Cristo:",
+       "secuenciaCorrecta": [
+        "Velar y mantenerse sobrio",
+        "Vestirse de toda la armadura de Dios",
+        "Orar con fervor y confianza",
+        "Resistir firme en la fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 31",
+       "explicacion": "La armadura de Dios protege en el combate.",
+       "pergamino": "Paráfrasis del capítulo 31: El capítulo anima a velar, a ponerse toda la armadura de Dios y a resistir con fe; en el pueblo de Dios hay protección continua frente a las asechanzas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..V..V.V..V.V..V..",
+      ".VVVVVVVVVVVVVVVV.",
+      "VVVVVVVVVVVVVVVVVV",
+      "VVWVVVWVVVVWVVVWVV",
+      "VVKVVVKVVVVKVVVKVV",
+      "VVVVVVVVVVVVVVVVVV",
+      ".VVVKKKVVVVKKKVVV.",
+      "..VVKWKVVVVKWKVV..",
+      "...VVVVVVVVVVVV...",
+      ".V..VVVVVVVVVV..V.",
+      "VV..VV.VVVV.VV..VV",
+      "V...V...VV...V...V",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "nombre": "¿Quiénes son los ángeles?",
+   "nombreCorto": "LOS ÁNGELES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Escudo de los Ángeles",
+   "fuente": "Capítulo 32 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Millares de ángeles sirven a los herederos de la salvación y los guardan en todos sus caminos.",
+   "piezaReferencia": "Salmos 91:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los ángeles de Dios",
+     "jefe": "EL MUERTO CONVERTIDO EN ÁNGEL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura transparente que se disfraza con alas prestadas.",
+      "mentira": "«Los ángeles son las almas de los muertos.»",
+      "comoVencerlo": "Los ángeles existían antes de la creación del hombre."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prueban las Escrituras sobre los ángeles?",
+       "respuestaCorrecta": "Que existían antes del hombre y no son espíritus de muertos",
+       "distractores": [
+        "Que fueron hombres que murieron",
+        "Que nacieron con la tierra",
+        "Que son fuerzas sin personalidad según los dirigentes de la época"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Fueron testigos de la creación.",
+       "pergamino": "Paráfrasis del capítulo 32: Las Escrituras indican que hubo ángeles antes de que el hombre fuera creado, y que no son espíritus de hombres difuntos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Job 38:7):\n«Cuando las ____ todas del alba alababan, y se regocijaban todos los hijos de Dios»",
+       "respuestaCorrecta": "estrellas",
+       "distractores": [
+        "aves",
+        "aguas así",
+        "nubes"
+       ],
+       "referencia": "Job 38:7",
+       "explicacion": "Los ángeles alababan en la creación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo a los ángeles vistos por Daniel y Ezequiel?",
+       "respuestaCorrecta": "Con gloria deslumbrante y rapidez como el relámpago",
+       "distractores": [
+        "Con apariencia humilde y lenta como pensaban muchos",
+        "Con forma de animales mudos",
+        "Con figura de hombres cansados"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Su número es innumerable y su gloria, inmensa.",
+       "pergamino": "Paráfrasis del capítulo 32: El capítulo habla de huestes innumerables de ángeles, de su poder y de su gloria; como mensajeros de Dios van y vienen con la rapidez del relámpago."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 103:20, ¿cómo son los ángeles?",
+       "respuestaCorrecta": "Poderosos en fortaleza, ejecutan su palabra",
+       "distractores": [
+        "Débiles y dormidos como se pensaba entonces",
+        "Rebeldes a su voz",
+        "Ajenos a su trono"
+       ],
+       "referencia": "Salmos 103:20",
+       "explicacion": "Obedecen a la voz de su precepto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio de los ángeles:",
+       "secuenciaCorrecta": [
+        "Se mantienen ante Dios",
+        "Reciben su palabra",
+        "Salen como mensajeros",
+        "Regresan a rendir cuenta"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Los ángeles sirven según la voluntad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 32: Los ángeles están en relación con el gobierno de Dios y con la obra de redención: reciben sus órdenes y las ejecutan."
+      }
+     ],
+     "dibujo": [
+      "...ssssssssssss...",
+      "..ssSSSSSSSSSSss..",
+      ".ssSSSSSSSSSSSSss.",
+      ".ssSSSSSSSSSSSSss.",
+      "..ssssssssssssss..",
+      ".....Y......Y.....",
+      "....YY......YY....",
+      "...YYY......YYY...",
+      "....YYY....YYY....",
+      ".....Y......Y.....",
+      "..................",
+      "cccccccCCCCccccccc",
+      "CCcCCCCCCCCCCCCcCC",
+      "ccCCCCccCCccCCCCcc"
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Ministros de salvación",
+     "jefe": "EL OLVIDO DEL AMPARO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un camino oscuro con muchas manos invisibles que sostienen al caminante.",
+      "mentira": "«Estás solo: nadie vela por ti.»",
+      "comoVencerlo": "Los ángeles acampan alrededor de los que temen a Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el ministerio de los ángeles, según el capítulo?",
+       "respuestaCorrecta": "Servir a los herederos de la salvación",
+       "distractores": [
+        "Juzgar a los hombres",
+        "Gobernar las naciones según los escribas",
+        "Dictar las leyes"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Protegen a los justos del poder del maligno.",
+       "pergamino": "Paráfrasis del capítulo 32: Los ángeles son espíritus ministradores enviados en favor de los que serán herederos de la salvación. Protegen a los justos del poder del maligno."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Ángeles buenos",
+         "Protegen y sirven a los justos"
+        ],
+        [
+         "Ángeles caídos",
+         "Cómplices de Satanás"
+        ],
+        [
+         "Legión",
+         "Compañía de espíritus malos"
+        ],
+        [
+         "Escudo del creyente",
+         "Protección divina continua"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Hay dos bandos de seres espirituales.",
+       "pergamino": "Paráfrasis del capítulo 32: El capítulo distingue entre los ángeles santos que sirven a Dios y los ángeles caídos, que se unieron a Satanás contra el hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reconoció Satanás la protección de Dios sobre Job?",
+       "respuestaCorrecta": "Dijo que Dios lo había cercado a él y a su casa",
+       "distractores": [
+        "Dijo que Job estaba solo",
+        "Dijo que Job no temía a Dios según los escribas",
+        "Dijo que nadie lo protegía"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Aun el enemigo reconoce el cerco de Dios.",
+       "pergamino": "Paráfrasis del capítulo 32: El mismo Satanás reconoció que Dios había puesto un cerco alrededor de Job y de su casa: los ángeles protegen a los justos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 1:14, ¿qué son los ángeles?",
+       "respuestaCorrecta": "Espíritus ministradores enviados para servir",
+       "distractores": [
+        "Almas de hombres muertos como pensaban muchos",
+        "Dioses menores",
+        "Jueces de la tierra"
+       ],
+       "referencia": "Hebreos 1:14",
+       "explicacion": "Sirven a favor de los herederos de la salvación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el amparo en el peligro:",
+       "secuenciaCorrecta": [
+        "El creyente confía en Dios",
+        "Los espíritus malos acechan",
+        "Los ángeles protegen",
+        "El creyente sale ileso"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "El amparo divino es continuo.",
+       "pergamino": "Paráfrasis del capítulo 32: Aunque expuesto al poder engañoso de Satanás, el pueblo de Dios tiene siempre asegurada la protección de los ángeles del cielo."
+      }
+     ],
+     "dibujo": [
+      "..WWWWWWWWWWWWWW..",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWKKWWKKKKWWKKWW.",
+      ".WWKWWWKWWKWWWKWW.",
+      ".WWWWWWWWWWWWWWWW.",
+      ".WWWWKKKKKKKKWWWW.",
+      ".WWWWKWWWWWWKWWWW.",
+      "..WWWWKKKKKKWWWW..",
+      "...WWWWWWWWWWWW...",
+      "..WW.WWWWWWWW.WW..",
+      ".WW..WWWWWWWW..WW.",
+      "WW....WWWWWW....WW",
+      "W......WWWW......W",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Liberados de las cadenas",
+     "jefe": "LA PRISIÓN DEL MIEDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una celda con barrotes de sombra y una luz tenue que entra por la ventana.",
+      "mentira": "«Estás encadenado: nada ni nadie te liberará.»",
+      "comoVencerlo": "Los ángeles libran a los siervos de Dios en el momento justo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección dan los rescates de Pedro, Daniel y los presos de Filipos?",
+       "respuestaCorrecta": "Que los ángeles asisten a los siervos de Dios en peligro",
+       "distractores": [
+        "Que actúan sin orden de Dios según los dirigentes de la época",
+        "Que los santos no sufren",
+        "Que el peligro nunca llega"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "El cielo interviene a favor de los suyos.",
+       "pergamino": "Paráfrasis del capítulo 32: El capítulo recuerda cómo los ángeles asistieron a Daniel, a Pedro en la cárcel de Herodes y a los presos de Filipos: Dios libra a los suyos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 91:11):\n«...mandará acerca de ti, que te ____ en todos tus caminos»",
+       "respuestaCorrecta": "guarden",
+       "distractores": [
+        "lleven ya",
+        "sigan",
+        "vean"
+       ],
+       "referencia": "Salmos 91:11",
+       "explicacion": "Los ángeles son enviados para guardar al creyente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Jesús al permitir lo ocurrido con los cerdos de Gádara?",
+       "respuestaCorrecta": "El poder malévolo de Satanás sobre hombres y animales",
+       "distractores": [
+        "Su enojo con los pastores",
+        "La pobreza de los vecinos",
+        "La inutilidad de los milagros como se pensaba entonces"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Los discípulos debían conocer al enemigo que afrontaban.",
+       "pergamino": "Paráfrasis del capítulo 32: El suceso fue permitido para que los discípulos vieran el poder malévolo de Satanás y la inmunidad de las víctimas, debida solo a la intervención misericordiosa de Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 12:7, ¿qué cayó de las manos de Pedro en la cárcel?",
+       "respuestaCorrecta": "Las cadenas",
+       "distractores": [
+        "Las llaves ya",
+        "La espada",
+        "El bastón"
+       ],
+       "referencia": "Hechos 12:7",
+       "explicacion": "El ángel del Señor lo despertó."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rescate de Pedro:",
+       "secuenciaCorrecta": [
+        "Pedro duerme encadenado",
+        "Sobreviene el ángel del Señor",
+        "Las cadenas se caen",
+        "Pedro sale libre"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "El rescate fue obra de Dios por medio de un ángel.",
+       "pergamino": "Paráfrasis del capítulo 32: La liberación de Pedro muestra la intervención del cielo a favor de quien sirve a Dios, aun cuando las puertas parecen cerradas."
+      }
+     ],
+     "dibujo": [
+      "VV.VV.VV..VV.VV.VV",
+      "VVVVVVVVVVVVVVVVVV",
+      "VKVVKVVKVVKVVKVVKV",
+      "VVVVVVVVVVVVVVVVVV",
+      ".VV.VV.VVVV.VV.VV.",
+      "VVVVVVVVVVVVVVVVVV",
+      "VKVVKVVKVVKVVKVVKV",
+      "VVVVVVVVVVVVVVVVVV",
+      "vvvvvvvvvvvvvvvvvv",
+      "vKvvKvvKvvKvvKvvKv",
+      "vvvvvvvvvvvvvvvvvv",
+      ".vv.vv.vvvv.vv.vv.",
+      ".vv.vv.vvvv.vv.vv.",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los espíritus malos",
+     "jefe": "EL DEMONIO ENCUBIERTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un espíritu de sonrisa torcida detrás de un hombre que no lo ve.",
+      "mentira": "«Los demonios son cuentos antiguos de gente ignorante.»",
+      "comoVencerlo": "El Nuevo Testamento muestra la realidad de los espíritus malos y la autoridad de Cristo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Los demonios son solo enfermedades antiguas». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que el Nuevo Testamento afirma que hubo posesiones reales",
+       "distractores": [
+        "Que son invenciones de los escribas según muchos de ellos",
+        "Que son solo trastornos mentales",
+        "Que ya no existen"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Cristo les hablaba como a seres reales.",
+       "pergamino": "Paráfrasis del capítulo 32: Que ciertos hombres hayan sido poseídos por demonios está claramente expresado en el Nuevo Testamento: Cristo los trataba como a seres reales y los expulsaba con su palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 4:36):\n«¿Qué palabra es ésta, que con autoridad y ____ manda á los espíritus inmundos?»",
+       "respuestaCorrecta": "potencia",
+       "distractores": [
+        "ternura ya",
+        "enojo",
+        "firmeza"
+       ],
+       "referencia": "Lucas 4:36",
+       "explicacion": "El pueblo se asombró del poder de Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué se compara el número de demonios en los endemoniados de Gádara?",
+       "respuestaCorrecta": "A una legión, por lo menos",
+       "distractores": [
+        "A una sola persona",
+        "A un pequeño grupo de doce",
+        "A millones sin cuenta"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "Las huestes de Satanás están también organizadas.",
+       "pergamino": "Paráfrasis del capítulo 32: El capítulo señala que las huestes de Satanás están organizadas en compañías, y que la que poseía a los endemoniados de Gádara equivalía por lo menos a una legión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Marcos 5:9, ¿qué nombre dio el espíritu?",
+       "respuestaCorrecta": "Legión, porque somos muchos",
+       "distractores": [
+        "Belial, porque somos pocos",
+        "Satán, porque soy uno",
+        "Abadón, porque somos fuertes"
+       ],
+       "referencia": "Marcos 5:9",
+       "explicacion": "Eran muchos demonios en un solo hombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el caso de los endemoniados de Gádara:",
+       "secuenciaCorrecta": [
+        "Jesús llega a la tierra de los gadarenos",
+        "Los endemoniados le salen al encuentro",
+        "Jesús ordena a los espíritus salir",
+        "Quedan sentados, vestidos y en su juicio"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 32",
+       "explicacion": "La autoridad de Cristo libera a los cautivos.",
+       "pergamino": "Paráfrasis del capítulo 32: Al mandato de Jesús los espíritus abandonaron a sus víctimas, que quedaron sentadas y en su sano juicio a los pies del Salvador."
+      }
+     ],
+     "dibujo": [
+      "....YYYYYYYYYY....",
+      "...YGGGGGGGGGGY...",
+      "..YGGYYYYYYYYGGY..",
+      ".YGGYGGGGGGGGYGGY.",
+      ".YGGYGGGGGGGGYGGY.",
+      ".YGGYYYYGGYYYYGGY.",
+      ".YGGGGGGGGGGGGGGY.",
+      "..YGGGGGGGGGGGGY..",
+      "...YYYYYYYYYYYY...",
+      "...B..........B...",
+      "..BB..........BB..",
+      ".BBBB........BBBB.",
+      "BBBBBBBBBBBBBBBBBB",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "nombre": "Las asechanzas del enemigo",
+   "nombreCorto": "ASECHANZAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Espada del Espíritu",
+   "fuente": "Capítulo 33 de El conflicto de los siglos. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Velar y orar, examinarlo todo y retener lo bueno: así se resiste a las asechanzas del enemigo.",
+   "piezaReferencia": "1 Tesalonicenses 5:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La gran controversia",
+     "jefe": "EL ENEMIGO QUE ENGAÑA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una figura que ajusta los hilos de una marioneta sentada en una banca.",
+      "mentira": "«Satanás ya no se interesa en ti: todo está tranquilo.»",
+      "comoVencerlo": "El adversario se esfuerza porque le queda poco tiempo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Satanás cuando las almas preguntan «¿qué debo hacer para ser salvo?»",
+       "respuestaCorrecta": "Opone su poder al de Cristo y contrarresta al Espíritu",
+       "distractores": [
+        "Se retira de inmediato según los dirigentes de la época",
+        "Aplaude su búsqueda",
+        "Les facilita el camino"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Mientras nadie busca a Dios, no teme perder a los suyos.",
+       "pergamino": "Paráfrasis del capítulo 33: Satanás redobla esfuerzos porque la controversia está por terminar. Cuando las almas buscan la salvación, se apresura a oponerse a la influencia del Espíritu Santo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 6:11):\n«Vestíos de toda la ____ de Dios, para que podáis estar firmes»",
+       "respuestaCorrecta": "armadura",
+       "distractores": [
+        "fuerza ya",
+        "luz",
+        "túnica"
+       ],
+       "referencia": "Efesios 6:11",
+       "explicacion": "La armadura de Dios protege contra las asechanzas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Satanás cuando ve a un ministro escudriñar las Escrituras?",
+       "respuestaCorrecta": "Toma nota del tema para contrarrestarlo",
+       "distractores": [
+        "Se retira avergonzado",
+        "Le ayuda en su estudio según los escribas",
+        "Cierra el templo"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Trabaja con gran diligencia donde se adora a Dios.",
+       "pergamino": "Paráfrasis del capítulo 33: Aunque invisible, Satanás está presente donde los hombres se reúnen a adorar. Como hábil general, fragua sus planes de antemano para neutralizar el mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 12:12, ¿por qué viene el diablo con grande ira?",
+       "respuestaCorrecta": "Porque sabe que tiene poco tiempo",
+       "distractores": [
+        "Porque ya venció",
+        "Porque Dios lo envió",
+        "Porque le sobra tiempo según los escribas"
+       ],
+       "referencia": "Apocalipsis 12:12",
+       "explicacion": "Su furia crece al acercarse el fin."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la táctica del adversario en el culto:",
+       "secuenciaCorrecta": [
+        "El ministro estudia su tema",
+        "El enemigo observa el mensaje",
+        "Distrae a los oyentes",
+        "El mensaje no llega al corazón"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "El enemigo procura impedir que la Palabra se reciba.",
+       "pergamino": "Paráfrasis del capítulo 33: El capítulo describe cómo Satanás procura que los oyentes no reciban la Palabra: los ocupa, los distrae o endurece su sensibilidad."
+      }
+     ],
+     "dibujo": [
+      ".....KKKKKKKK.....",
+      "....KKWWWWWWKK....",
+      "...KKWWWWWWWWKK...",
+      "..KKWWWWWWWWWWKK..",
+      ".KKWWWWWWWWWWWWKK.",
+      ".KWWWWWWWWWWWWWWK.",
+      ".KWWWWWWKKWWWWWWK.",
+      ".KWWWWWKKKKWWWWWK.",
+      ".KWWWWKKKKKKWWWWK.",
+      ".KKWWWWKKKKWWWWKK.",
+      "..KKWWWWWWWWWWKK..",
+      "...KKWWWWWWWWKK...",
+      "....KKWWWWWWKK....",
+      ".....KKKKKKKK....."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los acusadores",
+     "jefe": "EL CALUMNIADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre de dedos largos que señala a un grupo con una sonrisa falsa.",
+      "mentira": "«Los que aman la verdad son fanáticos e hipócritas.»",
+      "comoVencerlo": "Por sus frutos se conoce a cada cual."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo obran los acusadores de los hermanos, según el capítulo?",
+       "respuestaCorrecta": "Dan falsa interpretación a las palabras de los fieles",
+       "distractores": [
+        "Defienden siempre a los fieles como se pensaba entonces",
+        "Callan ante toda falta",
+        "Elogian a los mansos"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Son diligentes cuando Dios obra.",
+       "pergamino": "Paráfrasis del capítulo 33: Los acusadores de los hermanos siempre son diligentes cuando Dios obra: interpretan mal las palabras y acciones de quienes aman la verdad y los presentan como engañosos."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada elemento con su significado:",
+       "pares": [
+        [
+         "Acusador",
+         "Calumnia a los que aman la verdad"
+        ],
+        [
+         "Falsos maestros",
+         "Inculcan errores fatales"
+        ],
+        [
+         "Palabra de Dios",
+         "Santifica al que la recibe con amor"
+        ],
+        [
+         "Frutos",
+         "Prueba para conocer cada obra"
+        ]
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Hay señales claras para distinguir lo verdadero.",
+       "pergamino": "Paráfrasis del capítulo 33: El capítulo ofrece criterios: los frutos, la Palabra y el ejemplo de cada obra revelan su origen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué intenta introducir Satanás en la iglesia?",
+       "respuestaCorrecta": "Elementos irregenerados que fomenten la duda",
+       "distractores": [
+        "Más fervor misionero como se pensaba entonces",
+        "Más estudio sincero",
+        "Más unidad en la fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Quiere estorbar a quienes desean avanzar.",
+       "pergamino": "Paráfrasis del capítulo 33: Satanás procura introducir en la iglesia elementos irregenerados y faltos de sinceridad que fomenten la duda y la incredulidad y obstaculicen a los que desean ver avanzar la obra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 7:16, ¿cómo conocemos a los falsos maestros?",
+       "respuestaCorrecta": "Por sus frutos",
+       "distractores": [
+        "Por su elocuencia",
+        "Por su fama",
+        "Por su vestido"
+       ],
+       "referencia": "Mateo 7:16",
+       "explicacion": "Los frutos delatan el origen."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se reconoce al falso maestro:",
+       "secuenciaCorrecta": [
+        "Aparece un maestro con doctrina nueva",
+        "Se compara con la Palabra",
+        "Se observan sus frutos",
+        "Se rechaza si contradice la Escritura"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "La Palabra y los frutos revelan al falso maestro.",
+       "pergamino": "Paráfrasis del capítulo 33: Desde el principio los siervos de Dios han luchado contra los falsos maestros no solo por su vida sino por los errores fatales que enseñaban."
+      }
+     ],
+     "dibujo": [
+      "....PPPPPPPPPP....",
+      "...PPPPPPPPPPPP...",
+      "...PPKPPKKPPKPP...",
+      "...PPPPPPPPPPPP...",
+      "....PPPPPPPPPP....",
+      "...pPPPPPPPPPPp...",
+      "..pPPPPpPPpPPPPp..",
+      ".pPPPPPpPPpPPPPPp.",
+      "Lp.PPPPPppPPPPP.pL",
+      "L..pPPPpPPpPPPp..L",
+      "L..PPPPPppPPPPP..L",
+      "L..PPPpPPPPpPPP..L",
+      "L...pPPPPPPPPp...L",
+      "L...pppppppppp...L"
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El poder de las teorías",
+     "jefe": "LAS FÁBULAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un libro con páginas que cambian de texto cada vez que se las mira.",
+      "mentira": "«Todas las doctrinas son igual de verdaderas.»",
+      "comoVencerlo": "La verdad es una; la confusión viene del adversario."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde vienen las interpretaciones fantásticas y las teorías contradictorias?",
+       "respuestaCorrecta": "Del gran adversario, que quiere confundir las mentes",
+       "distractores": [
+        "De la sabiduría del pueblo",
+        "De la diversidad de culturas como se pensaba entonces",
+        "De la falta de iglesias"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "No hay razón para tanta discordia en la Palabra.",
+       "pergamino": "Paráfrasis del capítulo 33: Las interpretaciones vagas y las teorías contradictorias son obra del adversario, que busca confundir las mentes para que no puedan descubrir la verdad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 4:8):\n«Allegaos á Dios, y él se ____ á vosotros»",
+       "respuestaCorrecta": "allegará",
+       "distractores": [
+        "alejará",
+        "olvidará",
+        "revelará"
+       ],
+       "referencia": "Santiago 4:8",
+       "explicacion": "Acercarse a Dios es la clave."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué intentan quienes buscan en las Escrituras algo curioso y original?",
+       "respuestaCorrecta": "Sostener doctrinas erróneas con textos aislados",
+       "distractores": [
+        "Fortalecer la iglesia según los dirigentes de la época",
+        "Servir a los pobres",
+        "Probar la unidad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Se tuercen pasajes para apoyar el error.",
+       "pergamino": "Paráfrasis del capítulo 33: Con el fin de sostener doctrinas erróneas, algunos buscan en las Escrituras algo curioso y original, y tuercen los textos para apoyar sus ideas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Pedro 5:9, ¿cómo debemos resistir al adversario?",
+       "respuestaCorrecta": "Firmes en la fe",
+       "distractores": [
+        "Con ira",
+        "Con orgullo",
+        "Con silencio ya"
+       ],
+       "referencia": "1 Pedro 5:9",
+       "explicacion": "Otros hermanos pasan las mismas pruebas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la confusión:",
+       "secuenciaCorrecta": [
+        "Se leen textos sin oración",
+        "Se buscan novedades",
+        "Se sostienen teorías contradictorias",
+        "La mente se confunde y se pierde la verdad"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "El adversario aprovecha la curiosidad sin humildad.",
+       "pergamino": "Paráfrasis del capítulo 33: El capítulo advierte que el estudio sin oración y sin sumisión abre la puerta a la confusión y a la división."
+      }
+     ],
+     "dibujo": [
+      "..GGGGGGGGGGGGGG..",
+      ".GYYYYYYYYYYYYYYG.",
+      "GYYGGGGGGGGGGGGYYG",
+      "GYGYYYYYYYYYYYYGYG",
+      "GYGYGGGGGGGGGGYGYG",
+      "GYGYGYYYYYYYYGYGYG",
+      "GYGYYGGGGGGGGYYGYG",
+      "GYYGGYYYYYYYYGGYYG",
+      ".GYYYYYYYYYYYYYYG.",
+      "..GGGGGGGGGGGGGG..",
+      "...r..r....r..r...",
+      "...rr.rr..rr.rr...",
+      "...rr.rr..rr.rr...",
+      "....rrrr..rrrr...."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Velad y orad",
+     "jefe": "EL DESCUIDO DE LA ORACIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una vela que se apaga junto a una Biblia cerrada.",
+      "mentira": "«Puedes vencer sin orar ni estudiar: no es necesario.»",
+      "comoVencerlo": "Orar y escudriñar las Escrituras mantiene la mente alerta."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Puedo vencer sin orar ni estudiar la Biblia». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Que quien descuida ambas cosas será vencido",
+       "distractores": [
+        "Que le basta la fuerza interior según los escribas",
+        "Que solo importa el trabajo",
+        "Que Dios lo vence todo sin él"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Satanás procura que se descuiden la oración y el estudio.",
+       "pergamino": "Paráfrasis del capítulo 33: El enemigo sabe que quienes descuidan la oración y el estudio de la Escritura serán vencidos por sus ataques; por eso inventa estratagemas para tener las mentes ocupadas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 4:10):\n«...Al Señor tu Dios adorarás, y á él ____ servirás»",
+       "respuestaCorrecta": "solo",
+       "distractores": [
+        "siempre",
+        "fiel",
+        "bien"
+       ],
+       "referencia": "Mateo 4:10",
+       "explicacion": "Jesús venció la tentación con la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué estrategia usa Satanás para impedir que se oiga la verdad?",
+       "respuestaCorrecta": "Las distrae con negocios y compromisos urgentes",
+       "distractores": [
+        "Las lleva al templo",
+        "Les da más tiempo libre como se pensaba entonces",
+        "Les aumenta la fe"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "Busca que no oigan palabras de vida.",
+       "pergamino": "Paráfrasis del capítulo 33: Satanás procura que las personas se vean apuradas por algún negocio o impedidas de otro modo de oír las palabras que habrían tenido sabor de vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Tesalonicenses 5:21, ¿qué debemos hacer con todo?",
+       "respuestaCorrecta": "Examinarlo y retener lo bueno",
+       "distractores": [
+        "Aceptarlo sin preguntar según los escribas",
+        "Rechazarlo siempre",
+        "Callarlo"
+       ],
+       "referencia": "1 Tesalonicenses 5:21",
+       "explicacion": "Examinar es un deber del creyente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa del creyente:",
+       "secuenciaCorrecta": [
+        "Reconocer las asechanzas",
+        "Orar con fervor",
+        "Escudriñar las Escrituras",
+        "Examinar todo y retener lo bueno"
+       ],
+       "referencia": "El conflicto de los siglos, cap. 33",
+       "explicacion": "La oración y la Palabra son la defensa.",
+       "pergamino": "Paráfrasis del capítulo 33: El capítulo concluye invitando a velar, a orar y a escudriñar la Escritura para no ser engañados por el enemigo."
+      }
+     ],
+     "dibujo": [
+      "..Y.Y.Y.YY.Y.Y.Y..",
+      "..YYYYYYYYYYYYYY..",
+      "...bbbbbbbbbbbb...",
+      "..bFFFFFFFFFFFFb..",
+      "..bFKFFKFFKFFKFb..",
+      "..bFFFFFFFFFFFFb..",
+      "...bFFFFFFFFFFb...",
+      "..bbbbbbbbbbbbbb..",
+      ".bbbPPPPPPPPPPbbb.",
+      ".bbPPPPPPPPPPPPbb.",
+      ".bbPPFFFFFFFFPPbb.",
+      ".bb.PPPPPPPPPP.bb.",
+      ".bb.PP......PP.bb.",
+      ".bb.PP......PP.bb."
+     ]
+    }
+   ]
   }
  ]
 }

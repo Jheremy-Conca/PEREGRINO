@@ -17266,6 +17266,1167 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 46,
+   "nombre": "Pablo en libertad",
+   "nombreCorto": "PABLO EN LIBERTAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La absolución inesperada",
+   "fuente": "Capítulo 46 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Dios escudó a Pablo del poder de César: fue absuelto y recorrió las iglesias en su último período de libertad, antes de la persecución de Nerón.",
+   "piezaReferencia": "Salmos 118:6",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Nubes sobre Roma",
+     "jefe": "LA INFLUENCIA JUDÍA EN LA CORTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Enemigos que se valen de los poderosos para destruir a Pablo.",
+      "mentira": "«Con el favor de la emperatriz, Pablo caerá.»",
+      "comoVencerlo": "Confiar en que Dios es nuestro amparo ante los poderosos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambió antes de terminar los dos años de prisión?",
+       "respuestaCorrecta": "El capitán de la guardia fue relevado por otro",
+       "distractores": [
+        "Pablo fue trasladado a España en aquel momento",
+        "Los judíos se retiraron",
+        "Pablo recibió una herencia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "El nuevo capitán no daría favores.",
+       "pergamino": "Paráfrasis del capítulo 46: El capitán justo fue reemplazado por otro del que Pablo no esperaba favor especial."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 118:6):\n«Jehová está por mí: no ____ lo que me pueda hacer el hombre.»",
+       "respuestaCorrecta": "temeré",
+       "distractores": [
+        "callaré",
+        "huiré",
+        "dudaré"
+       ],
+       "referencia": "Salmos 118:6",
+       "explicacion": "Jehová está por mí: no ___ lo que me pueda hacer el hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién ayudó a los judíos contra Pablo en la corte?",
+       "respuestaCorrecta": "Una mujer prosélita, esposa de Nerón",
+       "distractores": [
+        "El senado romano",
+        "El gobernador de Egipto en aquel momento",
+        "Los soldados"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Quería destruir al campeón del cristianismo.",
+       "pergamino": "Paráfrasis del capítulo 46: La segunda esposa de Nerón, prosélita judía, usó toda su influencia contra Pablo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se esperaba de la justicia de César?",
+       "respuestaCorrecta": "Muy poca justicia, por la maldad de Nerón",
+       "distractores": [
+        "Una justicia perfecta y una sentencia favorable",
+        "Un perdón seguro y un elogio público del César",
+        "Un trato especial por su ciudadanía romana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Nerón era cruel y despótico.",
+       "pergamino": "Paráfrasis del capítulo 46: Pablo no podía esperar mucha justicia de un emperador que cometía atrocidades."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las nubes sobre Pablo:",
+       "secuenciaCorrecta": [
+        "Cambia el capitán de la guardia",
+        "Los judíos intensifican sus esfuerzos",
+        "La esposa de Nerón se une a ellos",
+        "Se prepara el juicio ante César"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "La situación empeoraba.",
+       "pergamino": "Paráfrasis del capítulo 46: Cambió el capitán, los judíos intensificaron sus esfuerzos, la esposa de Nerón se les unió y se preparó el juicio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El tirano Nerón",
+     "jefe": "EL PODER ABSOLUTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un emperador adorado como dios y hundido en el crimen.",
+      "mentira": "«El César es dios y nadie puede juzgarlo.»",
+      "comoVencerlo": "Confiar en el Dios que hace caer y levantar reyes."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Nerón según el capítulo?",
+       "respuestaCorrecta": "Despótico, frívolo y capaz de atroces crueldades",
+       "distractores": [
+        "Justo, prudente y moderado en el uso del poder",
+        "Humilde, piadoso y respetuoso de los cristianos",
+        "Sencillo, bondadoso y amante de la justicia ante todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Había matado a su madre y a su esposa.",
+       "pergamino": "Paráfrasis del capítulo 46: Era de moral degradada y carácter frívolo, y asesinó a su hermanastro, a su madre y a su esposa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 2:21):\n«…los tiempos y las oportunidades: quita ____, y pone reyes: da la sabiduría á los…»",
+       "respuestaCorrecta": "reyes",
+       "distractores": [
+        "sabios",
+        "pastores",
+        "soldados"
+       ],
+       "referencia": "Daniel 2:21",
+       "explicacion": "Y él es el que muda los tiempos: quita ___, y pone reyes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué honores recibía Nerón?",
+       "respuestaCorrecta": "Era adorado como un dios",
+       "distractores": [
+        "Era despreciado en aquel momento",
+        "Era ignorado",
+        "Era exiliado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Era el gobernante absoluto.",
+       "pergamino": "Paráfrasis del capítulo 46: Nerón era reconocido como gobernante del mundo civilizado y objeto de honores divinos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comprendía Pablo ante tal juez?",
+       "respuestaCorrecta": "Que nada tenía que temer si se mantenía leal a Dios",
+       "distractores": [
+        "Que sería condenado sin remedio y debía prepararse a morir",
+        "Que debía huir de la ciudad antes de que lo arrestaran",
+        "Que debía sobornar a los jueces para salvar su vida"
+       ],
+       "referencia": "Proverbios 21:1",
+       "explicacion": "Dios podía escudarlo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vileza de Nerón:",
+       "secuenciaCorrecta": [
+        "Envenena a su hermanastro",
+        "Asesina a su madre",
+        "Asesina a su esposa",
+        "Sigue siendo adorado por sus súbditos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Ningún crimen debilitó su poder.",
+       "pergamino": "Paráfrasis del capítulo 46: Nerón envenenó a su hermanastro, asesinó a su madre y a su esposa, y aun así sus súbditos lo adoraban."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La absolución",
+     "jefe": "EL JUICIO SIN ACUSADORES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un tribunal que, contra lo esperado, libera al apóstol.",
+      "mentira": "«Con tal juez, Pablo no tiene remedio.»",
+      "comoVencerlo": "Descansar en que Dios escuda a su siervo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Nerón al examinar las acusaciones contra Pablo?",
+       "respuestaCorrecta": "Lo absolvió porque nadie las sostuvo",
+       "distractores": [
+        "Lo condenó a muerte por el incendio de Roma",
+        "Lo desterró a una isla lejana del imperio",
+        "Lo ejecutó al día siguiente delante de todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Fue contra toda expectativa.",
+       "pergamino": "Paráfrasis del capítulo 46: Con un respeto a la justicia ajeno a su carácter, Nerón dejó libre a Pablo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 34:7):\n«El ____ de Jehová acampa en derredor de los que le temen, y los defiende.»",
+       "respuestaCorrecta": "ángel",
+       "distractores": [
+        "rey",
+        "profeta",
+        "soldado"
+       ],
+       "referencia": "Salmos 34:7",
+       "explicacion": "El ___ de Jehová acampa en derredor de los que le temen, y los defiende."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué habría pasado si el proceso se hubiera diferido?",
+       "respuestaCorrecta": "Pablo habría muerto en la persecución",
+       "distractores": [
+        "Habría quedado libre antes en aquel momento",
+        "Habría llegado a España",
+        "Habría sido rey"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "La persecución estalló poco después.",
+       "pergamino": "Paráfrasis del capítulo 46: De haberse demorado un año, habría perecido en la persecución contra los cristianos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo quedó Pablo tras la sentencia?",
+       "respuestaCorrecta": "Desligado de sus cadenas, en libertad",
+       "distractores": [
+        "Aún preso, con cadenas más pesadas que antes",
+        "Desterrado a una isla lejana de Roma",
+        "Vigilado día y noche por soldados del César"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Salió en completa libertad.",
+       "pergamino": "Paráfrasis del capítulo 46: Se vio desligado de sus cadenas y en completa libertad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace del juicio:",
+       "secuenciaCorrecta": [
+        "Se examinan las acusaciones",
+        "Nadie las sostiene",
+        "Nerón absuelve a Pablo",
+        "Pablo queda en completa libertad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Dios lo escudó.",
+       "pergamino": "Paráfrasis del capítulo 46: Se examinaron las acusaciones, nadie las sostuvo, Nerón absolvió a Pablo y quedó libre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El incendio y el último ministerio",
+     "jefe": "LA PERSECUCIÓN DE NERÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un tirano que culpa a los cristianos de su crimen.",
+      "mentira": "«Los cristianos incendiaron Roma.»",
+      "comoVencerlo": "Permanecer firme y testificar fielmente por Cristo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién acusó Nerón del incendio de Roma?",
+       "respuestaCorrecta": "A los cristianos",
+       "distractores": [
+        "A los judíos",
+        "A los senadores",
+        "A los gladiadores"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Para disculparse a sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 46: Tras el incendio, para alejar sospechas, dirigió la acusación sobre los cristianos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 3:12):\n«Y también todos los que quieren vivir píamente en Cristo Jesús, padecerán ____.»",
+       "respuestaCorrecta": "persecución",
+       "distractores": [
+        "prosperidad",
+        "alabanza",
+        "riqueza"
+       ],
+       "referencia": "2 Timoteo 3:12",
+       "explicacion": "Todos los que quieren vivir píamente en Cristo Jesús, padecerán ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con muchos cristianos?",
+       "respuestaCorrecta": "Fueron cruelmente martirizados",
+       "distractores": [
+        "Fueron nombrados senadores en aquel momento",
+        "Fueron liberados",
+        "Fueron ignorados"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Hombres, mujeres y niños.",
+       "pergamino": "Paráfrasis del capítulo 46: Millares de seguidores de Cristo fueron martirizados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Pablo al verse libre?",
+       "respuestaCorrecta": "Visitó las iglesias para fortalecerlas",
+       "distractores": [
+        "Se retiró a descansar en aquel momento",
+        "Se estableció en Roma",
+        "Volvió a su oficio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Sabía que le quedaba poco tiempo.",
+       "pergamino": "Paráfrasis del capítulo 46: Salió de Roma y recorrió iglesias para unirlas y afirmarlas contra falsas doctrinas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el último período de Pablo:",
+       "secuenciaCorrecta": [
+        "Es absuelto por Nerón",
+        "Sale de Roma",
+        "Visita las iglesias",
+        "Fortalece a los creyentes para la prueba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 46",
+       "explicacion": "Trabajaba con celo ilimitado.",
+       "pergamino": "Paráfrasis del capítulo 46: Fue absuelto, salió de Roma, visitó las iglesias y fortaleció a los creyentes para la prueba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 47,
+   "nombre": "El último arresto de Pablo",
+   "nombreCorto": "ÚLTIMO ARRESTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La mazmorra y Onesíforo",
+   "fuente": "Capítulo 47 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "Acusado falsamente del incendio de Roma, Pablo fue arrestado de nuevo y encerrado en una mazmorra; Lucas y Onesíforo lo consolaron cuando muchos lo abandonaron.",
+   "piezaReferencia": "2 Timoteo 1:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La acusación falsa",
+     "jefe": "LA CALUMNIA DEL INCENDIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Judíos que acusan sin creerlo para lograr una condena.",
+      "mentira": "«Pablo fue quien incendió Roma.»",
+      "comoVencerlo": "Confiar en Dios cuando la mentira condena al justo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué acusaron los judíos a Pablo la segunda vez?",
+       "respuestaCorrecta": "De haber instigado el incendio de Roma",
+       "distractores": [
+        "De robo",
+        "De traición a Nerón",
+        "De herejía en Atenas desde el principio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Ninguno lo creía culpable.",
+       "pergamino": "Paráfrasis del capítulo 47: Sabían que la acusación, aun poco probable, acarrearía su condena."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:10):\n«Bienaventurados los que padecen ____ por causa de la justicia: porque de…»",
+       "respuestaCorrecta": "persecución",
+       "distractores": [
+        "prosperidad",
+        "alabanza",
+        "riqueza"
+       ],
+       "referencia": "Mateo 5:10",
+       "explicacion": "Bienaventurados los que padecen ___ por causa de la justicia: porque de ellos es el reino de los cielos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la situación de los cristianos en Roma?",
+       "respuestaCorrecta": "Muchos habían muerto o huido, y los demás estaban intimidados",
+       "distractores": [
+        "Eran muy numerosos y fuertes, y gozaban del respeto del gobierno",
+        "Gobernaban la ciudad con el apoyo de los soldados del emperador",
+        "Eran respetados y recibían grandes honores de parte del emperador"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "La persecución los diezmó.",
+       "pergamino": "Paráfrasis del capítulo 47: La persecución disminuyó grandemente el número de cristianos y los que quedaron estaban deprimidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué rehusó Pablo a sus colaboradores?",
+       "respuestaCorrecta": "Que compartieran su peligro",
+       "distractores": [
+        "Que lo visitaran",
+        "Que le escribieran en aquel momento",
+        "Que predicaran"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "No quiso arriesgar su vida.",
+       "pergamino": "Paráfrasis del capítulo 47: Varios deseaban compartir su suerte, pero Pablo no permitió que hicieran peligrar su vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el arresto final:",
+       "secuenciaCorrecta": [
+        "Los judíos acusan a Pablo del incendio",
+        "Pablo es detenido de nuevo",
+        "Viaja a Roma con algunos colaboradores",
+        "Lo encierran en una mazmorra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Sería su prisión final.",
+       "pergamino": "Paráfrasis del capítulo 47: Lo acusaron del incendio, lo detuvieron, viajó a Roma con colaboradores y lo encerraron en una mazmorra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La soledad del apóstol",
+     "jefe": "EL ABANDONO DE LOS AMIGOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El desánimo que lleva a dejar a un siervo perseguido.",
+      "mentira": "«Quédate cómodo; no te comprometas.»",
+      "comoVencerlo": "Permanecer fiel junto a quien sufre por la verdad."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes fueron los primeros en irse?",
+       "respuestaCorrecta": "Figelo y Hermógenes",
+       "distractores": [
+        "Timoteo y Lucas en aquel momento",
+        "Tito y Marcos",
+        "Silas y Aquila"
+       ],
+       "referencia": "2 Timoteo 1:15",
+       "explicacion": "Siguieron otras ausencias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:10):\n«Porque Demas me ha desamparado, amando este ____, y se ha ido á Tesalónica; Crescente…»",
+       "respuestaCorrecta": "siglo",
+       "distractores": [
+        "templo",
+        "camino",
+        "pueblo"
+       ],
+       "referencia": "2 Timoteo 4:10",
+       "explicacion": "Porque Demas me ha desamparado, amando este ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién permaneció con Pablo?",
+       "respuestaCorrecta": "Lucas solo",
+       "distractores": [
+        "Timoteo y Tito",
+        "Demas",
+        "Tíquico"
+       ],
+       "referencia": "2 Timoteo 4:11",
+       "explicacion": "Era el amado discípulo y fiel amigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A dónde fue enviado Tito?",
+       "respuestaCorrecta": "A Dalmacia",
+       "distractores": [
+        "A Galacia en aquel momento",
+        "A Éfeso",
+        "A Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Las misiones también apartaban a los amigos.",
+       "pergamino": "Paráfrasis del capítulo 47: Crescente fue a Galacia, Tito a Dalmacia y Tíquico a Éfeso."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la soledad de Pablo:",
+       "secuenciaCorrecta": [
+        "Figelo y Hermógenes se van",
+        "Demas desanimado lo abandona",
+        "Otros salen en misión",
+        "Solo Lucas queda con él"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Fue una hora de gran necesidad.",
+       "pergamino": "Paráfrasis del capítulo 47: Figelo y Hermógenes se fueron, Demas lo abandonó, otros salieron en misión y solo Lucas quedó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La celda subterránea",
+     "jefe": "LA SOLEDAD SIN CONSUELO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El abandono que hace anhelar simpatía y amor.",
+      "mentira": "«Quien es fuerte no necesita a nadie.»",
+      "comoVencerlo": "Recordar que Cristo también anheló simpatía en el Getsemaní."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la prisión de Pablo?",
+       "respuestaCorrecta": "Una celda subterránea, húmeda y oscura",
+       "distractores": [
+        "Una casa cómoda con jardín y varios criados",
+        "Un palacio con salas amplias y mucha luz",
+        "Una torre alta con ventanas hacia la ciudad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Era anciano, fatigado y enfermo.",
+       "pergamino": "Paráfrasis del capítulo 47: Pablo estaba debilitado por la edad y enfermo en una lóbrega mazmorra romana."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 26:38):\n«…triste hasta la muerte; quedaos aquí, y ____ conmigo.»",
+       "respuestaCorrecta": "velad",
+       "distractores": [
+        "dormid",
+        "huid",
+        "orad"
+       ],
+       "referencia": "Mateo 26:38",
+       "explicacion": "Mi alma está muy triste hasta la muerte; quedaos aquí, y ___ conmigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anhelo implanta Dios en el corazón?",
+       "respuestaCorrecta": "El de simpatía y amor",
+       "distractores": [
+        "El de riquezas en aquel momento",
+        "El de poder",
+        "El de gloria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Cristo lo sintió en el Getsemaní.",
+       "pergamino": "Paráfrasis del capítulo 47: Pablo, aparentemente indiferente al sufrimiento, deseaba vivamente simpatía y compañerismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Lucas por Pablo?",
+       "respuestaCorrecta": "Le servía y le consolaba",
+       "distractores": [
+        "Lo defendía en el tribunal",
+        "Lo liberaba",
+        "Lo escondía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Era el amigo fiel.",
+       "pergamino": "Paráfrasis del capítulo 47: Su compañía le permitía comunicarse con sus hermanos y con el mundo externo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los apoyos de Pablo:",
+       "secuenciaCorrecta": [
+        "Se encuentra en una celda oscura",
+        "Solo Lucas lo acompaña",
+        "Onesíforo lo busca con solicitud",
+        "Pablo se regocija por sus visitas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Dios lo consoló por medio de amigos.",
+       "pergamino": "Paráfrasis del capítulo 47: Pablo estaba en la celda, Lucas lo acompañaba, Onesíforo lo buscó y se regocijó por sus visitas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Onesíforo, el fiel",
+     "jefe": "LA VERGÜENZA DE LA CADENA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Avergonzarse de asociarse con un preso por Cristo.",
+      "mentira": "«No te acerques; te comprometes.»",
+      "comoVencerlo": "Imitar a Onesíforo, que no se avergonzó de la cadena."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién visitó muchas veces a Pablo en Roma?",
+       "respuestaCorrecta": "Onesíforo de Éfeso",
+       "distractores": [
+        "Epafras",
+        "Tíquico",
+        "Aristarco en aquel momento"
+       ],
+       "referencia": "2 Timoteo 1:17",
+       "explicacion": "Lo buscó con solicitud."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 1:16):\n«…me refrigeró, y no se avergonzó de mi ____:»",
+       "respuestaCorrecta": "cadena",
+       "distractores": [
+        "prisión",
+        "casa",
+        "carta"
+       ],
+       "referencia": "2 Timoteo 1:16",
+       "explicacion": "Dé el Señor misericordia a la casa de Onesíforo; que muchas veces me refrigeró, y no se avergonzó de mi ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Pablo para Onesíforo?",
+       "respuestaCorrecta": "Que halle misericordia en aquel día",
+       "distractores": [
+        "Que reciba dinero desde el principio",
+        "Que sea libre",
+        "Que viaje a Roma"
+       ],
+       "referencia": "2 Timoteo 1:18",
+       "explicacion": "Fue un fiel discípulo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue la visita de Onesíforo para Pablo?",
+       "respuestaCorrecta": "Le infundió alegría y regocijo",
+       "distractores": [
+        "Le causó tristeza en aquel momento",
+        "Le trajo riquezas",
+        "Le dio miedo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Fue un alivio en la soledad.",
+       "pergamino": "Paráfrasis del capítulo 47: Su fidelidad en el tiempo de soledad alegró a quien había dedicado su vida a servir."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fidelidad de Onesíforo:",
+       "secuenciaCorrecta": [
+        "Llega a Roma desde Éfeso",
+        "Busca a Pablo con solicitud",
+        "Lo halla y lo refresca",
+        "No se avergüenza de su cadena"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 47",
+       "explicacion": "Pablo lo recordó en su última carta.",
+       "pergamino": "Paráfrasis del capítulo 47: Onesíforo llegó a Roma, buscó a Pablo, lo halló y lo refrescó, sin avergonzarse de su cadena."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 48,
+   "nombre": "Pablo nuevamente ante Nerón",
+   "nombreCorto": "PABLO ANTE NERÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Librado de la boca del león",
+   "fuente": "Capítulo 48 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Sin abogado ni amigos, Pablo defendió el Evangelio ante Nerón, quien tembló pero endureció su corazón; poco después el tirano murió, abandonado y sin Dios.",
+   "piezaReferencia": "2 Timoteo 4:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La vista de la causa",
+     "jefe": "EL ABANDONO EN LA DEFENSA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Nadie se atreve a apoyar al acusado.",
+      "mentira": "«Nadie defenderá a este preso.»",
+      "comoVencerlo": "Confiar en que el Señor ayuda y fortalece."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué costumbre existía entre griegos y romanos?",
+       "respuestaCorrecta": "Que el acusado tuviera un abogado",
+       "distractores": [
+        "Que callara",
+        "Que fuera juzgado sin audiencia en aquel momento",
+        "Que el pueblo votara"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Pablo no tuvo ninguno.",
+       "pergamino": "Paráfrasis del capítulo 48: Un abogado podía obtener una decisión favorable o mitigar la sentencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:16):\n«En mi primera defensa ninguno me ayudó, antes me ____ todos: no les sea imputado.»",
+       "respuestaCorrecta": "desampararon",
+       "distractores": [
+        "sostuvieron fielmente",
+        "visitaron",
+        "alabaron"
+       ],
+       "referencia": "2 Timoteo 4:16",
+       "explicacion": "En mi primera defensa ninguno me ayudó, antes me ___ todos: no les sea imputado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién ayudó a Pablo ante Nerón?",
+       "respuestaCorrecta": "El Señor lo ayudó y lo esforzó",
+       "distractores": [
+        "Un abogado romano en aquel momento",
+        "Lucas",
+        "Timoteo"
+       ],
+       "referencia": "2 Timoteo 4:17",
+       "explicacion": "Fue librado de la boca del león."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué es valioso el informe del juicio?",
+       "respuestaCorrecta": "Porque lo escribió Pablo en su segunda carta a Timoteo",
+       "distractores": [
+        "Porque lo guardaron los archivos oficiales de los romanos",
+        "Porque lo grabaron los jueces en tablas de bronce",
+        "Porque lo copiaron los cristianos que estuvieron allí"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Nadie tomó nota del proceso.",
+       "pergamino": "Paráfrasis del capítulo 48: Ningún amigo conservó un informe; el único testimonio es el del propio apóstol."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vista de la causa:",
+       "secuenciaCorrecta": [
+        "Pablo recibe la orden de comparecer",
+        "No hay quien lo defienda",
+        "Comparece ante Nerón",
+        "Es librado de la boca del león"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Dios lo sostuvo.",
+       "pergamino": "Paráfrasis del capítulo 48: Pablo recibió la orden, nadie lo defendió, compareció ante Nerón y fue librado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Ante el tirano",
+     "jefe": "LA SOBERBIA DEL EMPERADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca al que el mundo teme y adora.",
+      "mentira": "«Nadie resiste la voluntad del César.»",
+      "comoVencerlo": "Mirar al Rey de reyes en medio del peligro."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué poder tenía Nerón?",
+       "respuestaCorrecta": "Reyes depusieron sus coronas a sus pies",
+       "distractores": [
+        "Ninguno, pues dependía del Senado para todo",
+        "Solo en Roma, pero no en las provincias",
+        "Solo sobre los soldados de su guardia personal"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Su estatua estaba en los tribunales.",
+       "pergamino": "Paráfrasis del capítulo 48: Su autoridad no se discutía; su enojo era más temible que la peste."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 41:10):\n«No ____, que yo soy contigo; no desmayes, que…»",
+       "respuestaCorrecta": "temas",
+       "distractores": [
+        "huyas",
+        "calles",
+        "esperes"
+       ],
+       "referencia": "Isaías 41:10",
+       "explicacion": "No ___, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se veía Pablo frente a Nerón?",
+       "respuestaCorrecta": "En paz con Dios, sin dinero ni amigos",
+       "distractores": [
+        "Con miedo y temblando delante del emperador",
+        "Con armas y rodeado de sus amigos más fieles",
+        "Con riquezas y con un abogado a su lado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Un rostro de santa tranquilidad.",
+       "pergamino": "Paráfrasis del capítulo 48: El anciano apóstol compareció pobre y solo, con un rostro que reflejaba paz con Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaban los jueces en el rostro de Pablo?",
+       "respuestaCorrecta": "Alguna prueba de culpabilidad",
+       "distractores": [
+        "Una sonrisa",
+        "Una señal de miedo en aquel momento",
+        "Su edad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "No la hallaron.",
+       "pergamino": "Paráfrasis del capítulo 48: Los jueces, acostumbrados a leer en el semblante de los reos, no hallaron culpa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el contraste:",
+       "secuenciaCorrecta": [
+        "Nerón, en el apogeo del poder",
+        "Pablo, sin dinero ni abogado",
+        "Nerón con pasiones en el rostro",
+        "Pablo con un rostro en paz con Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Era un gran contraste.",
+       "pergamino": "Paráfrasis del capítulo 48: Nerón estaba en el apogeo, Pablo sin amigos; el rostro de Nerón mostraba pasiones y el de Pablo, paz."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El alegato de Pablo",
+     "jefe": "LA CAUSA QUE NO PUEDE FRACASAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mensaje que ningún tribunal puede detener.",
+      "mentira": "«Si matan al predicador, muere su causa.»",
+      "comoVencerlo": "Proclamar que Dios vive y su verdad triunfará."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Pablo al hablar ante el tribunal?",
+       "respuestaCorrecta": "A Jesús, el Mediador, abogando por los pecadores",
+       "distractores": [
+        "Solo a los soldados que lo vigilaban de cerca en la sala",
+        "Solo a Nerón y a toda su corte de cortesanos reunidos",
+        "Solamente el peligro y la cercanía de su muerte segura"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Perdió de vista el peligro.",
+       "pergamino": "Paráfrasis del capítulo 48: Con elocuencia sobrehumana expuso las verdades del Evangelio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 27:1):\n«…JEHOVÁ es mi luz y mi salvación: ¿de quién ____? Jehová es la fortaleza de mi vida:…»",
+       "respuestaCorrecta": "temeré",
+       "distractores": [
+        "callaré",
+        "huiré",
+        "dudaré"
+       ],
+       "referencia": "Salmos 27:1",
+       "explicacion": "Jehová es mi luz y mi salvación: ¿de quién ___?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué declaró Pablo sobre su causa?",
+       "respuestaCorrecta": "Que era la única que no podía fracasar",
+       "distractores": [
+        "Que ya había fracasado en aquel momento",
+        "Que dependía de Roma",
+        "Que era incierta"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Aunque él muriera, el Evangelio no moriría.",
+       "pergamino": "Paráfrasis del capítulo 48: Dios vive y su verdad triunfará, aunque el apóstol perezca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvieron sus palabras?",
+       "respuestaCorrecta": "Penetraron aun el corazón más endurecido",
+       "distractores": [
+        "Nadie las entendió porque hablaba otro idioma",
+        "Causaron risa entre los jueces y los presentes",
+        "Fueron olvidadas ese mismo día por todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "La verdad desbarató el error.",
+       "pergamino": "Paráfrasis del capítulo 48: La luz iluminó a muchos que después siguieron alegremente sus rayos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Pablo:",
+       "secuenciaCorrecta": [
+        "Ve a la multitud de naciones",
+        "Siente anhelo por su salvación",
+        "Expone el sacrificio por la raza caída",
+        "Declara que el Evangelio no perecerá"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Levantó la bandera de la cruz.",
+       "pergamino": "Paráfrasis del capítulo 48: Vio a la multitud, anheló su salvación, expuso el sacrificio y declaró que el Evangelio no perecerá."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El fin de Nerón",
+     "jefe": "LA PUERTA CERRADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una oportunidad de misericordia rechazada.",
+      "mentira": "«Más tarde me arrepentiré.»",
+      "comoVencerlo": "Aceptar la invitación de misericordia a tiempo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Nerón al mensaje de Pablo?",
+       "respuestaCorrecta": "Tembló ante el tribunal de Dios",
+       "distractores": [
+        "Se burló de Pablo delante de todos",
+        "Lo premió con honores y riquezas",
+        "Lo imitó y se hizo cristiano ese día"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Se le abrió por un momento el cielo.",
+       "pergamino": "Paráfrasis del capítulo 48: La luz del cielo penetró su alma y temió pensar en el juicio final."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 13:5):\n«…de lo presente; porque él dijo: No te ____, ni te dejaré.»",
+       "respuestaCorrecta": "desampararé",
+       "distractores": [
+        "avergonzaré",
+        "venderé",
+        "castigaré"
+       ],
+       "referencia": "Hebreos 13:5",
+       "explicacion": "Sean las costumbres vuestras sin avaricia; contentos de lo presente; porque él dijo: No te ___, ni te dejaré."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Nerón después de sentir temor?",
+       "respuestaCorrecta": "Mandó llevar a Pablo de vuelta a la mazmorra",
+       "distractores": [
+        "Lo liberó con honores y le pidió que predicara",
+        "Se bautizó y abdicó el trono en favor de Galba",
+        "Mandó que lo ejecutaran de inmediato ante todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Se cerró la puerta del arrepentimiento.",
+       "pergamino": "Paráfrasis del capítulo 48: Solo por un momento acogió el perdón y luego volvió a su dureza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo murió Nerón?",
+       "respuestaCorrecta": "Se infligió una herida mortal, abandonado",
+       "distractores": [
+        "En batalla, al frente de sus ejércitos victoriosos",
+        "De una enfermedad larga, rodeado de sus cortesanos",
+        "En paz, en su palacio y honrado por sus súbditos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Tenía treinta y dos años.",
+       "pergamino": "Paráfrasis del capítulo 48: Huyó, buscó refugio y se quitó la vida cuando los soldados lo alcanzaban."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fin de Nerón:",
+       "secuenciaCorrecta": [
+        "Rechaza la invitación de misericordia",
+        "Se entrega a la corrupción",
+        "Galba marcha contra Roma",
+        "Nerón huye y muere"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 48",
+       "explicacion": "Sufrió el juicio de Dios.",
+       "pergamino": "Paráfrasis del capítulo 48: Rechazó la misericordia, se entregó a la corrupción, Galba marchó sobre Roma y Nerón huyó y murió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

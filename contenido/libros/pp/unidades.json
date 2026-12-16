@@ -2387,6 +2387,1184 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 7,
+   "nombre": "El diluvio",
+   "nombreCorto": "NOÉ, PREDICADOR DE JUSTICIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Arca de Salvación",
+   "fuente": "Capítulo 7 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Dios cerró la puerta del arca: dentro hay refugio, fuera no queda ninguno.",
+   "piezaReferencia": "Génesis 7:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El mundo antes del diluvio",
+     "jefe": "EL GIGANTE DE LA PERVERSIDAD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un coloso coronado de oro que adora sus propias estatuas en un bosque de ídolos.",
+      "mentira": "«Usa tus dones para glorificarte a ti mismo y adorar lo que haces.»",
+      "comoVencerlo": "Se hace semejante a lo que se contempla: adorar ídolos degrada al adorador (Sal 115:8)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo usaron los antediluvianos los dones que Dios les dio?",
+       "respuestaCorrecta": "Para glorificarse a sí mismos, olvidando al Dador",
+       "distractores": [
+        "Para extender el culto al Creador por toda la tierra",
+        "Para construir un refugio contra la maldición de Adán",
+        "Para dedicar los frutos de su ingenio al servicio de los pobres"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Sus facultades no se usaron para alabar al Creador, sino para el orgullo.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios dio ricos y variados dones a los antediluvianos, pero los usaron para glorificarse a sí mismos y los trocaron en maldición, poniendo sus afectos en ellos y no en el Dador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 115:8):\n«Como ellos son los que los hacen; cualquiera que en ellos ____.»",
+       "respuestaCorrecta": "confía",
+       "distractores": [
+        "venera",
+        "invoca",
+        "adora"
+       ],
+       "referencia": "Salmos 115:8",
+       "explicacion": "Adorar ídolos asemeja al adorador a lo que adora."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Quién anunció a Noé el propósito de Dios, ciento veinte años antes?",
+       "respuestaCorrecta": "Un santo ángel",
+       "distractores": [
+        "Matusalén, su abuelo",
+        "El mismo Satanás, por engaño",
+        "Una voz del cielo sin mensajero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Dios le ordenó construir un arca y predicar mientras la construía.",
+       "pergamino": "Paráfrasis del capítulo 7: Ciento veinte años antes del diluvio, el Señor, mediante un santo ángel, comunicó a Noé su propósito y le ordenó construir un arca, y mientras la construía debía predicar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 6:11, ¿cómo estaba la tierra delante de Dios?",
+       "respuestaCorrecta": "Corrompida y llena de violencia",
+       "distractores": [
+        "Tranquila y llena de abundancia",
+        "Vacía y cubierta de oscuridad",
+        "Desolada y sin habitantes"
+       ],
+       "referencia": "Génesis 6:11",
+       "explicacion": "La ley quebrantada produjo todos los pecados concebibles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se degradó el mundo antediluviano:",
+       "secuenciaCorrecta": [
+        "Usaron sus dones para glorificarse a sí mismos",
+        "Eliminaron a Dios de su mente y negaron su existencia",
+        "Adoraron la naturaleza y las obras de sus manos",
+        "Se llenaron de violencia y de toda iniquidad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Es una ley del espíritu: nos hacemos semejantes a lo que contemplamos.",
+       "pergamino": "Paráfrasis del capítulo 7: Tras usar sus dones para sí, quitaron a Dios de su mente, adoraron la naturaleza y las obras de sus manos, y se degradaron hasta llenar la tierra de violencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El arca y el mensaje",
+     "jefe": "LA BURLA DE LOS SABIOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una multitud ríe junto a un barco enorme en tierra seca mientras un anciano martilla.",
+      "mentira": "«Las leyes de la naturaleza son fijas; ese anciano es un fanático.»",
+      "comoVencerlo": "Noé creyó exactamente lo que Dios decía y lo demostró con obras (Heb 11:7)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue el mensaje de Noé mientras construía el arca?",
+       "respuestaCorrecta": "Que vendría un diluvio y se salvarían los arrepentidos",
+       "distractores": [
+        "Que la tierra se secaría poco a poco con los años",
+        "Que los hombres debían abandonar la tierra rápidamente",
+        "Que el mundo sería destruido sin posibilidad de perdón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Su obra confirmaba su palabra: cada martillazo era un testimonio.",
+       "pergamino": "Paráfrasis del capítulo 7: Mientras construía, Noé predicaba que Dios traería un diluvio sobre los impíos. Quienes creyeran y se prepararan con arrepentimiento y reforma obtendrían perdón y serían salvos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:7, ¿de qué justicia fue heredero Noé?",
+       "respuestaCorrecta": "La que es por la fe",
+       "distractores": [
+        "La que se gana por las obras",
+        "La que viene por la sangre",
+        "La que otorgan los hombres"
+       ],
+       "referencia": "Hebreos 11:7",
+       "explicacion": "Noé aparejó el arca con fe y condenó al mundo."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada aspecto del arca con lo que la caracterizaba:",
+       "pares": [
+        [
+         "Su diseñador",
+         "Dios, no la sabiduría humana"
+        ],
+        [
+         "Su madera",
+         "Ciprés, que duraría cientos de años"
+        ],
+        [
+         "Su estructura",
+         "Tres pisos y una sola puerta"
+        ],
+        [
+         "Su luz",
+         "Entraba por la parte superior"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "El arca era obra de Dios; sin su guardia no habría resistido.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios fue el diseñador y Noé el maestro constructor: tres pisos, una sola puerta en un costado, madera de ciprés y luz por la parte superior. Pero solo Dios podía guardarla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Job 38:11, ¿qué dijo Dios al mar?",
+       "respuestaCorrecta": "Hasta aquí vendrás y no pasarás adelante",
+       "distractores": [
+        "Cubrirás la tierra cuando yo lo ordene",
+        "No tendrás límite de día ni de noche",
+        "Habrás de volver a mi mano cada siete días"
+       ],
+       "referencia": "Job 38:11",
+       "explicacion": "Los antediluvianos olvidaban que Dios puso límite a las aguas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reacción del mundo ante el mensaje de Noé:",
+       "secuenciaCorrecta": [
+        "Al principio muchos parecieron recibir la advertencia",
+        "Pronto cedieron ante las burlas de la mayoría",
+        "Llamaron fanático a Noé y negaron que vendría el juicio",
+        "Siguieron comiendo, bebiendo, plantando y edificando"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Quienes conocieron la luz y la resistieron se hundieron más.",
+       "pergamino": "Paráfrasis del capítulo 7: Algunos parecieron recibir el aviso, pero vencidos por la incredulidad se unieron a los burladores. Llamaron fanático a Noé y continuaron sus fiestas y negocios como si nada fuera a pasar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La puerta cerrada",
+     "jefe": "EL RECHAZO DE LA MISERICORDIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta enorme sellada con luz, con una multitud ante ella golpeando en vano.",
+      "mentira": "«Hay tiempo de sobra; la puerta de la gracia nunca se cerrará.»",
+      "comoVencerlo": "Cuando Dios cerró la puerta, ya no hubo más oportunidad para quien la rechazó (Gn 7:16)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién cerró la puerta del arca, según el capítulo 7?",
+       "respuestaCorrecta": "Dios mismo, y solo él podía abrirla",
+       "distractores": [
+        "Noé y sus hijos, con ayuda de los animales",
+        "Un ángel que la cerró a pedido de Noé",
+        "Nadie: se cerró sola con la tormenta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "La puerta cerrada anticipa el fin de la misericordia.",
+       "pergamino": "Paráfrasis del capítulo 7: Manos invisibles pusieron la maciza puerta en su sitio. El sello del cielo fue puesto sobre ella: Dios la había cerrado, y solo Dios podía abrirla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 7:1, ¿qué vio Dios en Noé en aquella generación?",
+       "respuestaCorrecta": "Que era justo delante de él",
+       "distractores": [
+        "Que era el más sabio del mundo antiguo",
+        "Que era el más rico de su generación",
+        "Que era el más fuerte de los hombres"
+       ],
+       "referencia": "Génesis 7:1",
+       "explicacion": "Dios salvó a Noé y a su familia por su fidelidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en los siete días tras entrar Noé en el arca?",
+       "respuestaCorrecta": "No hubo señales de tempestad y se probó su fe",
+       "distractores": [
+        "Cayó la lluvia con todas sus fuerzas de inmediato",
+        "Se oyeron truenos que aterrorizaron a los hombres",
+        "Se abrió la puerta para dar otra oportunidad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "La aparente tardanza confirmó a los burladores en su incredulidad.",
+       "pergamino": "Paráfrasis del capítulo 7: Durante siete días no hubo señales de la tempestad. Fue un momento de triunfo para el mundo exterior, que se mofó con más audacia ante la aparente tardanza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 7:11, ¿qué se rompió el día en que comenzó el diluvio?",
+       "respuestaCorrecta": "Las fuentes del grande abismo",
+       "distractores": [
+        "Los cimientos de las montañas",
+        "Las puertas de la tierra seca",
+        "Las nubes del cielo azul"
+       ],
+       "referencia": "Génesis 7:11",
+       "explicacion": "Aguas de abajo y de arriba se unieron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cumplimiento del diluvio:",
+       "secuenciaCorrecta": [
+        "Los animales entraron al arca guiados por ángeles",
+        "Dios cerró la puerta tras Noé y su familia",
+        "Pasaron siete días sin señales visibles",
+        "Se rompieron las fuentes del abismo y cayó la lluvia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Solo ocho personas creyeron y fueron salvas.",
+       "pergamino": "Paráfrasis del capítulo 7: Los animales entraron ordenadamente, Dios cerró la puerta, pasó una semana de silencio y al octavo día se rompieron las fuentes del grande abismo y se abrieron las cataratas de los cielos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Como en los días de Noé",
+     "jefe": "EL ADVERSARIO DE LA VENIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena sin granos, con burladores que preguntan «¿dónde está la promesa?».",
+      "mentira": "«Todo sigue igual desde el principio; no hay motivo de alarma.»",
+      "comoVencerlo": "Cristo comparó su venida con los días de Noé: gente ocupada y despreocupada (Mt 24:38)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios condenó a los antediluvianos por comer y casarse». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Tomar los dones sin gratitud y pervertirlos",
+       "distractores": [
+        "Comer y casarse eran actos prohibidos por Dios",
+        "Los casamientos fueron la causa principal de su ruina",
+        "Comer en abundancia fue su único pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Lo lícito en sí fue llevado al exceso: glotonería y matrimonio pervertido.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios no los condenó por comer o casarse; el matrimonio es institución divina. Su pecado fue tomar las dádivas sin gratitud, entregarse a la glotonería y pervertir el matrimonio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 24:39):\n«Y no conocieron hasta que ____ el diluvio y llevó á todos, así será…»",
+       "respuestaCorrecta": "vino",
+       "distractores": [
+        "pasó",
+        "se fue",
+        "volvió"
+       ],
+       "referencia": "Mateo 24:39",
+       "explicacion": "La destrucción sorprendió a quienes no creyeron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 2 Pedro 3:3-4, ¿qué dirán los burladores de los postreros días?",
+       "respuestaCorrecta": "¿Dónde está la promesa de su advenimiento?",
+       "distractores": [
+        "Que Cristo ya vino y no volverá más",
+        "Que el fin llegará pasado mañana sin duda",
+        "Que Cristo volverá cuando todos se conviertan"
+       ],
+       "referencia": "2 Pedro 3:3",
+       "explicacion": "Dirán que todas las cosas siguen como desde el principio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el capítulo para la segunda venida de Cristo?",
+       "respuestaCorrecta": "Dios envía mensajeros que llaman a arrepentirse",
+       "distractores": [
+        "Que la tierra será convertida antes de que él venga",
+        "Que los justos no necesitarán prepararse para ello",
+        "Que los avisos de Dios son siempre exagerados"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "Como Noé, los siervos de Dios advierten antes del juicio.",
+       "pergamino": "Paráfrasis del capítulo 7: Antes del diluvio Dios mandó avisar; ahora, al acercarse la venida de Cristo, envía mensajeros con una amonestación para que los hombres se preparen."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el paralelo entre los días de Noé y los últimos días:",
+       "secuenciaCorrecta": [
+        "Dios envía una advertencia antes del juicio",
+        "La mayoría la rechaza y sigue con sus placeres",
+        "Los burladores niegan que vaya a cumplirse",
+        "Llega la destrucción de repente sobre los incrédulos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 7",
+       "explicacion": "La puerta de la gracia se cerrará antes de la venida de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios advirtió con Noé y advierte hoy. La mayoría sigue en sus placeres y se burla, hasta que llega de repente la destrucción, mientras los justos son guardados por el poder divino."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "Después del diluvio",
+   "nombreCorto": "NOÉ, JUNTO AL ALTAR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Arco en las Nubes",
+   "fuente": "Capítulo 8 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "El arco iris es la señal del pacto: nunca más el agua destruirá la tierra.",
+   "piezaReferencia": "Génesis 9:13",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La espera en el arca",
+     "jefe": "EL OLEAJE DEL DESALIENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una ola oscura que golpea el casco del arca mientras una familia se aferra a las vigas.",
+      "mentira": "«Estás a merced del viento; nadie sostiene el timón.»",
+      "comoVencerlo": "Noé tuvo la seguridad de que la mano divina empuñaba el timón (Gn 8:13)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vivió la familia de Noé los cinco meses de flotación?",
+       "respuestaCorrecta": "Con pruebas graves, pero con fe en la mano divina",
+       "distractores": [
+        "Con la certeza de ser rescatados por una isla cercana",
+        "Con gran regocijo, sin temor alguno por su suerte",
+        "Con desesperación y quejas contra Dios y contra Noé"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "A menudo les pareció que perecerían, pero Noé no vaciló.",
+       "pergamino": "Paráfrasis del capítulo 8: Durante cinco meses el arca flotó de un lado a otro, aparentemente a merced del viento y las olas. Fue una prueba grave, pero la fe de Noé no vaciló."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 8:13):\n«…he aquí que la faz de la tierra estaba ____.»",
+       "respuestaCorrecta": "enjuta",
+       "distractores": [
+        "verdosa",
+        "mojada",
+        "limpia"
+       ],
+       "referencia": "Génesis 8:13",
+       "explicacion": "Noé miró y vio que la faz de la tierra estaba seca."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Qué ave regresó con una hoja de olivo en el pico?",
+       "respuestaCorrecta": "La paloma",
+       "distractores": [
+        "El cuervo",
+        "El gorrión",
+        "El águila"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "La hoja de olivo trajo gran alborozo al arca.",
+       "pergamino": "Paráfrasis del capítulo 8: Cuando la paloma regresó por la tarde con una hoja de olivo en el pico, hubo gran alborozo en el arca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 8:6-7, ¿qué ave envió Noé primero, al abrir la ventana?",
+       "respuestaCorrecta": "El cuervo",
+       "distractores": [
+        "La paloma",
+        "La golondrina",
+        "La codorniz"
+       ],
+       "referencia": "Génesis 8:7",
+       "explicacion": "El cuervo iba y venía sin encontrar dónde posarse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de la estancia en el arca:",
+       "secuenciaCorrecta": [
+        "El Señor guió el arca a un lugar protegido por montañas",
+        "Noé envió un cuervo y luego una paloma",
+        "La paloma volvió con una hoja de olivo",
+        "Un ángel abrió la puerta y mandó salir"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Noé esperó la orden de Dios para salir, igual que para entrar.",
+       "pergamino": "Paráfrasis del capítulo 8: El Señor guió el arca a un lugar quieto entre montañas. Noé envió aves, la paloma trajo la hoja de olivo y finalmente un ángel abrió la puerta y mandó salir."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El primer altar",
+     "jefe": "EL REFUGIO ANTES QUE EL ALTAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una choza a medio construir con la puerta abierta y un altar apagado sin leña.",
+      "mentira": "«Primero tu casa y tu comodidad; luego, si sobra, Dios.»",
+      "comoVencerlo": "Noé construyó un altar antes que su propia casa: primero Dios (Gn 8:21)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Noé al salir del arca, según el capítulo 8?",
+       "respuestaCorrecta": "Construyó un altar y ofreció sacrificios",
+       "distractores": [
+        "Se dedicó a construir una casa para su familia",
+        "Sembró el campo para asegurar el alimento",
+        "Organizó una fiesta para celebrar la liberación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Manifestó gratitud y fe en Cristo, el gran sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 8: Su primer acto fue construir un altar y ofrecer animales y aves limpias: gratitud por la liberación y fe en el sacrificio de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 8:22):\n«…tiempos de la tierra; la sementera y la ____, y el frío y calor, verano é invierno,…»",
+       "respuestaCorrecta": "siega",
+       "distractores": [
+        "cosecha",
+        "trilla",
+        "poda"
+       ],
+       "referencia": "Génesis 8:22",
+       "explicacion": "Dios prometió estaciones regulares mientras dure la tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el capítulo sobre las ofrendas?",
+       "respuestaCorrecta": "Primero, dar ofrendas voluntarias a Dios",
+       "distractores": [
+        "Las ofrendas deben darse solo cuando sobre algo",
+        "Dios ya no necesita ofrendas de sus siervos",
+        "Primero debe asegurarse el sustento propio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Noé dio a Dios aun de lo poco que tenía, reconociendo que todo era suyo.",
+       "pergamino": "Paráfrasis del capítulo 8: Noé volvió a una tierra desolada y, antes de preparar casa para sí, construyó un altar. Su ganado era poco, pero dio parte al Señor reconociendo que todo era de él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 8:21, ¿qué prometió Dios en su corazón?",
+       "respuestaCorrecta": "No maldecir más la tierra por el hombre",
+       "distractores": [
+        "Enviar nuevamente el agua cada mil años",
+        "Destruir las ciudades de los impíos",
+        "Dejar al hombre sin ley en la tierra"
+       ],
+       "referencia": "Génesis 8:21",
+       "explicacion": "La ofrenda de Noé agradó al Señor y trajo bendición a toda la humanidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que sucedió tras salir del arca:",
+       "secuenciaCorrecta": [
+        "Noé construyó un altar antes que su casa",
+        "Ofreció animales y aves limpias en sacrificio",
+        "Dios percibió el olor de suavidad",
+        "Prometió no volver a maldecir la tierra por el hombre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "La ofrenda de gratitud trajo bendición a todos los futuros habitantes.",
+       "pergamino": "Paráfrasis del capítulo 8: Noé primero edificó el altar y ofreció los sacrificios; Dios los aceptó con agrado y prometió que la tierra tendría sus estaciones, sin otro diluvio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La señal del pacto",
+     "jefe": "LA ANGUSTIA DEL FUTURO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una nube negra sobre un niño que mira el cielo con miedo cada vez que llueve.",
+      "mentira": "«Volverá el agua y no habrá salvación.»",
+      "comoVencerlo": "Dios puso el arco en las nubes para recordar su pacto perpetuo (Gn 9:13)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué colocó Dios el arco iris en las nubes?",
+       "respuestaCorrecta": "Como señal de su pacto: no habría otro diluvio",
+       "distractores": [
+        "Como señal de que otro diluvio vendría a su tiempo",
+        "Como adorno del cielo para los hombres de la tierra",
+        "Como una advertencia contra los pecados del hombre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Evitó que la lluvia llenara a los hombres de terror.",
+       "pergamino": "Paráfrasis del capítulo 8: Dios animó a la familia de Noé con una promesa y puso el arco iris como señal del pacto: las aguas no volverían a inundar la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 54:10):\n«…temblarán; mas no se apartará de ti mi ____, ni el pacto de mi paz vacilará, dijo…»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "benevolencia",
+        "mansedumbre",
+        "fidelidades"
+       ],
+       "referencia": "Isaías 54:10",
+       "explicacion": "La misericordia de Dios no se apartará del que confía en él."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada texto con el lugar donde aparece el arco iris:",
+       "pares": [
+        [
+         "Ezequiel 1:28",
+         "Alrededor del resplandor del trono"
+        ],
+        [
+         "Apocalipsis 4:3",
+         "Alrededor del trono, semejante a esmeralda"
+        ],
+        [
+         "Génesis 9:13",
+         "En las nubes, como señal del pacto"
+        ],
+        [
+         "El capítulo 8",
+         "Sobre la cabeza de Cristo intercediendo"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Cristo intercede mostrando el arco que recuerda la misericordia de Dios.",
+       "pergamino": "Paráfrasis del capítulo 8: El arco iris aparece en las nubes como señal del pacto y también rodea el trono de Dios. Cuando el hombre provoca el juicio, Cristo intercede mostrando ese arco ante el Padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 54:9, ¿qué juró Dios sobre las aguas de Noé?",
+       "respuestaCorrecta": "Que nunca más pasarían sobre la tierra",
+       "distractores": [
+        "Que algún día volverían a cubrirla toda",
+        "Que serían una señal solo para Noé y los suyos",
+        "Que no habría más ríos en la tierra firme"
+       ],
+       "referencia": "Isaías 54:9",
+       "explicacion": "Dios ligó a la promesa del diluvio la de su misericordia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo debía transmitirse el significado del arco iris:",
+       "secuenciaCorrecta": [
+        "Dios puso el arco en las nubes tras el diluvio",
+        "Los niños preguntarían por su significado",
+        "Los padres repetirían la historia del diluvio",
+        "Cada generación confiaría más en el amor de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "El arco iris es testimonio del amor divino de generación en generación.",
+       "pergamino": "Paráfrasis del capítulo 8: Dios quería que los niños preguntaran por el arco y que los padres les contaran la historia, de modo que el arco fuera testimonio del amor divino y fortaleciera la confianza en él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una tierra transformada",
+     "jefe": "LA DESOLACIÓN SIN ESPERANZA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una cordillera rota y cubierta de ceniza con una pequeña flor naciendo entre las rocas.",
+      "mentira": "«El diluvio dejó solo ruinas; no hay Dios que rehaga el mundo.»",
+      "comoVencerlo": "Dios es el refugio de los justos en medio de las conmociones (Sal 27:5)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambio importante en la dieta permitió Dios tras el diluvio?",
+       "respuestaCorrecta": "Permitió comer la carne de animales limpios",
+       "distractores": [
+        "Prohibió todo alimento de origen vegetal",
+        "Permitió comer cualquier animal sin distinción",
+        "Ordenó ayunar durante cuarenta días"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Antes del diluvio Dios no había permitido el consumo de carne.",
+       "pergamino": "Paráfrasis del capítulo 8: Antes del diluvio Dios quería que la raza humana subsistiera con los productos de la tierra. Ahora que la vegetación había sido destruida, permitió comer carne de los animales limpios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 27:5):\n«Porque él me esconderá en su ____ en el día del mal; ocultaráme en lo…»",
+       "respuestaCorrecta": "tabernáculo",
+       "distractores": [
+        "fortalezas",
+        "habitación",
+        "tabernáculos"
+       ],
+       "referencia": "Salmos 27:5",
+       "explicacion": "Dios esconde a su pueblo en el día del mal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la superficie de la tierra, según el capítulo 8?",
+       "respuestaCorrecta": "Fue cambiada: montañas quebradas",
+       "distractores": [
+        "Quedó igual que antes, solo cubierta de barro",
+        "Se volvió llana y sin montañas ni valles",
+        "Se secó por completo y no volvió a tener lluvia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Una tercera maldición pesó sobre ella por el pecado.",
+       "pergamino": "Paráfrasis del capítulo 8: Toda la superficie de la tierra fue cambiada: las montañas quedaron quebradas e irregulares, y grandes bosques sepultados se transformaron luego en carbón y petróleo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 9:3, ¿qué dio Dios a Noé para su sustento, además de las hierbas?",
+       "respuestaCorrecta": "Todo lo que se mueve y vive",
+       "distractores": [
+        "Solo los peces del mar",
+        "Únicamente los frutos del árbol",
+        "Solo los animales domésticos"
+       ],
+       "referencia": "Génesis 9:3",
+       "explicacion": "Dios dio este permiso tras el diluvio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo describe el capítulo los efectos del diluvio en la tierra:",
+       "secuenciaCorrecta": [
+        "Una tercera maldición pesó sobre la tierra",
+        "El Señor hizo de ella un vasto cementerio",
+        "Los tesoros del mundo antiguo quedaron ocultos",
+        "Los grandes bosques sepultados se hicieron carbón y petróleo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 8",
+       "explicacion": "Los juicios de Dios muestran que los que desprecian su ley deben temblar.",
+       "pergamino": "Paráfrasis del capítulo 8: La tierra fue transformada: cadáveres sepultados, tesoros ocultos bajo rocas y montañas, bosques convertidos en hulla y petróleo. Estos juicios recuerdan el poder de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "La semana literal",
+   "nombreCorto": "LA SEMANA DEL CREADOR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Taller de la Creación",
+   "fuente": "Capítulo 9 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "Seis días de obra, un día de reposo: la semana nació en la creación.",
+   "piezaReferencia": "Éxodo 20:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La semana y el cuarto mandamiento",
+     "jefe": "LOS LARGOS PERÍODOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj gigante con millones de agujas desfasadas que se burla de una semana de siete días.",
+      "mentira": "«Los días de la creación fueron eras de millones de años.»",
+      "comoVencerlo": "Dios dio la primera semana como modelo de las siguientes: siete días literales (Gn 2:4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo la primera semana?",
+       "respuestaCorrecta": "Como siete días literales",
+       "distractores": [
+        "Como siete períodos largos e indefinidos",
+        "Como seis eras separadas por un día de espera",
+        "Como una figura que explica un origen lento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "La semana se originó en la creación y fue conservada hasta nosotros.",
+       "pergamino": "Paráfrasis del capítulo 9: Dios dio la primera semana como modelo de las subsiguientes hasta el fin. Como las demás, consistió en siete días literales: seis de creación y un día de reposo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 2:4):\n«Estos son los ____ de los cielos y de la tierra cuando…»",
+       "respuestaCorrecta": "orígenes",
+       "distractores": [
+        "historias",
+        "nombres",
+        "cuentas"
+       ],
+       "referencia": "Génesis 2:4",
+       "explicacion": "Cada día fue un origen, pues Dios produjo en él una parte nueva."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ataca la teoría de largos períodos en la creación?",
+       "respuestaCorrecta": "El fundamento del cuarto mandamiento",
+       "distractores": [
+        "La doctrina del bautismo en agua",
+        "La interpretación del libro de Daniel",
+        "La enseñanza del diezmo en el Antiguo Testamento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Haría que Dios ordenara guardar días literales en memoria de eras indefinidas.",
+       "pergamino": "Paráfrasis del capítulo 9: Suponer que la primera semana requirió miles de años ataca directamente el fundamento del cuarto mandamiento, pues presenta a Dios ordenando semanas literales en memoria de largos períodos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 20:8 (en el relato), ¿qué mandó Dios sobre el día de sábado?",
+       "respuestaCorrecta": "Que se acordaran de santificarlo",
+       "distractores": [
+        "Que lo olvidaran con los años",
+        "Que lo cambiaran por otro día",
+        "Que lo dedicaran solo a los sacerdotes"
+       ],
+       "referencia": "Éxodo 20:8",
+       "explicacion": "El mandamiento se funda en el ejemplo del Creador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el razonamiento del cuarto mandamiento:",
+       "secuenciaCorrecta": [
+        "Dios obró seis días literales en la creación",
+        "Reposó el séptimo día y lo bendijo",
+        "El hombre trabaja seis días siguiendo su ejemplo",
+        "El hombre reposa el séptimo en memoria del Creador"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "El mandamiento se explica solo si los días son literales.",
+       "pergamino": "Paráfrasis del capítulo 9: Dios trabajó seis días y reposó el séptimo; por eso el hombre debe trabajar seis días y descansar el séptimo, en memoria del reposo del Creador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los geólogos y la fe",
+     "jefe": "LA ROCA SIN HISTORIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un erudito con un martillo que golpea fósiles gigantes mientras ignora un libro abierto.",
+      "mentira": "«Los fósiles prueban que la tierra es mucho más vieja que la Biblia.»",
+      "comoVencerlo": "Sin la historia bíblica, la geología no puede probar nada; el diluvio explica los restos (Dt 29:29)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo sobre las evidencias de seres gigantes sepultados?",
+       "respuestaCorrecta": "Muestran el diluvio y fortalecen la fe",
+       "distractores": [
+        "Prueban que existió una tierra anterior a la creación",
+        "Demuestran que el hombre no fue creado por Dios",
+        "Prueban que los días fueron largos períodos de tiempo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Dios preservó esos restos para probar que los antediluvianos perecieron por un diluvio.",
+       "pergamino": "Paráfrasis del capítulo 9: Hombres, animales y árboles de gran tamaño fueron sepultados y preservados para probar que los antediluvianos perecieron por un diluvio, a fin de establecer la fe en la historia sagrada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 29:29):\n«…pertenecen á Jehová nuestro Dios: mas las ____ son para nosotros y para nuestros hijos…»",
+       "respuestaCorrecta": "reveladas",
+       "distractores": [
+        "ocultas",
+        "reservadas",
+        "escritas"
+       ],
+       "referencia": "Deuteronomio 29:29",
+       "explicacion": "Las cosas reveladas son para nosotros y para nuestros hijos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con quienes dudan de la historia del Antiguo Testamento?",
+       "respuestaCorrecta": "Terminan dudando de la existencia de Dios",
+       "distractores": [
+        "Alcanzan un conocimiento más amplio de Dios",
+        "Confirman su fe con los hallazgos científicos",
+        "Se acercan más a las verdades de la Biblia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Dudar de la certeza del relato lleva paso a paso a la incredulidad.",
+       "pergamino": "Paráfrasis del capítulo 9: Quienes dudan de la certeza del Antiguo y Nuevo Testamento serán inducidos a dudar de la existencia de Dios y, sin anclas, encallarán en las rocas de la incredulidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Job 11:7, ¿qué no puede alcanzar el hombre?",
+       "respuestaCorrecta": "El rastro de Dios",
+       "distractores": [
+        "La memoria de sus padres",
+        "El final de la tierra",
+        "El brillo de las estrellas"
+       ],
+       "referencia": "Job 11:7",
+       "explicacion": "Ninguna mente finita comprende plenamente al Infinito."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el error de la sabiduría humana al juzgar la Escritura:",
+       "secuenciaCorrecta": [
+        "Se acepta como verdad una teoría científica incierta",
+        "Se interpreta la Biblia a la luz de esa teoría",
+        "Se concluye que los días fueron largos períodos",
+        "Se llega a dudar de la certeza de la historia sagrada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "La Escritura no se ha de juzgar de acuerdo con las ideas científicas.",
+       "pergamino": "Paráfrasis del capítulo 9: El razonamiento humano parte de suposiciones, reinterpreta la Escritura según ellas y termina dudando de la historia sagrada. Toda verdad, en la naturaleza o en la revelación, es consecuente consigo misma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Dios sostiene lo creado",
+     "jefe": "LA NATURALEZA AUTÓNOMA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un engranaje gigante que gira solo, sin mano alguna, en un taller vacío.",
+      "mentira": "«El mundo es una máquina que se mueve sola; Dios no interviene.»",
+      "comoVencerlo": "Dios no anula sus leyes, sino que las usa como instrumentos (Jn 5:17)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Se afirma: «La naturaleza funciona sola». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Es sierva del Creador, que la sostiene",
+       "distractores": [
+        "Dios anula sus leyes a su voluntad en todo momento",
+        "La naturaleza tiene poderes vitales propios y fijos",
+        "Dios ya no interviene desde que terminó la creación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Dios no anula sus leyes ni obra contra ellas: las usa.",
+       "pergamino": "Paráfrasis del capítulo 9: Algunos enseñan que la materia se mueve por energía inherente. Esta ciencia es falsa: la naturaleza es sierva de su Creador, que usa sus leyes como instrumentos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:28):\n«Porque en él ____, y nos movemos, y somos; como también…»",
+       "respuestaCorrecta": "vivimos",
+       "distractores": [
+        "pensamos",
+        "amamos",
+        "sabemos"
+       ],
+       "referencia": "Hechos 17:28",
+       "explicacion": "En Dios vivimos, nos movemos y somos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 5:17, ¿cómo describe Cristo la obra del Padre?",
+       "respuestaCorrecta": "Mi Padre hasta ahora obra, y yo obro",
+       "distractores": [
+        "Mi Padre reposó y ya no obra en la tierra",
+        "Mi Padre solo obra en los días de fiesta",
+        "Mi Padre dejó su obra al cuidado de los ángeles"
+       ],
+       "referencia": "Juan 5:17",
+       "explicacion": "Existe en la naturaleza la acción del Padre y del Hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 40:26, ¿cómo trata Dios a los astros del cielo?",
+       "respuestaCorrecta": "Los llama a todos por sus nombres",
+       "distractores": [
+        "Los deja moverse sin dirección",
+        "Los reparte entre los ángeles",
+        "Los oculta de la vista de los hombres"
+       ],
+       "referencia": "Isaías 40:26",
+       "explicacion": "Ninguno falta: tal es la grandeza de su fuerza."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo la ciencia verdadera se relaciona con Dios:",
+       "secuenciaCorrecta": [
+        "La naturaleza es obra de Dios y atestigua su poder",
+        "La ciencia verdadera explora sus obras",
+        "Nada de lo que descubre contradice la revelación",
+        "El libro de la naturaleza y la Palabra se iluminan entre sí"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Toda verdadera educación nos induce a obedecer a su gobierno.",
+       "pergamino": "Paráfrasis del capítulo 9: La ciencia verdadera está en armonía con las obras de Dios: no trae nada que contradiga la revelación, y el libro de la naturaleza y la Palabra escrita se iluminan mutuamente."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fe y razón humilde",
+     "jefe": "EL ORGULLO DE LA CIENCIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sabio de bata con un telescopio apuntado al suelo, convencido de que ya lo vio todo.",
+      "mentira": "«Si no puedo explicarlo con mis leyes, no existe.»",
+      "comoVencerlo": "Las cosas invisibles de Dios se entienden por las cosas hechas (Ro 1:20)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios está limitado por sus propias leyes». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "El hombre es limitado; Dios obra más allá",
+       "distractores": [
+        "Sus leyes ya no pueden usarse por los hombres",
+        "Sus leyes solo existen para los ángeles",
+        "Sus leyes dejaron de funcionar tras el pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Dios obra en armonía con sus propias leyes, más allá de la comprensión de seres finitos.",
+       "pergamino": "Paráfrasis del capítulo 9: Se ha generalizado la idea de que Dios está restringido por sus leyes. Pero cuán limitada es la sabiduría del hombre y cuán vasto el campo donde el Creador puede obrar en armonía con ellas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 1:20):\n«…y divinidad, se echan de ver desde la ____ del mundo, siendo entendidas por las…»",
+       "respuestaCorrecta": "creación",
+       "distractores": [
+        "historia",
+        "profecía",
+        "sabiduría"
+       ],
+       "referencia": "Romanos 1:20",
+       "explicacion": "Las obras de la creación dan testimonio del poder de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen quienes reciben la Palabra escrita como consejera?",
+       "respuestaCorrecta": "Hallan en la ciencia una ayuda para Dios",
+       "distractores": [
+        "Rechazan la ciencia por considerarla peligrosa",
+        "Buscan resolver todos los misterios de la creación",
+        "Se aíslan del estudio de la naturaleza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Los que se guían por la Palabra no hallan conflicto entre ciencia y fe.",
+       "pergamino": "Paráfrasis del capítulo 9: Los que reciben la Palabra escrita como su consejera encuentran en la ciencia un auxiliar para comprender a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Nehemías 9:6, ¿qué hace Dios con todas las cosas creadas?",
+       "respuestaCorrecta": "Las vivifica",
+       "distractores": [
+        "Las olvida",
+        "Las condena",
+        "Las desprecia"
+       ],
+       "referencia": "Nehemías 9:6",
+       "explicacion": "Dios sustenta continuamente lo que creó."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el recorrido de la fe humilde:",
+       "secuenciaCorrecta": [
+        "Reconocer los límites de la mente finita",
+        "Recibir la Palabra de Dios como guía",
+        "Estudiar la naturaleza con esa guía",
+        "Adorar al Creador y confiar con inteligencia en su Palabra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 9",
+       "explicacion": "Los hombres podrán investigar siempre, pero habrá un infinito inalcanzable.",
+       "pergamino": "Paráfrasis del capítulo 9: La mente finita no abarca al Infinito. Con la Palabra como guía, el estudio de la naturaleza conduce a adorar al Creador y confiar con inteligencia en su Palabra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

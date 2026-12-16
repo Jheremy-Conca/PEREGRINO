@@ -18427,6 +18427,1154 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 49,
+   "nombre": "La última carta de Pablo",
+   "nombreCorto": "LA ÚLTIMA CARTA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El testamento a Timoteo",
+   "fuente": "Capítulo 49 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Desde su celda, Pablo escribió a Timoteo su último testimonio: fidelidad al Evangelio, la Escritura inspirada, predicar la Palabra y estar firme ante los tiempos peligrosos.",
+   "piezaReferencia": "2 Timoteo 3:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Un hijo en el Evangelio",
+     "jefe": "EL ESPÍRITU DE TEMOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una timidez que hace avergonzarse del testimonio.",
+      "mentira": "«Calla; es peligroso identificarse con un preso.»",
+      "comoVencerlo": "Despertar el don de Dios y no avergonzarse del Evangelio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién resolvió llamar Pablo a su celda?",
+       "respuestaCorrecta": "A Timoteo, su hijo en el Evangelio",
+       "distractores": [
+        "A Tito, que estaba en la isla de Creta",
+        "A Marcos, que servía en la iglesia de Roma",
+        "A Silas, que predicaba en tierras de Macedonia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Timoteo estaba en Éfeso.",
+       "pergamino": "Paráfrasis del capítulo 49: Pablo, en su soledad, anhelaba ver al joven que era como un hijo para el anciano apóstol."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 1:7):\n«Porque no nos ha dado Dios el espíritu de ____, sino el de fortaleza, y de amor, y…»",
+       "respuestaCorrecta": "temor",
+       "distractores": [
+        "orgullo",
+        "engaño",
+        "descanso"
+       ],
+       "referencia": "2 Timoteo 1:7",
+       "explicacion": "Porque no nos ha dado Dios el espíritu de ___, sino el de fortaleza, y de amor, y de templanza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le aconsejó Pablo sobre el don de Dios?",
+       "respuestaCorrecta": "Que lo despertara",
+       "distractores": [
+        "Que lo escondiera",
+        "Que lo vendiera",
+        "Que lo olvidara"
+       ],
+       "referencia": "2 Timoteo 1:6",
+       "explicacion": "Lo recibió por imposición de manos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sabía Pablo de Aquel en quien creyó?",
+       "respuestaCorrecta": "Que es poderoso para guardar su depósito",
+       "distractores": [
+        "Que lo dejaría solo",
+        "Que lo libraría de la cárcel enseguida en aquel momento",
+        "Que cambiaría de opinión"
+       ],
+       "referencia": "2 Timoteo 1:12",
+       "explicacion": "No se avergonzaba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la urgencia de Pablo:",
+       "secuenciaCorrecta": [
+        "Vuelve al calabozo tras el juicio",
+        "Piensa en Timoteo y resuelve llamarlo",
+        "Le pide que venga sin demora",
+        "Dicta su postrer testimonio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Temía que fuera tarde.",
+       "pergamino": "Paráfrasis del capítulo 49: Pablo volvió al calabozo, pensó en Timoteo, le pidió venir pronto y dictó su postrer testimonio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Firmeza del ministro",
+     "jefe": "LAS CUESTIONES NECIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Disputas sin sabiduría que engendran contiendas.",
+      "mentira": "«Discute con todos hasta ganar.»",
+      "comoVencerlo": "Presentarse a Dios aprobado y corregir con mansedumbre."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía ser Timoteo según Pablo?",
+       "respuestaCorrecta": "Un fiel soldado de Jesucristo",
+       "distractores": [
+        "Un comerciante en aquel momento",
+        "Un político",
+        "Un juez"
+       ],
+       "referencia": "2 Timoteo 2:2",
+       "explicacion": "Debía sufrir trabajos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 2:15):\n«Procura con diligencia presentarte á Dios ____, como obrero que no tiene de qué avergonzarse,…»",
+       "respuestaCorrecta": "aprobado",
+       "distractores": [
+        "elogiado",
+        "retirado",
+        "cansado"
+       ],
+       "referencia": "2 Timoteo 2:15",
+       "explicacion": "Procura con diligencia presentarte a Dios ___, como obrero que no tiene de qué avergonzarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debe corregir el siervo del Señor?",
+       "respuestaCorrecta": "Con mansedumbre a los que se oponen",
+       "distractores": [
+        "Con violencia, para que aprendan de inmediato",
+        "Con burlas, para que sientan vergüenza",
+        "Con silencio, para evitar toda discusión inútil"
+       ],
+       "referencia": "2 Timoteo 2:24",
+       "explicacion": "No debe ser litigioso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer con las cuestiones necias?",
+       "respuestaCorrecta": "Desecharlas porque engendran contiendas",
+       "distractores": [
+        "Defenderlas con energía ante todo el mundo",
+        "Enseñarlas a los jóvenes de la iglesia",
+        "Escribirlas en cartas a todas las iglesias"
+       ],
+       "referencia": "2 Timoteo 2:23",
+       "explicacion": "Debía huir de los deseos juveniles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encargo a Timoteo:",
+       "secuenciaCorrecta": [
+        "Esfuérzate en la gracia de Cristo",
+        "Encarga lo oído a hombres fieles",
+        "Ellos enseñarán a otros",
+        "Sufre como fiel soldado de Jesucristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Un ejército de obreros.",
+       "pergamino": "Paráfrasis del capítulo 49: Esfuérzate en la gracia, encarga lo oído a hombres fieles, que enseñen a otros, y sufre como soldado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Tiempos peligrosos",
+     "jefe": "LA APARIENCIA DE PIEDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión sin eficacia ni poder transformador.",
+      "mentira": "«Aparentar piedad es suficiente.»",
+      "comoVencerlo": "Evitar a quienes niegan la eficacia de la piedad."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vendría en los postreros días?",
+       "respuestaCorrecta": "Tiempos peligrosos",
+       "distractores": [
+        "Una era de paz",
+        "Una época de abundancia",
+        "Un largo silencio"
+       ],
+       "referencia": "2 Timoteo 3:1",
+       "explicacion": "Habría hombres amadores de sí mismos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 3:5):\n«Teniendo ____ de piedad, mas habiendo negado la eficacia de ella: y á éstos evita.»",
+       "respuestaCorrecta": "apariencia",
+       "distractores": [
+        "demostración",
+        "humildad",
+        "autoridad"
+       ],
+       "referencia": "2 Timoteo 3:5",
+       "explicacion": "Teniendo ___ de piedad, mas habiendo negado la eficacia de ella: y a éstos evita."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió Pablo a los malos hombres?",
+       "respuestaCorrecta": "Que irían de mal en peor, engañando y engañados",
+       "distractores": [
+        "Que mejorarían con el tiempo y se arrepentirían",
+        "Que serían olvidados y nunca más molestarían",
+        "Que se convertirían en maestros de la iglesia"
+       ],
+       "referencia": "2 Timoteo 3:13",
+       "explicacion": "Timoteo debía persistir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué provee la Escritura inspirada?",
+       "respuestaCorrecta": "Enseñar, redargüir, corregir e instituir en justicia",
+       "distractores": [
+        "Solo consuelo y ánimo para los tiempos difíciles de la vida",
+        "Solo historia del pueblo de Israel y de todos sus reyes antiguos",
+        "Solo poesía y cantos para el culto en el santuario y la fiesta"
+       ],
+       "referencia": "2 Timoteo 3:16",
+       "explicacion": "Para que el hombre de Dios sea perfecto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación con la Palabra:",
+       "secuenciaCorrecta": [
+        "Nuestros lomos ceñidos con la verdad",
+        "La justicia como cota",
+        "El escudo de la fe y el yelmo de la salvación",
+        "La espada del Espíritu: la Palabra de Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "La Biblia es el arsenal.",
+       "pergamino": "Paráfrasis del capítulo 49: La verdad ciñe los lomos, la justicia cubre el pecho, la fe es escudo, y la Palabra es la espada del Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Predica la Palabra",
+     "jefe": "LA COMEZÓN DE OÍR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una iglesia que busca maestros a su gusto.",
+      "mentira": "«Quiero oír solo lo que me agrada.»",
+      "comoVencerlo": "Predicar la Palabra con toda paciencia y doctrina."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ordenó Pablo a Timoteo?",
+       "respuestaCorrecta": "Que predicara la palabra, a tiempo y fuera de tiempo",
+       "distractores": [
+        "Que callara y dejara de enseñar en toda la iglesia de Éfeso",
+        "Que huyera de la ciudad cuanto antes para salvar su vida",
+        "Que descansara un tiempo y dejara el trabajo a otros"
+       ],
+       "referencia": "2 Timoteo 4:2",
+       "explicacion": "Ante el tribunal de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:3):\n«…sufrirán la sana doctrina; antes, teniendo ____ de oir, se amontonarán maestros conforme…»",
+       "respuestaCorrecta": "comezón",
+       "distractores": [
+        "hambre",
+        "ceguera",
+        "sueño"
+       ],
+       "referencia": "2 Timoteo 4:3",
+       "explicacion": "Vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo ___ de oír, se amontonarán maestros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes se refiere Pablo en esa profecía?",
+       "respuestaCorrecta": "A profesos cristianos que siguen sus tendencias",
+       "distractores": [
+        "A los paganos que nunca habían oído el Evangelio",
+        "A los romanos que gobernaban el imperio entero",
+        "A los ateos que negaban la existencia de Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Se esclavizan al yo.",
+       "pergamino": "Paráfrasis del capítulo 49: No habla de incrédulos, sino de cristianos que buscan maestros que los lisonjeen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la respuesta a los males alarmantes?",
+       "respuestaCorrecta": "Predicar la Palabra",
+       "distractores": [
+        "Fundar más templos en aquel momento",
+        "Cambiar la ley",
+        "Callar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Es el único guía seguro.",
+       "pergamino": "Paráfrasis del capítulo 49: La Biblia, expresión de la sabiduría divina, es guía infalible y revela la voluntad de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia:",
+       "secuenciaCorrecta": [
+        "El pueblo rechaza la sana doctrina",
+        "Se rodea de maestros que lo halagan",
+        "Aparta su oído de la verdad",
+        "Se vuelve a las fábulas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 49",
+       "explicacion": "Es un camino de apostasía.",
+       "pergamino": "Paráfrasis del capítulo 49: Rechazan la sana doctrina, se rodean de maestros halagadores, apartan el oído de la verdad y siguen fábulas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 50,
+   "nombre": "Condenado a muerte",
+   "nombreCorto": "CONDENADO A MUERTE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La corona de justicia",
+   "fuente": "Capítulo 50 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Pablo fue condenado a decapitación; su serenidad ganó a algunos verdugos y selló su testimonio con la esperanza de la corona de justicia.",
+   "piezaReferencia": "2 Timoteo 4:8",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La sentencia",
+     "jefe": "LA MALICIA DE NERÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un emperador que quiere silenciar el Evangelio en su propia casa.",
+      "mentira": "«Matad al apóstol y el Evangelio morirá.»",
+      "comoVencerlo": "Confiar en que la verdad no perece con el mártir."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Nerón al principio tras oír a Pablo?",
+       "respuestaCorrecta": "Difirió el fallo sin absolverlo ni condenarlo",
+       "distractores": [
+        "Lo condenó de inmediato sin escuchar su defensa",
+        "Lo absolvió y le devolvió su libertad plena",
+        "Lo desterró a una isla lejana de por vida"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Luego renació su malicia.",
+       "pergamino": "Paráfrasis del capítulo 50: Quedó impresionado por la lógica de Pablo, pero su odio volvió pronto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:6):\n«Porque yo ya estoy para ser ____, y el tiempo de mi partida está cercano.»",
+       "respuestaCorrecta": "ofrecido",
+       "distractores": [
+        "vencido",
+        "olvidado",
+        "premiado"
+       ],
+       "referencia": "2 Timoteo 4:6",
+       "explicacion": "Porque yo ya estoy para ser ___, y el tiempo de mi partida está cercano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no fue atormentado Pablo?",
+       "respuestaCorrecta": "Era ciudadano romano; se le condenó a decapitación",
+       "distractores": [
+        "Era anciano y los romanos respetaban a los ancianos",
+        "Era sacerdote y estaba exento de todo castigo",
+        "Era soldado del emperador y gozaba de inmunidad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Sufriría la espada.",
+       "pergamino": "Paráfrasis del capítulo 50: La ciudadanía romana lo libró del tormento, pero no de la ejecución."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue conducido secretamente al lugar de ejecución?",
+       "respuestaCorrecta": "Temían que su muerte ganara más conversos",
+       "distractores": [
+        "Por vergüenza de los jueces ante el pueblo",
+        "Por falta de testigos que quisieran presenciarla",
+        "Por la lluvia que impedía una ejecución pública"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Pocos pudieron presenciarla.",
+       "pergamino": "Paráfrasis del capítulo 50: Sus perseguidores temían que el espectáculo de su muerte convirtiera a más personas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace del proceso:",
+       "secuenciaCorrecta": [
+        "Nerón difiere el fallo",
+        "Crece su malicia contra Pablo",
+        "Pronuncia la sentencia de muerte",
+        "Pablo es llevado a la ejecución"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Sería decapitado.",
+       "pergamino": "Paráfrasis del capítulo 50: Nerón difirió el fallo, creció su malicia, pronunció la sentencia y Pablo fue llevado a la ejecución."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Paz en la muerte",
+     "jefe": "EL TEMOR DE LA MUERTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un miedo que apaga el testimonio ante el verdugo.",
+      "mentira": "«La muerte es el fin de todo.»",
+      "comoVencerlo": "Confiar en Aquel que guarda el depósito para aquel día."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué asombró a los soldados que escoltaban a Pablo?",
+       "respuestaCorrecta": "La placidez y el gozo ante la muerte",
+       "distractores": [
+        "Su miedo y sus lágrimas ante el verdugo",
+        "Su ira y sus maldiciones contra el emperador",
+        "Su huida de la escolta camino al lugar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Perdonó a sus verdugos.",
+       "pergamino": "Paráfrasis del capítulo 50: Su espíritu de perdón y su confianza en Cristo fueron sabor de vida para algunos presentes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 26:3):\n«Tú le guardarás en completa ____, cuyo pensamiento en ti persevera; porque…»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "gloria",
+        "ley",
+        "guerra"
+       ],
+       "referencia": "Isaías 26:3",
+       "explicacion": "Tú le guardarás en completa ___, cuyo pensamiento en ti persevera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ganó a muchas personas para el Evangelio?",
+       "respuestaCorrecta": "La paz celestial en el rostro de Pablo",
+       "distractores": [
+        "Su dinero y los regalos que repartía",
+        "Su rango entre los nobles de la ciudad",
+        "Su fuerza física y su valor en la batalla"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Llevaba consigo el ambiente del cielo.",
+       "pergamino": "Paráfrasis del capítulo 50: La influencia inconsciente de una vida santa es el sermón más convincente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo a los cristianos que lo acompañaron?",
+       "respuestaCorrecta": "Que nada de lo prometido por el Señor dejaría de cumplirse",
+       "distractores": [
+        "Que huyeran de Roma de inmediato, antes de que llegara el peligro",
+        "Que se vengaran de los verdugos de Pablo en cuanto pudieran",
+        "Que se escondieran en sus casas hasta que pasara la persecución"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Les repitió las promesas.",
+       "pergamino": "Paráfrasis del capítulo 50: Les repitió las promesas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su serenidad:",
+       "secuenciaCorrecta": [
+        "Olvida sus inminentes sufrimientos",
+        "Alienta a los cristianos presentes",
+        "Perdona a sus verdugos",
+        "Mira hacia el trono del Eterno"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Contemplaba a Dios.",
+       "pergamino": "Paráfrasis del capítulo 50: Olvidó sus sufrimientos, alentó a los creyentes, perdonó a los verdugos y miró hacia el trono de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La visión del trono",
+     "jefe": "LA OSCURIDAD DE LA TUMBA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una sombra que oculta la esperanza de la resurrección.",
+      "mentira": "«Después de la muerte no hay nada.»",
+      "comoVencerlo": "Contemplar al Autor de la vida y la segura venida del Señor."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué veía Pablo al llegar al lugar de ejecución?",
+       "respuestaCorrecta": "El trono del Eterno",
+       "distractores": [
+        "La espada del verdugo",
+        "La multitud",
+        "La tierra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Contemplaba la escalera de Jacob.",
+       "pergamino": "Paráfrasis del capítulo 50: No vio el verdugo, sino a Cristo que une la tierra con el cielo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:40):\n«…cree en él, tenga vida eterna: y yo le ____ en el día postrero.»",
+       "respuestaCorrecta": "resucitaré",
+       "distractores": [
+        "recompensaré",
+        "llamaré",
+        "guardaré"
+       ],
+       "referencia": "Juan 6:40",
+       "explicacion": "Y yo le ___ en el día postrero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué voces oía Pablo en su visión?",
+       "respuestaCorrecta": "El testimonio de los patriarcas, profetas y mártires",
+       "distractores": [
+        "Los gritos del verdugo y las burlas de toda la multitud",
+        "El silencio total y absoluto de todos los que lo rodeaban",
+        "Un coro de ángeles caídos que intentaba atemorizarlo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Todos confirmaban la fidelidad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 50: Escuchaba a los santos de siglo en siglo declarar que Dios es fiel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hacia qué se lanzó su último pensamiento?",
+       "respuestaCorrecta": "Al encuentro del Autor de la vida",
+       "distractores": [
+        "Al verdugo",
+        "A sus riquezas desde el principio",
+        "A Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Será el primero en el gran despertar.",
+       "pergamino": "Paráfrasis del capítulo 50: Su último pensamiento se dirigió a Cristo, que le dará la bienvenida en el gozo de los bienaventurados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fe del mártir:",
+       "secuenciaCorrecta": [
+        "Contempla el trono del Eterno",
+        "Oye el testimonio de los santos antiguos",
+        "Se aferra a la promesa de resurrección",
+        "Piensa en la segura venida de su Señor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Su vida está oculta con Cristo.",
+       "pergamino": "Paráfrasis del capítulo 50: Contemplaba el trono, oía a los santos, se aferraba a la resurrección y pensaba en la venida de su Señor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El postrer testimonio",
+     "jefe": "EL OLVIDO DE LOS MÁRTIRES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La idea de que nadie recordaría su testimonio.",
+      "mentira": "«Nadie registró sus últimas escenas; todo se perdió.»",
+      "comoVencerlo": "Mantener firme el testimonio hasta la corona de justicia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién conservó el postrer testimonio de Pablo?",
+       "respuestaCorrecta": "La Inspiración, mediante su carta",
+       "distractores": [
+        "Una mano fiel que lo registró en aquel momento",
+        "Los soldados",
+        "Nerón"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Ninguna mano fiel anotó la escena.",
+       "pergamino": "Paráfrasis del capítulo 50: Su voz ha vibrado a través de los siglos como una trompeta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 4:7):\n«He peleado la buena ____, he acabado la carrera, he guardado la fe.»",
+       "respuestaCorrecta": "batalla",
+       "distractores": [
+        "carrera larga",
+        "jornada",
+        "fiesta"
+       ],
+       "referencia": "2 Timoteo 4:7",
+       "explicacion": "He peleado la buena ___, he acabado la carrera, he guardado la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le está guardado a Pablo?",
+       "respuestaCorrecta": "La corona de justicia",
+       "distractores": [
+        "Una casa en Roma",
+        "Un cargo en Jerusalén",
+        "Una espada"
+       ],
+       "referencia": "2 Timoteo 4:8",
+       "explicacion": "La dará el Señor, juez justo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién alcanza esa promesa?",
+       "respuestaCorrecta": "A todos los que aman la venida del Señor",
+       "distractores": [
+        "Solo a Pablo, por haber sido un gran apóstol",
+        "Solo a los apóstoles que vieron al Señor",
+        "Solo a los mártires que murieron por su fe"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "No solo a Pablo.",
+       "pergamino": "Paráfrasis del capítulo 50: La corona se promete a todos los que aman su venida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el legado de Pablo:",
+       "secuenciaCorrecta": [
+        "Pablo sella su testimonio con su sangre",
+        "Su voz resuena a través de los siglos",
+        "Anima a millares de testigos",
+        "Llegará la corona para los que aman su venida"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 50",
+       "explicacion": "Su fe sigue viva.",
+       "pergamino": "Paráfrasis del capítulo 50: Pablo selló su testimonio, su voz resonó a lo largo de los siglos, animó a muchos testigos y la corona espera a los que aman su venida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 51,
+   "nombre": "Un fiel subpastor",
+   "nombreCorto": "UN FIEL SUBPASTOR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La grey de Dios",
+   "fuente": "Capítulo 51 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Pedro, restaurado por Cristo con la pregunta «¿me amas?», escribió a los creyentes dispersos: esperanza viva, herencia incorruptible, prueba como oro refinado y cuidado pastoral.",
+   "piezaReferencia": "1 Pedro 5:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Pedro restaurado",
+     "jefe": "LA CONFIANZA EN SÍ MISMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que no admite su debilidad.",
+      "mentira": "«Yo jamás te negaré; no necesito ayuda.»",
+      "comoVencerlo": "Depender de Cristo y amarlo para apacentar a su rebaño."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Cristo a Pedro tras su negación?",
+       "respuestaCorrecta": "Que confirmara a sus hermanos",
+       "distractores": [
+        "Que se retirara en aquel momento",
+        "Que se vengara",
+        "Que callara"
+       ],
+       "referencia": "Lucas 22:32",
+       "explicacion": "Una vez convertido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 21:17):\n«…tercera vez: Simón, hijo de Jonás, ¿me ____? Entristecióse Pedro de que le dijese…»",
+       "respuestaCorrecta": "amas",
+       "distractores": [
+        "sirves",
+        "temes",
+        "conoces"
+       ],
+       "referencia": "Juan 21:17",
+       "explicacion": "Simón, hijo de Jonás, ¿me ___?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue la única condición de servicio que Cristo mencionó a Pedro?",
+       "respuestaCorrecta": "«¿Me amas?»",
+       "distractores": [
+        "¿Sabes predicar?",
+        "¿Tienes dinero?",
+        "¿Eres sabio?"
+       ],
+       "referencia": "Juan 21:15",
+       "explicacion": "Es la calificación indispensable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía tratar a las ovejas?",
+       "respuestaCorrecta": "Con paciencia, simpatía y amor perdonador",
+       "distractores": [
+        "Con dureza, para que aprendieran la lección",
+        "Con indiferencia, dejándolas seguir su camino",
+        "Con orgullo, mostrando su propia autoridad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "Recordando su propia debilidad.",
+       "pergamino": "Paráfrasis del capítulo 51: Pedro había sido tratado con ternura por Jesús y debía hacer lo mismo con otros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación de Pedro:",
+       "secuenciaCorrecta": [
+        "Confía en sí mismo y niega al Señor",
+        "Se arrepiente y es perdonado",
+        "Es restituido a su lugar entre los doce",
+        "Recibe el encargo de apacentar las ovejas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "Fue un proceso de gracia.",
+       "pergamino": "Paráfrasis del capítulo 51: Pedro negó, se arrepintió, fue restituido y recibió el encargo de apacentar las ovejas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Esperanza viva",
+     "jefe": "EL DESALIENTO EN LA PRUEBA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una tristeza que olvida la herencia reservada.",
+      "mentira": "«La prueba demuestra que Dios te abandonó.»",
+      "comoVencerlo": "Alegrarse con la fe probada como el oro."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué herencia describe Pedro?",
+       "respuestaCorrecta": "Incorruptible, que no puede contaminarse ni marchitarse",
+       "distractores": [
+        "Una tierra fértil en las montañas de Judea y Samaria",
+        "Una riqueza perecedera que se acumula en la tierra",
+        "Un trono terrenal en la ciudad de Jerusalén para siempre"
+       ],
+       "referencia": "1 Pedro 1:4",
+       "explicacion": "Reservada en los cielos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 1:7):\n«…vuestra fe, mucho más preciosa que el ____, el cual perece, bien que sea probado…»",
+       "respuestaCorrecta": "oro",
+       "distractores": [
+        "plata",
+        "hierro",
+        "bronce"
+       ],
+       "referencia": "1 Pedro 1:7",
+       "explicacion": "La prueba de vuestra fe, mucho más preciosa que el ___, el cual perece, bien que sea probado con fuego."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué siente quien ama a Cristo sin haberlo visto?",
+       "respuestaCorrecta": "Gozo inefable y glorificado",
+       "distractores": [
+        "Tristeza desde el principio",
+        "Duda",
+        "Temor"
+       ],
+       "referencia": "1 Pedro 1:8",
+       "explicacion": "Obtiene el fin de su fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué fue comprada nuestra redención?",
+       "respuestaCorrecta": "Con la sangre preciosa de Cristo",
+       "distractores": [
+        "Con plata y oro en aquel momento",
+        "Con obras",
+        "Con ofrendas"
+       ],
+       "referencia": "1 Pedro 1:19",
+       "explicacion": "Como cordero sin mancha."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la esperanza del creyente:",
+       "secuenciaCorrecta": [
+        "Dios nos regeneró en esperanza viva",
+        "Nos reserva una herencia incorruptible",
+        "Nos guarda por fe hasta la salvación",
+        "Nos alegramos aun en la prueba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "Hay gozo inefable.",
+       "pergamino": "Paráfrasis del capítulo 51: Dios nos regeneró, nos reserva una herencia, nos guarda por fe y nos alegramos en la prueba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Linaje escogido",
+     "jefe": "LA MENTE DIVAGANTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pensamientos que se pierden en lo prohibido o trivial.",
+      "mentira": "«Lo que lees o miras no afecta tu corazón.»",
+      "comoVencerlo": "Ceñir los lomos del entendimiento y guardar las avenidas del alma."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recomendó Pedro sobre el entendimiento?",
+       "respuestaCorrecta": "Tener ceñidos los lomos con templanza",
+       "distractores": [
+        "Dejarlo libre",
+        "Llenarlo de ruido",
+        "Ocuparlo en lo vano desde el principio"
+       ],
+       "referencia": "1 Pedro 1:13",
+       "explicacion": "Esperar en la gracia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 2:9):\n«Mas vosotros sois linaje escogido, real ____, gente santa, pueblo adquirido, para…»",
+       "respuestaCorrecta": "sacerdocio",
+       "distractores": [
+        "ministerio",
+        "ejército",
+        "tribunal"
+       ],
+       "referencia": "1 Pedro 2:9",
+       "explicacion": "Mas vosotros sois linaje escogido, real ___, gente santa, pueblo adquirido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué nos llamó Dios de las tinieblas?",
+       "respuestaCorrecta": "Para anunciar sus virtudes",
+       "distractores": [
+        "Para esconderlo en aquel momento",
+        "Para juzgar",
+        "Para huir"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "A su luz admirable.",
+       "pergamino": "Paráfrasis del capítulo 51: A su luz admirable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe permanecer para siempre según Pedro?",
+       "respuestaCorrecta": "La palabra del Señor",
+       "distractores": [
+        "La gloria del hombre",
+        "Las riquezas",
+        "La hierba"
+       ],
+       "referencia": "1 Pedro 1:25",
+       "explicacion": "La carne es como hierba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el nuevo nacimiento:",
+       "secuenciaCorrecta": [
+        "Se recibe la verdad",
+        "El Espíritu la imprime en el corazón",
+        "Se despiertan nuevos sentimientos",
+        "Se cooperan con Dios en obediencia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "Es una obra de gracia.",
+       "pergamino": "Paráfrasis del capítulo 51: Se recibe la verdad, el Espíritu la imprime, se despiertan nuevos sentimientos y se coopera con Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Pastores del rebaño",
+     "jefe": "EL SEÑORÍO SOBRE EL REBAÑO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Pastores que dominan en vez de dar ejemplo.",
+      "mentira": "«El pastor manda; las ovejas obedecen.»",
+      "comoVencerlo": "Pastorear voluntariamente, siendo ejemplo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían pastorear los ancianos?",
+       "respuestaCorrecta": "Voluntariamente, siendo modelos de la grey",
+       "distractores": [
+        "Por fuerza, con toda la autoridad sobre la grey",
+        "Por ganancia deshonesta, buscando provecho propio",
+        "Con señorío sobre las heredades del Señor"
+       ],
+       "referencia": "1 Pedro 5:3",
+       "explicacion": "No como teniendo dominio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 5:4):\n«Y cuando apareciere el ____ de los pastores, vosotros recibiréis…»",
+       "respuestaCorrecta": "Príncipe",
+       "distractores": [
+        "Siervo fiel",
+        "Juez justo",
+        "Rey eterno"
+       ],
+       "referencia": "1 Pedro 5:4",
+       "explicacion": "Y cuando apareciere el ___ de los pastores, vosotros recibiréis la corona incorruptible de gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra personal es indispensable al ministro?",
+       "respuestaCorrecta": "Compartir aflicciones, consolar y llevar almas a Dios",
+       "distractores": [
+        "Solo predicar desde el púlpito cada semana y nada más allá",
+        "Solo cobrar las ofrendas y administrar los bienes del pueblo",
+        "Solo viajar de una iglesia a otra para visitar a sus miembros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "No basta el púlpito.",
+       "pergamino": "Paráfrasis del capítulo 51: Quien solo predica y deja a otros el cuidado personal no hace una labor aceptable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recomendó Pedro ante el diablo?",
+       "respuestaCorrecta": "Ser sobrios y velar, resistiéndolo firmes en la fe",
+       "distractores": [
+        "Huir de la ciudad y esconderse hasta que pase el peligro",
+        "Negociar con él para evitar sufrimientos innecesarios",
+        "Ignorarlo por completo y no pensar nunca en él"
+       ],
+       "referencia": "1 Pedro 5:8",
+       "explicacion": "Anda como león rugiente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la humildad cristiana:",
+       "secuenciaCorrecta": [
+        "Los jóvenes se sujetan a los ancianos",
+        "Todos se revisten de humildad",
+        "Se humillan bajo la mano de Dios",
+        "Dios los ensalza a su tiempo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 51",
+       "explicacion": "Dios da gracia a los humildes.",
+       "pergamino": "Paráfrasis del capítulo 51: Los jóvenes se sujetan, todos se revisten de humildad, se humillan ante Dios y él los ensalza a su tiempo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

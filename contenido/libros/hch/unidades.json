@@ -6931,6 +6931,1157 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 19,
+   "nombre": "Judíos y gentiles",
+   "nombreCorto": "JUDÍOS Y GENTILES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La decisión del concilio",
+   "fuente": "Capítulo 19 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Judaizantes exigieron circuncidar a los gentiles; el concilio de Jerusalén decidió no imponerles cargas y la iglesia aceptó la decisión con gozo.",
+   "piezaReferencia": "Hechos 15:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La controversia",
+     "jefe": "EL YUGO LEGALISTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una enseñanza que exige ceremonias para ser salvo.",
+      "mentira": "«Sin circuncisión no hay salvación.»",
+      "comoVencerlo": "Pablo y Bernabé se opusieron a esa falsa doctrina."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaban los judaizantes?",
+       "respuestaCorrecta": "Que sin circuncisión no había salvación",
+       "distractores": [
+        "Que la ley de Dios ya no valía",
+        "Que Cristo no había resucitado",
+        "Que los gentiles no debían bautizarse en aquel momento"
+       ],
+       "referencia": "Hechos 15:1",
+       "explicacion": "Venían de Judea."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 15:5):\n«…creído, se levantaron, diciendo: Que es ____ circuncidarlos, y mandarles que guarden…»",
+       "respuestaCorrecta": "menester",
+       "distractores": [
+        "necesario",
+        "posible",
+        "bueno"
+       ],
+       "referencia": "Hechos 15:5",
+       "explicacion": "Se levantaron diciendo: Es ___ circuncidarlos y mandarles guardar la ley de Moisés."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué temían los judíos creyentes la libertad de los gentiles?",
+       "respuestaCorrecta": "Perderían sus peculiaridades nacionales",
+       "distractores": [
+        "Perderían el templo",
+        "Perderían el sábado",
+        "Perderían la ley moral en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Los gentiles serían muchos más.",
+       "pergamino": "Paráfrasis del capítulo 19: Temían que sin las restricciones de su ley sobre los gentiles, las peculiaridades nacionales desaparecieran."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué había aprendido Pablo tras su conversión?",
+       "respuestaCorrecta": "La diferencia entre una fe viva y un formalismo",
+       "distractores": [
+        "Que la ley moral había cambiado",
+        "Que los gentiles eran superiores",
+        "Que ya no necesitaba la Escritura en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Los ritos ya se habían cumplido.",
+       "pergamino": "Paráfrasis del capítulo 19: Aprendió la diferencia entre una fe viva y un muerto formalismo; las ceremonias prefiguraban la cruz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el origen de la disputa:",
+       "secuenciaCorrecta": [
+        "Pablo y Bernabé relataron su obra",
+        "Llegaron judaizantes a Antioquía",
+        "Se discutió la circuncisión",
+        "Se decidió ir a Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "La cuestión se llevó al concilio.",
+       "pergamino": "Paráfrasis del capítulo 19: Pablo y Bernabé relataron su obra, llegaron los judaizantes, se discutió la circuncisión y se decidió ir a Jerusalén."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El concilio de Jerusalén",
+     "jefe": "LA DISCUSIÓN SIN FIN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una contienda que amenaza con dividir a la iglesia.",
+      "mentira": "«Que cada iglesia decida sola.»",
+      "comoVencerlo": "La iglesia sometió la cuestión al concilio general."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se resolvió la cuestión?",
+       "respuestaCorrecta": "En un concilio de apóstoles y ancianos",
+       "distractores": [
+        "En una votación del Sanedrín en aquel momento",
+        "En una carta de Roma",
+        "En una reunión secreta"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Con delegados de varias iglesias.",
+       "pergamino": "Paráfrasis del capítulo 19: Antioquía envió a Pablo y Bernabé a Jerusalén para presentar el asunto a los apóstoles y ancianos en concilio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 15:10):\n«…poniendo sobre la cerviz de los discípulos ____, que ni nuestros padres ni nosotros…»",
+       "respuestaCorrecta": "yugo",
+       "distractores": [
+        "peso",
+        "carro",
+        "manto"
+       ],
+       "referencia": "Hechos 15:10",
+       "explicacion": "¿Por qué tentáis a Dios, poniendo sobre los discípulos ___, que ni nuestros padres pudieron llevar?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió Pedro la salvación?",
+       "respuestaCorrecta": "Por la gracia del Señor Jesús",
+       "distractores": [
+        "Por el cumplimiento de la ley",
+        "Por la circuncisión del corazón",
+        "Por el esfuerzo de los justos"
+       ],
+       "referencia": "Hechos 15:11",
+       "explicacion": "Tanto judíos como gentiles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién presentó la propuesta final?",
+       "respuestaCorrecta": "Jacobo, el hermano del Señor",
+       "distractores": [
+        "Pedro el pescador en aquel momento",
+        "Pablo de Tarso",
+        "Bernabé el levita"
+       ],
+       "referencia": "Hechos 15:19",
+       "explicacion": "Propuso no inquietar a los gentiles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el concilio:",
+       "secuenciaCorrecta": [
+        "Hubo grande contienda",
+        "Pedro habló de la gracia",
+        "Pablo y Bernabé contaron las señales",
+        "Jacobo propuso la solución"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Se llegó a un acuerdo.",
+       "pergamino": "Paráfrasis del capítulo 19: Hubo contienda, Pedro habló de la gracia, Pablo y Bernabé contaron las señales y Jacobo propuso la solución."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La decisión",
+     "jefe": "LA CARGA INNECESARIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una imposición de ritos que Dios no ha pedido.",
+      "mentira": "«Aumenta las cargas de los gentiles.»",
+      "comoVencerlo": "Solo se pidió abstenerse de ídolos, sangre, ahogado y fornicación."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué debían abstenerse los gentiles?",
+       "respuestaCorrecta": "De ídolos, fornicación, ahogado y sangre",
+       "distractores": [
+        "De la ley de los diez mandamientos en aquel momento",
+        "De toda comida de la mesa judía",
+        "De las fiestas de Israel"
+       ],
+       "referencia": "Hechos 15:20",
+       "explicacion": "Eran cosas necesarias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 15:28):\n«…Santo, y á nosotros, no imponeros ninguna ____ más que estas cosas necesarias:»",
+       "respuestaCorrecta": "carga",
+       "distractores": [
+        "ley",
+        "ofrenda",
+        "obra"
+       ],
+       "referencia": "Hechos 15:28",
+       "explicacion": "Ha parecido bien al Espíritu Santo no imponeros ninguna ___ más."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la sangre y lo ahogado eran un problema?",
+       "respuestaCorrecta": "Los judíos las consideraban pecaminosas",
+       "distractores": [
+        "Eran muy caras para los gentiles pobres",
+        "Eran ritos propios de los romanos",
+        "Eran desconocidas para los judíos de Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "La sangre es la vida.",
+       "pergamino": "Paráfrasis del capítulo 19: Los judíos sostenían que la sangre era vida y su derramamiento consecuencia del pecado; la carne ahogada no se consideraba saludable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentimiento produjo la carta en Antioquía?",
+       "respuestaCorrecta": "Gozo y consolación",
+       "distractores": [
+        "Tristeza y división",
+        "Indiferencia general",
+        "Temor y duda"
+       ],
+       "referencia": "Hechos 15:31",
+       "explicacion": "La leyeron los creyentes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la resolución:",
+       "secuenciaCorrecta": [
+        "El concilio juzgó no inquietar a los gentiles",
+        "Se redactó una carta",
+        "Los delegados la llevaron a Antioquía",
+        "Los hermanos se gozaron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Se estableció la unidad.",
+       "pergamino": "Paráfrasis del capítulo 19: El concilio juzgó no inquietar a los gentiles, redactó una carta, los delegados la llevaron y los hermanos se gozaron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La autoridad de la iglesia",
+     "jefe": "LA INDEPENDENCIA EXCESIVA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que quiere decidir sin consejo.",
+      "mentira": "«Dios te guía a ti: no necesitas a la iglesia.»",
+      "comoVencerlo": "Pablo, instruido por Dios, reconocía la autoridad de la iglesia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo actuaba Pablo ante decisiones importantes?",
+       "respuestaCorrecta": "Las presentaba a la iglesia y buscaba consejo",
+       "distractores": [
+        "Las resolvía a solas según su criterio",
+        "Las dejaba por completo a Pedro",
+        "Las tomaba en silencio sin consultar a nadie más"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Aunque Dios lo guiaba directamente.",
+       "pergamino": "Paráfrasis del capítulo 19: Aunque esperaba que Dios lo guiara, reconocía la autoridad del cuerpo de creyentes y sentía la necesidad de consejo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 14:32):\n«Y los espíritus de los que profetizaren, sujétense á los ____;»",
+       "respuestaCorrecta": "profetas",
+       "distractores": [
+        "ancianos",
+        "jueces",
+        "reyes"
+       ],
+       "referencia": "1 Corintios 14:32",
+       "explicacion": "Los espíritus de los que profetizaren, sujétense a los ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían ser los miembros entre sí?",
+       "respuestaCorrecta": "Sumisos unos a otros",
+       "distractores": [
+        "Independientes unos de otros",
+        "Superiores unos a otros",
+        "Indiferentes unos a otros"
+       ],
+       "referencia": "1 Pedro 5:5",
+       "explicacion": "Revestidos de humildad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué posición tomó Pablo sobre los ritos judíos?",
+       "respuestaCorrecta": "Una firme e inflexible, que libró a las iglesias",
+       "distractores": [
+        "Una suave, para no ofender a los judíos",
+        "Una dudosa, sin dar ninguna respuesta clara a la iglesia",
+        "Una de silencio ante toda la iglesia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Guardaba la ley de los diez mandamientos.",
+       "pergamino": "Paráfrasis del capítulo 19: Tomó una posición firme e inflexible que libró a las iglesias de las ceremonias y los ritos judíos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la unidad de la iglesia:",
+       "secuenciaCorrecta": [
+        "Surgió una controversia",
+        "Se llevó a la iglesia reunida",
+        "Se buscó la guía del Espíritu",
+        "Se aceptó la decisión del concilio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 19",
+       "explicacion": "Así se evitó la división.",
+       "pergamino": "Paráfrasis del capítulo 19: Surgió la controversia, se llevó a la iglesia reunida, se buscó la guía del Espíritu y se aceptó la decisión del concilio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "nombre": "Pablo exalta la cruz",
+   "nombreCorto": "PABLO EXALTA LA CRUZ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La cruz del Calvario",
+   "fuente": "Capítulo 20 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "Pablo y Bernabé se separaron por Marcos; Pablo escogió a Silas y a Timoteo, y se propuso predicar a Cristo crucificado, fuente de salvación.",
+   "piezaReferencia": "Gálatas 6:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La separación",
+     "jefe": "LA DISCORDIA ENTRE HERMANOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una disputa áspera entre dos buenos obreros.",
+      "mentira": "«Uno de los dos debe ceder.»",
+      "comoVencerlo": "Pablo y Bernabé siguieron caminos distintos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué propuso Pablo a Bernabé?",
+       "respuestaCorrecta": "Visitar a los hermanos de las ciudades",
+       "distractores": [
+        "Fundar una escuela en Antioquía en aquel momento",
+        "Viajar a Roma",
+        "Predicar solo en Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Quería ver cómo estaban.",
+       "pergamino": "Paráfrasis del capítulo 20: Propuso volver a visitar a los hermanos de las ciudades donde habían anunciado la palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 15:39):\n«Y hubo tal ____ entre ellos, que se apartaron el uno…»",
+       "respuestaCorrecta": "contención",
+       "distractores": [
+        "alegría",
+        "promesa",
+        "reconciliación"
+       ],
+       "referencia": "Hechos 15:39",
+       "explicacion": "Hubo tal ___ entre ellos que se apartaron el uno del otro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué discutieron?",
+       "respuestaCorrecta": "Bernabé quería llevar a Marcos",
+       "distractores": [
+        "Pablo no quería viajar",
+        "Bernabé quería quedarse en aquel momento",
+        "Silas quería ir primero"
+       ],
+       "referencia": "Hechos 15:37",
+       "explicacion": "Pablo no lo creía apto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con quién partió Pablo?",
+       "respuestaCorrecta": "Con Silas",
+       "distractores": [
+        "Con Timoteo",
+        "Con Lucas",
+        "Con Apolos"
+       ],
+       "referencia": "Hechos 15:40",
+       "explicacion": "Encomendados por los hermanos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la separación:",
+       "secuenciaCorrecta": [
+        "Pablo propuso un nuevo viaje",
+        "Bernabé quiso llevar a Marcos",
+        "Hubo una áspera discusión",
+        "Cada uno tomó su camino"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "La obra se duplicó.",
+       "pergamino": "Paráfrasis del capítulo 20: Pablo propuso un viaje, Bernabé quiso llevar a Marcos, hubo discusión y cada uno tomó su camino."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Timoteo en Listra",
+     "jefe": "EL JOVEN INEXPERTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un joven al que otros dudan de dar responsabilidades.",
+      "mentira": "«Eres demasiado joven para el ministerio.»",
+      "comoVencerlo": "Su hogar piadoso lo preparó para servir."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era Timoteo?",
+       "respuestaCorrecta": "Hijo de madre judía fiel y padre griego",
+       "distractores": [
+        "Hijo de un sacerdote de Listra en aquel momento",
+        "Un esclavo liberado",
+        "Un levita de Jerusalén"
+       ],
+       "referencia": "Hechos 16:1",
+       "explicacion": "Desde niño conoció las Escrituras."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 1:5):\n«…hay en ti, la cual residió primero en tu ____ Loida, y en tu madre Eunice; y estoy…»",
+       "respuestaCorrecta": "abuela",
+       "distractores": [
+        "madre",
+        "hermana",
+        "tía"
+       ],
+       "referencia": "2 Timoteo 1:5",
+       "explicacion": "La fe no fingida residió primero en tu ___ Loida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué carácter vio Pablo en Timoteo?",
+       "respuestaCorrecta": "Fiel, firme y sincero",
+       "distractores": [
+        "Impulsivo y ambicioso",
+        "Tímido y callado",
+        "Rebelde y orgulloso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Dispuesto a ser enseñado.",
+       "pergamino": "Paráfrasis del capítulo 20: Pablo lo vio fiel, firme y sincero, dispuesto a ser enseñado y a no desmayar ante el sufrimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué circuncidó Pablo a Timoteo?",
+       "respuestaCorrecta": "Para quitar un pretexto a los judíos",
+       "distractores": [
+        "Porque Dios lo exigía en aquel momento",
+        "Para salvarlo",
+        "Por orden de Silas"
+       ],
+       "referencia": "Hechos 16:3",
+       "explicacion": "No era cuestión de salvación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la formación de Timoteo:",
+       "secuenciaCorrecta": [
+        "Su abuela y su madre le enseñaron",
+        "Vio los sufrimientos de Pablo",
+        "Pablo lo escogió como compañero",
+        "Aprendió a trabajar con éxito"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Fue su hijo en la fe.",
+       "pergamino": "Paráfrasis del capítulo 20: Su abuela y su madre le enseñaron, vio los sufrimientos de Pablo, este lo escogió y aprendió a trabajar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Hijo en la fe",
+     "jefe": "EL IMPULSO SIN REFLEXIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un celo que actúa sin buscar consejo.",
+      "mentira": "«No consultes: actúa por tu cuenta.»",
+      "comoVencerlo": "Timoteo buscaba el consejo de Pablo y la guía del Señor."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preguntaba Timoteo a cada paso?",
+       "respuestaCorrecta": "¿Es éste el camino del Señor?",
+       "distractores": [
+        "¿Qué dirán los demás?",
+        "¿Me conviene este viaje?",
+        "¿Cuánto durará el trabajo? en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "No actuaba por impulso.",
+       "pergamino": "Paráfrasis del capítulo 20: Timoteo actuaba con reflexión y serenidad, preguntando en cada paso si era el camino del Señor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Timoteo 1:2):\n«A Timoteo, verdadero ____ en la fe: Gracia, misericordia y paz…»",
+       "respuestaCorrecta": "hijo",
+       "distractores": [
+        "siervo",
+        "amigo",
+        "hermano"
+       ],
+       "referencia": "1 Timoteo 1:2",
+       "explicacion": "A Timoteo, verdadero ___ en la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo lo trataba Pablo?",
+       "respuestaCorrecta": "Lo enseñaba y lo sondeaba con cariño",
+       "distractores": [
+        "Lo dejaba hacer solo",
+        "Lo reprendía en público en aquel momento",
+        "Lo ignoraba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Le preguntaba sobre la historia bíblica.",
+       "pergamino": "Paráfrasis del capítulo 20: Le preguntaba sobre la historia bíblica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaba Pablo sobre la circuncisión?",
+       "respuestaCorrecta": "Que nada era, y el evangelio todo",
+       "distractores": [
+        "Que era obligatoria",
+        "Que era perjudicial",
+        "Que era indiferente a los gentiles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Pero condescendía por prudencia.",
+       "pergamino": "Paráfrasis del capítulo 20: Creía y enseñaba que la circuncisión y la incircuncisión nada eran y que el evangelio de Cristo era todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su maduración:",
+       "secuenciaCorrecta": [
+        "Fue testigo de los sufrimientos de Pablo",
+        "Recibió la impresión de la obra",
+        "Se unió a Pablo y Silas",
+        "Buscó consejo en el ministerio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Se hizo digno ayudante.",
+       "pergamino": "Paráfrasis del capítulo 20: Fue testigo de los sufrimientos de Pablo, recibió la impresión de la obra, se unió a Pablo y Silas y buscó consejo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La cruz de Cristo",
+     "jefe": "LA CRUZ OLVIDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un evangelio sin cruz, que borra el sol del cielo.",
+      "mentira": "«Predica otras cosas: la cruz es muy dura.»",
+      "comoVencerlo": "La cruz revela el amor de Dios y es nuestra esperanza."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demuestra la muerte de Cristo?",
+       "respuestaCorrecta": "El gran amor de Dios por el hombre",
+       "distractores": [
+        "La derrota del Mesías en aquel momento",
+        "La venganza de Dios",
+        "El poder del Sanedrín"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Es nuestra garantía de salvación.",
+       "pergamino": "Paráfrasis del capítulo 20: La muerte de Cristo demuestra el gran amor de Dios por el hombre y es nuestra garantía de salvación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 6:14):\n«Mas lejos esté de mí ____, sino en la cruz de nuestro Señor Jesucristo,…»",
+       "respuestaCorrecta": "gloriarme",
+       "distractores": [
+        "alegrarme",
+        "ocultarme",
+        "apartarme"
+       ],
+       "referencia": "Gálatas 6:14",
+       "explicacion": "Lejos esté de mí ___, sino en la cruz de nuestro Señor Jesucristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué propuso saber Pablo entre los corintios?",
+       "respuestaCorrecta": "A Jesucristo y a éste crucificado",
+       "distractores": [
+        "Las leyes de Moisés",
+        "La filosofía de los griegos en aquel momento",
+        "La historia de Israel"
+       ],
+       "referencia": "1 Corintios 2:2",
+       "explicacion": "Era el centro de su mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué se compara quitar la cruz al cristiano?",
+       "respuestaCorrecta": "A borrar el sol del cielo",
+       "distractores": [
+        "A cerrar la puerta de la iglesia",
+        "A apagar una lámpara",
+        "A cortar un árbol"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "Sin ella no hay esperanza.",
+       "pergamino": "Paráfrasis del capítulo 20: Quitarle al cristiano la cruz sería como borrar del cielo el sol."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de la cruz:",
+       "secuenciaCorrecta": [
+        "El pecador mira al que murió por él",
+        "Se perdonan sus pecados",
+        "Se reconcilia con Dios",
+        "Lleva la luz a los que están en tinieblas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 20",
+       "explicacion": "La cruz transforma.",
+       "pergamino": "Paráfrasis del capítulo 20: El pecador mira a Cristo, se perdonan sus pecados, se reconcilia con Dios y lleva la luz a otros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "nombre": "En las regiones lejanas",
+   "nombreCorto": "EN LAS REGIONES LEJANAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La cárcel de Filipos",
+   "fuente": "Capítulo 21 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "Guiado por una visión, Pablo llevó el evangelio a Europa: Lidia creyó, la joven fue libertada del espíritu y el carcelero se convirtió tras el terremoto.",
+   "piezaReferencia": "Hechos 16:31",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El llamado macedonio",
+     "jefe": "LA PUERTA CERRADA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una dirección que el Espíritu bloquea para guiar a otro lugar.",
+      "mentira": "«Sigue en Asia: ¿para qué ir más lejos?»",
+      "comoVencerlo": "Dios guió a Pablo hacia Europa con una visión."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Pablo en Troas?",
+       "respuestaCorrecta": "Un varón macedonio que pedía ayuda",
+       "distractores": [
+        "Un ángel con espada en aquel momento",
+        "Una luz del cielo",
+        "Un carro de fuego"
+       ],
+       "referencia": "Hechos 16:9",
+       "explicacion": "Le dijo: Pasa a Macedonia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 16:10):\n«…Macedonia, dando por cierto que Dios nos ____ para que les anunciásemos el evangelio.»",
+       "respuestaCorrecta": "llamaba",
+       "distractores": [
+        "enviaba",
+        "ayudaba",
+        "dirigía"
+       ],
+       "referencia": "Hechos 16:10",
+       "explicacion": "Dando por cierto que Dios nos ___ para que les anunciásemos el evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién acompañó a Pablo en este viaje?",
+       "respuestaCorrecta": "Lucas, Silas y Timoteo",
+       "distractores": [
+        "Bernabé y Marcos en aquel momento",
+        "Pedro y Juan",
+        "Apolos y Aquila"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Lucas escribe en primera persona.",
+       "pergamino": "Paráfrasis del capítulo 21: Lucas, que acompañó a Pablo, Silas y Timoteo en el viaje a Europa, relata la visión y la partida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significaba el viaje para el evangelio?",
+       "respuestaCorrecta": "Su llegada a Europa",
+       "distractores": [
+        "Su regreso a Jerusalén",
+        "Su fin en Asia",
+        "Su destierro de Judea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Penetraron más allá del Asia Menor.",
+       "pergamino": "Paráfrasis del capítulo 21: Había llegado el tiempo de que el evangelio se predicase más allá de Asia Menor, en Europa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje a Europa:",
+       "secuenciaCorrecta": [
+        "Pablo vio al varón macedonio",
+        "Procuraron partir a Macedonia",
+        "Pasaron por Samotracia",
+        "Llegaron a Filipos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Fue la primera ciudad de Macedonia.",
+       "pergamino": "Paráfrasis del capítulo 21: Pablo vio al varón macedonio, procuraron partir, pasaron por Samotracia y llegaron a Filipos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Lidia",
+     "jefe": "EL CORAZÓN CERRADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un corazón que no se abre al mensaje.",
+      "mentira": "«No necesitas oír a esos viajeros.»",
+      "comoVencerlo": "El Señor abrió el corazón de Lidia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde hablaron los apóstoles en Filipos?",
+       "respuestaCorrecta": "Junto al río, a las mujeres reunidas",
+       "distractores": [
+        "En la sinagoga",
+        "En el mercado",
+        "En el palacio del procónsul en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Un día de sábado.",
+       "pergamino": "Paráfrasis del capítulo 21: Un día de sábado salieron junto al río donde solía ser la oración y hablaron a las mujeres reunidas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 16:14):\n«Entonces una mujer llamada Lidia, que vendía ____ en la ciudad de Tiatira, temerosa de…»",
+       "respuestaCorrecta": "púrpura",
+       "distractores": [
+        "seda",
+        "lino",
+        "lana de oveja"
+       ],
+       "referencia": "Hechos 16:14",
+       "explicacion": "Lidia vendía ___ en la ciudad de Tiatira."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién abrió el corazón de Lidia?",
+       "respuestaCorrecta": "El Señor",
+       "distractores": [
+        "Pablo con sus argumentos",
+        "Silas con su oración",
+        "Su propia familia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Para que estuviese atenta.",
+       "pergamino": "Paráfrasis del capítulo 21: Para que estuviese atenta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Lidia tras creer?",
+       "respuestaCorrecta": "Se bautizó con su casa y los hospedó",
+       "distractores": [
+        "Se fue a Tiatira",
+        "Vendió todo su negocio en aquel momento",
+        "Fundó un templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Rogó a los apóstoles quedarse.",
+       "pergamino": "Paráfrasis del capítulo 21: Ella y su familia se convirtieron y bautizaron, y rogó a los apóstoles que se hospedaran en su casa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conversión de Lidia:",
+       "secuenciaCorrecta": [
+        "Salieron junto al río en sábado",
+        "Hablaron a las mujeres",
+        "El Señor abrió su corazón",
+        "Se bautizó con su casa"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Fue el primer fruto en Europa.",
+       "pergamino": "Paráfrasis del capítulo 21: Salieron junto al río, hablaron a las mujeres, el Señor abrió su corazón y se bautizó con su casa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La muchacha y la cárcel",
+     "jefe": "LA PITONISA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un espíritu de adivinación que alaba para confundir.",
+      "mentira": "«Estos hombres son siervos del Dios Alto: sígueles.»",
+      "comoVencerlo": "Pablo expulsó al espíritu y fue azotado y encarcelado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué daba a los amos de la muchacha?",
+       "respuestaCorrecta": "Mucha ganancia con adivinaciones",
+       "distractores": [
+        "Fama entre los judíos",
+        "Prestigio con los magistrados en aquel momento",
+        "Poder sobre los sacerdotes"
+       ],
+       "referencia": "Hechos 16:16",
+       "explicacion": "Tenía un espíritu pitónico."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 16:18):\n«…volvió y dijo al espíritu: Te mando en el ____ de Jesucristo, que salgas de ella. Y…»",
+       "respuestaCorrecta": "nombre",
+       "distractores": [
+        "poder",
+        "mandato",
+        "favor"
+       ],
+       "referencia": "Hechos 16:18",
+       "explicacion": "Te mando en el ___ de Jesucristo que salgas de ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué perjudicaba su elogio a los apóstoles?",
+       "respuestaCorrecta": "Mezclaba verdad con engaño satánico",
+       "distractores": [
+        "Los hacía famosos",
+        "Atraía a muchos creyentes",
+        "Confundía a los magistrados en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Distraía de sus enseñanzas.",
+       "pergamino": "Paráfrasis del capítulo 21: Sus palabras deshonraban el evangelio y hacían creer que los apóstoles tenían el mismo espíritu que ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó a Pablo y Silas por la denuncia?",
+       "respuestaCorrecta": "Fueron azotados y puestos en el cepo",
+       "distractores": [
+        "Fueron expulsados de inmediato en aquel momento",
+        "Fueron absueltos",
+        "Fueron enviados a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "En la cárcel de más adentro.",
+       "pergamino": "Paráfrasis del capítulo 21: Los hirieron de muchos azotes y los echaron en la cárcel, con los pies apretados en el cepo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el arresto:",
+       "secuenciaCorrecta": [
+        "Una muchacha los siguió gritando",
+        "Pablo expulsó al espíritu",
+        "Los amos se alarmaron por su ganancia",
+        "Fueron azotados y encarcelados"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Cantaron a medianoche.",
+       "pergamino": "Paráfrasis del capítulo 21: Una muchacha los siguió, Pablo expulsó al espíritu, los amos se alarmaron y fueron azotados y encarcelados."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El carcelero",
+     "jefe": "EL TERREMOTO DE LA FE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un temblor que abre puertas y corazones.",
+      "mentira": "«Huye mientras tengas oportunidad.»",
+      "comoVencerlo": "El carcelero creyó y fue salvo con su casa."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían Pablo y Silas a medianoche?",
+       "respuestaCorrecta": "Orar y cantar himnos a Dios",
+       "distractores": [
+        "Quejarse en voz baja en aquel momento",
+        "Dormir en el cepo",
+        "Planear su fuga"
+       ],
+       "referencia": "Hechos 16:25",
+       "explicacion": "Los presos los oían."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 16:31):\n«Y ellos dijeron: Cree en el Señor Jesucristo, y serás ____ tú, y tu casa.»",
+       "respuestaCorrecta": "salvo",
+       "distractores": [
+        "libre",
+        "perdonado",
+        "justo"
+       ],
+       "referencia": "Hechos 16:31",
+       "explicacion": "Cree en el Señor Jesucristo, y serás ___ tú, y tu casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo temblar la cárcel?",
+       "respuestaCorrecta": "Un gran terremoto",
+       "distractores": [
+        "Un trueno del cielo",
+        "Un ángel con espada",
+        "Una explosión"
+       ],
+       "referencia": "Hechos 16:26",
+       "explicacion": "Se abrieron las puertas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reclamó Pablo a los magistrados?",
+       "respuestaCorrecta": "Su derecho de ciudadanos romanos",
+       "distractores": [
+        "Una indemnización",
+        "Un nuevo juicio",
+        "Su libertad de predicar en aquel momento"
+       ],
+       "referencia": "Hechos 16:37",
+       "explicacion": "Habían sido azotados sin condena."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conversión del carcelero:",
+       "secuenciaCorrecta": [
+        "Cantaron en la cárcel",
+        "Hubo un gran terremoto",
+        "El carcelero preguntó qué hacer",
+        "Se bautizó con su casa"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 21",
+       "explicacion": "Hubo gozo en su hogar.",
+       "pergamino": "Paráfrasis del capítulo 21: Cantaron en la cárcel, hubo un terremoto, el carcelero preguntó qué hacer y se bautizó con su casa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

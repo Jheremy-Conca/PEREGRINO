@@ -5899,6 +5899,1164 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 16,
+   "nombre": "Jacob y Esaú",
+   "nombreCorto": "JACOB, EL QUE ANHELABA LA PRIMOGENITURA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Plato de Lentejas",
+   "fuente": "Capítulo 16 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Esaú vendió su primogenitura por un plato de lentejas: no cambies lo eterno por un gusto de hoy.",
+   "piezaReferencia": "Génesis 25:34",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos hermanos gemelos",
+     "jefe": "LA VIDA SIN FRENOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un cazador de risa fuerte que corre libre por el monte, sin mirar el cielo ni el mañana.",
+      "mentira": "«Vive el momento: nada pesa más que tu gusto de hoy.»",
+      "comoVencerlo": "Esaú vivió para el presente y menospreció lo que Dios le ofrecía (Gn 25:23)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció el ángel a Rebeca antes de que nacieran sus hijos?",
+       "respuestaCorrecta": "Que el menor tendría la preeminencia",
+       "distractores": [
+        "Que ambos serían reyes del mismo pueblo",
+        "Que el mayor serviría siempre en el desierto",
+        "Que no tendría más hijos después de ellos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Cada uno sería jefe de una nación poderosa.",
+       "pergamino": "Paráfrasis del capítulo 16: El ángel anunció que serían dos naciones y que el mayor serviría al menor: uno sería más grande que el otro, y el menor tendría la preeminencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 25:23):\n«…será más fuerte que el otro pueblo, y el ____ servirá al menor.»",
+       "respuestaCorrecta": "mayor",
+       "distractores": [
+        "padre",
+        "pueblo",
+        "dueño"
+       ],
+       "referencia": "Génesis 25:23",
+       "explicacion": "La preeminencia del menor fue anunciada por Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué incluía la primogenitura, según el capítulo 16?",
+       "respuestaCorrecta": "Preeminencia espiritual y sacerdocio",
+       "distractores": [
+        "Solo una porción doble de ganado",
+        "El mando sobre todos los siervos de la casa",
+        "Únicamente el derecho a heredar la tienda"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Del linaje del primogénito vendría el Redentor.",
+       "pergamino": "Paráfrasis del capítulo 16: La primogenitura abarcaba las riquezas terrenales y la preeminencia espiritual: quien la recibía sería sacerdote de la familia y de su linaje vendría el Redentor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 25:27, ¿a qué se dedicaba Esaú?",
+       "respuestaCorrecta": "A la caza, como hombre del campo",
+       "distractores": [
+        "Al cuidado de los rebaños en casa",
+        "Al comercio de lana con las caravanas",
+        "Al cultivo de huertos junto al pozo"
+       ],
+       "referencia": "Génesis 25:27",
+       "explicacion": "Jacob, en cambio, habitaba en tiendas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el contraste entre los gemelos:",
+       "secuenciaCorrecta": [
+        "Esaú eligió la vida de cazador y la libertad montaraz",
+        "Isaac prefería a Esaú, su hijo más osado",
+        "Jacob se quedó en casa con rebaños y labranza",
+        "Rebeca amaba a Jacob por su aplicación y su atención"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Ambos conocían las promesas, pero las valoraban de modo distinto.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú vivía deleitándose en la complacencia propia; Jacob, reflexivo y aplicado, pensaba en el porvenir. Isaac prefería a Esaú y Rebeca a Jacob."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Un plato de lentejas",
+     "jefe": "EL HAMBRE DEL MOMENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un plato humeante que tapa el sol, delante de un joven que olvida su herencia.",
+      "mentira": "«¿Para qué sirve lo prometido si hoy tengo hambre?»",
+      "comoVencerlo": "Esaú cambió lo celestial por lo terreno; «menospreció la primogenitura» (Gn 25:32)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Esaú al vender su primogenitura?",
+       "respuestaCorrecta": "Que se moría y no le servía",
+       "distractores": [
+        "Que Jacob la merecía más que él",
+        "Que la daría solo por oro y plata",
+        "Que la recobraría cuando quisiera"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Unos instantes después habría conseguido alimento en casa.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú exclamó que se moría de hambre y de nada le servía la primogenitura; por un plato de lentejas la trocó y lo confirmó con juramento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 25:32):\n«Entonces dijo Esaú: He aquí yo me voy á ____; ¿para qué, pues, me servirá la primogenitura?»",
+       "respuestaCorrecta": "morir",
+       "distractores": [
+        "comer",
+        "vivir",
+        "correr"
+       ],
+       "referencia": "Génesis 25:32",
+       "explicacion": "Esaú dejó que el apetito del momento decidiera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo sobre el cambio de Esaú?",
+       "respuestaCorrecta": "Cambió lo futuro por un goce",
+       "distractores": [
+        "Fue una decisión pensada con mucho cuidado",
+        "Fue una necesidad real e inevitable",
+        "Fue un acuerdo justo entre ambos hermanos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Su camino quedó libre para hacer lo que se le antojara.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú estaba dispuesto a sacrificar lo celestial por lo terreno, un bien futuro por un goce momentáneo; al deshacerse de la primogenitura sintió alivio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Corintios 15:32, ¿qué dicen los que viven para el presente?",
+       "respuestaCorrecta": "Comamos y bebamos, que mañana moriremos",
+       "distractores": [
+        "Ahorremos hoy todo para el porvenir de otros",
+        "Vivamos en oración y ayuno para siempre",
+        "Trabajemos mientras tengamos fuerzas y salud"
+       ],
+       "referencia": "1 Corintios 15:32",
+       "explicacion": "Es la filosofía de quienes olvidan la herencia eterna."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la venta de la primogenitura:",
+       "secuenciaCorrecta": [
+        "Esaú volvió cansado y hambriento de la caza",
+        "Jacob preparaba un guisado de lentejas",
+        "Esaú pidió comida y Jacob pidió la primogenitura",
+        "Esaú juró y vendió su derecho por un plato"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Así menospreció Esaú la primogenitura.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú volvió hambriento y Jacob le ofreció el guisado a cambio de la primogenitura; Esaú la vendió bajo juramento por un plato de lentejas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El engaño y su costo",
+     "jefe": "EL ATAJO DE LA ASTUCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una mano disfrazada de piel de cabrito se acerca a un anciano ciego que sostiene una copa.",
+      "mentira": "«Si Dios prometió, ayúdalo con un pequeño engaño.»",
+      "comoVencerlo": "Dios habría cumplido su promesa a su tiempo; el engaño trajo años de dolor (Gn 27:33)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué error cometieron Rebeca y Jacob al obtener la bendición?",
+       "respuestaCorrecta": "Usaron un engaño en vez de esperar en Dios",
+       "distractores": [
+        "Pidieron a Isaac en voz alta la bendición",
+        "Esperaron muchos años sin pedir nada",
+        "Compraron la bendición con regalos a Isaac"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Rebeca se arrepintió amargamente: nunca volvió a ver a su hijo.",
+       "pergamino": "Paráfrasis del capítulo 16: Jacob y Rebeca recurrieron al engaño en lugar de dejar el asunto en manos del Señor; ganaron la bendición pero se acarrearon tristeza y aflicción por años."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 27:33):\n«…antes que vinieses? Yo le bendije, y será ____.»",
+       "respuestaCorrecta": "bendito",
+       "distractores": [
+        "maldito",
+        "humilde",
+        "fiel"
+       ],
+       "referencia": "Génesis 27:33",
+       "explicacion": "Isaac reconoció que la bendición dada no se revocaría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Isaac al descubrir el engaño?",
+       "respuestaCorrecta": "Vio la mano de Dios y la confirmó",
+       "distractores": [
+        "Maldijo a Jacob por haberlo engañado",
+        "Retiró la bendición para dársela a Esaú",
+        "Se quedó sin palabras y no bendijo a nadie"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Reconoció la inspiración que había sentido al bendecir.",
+       "pergamino": "Paráfrasis del capítulo 16: Isaac tembló, pero pensó que la providencia había vencido su intención. Recordó las palabras del ángel y ratificó la bendición: «Yo le bendije, y será bendito»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 27:36, ¿qué dijo Esaú de su hermano?",
+       "respuestaCorrecta": "Que lo había suplantado dos veces",
+       "distractores": [
+        "Que lo había salvado dos veces",
+        "Que le había dado dos bendiciones",
+        "Que lo había amado dos veces"
+       ],
+       "referencia": "Génesis 27:36",
+       "explicacion": "El nombre Jacob significa «el que suplanta»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el engaño de la bendición:",
+       "secuenciaCorrecta": [
+        "Isaac mandó a Esaú a cazar para bendecirlo",
+        "Rebeca oyó y planeó que Jacob recibiera la bendición",
+        "Jacob, disfrazado, se presentó ante su padre ciego",
+        "Esaú regresó y descubrió que la bendición ya estaba dada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Jacob se sintió agobiado por la condenación propia.",
+       "pergamino": "Paráfrasis del capítulo 16: Isaac quiso bendecir en secreto a Esaú, Rebeca ideó un ardid y Jacob se presentó disfrazado. Al volver Esaú, el padre descubrió el engaño y ratificó la bendición."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Lágrimas sin arrepentimiento",
+     "jefe": "EL PESAR POR LAS CONSECUENCIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura que llora sobre un cofre vacío, sin mirar su propia mano manchada.",
+      "mentira": "«Lloro porque perdí, no porque pequé.»",
+      "comoVencerlo": "Esaú no halló lugar de arrepentimiento, aunque lo buscó con lágrimas (Heb 12:16)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró el dolor de Esaú al perder la bendición?",
+       "respuestaCorrecta": "Lamentaba los resultados, no el pecado mismo",
+       "distractores": [
+        "Se arrepentía profundamente de su rebeldía",
+        "Quería reconciliarse con Dios de todo corazón",
+        "Reconocía su falta ante su padre y su madre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "No deseaba reconciliarse con Dios.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú no estaba convencido de haber pecado ni deseaba reconciliarse con Dios; se entristecía por los resultados de su pecado, no por el pecado mismo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 12:16):\n«Que ninguno sea fornicario, ó ____, como Esaú, que por una vianda vendió…»",
+       "respuestaCorrecta": "profano",
+       "distractores": [
+        "hermano",
+        "siervo",
+        "justo"
+       ],
+       "referencia": "Hebreos 12:16",
+       "explicacion": "Esaú menospreció lo sagrado por una comida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes representa Esaú en el capítulo?",
+       "respuestaCorrecta": "A los que menosprecian la redención",
+       "distractores": [
+        "A quienes guardan fielmente la ley de Dios",
+        "A quienes sirven con todo su corazón al Señor",
+        "A quienes buscan primero el reino de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Sacrifican su herencia celestial por goces momentáneos.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú representa a quienes menosprecian la redención comprada por Cristo y están dispuestos a sacrificar su herencia celestial a cambio de las cosas perecederas de la tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el capítulo a los que cambian la salud por placeres?",
+       "respuestaCorrecta": "Pierden el cielo por un placer",
+       "distractores": [
+        "Que obtienen la verdadera libertad cristiana",
+        "Que sus placeres les traen felicidad duradera",
+        "Que Dios no se interesa por esas decisiones"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Millares venden su primogenitura por deseos sensuales.",
+       "pergamino": "Paráfrasis del capítulo 16: Muchos sacrifican la salud, debilitan las facultades y pierden el cielo por un goce temporal, como Esaú que despertó tarde a la locura de su cambio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Esaú:",
+       "secuenciaCorrecta": [
+        "Menospreció la primogenitura y la vendió",
+        "Se casó con mujeres paganas, contra el pacto",
+        "Descubrió la pérdida cuando Jacob recibió la bendición",
+        "Lloró amargamente, pero no halló arrepentimiento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 16",
+       "explicacion": "Entonces comprendió su locura, pero ya era tarde.",
+       "pergamino": "Paráfrasis del capítulo 16: Esaú despreció la primogenitura, violó el pacto casándose con paganas y, al perder la bendición, lloró por las consecuencias sin arrepentirse del pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "nombre": "Huida y destierro de Jacob",
+   "nombreCorto": "JACOB EN BETEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Escalera de Betel",
+   "fuente": "Capítulo 17 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "Una escalera une la tierra con el cielo: Cristo es el camino hacia Dios.",
+   "piezaReferencia": "Génesis 28:12",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La noche en Betel",
+     "jefe": "LA DESESPERACIÓN DEL FUGITIVO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura encorvada junto a una piedra, bajo un cielo oscuro que susurra «ya no tienes remedio».",
+      "mentira": "«Tu pecado es demasiado grande: Dios te ha abandonado.»",
+      "comoVencerlo": "Dios no abandona al arrepentido; en la soledad reveló a Jacob un Salvador (Gn 28:15)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se sentía Jacob al huir de casa?",
+       "respuestaCorrecta": "Desechado y con remordimiento",
+       "distractores": [
+        "Seguro de sí mismo y lleno de confianza",
+        "Indiferente a lo ocurrido con su hermano",
+        "Orgulloso por haber obtenido la bendición"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Confesó su pecado y pidió una evidencia de que no estaba abandonado.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob viajaba solo, acongojado por su remordimiento; temía haber perdido la bendición y, llorando, confesó su pecado y pidió alguna evidencia de que Dios no lo había abandonado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 28:15):\n«Y he aquí, yo soy contigo, y te ____ por donde quiera que fueres, y te volveré…»",
+       "respuestaCorrecta": "guardaré",
+       "distractores": [
+        "llevaré",
+        "dejaré",
+        "olvidaré"
+       ],
+       "referencia": "Génesis 28:15",
+       "explicacion": "Dios prometió estar con Jacob por donde fuera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 1:51, ¿qué se vería sobre el Hijo del hombre?",
+       "respuestaCorrecta": "Los ángeles de Dios subiendo y descendiendo",
+       "distractores": [
+        "Una nube cubriendo el cielo entero",
+        "Una escalera de oro con grandes puertas",
+        "Una estrella brillante al oriente del cielo"
+       ],
+       "referencia": "Juan 1:51",
+       "explicacion": "Cristo se refirió a la escalera de Jacob."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la escalera de Betel?",
+       "respuestaCorrecta": "A Jesús, el medio con el cielo",
+       "distractores": [
+        "El camino de las buenas obras del hombre",
+        "La historia de las naciones de la tierra",
+        "Los pasos del hombre hacia la perfección"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Cristo une al hombre débil con la fuente del poder infinito.",
+       "pergamino": "Paráfrasis del capítulo 17: La escalera representa a Jesús, el medio señalado para comunicarnos con el cielo: salvó el abismo del pecado y une al hombre desamparado con el poder infinito."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que sucedió en Betel:",
+       "secuenciaCorrecta": [
+        "Jacob durmió con una piedra por cabecera",
+        "Vio una escalera con ángeles que subían y bajaban",
+        "Dios le renovó el pacto y le prometió su compañía",
+        "Erigió la piedra como monumento y llamó al lugar Betel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Betel significa «casa de Dios».",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob soñó con la escalera, Dios le renovó la promesa y su protección; al despertar erigió la piedra como señal y llamó al lugar Betel, «casa de Dios»."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El voto y el diezmo",
+     "jefe": "EL AVARO DEL CORAZÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre que cuenta su dinero con avidez y deja un solo grano para el altar.",
+      "mentira": "«Dar a Dios es una carga; guarda lo tuyo para ti.»",
+      "comoVencerlo": "Jacob prometió el diezmo por gratitud; toda bendición pide una respuesta (Gn 28:22)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Jacob dar de todo lo que Dios le diera?",
+       "respuestaCorrecta": "El diezmo",
+       "distractores": [
+        "La mitad de sus rebaños",
+        "Un cordero cada año",
+        "Las primicias de su casa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Fue expresión de gratitud, no un trato condicional.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob hizo el voto de separar el diezmo para Dios: no trataba de pactar condiciones, sino expresar su gratitud por la seguridad del amor y la misericordia de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 116:12):\n«¿Qué ____ á Jehová por todos sus beneficios para conmigo?»",
+       "respuestaCorrecta": "pagaré",
+       "distractores": [
+        "daré",
+        "dejaré",
+        "guardaré"
+       ],
+       "referencia": "Salmos 116:12",
+       "explicacion": "Cada bendición pide una respuesta de agradecimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el capítulo sobre las ofrendas de los creyentes?",
+       "respuestaCorrecta": "Dar según crecen las bendiciones",
+       "distractores": [
+        "Dios no exige nada a los que tienen mucho",
+        "Solo los pobres deben dar ofrendas",
+        "La gratitud se expresa solo con palabras"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "A mayor luz, mayor obligación.",
+       "pergamino": "Paráfrasis del capítulo 17: A medida que aumentan las bendiciones aumentan las obligaciones. La gratitud se expresa no solo en palabras, sino con ofrendas y dones para la causa de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 28:17, ¿qué dijo Jacob del lugar?",
+       "respuestaCorrecta": "Que era casa de Dios y puerta del cielo",
+       "distractores": [
+        "Que era un lugar de peligro para el viajero",
+        "Que era una tierra sin nombre y sin dueño",
+        "Que era un monte propicio para su tienda"
+       ],
+       "referencia": "Génesis 28:17",
+       "explicacion": "Reconoció la presencia de Dios en la soledad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo respondió Jacob a la visión:",
+       "secuenciaCorrecta": [
+        "Reconoció que Dios estaba en aquel lugar",
+        "Alzó la piedra y derramó aceite como señal",
+        "Llamó al lugar Betel, casa de Dios",
+        "Hizo voto de servir a Dios y devolverle el diezmo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Con fe renovada siguió su camino a Mesopotamia.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob reconoció la presencia de Dios, levantó un monumento con aceite, nombró el lugar Betel y prometió servir a Dios y entregarle el diezmo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Veinte años con Labán",
+     "jefe": "EL ASTUTO PARIENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre de sonrisa fácil que cambia con una mano los términos del contrato mientras ofrece la otra.",
+      "mentira": "«El trabajo ajeno es mío; los lazos de sangre importan poco.»",
+      "comoVencerlo": "Labán engañó a Jacob con Lea y le cambió el salario diez veces; Jacob siguió fiel (Gn 29:20)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue engañado Jacob por Labán respecto a su boda?",
+       "respuestaCorrecta": "Recibió a Lea en lugar de Raquel",
+       "distractores": [
+        "Se le dio una dote de ganado menor",
+        "Se le negó el casamiento con ambas",
+        "Se le obligó a abandonar la tierra de Labán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Debió trabajar siete años más por Raquel.",
+       "pergamino": "Paráfrasis del capítulo 17: Labán sustituyó a Lea por Raquel el día de la boda. Jacob reclamó, y Labán le ofreció a Raquel a cambio de otros siete años de trabajo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 29:20):\n«…pareciéronle como pocos días, porque la ____.»",
+       "respuestaCorrecta": "amaba",
+       "distractores": [
+        "servía",
+        "cuidaba",
+        "temía"
+       ],
+       "referencia": "Génesis 29:20",
+       "explicacion": "Siete años le parecieron pocos días por amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe Jacob su servicio a Labán?",
+       "respuestaCorrecta": "Lo consumía el calor y la helada",
+       "distractores": [
+        "Fue un trabajo ligero con buena paga",
+        "Dormía mucho y trabajaba poco",
+        "Dejaba a sus siervos el cuidado de todo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Era responsable de todo el ganado.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob recordó que de día lo consumía el calor, de noche la helada, y el sueño huía de sus ojos: era responsable de las ovejas y pagaba cada pérdida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 10:11, ¿qué hace el buen pastor por sus ovejas?",
+       "respuestaCorrecta": "Da su vida por ellas",
+       "distractores": [
+        "Las abandona ante el peligro",
+        "Las vende a precio de mercado",
+        "Las deja sin cuidado"
+       ],
+       "referencia": "Juan 10:11",
+       "explicacion": "El asalariado huye ante el lobo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los años de Jacob con Labán:",
+       "secuenciaCorrecta": [
+        "Trabajó siete años por Raquel",
+        "Labán lo engañó con Lea y le exigió otros siete",
+        "Cuidó los rebaños con fidelidad durante veinte años",
+        "Labán envidió su prosperidad y cambió su salario"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Labán retuvo la dote de sus hijas.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob sirvió siete años por Raquel y fue engañado con Lea; trabajó otros siete y completó veinte años de servicio fiel, mientras Labán cambiaba su salario y envidiaba su prosperidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El regreso",
+     "jefe": "EL MIEDO A LA PERSECUCIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una caravana que cruza un río de noche con una sombra amenazante detrás.",
+      "mentira": "«Cada uno por su cuenta: nadie te protegerá del poder del fuerte.»",
+      "comoVencerlo": "Dios se interpuso y habló a Labán en sueños para proteger a Jacob (Gn 31:24)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Dios a Jacob cuando Labán se volvió hostil?",
+       "respuestaCorrecta": "Volver a la tierra de sus padres",
+       "distractores": [
+        "Quedarse con Labán hasta que se reconciliaran",
+        "Huir hacia Egipto con sus rebaños",
+        "Esperar un año antes de partir"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Jacob consultó a Dios antes de huir.",
+       "pergamino": "Paráfrasis del capítulo 17: En un sueño Dios contestó a Jacob: «Vuélvete a la tierra de tus padres y a tu parentela; que yo seré contigo». Así encontró ocasión de marcharse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 31:24):\n«Y vino Dios á Labán Arameo en ____ aquella noche, y le dijo: Guárdate que…»",
+       "respuestaCorrecta": "sueños",
+       "distractores": [
+        "visiones",
+        "rayos",
+        "ángeles"
+       ],
+       "referencia": "Génesis 31:24",
+       "explicacion": "Dios advirtió a Labán que no hablara mal a Jacob."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no hizo Labán daño a Jacob, aunque lo alcanzó?",
+       "respuestaCorrecta": "Porque Dios se interpuso",
+       "distractores": [
+        "Porque tenía más compasión de lo esperado",
+        "Porque sus hijos lo detuvieron",
+        "Porque Jacob pagó un rescate"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Poder tenía en su mano, pero Dios lo guardó.",
+       "pergamino": "Paráfrasis del capítulo 17: Labán admitió que tenía poder para hacerles mal, pero el Dios de Jacob le habló la noche anterior y le dijo que no hablara a Jacob descomedidamente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Ezequiel 34:16, ¿qué promete hacer Dios por la oveja perdida?",
+       "respuestaCorrecta": "Buscarla",
+       "distractores": [
+        "Dejarla",
+        "Venderla",
+        "Olvidarla"
+       ],
+       "referencia": "Ezequiel 34:16",
+       "explicacion": "Cristo es el pastor principal que cuida a sus ovejas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la huida y el alcance:",
+       "secuenciaCorrecta": [
+        "Jacob buscó la dirección de Dios sobre qué hacer",
+        "Reunió sus rebaños y cruzó el Eufrates",
+        "Labán lo persiguió siete días hasta Galaad",
+        "Dios advirtió a Labán y se firmó un pacto de paz"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 17",
+       "explicacion": "Dios protegió a su siervo en la huida.",
+       "pergamino": "Paráfrasis del capítulo 17: Jacob reunió rebaños, familia y siervos y cruzó el Eufrates. Labán lo alcanzó al séptimo día, pero Dios se interpuso y se hizo un pacto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "nombre": "La noche de lucha",
+   "nombreCorto": "JACOB EN EL JABOC",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Nombre de Israel",
+   "fuente": "Capítulo 18 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Jacob venció con súplicas y se llamó Israel: así prevalece la oración perseverante.",
+   "piezaReferencia": "Génesis 32:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El regreso con miedo",
+     "jefe": "EL REMORDIMIENTO ACUSADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que repite «¿qué hiciste?» detrás de un viajero que camina de noche.",
+      "mentira": "«Nunca serás perdonado: tu pecado lo sabe todo el cielo.»",
+      "comoVencerlo": "Dios mostró a Jacob dos campamentos de ángeles para animarlo (Gn 32:2)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió a Jacob cerca de Galaad?",
+       "respuestaCorrecta": "Vio dos ejércitos de ángeles",
+       "distractores": [
+        "Esaú le envió un mensaje de bienvenida",
+        "Labán le devolvió sus bienes",
+        "Un río se abrió para dejarle pasar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Llamó al lugar Mahanaim: «los dos campamentos».",
+       "pergamino": "Paráfrasis del capítulo 18: En el camino de regreso le pareció que dos ejércitos de ángeles lo rodeaban por delante y por detrás. Jacob llamó al lugar Mahanaim, «dos campamentos»."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 32:2):\n«…dijo Jacob cuando los vió: El campo de ____ es este: y llamó el nombre de aquel…»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "Esaú",
+        "Jacob",
+        "Isaac"
+       ],
+       "referencia": "Génesis 32:2",
+       "explicacion": "Dijo: Campo de Dios es este."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué noticia aterrorizó a Jacob?",
+       "respuestaCorrecta": "Que Esaú venía con cuatrocientos",
+       "distractores": [
+        "Que Labán lo perseguía de nuevo",
+        "Que su padre Isaac había muerto",
+        "Que sus rebaños habían sido robados"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Parecía que Esaú venía a vengarse.",
+       "pergamino": "Paráfrasis del capítulo 18: Los mensajeros regresaron con la noticia de que Esaú se acercaba con cuatrocientos hombres, sin contestar el saludo amistoso. El terror se apoderó del campamento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo preparó Jacob su encuentro con Esaú?",
+       "respuestaCorrecta": "Dividió sus compañías, envió regalos y oró",
+       "distractores": [
+        "Escondió a su familia y a sus rebaños",
+        "Preparó una batalla con sus siervos armados",
+        "Huyó con sus esposas hacia el desierto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Hizo todo lo que estaba de su parte y luego pidió la protección divina.",
+       "pergamino": "Paráfrasis del capítulo 18: Jacob dividió a su gente en dos grupos, envió generosos regalos a Esaú y pidió la protección de Dios con humildad y arrepentimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de regreso de Jacob:",
+       "secuenciaCorrecta": [
+        "Salió de Mesopotamia por orden de Dios",
+        "Vio los dos ejércitos de ángeles en Mahanaim",
+        "Recibió la noticia de que Esaú venía con cuatrocientos hombres",
+        "Envió regalos y oró pidiendo protección"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Dios le dio señales de su amparo en el camino.",
+       "pergamino": "Paráfrasis del capítulo 18: Jacob regresó por mandato de Dios, vio ángeles en Mahanaim, supo que Esaú venía con cuatrocientos hombres, envió regalos y oró con humildad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La lucha en el Jaboc",
+     "jefe": "EL ÁNGEL AL ACECHO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una silueta enorme sujeta a un hombre en la oscuridad junto a un río, y ninguno cede.",
+      "mentira": "«Si te suelto, perderás la bendición; si no, perderás las fuerzas.»",
+      "comoVencerlo": "Jacob se aferró al Ángel hasta recibir la bendición: «No te dejaré si no me bendices» (Os 12:4)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era el adversario con quien luchó Jacob?",
+       "respuestaCorrecta": "Cristo, el Ángel del pacto",
+       "distractores": [
+        "Esaú, su hermano, en la oscuridad",
+        "Un salteador del desierto",
+        "Un siervo de Labán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Jacob lo reconoció cuando le tocó el muslo.",
+       "pergamino": "Paráfrasis del capítulo 18: Al amanecer, el desconocido tocó el muslo de Jacob dejándolo cojo. Entonces comprendió que había luchado con un mensajero celestial: Cristo, el Ángel del pacto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Oseas 12:4):\n«En el vientre tomó por el calcañar á su hermano, y con su fortaleza ____ al ángel.»",
+       "respuestaCorrecta": "venció",
+       "distractores": [
+        "perdió",
+        "soltó",
+        "cayó"
+       ],
+       "referencia": "Oseas 12:4",
+       "explicacion": "Jacob prevaleció sobre el Ángel con su humillación y fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jacob cuando el Ángel le dijo «Déjame»?",
+       "respuestaCorrecta": "No te dejaré si no me bendices",
+       "distractores": [
+        "Déjame ir, pues ya amanece el día",
+        "Te dejaré si me das un nuevo nombre",
+        "Suéltame y huiré de ti en seguida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Su confianza no era presuntuosa sino la de quien confía en la fidelidad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 18: Jacob contestó: «No te dejaré, si no me bendices». Era la seguridad del que confiesa su indignidad pero confía en el Dios que cumple su pacto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 32:28, ¿qué nombre recibió Jacob?",
+       "respuestaCorrecta": "Israel",
+       "distractores": [
+        "Isaac",
+        "Esaú",
+        "Benjamín"
+       ],
+       "referencia": "Génesis 32:28",
+       "explicacion": "«Porque has peleado con Dios y con los hombres, y has vencido»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la noche del Jaboc:",
+       "secuenciaCorrecta": [
+        "Jacob se quedó solo y oró con lágrimas",
+        "Un desconocido luchó con él hasta el alba",
+        "Le tocó el muslo y Jacob se aferró a él",
+        "El Ángel lo bendijo y le cambió el nombre a Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Su humillación y entrega le dieron la victoria.",
+       "pergamino": "Paráfrasis del capítulo 18: Jacob oró solo a medianoche; un desconocido luchó con él hasta el alba. Aunque le tocó el muslo, Jacob no lo soltó hasta recibir la bendición y el nuevo nombre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La reconciliación",
+     "jefe": "LA VENGANZA DE ESAÚ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un jefe de guerreros que levanta la espada y ve luz alrededor de su hermano.",
+      "mentira": "«Esaú vendrá a destruir a Jacob sin remedio.»",
+      "comoVencerlo": "Dios conmovió el corazón de Esaú y los hermanos se abrazaron (Gn 33:4)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se reconcilió Jacob con Esaú?",
+       "respuestaCorrecta": "Esaú corrió a abrazarlo",
+       "distractores": [
+        "Esaú lo atacó y Jacob huyó de nuevo",
+        "Esaú aceptó los regalos con frialdad",
+        "Esaú pidió a Jacob la primogenitura"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Dios había enviado un ángel en sueños a Esaú.",
+       "pergamino": "Paráfrasis del capítulo 18: Dios envió a Esaú un sueño en el que vio a Jacob protegido por las huestes de Dios; él ordenó no dañarlo y, al encontrarlo, corrió a abrazarlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 33:4):\n«…abrazóle, y echóse sobre su cuello, y le ____; y lloraron.»",
+       "respuestaCorrecta": "besó",
+       "distractores": [
+        "miró",
+        "dejó",
+        "habló"
+       ],
+       "referencia": "Génesis 33:4",
+       "explicacion": "Hasta los soldados de Esaú fueron conmovidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo avanzó Jacob al encuentro con Esaú?",
+       "respuestaCorrecta": "Cojo, pero con el rostro en paz",
+       "distractores": [
+        "Armado y rodeado de guerreros",
+        "Temeroso y escondido tras sus siervos",
+        "Alegre y corriendo hacia su hermano"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Su debilidad se había trocado en fortaleza.",
+       "pergamino": "Paráfrasis del capítulo 18: Jacob avanzó lento y penosamente apoyado en su cayado, pálido por la lucha, pero con el rostro iluminado de alegría y paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué descubrió Jacob sobre su pecado en la lucha?",
+       "respuestaCorrecta": "Que quiso lograr por engaño lo de Dios",
+       "distractores": [
+        "Que Dios nunca lo había perdonado",
+        "Que no había hecho ningún mal a su hermano",
+        "Que su pecado no tenía consecuencias"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Su nombre cambió porque su pecado fue perdonado.",
+       "pergamino": "Paráfrasis del capítulo 18: Se le mostró que no había confiado en las promesas de Dios y había intentado lograr por su propio esfuerzo lo que Dios habría hecho a su tiempo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación de la reconciliación:",
+       "secuenciaCorrecta": [
+        "Jacob confesó su pecado y se aferró al Ángel",
+        "Recibió la seguridad del perdón de Dios",
+        "Dios envió un sueño a Esaú que lo ablandó",
+        "Los hermanos se abrazaron y lloraron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "La paz con Dios precedió a la paz con su hermano.",
+       "pergamino": "Paráfrasis del capítulo 18: Primero Jacob obtuvo el perdón de Dios; mientras tanto Dios ablandó a Esaú con un sueño, y al encontrarse los hermanos se abrazaron y lloraron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El tiempo de angustia",
+     "jefe": "EL ACUSADOR DEL FIN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura que levanta una lista interminable de culpas ante un grupo que ora de noche.",
+      "mentira": "«Tus pecados son demasiados: no habrá perdón en el tiempo del fin.»",
+      "comoVencerlo": "El pueblo de Dios se aferrará a las promesas como Jacob, confesando y creyendo (Jer 30:7)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la noche de lucha de Jacob, según el capítulo?",
+       "respuestaCorrecta": "La prueba final del pueblo de Dios",
+       "distractores": [
+        "Un simple episodio sin relevancia futura",
+        "El castigo final de los incrédulos",
+        "El triunfo definitivo de Satanás"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Jeremías la llama «tiempo de angustia para Jacob».",
+       "pergamino": "Paráfrasis del capítulo 18: La experiencia de Jacob representa la prueba que soportará el pueblo de Dios inmediatamente antes de la segunda venida, el «tiempo de angustia para Jacob» de Jeremías 30."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 30:7):\n«…no hay otro semejante á él: tiempo de ____ para Jacob; mas de ella será librado.»",
+       "respuestaCorrecta": "angustia",
+       "distractores": [
+        "alegría",
+        "reposo",
+        "victoria"
+       ],
+       "referencia": "Jeremías 30:7",
+       "explicacion": "Pero de ella será librado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios pasará por alto mis faltas pequeñas». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Dios no tolera pecados inconfesos",
+       "distractores": [
+        "Dios ignora las faltas poco importantes",
+        "Dios solo juzga los pecados públicos",
+        "Dios tolera el mal si hay buena intención"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Los pecados confesados son borrados por la sangre de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 18: Dios demostró con Jacob que no puede sancionar ni tolerar el mal. Quienes ocultan o excusan sus pecados serán vencidos por Satanás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 22:11, ¿qué se anunciará al terminar la intercesión de Cristo?",
+       "respuestaCorrecta": "El que es injusto, sea injusto todavía",
+       "distractores": [
+        "La puerta de la gracia seguirá abierta",
+        "Todos serán salvos al fin",
+        "El tiempo de gracia será prolongado"
+       ],
+       "referencia": "Apocalipsis 22:11",
+       "explicacion": "Entonces cada destino quedará decidido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo vence el pueblo en el tiempo de angustia:",
+       "secuenciaCorrecta": [
+        "Confiesa y abandona todo pecado",
+        "Se aferra a la promesa de Dios con fe perseverante",
+        "Satanás intenta desanimarlo con sus culpas",
+        "Prevalece por los méritos de Cristo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 18",
+       "explicacion": "Las mayores victorias se ganan de rodillas.",
+       "pergamino": "Paráfrasis del capítulo 18: Como Jacob, el pueblo de Dios confiesa y abandona el pecado, se aferra a las promesas pese a las acusaciones de Satanás y prevalece por los méritos del Salvador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

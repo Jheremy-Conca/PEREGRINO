@@ -42,7 +42,7 @@ export const SPRI=5; // tamaño de cada píxel del icono
 // Textura de la pieza de una unidad: 'sp<i>' en creencias (nombre histórico) y 'sp<libro>_<i>' en los demás libros
 export const SPK=(libro,i)=>libro==='creencias'?'sp'+i:'sp'+libro+'_'+i;
 // nombre del barrio de cada libro (CATALOGO está en biblioteca.js)
-export const BARRIO={creencias:'BARRIO DE LAS MURALLAS',cc:'BARRIO DEL CAMINO',gc:'BARRIO DE LA GRAN MURALLA',dtg:'BARRIO DE GALILEA Y JERUSALÉN',pp:'BARRIO DE LOS PATRIARCAS'};
+export const BARRIO={creencias:'BARRIO DE LAS MURALLAS',cc:'BARRIO DEL CAMINO',gc:'BARRIO DE LA GRAN MURALLA',dtg:'BARRIO DE GALILEA Y JERUSALÉN',pp:'BARRIO DE LOS PATRIARCAS',hch:'BARRIO DE LA IGLESIA PRIMITIVA'};
 export function mkSion(sc){
  Object.keys(BIBLIOTECA).forEach(L=>BIBLIOTECA[L].forEach((b,bi)=>{if(!b||!b.ok)return;
   const k=SPK(L,bi);if(sc.textures.exists(k))return;

@@ -1,0 +1,1166 @@
+{
+ "_nota": "Los dibujos de jefes los hace herramientas/jefes_unicos.py. Preguntas y pergaminos son paráfrasis propia de Los hechos de los apóstoles; no se copia texto del libro.",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "El propósito de Dios para su iglesia",
+   "nombreCorto": "EL PROPÓSITO DE DIOS PARA SU IGLESIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La viña del Señor",
+   "fuente": "Capítulo 1 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "La iglesia es el medio que Dios eligió para salvar y bendecir al mundo; Israel falló como viña y los discípulos recibieron su misión.",
+   "piezaReferencia": "Efesios 3:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La iglesia de Dios",
+     "jefe": "EL ORGULLO SECTARIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión que guarda las bendiciones para sí y no mira al mundo.",
+      "mentira": "«La iglesia existe para ti, no para servir.»",
+      "comoVencerlo": "La iglesia fue organizada para servir y anunciar el evangelio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué fue organizada la iglesia?",
+       "respuestaCorrecta": "Para servir y anunciar el evangelio",
+       "distractores": [
+        "Para gobernar a las naciones",
+        "Para conservar las tradiciones antiguas del pueblo",
+        "Para aislarse del mundo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Su misión es anunciar el evangelio al mundo.",
+       "pergamino": "Paráfrasis del capítulo 1: La iglesia es el medio señalado por Dios para salvar a los hombres; fue organizada para servir."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 56:7):\n«…santidad, y los recrearé en mi casa de ____; sus holocaustos y sus sacrificios serán…»",
+       "respuestaCorrecta": "oración",
+       "distractores": [
+        "alabanza",
+        "justicia",
+        "paz"
+       ],
+       "referencia": "Isaías 56:7",
+       "explicacion": "Mi casa será llamada casa de oración de todos los pueblos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién se mostrará con el tiempo el amor de Dios por la iglesia?",
+       "respuestaCorrecta": "A los principados y potestades",
+       "distractores": [
+        "Solo a los reyes de la tierra",
+        "Solo a los sacerdotes judíos",
+        "A los que nunca oyeron de Dios"
+       ],
+       "referencia": "Efesios 3:10",
+       "explicacion": "La multiforme sabiduría de Dios se notifica por la iglesia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es la iglesia para Dios en un mundo rebelde?",
+       "respuestaCorrecta": "Su fortaleza y ciudad de refugio",
+       "distractores": [
+        "Un lugar de descanso para pocos",
+        "Un tribunal que condena al mundo",
+        "Una escuela de filosofía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Traicionarla es traicionar a quien la compró con su sangre.",
+       "pergamino": "Paráfrasis del capítulo 1: La iglesia es la fortaleza de Dios, comprada con la sangre de su Hijo unigénito."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el propósito de la iglesia:",
+       "secuenciaCorrecta": [
+        "Dios llama de las tinieblas a su luz",
+        "La iglesia recibe las riquezas de su gracia",
+        "La iglesia sirve y anuncia el evangelio",
+        "Se revela el amor de Dios a todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "La iglesia refleja su plenitud al mundo.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios llama de las tinieblas, la iglesia recibe su gracia, sirve y anuncia, y se revela el amor de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Una fuente de bendición",
+     "jefe": "EL DESIERTO ESPIRITUAL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sequía que impide que la gracia fluya a los demás.",
+      "mentira": "«Guarda para ti lo que Dios te dio.»",
+      "comoVencerlo": "Quien recibe gracia de Cristo la imparte, como el río de Ezequiel."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué figura muestra la obra de la iglesia en Ezequiel?",
+       "respuestaCorrecta": "Un río que sana las aguas",
+       "distractores": [
+        "Un muro que separa a los pueblos",
+        "Un monte cubierto de nubes",
+        "Una lámpara en el desierto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Toda alma que llega al río vive.",
+       "pergamino": "Paráfrasis del capítulo 1: La visión del río de la salud muestra la obra de la iglesia: sanidad y vida para los que se acercan."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 47:9):\n«…entrado allá estas aguas, y recibirán ____; y vivirá todo lo que entrare en este…»",
+       "respuestaCorrecta": "sanidad",
+       "distractores": [
+        "alimento",
+        "descanso",
+        "alegría"
+       ],
+       "referencia": "Ezequiel 47:9",
+       "explicacion": "Donde entren estas aguas se recibirá esto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue una fuente de vida para Egipto?",
+       "respuestaCorrecta": "José",
+       "distractores": [
+        "Moisés",
+        "Aarón",
+        "Josué"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Su integridad preservó la vida de un pueblo.",
+       "pergamino": "Paráfrasis del capítulo 1: Por la integridad de José fue preservada la vida de todo el pueblo egipcio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué salvó Dios mediante Daniel en Babilonia?",
+       "respuestaCorrecta": "La vida de todos los sabios",
+       "distractores": [
+        "El templo de Jerusalén",
+        "Las murallas de la ciudad de Babilonia entera",
+        "El tesoro del rey"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Fue una lección objetiva de bendición.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios salvó mediante Daniel la vida de los sabios de Babilonia, una lección sobre la bendición espiritual."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la bendición de Dios al mundo:",
+       "secuenciaCorrecta": [
+        "Dios escogió a Israel",
+        "Le confió los oráculos del cielo",
+        "Cristo sería levantado ante las naciones",
+        "Los que miraran vivirían"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Israel debía ser manantial de salvación.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios escogió a Israel, le confió sus oráculos, Cristo sería levantado ante las naciones y los que miraran vivirían."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La viña infructuosa",
+     "jefe": "EL FARISEO SATISFECHO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un maestro envuelto en ceremonias, convencido de su justicia.",
+      "mentira": "«Tú ya eres justo; no necesitas cambiar.»",
+      "comoVencerlo": "Los discípulos recibieron la tarea que los jefes judíos descuidaron."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Israel con sus privilegios?",
+       "respuestaCorrecta": "Los usó para su propia gloria",
+       "distractores": [
+        "Los repartió entre las naciones",
+        "Los guardó en secreto por humildad",
+        "Los entregó a los gentiles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Se aislaron del mundo.",
+       "pergamino": "Paráfrasis del capítulo 1: Israel perdió de vista su misión y usó sus ventajas para glorificarse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 5:4):\n«…ella? ¿Cómo, esperando yo que llevase ____, ha llevado uvas silvestres?»",
+       "respuestaCorrecta": "uvas",
+       "distractores": [
+        "higos",
+        "frutos",
+        "flores"
+       ],
+       "referencia": "Isaías 5:4",
+       "explicacion": "Esperaba que la viña llevase esto, pero llevó silvestres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo usaron las restricciones sobre los idólatras?",
+       "respuestaCorrecta": "Levantaron un muro de separación",
+       "distractores": [
+        "Predicaron en tierras paganas",
+        "Enseñaron la verdad a los pueblos vecinos",
+        "Las cumplieron con humildad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Las convirtieron en excusa para aislarse.",
+       "pergamino": "Paráfrasis del capítulo 1: Las restricciones eran para evitar la idolatría; ellos las usaron para edificar un muro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decían los jefes judíos de sí mismos?",
+       "respuestaCorrecta": "Que no necesitaban salvación",
+       "distractores": [
+        "Que eran pecadores como todos",
+        "Que esperaban al Mesías con ansia",
+        "Que el templo bastaba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Demasiado justos para ser salvados.",
+       "pergamino": "Paráfrasis del capítulo 1: Se creían demasiado sabios y justos, y rechazaron el honor que proviene de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Israel:",
+       "secuenciaCorrecta": [
+        "Dios plantó la viña con cuidado",
+        "Israel olvidó su santa misión",
+        "Los jefes se estancaron en la rutina",
+        "La obra pasó a los discípulos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "La misión fue encomendada a otros.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios plantó su viña, Israel olvidó su misión, los jefes se estancaron y la obra pasó a los discípulos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los atalayas de Dios",
+     "jefe": "EL DESALIENTO DEL REMANENTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que susurra que la iglesia es débil e imperfecta.",
+      "mentira": "«Eres tan débil que acabarás destruida.»",
+      "comoVencerlo": "Dios sostuvo a su iglesia en todo tiempo y su verdad triunfará."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes han constituido la iglesia desde el principio?",
+       "respuestaCorrecta": "Las almas fieles",
+       "distractores": [
+        "Los sacerdotes del templo",
+        "Los reyes de Judá",
+        "Los que nacieron en Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Dios siempre tuvo sus atalayas.",
+       "pergamino": "Paráfrasis del capítulo 1: Desde el principio las almas fieles han constituido la iglesia en la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 49:15):\n«…vientre? Aunque se olviden ellas, yo no me ____ de ti.»",
+       "respuestaCorrecta": "olvidaré",
+       "distractores": [
+        "dejaré",
+        "negaré",
+        "rechazaré"
+       ],
+       "referencia": "Isaías 49:15",
+       "explicacion": "Aunque se olviden ellas, yo no me ___ de ti."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comparación se usa para la iglesia durante los siglos oscuros?",
+       "respuestaCorrecta": "Una ciudad asentada en un monte",
+       "distractores": [
+        "Una barca sin timón",
+        "Una semilla perdida",
+        "Una vela apagada en la noche oscura"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Fue una luz visible.",
+       "pergamino": "Paráfrasis del capítulo 1: En los siglos de tinieblas espirituales fue como una ciudad asentada en un monte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ha dispuesto Dios ante cada nube que cae sobre su iglesia?",
+       "respuestaCorrecta": "Una provisión previa",
+       "distractores": [
+        "Un nuevo gobierno",
+        "Una larga tregua",
+        "Un retiro temporal de su protección"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Todo sucedió como él lo predijo.",
+       "pergamino": "Paráfrasis del capítulo 1: Ni una nube ha caído sobre ella sin que Dios hubiese hecho provisión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cuidado de Dios por su iglesia:",
+       "secuenciaCorrecta": [
+        "Dios liga a sus testigos con un pacto",
+        "Envía a sus ángeles a ministrarla",
+        "Sostiene a su pueblo en la persecución",
+        "Su verdad triunfa contra toda oposición"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 1",
+       "explicacion": "Las puertas del infierno no prevalecen.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios liga a sus testigos con un pacto, envía ángeles, sostiene en la persecución y su verdad triunfa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "La preparación de los doce",
+   "nombreCorto": "LA PREPARACIÓN DE LOS DOCE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La mesa de los doce",
+   "fuente": "Capítulo 2 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Cristo eligió a hombres humildes, los formó con su compañía y oró para que fueran uno y llevaran su mensaje con el poder del Espíritu.",
+   "piezaReferencia": "Marcos 3:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los escogidos",
+     "jefe": "LA SOBERBIA DEL SABIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un erudito altivo que mide el valor por el título y la elocuencia.",
+      "mentira": "«Solo los instruidos pueden dirigir la obra de Dios.»",
+      "comoVencerlo": "Dios escogió a hombres humildes y los dotó de su Espíritu."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes escogió Cristo para dirigir su obra?",
+       "respuestaCorrecta": "A hombres humildes y sin letras",
+       "distractores": [
+        "A los doctores del Sanedrín y a los sabios",
+        "A los oficiales de Roma",
+        "A los maestros fariseos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "No eligió erudición ni poder político.",
+       "pergamino": "Paráfrasis del capítulo 2: Pasó por alto a los maestros judíos y escogió a hombres humildes para su iglesia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 3:14):\n«Y estableció ____, para que estuviesen con él, y para enviarlos á predicar,»",
+       "respuestaCorrecta": "doce",
+       "distractores": [
+        "siete",
+        "setenta",
+        "cuarenta"
+       ],
+       "referencia": "Marcos 3:14",
+       "explicacion": "Jesús estableció este número para que estuviesen con él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué paso se dio al ordenar a los doce?",
+       "respuestaCorrecta": "Se organizó la iglesia",
+       "distractores": [
+        "Se abolió el sábado",
+        "Se fundó un reino terrenal",
+        "Se construyó un templo nuevo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Era el comienzo de la organización de la iglesia.",
+       "pergamino": "Paráfrasis del capítulo 2: Al ordenar a los doce se dio el primer paso en la organización de la iglesia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo sería proclamado el evangelio?",
+       "respuestaCorrecta": "Con el poder de Dios",
+       "distractores": [
+        "Con la sabiduría humana",
+        "Con armas y tributo",
+        "Con ceremonias antiguas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "No por la fuerza de los hombres.",
+       "pergamino": "Paráfrasis del capítulo 2: El evangelio no había de proclamarse por poder o sabiduría humana, sino por el poder de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la formación de los discípulos:",
+       "secuenciaCorrecta": [
+        "Cristo los llamó con «Seguidme»",
+        "Caminaron y comieron con él",
+        "Lo vieron enseñar y sanar",
+        "Fueron enviados como testigos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Aprendieron por la convivencia.",
+       "pergamino": "Paráfrasis del capítulo 2: Cristo los llamó, convivieron con él, lo vieron obrar y fueron enviados."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Una sola misión",
+     "jefe": "LA PARED DIVISORIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un muro de prejuicio que separa a judíos y gentiles.",
+      "mentira": "«La salvación es solo para tu nación.»",
+      "comoVencerlo": "Cristo derribó la pared y envió a sus discípulos a todos los pueblos."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quería derribar Cristo?",
+       "respuestaCorrecta": "La pared entre judíos y gentiles",
+       "distractores": [
+        "El templo de Jerusalén",
+        "El poder del imperio de Roma sobre Judea",
+        "La ley de Moisés"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Quería mostrar que el reino no tiene fronteras.",
+       "pergamino": "Paráfrasis del capítulo 2: Empezó a derribar la pared divisoria y a predicar la salvación a toda la humanidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 2:14):\n«…paz, que de ambos hizo uno, derribando la ____ intermedia de separación;»",
+       "respuestaCorrecta": "pared",
+       "distractores": [
+        "puerta",
+        "cerca",
+        "torre"
+       ],
+       "referencia": "Efesios 2:14",
+       "explicacion": "Cristo hizo de ambos pueblos uno, derribando la intermedia de separación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con el centurión de Capernaum?",
+       "respuestaCorrecta": "Cristo recompensó su fe",
+       "distractores": [
+        "Fue rechazado por ser gentil",
+        "Fue enviado a Roma",
+        "Fue puesto como juez"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Fue una lección sobre los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 2: Al recompensar la fe del centurión, Cristo enseñó que entre los despreciados había almas ansiosas de la luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué declaró Pablo sobre la humanidad ante los atenienses?",
+       "respuestaCorrecta": "Que Dios hizo de una sangre a todos",
+       "distractores": [
+        "Que Dios favorece a un solo pueblo",
+        "Que los gentiles no pueden salvarse",
+        "Que cada nación tiene su dios"
+       ],
+       "referencia": "Hechos 17:26",
+       "explicacion": "No hay castas ni aristocracia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ampliación de la mirada:",
+       "secuenciaCorrecta": [
+        "Cristo trató con samaritanos",
+        "Sanó a la hija de la cananea",
+        "Mostró que no hay castas en su reino",
+        "Envió a los discípulos a las naciones"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Se rompieron las fronteras.",
+       "pergamino": "Paráfrasis del capítulo 2: Cristo trató con samaritanos, sanó a la hija de la cananea, mostró que no hay castas y envió a las naciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Unidos en uno",
+     "jefe": "EL ESPÍRITU DE DIVISIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un susurro que enfrenta a los distintos entre sí.",
+      "mentira": "«Eres demasiado diferente para unirte con ellos.»",
+      "comoVencerlo": "La oración de Cristo los une a él y entre sí."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué rasgo tenían los discípulos?",
+       "respuestaCorrecta": "Gran diversidad de carácter",
+       "distractores": [
+        "Idéntica formación",
+        "El mismo oficio",
+        "Igual nivel de estudio y de cultura"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Eran de variados tipos.",
+       "pergamino": "Paráfrasis del capítulo 2: Eran hombres de diferentes características y hábitos, que necesitaban unidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 17:21):\n«Para que todos sean ____ cosa; como tú, oh Padre, en mí, y yo…»",
+       "respuestaCorrecta": "una",
+       "distractores": [
+        "mil",
+        "santa",
+        "nueva"
+       ],
+       "referencia": "Juan 17:21",
+       "explicacion": "Todos sean una cosa, como tú, oh Padre, en mí, y yo en ti."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo buscó Cristo la unidad de los doce?",
+       "respuestaCorrecta": "Los unió a él mismo",
+       "distractores": [
+        "Los separó por tareas",
+        "Los sometió a reglas",
+        "Les dio rangos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Su oración fue que fueran uno.",
+       "pergamino": "Paráfrasis del capítulo 2: Trató de unirlos con él mismo; su oración expresó su mayor preocupación por ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje daba Cristo antes de la cruz?",
+       "respuestaCorrecta": "Mirar al gozo del vencedor",
+       "distractores": [
+        "Temer la persecución",
+        "Esperar un reino político glorioso",
+        "Descansar de todo trabajo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "No habló de sus sufrimientos.",
+       "pergamino": "Paráfrasis del capítulo 2: No se refirió a sus sufrimientos, sino a lo que fortalecería su fe y a los goces del vencedor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la oración de Cristo:",
+       "secuenciaCorrecta": [
+        "Pidió que fueran santificados",
+        "Pidió que fueran uno",
+        "Pidió que el mundo creyera",
+        "Prometió que el Espíritu daría testimonio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Su preocupación era la unidad.",
+       "pergamino": "Paráfrasis del capítulo 2: Cristo pidió su santificación, su unidad, que el mundo creyera y prometió el Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Ovejas entre lobos",
+     "jefe": "EL MIEDO A LA PERSECUCIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que anuncia prisión y muerte a los testigos.",
+      "mentira": "«Si hablas de Cristo, lo perderás todo.»",
+      "comoVencerlo": "Cristo avisó con claridad y prometió paz, su presencia y el Consolador."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué les advirtió Cristo con claridad?",
+       "respuestaCorrecta": "Que sufrirían persecución",
+       "distractores": [
+        "Que el éxito sería inmediato",
+        "Que el mundo los aplaudiría",
+        "Que no tendrían enemigos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "No los engañó con falsas esperanzas.",
+       "pergamino": "Paráfrasis del capítulo 2: Les dijo que serían expulsados de las sinagogas, encarcelados y algunos morirían."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 16:33):\n«…tendréis aflicción: mas confiad, yo he ____ al mundo.»",
+       "respuestaCorrecta": "vencido",
+       "distractores": [
+        "dejado",
+        "cumplido",
+        "mostrado"
+       ],
+       "referencia": "Juan 16:33",
+       "explicacion": "En el mundo tendréis aflicción: mas confiad, yo he ___ al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa les hizo sobre el cielo?",
+       "respuestaCorrecta": "Prepararía lugar para ellos",
+       "distractores": [
+        "Les daría riquezas",
+        "Les daría un trono terrenal",
+        "Los llevaría sin morir"
+       ],
+       "referencia": "Juan 14:2",
+       "explicacion": "Volvería para llevarlos consigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué se refería con «mayores obras»?",
+       "respuestaCorrecta": "A una obra más amplia",
+       "distractores": [
+        "A milagros más grandes",
+        "A un poder propio",
+        "A un mayor número de leyes"
+       ],
+       "referencia": "Juan 14:12",
+       "explicacion": "Más extensión, por el Espíritu."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de los doce:",
+       "secuenciaCorrecta": [
+        "Cristo los escogió y formó",
+        "Anunció su partida y su regreso",
+        "Prometió el Consolador",
+        "Los apóstoles testificaron con poder"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 2",
+       "explicacion": "Miles se convirtieron.",
+       "pergamino": "Paráfrasis del capítulo 2: Cristo los escogió, anunció su partida, prometió el Consolador y ellos testificaron con poder."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "La gran comisión",
+   "nombreCorto": "LA GRAN COMISIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La trompeta del mensaje",
+   "fuente": "Capítulo 3 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Cristo resucitado abrió las Escrituras a sus discípulos y les dio la comisión de ir a todas las naciones, prometiendo su presencia y su regreso.",
+   "piezaReferencia": "Mateo 28:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Noche en el aposento",
+     "jefe": "LA DESESPERANZA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una oscuridad que ahoga la fe tras la cruz.",
+      "mentira": "«Todo terminó: el Maestro ya no volverá.»",
+      "comoVencerlo": "Cristo abrió su entendimiento a las Escrituras."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estaban los discípulos tras la crucifixión?",
+       "respuestaCorrecta": "Desalentados y con miedo",
+       "distractores": [
+        "Gozosos y confiados",
+        "Listos para predicar",
+        "Preparados para huir a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Se encerraron en el aposento alto.",
+       "pergamino": "Paráfrasis del capítulo 3: Aplastados por el desaliento, se reunieron en el aposento alto y atrancaron las puertas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 24:21):\n«…esperábamos que él era el que había de ____ á Israel: y ahora sobre todo esto, hoy…»",
+       "respuestaCorrecta": "redimir",
+       "distractores": [
+        "juzgar",
+        "libertar",
+        "enseñar"
+       ],
+       "referencia": "Lucas 24:21",
+       "explicacion": "Esperaban que él era el que había de ___ a Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los sorprendió su muerte?",
+       "respuestaCorrecta": "No habían creído sus palabras",
+       "distractores": [
+        "Nadie les había avisado de nada así",
+        "Estaban lejos de Jerusalén",
+        "Pensaban que era un engaño"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "No se interesaron en lo que decía del futuro.",
+       "pergamino": "Paráfrasis del capítulo 3: Jesús les había hablado, pero no se interesaron en pensar en el futuro; su muerte los sorprendió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Cristo durante cuarenta días?",
+       "respuestaCorrecta": "Los preparó para su obra",
+       "distractores": [
+        "Fundó un reino político",
+        "Viajó a Roma",
+        "Escribió el Nuevo Testamento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Les explicó las profecías.",
+       "pergamino": "Paráfrasis del capítulo 3: Durante cuarenta días los preparó, explicando lo que no habían comprendido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la recuperación de los discípulos:",
+       "secuenciaCorrecta": [
+        "Desesperaron tras la cruz",
+        "Cristo se les apareció",
+        "Les explicó las Escrituras",
+        "Su fe quedó establecida"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Comprendieron su obra.",
+       "pergamino": "Paráfrasis del capítulo 3: Los discípulos desesperaron, Cristo apareció, explicó las Escrituras y su fe quedó establecida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje de la cruz",
+     "jefe": "LA INCREDULIDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una niebla que impide ver el cumplimiento de la profecía.",
+      "mentira": "«Las profecías no se cumplieron en Jesús.»",
+      "comoVencerlo": "Cristo mostró que las profecías se habían cumplido."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Jesús sobre las profecías?",
+       "respuestaCorrecta": "Que se habían cumplido en él",
+       "distractores": [
+        "Que aún no se cumplían del todo",
+        "Que eran solo símbolos",
+        "Que hablaban de otro rey"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Eso les daba garantía.",
+       "pergamino": "Paráfrasis del capítulo 3: Les habló de las profecías sobre su venida, su rechazo y su muerte, y mostró su cumplimiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 24:46):\n«…padeciese, y resucitase de los muertos al ____ día;»",
+       "respuestaCorrecta": "tercer",
+       "distractores": [
+        "séptimo",
+        "primer",
+        "último"
+       ],
+       "referencia": "Lucas 24:46",
+       "explicacion": "Cristo padeció y resucitó de los muertos al ___ día."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía predicarse en su nombre?",
+       "respuestaCorrecta": "El arrepentimiento y el perdón",
+       "distractores": [
+        "La restauración política de Israel",
+        "El fin del templo",
+        "La victoria militar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Comenzando por Jerusalén.",
+       "pergamino": "Paráfrasis del capítulo 3: Debía predicarse en su nombre el arrepentimiento y la remisión de pecados a todas las naciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué podía decir el discípulo tras esa enseñanza?",
+       "respuestaCorrecta": "«Yo sé a quién he creído»",
+       "distractores": [
+        "«Aún dudo de todo»",
+        "«No entiendo nada»",
+        "«Que otro predique en mi lugar»"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Su fe se estableció.",
+       "pergamino": "Paráfrasis del capítulo 3: Llegaron al punto de poder decir: Yo sé a quién he creído."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de los discípulos:",
+       "secuenciaCorrecta": [
+        "Fueron testigos de su vida",
+        "Fueron testigos de su muerte",
+        "Fueron testigos de su resurrección",
+        "Debían proclamarlo al mundo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Tenían que dar testimonio.",
+       "pergamino": "Paráfrasis del capítulo 3: Fueron testigos de su vida, muerte y resurrección y debían proclamarlo al mundo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La comisión",
+     "jefe": "EL ESPÍRITU DE ESPERA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una figura que invita a los discípulos a esperar a que la gente venga.",
+      "mentira": "«Quédense en casa; el mundo vendrá a ustedes.»",
+      "comoVencerlo": "Debían ir a la gente con el mensaje, en el nombre de Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían trabajar los discípulos?",
+       "respuestaCorrecta": "Yendo ellos a la gente",
+       "distractores": [
+        "Esperando que vinieran",
+        "Solo en el templo",
+        "Solo entre los judíos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "No esperaban que la gente viniera.",
+       "pergamino": "Paráfrasis del capítulo 3: Debían ir con su mensaje, no esperar a que la gente viniera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 28:19):\n«Por tanto, id, y ____ á todos los Gentiles, bautizándolos…»",
+       "respuestaCorrecta": "doctrinad",
+       "distractores": [
+        "llamad",
+        "guardad",
+        "proclamad"
+       ],
+       "referencia": "Mateo 28:19",
+       "explicacion": "Id, y ___ a todos los gentiles, bautizándolos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nombre sería su divisa y su autoridad?",
+       "respuestaCorrecta": "El nombre de Cristo",
+       "distractores": [
+        "El nombre de Moisés",
+        "El nombre de Pedro",
+        "El nombre del templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Nada que no llevara su nombre sería reconocido.",
+       "pergamino": "Paráfrasis del capítulo 3: El nombre de Cristo era su consigna, su vínculo de unión y la fuente de su éxito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían hablar los discípulos?",
+       "respuestaCorrecta": "Con la sencillez de Cristo",
+       "distractores": [
+        "Con grandes discursos",
+        "Con lenguaje difícil",
+        "Con ostentación y gran aparato"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Cuanto menor fuera su ostentación, mayor su influencia.",
+       "pergamino": "Paráfrasis del capítulo 3: Debían hablar con la misma sencillez con que habló Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la comisión evangélica:",
+       "secuenciaCorrecta": [
+        "Ir a todas las naciones",
+        "Bautizar en el nombre divino",
+        "Enseñar a guardar sus mandamientos",
+        "Contar con su presencia siempre"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Mateo 28 resume su misión.",
+       "pergamino": "Paráfrasis del capítulo 3: Ir, bautizar, enseñar a guardar sus mandamientos y contar con su presencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Hasta lo último de la tierra",
+     "jefe": "EL SILENCIO DEL MIEDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que sugiere callar ante la oposición.",
+      "mentira": "«No vayas: no tendrás fuerzas para esa misión.»",
+      "comoVencerlo": "Recibirían el Espíritu para ser testigos hasta lo último de la tierra."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde debían comenzar su trabajo?",
+       "respuestaCorrecta": "En Jerusalén",
+       "distractores": [
+        "En Roma",
+        "En Galilea",
+        "En Antioquía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Allí había ocurrido el sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 3: Debían comenzar en Jerusalén, escenario de su sacrificio, donde muchos necesitaban oír el evangelio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 1:8):\n«…que vendrá sobre vosotros; y me sereís ____ en Jerusalem, y en toda Judea, y Samaria,…»",
+       "respuestaCorrecta": "testigos",
+       "distractores": [
+        "siervos",
+        "jueces",
+        "maestros"
+       ],
+       "referencia": "Hechos 1:8",
+       "explicacion": "Recibiréis el Espíritu Santo y me seréis ___ hasta lo último de la tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué iban a recibir antes de partir?",
+       "respuestaCorrecta": "El Espíritu Santo en su plenitud",
+       "distractores": [
+        "Un ejército de ángeles visibles",
+        "Armas espirituales físicas y visibles",
+        "Un trono real en Jerusalén"
+       ],
+       "referencia": "Lucas 24:49",
+       "explicacion": "Serían investidos de potencia de lo alto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometieron los ángeles en la ascensión?",
+       "respuestaCorrecta": "Que Jesús volvería igual",
+       "distractores": [
+        "Que otro Mesías vendría",
+        "Que el reino sería restaurado ya",
+        "Que Elías regresaría"
+       ],
+       "referencia": "Hechos 1:11",
+       "explicacion": "La esperanza de su regreso debía mantenerse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del ministerio:",
+       "secuenciaCorrecta": [
+        "Cristo dio la comisión",
+        "Llevó a los discípulos a Betania",
+        "Los bendijo y ascendió",
+        "Los ángeles prometieron su regreso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 3",
+       "explicacion": "Su regreso es la esperanza.",
+       "pergamino": "Paráfrasis del capítulo 3: Cristo dio la comisión, los llevó a Betania, los bendijo, ascendió y los ángeles prometieron su regreso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  }
+ ]
+}

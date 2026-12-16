@@ -12,9 +12,10 @@ import {abrirCuenta} from '../nube_ui.js'
 export const CATALOGO=[
  {id:'creencias',t:'LAS 28 CREENCIAS',sub:'Lo que cree la iglesia, con la Biblia abierta',col:0xf2b632,total:28,on:1,tag:'DOCTRINA'},
  {id:'cc',t:'EL CAMINO A CRISTO',sub:'Los pasos de la fe, del amor de Dios a la alegría',col:0x3fd1b0,total:13,on:1,tag:'DEVOCIONAL'},
- {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:43,on:1,tag:'HISTORIA Y PROFECÍA'},
+ {id:'pp',t:'PATRIARCAS Y PROFETAS',sub:'De la creación al reinado de David',col:0xd9a441,total:73,on:1,tag:'HISTORIA SAGRADA'},
  {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:1,tag:'VIDA DE JESÚS'},
- {id:'pp',t:'PATRIARCAS Y PROFETAS',sub:'De la creación al reinado de David',col:0xd9a441,total:73,on:1,tag:'HISTORIA SAGRADA'}];
+ {id:'hch',t:'LOS HECHOS DE LOS APÓSTOLES',sub:'La iglesia primitiva, de Pentecostés al Apocalipsis',col:0xb07cff,total:58,on:0,tag:'IGLESIA PRIMITIVA'},
+ {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:43,on:1,tag:'HISTORIA Y PROFECÍA'}];
 // avance de un libro: unidades completas (nivel 4 con estrellas) y estrellas ganadas
 export function avanceLibro(id){
  const P=PG(id);let c=0,s=0;Object.keys(P).forEach(k=>{const a=P[k]||[];if(a[3]>0)c++;s+=a.reduce((x,y)=>x+y,0)});return {c,s}}
@@ -83,19 +84,19 @@ export class Biblioteca extends Phaser.Scene{
   T(P,180,70,'BIBLIOTECA',{fontSize:'16px',color:'#f2b632'});
   T(P,180,100,'Elige un libro',{fontSize:'8px',color:'#c9b98f'});
   P.info=T(P,180,626,'',{fontSize:'8px',wordWrap:{width:320},lineSpacing:6,color:'#c9b98f'});
-  const ap=CATALOGO.length>4,paso=ap?96:112,alto=ap?88:100;
+  const ap=CATALOGO.length>4,cp=CATALOGO.length>5,paso=cp?84:ap?96:112,alto=cp?78:ap?88:100,y0=cp?152:ap?166:176,dy=cp?[-24,-7,16,30,-33,-35]:ap?[-28,-4,24,40,-36,-41]:[-28,-4,24,40,-40,-41];
   CATALOGO.forEach((e,k)=>{
-   const y=(ap?166:176)+k*paso,av=avanceLibro(e.id),on=e.on&&unidades(e.id).length>0;
+   const y=y0+k*paso,av=avanceLibro(e.id),on=e.on&&unidades(e.id).length>0;
    const r=P.add.rectangle(180,y,330,alto,on?0x251d44:0x15112a).setStrokeStyle(3,on?e.col:0x4a3f78).setInteractive({useHandCursor:true});
    P.add.rectangle(30,y,16,alto,e.col).setAlpha(on?1:.3);
-   const t=T(P,190,y-28,e.t,{fontSize:e.t.length>24?'7px':'9px',color:on?'#f4e4bc':'#8a86a0',wordWrap:{width:290},lineSpacing:4});
-   const s=T(P,190,y-4,e.sub,{fontSize:'6px',color:on?'#c9b98f':'#6a6c80',wordWrap:{width:290},lineSpacing:4});
-   T(P,340,y-(ap?36:40),e.tag||'',{fontSize:'5px',color:on?'#a79bd6':'#4a4468'}).setOrigin(1,.5);
-   if(on&&NAV.libro===e.id)T(P,48,y-41,'ÚLTIMO: '+(ETQ[e.id]==='creencia'?'CREENCIA ':'CAP. ')+(NAV.b+1),{fontSize:'6px',color:'#f2b632'}).setOrigin(0,.5);
+   const t=T(P,190,y+dy[0],e.t,{fontSize:e.t.length>24?'7px':'9px',color:on?'#f4e4bc':'#8a86a0',wordWrap:{width:290},lineSpacing:4});
+   const s=T(P,190,y+dy[1],e.sub,{fontSize:'6px',color:on?'#c9b98f':'#6a6c80',wordWrap:{width:290},lineSpacing:4});
+   T(P,340,y+dy[4],e.tag||'',{fontSize:'5px',color:on?'#a79bd6':'#4a4468'}).setOrigin(1,.5);
+   if(on&&NAV.libro===e.id)T(P,48,y+dy[5],'ÚLTIMO: '+(ETQ[e.id]==='creencia'?'CREENCIA ':'CAP. ')+(NAV.b+1),{fontSize:'6px',color:'#f2b632'}).setOrigin(0,.5);
    if(on){
-    T(P,190,y+24,av.c+'/'+e.total+' '+(ETQ[e.id]==='creencia'?'creencias':'capítulos')+' · '+av.s+' estrellas',{fontSize:'7px',color:'#3fd1b0'});
-    const w=290,x0=45;P.add.rectangle(x0+w/2,y+40,w,6,0x4a3f78);if(av.c>0)P.add.rectangle(x0+(w*av.c/e.total)/2,y+40,w*av.c/e.total,6,e.col)
-   }else T(P,190,y+30,'PRÓXIMAMENTE',{fontSize:'8px',color:'#6a6c80'});
+    T(P,190,y+dy[2],av.c+'/'+e.total+' '+(ETQ[e.id]==='creencia'?'creencias':'capítulos')+' · '+av.s+' estrellas',{fontSize:'7px',color:'#3fd1b0'});
+    const w=290,x0=45;P.add.rectangle(x0+w/2,y+dy[3],w,6,0x4a3f78);if(av.c>0)P.add.rectangle(x0+(w*av.c/e.total)/2,y+dy[3],w*av.c/e.total,6,e.col)
+   }else T(P,190,y+dy[2]+6,'PRÓXIMAMENTE',{fontSize:'8px',color:'#6a6c80'});
    r.on('pointerdown',()=>{sfx.click();if(!on){P.info.setText(e.t+': próximamente.');return}P.scene.start('Unidades',{libro:e.id})})})
  }
 }

@@ -23,6 +23,17 @@
    "fuenteDerechos": "parafrasis"
   },
   {
+   "id": "pp",
+   "titulo": "Patriarcas y profetas",
+   "subtitulo": "De la creación al reinado de David",
+   "tipo": "historico",
+   "unidades": 73,
+   "etiqueta": "CAPÍTULO",
+   "etiquetaPlural": "CAPÍTULOS",
+   "color": "0xd9a441",
+   "fuenteDerechos": "parafrasis"
+  },
+  {
    "id": "dtg",
    "titulo": "El Deseado de todas las gentes",
    "subtitulo": "La vida de Jesús, capítulo a capítulo",
@@ -34,6 +45,17 @@
    "fuenteDerechos": "parafrasis"
   },
   {
+   "id": "hch",
+   "titulo": "Los hechos de los apóstoles",
+   "subtitulo": "La iglesia primitiva, de Pentecostés al Apocalipsis",
+   "tipo": "historico",
+   "unidades": 58,
+   "etiqueta": "CAPÍTULO",
+   "etiquetaPlural": "CAPÍTULOS",
+   "color": "0xb07cff",
+   "fuenteDerechos": "parafrasis"
+  },
+  {
    "id": "gc",
    "titulo": "El conflicto de los siglos",
    "subtitulo": "El gran conflicto: de Jerusalén a la tierra nueva",
@@ -42,17 +64,6 @@
    "etiqueta": "CAPÍTULO",
    "etiquetaPlural": "CAPÍTULOS",
    "color": "0xe0603a",
-   "fuenteDerechos": "parafrasis"
-  },
-  {
-   "id": "pp",
-   "titulo": "Patriarcas y profetas",
-   "subtitulo": "De la creación al reinado de David",
-   "tipo": "historico",
-   "unidades": 73,
-   "etiqueta": "CAPÍTULO",
-   "etiquetaPlural": "CAPÍTULOS",
-   "color": "0xd9a441",
    "fuenteDerechos": "parafrasis"
   }
  ]

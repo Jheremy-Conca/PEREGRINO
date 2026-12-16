@@ -1193,6 +1193,1200 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 4,
+   "nombre": "El plan de redención",
+   "nombreCorto": "EL CORDERO INMOLADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cordero del Sacrificio",
+   "fuente": "Capítulo 4 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Cristo, el Cordero inmolado desde el principio, pagó la deuda del pecador.",
+   "piezaReferencia": "Juan 3:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El consejo de paz",
+     "jefe": "EL SILENCIO DEL CIELO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un coro de ángeles con las bocas cerradas y las arpas colgadas en un cielo gris.",
+      "mentira": "«El pecado no tiene remedio: la ley exige la vida del pecador y nada más.»",
+      "comoVencerlo": "Solo uno igual a Dios podía expiar la ley quebrantada; el amor ya tenía un plan (Ap 13:8)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en el cielo cuando el hombre cayó, según el capítulo 4?",
+       "respuestaCorrecta": "Los ángeles suspendieron sus himnos y hubo lamentos",
+       "distractores": [
+        "Los ángeles se alegraron al ver el fin del experimento",
+        "Los ángeles pidieron que se destruyera la tierra pronto",
+        "Los ángeles se retiraron de la tierra para siempre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "La caída llenó de tristeza todo el cielo.",
+       "pergamino": "Paráfrasis del capítulo 4: La caída del hombre llenó el cielo de tristeza. Los ángeles suspendieron sus himnos y por los atrios celestiales hubo lamentos por la ruina que causó el pecado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:14):\n«Gloria en las alturas á Dios, y en la tierra paz, buena ____ para con los hombres.»",
+       "respuestaCorrecta": "voluntad",
+       "distractores": [
+        "bendición",
+        "esperanza",
+        "alabanza"
+       ],
+       "referencia": "Lucas 2:14",
+       "explicacion": "El canto sobre Belén anunció la buena voluntad de Dios hacia los hombres."
+      },
+      {
+       "tipo": "quien",
+       "enunciado": "¿Quién era el único que podía satisfacer las exigencias de la ley en lugar del hombre?",
+       "respuestaCorrecta": "Cristo, igual a Dios",
+       "distractores": [
+        "Gabriel, el ángel mensajero",
+        "Adán, arrepentido y fiel",
+        "Miguel, el príncipe de los ángeles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "La ley es tan sagrada como Dios; solo uno igual a Dios podía expiar su transgresión.",
+       "pergamino": "Paráfrasis del capítulo 4: La ley quebrantada exigía la vida del pecador. Como es tan sagrada como Dios mismo, solo uno igual a Dios podía expiar su transgresión. Ninguno sino Cristo podía salvar al hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Zacarías 6:13, ¿cómo se llama el acuerdo entre el Padre y el Hijo?",
+       "respuestaCorrecta": "Consejo de paz",
+       "distractores": [
+        "Decreto de guerra",
+        "Pacto de silencio",
+        "Juicio de espera"
+       ],
+       "referencia": "Zacarías 6:13",
+       "explicacion": "Entre el Padre y el Hijo hubo un acuerdo en favor del hombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan que concibió el amor de Dios:",
+       "secuenciaCorrecta": [
+        "La ley quebrantada exigía la vida del pecador",
+        "Solo uno igual a Dios podía expiar la transgresión",
+        "Cristo intercedió ante el Padre en favor del hombre",
+        "El Padre entregó a su Hijo para salvar a los perdidos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Aun para el Rey del universo fue una lucha entregar a su Hijo.",
+       "pergamino": "Paráfrasis del capítulo 4: Ante la exigencia de la ley, solo Cristo podía responder. Intercedió largamente ante el Padre y el Padre, luchando consigo mismo, entregó a su Hijo para salvar a la raza culpable."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El costo del sacrificio",
+     "jefe": "EL REY DESTRONADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca despojado de su corona que camina descalzo entre una multitud que lo ignora.",
+      "mentira": "«Nadie dejaría su gloria por criaturas que no lo aman.»",
+      "comoVencerlo": "Cristo consintió en bajar, sufrir y morir; el amor lo llevó hasta el fin (2 Co 5:19)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer Cristo para socorrer a los tentados, según el capítulo 4?",
+       "respuestaCorrecta": "Hacerse hombre y vivir sus tentaciones",
+       "distractores": [
+        "Enviar a los ángeles para enseñarles a resistir",
+        "Mantenerse lejos del dolor y de la vergüenza humana",
+        "Aparecer en forma visible solo en los grandes días"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Para ayudar a los tentados debía ser tentado como ellos.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo dejaría su elevada posición y, humillándose como hombre, conocería por experiencia propia las tristezas y tentaciones humanas, para poder socorrer a los que fueran tentados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 2:18):\n«Porque en cuanto él mismo padeció siendo tentado, es poderoso para ____ á los que son tentados.»",
+       "respuestaCorrecta": "socorrer",
+       "distractores": [
+        "condenar",
+        "observar",
+        "abandonar"
+       ],
+       "referencia": "Hebreos 2:18",
+       "explicacion": "Cristo fue tentado para poder auxiliar a los que son tentados."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada parte del plan con lo que implicaba:",
+       "pares": [
+        [
+         "Dejar el cielo",
+         "Bajar de la gloria a la degradación"
+        ],
+        [
+         "Hacerse hombre",
+         "Conocer las tentaciones humanas"
+        ],
+        [
+         "Morir en la cruz",
+         "Soportar la culpa del mundo"
+        ],
+        [
+         "Ocultarle el rostro",
+         "Sufrir hasta la angustia del alma"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Cada paso costó al Hijo hasta lo más profundo.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo debía bajar de la pureza y gloria del cielo a la degradación de la tierra, sufrir la muerte más cruel, y cargar tanta culpa que el Padre ocultaría de él su rostro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 1:14, ¿qué son los ángeles para los herederos de la salvación?",
+       "respuestaCorrecta": "Espíritus ministradores",
+       "distractores": [
+        "Jueces implacables y severos",
+        "Mensajeros del castigo final",
+        "Testigos mudos de todo ello"
+       ],
+       "referencia": "Hebreos 1:14",
+       "explicacion": "Los ángeles ayudan a los que heredarán la salvación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de los ángeles al plan de redención:",
+       "secuenciaCorrecta": [
+        "Se postraron y se ofrecieron ellos mismos como sacrificio",
+        "Supieron que la vida de un ángel no podía pagar la deuda",
+        "Aceptaron servir y fortalecer a Cristo en su sufrimiento",
+        "Se regocijaron al saber que el hombre sería reconciliado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Solo el Creador del hombre podía redimirlo.",
+       "pergamino": "Paráfrasis del capítulo 4: Los ángeles quisieron sacrificarse, pero solo quien creó al hombre podía redimirlo. Iban a servir a Cristo y a los herederos de la salvación, y el cielo entero se llenó de regocijo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La promesa en el Edén",
+     "jefe": "EL TRIUNFO DEL ACUSADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra con sonrisa torcida que se frota las manos y señala a una pareja encorvada.",
+      "mentira": "«Ahora el hombre es mío y su Redentor caerá también.»",
+      "comoVencerlo": "En el Edén se oyó la primera promesa: el poder de Satanás será destruido (Ap 22:3)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperanza oyeron Adán y Eva antes de conocer su castigo?",
+       "respuestaCorrecta": "Que habría victoria final sobre el enemigo",
+       "distractores": [
+        "Que podrían volver al Edén en pocos años",
+        "Que no tendrían que enfrentar la muerte nunca",
+        "Que Satanás sería perdonado junto con ellos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Las palabras a la serpiente fueron una promesa para ellos.",
+       "pergamino": "Paráfrasis del capítulo 4: Antes de oír sobre el trabajo y la angustia, Adán y Eva escucharon palabras de esperanza: aunque padecerían por efecto del adversario, podrían esperar una victoria final."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 37:29):\n«Los justos ____ la tierra, y vivirán para siempre sobre ella.»",
+       "respuestaCorrecta": "heredarán",
+       "distractores": [
+        "perderán",
+        "buscarán",
+        "abandonarán"
+       ],
+       "referencia": "Salmos 37:29",
+       "explicacion": "La tierra será restaurada y será la morada eterna de los redimidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Satanás al conocer el plan de redención?",
+       "respuestaCorrecta": "Se regocijó al pensar que haría descender al Hijo",
+       "distractores": [
+        "Se arrepintió y pidió ser restaurado a su lugar",
+        "Abandonó la tierra para siempre sin más intentos",
+        "Pidió ser el primero en servir a Cristo en la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Pensó que, al tomar naturaleza humana, Cristo también podría ser vencido.",
+       "pergamino": "Paráfrasis del capítulo 4: Satanás se regocijó con sus ángeles porque por haber causado la caída podía ahora hacer descender al Hijo de Dios de su elevada posición, y pensó que también él podría ser vencido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 45:18, ¿para qué creó Dios la tierra?",
+       "respuestaCorrecta": "Para que fuese habitada",
+       "distractores": [
+        "Para que quedara vacía",
+        "Para ser destruida",
+        "Para cubrirse de desierto"
+       ],
+       "referencia": "Isaías 45:18",
+       "explicacion": "Ese propósito se cumplirá cuando sea renovada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que el plan de redención recupera:",
+       "secuenciaCorrecta": [
+        "Cristo paga la pena del pecado en la cruz",
+        "El hombre es redimido de la condenación de la ley",
+        "Cristo recupera el dominio que Adán perdió",
+        "La tierra renovada será morada eterna de los redimidos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "Todo lo que perdió el primer Adán lo recupera el segundo.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo pagó la pena, redimió al hombre y recuperó el dominio que Adán había perdido. La tierra, libre del pecado y del dolor, será la morada eterna de los redimidos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El gran conflicto y la ley",
+     "jefe": "EL ACUSADOR DE LA LEY",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un fiscal de sombras con un libro de leyes tachado que grita ante todos los mundos.",
+      "mentira": "«La ley es defectuosa y debe ser cambiada; fue clavada en la cruz.»",
+      "comoVencerlo": "La muerte de Cristo prueba que la ley es inmutable y que Dios es justo y misericordioso (Jn 12:31)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La ley fue abolida en la cruz». ¿Qué responde el capítulo 4?",
+       "respuestaCorrecta": "Si pudiera cambiarse, Cristo no habría tenido que morir",
+       "distractores": [
+        "La cruz abolió la ley porque Dios ya no la necesitaba",
+        "La ley es solo para los judíos y quedó cumplida entonces",
+        "La ley nunca existió antes de la cruz de Cristo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "La muerte de Cristo prueba que la ley es inmutable.",
+       "pergamino": "Paráfrasis del capítulo 4: Si la ley se hubiera podido cambiar, el hombre se habría salvado sin el sacrificio de Cristo. Que fuera necesaria su muerte prueba que la ley no exonerará al pecador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 12:32):\n«Y yo, si fuere ____ de la tierra, á todos traeré á mí mismo.»",
+       "respuestaCorrecta": "levantado",
+       "distractores": [
+        "arrepentido",
+        "escuchado",
+        "conducido"
+       ],
+       "referencia": "Juan 12:32",
+       "explicacion": "La cruz atrae a todos y justifica a Dios ante el universo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró el sacrificio de Cristo ante el universo?",
+       "respuestaCorrecta": "Que la ley es inmutable y Dios es justo",
+       "distractores": [
+        "Que Dios cambia su ley según las necesidades",
+        "Que Satanás tenía razón al acusar la ley divina",
+        "Que Dios no tiene interés en los otros mundos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "La cruz vindica el carácter de Dios ante todos los seres creados.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo vino para vindicar el carácter de Dios ante el universo. Su muerte justifica a Dios en su trato con la rebelión, demuestra la perpetuidad de la ley y revela la naturaleza del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 12:31, ¿qué ocurriría con el príncipe de este mundo?",
+       "respuestaCorrecta": "Sería echado fuera",
+       "distractores": [
+        "Sería coronado rey",
+        "Sería dejado en paz",
+        "Sería escuchado"
+       ],
+       "referencia": "Juan 12:31",
+       "explicacion": "La cruz decidió la suerte del acusador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desarrollo del gran conflicto hasta la cruz:",
+       "secuenciaCorrecta": [
+        "Satanás acusa a Dios y a su ley",
+        "Cristo toma la naturaleza humana y recorre su camino",
+        "Satanás revela su carácter de mentiroso y asesino",
+        "En la cruz resuena el «Consumado es» en todos los mundos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 4",
+       "explicacion": "La cruz decidió la gran contienda: Cristo es el vencedor.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo vino a la tierra, terreno que Satanás reclamaba. Satanás reveló su verdadero carácter de mentiroso y asesino, y al exclamar Cristo «Consumado es» un grito de triunfo resonó en todos los mundos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "Caín y Abel probados",
+   "nombreCorto": "ABEL, EL PASTOR FIEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Altar de Abel",
+   "fuente": "Capítulo 5 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Abel ofreció con fe el cordero que anunciaba al Salvador, y Dios lo aceptó.",
+   "piezaReferencia": "Génesis 4:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos hermanos, dos ofrendas",
+     "jefe": "EL ORGULLO DEL LABRADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre fuerte levanta un altar de frutas con el ceño fruncido y los brazos cruzados.",
+      "mentira": "«Mi trabajo basta; no necesito un cordero ni un salvador.»",
+      "comoVencerlo": "Dios pidió sangre derramada como señal de fe en el Redentor; Abel obedeció (Gn 4:4)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué se diferenciaban Caín y Abel, según el capítulo 5?",
+       "respuestaCorrecta": "Abel aceptó la redención; Caín murmuró contra Dios",
+       "distractores": [
+        "Abel conocía el plan de Dios y Caín no lo había oído nunca",
+        "Abel era el mayor y Caín el menor entre los hijos de Adán",
+        "Abel era rico y Caín pobre, y por eso Dios los trató distinto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Los dos conocían el plan, pero sus corazones eligieron caminos distintos.",
+       "pergamino": "Paráfrasis del capítulo 5: Abel tenía lealtad a Dios, veía justicia y misericordia en su trato y aceptaba la redención. Caín abrigaba rebelión y murmuraba contra Dios por la maldición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:4, ¿por medio de qué ofreció Abel un sacrificio mayor que Caín?",
+       "respuestaCorrecta": "Por la fe",
+       "distractores": [
+        "Por sus muchas riquezas",
+        "Por la edad que tenía",
+        "Por la fuerza de su brazo"
+       ],
+       "referencia": "Hebreos 11:4",
+       "explicacion": "La fe hizo mayor el sacrificio de Abel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Abel conforme a las instrucciones del Señor?",
+       "respuestaCorrecta": "Un sacrificio de su ganado",
+       "distractores": [
+        "Los primeros frutos de la tierra",
+        "Incienso y aceite de oliva",
+        "Una ofrenda de pan y vino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "La sangre derramada anunciaba al Cordero que vendría.",
+       "pergamino": "Paráfrasis del capítulo 5: Abel presentó un sacrificio de su ganado, conforme a las instrucciones del Señor. Descendió fuego del cielo y consumió la víctima."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 4:4, ¿qué hizo Jehová con Abel y su ofrenda?",
+       "respuestaCorrecta": "Miró con agrado",
+       "distractores": [
+        "Los ignoró por completo",
+        "Los reprendió con dureza",
+        "Los rechazó a ambos"
+       ],
+       "referencia": "Génesis 4:4",
+       "explicacion": "Dios respondió con una señal de aceptación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que ocurrió en las ofrendas de los hermanos:",
+       "secuenciaCorrecta": [
+        "Ambos levantaron altares y trajeron ofrenda",
+        "Abel ofreció un cordero según la orden de Dios",
+        "Descendió fuego del cielo y consumió la víctima",
+        "Caín no tuvo señal de aceptación para sus frutos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Caín obedeció solo en parte y omitió lo esencial.",
+       "pergamino": "Paráfrasis del capítulo 5: Los dos hermanos levantaron altares semejantes. Abel trajo un sacrificio del ganado y el cielo respondió con fuego. Caín presentó solo frutos y no hubo señal de aceptación."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La obediencia parcial",
+     "jefe": "EL ARREPENTIMIENTO AUSENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un altar sin sangre ni humo, adornado con flores marchitas y una nota que dice «mérito propio».",
+      "mentira": "«Obedecí en lo que quise, y eso debería bastar a Dios.»",
+      "comoVencerlo": "Caín omitió lo esencial: reconocer que necesitaba un Salvador (Hch 4:12)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué omitió Caín en su ofrenda, según el capítulo 5?",
+       "respuestaCorrecta": "Reconocer que necesitaba un Salvador",
+       "distractores": [
+        "El altar que debía construir con piedras",
+        "Los frutos más selectos de su cosecha",
+        "El diezmo que debía llevar a Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Obedeció en parte y dejó fuera lo esencial.",
+       "pergamino": "Paráfrasis del capítulo 5: Caín obedeció al construir el altar y al traer una ofrenda, pero rindió una obediencia parcial. Omitió el reconocimiento de que necesitaba un Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hechos 4:12, ¿en quién hay salvación?",
+       "respuestaCorrecta": "Solo en el nombre de Cristo",
+       "distractores": [
+        "En cualquier nombre que el hombre elija",
+        "En los méritos de sus propias obras",
+        "En la sabiduría de los más ancianos"
+       ],
+       "referencia": "Hechos 4:12",
+       "explicacion": "No hay otro nombre dado a los hombres en que podamos ser salvos."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada actitud con la persona que la mostró:",
+       "pares": [
+        [
+         "Murmuración e incredulidad",
+         "Caín, ante el sacrificio prometido"
+        ],
+        [
+         "Fe en la sangre del Cordero",
+         "Abel, ante la expiación"
+        ],
+        [
+         "Depender de sí mismo",
+         "Caín, con su ofrenda de frutos"
+        ],
+        [
+         "Dependencia del Salvador",
+         "Abel, con su víctima inmolada"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Dos clases de adoradores: los que dependen del sacrificio y los que confían en sí mismos.",
+       "pergamino": "Paráfrasis del capítulo 5: Caín confió en sus méritos y presentó su obra como un favor a Dios. Abel veía su pecado y, en la sangre derramada, contemplaba el sacrificio de Cristo en el Calvario."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la historia de Caín sobre la humanidad sin Cristo?",
+       "respuestaCorrecta": "Que tiende a descender hacia lo satánico",
+       "distractores": [
+        "Que puede regenerarse a sí misma con esfuerzo",
+        "Que mejora con el tiempo, la educación y el progreso",
+        "Que puede alcanzar el favor de Dios por sus obras"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "La humanidad no tiene poder para regenerarse a sí misma.",
+       "pergamino": "Paráfrasis del capítulo 5: Caín demuestra lo que será el hombre sin Cristo: la humanidad no tiene poder para regenerarse; no tiende a subir hacia lo divino sino a descender hacia lo satánico."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el contraste entre los dos adoradores:",
+       "secuenciaCorrecta": [
+        "Los dos reconocieron que Dios demandaba adoración",
+        "Abel trajo la víctima y confió en la expiación futura",
+        "Caín trajo su propio producto y confió en sus méritos",
+        "Solo la ofrenda de Abel recibió testimonio de justicia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "No hubo elección arbitraria: cada uno eligió.",
+       "pergamino": "Paráfrasis del capítulo 5: Ambos eran pecadores y adoradores. Abel eligió fe y obediencia, trayendo el cordero. Caín escogió incredulidad y rebelión. Todo dependió de esta elección."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El odio al justo",
+     "jefe": "EL ESPÍRITU DE CAÍN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura encapuchada que sostiene una piedra y mira con odio la luz de una tienda.",
+      "mentira": "«Los que obedecen me acusan; hay que silenciarlos.»",
+      "comoVencerlo": "Caín mató a Abel porque las obras de su hermano eran justas (1 Jn 3:12)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué mató Caín a Abel, según el capítulo 5?",
+       "respuestaCorrecta": "Porque sus obras eran malas y las de Abel justas",
+       "distractores": [
+        "Porque Abel le había quitado su herencia familiar",
+        "Porque Abel lo acusó injustamente ante sus padres",
+        "Porque Abel se había apoderado de su tierra labrada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "La vida fiel de Abel era un reproche perpetuo para Caín.",
+       "pergamino": "Paráfrasis del capítulo 5: Caín odió y mató a su hermano no porque Abel le hubiera hecho mal, sino por las obras de cada uno. La vida de obediencia de Abel era un perpetuo reproche para Caín."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Juan 3:20, ¿por qué aborrece la luz todo el que hace lo malo?",
+       "respuestaCorrecta": "Para que sus obras no sean reprendidas",
+       "distractores": [
+        "Porque la luz le impide ver con claridad",
+        "Porque la luz lo cansa y le quita las fuerzas",
+        "Porque la luz es poco útil en su vida diaria"
+       ],
+       "referencia": "Juan 3:20",
+       "explicacion": "La luz de los fieles deja al descubierto los pecados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Abel a Caín al defender a Dios?",
+       "respuestaCorrecta": "La misericordia de Dios con sus padres",
+       "distractores": [
+        "Que Dios aceptaba solo a los primogénitos",
+        "Que Dios había creado primero a los animales",
+        "Que sus padres no habían pecado nunca en el Edén"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Abel defendió con mansedumbre la justicia y la bondad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 5: Abel le recordó la infinita misericordia de Dios al perdonar la vida a sus padres cuando pudo castigarlos con la muerte, e insistió en que Dios los amaba pues entregaría a su Hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 12:11, ¿cómo vencieron los fieles a la serpiente antigua?",
+       "respuestaCorrecta": "Por la sangre del Cordero y su testimonio",
+       "distractores": [
+        "Por su propia fuerza y la ayuda de sus amigos",
+        "Por sus riquezas y la sabiduría de su generación",
+        "Por el silencio y la huida de los perseguidores"
+       ],
+       "referencia": "Apocalipsis 12:11",
+       "explicacion": "Todo mártir de Jesús murió vencedor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo creció la ira de Caín:",
+       "secuenciaCorrecta": [
+        "Su ofrenda fue desechada y no hubo aceptación",
+        "Dios lo amonestó: «el pecado está a la puerta»",
+        "Caín se quejó de Dios y envidió a Abel",
+        "Cegado por la ira, dio muerte a su hermano"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Dios razonó con Caín antes de que cayera.",
+       "pergamino": "Paráfrasis del capítulo 5: Dios condescendió en razonar con Caín y le dijo que el pecado estaba a la puerta. En vez de reconocer su culpa, se quejó de la injusticia de Dios, envidió a Abel y lo mató."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Sentencia y lección para el universo",
+     "jefe": "EL PECADOR INMORTAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una figura que se arrastra por mil años de ruina sin poder morir ni arrepentirse.",
+      "mentira": "«Si Dios hubiera perdonado más tiempo, el mundo habría mejorado.»",
+      "comoVencerlo": "La paciencia con Caín mostró lo que habría pasado si el pecador viviera para siempre (Gn 6:5)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios fue cruel al acortar la vida de los pecadores». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Fue una bendición que frenó una carrera de iniquidad",
+       "distractores": [
+        "Fue un castigo sin ninguna lección para el universo",
+        "Fue un acto que Dios lamentó después de realizarlo",
+        "Fue un error de Dios por haberlos creado al principio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "Cuanto más tiempo vivían, más réprobos se tornaban.",
+       "pergamino": "Paráfrasis del capítulo 5: La sentencia que acortaba una carrera de iniquidad desenfrenada y libraba al mundo de la influencia de los endurecidos fue una bendición más bien que una maldición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 6:5, ¿cómo era todo designio del corazón humano antes del diluvio?",
+       "respuestaCorrecta": "Solo el mal de continuo",
+       "distractores": [
+        "Tibio, pero con buenas intenciones",
+        "Dividido entre el bien y el mal",
+        "Mejor que el de las edades anteriores"
+       ],
+       "referencia": "Génesis 6:5",
+       "explicacion": "La maldad del mundo antediluviano era total y constante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección dio Dios al perdonar la vida del primer asesino?",
+       "respuestaCorrecta": "Mostró el resultado de un pecador inmortal",
+       "distractores": [
+        "Mostró que Dios no se interesa por los asesinos",
+        "Mostró que la muerte no es consecuencia del pecado",
+        "Mostró que la ley de Dios es solo para los fieles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "La paciencia de Dios solo inducía a los impíos a ser más audaces.",
+       "pergamino": "Paráfrasis del capítulo 5: La historia de Caín y sus descendientes demostró cuál habría sido el resultado de permitir que el pecador viviera siempre y siguiera su rebelión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Apocalipsis 15:3, ¿cómo son los caminos del Rey de los santos?",
+       "respuestaCorrecta": "Justos y verdaderos",
+       "distractores": [
+        "Ocultos y severos",
+        "Cambiantes y ligeros",
+        "Lentos y confusos"
+       ],
+       "referencia": "Apocalipsis 15:3",
+       "explicacion": "Al final el universo entero reconocerá su justicia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la manera en que Dios obra con el mal:",
+       "secuenciaCorrecta": [
+        "Ve el fin desde el principio y traza planes de largo alcance",
+        "Deja que la rebelión muestre su verdadera naturaleza",
+        "Revela su justicia y su misericordia a todo el universo",
+        "Al final todos reconocerán que sus caminos son justos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 5",
+       "explicacion": "La justicia de Dios será reconocida por todos al final.",
+       "pergamino": "Paráfrasis del capítulo 5: Dios ve el fin desde el principio. Se propuso no solo aplastar la rebelión, sino demostrar su naturaleza. Su plan revela su justicia y misericordia, y todos reconocerán al final su justicia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "nombre": "Set y Enoc",
+   "nombreCorto": "ENOC, EL QUE ANDUVO CON DIOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Puerta de la Ciudad Santa",
+   "fuente": "Capítulo 6 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "Enoc anduvo con Dios y fue llevado sin ver la muerte.",
+   "piezaReferencia": "Génesis 5:24",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos linajes sobre la tierra",
+     "jefe": "EL CAMINO DE CAÍN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un constructor de ciudades que da la espalda al cielo y cuenta monedas bajo una torre.",
+      "mentira": "«Lo importante es el progreso terrenal; el sábado y la promesa no cuentan.»",
+      "comoVencerlo": "Los hijos de Set se consideraron peregrinos que buscaban una patria mejor (Heb 11:13)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa el nombre Set y quién era él, según el capítulo 6?",
+       "respuestaCorrecta": "«Señalado»: heredero de la promesa divina",
+       "distractores": [
+        "«Sabio»: el primer maestro de la humanidad",
+        "«Fuerte»: el primer constructor de ciudades",
+        "«Fiel»: el primer sacerdote de los ángeles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Set fue el heredero de la promesa en lugar de Abel.",
+       "pergamino": "Paráfrasis del capítulo 6: Set significa «señalado» o «compensación». Adán tuvo otro hijo que debía ser el heredero de la promesa divina, la primogenitura espiritual, en lugar de Abel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué heredó Set de sus padres, según el capítulo 6?",
+       "respuestaCorrecta": "Naturaleza caída y conocimiento del Redentor",
+       "distractores": [
+        "La naturaleza santa de Adán antes de la caída",
+        "Un carácter sin inclinaciones hacia el mal",
+        "La promesa de vivir sin conocer la muerte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Adán fue creado sin pecado; Set heredó la naturaleza caída.",
+       "pergamino": "Paráfrasis del capítulo 6: Adán fue creado a semejanza de Dios; Set, como Caín, heredó la naturaleza caída. Pero recibió el conocimiento del Redentor y la instrucción acerca de la justicia."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada descendencia con lo que buscó:",
+       "pares": [
+        [
+         "Los hijos de Caín",
+         "Riquezas y placer en la tierra maldita"
+        ],
+        [
+         "Los hijos de Set",
+         "Una patria mejor, la celestial"
+        ],
+        [
+         "Lamec, el de Caín",
+         "Poligamia y cínica jactancia"
+        ],
+        [
+         "Los fieles de Set",
+         "Guardar el sábado y adorar al Creador"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Las dos clases se distinguían cada vez más.",
+       "pergamino": "Paráfrasis del capítulo 6: Los de Caín destacaron en el progreso terrenal y se opusieron a Dios. Los de Set vivían como peregrinos, buscando la patria celestial y honrando el sábado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 4:26, ¿qué comenzaron a hacer los hombres en tiempos de Enós?",
+       "respuestaCorrecta": "Llamarse del nombre de Jehová",
+       "distractores": [
+        "Construir ciudades fortificadas",
+        "Ofrecer incienso en los montes",
+        "Guardar un nuevo calendario"
+       ],
+       "referencia": "Génesis 4:26",
+       "explicacion": "Se hizo visible la división entre dos clases de hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se fue perdiendo la separación entre los dos linajes:",
+       "secuenciaCorrecta": [
+        "Los hijos de Set vivieron separados en las montañas",
+        "Los de Caín se esparcieron por los valles",
+        "Los hijos de Set se mezclaron poco a poco con ellos",
+        "Se unieron en matrimonio y perdieron su carácter santo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "La mezcla produjo los peores resultados.",
+       "pergamino": "Paráfrasis del capítulo 6: Mientras duró la separación, los hijos de Set mantuvieron el culto puro. Poco a poco se mezclaron con los de los valles, se casaron con ellas y perdieron su carácter santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El testigo de Adán",
+     "jefe": "LA CORRIENTE DEL MAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un río oscuro que arrastra a los fieles mientras un anciano grita desde la orilla.",
+      "mentira": "«Nadie escucha ya al anciano; el pecado no tiene remedio.»",
+      "comoVencerlo": "Adán instruyó a sus descendientes con fidelidad, aunque pocos prestaron atención (Ro 1:28)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Adán durante casi mil años, según el capítulo 6?",
+       "respuestaCorrecta": "Instruyó a sus descendientes y frenó el mal",
+       "distractores": [
+        "Se retiró a vivir solo en las montañas del Edén",
+        "Dejó de hablar de lo que había visto en el huerto",
+        "Se dedicó a construir una ciudad cerca del paraíso"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Repitió lo que Dios le había revelado a nueve generaciones.",
+       "pergamino": "Paráfrasis del capítulo 6: Adán trató con toda fidelidad de poner coto a la corriente del mal. Atesoró lo revelado y lo repitió a las generaciones, describiendo el paraíso, la caída y la salvación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vio Adán su sentencia de muerte al final de su vida?",
+       "respuestaCorrecta": "Como una misericordia al fin de su dolor",
+       "distractores": [
+        "Como una injusticia que Dios debía revertir",
+        "Como un castigo que solo temía por su familia",
+        "Como un hecho que nunca llegó a comprender"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Después de ver los resultados del pecado, la muerte le pareció misericordia.",
+       "pergamino": "Paráfrasis del capítulo 6: Aunque al principio le pareció terrible, tras casi mil años de ver los resultados del pecado Adán consideró una misericordia que Dios pusiera fin a su vida de sufrimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo la era antediluviana?",
+       "respuestaCorrecta": "Una edad de grandes luces",
+       "distractores": [
+        "Una edad de barbarie y total ignorancia",
+        "Una era sin ningún testimonio de Dios",
+        "Una edad en que nadie conocía al Creador"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Los hombres tenían gran vigor físico y mental y excelentes ventajas religiosas.",
+       "pergamino": "Paráfrasis del capítulo 6: El mundo antediluviano no fue una era de ignorancia y barbarie, sino de grandes luces: los hombres tenían oportunidad de alto desarrollo moral e intelectual."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Romanos 1:28, ¿qué hizo Dios con quienes no quisieron tenerlo en su noticia?",
+       "respuestaCorrecta": "Los entregó a una mente depravada",
+       "distractores": [
+        "Los envió ángeles a corregirlos y guiarlos",
+        "Los dejó sin ley y sin juicio alguno",
+        "Los cubrió con su misericordia total"
+       ],
+       "referencia": "Romanos 1:28",
+       "explicacion": "Rechazar a Dios deja la mente entenebrecida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las ventajas de la época antediluviana:",
+       "secuenciaCorrecta": [
+        "Adán había presenciado nueve siglos de acontecimientos",
+        "Siete generaciones vivieron contemporáneamente",
+        "La puerta del Edén custodiada confirmaba la historia",
+        "Los fieles tuvieron a Cristo y a los ángeles por maestros"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Nadie pudo dudar de la existencia y autoridad de Dios mientras Adán vivió.",
+       "pergamino": "Paráfrasis del capítulo 6: Adán comunicó lo aprendido; siete generaciones coexistieron; el Edén guardado por querubines seguía a la vista, y los fieles tuvieron a Cristo y a los ángeles como maestros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Andar con Dios",
+     "jefe": "EL ERMITAÑO FALSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre sentado en una cueva oscura, de espaldas a una ciudad que pide ayuda.",
+      "mentira": "«Para andar con Dios hay que huir del mundo y vivir aislado.»",
+      "comoVencerlo": "Enoc anduvo con Dios en los deberes de cada día, como esposo, padre y ciudadano (Am 3:3)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambió en Enoc después del nacimiento de su primer hijo?",
+       "respuestaCorrecta": "Alcanzó una unión más íntima con Dios",
+       "distractores": [
+        "Dejó de cumplir sus deberes familiares",
+        "Se aisló de todos los hombres para siempre",
+        "Perdió interés en las promesas divinas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Aprendió del amor de su hijo el amor de Dios por el hombre.",
+       "pergamino": "Paráfrasis del capítulo 6: Después del nacimiento de su primer hijo, Enoc alcanzó una experiencia más elevada y fue atraído a más íntima relación con Dios, aprendiendo el maravilloso amor de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Amós 3:3):\n«¿Andarán dos juntos, si no estuvieren de ____?»",
+       "respuestaCorrecta": "concierto",
+       "distractores": [
+        "designios",
+        "propósito",
+        "compañero"
+       ],
+       "referencia": "Amós 3:3",
+       "explicacion": "Caminar juntos exige estar de acuerdo con Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era el andar de Enoc con Dios, según el capítulo?",
+       "respuestaCorrecta": "En los deberes de cada día",
+       "distractores": [
+        "Solo en visiones y éxtasis espirituales",
+        "Solo en los momentos de gran predicación",
+        "Solo en la soledad de la montaña"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "No se aisló como ermitaño: fue fiel como esposo, padre, amigo y ciudadano.",
+       "pergamino": "Paráfrasis del capítulo 6: El andar de Enoc con Dios no era en arrobamiento o visión, sino en el cumplimiento de los deberes de su vida diaria. No se convirtió en ermitaño."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:8, ¿quiénes verán a Dios?",
+       "respuestaCorrecta": "Los de limpio corazón",
+       "distractores": [
+        "Los de gran inteligencia",
+        "Los de mucha riqueza",
+        "Los de rostro sereno"
+       ],
+       "referencia": "Mateo 5:8",
+       "explicacion": "Enoc buscó pureza de alma durante tres siglos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida espiritual de Enoc:",
+       "secuenciaCorrecta": [
+        "Pasaba tiempo en oración y meditación a solas",
+        "Dios le reveló el diluvio y el plan de redención",
+        "Predicó la justicia y condenó el pecado",
+        "Su rostro reflejaba cada vez más la imagen divina"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "La oración fue el aliento de su alma.",
+       "pergamino": "Paráfrasis del capítulo 6: Enoc apartaba tiempos para estar a solas con Dios. Allí recibió revelaciones; luego salía a predicar la justicia, y su rostro reflejaba la luz del cielo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Profeta del juicio y traslación",
+     "jefe": "LA MUERTE COMO FIN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una tumba cerrada con una lápida que dice «nada más» frente a un cielo sin nubes.",
+      "mentira": "«Los justos y los impíos acaban igual: en polvo.»",
+      "comoVencerlo": "Enoc vio la venida de Cristo y fue trasladado: Dios premia a quienes lo buscan (Heb 11:6)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Con la muerte todos acaban igual». ¿Qué mostró la traslación de Enoc?",
+       "respuestaCorrecta": "Que hay premio para los justos",
+       "distractores": [
+        "Que los justos no mueren y los impíos viven siempre",
+        "Que Dios ya había abolido el castigo del pecado",
+        "Que la muerte no es consecuencia del pecado de Adán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Enoc fue evidencia de que existe galardón para los obedientes.",
+       "pergamino": "Paráfrasis del capítulo 6: Mediante la traslación de Enoc el Señor enseñó que hay premio para los justos y castigo para los impíos, que se puede obedecer la ley y que vendrá la vida y la inmortalidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Judas 14, ¿con quiénes vendría el Señor a hacer juicio?",
+       "respuestaCorrecta": "Con sus santos millares",
+       "distractores": [
+        "Con los ejércitos de los reyes",
+        "Con las tribus de los pueblos de la tierra",
+        "Con los profetas de las edades pasadas"
+       ],
+       "referencia": "Judas 14",
+       "explicacion": "Enoc anunció la venida del Señor con sus santos millares."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció Enoc en su visión profética?",
+       "respuestaCorrecta": "Cristo viniendo en gloria a juzgar",
+       "distractores": [
+        "El nacimiento de un gran rey en Israel",
+        "La división de la tierra entre sus hijos",
+        "El fin de la ley y del culto a Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Enoc vio a los justos coronados y a los impíos destruidos.",
+       "pergamino": "Paráfrasis del capítulo 6: Enoc vio la muerte de Cristo y su venida en gloria con todos los ángeles para rescatar a su pueblo; vio a los justos coronados de gloria y a los impíos destruidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:5, ¿qué le sucedió a Enoc por la fe?",
+       "respuestaCorrecta": "Fue traspuesto para no ver muerte",
+       "distractores": [
+        "Fue enterrado con gran honra",
+        "Fue enviado a predicar a otras tierras",
+        "Fue guardado por un ángel de la ley"
+       ],
+       "referencia": "Hebreos 11:5",
+       "explicacion": "Tuvo testimonio de haber agradado a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la vida de Enoc:",
+       "secuenciaCorrecta": [
+        "Enoc anduvo con Dios trescientos años",
+        "Su comunión se hizo más y más estrecha",
+        "Dios lo llevó consigo por las puertas de la ciudad santa",
+        "Enoc fue el primer hombre que llegó al cielo sin morir"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 6",
+       "explicacion": "Su traslación fue prefigura de los justos vivos de los últimos días.",
+       "pergamino": "Paráfrasis del capítulo 6: Después de tres siglos de andar con Dios, su comunión se hizo tan íntima que Dios lo llevó consigo. Enoc fue el primero de los hombres que entró en la santa ciudad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

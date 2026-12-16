@@ -8222,6 +8222,1157 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 22,
+   "nombre": "Moisés",
+   "nombreCorto": "MOISÉS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La zarza que ardía",
+   "fuente": "Capítulo 22 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Dios llamó a Moisés desde la zarza: el que se sabe débil es el que confía en el poder divino.",
+   "piezaReferencia": "Éxodo 3:5",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El nuevo rey",
+     "jefe": "EL OLVIDO INGRATO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey sentado entre planos de ciudades que borra de su memoria al gobernador que salvó a su pueblo.",
+      "mentira": "«Aquel que nos dio pan ya no importa: esclavicemos a sus hijos.»",
+      "comoVencerlo": "Las parteras temieron a Dios y no cumplieron el decreto de dar muerte a los niños."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué temía el nuevo rey de Egipto de los israelitas?",
+       "respuestaCorrecta": "Que se aliaran al enemigo",
+       "distractores": [
+        "Que adoraran a los dioses de Egipto",
+        "Que pidieran tierras en Canaán",
+        "Que dejaran de pagar tributo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Eran numerosos y vivían como un pueblo distinto.",
+       "pergamino": "Paráfrasis del capítulo 22: Los israelitas se habían multiplicado y mantenido como raza distinta; el rey temía que en caso de guerra se unieran con los enemigos de Egipto y pelearan contra él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 1:8):\n«…nuevo rey sobre Egipto, que no conocía á ____; el cual dijo á su pueblo:»",
+       "respuestaCorrecta": "José",
+       "distractores": [
+        "Moisés",
+        "Abrahán",
+        "Aarón"
+       ],
+       "referencia": "Éxodo 1:8",
+       "explicacion": "Se levantó un nuevo rey que no conocía a José."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el rey no expulsó a los israelitas?",
+       "respuestaCorrecta": "Eran obreros útiles para sus obras",
+       "distractores": [
+        "Las leyes se lo prohibían a Moisés",
+        "Jetro lo había impedido en Madián",
+        "Temía una plaga de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Los necesitaba para sus palacios y templos.",
+       "pergamino": "Paráfrasis del capítulo 22: Las leyes prohibían expulsarlos y muchos eran obreros capacitados que contribuían a la riqueza; el rey los necesitaba para sus palacios y templos y los esclavizó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Éxodo 1:17, ¿qué hicieron las parteras con el mandato real?",
+       "respuestaCorrecta": "Temieron a Dios",
+       "distractores": [
+        "Lo cumplieron en secreto",
+        "Se lo contaron a los ancianos",
+        "Huyeron de la ciudad"
+       ],
+       "referencia": "Éxodo 1:17",
+       "explicacion": "Dios las hizo prosperar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la opresión de Israel:",
+       "secuenciaCorrecta": [
+        "Murió José y su generación",
+        "Se levantó un rey que no lo conocía",
+        "Los israelitas fueron esclavizados con tributos",
+        "Faraón ordenó echar al río a los niños varones"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Satanás quería frustrar al libertador prometido.",
+       "pergamino": "Paráfrasis del capítulo 22: Tras la muerte de José, un nuevo rey esclavizó a Israel y, al ver que seguía creciendo, mandó echar al río a los niños hebreos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La cuna en el río",
+     "jefe": "EL TEMOR AL DECRETO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una orden escrita que cuelga sobre la cuna de un niño escondido.",
+      "mentira": "«No hay forma de salvar a ese niño: obedece el decreto o pierde todo.»",
+      "comoVencerlo": "Jocabed confió su hijo a Dios y lo educó en la reverencia a su Creador."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jocabed al no poder esconder más a su hijo?",
+       "respuestaCorrecta": "La puso en una arquilla",
+       "distractores": [
+        "Lo entregó a los sacerdotes del templo",
+        "Lo llevó con Jetro a Madián",
+        "Lo dejó con una nodriza egipcia"
+       ],
+       "referencia": "Éxodo 2:3",
+       "explicacion": "María vigilaba desde cerca."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 11:23):\n«Por fe Moisés, nacido, fué ____ de sus padres por tres meses, porque…»",
+       "respuestaCorrecta": "escondido",
+       "distractores": [
+        "abandonado",
+        "despreciado",
+        "perseguido"
+       ],
+       "referencia": "Hebreos 11:23",
+       "explicacion": "Los padres de Moisés no temieron el mandamiento del rey."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién crió a Moisés hasta los doce años?",
+       "respuestaCorrecta": "Su propia madre",
+       "distractores": [
+        "Una sacerdotisa de Egipto",
+        "Su hermano Aarón",
+        "La hija de Faraón en el palacio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Fue una gran oportunidad para educarlo para Dios.",
+       "pergamino": "Paráfrasis del capítulo 22: María propuso llamar a una ama hebrea, y la propia madre del niño lo crió; le enseñó a amar a Dios y la verdad y le mostró la insensatez de la idolatría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Se afirma: «El trabajo de una madre tiene poca importancia». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "La madre modela el destino de sus hijos",
+       "distractores": [
+        "Solo importa la educación en la corte",
+        "Las madres no influyen en la vida adulta",
+        "La influencia depende de la riqueza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Moisés no olvidó las lecciones de su madre.",
+       "pergamino": "Paráfrasis del capítulo 22: Toda la vida de Moisés da fe de la importancia de la obra de una madre piadosa: las impresiones de la infancia permanecen toda la vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la niñez de Moisés:",
+       "secuenciaCorrecta": [
+        "Nació bajo el decreto de muerte de muerte",
+        "Fue escondido tres meses y luego puesto en el río",
+        "La hija de Faraón lo encontró y se compadeció",
+        "Su madre lo crió y lo educó en la fe hasta los doce años"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "La providencia usó la propia hija de Faraón.",
+       "pergamino": "Paráfrasis del capítulo 22: Moisés nació bajo el decreto, fue escondido y puesto en el río, la princesa lo adoptó y su madre lo crió y lo educó en la fe."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La corte y la decisión",
+     "jefe": "LA GLORIA DE EGIPTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un palacio brillante y una corona que se ofrecen a un joven con un destino distinto.",
+      "mentira": "«Reinarás sobre el mayor imperio: renuncia a tu humilde pueblo.»",
+      "comoVencerlo": "Por fe, Moisés prefirió ser afligido con el pueblo de Dios antes que gozar del pecado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué educación recibió Moisés en Egipto?",
+       "respuestaCorrecta": "La más alta educación civil y militar",
+       "distractores": [
+        "Solo instrucción religiosa en el templo",
+        "Solo el trabajo manual de los esclavos",
+        "Ninguna, vivía oculto en la corte"
+       ],
+       "referencia": "Hechos 7:22",
+       "explicacion": "Era favorito del ejército y heredero del trono."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 11:25):\n«Escogiendo antes ser ____ con el pueblo de Dios, que gozar de…»",
+       "respuestaCorrecta": "afligido",
+       "distractores": [
+        "alabado y servido",
+        "despreciado",
+        "perseguido"
+       ],
+       "referencia": "Hebreos 11:25",
+       "explicacion": "Escogió antes ser afligido con el pueblo de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando los sacerdotes quisieron iniciarlo en la religión egipcia?",
+       "respuestaCorrecta": "Moisés se negó a adorar",
+       "distractores": [
+        "Aceptó para conservar el trono",
+        "Huyó esa misma noche",
+        "Los convirtió con milagros"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Nadie pudo refutar sus argumentos.",
+       "pergamino": "Paráfrasis del capítulo 22: Aunque fue un estudiante celoso, no lo indujeron a adorar a los dioses; permaneció inconmovible y les mostró la insensatez de su veneración de objetos inanimados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué huyó Moisés a Madián?",
+       "respuestaCorrecta": "Por haber matado a un egipcio",
+       "distractores": [
+        "Por orden del ángel de Jehová",
+        "Por temor al ejército de Israel",
+        "Por deseo de ver a Jetro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Quiso adelantar la liberación con sus propias fuerzas.",
+       "pergamino": "Paráfrasis del capítulo 22: Dio muerte a un egipcio que golpeaba a un israelita; cuando se supo, Faraón decidió que debía morir, y huyó hacia Arabia, a casa de Jetro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Moisés hasta Madián:",
+       "secuenciaCorrecta": [
+        "Fue educado como nieto de Faraón",
+        "Rehusó ser llamado hijo de la hija del rey",
+        "Mató a un egipcio que golpeaba a un hebreo",
+        "Huyó a Madián y fue pastor de ovejas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Dios usó los cuarenta años de pastor para prepararlo.",
+       "pergamino": "Paráfrasis del capítulo 22: Moisés renunció a los honores de Egipto, intentó liberar a su pueblo por sí mismo, mató a un egipcio y huyó a Madián."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La zarza ardiente",
+     "jefe": "LA EXCUSA DE LA DEBILIDAD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz suave que susurra «no eres capaz» ante una zarza que arde sin consumirse.",
+      "mentira": "«Dios eligió mal: tú no sabes hablar ni tienes autoridad.»",
+      "comoVencerlo": "Dios prometió estar con Moisés, enseñarle qué hablar y darle a Aarón como portavoz."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección aprendió Moisés como pastor en Madián?",
+       "respuestaCorrecta": "Paciencia y humildad",
+       "distractores": [
+        "A pelear con la espada",
+        "A dirigir ejércitos en el desierto",
+        "A dudar de las promesas divinas"
+       ],
+       "referencia": "Números 12:3",
+       "explicacion": "Fue «muy manso, más que todos los hombres»."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 3:5):\n«Y dijo: No te llegues acá: quita tus ____ de tus pies, porque el lugar en que…»",
+       "respuestaCorrecta": "zapatos",
+       "distractores": [
+        "manos",
+        "ojos",
+        "vestidos"
+       ],
+       "referencia": "Éxodo 3:5",
+       "explicacion": "La tierra donde estaba era santa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Dios debió elegir a otro porque Moisés era tardo en el habla». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Era desconfianza hacia Dios",
+       "distractores": [
+        "Moisés tenía razón en rechazar el encargo",
+        "Dios lo eligió por su elocuencia",
+        "Aarón no debió acompañarlo"
+       ],
+       "referencia": "Éxodo 4:10",
+       "explicacion": "Dios le dio a Aarón como portavoz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nombre se dio Dios a sí mismo en Éxodo 3:14?",
+       "respuestaCorrecta": "YO SOY EL QUE SOY",
+       "distractores": [
+        "El Dios de Egipto",
+        "El Señor de los Ejércitos",
+        "El Dios desconocido"
+       ],
+       "referencia": "Éxodo 3:14",
+       "explicacion": "Debía decir: «Yo soy me ha enviado a vosotros»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamamiento de Moisés:",
+       "secuenciaCorrecta": [
+        "Vio una zarza que ardía sin consumirse",
+        "Dios lo llamó por su nombre y le mandó quitar el calzado",
+        "Moisés puso excusas ante el encargo",
+        "Dios le dio señales y a Aarón como portavoz"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 22",
+       "explicacion": "Dios cambió el cayado en símbolo de su poder.",
+       "pergamino": "Paráfrasis del capítulo 22: En la zarza, Dios llamó a Moisés, que puso excusas; el Señor le dio señales y a Aarón como portavoz para ir a Faraón."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "nombre": "Las plagas de Egipto",
+   "nombreCorto": "EL PODER DE JEHOVÁ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La vara de Aarón",
+   "fuente": "Capítulo 23 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Dios mostró su poder sobre los dioses de Egipto; quien endurece su corazón cosecha lo que siembra.",
+   "piezaReferencia": "Éxodo 9:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Ante Faraón",
+     "jefe": "EL ORGULLO DE FARAÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey sentado en un trono dorado que se burla del Dios de los esclavos.",
+      "mentira": "«¿Quién es Jehová? Yo no lo conozco y no dejaré ir a nadie.»",
+      "comoVencerlo": "Moisés y Aarón se presentaron como embajadores del Rey de reyes."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Faraón al primer mensaje de Moisés y Aarón?",
+       "respuestaCorrecta": "Negó conocer a Jehová",
+       "distractores": [
+        "Aceptó dejar ir al pueblo",
+        "Pidió una señal y se arrepintió",
+        "Los hizo consejeros del reino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Ordenó que los israelitas buscaran su propia paja.",
+       "pergamino": "Paráfrasis del capítulo 23: Faraón dijo no conocer a Jehová, los acusó de hacer cesar al pueblo de su obra y ordenó que se hiciera el mismo número de ladrillos sin darles paja."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 5:2):\n«…oiga su voz y deje ir á Israel? Yo no ____ á Jehová, ni tampoco dejaré ir á Israel.»",
+       "respuestaCorrecta": "conozco",
+       "distractores": [
+        "reverencio",
+        "respeto",
+        "obedezco"
+       ],
+       "referencia": "Éxodo 5:2",
+       "explicacion": "Yo no conozco a Jehová, ni dejaré ir a Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando los israelitas supieron que Moisés y Aarón hablaban con Faraón?",
+       "respuestaCorrecta": "Creyeron y adoraron",
+       "distractores": [
+        "Se rebelaron contra Egipto",
+        "Se separaron de Moisés",
+        "Huyeron hacia el desierto"
+       ],
+       "referencia": "Éxodo 4:31",
+       "explicacion": "Se inclinaron y adoraron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exigió Faraón después, para agravar el trabajo?",
+       "respuestaCorrecta": "Ladrillos sin paja",
+       "distractores": [
+        "Más tributos en oro y plata",
+        "Trabajar sin descanso en el templo",
+        "Trabajar también las mujeres"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Los capataces hebreos fueron azotados.",
+       "pergamino": "Paráfrasis del capítulo 23: Faraón ordenó que no se suministrara más paja, pero que produjeran la misma cantidad de ladrillos; los capataces hebreos fueron azotados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la primera audiencia con Faraón:",
+       "secuenciaCorrecta": [
+        "Moisés y Aarón reunieron a los ancianos de Israel",
+        "Presentaron el mensaje de Dios al rey",
+        "Faraón negó conocer a Jehová",
+        "Ordenó ladrillos sin paja"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "La opresión aumentó antes de la liberación.",
+       "pergamino": "Paráfrasis del capítulo 23: Tras convencer a los ancianos de Israel, Moisés y Aarón presentaron su mensaje; el rey lo rechazó y agravó la servidumbre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los magos y las primeras plagas",
+     "jefe": "LA FALSIFICACIÓN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un mago que lanza una vara al suelo y parece imitar un milagro.",
+      "mentira": "«Mis encantadores hacen lo mismo: Moisés es un simple hechicero.»",
+      "comoVencerlo": "Satanás puede falsificar, pero no crear vida; Dios mostró su poder sobre las falsificaciones."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con las varas ante Faraón?",
+       "respuestaCorrecta": "La vara de Aarón venció",
+       "distractores": [
+        "Todas las varas se quebraron",
+        "Las varas se quemaron",
+        "Moisés fue vencido por los magos"
+       ],
+       "referencia": "Éxodo 7:12",
+       "explicacion": "Aun así Faraón se endureció."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 8:19):\n«Entonces los magos dijeron á Faraón: ____ de Dios es este. Mas el corazón de Faraón…»",
+       "respuestaCorrecta": "Dedo",
+       "distractores": [
+        "Brazo",
+        "Mano",
+        "Ojo"
+       ],
+       "referencia": "Éxodo 8:19",
+       "explicacion": "Los magos reconocieron la obra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué no pudo hacer Satanás con los magos?",
+       "respuestaCorrecta": "Crear vida verdadera",
+       "distractores": [
+        "Engañar a Faraón",
+        "Producir apariencias",
+        "Resistir a Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Solo Dios puede crear o dar vida.",
+       "pergamino": "Paráfrasis del capítulo 23: Satanás produjo una falsificación: para la vista humana las varas parecían serpientes, pero no pudo crear vida; esa prerrogativa pertenece solo a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no hizo desaparecer las ranas de inmediato?",
+       "respuestaCorrecta": "Para evitar excusas de magia",
+       "distractores": [
+        "Para castigar a Faraón más tiempo",
+        "Porque Moisés no oró a tiempo",
+        "Porque las ranas eran sagradas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Los montones de ranas muertas fueron evidencia.",
+       "pergamino": "Paráfrasis del capítulo 23: Dios dejó que las ranas murieran y se juntaran en montones, para que el rey y Egipto vieran que no era obra de magia sino castigo del Dios del cielo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las primeras señales:",
+       "secuenciaCorrecta": [
+        "Aarón arrojó la vara y se hizo serpiente",
+        "Los magos imitaron con apariencias",
+        "El Nilo se convirtió en sangre",
+        "Salieron ranas y Faraón pidió oración"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "El poder de Dios superó a los magos.",
+       "pergamino": "Paráfrasis del capítulo 23: Tras la vara, el Nilo se convirtió en sangre y vinieron las ranas; los magos solo imitaron y no pudieron quitar la plaga."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El corazón endurecido",
+     "jefe": "LA TERQUEDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una piedra que se endurece más con cada golpe de martillo.",
+      "mentira": "«Resiste otra vez: luego podrás cambiar cuando quieras.»",
+      "comoVencerlo": "El que rechaza la luz endurece su corazón; Dios no interviene para evitar la cosecha."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios dejó a Faraón en el trono, según el capítulo?",
+       "respuestaCorrecta": "Para mostrar en él su poder",
+       "distractores": [
+        "Porque no había otro rey",
+        "Porque lo amaba más que a Israel",
+        "Porque los egipcios lo eligieron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Dios dirige la providencia para su propósito.",
+       "pergamino": "Paráfrasis del capítulo 23: Su providencia dirigió los acontecimientos para colocarlo en el trono en el tiempo de la liberación, y por su terquedad se manifestaron las maravillas de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 9:16):\n«…yo te he puesto para declarar en ti mi ____, y que mi Nombre sea contado en toda…»",
+       "respuestaCorrecta": "potencia",
+       "distractores": [
+        "bondad",
+        "justicia",
+        "paciencia"
+       ],
+       "referencia": "Éxodo 9:16",
+       "explicacion": "Te he puesto para declarar en ti mi potencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se endureció el corazón de Faraón, según Éxodo 4:21?",
+       "respuestaCorrecta": "Al rechazar la luz una y otra vez",
+       "distractores": [
+        "Por un poder sobrenatural que lo forzó",
+        "Por orden de los magos",
+        "Por la presión de sus consejeros"
+       ],
+       "referencia": "Éxodo 4:21",
+       "explicacion": "No fue ejercido poder sobrenatural para endurecerlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 6:7, ¿qué segará el hombre?",
+       "respuestaCorrecta": "Lo que sembrare",
+       "distractores": [
+        "Lo que otros siembren",
+        "Lo que Dios decida sin él",
+        "Lo que pida en oración"
+       ],
+       "referencia": "Gálatas 6:7",
+       "explicacion": "Dios no obra milagros para impedir la cosecha."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la dureza creciente de Faraón:",
+       "secuenciaCorrecta": [
+        "Rechazó el primer milagro",
+        "Prometió ceder y volvió atrás al ver el alivio",
+        "Continuó endureciéndose ante cada plaga",
+        "Recién entonces vio muerto a su primogénito"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Cada repetición del pecado aminora la fuerza para resistir.",
+       "pergamino": "Paráfrasis del capítulo 23: Faraón rechazó el primer milagro y luego, plaga tras plaga, prometió ceder pero volvió atrás hasta ver a su primogénito muerto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Langostas y tinieblas",
+     "jefe": "LA TENTACIÓN DE NEGOCIAR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz suave que ofrece ceder una parte para quedarse con el resto.",
+      "mentira": "«Id los varones, pero dejad a vuestros hijos y rebaños: así quedaréis a medias.»",
+      "comoVencerlo": "Moisés exigió salir con todo el pueblo y sus rebaños, sin dejar ni una uña."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué marcó la plaga de tinieblas, según el capítulo?",
+       "respuestaCorrecta": "Luz solo en Israel",
+       "distractores": [
+        "Fue visible para todo el mundo",
+        "Duró solo una hora",
+        "No alcanzó a nadie"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Las tinieblas hirieron a los egipcios y a sus dioses.",
+       "pergamino": "Paráfrasis del capítulo 23: Una oscuridad que se podía palpar cubrió Egipto tres días, mientras los hijos de Israel tenían luz en sus habitaciones; el sol y la luna eran adorados por los egipcios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 10:23):\n«…días; mas todos los hijos de Israel tenían ____ en sus habitaciones.»",
+       "respuestaCorrecta": "luz",
+       "distractores": [
+        "agua",
+        "pan",
+        "paz"
+       ],
+       "referencia": "Éxodo 10:23",
+       "explicacion": "Los hijos de Israel tenían luz en sus habitaciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Moisés pudo aceptar la oferta de dejar sus rebaños». ¿Qué respondió?",
+       "respuestaCorrecta": "No quedará ni una uña",
+       "distractores": [
+        "Aceptaré si dejan a mis hijos",
+        "Dejaremos los rebaños por ahora",
+        "Pediremos permiso a los ancianos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Aún no sabían con qué servirían a Jehová.",
+       "pergamino": "Paráfrasis del capítulo 23: Cuando Faraón ofreció dejar salir al pueblo pero retener rebaños y manadas, Moisés respondió que no quedaría ni una uña, porque no sabían con qué servirían a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dijo Faraón a Moisés al final de la entrevista, según Éxodo 10:28?",
+       "respuestaCorrecta": "Que no lo viera más",
+       "distractores": [
+        "Que se quedara en el palacio",
+        "Que regresara con Aarón",
+        "Que trajera a todo su pueblo"
+       ],
+       "referencia": "Éxodo 10:28",
+       "explicacion": "Moisés respondió que no vería más su rostro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las últimas plagas antes de la muerte de los primogénitos:",
+       "secuenciaCorrecta": [
+        "Cayó granizo con fuego sobre Egipto",
+        "Faraón confesó «he pecado» y volvió atrás",
+        "Las langostas devoraron lo verde que quedaba",
+        "Tres días de tinieblas cubrieron la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 23",
+       "explicacion": "Dios dio tiempo para reflexionar y arrepentirse.",
+       "pergamino": "Paráfrasis del capítulo 23: Tras el granizo y la falsa confesión de Faraón vinieron las langostas y por último tres días de tinieblas antes del golpe final."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "La pascua",
+   "nombreCorto": "LA PASCUA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El cordero pascual",
+   "fuente": "Capítulo 24 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "La sangre del cordero en los postes salvó a Israel: así salva la sangre de Cristo a quien la acepta.",
+   "piezaReferencia": "1 Corintios 5:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La última plaga",
+     "jefe": "LA MEDIANOCHE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ángel silencioso que recorre Egipto en la noche, deteniéndose ante cada puerta.",
+      "mentira": "«Habrá un clamor sin remedio: no hay casa que escape.»",
+      "comoVencerlo": "Dios es paciente; el golpe final cayó tras largo rechazo de sus advertencias."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció Moisés como último juicio?",
+       "respuestaCorrecta": "La muerte de los primogénitos",
+       "distractores": [
+        "El granizo con fuego del cielo",
+        "Una plaga de piojos y moscas",
+        "Una nueva oscuridad densa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Israel era el primogénito de Dios.",
+       "pergamino": "Paráfrasis del capítulo 24: Moisés anunció que a la medianoche moriría todo primogénito, desde el de Faraón hasta el de la sierva, y que entre los israelitas no habría diferencia dañina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 4:22):\n«Y dirás á Faraón: Jehová ha dicho así: Israel es mi hijo, mi ____.»",
+       "respuestaCorrecta": "primogénito",
+       "distractores": [
+        "sacerdocio",
+        "descendiente",
+        "mensajero"
+       ],
+       "referencia": "Éxodo 4:22",
+       "explicacion": "Israel es mi hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la plaga fue la última?",
+       "respuestaCorrecta": "Dios es paciente",
+       "distractores": [
+        "Porque Faraón ya se había arrepentido",
+        "Porque faltaban más juicios",
+        "Porque Moisés pidió el castigo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Si hubieran cambiado antes, los niños no habrían sido heridos.",
+       "pergamino": "Paráfrasis del capítulo 24: Dios cuida tiernamente a todos los seres creados; si el rechazo no hubiera sido tan terco, los niños no habrían sido heridos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia habría entre egipcios e israelitas?",
+       "respuestaCorrecta": "Ni un perro ladraría",
+       "distractores": [
+        "Todos serían heridos",
+        "Israel sería castigado antes",
+        "Egipto quedaría en tinieblas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Así sabrían que Dios hace diferencia.",
+       "pergamino": "Paráfrasis del capítulo 24: El Señor anunció que habría gran clamor en Egipto, pero entre los hijos de Israel ni un perro movería su lengua, para que supieran que Jehová hace diferencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la última advertencia:",
+       "secuenciaCorrecta": [
+        "Se advirtió la plaga desde el primer mensaje",
+        "Egipto resistió las plagas anteriores",
+        "Moisés anunció la muerte de los primogénitos",
+        "Faraón cedió al ver a sus primogénitos muertos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "El orgullo de Faraón fue humillado.",
+       "pergamino": "Paráfrasis del capítulo 24: La advertencia se dio desde el primer encuentro; tras resistir todas las plagas, el juicio final se cumplió y Faraón cedió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La sangre en los postes",
+     "jefe": "LA CONFIANZA VACÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta sin marcar tras la cual una familia cree estar segura por ser sincera.",
+      "mentira": "«Con ser sincero basta: no hace falta aplicar la sangre.»",
+      "comoVencerlo": "La fe se evidencia con obediencia: el que obedeció la instrucción quedó a salvo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer cada familia con el cordero?",
+       "respuestaCorrecta": "Matarlo y poner su sangre",
+       "distractores": [
+        "Ofrecerlo en un templo",
+        "Soltarlo en el desierto",
+        "Repartirlo a los egipcios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "La sangre era la señal en cada casa.",
+       "pergamino": "Paráfrasis del capítulo 24: Cada familia mataba un cordero sin defecto y con un hisopo ponía su sangre en los postes y el dintel para que el destructor no entrara."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 12:13):\n«Y la ____ os será por señal en las casas donde…»",
+       "respuestaCorrecta": "sangre",
+       "distractores": [
+        "luz",
+        "agua",
+        "bandera"
+       ],
+       "referencia": "Éxodo 12:13",
+       "explicacion": "Veré la sangre y pasaré de vosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no bastaba la sinceridad sin cumplir la instrucción?",
+       "respuestaCorrecta": "Era la evidencia de su fe",
+       "distractores": [
+        "Porque la sangre era opcional",
+        "Porque Dios no conocía su sinceridad",
+        "Porque Moisés vigilaba cada casa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Quien omitiera las instrucciones habría perdido a su primogénito.",
+       "pergamino": "Paráfrasis del capítulo 24: Si hubieran dejado de rociar la sangre o salido de sus casas, su sinceridad no los habría salvado; por su obediencia el pueblo evidenciaba su fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significaba el hisopo, según el capítulo?",
+       "respuestaCorrecta": "Purificación",
+       "distractores": [
+        "La victoria en guerra",
+        "El descanso del sábado",
+        "La riqueza del reino"
+       ],
+       "referencia": "Salmos 51:7",
+       "explicacion": "Se usaba para limpiar al leproso y al contaminado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la noche de la pascua:",
+       "secuenciaCorrecta": [
+        "Se mató el cordero y se asó entero",
+        "Se roció la sangre en los postes y el dintel",
+        "La familia comió con prisa, lista para partir",
+        "El ángel destructor pasó de largo por esas casas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "La sangre fue garantía de protección.",
+       "pergamino": "Paráfrasis del capítulo 24: Cada familia preparó el cordero, rociaron los postes, comieron apresurados y el ángel exterminador pasó por alto sus casas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El cordero que señala a Cristo",
+     "jefe": "EL SACRIFICIO SIN APLICAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión que admira al cordero a distancia pero no lo recibe en su vida.",
+      "mentira": "«Basta creer que Cristo murió por el mundo, no por ti.»",
+      "comoVencerlo": "La sangre debía aplicarse a cada casa, y Cristo debe aplicarse a cada alma."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representa el cordero pascual?",
+       "respuestaCorrecta": "Cristo, el Cordero",
+       "distractores": [
+        "A Moisés, el libertador",
+        "A Faraón, el rey",
+        "Al ángel destructor"
+       ],
+       "referencia": "1 Corintios 5:7",
+       "explicacion": "Nuestra pascua es Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:63):\n«El ____ es el que da vida; la carne nada aprovecha:…»",
+       "respuestaCorrecta": "espíritu",
+       "distractores": [
+        "alimento",
+        "bendición",
+        "sabiduría"
+       ],
+       "referencia": "Juan 6:63",
+       "explicacion": "Son espíritu y son vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no se quebraba ningún hueso del cordero?",
+       "respuestaCorrecta": "Era símbolo de plenitud",
+       "distractores": [
+        "Porque era lo más fácil",
+        "Porque lo ordenaba Faraón",
+        "Porque era un sacrificio menor"
+       ],
+       "referencia": "Juan 19:36",
+       "explicacion": "Ni un hueso de Cristo fue quebrado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña comer el cordero con hierbas amargas?",
+       "respuestaCorrecta": "Contrición por el pecado",
+       "distractores": [
+        "Que la salvación es amarga",
+        "Que el sufrimiento redime",
+        "Que las hierbas tienen virtud"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Recuerdan la amarga servidumbre de Egipto.",
+       "pergamino": "Paráfrasis del capítulo 24: Las hierbas amargas recordaban la amarga servidumbre; así debemos alimentarnos de Cristo con corazón contrito por nuestros pecados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la relación con Cristo según la pascua:",
+       "secuenciaCorrecta": [
+        "Creer que Cristo murió por mí",
+        "Aplicar su sangre por la fe",
+        "Recibir su Palabra como alimento diario",
+        "Apartar la levadura del pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Debemos apropiarnos la virtud del sacrificio expiatorio.",
+       "pergamino": "Paráfrasis del capítulo 24: Se cree que Cristo murió por cada uno, se aplica su sangre por la fe, se recibe su Palabra como alimento y se aparta la levadura del pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La salida y la fiesta",
+     "jefe": "LA OLVIDADIZA GRATITUD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una fiesta que se repite cada año hasta que nadie recuerda por qué se celebra.",
+      "mentira": "«Ya pasó: no hace falta repetir a los hijos la historia.»",
+      "comoVencerlo": "La fiesta anual debía contar a los hijos la liberación de Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mandó Dios para recordar la liberación?",
+       "respuestaCorrecta": "Una fiesta anual",
+       "distractores": [
+        "Un monumento de piedra",
+        "Una peregrinación a Egipto",
+        "Un nuevo pacto cada año"
+       ],
+       "referencia": "Éxodo 12:14",
+       "explicacion": "Los padres debían contarlo a sus hijos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 12:27):\n«…casas. Entonces el pueblo se inclinó y ____.»",
+       "respuestaCorrecta": "adoró",
+       "distractores": [
+        "huyó",
+        "calló",
+        "olvidó"
+       ],
+       "referencia": "Éxodo 12:27",
+       "explicacion": "El pueblo se inclinó y adoró."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Solo los israelitas fueron salvos en esa noche». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Algunos egipcios creyeron",
+       "distractores": [
+        "Ningún egipcio podía creer",
+        "Los israelitas rechazaron a los extranjeros",
+        "Todos los egipcios se salvaron sin hacer nada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "Muchos egipcios reconocieron al Dios de los hebreos.",
+       "pergamino": "Paráfrasis del capítulo 24: Muchos egipcios reconocieron al Dios de Israel y suplicaron ampararse en los hogares hebreos; fueron recibidos con júbilo y se comprometieron a servir a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con el primogénito de Israel que era de Dios?",
+       "respuestaCorrecta": "Ser redimido con rescate",
+       "distractores": [
+        "Debía ser sacrificado",
+        "Quedaba libre de toda obligación",
+        "Se entregaba al rey"
+       ],
+       "referencia": "Números 3:13",
+       "explicacion": "Luego Dios tomó a los levitas en su lugar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la noche:",
+       "secuenciaCorrecta": [
+        "Los israelitas hicieron los preparativos con premura",
+        "A medianoche cayó el juicio sobre Egipto",
+        "Hubo gran clamor en toda la tierra",
+        "Faraón llamó a Moisés y Aarón y les dijo que salieran"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 24",
+       "explicacion": "El orgullo del rey quedó humillado hasta el polvo.",
+       "pergamino": "Paráfrasis del capítulo 24: Israel se preparó en silencio; a medianoche murieron los primogénitos de Egipto y Faraón, aterrado, ordenó que salieran."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

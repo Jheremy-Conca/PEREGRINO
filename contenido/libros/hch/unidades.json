@@ -2319,6 +2319,1162 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 7,
+   "nombre": "Una amonestación contra la hipocresía",
+   "nombreCorto": "UNA AMONESTACIÓN CONTRA LA HIPOCRESÍA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El altar de la verdad",
+   "fuente": "Capítulo 7 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Ananías y Safira fingieron dar todo y mintieron al Espíritu Santo: Dios aborrece la hipocresía, la codicia y el fraude.",
+   "piezaReferencia": "Hechos 5:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La generosidad primitiva",
+     "jefe": "LA CODICIA DISFRAZADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un deseo de guardar para sí lo que se prometió a Dios.",
+      "mentira": "«Tus bienes son tuyos: no los entregues.»",
+      "comoVencerlo": "El Espíritu movió a los creyentes a compartir con gozo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decía el relato de los primeros creyentes?",
+       "respuestaCorrecta": "Que ningún necesitado había entre ellos",
+       "distractores": [
+        "Que todos eran ricos y poderosos",
+        "Que los pobres eran enviados lejos",
+        "Que el templo sostenía a todos los pobres"
+       ],
+       "referencia": "Hechos 4:34",
+       "explicacion": "Vendían casas y tierras para suplir las necesidades."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:5):\n«…palabras, cayó y espiró. Y vino un gran ____ sobre todos los que lo oyeron.»",
+       "respuestaCorrecta": "temor",
+       "distractores": [
+        "gozo",
+        "duelo",
+        "poder"
+       ],
+       "referencia": "Hechos 5:5",
+       "explicacion": "Cuando Ananías cayó y expiró, vino un gran ___ sobre todos los que lo oyeron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué producía tal generosidad?",
+       "respuestaCorrecta": "El derramamiento del Espíritu",
+       "distractores": [
+        "La presión constante de los apóstoles",
+        "La ley de Moisés",
+        "El miedo a la pobreza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Eran de un corazón y un alma.",
+       "pergamino": "Paráfrasis del capítulo 7: Esta generosidad era el resultado del derramamiento del Espíritu en los creyentes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué valoraban más que las riquezas?",
+       "respuestaCorrecta": "Las almas de los hombres",
+       "distractores": [
+        "Los bienes de la familia",
+        "La fama entre los hermanos",
+        "Sus tierras de Judea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "El amor superaba al amor por el dinero.",
+       "pergamino": "Paráfrasis del capítulo 7: Mostraban con sus obras que las almas eran más preciosas que las riquezas terrenales."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ayuda a los creyentes:",
+       "secuenciaCorrecta": [
+        "Algunos perdieron familia y amigos",
+        "Los creyentes vendían sus bienes",
+        "Ponían el dinero a los pies de los apóstoles",
+        "Se repartía a cada uno según su necesidad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "La iglesia suplía las necesidades.",
+       "pergamino": "Paráfrasis del capítulo 7: Algunos perdieron familia, los creyentes vendían bienes, ponían el dinero ante los apóstoles y se repartía según la necesidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El pecado de Ananías",
+     "jefe": "EL FRAUDE RELIGIOSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre que finge entregarlo todo para ganar estima.",
+      "mentira": "«Aparenta ser generoso y quédate con parte.»",
+      "comoVencerlo": "Ananías y Safira mintieron al Espíritu Santo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué habían prometido Ananías y Safira?",
+       "respuestaCorrecta": "Dar el precio de una propiedad",
+       "distractores": [
+        "Hospedar a los apóstoles",
+        "Llevar un mensaje a Roma",
+        "Construir una casa de oración nueva"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Se arrepintieron de la promesa.",
+       "pergamino": "Paráfrasis del capítulo 7: Bajo la influencia del Espíritu prometieron dar el importe de la venta de cierta propiedad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:9):\n«…le dijo: ¿Por qué os concertasteis para ____ al Espíritu del Señor? He aquí á la…»",
+       "respuestaCorrecta": "tentar",
+       "distractores": [
+        "alabar",
+        "ayudar",
+        "buscar"
+       ],
+       "referencia": "Hechos 5:9",
+       "explicacion": "¿Por qué os concertasteis para ___ al Espíritu del Señor?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decidieron en lugar de cumplir su voto?",
+       "respuestaCorrecta": "Fingir que daban todo y guardarse parte",
+       "distractores": [
+        "Devolver la propiedad a su dueño",
+        "Dar menos sin que nadie lo supiera",
+        "Pedir permiso a los apóstoles para quedarse con parte"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Querían estima sin sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 7: Decidieron pretender dar todo el producto cuando en realidad se guardaban una buena parte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién dijo Pedro que habían mentido?",
+       "respuestaCorrecta": "A Dios",
+       "distractores": [
+        "A los apóstoles",
+        "A la iglesia",
+        "A los ancianos"
+       ],
+       "referencia": "Hechos 5:4",
+       "explicacion": "No a los hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el pecado de Ananías y Safira:",
+       "secuenciaCorrecta": [
+        "Prometieron una ofrenda",
+        "Lamentaron la promesa",
+        "Planearon fingir dar todo",
+        "Mintieron al Espíritu Santo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "La codicia los llevó al fraude.",
+       "pergamino": "Paráfrasis del capítulo 7: Prometieron, lamentaron, planearon fingir y mintieron al Espíritu Santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Por qué fue tan severo",
+     "jefe": "LA HIPOCRESÍA TOLERADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión de apariencia que acepta el engaño como normal.",
+      "mentira": "«Dios no ve el corazón: basta con aparentar.»",
+      "comoVencerlo": "Dios descubre el pecado oculto y no puede ser burlado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue necesario el castigo?",
+       "respuestaCorrecta": "Para evitar que la iglesia se desmoralizara",
+       "distractores": [
+        "Para asustar a los incrédulos de Jerusalén y a los jefes",
+        "Para castigar a los ricos",
+        "Para probar a los apóstoles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "La iglesia crecía rápidamente.",
+       "pergamino": "Paráfrasis del capítulo 7: La sabiduría infinita vio esa manifestación como necesaria para impedir que la joven iglesia se desmoralizara."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 21:27):\n«…ninguna cosa sucia, ó que hace abominación y ____; sino solamente los que están escritos…»",
+       "respuestaCorrecta": "mentira",
+       "distractores": [
+        "violencia",
+        "soberbia",
+        "idolatría"
+       ],
+       "referencia": "Apocalipsis 21:27",
+       "explicacion": "No entrará en la ciudad santa ninguna cosa que haga abominación y ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña este juicio a todas las generaciones?",
+       "respuestaCorrecta": "Que Dios aborrece la hipocresía",
+       "distractores": [
+        "Que la riqueza es mala",
+        "Que los votos son opcionales",
+        "Que los apóstoles eran jueces de las almas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "No fue solo para la iglesia primitiva.",
+       "pergamino": "Paráfrasis del capítulo 7: Fue una advertencia sobre la codicia, el fraude y la hipocresía, para todas las generaciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué primero acarició la pareja?",
+       "respuestaCorrecta": "La codicia",
+       "distractores": [
+        "La envidia",
+        "La ira",
+        "El orgullo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "De ahí vinieron fraude e hipocresía.",
+       "pergamino": "Paráfrasis del capítulo 7: Era la codicia lo que habían acariciado primero; ella los llevó al fraude."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio sobre Ananías y Safira:",
+       "secuenciaCorrecta": [
+        "Pedro preguntó a Ananías",
+        "Ananías cayó y expiró",
+        "Safira repitió la mentira",
+        "Un gran temor vino sobre la iglesia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Dios no puede ser burlado.",
+       "pergamino": "Paráfrasis del capítulo 7: Pedro preguntó a Ananías, este expiró, Safira repitió la mentira y un gran temor vino sobre la iglesia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Diezmos, promesas y veracidad",
+     "jefe": "EL AVARO PRÓDIGO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Alguien que gasta en sí mismo y da migajas a Dios.",
+      "mentira": "«Da lo poco que sobre; lo tuyo es primero.»",
+      "comoVencerlo": "Dios reclama la décima parte y espera que se cumplan las promesas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué porción reclama Dios de los medios del hombre?",
+       "respuestaCorrecta": "La décima parte",
+       "distractores": [
+        "La cuarta parte",
+        "La mitad",
+        "La centésima parte"
+       ],
+       "referencia": "Malaquías 3:8",
+       "explicacion": "Y deja libres para dar más."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 6:14):\n«Estad pues firmes, ceñidos vuestros lomos de ____, y vestidos de la cota de justicia,»",
+       "respuestaCorrecta": "verdad",
+       "distractores": [
+        "justicia",
+        "fe",
+        "paz"
+       ],
+       "referencia": "Efesios 6:14",
+       "explicacion": "Estad firmes, ceñidos vuestros lomos de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con un voto hecho a Dios?",
+       "respuestaCorrecta": "Obliga más que un acuerdo humano",
+       "distractores": [
+        "Se puede cancelar",
+        "Es opcional",
+        "Solo vale ante los hombres, no ante Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Se hace ante el tribunal de la conciencia.",
+       "pergamino": "Paráfrasis del capítulo 7: Si las promesas a los hombres obligan, más obligan las hechas a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Satanás ante una promesa generosa?",
+       "respuestaCorrecta": "Sugiere que es demasiado grande",
+       "distractores": [
+        "La confirma ante todos",
+        "La olvida pronto",
+        "La ofrece al templo para ganar fama"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "No quiere ver el reino edificado.",
+       "pergamino": "Paráfrasis del capítulo 7: Sugiere que la promesa es demasiado grande y que puede malograr los planes propios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el principio de la mayordomía:",
+       "secuenciaCorrecta": [
+        "Dios da salud y bendiciones",
+        "El hombre devuelve diezmos y ofrendas",
+        "Se cumplen los votos hechos",
+        "Abunda la obra del Señor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 7",
+       "explicacion": "Hay recursos para la misión.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios da, el hombre devuelve diezmos y ofrendas, cumple sus votos y abunda la obra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "Ante el Sanedrín",
+   "nombreCorto": "ANTE EL SANEDRÍN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La cárcel abierta",
+   "fuente": "Capítulo 8 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Los apóstoles, liberados por un ángel, obedecieron a Dios antes que a los hombres; el consejo de Gamaliel los salvó y salieron gozosos de padecer por el Nombre.",
+   "piezaReferencia": "Hechos 5:29",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El poder del mensaje",
+     "jefe": "LA CELOSÍA DE LOS JEFES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Sacerdotes que ven a Cristo más ensalzado que a sí mismos.",
+      "mentira": "«Si los dejas predicar, perderás tu lugar.»",
+      "comoVencerlo": "Dios añadió señales al testimonio de los apóstoles."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía el pueblo con sus enfermos?",
+       "respuestaCorrecta": "Los ponía en las calles en camas",
+       "distractores": [
+        "Los llevaba al templo en carros",
+        "Los dejaba en sus casas sin atenderlos",
+        "Los enviaba a Roma"
+       ],
+       "referencia": "Hechos 5:15",
+       "explicacion": "Esperaban que pasara Pedro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:20):\n«Id, y estando en el templo, hablad al pueblo todas las palabras de esta ____.»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "gloria",
+        "fe",
+        "luz"
+       ],
+       "referencia": "Hechos 5:20",
+       "explicacion": "Id, y hablad al pueblo todas las palabras de esta ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se enojaron los saduceos?",
+       "respuestaCorrecta": "Los apóstoles predicaban la resurrección",
+       "distractores": [
+        "Los apóstoles sanaban en sábado",
+        "Los apóstoles cobraban en el templo",
+        "Los apóstoles hablaban en griego antiguo en el atrio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Ellos negaban la resurrección.",
+       "pergamino": "Paráfrasis del capítulo 8: Los saduceos no creían en la resurrección y temían que su secta se extinguiera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se molestaron los fariseos?",
+       "respuestaCorrecta": "Las enseñanzas eliminaban las ceremonias",
+       "distractores": [
+        "Se negaban a ayunar con los demás",
+        "Pagaban poco diezmo",
+        "Predicaban en la calle sin permiso del templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Tendían a invalidar los sacrificios.",
+       "pergamino": "Paráfrasis del capítulo 8: Los fariseos notaban que las enseñanzas de los discípulos tendían a eliminar las ceremonias y los sacrificios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto:",
+       "secuenciaCorrecta": [
+        "Los discípulos predicaron con poder",
+        "Crecieron los creyentes",
+        "Los sacerdotes sintieron celos",
+        "Echaron mano a Pedro y Juan"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "La oposición creció con el éxito.",
+       "pergamino": "Paráfrasis del capítulo 8: Predicaron, crecieron los creyentes, los sacerdotes sintieron celos y echaron mano a Pedro y Juan."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La cárcel abierta",
+     "jefe": "EL ENCIERRO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Puertas cerradas y guardias que prometen detener la obra.",
+      "mentira": "«Con las puertas cerradas, nadie escapará.»",
+      "comoVencerlo": "Un ángel los liberó y les mandó seguir hablando."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el ángel por la noche?",
+       "respuestaCorrecta": "Abrió las puertas de la cárcel",
+       "distractores": [
+        "Derribó los muros del templo",
+        "Mató a los guardias",
+        "Llevó a los apóstoles al desierto"
+       ],
+       "referencia": "Hechos 5:19",
+       "explicacion": "Los sacó y les dio un mandato."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:29):\n«…respondiendo Pedro y los apóstoles, dijeron: Es ____ obedecer á Dios antes que á los hombres.»",
+       "respuestaCorrecta": "menester",
+       "distractores": [
+        "preferible",
+        "posible",
+        "justo"
+       ],
+       "referencia": "Hechos 5:29",
+       "explicacion": "Es ___ obedecer a Dios antes que a los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondieron los apóstoles al mandato del ángel?",
+       "respuestaCorrecta": "Obedecieron de inmediato",
+       "distractores": [
+        "Pidieron permiso a los jefes",
+        "Esperaron una orden escrita",
+        "Se escondieron un tiempo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "No consultaron a los magistrados.",
+       "pergamino": "Paráfrasis del capítulo 8: No dijeron que debían consultar a los magistrados: Dios había dicho Id, y ellos obedecieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hallaron cuando fueron por los presos?",
+       "respuestaCorrecta": "Puertas cerradas y presos ausentes",
+       "distractores": [
+        "Los guardias dormidos junto a las puertas",
+        "Las puertas abiertas",
+        "Una nota escrita en la celda"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Los presos enseñaban en el templo.",
+       "pergamino": "Paráfrasis del capítulo 8: Las puertas estaban cerradas con seguridad y los guardas delante, pero los presos no estaban."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la liberación:",
+       "secuenciaCorrecta": [
+        "Los apóstoles fueron encarcelados",
+        "Un ángel abrió las puertas",
+        "Enseñaron de mañana en el templo",
+        "Los trajeron ante el concilio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Dios intervino.",
+       "pergamino": "Paráfrasis del capítulo 8: Fueron encarcelados, un ángel abrió las puertas, enseñaron en el templo y los trajeron ante el concilio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los acusados acusan",
+     "jefe": "EL JUICIO INJUSTO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un tribunal que quiere culpar a los inocentes.",
+      "mentira": "«Los acusados son los culpables de todo.»",
+      "comoVencerlo": "Pedro acusó al concilio de la muerte de Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué quisieron acusar a los apóstoles?",
+       "respuestaCorrecta": "De insurrección y de matar a Ananías",
+       "distractores": [
+        "De robar en el templo de noche",
+        "De violar el sábado y la ley de Moisés",
+        "De falsificar la ley"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Querían excitar a las turbas.",
+       "pergamino": "Paráfrasis del capítulo 8: Pensaban acusarlos de insurrección, de la muerte de Ananías y Safira y de conspirar contra los sacerdotes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:31):\n«…éste ha Dios ensalzado con su diestra por ____ y Salvador, para dar á Israel arrepentimiento…»",
+       "respuestaCorrecta": "Príncipe",
+       "distractores": [
+        "Maestro",
+        "Pastor",
+        "Rey y Maestro"
+       ],
+       "referencia": "Hechos 5:31",
+       "explicacion": "Dios ha ensalzado con su diestra a Jesús como ___ y Salvador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Pedro al sumo sacerdote?",
+       "respuestaCorrecta": "Que hay que obedecer a Dios",
+       "distractores": [
+        "Que callarían un tiempo",
+        "Que pediría permiso a Roma",
+        "Que Jesús aún vivía en Nazaret"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "No mostró temor.",
+       "pergamino": "Paráfrasis del capítulo 8: Pedro respondió con firmeza que es menester obedecer a Dios antes que a los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cambió la situación en el concilio?",
+       "respuestaCorrecta": "Los acusados inculparon al concilio",
+       "distractores": [
+        "Los jefes pidieron perdón al pueblo",
+        "Los apóstoles huyeron de la ciudad",
+        "El pueblo apedreó a Pedro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "El Espíritu descendió sobre ellos.",
+       "pergamino": "Paráfrasis del capítulo 8: Los acusados se convirtieron en acusadores, inculpando de la muerte de Cristo al concilio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio:",
+       "secuenciaCorrecta": [
+        "Los llevaron sin violencia",
+        "El sumo sacerdote los reprendió",
+        "Pedro respondió con valentía",
+        "Los jefes se airaron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Querían condenarlos.",
+       "pergamino": "Paráfrasis del capítulo 8: Los llevaron sin violencia, el sumo sacerdote los reprendió, Pedro respondió y los jefes se airaron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Gamaliel y el gozo",
+     "jefe": "LA IRA SIN LÍMITE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una furia que quiere manchar de nuevo las manos de sangre.",
+      "mentira": "«Mátalos antes de que se extienda.»",
+      "comoVencerlo": "Gamaliel advirtió: no resistan a Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién aconsejó prudencia?",
+       "respuestaCorrecta": "Gamaliel",
+       "distractores": [
+        "Nicodemo",
+        "José de Arimatea",
+        "Caifás"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "Era fariseo erudito.",
+       "pergamino": "Paráfrasis del capítulo 8: Gamaliel, fariseo de buena reputación, reconoció la voz de Dios y aconsejó mesura."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 5:39):\n«Mas si es de Dios, no la podréis deshacer; no seáis tal vez hallados ____ á Dios.»",
+       "respuestaCorrecta": "resistiendo",
+       "distractores": [
+        "ayudando",
+        "desobedeciendo",
+        "juzgando"
+       ],
+       "referencia": "Hechos 5:39",
+       "explicacion": "No seáis hallados ___ a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio sugirió Gamaliel?",
+       "respuestaCorrecta": "Si es de Dios, no se puede deshacer",
+       "distractores": [
+        "Que debían apelar a Roma",
+        "Que debían castigarlos de inmediato",
+        "Que debían esperar un año"
+       ],
+       "referencia": "Hechos 5:38",
+       "explicacion": "Si era de los hombres, se desvanecería."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo salieron los apóstoles tras los azotes?",
+       "respuestaCorrecta": "Gozosos de padecer por el Nombre",
+       "distractores": [
+        "Callados y temerosos del pueblo",
+        "Decididos a huir de la ciudad entera",
+        "Enojados con los jefes del concilio"
+       ],
+       "referencia": "Hechos 5:41",
+       "explicacion": "No dejaron de enseñar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace:",
+       "secuenciaCorrecta": [
+        "Gamaliel pidió que sacaran a los presos",
+        "Aconsejó no resistir a Dios",
+        "Los azotaron y soltaron",
+        "Siguieron enseñando cada día"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 8",
+       "explicacion": "La obra no se detuvo.",
+       "pergamino": "Paráfrasis del capítulo 8: Gamaliel pidió sacar a los presos, aconsejó no resistir a Dios, los azotaron y siguieron enseñando."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "Los siete diáconos",
+   "nombreCorto": "LOS SIETE DIÁCONOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El orden de la iglesia",
+   "fuente": "Capítulo 9 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Ante la murmuración por las viudas, los apóstoles propusieron elegir a siete hombres llenos del Espíritu; así se organizó la iglesia y la obra creció.",
+   "piezaReferencia": "Hechos 6:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La murmuración",
+     "jefe": "LA DISCORDIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un enemigo que siembra sospechas entre hermanos.",
+      "mentira": "«Ellos reciben más que tú: reclama.»",
+      "comoVencerlo": "Satanás intentó dividir a la iglesia; había que actuar pronto."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué motivó la queja de los helenistas?",
+       "respuestaCorrecta": "Sus viudas eran descuidadas en el reparto diario",
+       "distractores": [
+        "Los hebreos recibían más tierras, casas y dinero del fondo",
+        "Los apóstoles no predicaban",
+        "Faltaba un maestro de griego"
+       ],
+       "referencia": "Hechos 6:1",
+       "explicacion": "La desigualdad era contraria al evangelio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 6:4):\n«Y nosotros persistiremos en la ____, y en el ministerio de la palabra.»",
+       "respuestaCorrecta": "oración",
+       "distractores": [
+        "ayuno",
+        "enseñanza",
+        "vigilia"
+       ],
+       "referencia": "Hechos 6:4",
+       "explicacion": "Los apóstoles persistirían en la ___ y en el ministerio de la palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién buscaba aprovechar la tensión?",
+       "respuestaCorrecta": "Satanás",
+       "distractores": [
+        "Los sacerdotes",
+        "Los romanos",
+        "Los fariseos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Intentaba dividir a los creyentes.",
+       "pergamino": "Paráfrasis del capítulo 9: Satanás procuró prevalerse de antiguos modos de pensar para introducir discordia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué riesgo había si no se actuaba?",
+       "respuestaCorrecta": "Que el enemigo dividiera a los fieles",
+       "distractores": [
+        "Que cayera el templo por el temor del pueblo",
+        "Que Roma interviniera",
+        "Que se acabaran los alimentos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Era indispensable tomar medidas.",
+       "pergamino": "Paráfrasis del capítulo 9: Si no se quitaba todo motivo de descontento, el enemigo triunfaría y habría división."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis:",
+       "secuenciaCorrecta": [
+        "La iglesia crecía",
+        "Hubo murmuración",
+        "Los apóstoles reunieron a los fieles",
+        "Se propuso nombrar siete"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Se resolvió con organización.",
+       "pergamino": "Paráfrasis del capítulo 9: La iglesia crecía, hubo murmuración, los apóstoles reunieron a los fieles y se propuso nombrar siete."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La elección",
+     "jefe": "LA CARGA SOLITARIA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un peso que ningún hombre ni grupo puede llevar solo.",
+      "mentira": "«Haz tú todo el trabajo y no delegues.»",
+      "comoVencerlo": "Los apóstoles repartieron las cargas con siete varones."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cualidades debían tener los siete?",
+       "respuestaCorrecta": "Buen testimonio, Espíritu y sabiduría",
+       "distractores": [
+        "Riqueza y fama entre los sacerdotes",
+        "Estudios con los doctores en Jerusalén",
+        "Edad avanzada y linaje sacerdotal"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Eran varones de entre los hermanos.",
+       "pergamino": "Paráfrasis del capítulo 9: Debían ser varones de buen testimonio, llenos de Espíritu Santo y de sabiduría."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 6:3):\n«…testimonio, llenos de Espíritu Santo y de ____, los cuales pongamos en esta obra.»",
+       "respuestaCorrecta": "sabiduría",
+       "distractores": [
+        "riqueza",
+        "fuerza",
+        "sabidurías"
+       ],
+       "referencia": "Hechos 6:3",
+       "explicacion": "Siete varones de buen testimonio, llenos de Espíritu Santo y de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué quedaban libres los apóstoles?",
+       "respuestaCorrecta": "Para predicar el evangelio",
+       "distractores": [
+        "Para gobernar la ciudad de Jerusalén",
+        "Para dirigir el comercio",
+        "Para viajar a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Para la oración y la palabra.",
+       "pergamino": "Paráfrasis del capítulo 9: Debían quedar libres de socorrer directamente a los pobres para seguir predicando."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fueron escogidos los siete?",
+       "respuestaCorrecta": "Con oración e imposición de manos",
+       "distractores": [
+        "Por sorteo entre los apóstoles y ancianos",
+        "Por sus propios méritos",
+        "Por votación del Sanedrín entero"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "La iglesia siguió el consejo.",
+       "pergamino": "Paráfrasis del capítulo 9: Los fieles siguieron el consejo y por oración e imposición de manos escogieron a siete hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la organización:",
+       "secuenciaCorrecta": [
+        "Los apóstoles propusieron un plan",
+        "Los fieles escogieron siete varones",
+        "Los apóstoles oraron e impusieron manos",
+        "La obra se ensanchó"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "El plan era de Dios.",
+       "pergamino": "Paráfrasis del capítulo 9: Los apóstoles propusieron un plan, los fieles escogieron siete, oraron e impusieron manos y la obra se ensanchó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Unidad en la diversidad",
+     "jefe": "LA DIVISIÓN DE LOS DONES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una creencia de que los dones separan en vez de unir.",
+      "mentira": "«Tu don es mejor que el de los demás.»",
+      "comoVencerlo": "Los dones son distintos pero el Espíritu es el mismo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué resultado tuvo el nombramiento de los siete?",
+       "respuestaCorrecta": "La palabra de Dios crecía y los discípulos se multiplicaban",
+       "distractores": [
+        "Los apóstoles cesaron de predicar y de orar en el templo hoy",
+        "Hubo más pleitos y discordias entre los creyentes",
+        "Se cerró el templo a los creyentes por orden de Roma"
+       ],
+       "referencia": "Hechos 6:7",
+       "explicacion": "Hasta muchos sacerdotes creyeron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 12:4):\n«Empero hay repartimiento de ____; mas el mismo Espíritu es.»",
+       "respuestaCorrecta": "dones",
+       "distractores": [
+        "hijos",
+        "siervos",
+        "frutos"
+       ],
+       "referencia": "1 Corintios 12:4",
+       "explicacion": "Hay repartimiento de ___; mas el mismo Espíritu es."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué fin tenía la unidad de los creyentes?",
+       "respuestaCorrecta": "Que el mundo creyera en Cristo",
+       "distractores": [
+        "Que el templo fuera grande y hermoso",
+        "Que Roma los respetara",
+        "Que cesara la persecución"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Era la oración de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 9: Cristo oró para que fueran uno y el mundo creyera que el Padre lo envió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían actuar los dirigentes?",
+       "respuestaCorrecta": "Como pastores, sin enseñorearse",
+       "distractores": [
+        "Como jueces absolutos del pueblo",
+        "Como reyes del pueblo",
+        "Como mercaderes"
+       ],
+       "referencia": "1 Pedro 5:2",
+       "explicacion": "Siendo dechados de la grey."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el orden de la iglesia:",
+       "secuenciaCorrecta": [
+        "Los apóstoles se dedicaron a la palabra",
+        "Los diáconos atendieron a los pobres",
+        "Los dones obraron en armonía",
+        "Aumentó el número de discípulos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Cada uno cumplía su parte.",
+       "pergamino": "Paráfrasis del capítulo 9: Los apóstoles se dedicaron a la palabra, los diáconos atendieron a los pobres, los dones obraron en armonía y aumentaron los discípulos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Orden y paz",
+     "jefe": "EL DESORDEN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un caos que impide actuar unidos como un ejército.",
+      "mentira": "«Que cada iglesia haga lo que quiera sin consejo.»",
+      "comoVencerlo": "La iglesia se organizó para mantener la paz y la acción concertada."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía ser la organización de Jerusalén?",
+       "respuestaCorrecta": "Un modelo para otras iglesias",
+       "distractores": [
+        "Una excepción única en la historia",
+        "Un gobierno político de Jerusalén",
+        "Un secreto de los apóstoles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Servía de patrón.",
+       "pergamino": "Paráfrasis del capítulo 9: La organización de la iglesia de Jerusalén debía servir de modelo para otras iglesias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 14:33):\n«…Dios no es Dios de disensión, sino de ____; como en todas las iglesias de los santos.»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "luz",
+        "orden",
+        "vida"
+       ],
+       "referencia": "1 Corintios 14:33",
+       "explicacion": "Dios no es Dios de disensión, sino de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se hacía cuando surgían disensiones?",
+       "respuestaCorrecta": "Se sometían a un concilio general",
+       "distractores": [
+        "Se echaba a los disidentes de la iglesia",
+        "Se dejaba a cada iglesia sola",
+        "Se pedía a Roma que decidiera"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Delegados con apóstoles y ancianos.",
+       "pergamino": "Paráfrasis del capítulo 9: Se sometía la cuestión a un concilio general de delegados con apóstoles y ancianos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué requisitos pedía Pablo para quien dirige?",
+       "respuestaCorrecta": "Ser sin crimen y retenedor de la palabra",
+       "distractores": [
+        "Ser rico, elocuente y muy culto, con gran fama",
+        "Ser anciano y de buena familia en Jerusalén",
+        "Ser judío de linaje levítico"
+       ],
+       "referencia": "Tito 1:7",
+       "explicacion": "Para exhortar con sana doctrina."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el crecimiento de la iglesia:",
+       "secuenciaCorrecta": [
+        "Se estableció el orden en Jerusalén",
+        "Surgieron nuevas iglesias",
+        "Se perfeccionó la organización",
+        "Actuaron como un solo cuerpo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 9",
+       "explicacion": "Los planes del enemigo fueron deshechos.",
+       "pergamino": "Paráfrasis del capítulo 9: Se estableció el orden, surgieron iglesias, se perfeccionó la organización y actuaron como un solo cuerpo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

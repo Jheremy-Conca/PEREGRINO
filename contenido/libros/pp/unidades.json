@@ -19737,6 +19737,1147 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 52,
+   "nombre": "Las fiestas anuales",
+   "nombreCorto": "LAS FIESTAS ANUALES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Las tres fiestas",
+   "fuente": "Capítulo 52 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Tres veces al año Israel subía al santuario: pascua, pentecostés y cabañas, bajo la protección de Dios.",
+   "piezaReferencia": "Levítico 23:40",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Subir sin temor",
+     "jefe": "EL TEMOR DE LAS CASAS VACÍAS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un miedo a dejar hogares sin protección frente a tribus hostiles.",
+      "mentira": "«Si todos suben a la fiesta, los enemigos destruirán nuestros hogares.»",
+      "comoVencerlo": "Dios prometió proteger la tierra mientras Israel subía a adorar."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas veces al año debía reunirse todo Israel?",
+       "respuestaCorrecta": "Tres veces",
+       "distractores": [
+        "Una vez",
+        "Siete veces",
+        "Doce veces"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "En el santuario, para el culto.",
+       "pergamino": "Paráfrasis del capítulo 52: Había tres asambleas anuales de todo Israel para rendir culto en el santuario."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 23:14):\n«Tres veces en el año me celebraréis ____.»",
+       "respuestaCorrecta": "fiesta",
+       "distractores": [
+        "guerra",
+        "cuenta",
+        "visita"
+       ],
+       "referencia": "Éxodo 23:14",
+       "explicacion": "Tres veces al año se celebraba una a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién protegía los hogares de Israel?",
+       "respuestaCorrecta": "Dios mismo",
+       "distractores": [
+        "Un muro de piedra",
+        "Los ancianos solos",
+        "Una guardia de levitas"
+       ],
+       "referencia": "Salmos 34:7",
+       "explicacion": "Prometió que nadie codiciaría su tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Dios a quienes subían a las fiestas?",
+       "respuestaCorrecta": "Tierra a salvo",
+       "distractores": [
+        "Una gran cosecha",
+        "Un nuevo rey",
+        "Un tratado con Egipto"
+       ],
+       "referencia": "Éxodo 34:24",
+       "explicacion": "Ensancharía además sus términos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la promesa de protección:",
+       "secuenciaCorrecta": [
+        "Dios mandó subir tres veces al año",
+        "Los hombres dejaban sus casas",
+        "Dios refrenaba a los enemigos",
+        "Israel volvía a salvo a sus hogares"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Obedecer era confiar.",
+       "pergamino": "Paráfrasis del capítulo 52: Dios mandó subir tres veces al año, los hombres dejaban sus casas, Dios refrenaba a los enemigos e Israel volvía a salvo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La pascua y los peregrinos",
+     "jefe": "LA RUTINA SIN GOZO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una asistencia fría a la fiesta sin gratitud ni cantos.",
+      "mentira": "«Las fiestas son una obligación pesada: vamos sin ganas.»",
+      "comoVencerlo": "Los peregrinos cantaban salmos de camino a la casa de Jehová."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué mes se celebraba la pascua?",
+       "respuestaCorrecta": "Abib, el primero",
+       "distractores": [
+        "En el mes séptimo",
+        "En el mes décimo",
+        "En el mes tercero"
+       ],
+       "referencia": "Levítico 23:5",
+       "explicacion": "Primavera: fines de marzo y abril."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 122:1):\n«Cántico gradual: de David. YO me ____ con los que me decían: A la casa de…»",
+       "respuestaCorrecta": "alegré",
+       "distractores": [
+        "cansé",
+        "levanté",
+        "sentí"
+       ],
+       "referencia": "Salmos 122:1",
+       "explicacion": "Salmo de peregrinos: «Yo me ___ con los que me decían…»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordaba la pascua?",
+       "respuestaCorrecta": "La salida de Egipto",
+       "distractores": [
+        "El maná del cielo",
+        "La ley del Sinaí dada",
+        "El año de jubileo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Y apuntaba al sacrificio de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 52: La pascua conmemoraba la liberación de Egipto y señalaba al sacrificio que libraría de la servidumbre del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se presentaba el segundo día?",
+       "respuestaCorrecta": "Una gavilla",
+       "distractores": [
+        "Un cordero doble",
+        "Pan con levadura",
+        "Vino nuevo del año"
+       ],
+       "referencia": "Salmos 121:1",
+       "explicacion": "Primicias de la cosecha."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ruta de los peregrinos:",
+       "secuenciaCorrecta": [
+        "Salían de sus pueblos hacia Jerusalén",
+        "Viajaban cantando salmos",
+        "Veían la ciudad desde las colinas",
+        "Entraban a celebrar la pascua"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Las caravanas crecían en el camino.",
+       "pergamino": "Paráfrasis del capítulo 52: Salían de sus pueblos, viajaban cantando salmos, veían la ciudad desde las colinas y entraban a celebrar la pascua."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Pentecostés y cabañas",
+     "jefe": "LA COSECHA SIN GRATITUD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una abundancia que se guarda sin agradecer al Dador.",
+      "mentira": "«La cosecha es obra de mis manos; no hay a quién agradecer.»",
+      "comoVencerlo": "Las fiestas reconocían la bondad de Dios en cada cosecha."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos días tras las primicias venía pentecostés?",
+       "respuestaCorrecta": "Cincuenta",
+       "distractores": [
+        "Siete días",
+        "Cuarenta días",
+        "Cien días"
+       ],
+       "referencia": "Levítico 23:16",
+       "explicacion": "Fiesta de la mies o de las semanas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 23:40):\n«…gajos con fruto de árbol hermoso, ramos de ____, y ramas de árboles espesos, y sauces…»",
+       "respuestaCorrecta": "palmas",
+       "distractores": [
+        "espigas",
+        "piedras",
+        "plumas"
+       ],
+       "referencia": "Levítico 23:40",
+       "explicacion": "Ramos de ___ para las cabañas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se ofrecía en pentecostés?",
+       "respuestaCorrecta": "Dos panes",
+       "distractores": [
+        "Dos corderos sin tacha",
+        "Un toro joven",
+        "Vino y aceite nuevo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Gratitud por el cereal.",
+       "pergamino": "Paráfrasis del capítulo 52: Como gratitud por el cereal, se ofrecían al Señor dos panes cocidos con levadura."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se vivía en cabañas?",
+       "respuestaCorrecta": "Por el desierto",
+       "distractores": [
+        "Por falta de casas",
+        "Por una guerra",
+        "Por una sequía"
+       ],
+       "referencia": "Levítico 23:34",
+       "explicacion": "Una fiesta conmemorativa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el año festivo:",
+       "secuenciaCorrecta": [
+        "Pascua en el mes primero",
+        "Pentecostés a los cincuenta días",
+        "Día de la expiación en el mes séptimo",
+        "Fiesta de las cabañas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Un año completo de reuniones.",
+       "pergamino": "Paráfrasis del capítulo 52: Pascua en el primer mes, pentecostés a los cincuenta días, la expiación y luego la fiesta de las cabañas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Tipo y esperanza",
+     "jefe": "LA SOLEDAD DE LA FE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un aislamiento que evita la reunión y deja decaer la espiritualidad.",
+      "mentira": "«Puedo servir a Dios en solitario: reunirse no es necesario.»",
+      "comoVencerlo": "La fiesta de las cabañas apuntaba a la cosecha final y a la Canaán celestial."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se pierde al descuidar la reunión con los hermanos?",
+       "respuestaCorrecta": "Vigor espiritual",
+       "distractores": [
+        "Dinero y bienes",
+        "Tiempo libre",
+        "Buena reputación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Decae la espiritualidad.",
+       "pergamino": "Paráfrasis del capítulo 52: Perdemos al hacer caso omiso de reunirnos: las verdades pierden vigor y decae nuestra espiritualidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 8:22):\n«Porque sabemos que todas las criaturas ____ á una, y á una están de parto hasta…»",
+       "respuestaCorrecta": "gimen",
+       "distractores": [
+        "callan",
+        "cantan",
+        "duermen"
+       ],
+       "referencia": "Romanos 8:22",
+       "explicacion": "Todas las criaturas ___ a una."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señalaba hacia adelante la fiesta de las cabañas?",
+       "respuestaCorrecta": "La cosecha final",
+       "distractores": [
+        "La próxima guerra",
+        "El primer templo",
+        "El regreso a Egipto"
+       ],
+       "referencia": "Apocalipsis 5:13",
+       "explicacion": "El Señor de la mies y sus segadores."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe Isaías a los salvos?",
+       "respuestaCorrecta": "Los redimidos",
+       "distractores": [
+        "Los desterrados",
+        "Los esclavos",
+        "Los extranjeros"
+       ],
+       "referencia": "Isaías 35:10",
+       "explicacion": "Volverán a Sión con alegría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la esperanza del redimido:",
+       "secuenciaCorrecta": [
+        "El pueblo celebraba el pasado",
+        "Se regocijaba por la expiación",
+        "Anhelaba la siega final",
+        "Entrará a la Canaán celestial"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 52",
+       "explicacion": "Entonces huirá la tristeza.",
+       "pergamino": "Paráfrasis del capítulo 52: El pueblo celebraba el pasado, se regocijaba por la expiación, anhelaba la siega final y entrará a la Canaán celestial."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 53,
+   "nombre": "Los primeros jueces",
+   "nombreCorto": "LOS PRIMEROS JUECES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Los trescientos",
+   "fuente": "Capítulo 53 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Israel dejó de conquistar y cayó en idolatría; Dios levantó a Gedeón y venció a Madián con trescientos hombres.",
+   "piezaReferencia": "Jueces 7:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La conquista a medias",
+     "jefe": "LA ALIANZA CON LOS CANANEOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una tolerancia que convierte a los enemigos de Dios en vecinos.",
+      "mentira": "«Es más cómodo convivir con ellos que echarlos de la tierra.»",
+      "comoVencerlo": "Israel no completó la conquista y se mezcló con los paganos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Israel con los cananeos?",
+       "respuestaCorrecta": "Los hizo tributarios",
+       "distractores": [
+        "Los expulsó",
+        "Los destruyó",
+        "Los aceptó como jefes"
+       ],
+       "referencia": "Jueces 1:28",
+       "explicacion": "Pero no los echó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 23:33):\n«…sirviendo á sus dioses: porque te será de ____.»",
+       "respuestaCorrecta": "tropiezo",
+       "distractores": [
+        "fortaleza",
+        "alianza",
+        "riqueza"
+       ],
+       "referencia": "Éxodo 23:33",
+       "explicacion": "Los dioses cananeos serían para Israel un ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué serían los cananeos que quedaran?",
+       "respuestaCorrecta": "Aguijones",
+       "distractores": [
+        "Amigos fieles",
+        "Siervos útiles",
+        "Buenos guías"
+       ],
+       "referencia": "Números 33:55",
+       "explicacion": "Como predijo el profeta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con las alianzas matrimoniales?",
+       "respuestaCorrecta": "Más idolatría",
+       "distractores": [
+        "Creció la fe",
+        "Cayó el enemigo",
+        "Hubo paz duradera"
+       ],
+       "referencia": "Salmos 106:34",
+       "explicacion": "Aprendieron sus obras."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la decadencia:",
+       "secuenciaCorrecta": [
+        "Israel no completó la conquista",
+        "Se mezcló con los cananeos",
+        "Adoró a sus ídolos",
+        "Cayó bajo opresión"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "Un ciclo repetido en Jueces.",
+       "pergamino": "Paráfrasis del capítulo 53: Israel no completó la conquista, se mezcló con los cananeos, adoró sus ídolos y cayó bajo opresión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Gedeón es llamado",
+     "jefe": "EL TRIGO ESCONDIDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un joven que trilla a escondidas por miedo al opresor.",
+      "mentira": "«Dios nos abandonó; ¿dónde están sus maravillas?»",
+      "comoVencerlo": "El ángel lo llamó varón esforzado y lo envió a libertar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién oprimió a Israel esta vez?",
+       "respuestaCorrecta": "Madián",
+       "distractores": [
+        "Egipto",
+        "Moab",
+        "Edom"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "Durante siete años.",
+       "pergamino": "Paráfrasis del capítulo 53: Durante siete años los madianitas invadieron la tierra como langostas, y el pueblo se refugió en cuevas y fortalezas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 6:12):\n«Y el ángel de Jehová se le apareció, y díjole: Jehová es contigo, varón ____.»",
+       "respuestaCorrecta": "esforzado",
+       "distractores": [
+        "bondadoso",
+        "compasivo",
+        "silencioso"
+       ],
+       "referencia": "Jueces 6:12",
+       "explicacion": "Así saludó el ángel a Gedeón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer Gedeón antes de combatir?",
+       "respuestaCorrecta": "Derribar a Baal",
+       "distractores": [
+        "Reunir un ejército",
+        "Pedir un rey a Dios",
+        "Marchar a Silo hoy"
+       ],
+       "referencia": "Jueces 6:25",
+       "explicacion": "Debía precederlo una protesta contra Baal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo defendió Joas a su hijo?",
+       "respuestaCorrecta": "Retando a Baal",
+       "distractores": [
+        "Castigándolo",
+        "Huyendo con él",
+        "Pagando un tributo"
+       ],
+       "referencia": "Jueces 6:31",
+       "explicacion": "Si es dios, que contienda por sí."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado de Gedeón:",
+       "secuenciaCorrecta": [
+        "Trillaba su trigo en secreto",
+        "El ángel lo llamó esforzado",
+        "Presentó un sacrificio consumido por fuego",
+        "Derribó el altar de Baal"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "Primero la protesta, luego la guerra.",
+       "pergamino": "Paráfrasis del capítulo 53: Trillaba en secreto, el ángel lo llamó, presentó un sacrificio y derribó el altar de Baal."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El vellón y los pocos",
+     "jefe": "EL ORGULLO DE LOS MUCHOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una confianza en el número que se atribuye la gloria.",
+      "mentira": "«Con más soldados, la victoria es nuestra.»",
+      "comoVencerlo": "Dios redujo el ejército para que nadie dijera: mi mano me salvó."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Gedeón a Dios como señal?",
+       "respuestaCorrecta": "Un vellón",
+       "distractores": [
+        "Una lluvia de fuego",
+        "Un eclipse de sol",
+        "Un cordero sin mancha"
+       ],
+       "referencia": "Jueces 6:36",
+       "explicacion": "Y luego al revés."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 7:2):\n«…para que yo dé á los Madianitas en su ____: porque no se alabe Israel contra mí,…»",
+       "respuestaCorrecta": "mano",
+       "distractores": [
+        "espada",
+        "fuerza",
+        "ciudad"
+       ],
+       "referencia": "Jueces 7:2",
+       "explicacion": "Para que no digan: Mi ___ me ha salvado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios redujo al ejército?",
+       "respuestaCorrecta": "Evitar jactancia",
+       "distractores": [
+        "Por falta de víveres",
+        "Por el terreno duro",
+        "Por el enemigo fiero"
+       ],
+       "referencia": "Jueces 7:7",
+       "explicacion": "Eran demasiados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes se mandó volver a casa primero?",
+       "respuestaCorrecta": "A los medrosos",
+       "distractores": [
+        "A los ancianos",
+        "A los solteros",
+        "A los levitas"
+       ],
+       "referencia": "Deuteronomio 20:8",
+       "explicacion": "Veintidós mil volvieron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la reducción del ejército:",
+       "secuenciaCorrecta": [
+        "Gedeón reunió treinta y dos mil",
+        "Volvieron los medrosos",
+        "Se probó a los demás junto al agua",
+        "Quedaron trescientos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "El carácter se prueba en cosas simples.",
+       "pergamino": "Paráfrasis del capítulo 53: Gedeón reunió treinta y dos mil, volvieron los medrosos, se probó a los demás junto al agua y quedaron trescientos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La espada de Jehová y de Gedeón",
+     "jefe": "EL PÁNICO DE MADIÁN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un ejército tan numeroso como langostas que huye ante antorchas y trompetas.",
+      "mentira": "«Ningún grupo de trescientos puede derrotar a tantos.»",
+      "comoVencerlo": "Trompetas y antorchas hicieron huir a todo un ejército."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué soñó el madianita?",
+       "respuestaCorrecta": "Un pan de cebada",
+       "distractores": [
+        "Un cántaro roto",
+        "Una espada de oro",
+        "Un león feroz"
+       ],
+       "referencia": "Jueces 7:13",
+       "explicacion": "Su compañero lo interpretó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 7:20):\n«…cuernos con que tañían, y dieron grita: ¡La ____ de Jehová y de Gedeón!»",
+       "respuestaCorrecta": "espada",
+       "distractores": [
+        "vara",
+        "lanza",
+        "muralla"
+       ],
+       "referencia": "Jueces 7:20",
+       "explicacion": "¡La ___ de Jehová y de Gedeón!"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué armó Gedeón a sus hombres?",
+       "respuestaCorrecta": "Trompetas y teas",
+       "distractores": [
+        "Espadas largas",
+        "Escudos de hierro",
+        "Carros de guerra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "Rompieron los cántaros de noche.",
+       "pergamino": "Paráfrasis del capítulo 53: Cada uno llevaba una trompeta y una antorcha escondida en un cántaro; al romperlos se llenó el campo de luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el pasaje sobre los instrumentos de Dios?",
+       "respuestaCorrecta": "Los humildes los usa",
+       "distractores": [
+        "Los talentosos siempre",
+        "Los más ricos",
+        "Los más numerosos"
+       ],
+       "referencia": "Proverbios 15:33",
+       "explicacion": "Delante de la honra está la humildad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la batalla nocturna:",
+       "secuenciaCorrecta": [
+        "Se dividieron en tres compañías",
+        "Tocaron las trompetas",
+        "Rompieron los cántaros",
+        "El enemigo huyó presa del pánico"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 53",
+       "explicacion": "Dios peleó por Israel.",
+       "pergamino": "Paráfrasis del capítulo 53: Se dividieron en tres compañías, tocaron las trompetas, rompieron los cántaros y el enemigo huyó presa del pánico."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 54,
+   "nombre": "Sansón",
+   "nombreCorto": "SANSÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El nazareo",
+   "fuente": "Capítulo 54 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "templo",
+   "piezaTexto": "Sansón nació nazareo para salvar a Israel, pero cedió a sus pasiones y perdió su fuerza hasta su última oración.",
+   "piezaReferencia": "Jueces 16:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El nazareo prometido",
+     "jefe": "LA EDUCACIÓN DESCUIDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una voz que quita importancia a los hábitos de los padres.",
+      "mentira": "«Lo que haga la madre no afecta al hijo que viene.»",
+      "comoVencerlo": "Dios dio normas de temperancia a la madre y al hijo desde antes de nacer."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció el ángel a la esposa de Manoa?",
+       "respuestaCorrecta": "Un hijo",
+       "distractores": [
+        "Un reino nuevo",
+        "Un gran diluvio",
+        "Una gran sequía"
+       ],
+       "referencia": "Jueces 13:3",
+       "explicacion": "Comenzaría a salvar a Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 13:5):\n«…embarazada, y parirás un hijo: y no subirá ____ sobre su cabeza, porque aquel niño será…»",
+       "respuestaCorrecta": "navaja",
+       "distractores": [
+        "espada",
+        "tijera",
+        "corona"
+       ],
+       "referencia": "Jueces 13:5",
+       "explicacion": "No subiría sobre su cabeza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía evitar la madre?",
+       "respuestaCorrecta": "Vino y lo inmundo",
+       "distractores": [
+        "Los sacrificios de Dios",
+        "Las fiestas anuales",
+        "Los viajes largos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "Era consagrado desde el vientre.",
+       "pergamino": "Paráfrasis del capítulo 54: El niño sería nazareo desde su nacimiento; la madre debía guardarse de vino, sidra y cosa inmunda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Manoa en oración?",
+       "respuestaCorrecta": "Cómo criar al niño",
+       "distractores": [
+        "Un reino para él",
+        "Una señal de fuego",
+        "Que cesara la opresión"
+       ],
+       "referencia": "Jueces 13:8",
+       "explicacion": "Quería no equivocarse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el anuncio:",
+       "secuenciaCorrecta": [
+        "Se apareció el ángel a la mujer",
+        "Ella contó a su marido",
+        "Manoa oró pidiendo instrucciones",
+        "El ángel repitió las normas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "Las normas se dieron dos veces.",
+       "pergamino": "Paráfrasis del capítulo 54: El ángel apareció a la mujer, ella contó a su marido, Manoa oró y el ángel repitió las instrucciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La mujer filistea",
+     "jefe": "LA ELECCIÓN POR EL GUSTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una atracción que decide un matrimonio sin consultar a Dios.",
+      "mentira": "«Esta agradó a mis ojos: nadie puede impedirme casarme.»",
+      "comoVencerlo": "Sansón se emparentó con los enemigos de Israel por su inclinación."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Sansón a sus padres?",
+       "respuestaCorrecta": "Agradó a mis ojos",
+       "distractores": [
+        "La pediré a Dios hoy",
+        "Es hija de Judá hoy",
+        "Esperaré un año más"
+       ],
+       "referencia": "Jueces 14:3",
+       "explicacion": "Rechazó el consejo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 6:15):\n«¿Y qué ____ Cristo con Belial? ¿ó qué parte el fiel con el infiel?»",
+       "respuestaCorrecta": "concordia",
+       "distractores": [
+        "distancia",
+        "compañía",
+        "promesa"
+       ],
+       "referencia": "2 Corintios 6:15",
+       "explicacion": "¿Qué ___ tiene Cristo con Belial?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el caso sobre el matrimonio?",
+       "respuestaCorrecta": "No unirse a incrédulos",
+       "distractores": [
+        "Casarse por gusto",
+        "Ignorar a los padres",
+        "Buscar alianzas políticas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "Sin consultar a Dios.",
+       "pergamino": "Paráfrasis del capítulo 54: Se advierte contra los matrimonios entre fieles e impíos por inclinación, sin pedir consejo a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Sansón con una quijada de asno?",
+       "respuestaCorrecta": "Hirió a mil",
+       "distractores": [
+        "Cortó a un león joven",
+        "Abrió una puerta fuerte",
+        "Cavó una cueva honda"
+       ],
+       "referencia": "Jueces 15:15",
+       "explicacion": "El espíritu de Jehová vino sobre él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su primera caída:",
+       "secuenciaCorrecta": [
+        "Se casó con una filistea",
+        "Ella lo traicionó",
+        "Sansón se vengó de los filisteos",
+        "Lo entregaron atado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "Cada paso llevaba a otro.",
+       "pergamino": "Paráfrasis del capítulo 54: Se casó con una filistea, ella lo traicionó, Sansón se vengó y los de Judá lo entregaron atado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Dalila",
+     "jefe": "EL SECRETO TRAICIONADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una compañía que insiste día tras día hasta arrancar el secreto.",
+      "mentira": "«Si me amas, dime tu secreto.»",
+      "comoVencerlo": "Sansón reveló su voto y perdió la fuerza."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde vivía Dalila?",
+       "respuestaCorrecta": "En Sorec",
+       "distractores": [
+        "En Gaza, la ciudad",
+        "En Hebrón, la ciudad",
+        "En Timna, la ciudad"
+       ],
+       "referencia": "Jueces 16:4",
+       "explicacion": "Famoso por sus viñedos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 16:17):\n«…desde el vientre de mi madre. Si fuere ____, mi fuerza se apartará de mí, y seré…»",
+       "respuestaCorrecta": "rapado",
+       "distractores": [
+        "herido",
+        "atado",
+        "dormido"
+       ],
+       "referencia": "Jueces 16:17",
+       "explicacion": "Si fuere ___, mi fuerza se apartará de mí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas veces lo engañó Sansón antes de revelar el secreto?",
+       "respuestaCorrecta": "Tres veces",
+       "distractores": [
+        "Una vez",
+        "Siete veces",
+        "Nunca"
+       ],
+       "referencia": "Jueces 16:20",
+       "explicacion": "Pero ella insistía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué perdió Sansón su fuerza?",
+       "respuestaCorrecta": "Rompió su consagración",
+       "distractores": [
+        "Perdió el pelo por accidente",
+        "Por una enfermedad",
+        "Por la edad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "El pelo era símbolo de lealtad.",
+       "pergamino": "Paráfrasis del capítulo 54: No había virtud en el cabello; era el símbolo de su lealtad a Dios, que él sacrificó por su pasión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída:",
+       "secuenciaCorrecta": [
+        "Se enamoró de Dalila",
+        "Los filisteos la sobornaron",
+        "Sansón reveló su secreto",
+        "Le cortaron el cabello"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "La fuerza se fue con la lealtad.",
+       "pergamino": "Paráfrasis del capítulo 54: Se enamoró de Dalila, los filisteos la sobornaron, Sansón reveló su secreto y le cortaron el cabello."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El templo de Dagón",
+     "jefe": "LA BURLA DE LOS FILISTEOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un templo lleno que celebra la derrota del siervo de Dios.",
+      "mentira": "«Nuestro dios venció al Dios de Israel.»",
+      "comoVencerlo": "El prisionero oró por una última fuerza y derribó el templo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los filisteos a Sansón?",
+       "respuestaCorrecta": "Lo cegaron",
+       "distractores": [
+        "Lo desterraron a Egipto",
+        "Lo hicieron un rey",
+        "Lo mataron al instante"
+       ],
+       "referencia": "Jueces 16:21",
+       "explicacion": "Y lo llevaron a Gaza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jueces 16:28):\n«…Señor Jehová, acuérdate ahora de mí, y ____, te ruego, solamente esta vez, oh Dios,…»",
+       "respuestaCorrecta": "esfuérzame",
+       "distractores": [
+        "acompáñame",
+        "protégeme",
+        "escúchame"
+       ],
+       "referencia": "Jueces 16:28",
+       "explicacion": "Oración de Sansón a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lo llevó al arrepentimiento?",
+       "respuestaCorrecta": "Sus sufrimientos",
+       "distractores": [
+        "El éxito logrado",
+        "Sus propios amigos",
+        "Su padre Manoa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "Y el pelo volvió a crecer.",
+       "pergamino": "Paráfrasis del capítulo 54: En la humillación y el sufrimiento aprendió más que nunca de sus debilidades y se arrepintió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando derribó las columnas?",
+       "respuestaCorrecta": "Murió con ellos",
+       "distractores": [
+        "Escapó sin herida",
+        "Reinó luego en Gaza",
+        "Fue rescatado vivo"
+       ],
+       "referencia": "Jueces 16:30",
+       "explicacion": "Mató más al morir que en vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de Sansón:",
+       "secuenciaCorrecta": [
+        "Fue encarcelado y humillado",
+        "Su cabello volvió a crecer",
+        "Oró pidiendo fuerza una vez más",
+        "Derribó las columnas del templo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 54",
+       "explicacion": "El poder volvió con el arrepentimiento.",
+       "pergamino": "Paráfrasis del capítulo 54: Fue encarcelado, el cabello creció, oró pidiendo fuerza y derribó las columnas del templo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

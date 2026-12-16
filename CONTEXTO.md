@@ -324,3 +324,8 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - Libro activo en la Biblioteca (`on:1`, `total:73`): el autor aportó el PDF (no se sube al repo). **Hechos los 73 capítulos** (`contenido/libros/pp/unidades.json` → `juego/game/libros/pp/unidad-01..73.js`), uno por unidad, 4 niveles × 5 retos. Preguntas y pergaminos son paráfrasis propia con `referencia: "Patriarcas y profetas, cap. N"`; la Biblia va en RV1909. Ninguna referencia bíblica se repite en todo el libro (lo impone el revisor).
 - Personajes nuevos: 73 (`pp01`…`pp73`, desbloqueo `u:{libro:'pp',b,lv:3}`), en total 255 con Jesús. Jefes con diseño único (`herramientas/jefes_unicos.py` incluye `pp` en ORDEN y FORZAR; tras correrlo, `git checkout contenido/libros/creencias/unidades.json`).
 - Barrio de Sion: «Barrio de los Patriarcas». Música propia (`base.js`). Etiqueta «capítulo». El Juicio de pp se abre con `EXAMEN_MIN`.
+
+## Los hechos de los apóstoles (hch) — completo (16 dic 2026)
+- Libro activo en la Biblioteca (`on:1`, `total:58`): el autor aportó el PDF (no se sube al repo). **Hechos los 58 capítulos** (`contenido/libros/hch/unidades.json` → `juego/game/libros/hch/unidad-01..58.js`), uno por unidad, 4 niveles × 5 retos. Preguntas y pergaminos son paráfrasis propia con `referencia: "Los hechos de los apóstoles, cap. N"`; la Biblia va en RV1909. Ninguna referencia bíblica se repite en todo el libro (lo impone el revisor).
+- Personajes nuevos: 58 (`hch01`…`hch58`, desbloqueo `u:{libro:'hch',b,lv:3}`), en total 313 con Jesús. Jefes con diseño único (`herramientas/jefes_unicos.py` incluye `hch` en ORDEN y FORZAR; tras correrlo, `git checkout contenido/libros/creencias/unidades.json`).
+- Barrio de Sion y música propia en `base.js`. Etiqueta «capítulo».

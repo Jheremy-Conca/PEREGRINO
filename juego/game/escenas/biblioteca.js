@@ -14,7 +14,7 @@ export const CATALOGO=[
  {id:'cc',t:'EL CAMINO A CRISTO',sub:'Los pasos de la fe, del amor de Dios a la alegría',col:0x3fd1b0,total:13,on:1,tag:'DEVOCIONAL'},
  {id:'pp',t:'PATRIARCAS Y PROFETAS',sub:'De la creación al reinado de David',col:0xd9a441,total:73,on:1,tag:'HISTORIA SAGRADA'},
  {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:1,tag:'VIDA DE JESÚS'},
- {id:'hch',t:'LOS HECHOS DE LOS APÓSTOLES',sub:'La iglesia primitiva, de Pentecostés al Apocalipsis',col:0xb07cff,total:58,on:0,tag:'IGLESIA PRIMITIVA'},
+ {id:'hch',t:'LOS HECHOS DE LOS APÓSTOLES',sub:'La iglesia primitiva, de Pentecostés al Apocalipsis',col:0xb07cff,total:58,on:1,tag:'IGLESIA PRIMITIVA'},
  {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:43,on:1,tag:'HISTORIA Y PROFECÍA'}];
 // avance de un libro: unidades completas (nivel 4 con estrellas) y estrellas ganadas
 export function avanceLibro(id){

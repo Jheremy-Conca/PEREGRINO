@@ -18,8 +18,8 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'contenido
 JUEGO = os.path.join(RAIZ, '..', '..', 'juego', 'game', 'arte_jefes.js')
 MIN_KEEP = 26    # los dibujos originales se conservan si se distinguen en al menos tanto
 MIN_NUEVO = 36   # los nuevos tienen que distinguirse en al menos tanto
-ORDEN = ['creencias', 'cc', 'dtg', 'gc', 'pp']
-FORZAR = {'dtg', 'gc', 'pp'}  # estos libros se rehacen del todo la primera vez (sin "_gen")
+ORDEN = ['creencias', 'cc', 'dtg', 'gc', 'pp', 'hch']
+FORZAR = {'dtg', 'gc', 'pp', 'hch'}  # estos libros se rehacen del todo la primera vez (sin "_gen")
 
 
 def personas():

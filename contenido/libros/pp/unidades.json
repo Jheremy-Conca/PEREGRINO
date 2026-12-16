@@ -17433,6 +17433,1160 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 46,
+   "nombre": "Las bendiciones y las maldiciones",
+   "nombreCorto": "LAS BENDICIONES Y MALDICIONES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La ley en el monte",
+   "fuente": "Capítulo 46 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Israel renovó su pacto entre Ebal y Gerizim, con la ley escrita en piedras y leída a todo el pueblo.",
+   "piezaReferencia": "Josué 8:35",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Primero, el pacto",
+     "jefe": "EL AFÁN DE LA TIERRA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un afán por las casas y los campos que deja el deber de Dios para después.",
+      "mentira": "«Primero la tierra y la herencia; el pacto puede esperar.»",
+      "comoVencerlo": "Antes de ocupar su herencia, Israel renovó su lealtad a Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Israel tras tomar Hai?",
+       "respuestaCorrecta": "Renovó su pacto con Dios",
+       "distractores": [
+        "Siguió la guerra al norte",
+        "Repartió las tierras",
+        "Volvió a Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Un deber superior exigía atención.",
+       "pergamino": "Paráfrasis del capítulo 46: Se suspendieron las operaciones militares para un servicio religioso solemne: antes de poseer su herencia debían renovar el pacto de lealtad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 8:30):\n«Entonces Josué edificó un ____ á Jehová Dios de Israel en el monte de Ebal,»",
+       "respuestaCorrecta": "altar",
+       "distractores": [
+        "torre",
+        "tienda",
+        "trono"
+       ],
+       "referencia": "Josué 8:30",
+       "explicacion": "Josué lo edificó a Jehová en Ebal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes fueron a Siquem?",
+       "respuestaCorrecta": "Todo el pueblo",
+       "distractores": [
+        "Solo los hombres",
+        "Solo los príncipes",
+        "Solo los sacerdotes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Hombres, mujeres, niños y extranjeros.",
+       "pergamino": "Paráfrasis del capítulo 46: Hombres, mujeres, niños y extranjeros dejaron Gilgal y cruzaron la tierra de sus enemigos hasta el valle de Siquem."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué protegió a Israel en el camino?",
+       "respuestaCorrecta": "El terror de Dios",
+       "distractores": [
+        "Un ejército de reserva",
+        "Un tratado de paz",
+        "Las murallas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Como en los días de Jacob.",
+       "pergamino": "Paráfrasis del capítulo 46: El terror de Dios cayó sobre las ciudades vecinas y los hebreos no fueron molestados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje a Siquem:",
+       "secuenciaCorrecta": [
+        "Se tomó Hai",
+        "Se suspendió la guerra",
+        "Israel viajó a Siquem",
+        "Se renovó el pacto entre los montes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "El pacto iba antes que la herencia.",
+       "pergamino": "Paráfrasis del capítulo 46: Tomada Hai, se suspendió la guerra, Israel viajó a Siquem y renovó el pacto entre los montes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Ebal y Gerizim",
+     "jefe": "EL LUGAR OLVIDADO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un valle cargado de historia que el pueblo recorre sin recordar a sus padres.",
+      "mentira": "«Los lugares sagrados de los padres no dicen nada hoy.»",
+      "comoVencerlo": "Siquem guardaba la historia de Abrahán, Jacob y José."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién edificó allí su primer altar en Canaán?",
+       "respuestaCorrecta": "Abrahán",
+       "distractores": [
+        "Isaac solamente",
+        "Moisés mismo",
+        "Jacob mismo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Fue en Siquem.",
+       "pergamino": "Paráfrasis del capítulo 46: Allí Abrahán levantó su primer altar a Jehová en la tierra de Canaán, y allí acamparon él y Jacob."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 8:35):\n«…delante de toda la congregación de Israel, ____ y niños, y extranjeros que andaban entre…»",
+       "respuestaCorrecta": "mujeres",
+       "distractores": [
+        "esclavos",
+        "sacerdotes",
+        "soldados"
+       ],
+       "referencia": "Josué 8:35",
+       "explicacion": "También estaban los niños y extranjeros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se escribió sobre las piedras de Ebal?",
+       "respuestaCorrecta": "La ley",
+       "distractores": [
+        "Los nombres de las tribus",
+        "La historia de Josué",
+        "Los salmos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "No solo los diez mandamientos.",
+       "pergamino": "Paráfrasis del capítulo 46: Sobre piedras revocadas con argamasa se escribió la ley completa: el decálogo y las leyes dadas por Moisés."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se construyó el altar en Ebal?",
+       "respuestaCorrecta": "Figura de la expiación",
+       "distractores": [
+        "Por ser el monte más alto",
+        "Por orden de Josué solo",
+        "Por mera comodidad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Allí había recaído la maldición.",
+       "pergamino": "Paráfrasis del capítulo 46: Un altar en el monte de la maldición mostraba que solo la expiación de Cristo libra de la ira por violar la ley."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ceremonia:",
+       "secuenciaCorrecta": [
+        "Se erigieron piedras con la ley en Ebal",
+        "Las tribus se dividieron en dos montes",
+        "Josué leyó las bendiciones",
+        "Josué leyó las maldiciones"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Todos respondieron Amén.",
+       "pergamino": "Paráfrasis del capítulo 46: Se erigió el monumento, las tribus se dividieron en los dos montes, y Josué leyó las bendiciones y luego las maldiciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La ley para todos",
+     "jefe": "EL SILENCIO DE LA LEY",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una voz que dice que la ley es asunto de especialistas y no de mujeres ni niños.",
+      "mentira": "«Que los líderes la lean; el pueblo no tiene que entenderla.»",
+      "comoVencerlo": "Josué leyó toda la ley a hombres, mujeres, niños y extranjeros."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondían las tribus a las bendiciones?",
+       "respuestaCorrecta": "Amén",
+       "distractores": [
+        "Aleluya",
+        "Silencio",
+        "Un canto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Fue una sola voz de miles.",
+       "pergamino": "Paráfrasis del capítulo 46: Miles y miles de voces como una sola respondieron Amén a las bendiciones y también a las maldiciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 31:11):\n«Cuando viniere todo ____ á presentarse delante de Jehová tu Dios…»",
+       "respuestaCorrecta": "Israel",
+       "distractores": [
+        "Egipto",
+        "Josué",
+        "Judá"
+       ],
+       "referencia": "Deuteronomio 31:11",
+       "explicacion": "Toda la congregación oiría la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cada cuánto debía leerse la ley a todo el pueblo?",
+       "respuestaCorrecta": "Cada siete años",
+       "distractores": [
+        "Cada año sin falta",
+        "Cada mes sin falta",
+        "Una sola vez y ya"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "En la fiesta de las Cabañas.",
+       "pergamino": "Paráfrasis del capítulo 46: Cada séptimo año, en el año de la remisión y la fiesta de las Cabañas, debía leerse toda la ley a hombres, mujeres, niños y extranjeros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué escribió Dios su ley con tanta claridad?",
+       "respuestaCorrecta": "Para no errar",
+       "distractores": [
+        "Para castigar más",
+        "Para impresionar",
+        "Para los sacerdotes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Satanás pervierte la palabra.",
+       "pergamino": "Paráfrasis del capítulo 46: Satanás procura pervertir lo que Dios dijo, por eso Dios es explícito y presenta sus exigencias con claridad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la renovación de la ley:",
+       "secuenciaCorrecta": [
+        "Moisés dio el Deuteronomio",
+        "Josué escribió la ley en piedra",
+        "Josué leyó la ley en alta voz",
+        "Todos aceptaron el pacto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Nadie quedó sin escucharla.",
+       "pergamino": "Paráfrasis del capítulo 46: Moisés dio el Deuteronomio, Josué escribió la ley en piedras y la leyó en voz alta, y todos aceptaron el pacto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Enseñar a los hijos",
+     "jefe": "EL OLVIDO EN CASA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un hogar donde la Palabra de Dios no se lee ni se comenta.",
+      "mentira": "«Enseñar la Biblia a los niños es demasiado difícil.»",
+      "comoVencerlo": "Dios mandó atar sus palabras a la mano y enseñarlas a los hijos todo el día."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde debían ponerse las palabras de Dios?",
+       "respuestaCorrecta": "En corazón y alma",
+       "distractores": [
+        "Solo en el templo",
+        "Solo en el arca",
+        "En el calendario"
+       ],
+       "referencia": "Deuteronomio 11:18",
+       "explicacion": "Y atarlas por señal en la mano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 8:34):\n«…leyó todas las palabras de la ley, las ____ y las maldiciones, conforme á todo lo…»",
+       "respuestaCorrecta": "bendiciones",
+       "distractores": [
+        "conquistas",
+        "monumentos",
+        "invitaciones"
+       ],
+       "referencia": "Josué 8:34",
+       "explicacion": "Josué leyó estas y las maldiciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién toca enseñar la Biblia a los jóvenes?",
+       "respuestaCorrecta": "A ministros y padres",
+       "distractores": [
+        "Solo a los ministros",
+        "Solo a los maestros",
+        "A nadie"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Con lenguaje sencillo.",
+       "pergamino": "Paráfrasis del capítulo 46: Instruir a los jóvenes en las Escrituras es obra de ministros y padres de familia, con lenguaje adaptado a los niños."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deben hacer primero los padres?",
+       "respuestaCorrecta": "Interesarse ellos",
+       "distractores": [
+        "Comprar libros caros",
+        "Esperar a la escuela",
+        "Dejar que otros enseñen"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "No se enseña lo que no se ama.",
+       "pergamino": "Paráfrasis del capítulo 46: Para interesar a los hijos en la Palabra, los padres deben primero sentir interés ellos mismos y conocer sus enseñanzas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la enseñanza en el hogar:",
+       "secuenciaCorrecta": [
+        "El padre estudia la Palabra",
+        "Habla de Dios sentado en casa",
+        "Habla de Dios en el camino",
+        "Habla de Dios al acostarse y levantarse"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 46",
+       "explicacion": "Todo el día, todos los días.",
+       "pergamino": "Paráfrasis del capítulo 46: El padre estudia la Palabra y habla de Dios en casa, en el camino, al acostarse y al levantarse."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 47,
+   "nombre": "La alianza con los gabaonitas",
+   "nombreCorto": "LA ALIANZA CON LOS GABAONITAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El pacto del engaño",
+   "fuente": "Capítulo 47 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Israel fue engañado por Gabaón pero cumplió su juramento, y Dios detuvo el sol para dar la victoria.",
+   "piezaReferencia": "Josué 10:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los embajadores de lejos",
+     "jefe": "EL PAN MOHOSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Embajadores de ropa vieja que mienten sobre su origen para salvar su vida.",
+      "mentira": "«Somos de tierras lejanas; haced alianza con nosotros.»",
+      "comoVencerlo": "Israel no consultó a Dios y cayó en el engaño."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo engañaron a Israel los gabaonitas?",
+       "respuestaCorrecta": "Fingieron lejanía",
+       "distractores": [
+        "Con un gran ejército",
+        "Con oro y plata",
+        "Con una profecía falsa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Ropa vieja, pan seco y odres remendados.",
+       "pergamino": "Paráfrasis del capítulo 47: Con ropas raídas, sandalias recosidas, pan mohoso y odres rotos simularon un largo viaje desde tierras lejanas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 9:14):\n«…tomaron de su provisión del camino, y no ____ á la boca de Jehová.»",
+       "respuestaCorrecta": "preguntaron",
+       "distractores": [
+        "ofrecieron",
+        "respondieron",
+        "contaron"
+       ],
+       "referencia": "Josué 9:14",
+       "explicacion": "Israel no lo hizo a la boca de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué error cometieron los jefes?",
+       "respuestaCorrecta": "No consultaron",
+       "distractores": [
+        "Atacaron primero",
+        "No creyeron nada",
+        "Pidieron oro fino"
+       ],
+       "referencia": "Josué 9:15",
+       "explicacion": "Les creyeron por la apariencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se descubrió el engaño?",
+       "respuestaCorrecta": "A los tres días",
+       "distractores": [
+        "Al instante",
+        "A los siete días",
+        "Nunca"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Eran vecinos de Israel.",
+       "pergamino": "Paráfrasis del capítulo 47: Tres días después supieron que eran sus vecinos y que habitaban en medio de ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el engaño:",
+       "secuenciaCorrecta": [
+        "Los embajadores llegaron a Gilgal",
+        "Israel no consultó a Dios",
+        "Josué hizo paz con ellos",
+        "Se descubrió que eran vecinos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "La prisa por creer costó caro.",
+       "pergamino": "Paráfrasis del capítulo 47: Llegaron los embajadores, Israel no consultó a Dios, Josué hizo paz con ellos y a los tres días supieron que eran vecinos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Un juramento sagrado",
+     "jefe": "LA PALABRA ROTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un argumento astuto que justifica romper una promesa si fue obtenida con engaño.",
+      "mentira": "«Si te engañaron, no tienes que cumplir tu palabra.»",
+      "comoVencerlo": "Aunque se obtuvo con engaño, el juramento no debía violarse."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los príncipes no rompieron la alianza?",
+       "respuestaCorrecta": "Juraron por Jehová",
+       "distractores": [
+        "Les convenía mucho",
+        "Les temían mucho",
+        "Josué lo ordenó así"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "El pueblo murmuraba contra ellos.",
+       "pergamino": "Paráfrasis del capítulo 47: Aunque fue lograda con fraude, la alianza se había jurado por Jehová y no se violó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 15:4):\n«…honra á los que temen á Jehová: y habiendo ____ en daño suyo, no por eso muda.»",
+       "respuestaCorrecta": "jurado",
+       "distractores": [
+        "callado",
+        "mentido",
+        "pedido"
+       ],
+       "referencia": "Salmos 15:4",
+       "explicacion": "Quien cumple aun habiendo ___ en daño propio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el pasaje sobre la palabra dada?",
+       "respuestaCorrecta": "Es sagrada",
+       "distractores": [
+        "Se puede romper a gusto",
+        "Vale solo si es escrita",
+        "Depende del interés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Ni ganancia ni venganza la anulan.",
+       "pergamino": "Paráfrasis del capítulo 47: Quien empeña su palabra, con tal que no sea para un acto malo, debe tenerla por sagrada: ni ganancia ni venganza anulan un juramento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se les permitió a los gabaonitas?",
+       "respuestaCorrecta": "Servir al santuario",
+       "distractores": [
+        "Gobernar toda Canaán",
+        "Volver a su tierra",
+        "Casarse con Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Renunciaron a la idolatría.",
+       "pergamino": "Paráfrasis del capítulo 47: Se les perdonó la vida, comprometidos a dejar la idolatría y adorar a Jehová, y quedaron al servicio del santuario."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace:",
+       "secuenciaCorrecta": [
+        "Israel juró por Jehová",
+        "Se descubrió el engaño",
+        "El pueblo murmuró contra los príncipes",
+        "Los príncipes cumplieron el juramento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "La palabra empeñada era sagrada.",
+       "pergamino": "Paráfrasis del capítulo 47: Israel juró, se descubrió el engaño, el pueblo murmuró, pero los príncipes cumplieron el juramento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Leñadores y aguadores",
+     "jefe": "EL MANTO DE LA MENTIRA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una mentira que parece salvar la vida pero deja una marca de servidumbre.",
+      "mentira": "«Un pequeño fraude te salvará sin costo.»",
+      "comoVencerlo": "El engaño les trajo vida, pero también deshonra y servidumbre."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué oficio recibieron los gabaonitas?",
+       "respuestaCorrecta": "Leñadores y aguadores",
+       "distractores": [
+        "Soldados y guardias",
+        "Escribas y jueces",
+        "Pastores y labradores del valle"
+       ],
+       "referencia": "Josué 9:21",
+       "explicacion": "Para el altar y la congregación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 12:22):\n«Los labios ____ son abominación á Jehová: mas los obradores…»",
+       "respuestaCorrecta": "mentirosos",
+       "distractores": [
+        "codiciosos",
+        "soberbios",
+        "perezosos"
+       ],
+       "referencia": "Proverbios 12:22",
+       "explicacion": "Los labios ___ son abominación a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía tratarse al extranjero?",
+       "respuestaCorrecta": "Como a un natural",
+       "distractores": [
+        "Como a un siervo",
+        "Como a un enemigo",
+        "Con indiferencia"
+       ],
+       "referencia": "Levítico 19:34",
+       "explicacion": "Ámalo como a ti mismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó su servidumbre perpetua?",
+       "respuestaCorrecta": "Dios aborrece la mentira",
+       "distractores": [
+        "Dios odia a los extranjeros",
+        "Dios castiga el valor",
+        "Dios exige riquezas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Quedó como insignia.",
+       "pergamino": "Paráfrasis del capítulo 47: La pobreza fingida para engañar les quedó como insignia de servidumbre, y atestiguó el aborrecimiento de Dios hacia la mentira."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las consecuencias:",
+       "secuenciaCorrecta": [
+        "Fingieron venir de lejos",
+        "Fueron descubiertos",
+        "Se salvó su vida",
+        "Quedaron como leñadores y aguadores"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "El engaño costó honra.",
+       "pergamino": "Paráfrasis del capítulo 47: Fingieron venir de lejos, fueron descubiertos, salvaron su vida y quedaron como leñadores y aguadores."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El sol se detuvo",
+     "jefe": "LOS CINCO REYES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Cinco reyes amorreos coaligados contra Gabaón y contra Israel.",
+      "mentira": "«Nadie detendrá nuestra alianza; Israel caerá con Gabaón.»",
+      "comoVencerlo": "Josué marchó toda la noche; Dios envió granizo y detuvo el sol."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién dirigió a los cinco reyes contra Gabaón?",
+       "respuestaCorrecta": "Adonisedec",
+       "distractores": [
+        "Jabín de Hasor",
+        "Sehón de Hesbón",
+        "Og de Basán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "Querían vengarse de la paz con Israel.",
+       "pergamino": "Paráfrasis del capítulo 47: Bajo Adonisedec, rey de Jerusalén, cinco reyes cananeos se confederaron contra Gabaón por su paz con Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 10:12):\n«…dijo en presencia de los Israelitas: Sol, ____ en Gabaón; y tú, Luna, en el valle de…»",
+       "respuestaCorrecta": "detente",
+       "distractores": [
+        "apresúrate",
+        "alumbra",
+        "desciende"
+       ],
+       "referencia": "Josué 10:12",
+       "explicacion": "Palabras de Josué al sol en Gabaón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mató a más enemigos que la espada?",
+       "respuestaCorrecta": "El granizo",
+       "distractores": [
+        "El fuego del cielo",
+        "La sed del desierto",
+        "El hambre del sitio"
+       ],
+       "referencia": "Josué 10:11",
+       "explicacion": "Cayó en Bet-orón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró el milagro?",
+       "respuestaCorrecta": "Dios manda en todo",
+       "distractores": [
+        "Que Josué era divino",
+        "Que el sol es un dios",
+        "Que la naturaleza manda"
+       ],
+       "referencia": "Josué 10:14",
+       "explicacion": "La oración de Josué."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la batalla de Gabaón:",
+       "secuenciaCorrecta": [
+        "Gabaón pidió ayuda",
+        "Josué marchó toda la noche",
+        "Dios envió granizo",
+        "El sol se detuvo para completar la victoria"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 47",
+       "explicacion": "El éxito une esfuerzo humano y poder divino.",
+       "pergamino": "Paráfrasis del capítulo 47: Gabaón pidió ayuda, Josué marchó toda la noche, Dios envió granizo y detuvo el sol para completar la victoria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 48,
+   "nombre": "La repartición de Canaán",
+   "nombreCorto": "LA REPARTICIÓN DE CANAÁN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La tierra por suertes",
+   "fuente": "Capítulo 48 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Canaán fue repartida por suertes; Caleb pidió Hebrón y Josué la última ciudad, y Dios proveyó ciudades de refugio.",
+   "piezaReferencia": "Josué 21:45",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Contra los carros",
+     "jefe": "LOS CARROS DE HIERRO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una alianza del norte con innumerables caballos y carros.",
+      "mentira": "«Con tantos carros y caballos, Israel no puede vencer.»",
+      "comoVencerlo": "Dios mandó quemar los carros: la confianza era en el nombre de Jehová."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién encabezó la alianza del norte?",
+       "respuestaCorrecta": "Jabín de Hasor",
+       "distractores": [
+        "Adonisedec de Jerusalén",
+        "Balac de Moab",
+        "Sehón de Hesbón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Cerca del lago Merom.",
+       "pergamino": "Paráfrasis del capítulo 48: Jabín, rey de Hasor, encabezó la confederación de tribus del norte junto a las aguas de Merom."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 20:7):\n«Estos confían en ____, y aquéllos en caballos: mas nosotros…»",
+       "respuestaCorrecta": "carros",
+       "distractores": [
+        "barcos",
+        "muros",
+        "lanzas"
+       ],
+       "referencia": "Salmos 20:7",
+       "explicacion": "Unos confían en ellos, otros en el nombre de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Dios sobre carros y caballos?",
+       "respuestaCorrecta": "Quemarlos",
+       "distractores": [
+        "Quedárselos todos",
+        "Venderlos al pueblo",
+        "Regalarlos a Gabaón"
+       ],
+       "referencia": "Josué 11:6",
+       "explicacion": "No eran para el orgullo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con las tribus que seguían sin ser conquistadas?",
+       "respuestaCorrecta": "Conquistar la suya",
+       "distractores": [
+        "Quedaron libres ya",
+        "Josué las conquistó",
+        "Se entregaron solas"
+       ],
+       "referencia": "Josué 21:43",
+       "explicacion": "Si eran fieles, Dios las echaría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conquista del norte:",
+       "secuenciaCorrecta": [
+        "Jabín formó una alianza",
+        "Josué recibió ánimo de Dios",
+        "Cayó el ejército junto a Merom",
+        "Se quemó Hasor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Dios peleó por Israel.",
+       "pergamino": "Paráfrasis del capítulo 48: Jabín formó la alianza, Dios animó a Josué, cayó el ejército junto a Merom y se quemó Hasor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El monte de Caleb",
+     "jefe": "LOS GIGANTES DE HEBRÓN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Gigantes anaceos en una fortaleza que parecía imposible.",
+      "mentira": "«Hebrón es inconquistable: dejémosla a los gigantes.»",
+      "comoVencerlo": "Caleb, a sus ochenta y cinco años, pidió el monte más difícil."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Caleb a Josué?",
+       "respuestaCorrecta": "Hebrón",
+       "distractores": [
+        "Jericó",
+        "Siquem",
+        "Silo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "La capital de los anaceos.",
+       "pergamino": "Paráfrasis del capítulo 48: Caleb pidió Hebrón, donde estaban sepultados los patriarcas y vivían los temibles anaceos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 14:12):\n«Dame, pues, ahora este ____, del cual habló Jehová aquel día; porque…»",
+       "respuestaCorrecta": "monte",
+       "distractores": [
+        "valle",
+        "mar",
+        "campo"
+       ],
+       "referencia": "Josué 14:12",
+       "explicacion": "Caleb dijo: «Dame, pues, ahora este ___»."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos años tenía Caleb?",
+       "respuestaCorrecta": "Ochenta y cinco",
+       "distractores": [
+        "Sesenta y cinco",
+        "Cuarenta y cinco",
+        "Cien y diez"
+       ],
+       "referencia": "Josué 14:10",
+       "explicacion": "Seguía fuerte como entonces."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué lo pidió con otros líderes?",
+       "respuestaCorrecta": "Evitar sospecha",
+       "distractores": [
+        "No sabía hablar bien",
+        "Se lo ordenó Josué",
+        "No tenía hijos"
+       ],
+       "referencia": "Josué 15:14",
+       "explicacion": "Fue apoyado por Judá."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el caso de Caleb:",
+       "secuenciaCorrecta": [
+        "Caleb fue fiel como espía",
+        "Caleb esperó cuarenta y cinco años",
+        "Pidió Hebrón a Josué",
+        "Echó a los tres hijos de Anac"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "La fe fue recompensada.",
+       "pergamino": "Paráfrasis del capítulo 48: Caleb fue fiel como espía, esperó cuarenta y cinco años, pidió Hebrón y echó a los tres hijos de Anac."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Silo y los efraimitas",
+     "jefe": "LA PORCIÓN DOBLE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una queja que reclama más tierra por ser muchos, pero rehúye la lucha.",
+      "mentira": "«Somos muchos; denos más tierra sin tener que pelear.»",
+      "comoVencerlo": "Josué no cedió: si eran un gran pueblo, debían abrirse camino."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reclamaron Efraín y Manasés?",
+       "respuestaCorrecta": "Una porción doble",
+       "distractores": [
+        "Otra capital",
+        "Más ciudades de refugio",
+        "Libertad del tributo"
+       ],
+       "referencia": "Josué 17:14",
+       "explicacion": "Por ser un pueblo tan grande."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 18:1):\n«…congregación de los hijos de Israel se juntó en ____, y asentaron allí el tabernáculo del…»",
+       "respuestaCorrecta": "Silo",
+       "distractores": [
+        "Gilgal",
+        "Hebrón",
+        "Siquem"
+       ],
+       "referencia": "Josué 18:1",
+       "explicacion": "Allí se asentó el tabernáculo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué les respondió Josué?",
+       "respuestaCorrecta": "Conquistar el monte",
+       "distractores": [
+        "Que recibieran más tierra",
+        "Que migraran a Egipto",
+        "Que esperaran en Silo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Con carros herrados o sin ellos.",
+       "pergamino": "Paráfrasis del capítulo 48: Josué les dijo que, siendo gran pueblo, subieran al monte, lo despejaran y echaran al cananeo aunque tuviera carros herrados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con Silo siglos después?",
+       "respuestaCorrecta": "Quedó en ruinas",
+       "distractores": [
+        "Fue capital del reino",
+        "Creció con el templo",
+        "Fue olvidada de inmediato"
+       ],
+       "referencia": "Jeremías 7:12",
+       "explicacion": "Sirvió de advertencia a Jerusalén."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reparto en Silo:",
+       "secuenciaCorrecta": [
+        "Se echaron suertes",
+        "Efraín pidió más tierra",
+        "Josué rechazó la petición",
+        "Se asentó el tabernáculo en Silo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "La justicia fue pareja.",
+       "pergamino": "Paráfrasis del capítulo 48: Se echaron suertes, Efraín pidió más tierra, Josué la rechazó y el tabernáculo se asentó en Silo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Ciudades de refugio",
+     "jefe": "EL VENGADOR DE LA SANGRE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "El pariente airado que persigue al homicida sin esperar juicio.",
+      "mentira": "«Quien mata, sin intención o no, merece que lo persigan sin juicio.»",
+      "comoVencerlo": "Dios proveyó seis ciudades de refugio, figura de Cristo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para quién eran las ciudades de refugio?",
+       "respuestaCorrecta": "Para quien mató sin querer",
+       "distractores": [
+        "Para cualquier asesino que huyera",
+        "Para los levitas solamente",
+        "Para los ancianos solamente"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Por yerro, sin intención.",
+       "pergamino": "Paráfrasis del capítulo 48: Eran un asilo para quien hiriera de muerte por yerro, extranjero o hebreo; el culpable no escapaba al castigo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 35:11):\n«Os señalaréis ciudades, ciudades de ____ tendréis, donde huya el homicida que…»",
+       "respuestaCorrecta": "acogimiento",
+       "distractores": [
+        "condenación",
+        "destierro",
+        "servidumbre"
+       ],
+       "referencia": "Números 35:11",
+       "explicacion": "Ciudades donde huya el homicida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas ciudades de refugio había?",
+       "respuestaCorrecta": "Seis",
+       "distractores": [
+        "Tres",
+        "Doce",
+        "Cuarenta y ocho"
+       ],
+       "referencia": "Josué 20:2",
+       "explicacion": "Tres a cada lado del Jordán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simbolizaban?",
+       "respuestaCorrecta": "Refugio en Cristo",
+       "distractores": [
+        "La guerra santa",
+        "Un nuevo templo",
+        "La ley civil de Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Huir sin demora.",
+       "pergamino": "Paráfrasis del capítulo 48: Eran un símbolo del refugio que Cristo ofrece por su sangre; el pecador debe huir sin demora y permanecer en él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el uso de la ciudad de refugio:",
+       "secuenciaCorrecta": [
+        "Ocurrió una muerte involuntaria",
+        "El fugitivo huyó sin demora",
+        "Se examinó su caso con equidad",
+        "Quedó libre al morir el sumo sacerdote"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 48",
+       "explicacion": "Dios cuidó la vida inocente.",
+       "pergamino": "Paráfrasis del capítulo 48: Ocurría la muerte, el fugitivo huía, su caso se examinaba con equidad y quedaba libre al morir el sumo sacerdote."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

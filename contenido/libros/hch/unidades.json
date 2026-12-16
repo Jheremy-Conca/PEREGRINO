@@ -14971,6 +14971,1152 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 40,
+   "nombre": "Pablo apela a César",
+   "nombreCorto": "PABLO APELA A CÉSAR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El tribunal de César",
+   "fuente": "Capítulo 40 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Ante la presión de los judíos y la indecisión de Festo, Pablo ejerció su derecho de ciudadano romano y apeló a César; Dios dirigió así su camino hacia Roma.",
+   "piezaReferencia": "Hechos 25:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La trampa en el camino",
+     "jefe": "LA EMBOSCADA DE LOS PRÍNCIPES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Enemigos que piden traer a Pablo para matarlo en el camino.",
+      "mentira": "«Tráelo a Jerusalén; allí se hará justicia.»",
+      "comoVencerlo": "Confiar en que Dios usa a un gobernador justo para guardar a su siervo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidieron los príncipes de los sacerdotes a Festo?",
+       "respuestaCorrecta": "Que trajera a Pablo a Jerusalén",
+       "distractores": [
+        "Que lo liberara",
+        "Que lo enviara a Roma",
+        "Que le diera un abogado en aquel momento"
+       ],
+       "referencia": "Hechos 25:3",
+       "explicacion": "Querían matarlo en el camino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 25:4):\n«…respondió, que Pablo estaba guardado en ____, y que él mismo partiría presto.»",
+       "respuestaCorrecta": "Cesarea",
+       "distractores": [
+        "Jerusalén",
+        "Antioquía",
+        "Damasco"
+       ],
+       "referencia": "Hechos 25:4",
+       "explicacion": "Mas Festo respondió, que Pablo estaba guardado en ___, y que él mismo partiría presto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Festo sobre la costumbre de los romanos?",
+       "respuestaCorrecta": "Que nadie era condenado sin enfrentar a sus acusadores",
+       "distractores": [
+        "Que el acusado debía callar mientras lo juzgaban los jueces",
+        "Que bastaba la sospecha del pueblo para dictar sentencia",
+        "Que el pueblo decidía el castigo en una asamblea pública"
+       ],
+       "referencia": "Hechos 25:16",
+       "explicacion": "Debía haber lugar para la defensa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Festo no cedió ante los judíos?",
+       "respuestaCorrecta": "Tenía un elevado sentido de responsabilidad",
+       "distractores": [
+        "Temía a Pablo por su fama de milagrero entre todos",
+        "Quería recibir dinero de los judíos por su decisión",
+        "No conocía bien la ley romana ni sus procedimientos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Dios dirigió su decisión.",
+       "pergamino": "Paráfrasis del capítulo 40: La providencia de Dios dirigió su decisión para que la vida del apóstol fuera prolongada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la insistencia de los judíos:",
+       "secuenciaCorrecta": [
+        "Piden traer a Pablo a Jerusalén",
+        "Festo se niega y los cita en Cesarea",
+        "Los acusadores vuelven a Cesarea",
+        "Presentan graves cargos sin pruebas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "No podían probarlos.",
+       "pergamino": "Paráfrasis del capítulo 40: Pidieron traerlo, Festo se negó, volvieron a Cesarea y presentaron graves cargos que no pudieron probar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El tribunal de Festo",
+     "jefe": "EL DESEO DE CONGRACIARSE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una justicia torcida por el deseo de agradar a la multitud.",
+      "mentira": "«Más vale agradar a los judíos que hacer justicia.»",
+      "comoVencerlo": "Mantener la integridad aun cuando se pierda el favor de los poderosos."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pensó Festo del caso de Pablo?",
+       "respuestaCorrecta": "Que no merecía muerte ni prisión",
+       "distractores": [
+        "Que merecía la cruz en aquel momento",
+        "Que era un espía",
+        "Que era un loco"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Era un asunto de doctrinas judías.",
+       "pergamino": "Paráfrasis del capítulo 40: Vio que las acusaciones solo tocaban doctrinas judías y no había nada digno de muerte."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 25:9):\n«Mas Festo, queriendo ____ con los Judíos, respondiendo á Pablo,…»",
+       "respuestaCorrecta": "congraciarse",
+       "distractores": [
+        "desentenderse",
+        "enemistarse",
+        "burlarse"
+       ],
+       "referencia": "Hechos 25:9",
+       "explicacion": "Mas Festo, queriendo ___ con los judíos, preguntó a Pablo si quería subir a Jerusalén."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le propuso Festo a Pablo?",
+       "respuestaCorrecta": "Ir a Jerusalén para ser juzgado ante el Sanedrín",
+       "distractores": [
+        "Quedar libre de inmediato y viajar a donde quisiera",
+        "Viajar a Atenas para ser juzgado por los filósofos",
+        "Salir de la ciudad sin ninguna condición ni vigilancia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Lo hizo para agradar a los judíos.",
+       "pergamino": "Paráfrasis del capítulo 40: Festo, previendo la ira del pueblo, le ofreció un juicio en Jerusalén bajo su protección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sabía Pablo del Sanedrín?",
+       "respuestaCorrecta": "Que no podía esperar justicia de ellos",
+       "distractores": [
+        "Que lo absolvería con honores y gran respeto",
+        "Que era un tribunal imparcial y de gran justicia",
+        "Que sus miembros eran romanos de confianza total"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Estaría más seguro entre paganos.",
+       "pergamino": "Paráfrasis del capítulo 40: Como Elías, el apóstol sabía que estaría más seguro entre los paganos que entre quienes endurecieron su corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el dilema de Pablo:",
+       "secuenciaCorrecta": [
+        "Los acusadores presentan graves cargos",
+        "Pablo muestra la falsedad de ellos",
+        "Festo propone ir a Jerusalén",
+        "Pablo decide apelar a César"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Tomó su derecho.",
+       "pergamino": "Paráfrasis del capítulo 40: Los acusadores acusaron, Pablo mostró su falsedad, Festo propuso Jerusalén y Pablo apeló a César."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "A César apelo",
+     "jefe": "LA INJUSTICIA ORGANIZADA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un sistema que quiere entregar al inocente a sus enemigos.",
+      "mentira": "«Nadie puede apelar contra la voluntad del pueblo.»",
+      "comoVencerlo": "Usar con sabiduría los derechos legítimos."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué derecho usó Pablo?",
+       "respuestaCorrecta": "El de ciudadano romano para apelar a César",
+       "distractores": [
+        "El de sacerdote para pedir asilo en el templo",
+        "El de soldado para ser juzgado por su capitán",
+        "El de gobernador para anular la sentencia de Festo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Ya estaba cansado de los aplazamientos.",
+       "pergamino": "Paráfrasis del capítulo 40: Ya estaba cansado de los aplazamientos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 25:12):\n«…hablado con el consejo, respondió: ¿A ____ has apelado? á César irás.»",
+       "respuestaCorrecta": "César",
+       "distractores": [
+        "Pilato",
+        "Agripa",
+        "Herodes"
+       ],
+       "referencia": "Hechos 25:12",
+       "explicacion": "Entonces Festo, habiendo hablado con el consejo, respondió: ¿A ___ has apelado? A él irás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Pablo si fuera culpable de algo digno de muerte?",
+       "respuestaCorrecta": "No rehusaba morir",
+       "distractores": [
+        "Pagar una multa",
+        "Huir",
+        "Sobornar al juez en aquel momento"
+       ],
+       "referencia": "Hechos 25:10",
+       "explicacion": "Pero era inocente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se sorprendió Festo?",
+       "respuestaCorrecta": "No conocía las conspiraciones para matar a Pablo",
+       "distractores": [
+        "Pablo era muy rico y ofrecía comprar su libertad",
+        "Pablo se había fugado de la prisión durante la noche",
+        "Pablo habló en latín delante de todo el tribunal romano"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "La apelación detuvo el proceso.",
+       "pergamino": "Paráfrasis del capítulo 40: Festo ignoraba las trampas judías, y las palabras del apóstol detuvieron el juicio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la apelación:",
+       "secuenciaCorrecta": [
+        "Festo ofrece juzgarlo en Jerusalén",
+        "Pablo declara estar ante el tribunal de César",
+        "Pablo dice: A César apelo",
+        "Festo concluye: A César irás"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Camino a Roma.",
+       "pergamino": "Paráfrasis del capítulo 40: Festo ofreció Jerusalén, Pablo declaró su derecho, apeló a César y Festo lo aceptó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La crisis venidera",
+     "jefe": "EL ODIO IMPLACABLE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El mismo orgullo y formalismo que se repetirá hasta el fin.",
+      "mentira": "«Quien es fiel a Dios debe ser silenciado.»",
+      "comoVencerlo": "Prepararse con firmeza y confiar en Dios, la sombra de un gran peñasco."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió también con Elías?",
+       "respuestaCorrecta": "Buscó refugio entre los gentiles",
+       "distractores": [
+        "Fue coronado rey",
+        "Fue aprobado por sacerdotes en aquel momento",
+        "Se retiró a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Era el mismo odio.",
+       "pergamino": "Paráfrasis del capítulo 40: El mismo odio fanático llevó a Elías a pedir socorro a la viuda de Sarepta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 25:11):\n«…acusan, nadie puede darme á ellos. A César ____.»",
+       "respuestaCorrecta": "apelo",
+       "distractores": [
+        "callo",
+        "huyo",
+        "cedo"
+       ],
+       "referencia": "Hechos 25:11",
+       "explicacion": "Mas si nada hay de las cosas de que éstos me acusan, nadie puede darme a ellos. A César ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se verá quiénes sirven a Dios, según el capítulo?",
+       "respuestaCorrecta": "Cuando los gobernantes legislen en asuntos de conciencia",
+       "distractores": [
+        "Cuando haya paz y prosperidad entre todas las naciones del mundo",
+        "Cuando abunde el comercio y la riqueza entre las grandes ciudades",
+        "Cuando termine el invierno y se reabran los caminos del mar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "La crisis revelará lealtades.",
+       "pergamino": "Paráfrasis del capítulo 40: Cuando los gobernantes seculares se unan con ministros de la religión para legislar en asuntos de conciencia se verá quién teme a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hará Dios por los fieles en esa crisis?",
+       "respuestaCorrecta": "Velar por ellos para bien",
+       "distractores": [
+        "Dejarlos solos",
+        "Quitarles la fe en aquel momento",
+        "Callarlos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "Será sombra en tierra desierta.",
+       "pergamino": "Paráfrasis del capítulo 40: Mientras los enemigos vigilan para mal, Dios velará por sus siervos como sombra de gran peñasco."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis final:",
+       "secuenciaCorrecta": [
+        "Los fieles sirven a Dios según su conciencia",
+        "Son perseguidos y denigrados",
+        "Los poderes legislan en asuntos de conciencia",
+        "Se revela quiénes confían en Jehová"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 40",
+       "explicacion": "La luz brillará más.",
+       "pergamino": "Paráfrasis del capítulo 40: Los fieles sirven, son perseguidos, los poderes legislan en conciencia y se revela quiénes confían en Jehová."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "nombre": "«Casi me persuades»",
+   "nombreCorto": "CASI ME PERSUADES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El rey y el preso",
+   "fuente": "Capítulo 41 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "Pablo, encadenado ante Festo, Agripa y Bernice, contó su conversión y proclamó a Cristo resucitado; Agripa casi se convenció, pero rechazó la cruz.",
+   "piezaReferencia": "Hechos 26:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El caso ante Agripa",
+     "jefe": "LA CURIOSIDAD SIN COMPROMISO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Querer oír la verdad sin rendirse a ella.",
+      "mentira": "«Escuchar basta; no hace falta decidir.»",
+      "comoVencerlo": "Aceptar el llamado del Espíritu hoy."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué notó Festo en la acusación de los judíos?",
+       "respuestaCorrecta": "Cuestiones de su religión y de un Jesús que Pablo decía vivo",
+       "distractores": [
+        "Un crimen político contra el emperador y sus gobernadores romanos",
+        "Un robo cometido en el templo durante la fiesta de Pentecostés",
+        "Un homicidio ocurrido en Jerusalén durante un tumulto del pueblo"
+       ],
+       "referencia": "Hechos 25:19",
+       "explicacion": "No encontró delito romano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 25:25):\n«…yo, hallando que ninguna cosa digna de ____ ha hecho, y él mismo apelando á Augusto,…»",
+       "respuestaCorrecta": "muerte",
+       "distractores": [
+        "destierro",
+        "prisión",
+        "azotes"
+       ],
+       "referencia": "Hechos 25:25",
+       "explicacion": "Mas yo, hallando que ninguna cosa digna de ___ ha hecho, he determinado enviarle."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Agripa al oír el caso?",
+       "respuestaCorrecta": "Quisiera oír yo también a ese hombre",
+       "distractores": [
+        "Que lo liberaran de inmediato y sin juicio",
+        "Que lo mataran por orden del emperador romano",
+        "Que se fuera de la ciudad y no volviera más"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Se arregló una audiencia.",
+       "pergamino": "Paráfrasis del capítulo 41: Agripa se interesó y se arregló una entrevista para el día siguiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la escena de la audiencia?",
+       "respuestaCorrecta": "Con pompa de mantos, espadas y armaduras",
+       "distractores": [
+        "Con silencio y sencillez en aquel momento",
+        "Sin gente",
+        "En una cárcel"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Pablo estaba aún maniatado.",
+       "pergamino": "Paráfrasis del capítulo 41: Festo hizo imponente la ocasión; ante ella estaba el anciano preso, pero el cielo lo contemplaba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la audiencia:",
+       "secuenciaCorrecta": [
+        "Agripa y Bernice visitan a Festo",
+        "Festo expone el caso",
+        "Agripa desea oír a Pablo",
+        "Pablo comparece ante la asamblea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "La ocasión era pomposa.",
+       "pergamino": "Paráfrasis del capítulo 41: Agripa y Bernice visitaron a Festo, este expuso el caso, Agripa quiso oír a Pablo y este compareció."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La defensa de Pablo",
+     "jefe": "EL TEMOR ANTE LOS PODEROSOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El miedo a hablar delante de reyes.",
+      "mentira": "«Calla, que son personas de alto rango.»",
+      "comoVencerlo": "Hablar con dominio propio, sabiendo el valor de lo eterno."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo comenzó Pablo su defensa?",
+       "respuestaCorrecta": "Se tuvo por dichoso de defenderse ante Agripa",
+       "distractores": [
+        "Con quejas amargas contra los jueces y los romanos",
+        "Con amenazas contra Festo y todos los presentes",
+        "Con silencio absoluto durante un largo rato frente a todos"
+       ],
+       "referencia": "Hechos 26:2",
+       "explicacion": "Agripa conocía las costumbres judías."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 26:3):\n«…por lo cual te ruego que me oigas con ____.»",
+       "respuestaCorrecta": "paciencia",
+       "distractores": [
+        "impaciencia",
+        "desprecio",
+        "enojo"
+       ],
+       "referencia": "Hechos 26:3",
+       "explicacion": "Por lo cual te ruego que me oigas con ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contó Pablo primero?",
+       "respuestaCorrecta": "Su conversión de perseguidor a creyente",
+       "distractores": [
+        "Su viaje a Roma",
+        "Su oficio",
+        "Su nacimiento en Tarso en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Pasó del terror al consuelo.",
+       "pergamino": "Paráfrasis del capítulo 41: Describió la visión celestial que le había llenado de terror y luego de consuelo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje dijo anunciar a todos?",
+       "respuestaCorrecta": "Que se arrepintieran y se convirtieran a Dios",
+       "distractores": [
+        "Que huyeran de Roma antes que llegara el juicio final",
+        "Que pagaran los impuestos al emperador sin protestar",
+        "Que guardaran silencio ante las autoridades del imperio"
+       ],
+       "referencia": "Hechos 26:20",
+       "explicacion": "Con obras dignas de arrepentimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Pablo:",
+       "secuenciaCorrecta": [
+        "Persigue a los discípulos",
+        "Ve la luz cerca de Damasco",
+        "Recibe la comisión de Cristo",
+        "Predica por todas partes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Obedeció a la visión.",
+       "pergamino": "Paráfrasis del capítulo 41: Pablo perseguía, vio la luz, recibió su comisión y predicó por todas partes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cristo según los profetas",
+     "jefe": "LA INCREDULIDAD EN LA RESURRECCIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pensar que es increíble que Dios levante a los muertos.",
+      "mentira": "«Nadie resucita; es una superstición.»",
+      "comoVencerlo": "Creer a Moisés y a los profetas sobre el Cristo que padecería y resucitaría."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaban Moisés y los profetas sobre el Cristo?",
+       "respuestaCorrecta": "Que padecería y sería el primero en resucitar",
+       "distractores": [
+        "Que reinaría sin sufrir",
+        "Que no moriría",
+        "Que vendría en gloria solamente en aquel momento"
+       ],
+       "referencia": "Hechos 26:23",
+       "explicacion": "Para anunciar luz."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 26:22):\n«…fuera de las cosas que los profetas y ____ dijeron que habían de venir:»",
+       "respuestaCorrecta": "Moisés",
+       "distractores": [
+        "David",
+        "Samuel",
+        "Josué"
+       ],
+       "referencia": "Hechos 26:22",
+       "explicacion": "No diciendo nada fuera de las cosas que los profetas y ___ dijeron que habían de venir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Pablo a Festo que lo llamó loco?",
+       "respuestaCorrecta": "Que hablaba palabras de verdad y templanza",
+       "distractores": [
+        "Que sí estaba loco por las muchas letras que leía",
+        "Que se retractaba de todo lo que había dicho antes",
+        "Que lo perdonaba porque no sabía lo que decía"
+       ],
+       "referencia": "Hechos 26:25",
+       "explicacion": "Dijo que no se hizo en un rincón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién preguntó directamente Pablo si creía a los profetas?",
+       "respuestaCorrecta": "Al rey Agripa",
+       "distractores": [
+        "A Bernice",
+        "A Festo",
+        "A un soldado en aquel momento"
+       ],
+       "referencia": "Hechos 26:26",
+       "explicacion": "Sabía que Agripa creía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento de Pablo:",
+       "secuenciaCorrecta": [
+        "Cristo apareció según los profetas",
+        "Sufrió la cruz y la vergüenza",
+        "Resucitó y ascendió",
+        "Pablo lo vio y recibió su encargo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Era un testigo ocular.",
+       "pergamino": "Paráfrasis del capítulo 41: Cristo apareció, sufrió, resucitó y ascendió, y Pablo lo vio y recibió su encargo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Casi me persuades",
+     "jefe": "LA DECISIÓN ABANDONADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un casi que termina sin fe.",
+      "mentira": "«Algún día... pero no hoy.»",
+      "comoVencerlo": "Aceptar la cruz del Redentor crucificado."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Agripa al llamado de Pablo?",
+       "respuestaCorrecta": "Por poco me persuades a ser cristiano",
+       "distractores": [
+        "Ya soy cristiano y me bautizaré en este día",
+        "No tengo ningún interés en lo que acabas de decir",
+        "Que se retire de mi presencia y no regrese más"
+       ],
+       "referencia": "Hechos 26:28",
+       "explicacion": "Se emocionó, pero no decidió."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 26:29):\n«…hechos tales cual yo soy, excepto estas ____!»",
+       "respuestaCorrecta": "prisiones",
+       "distractores": [
+        "privilegios",
+        "riquezas",
+        "honores"
+       ],
+       "referencia": "Hechos 26:29",
+       "explicacion": "¡Pluguiese a Dios que fueseis tales cual yo soy, excepto estas ___!"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deseó Pablo para todos los presentes?",
+       "respuestaCorrecta": "Que fueran como él, salvo sus cadenas",
+       "distractores": [
+        "Que fueran reyes tan poderosos como lo era Agripa",
+        "Que fueran libres y se fueran a sus casas ya mismo",
+        "Que fueran ricos y honrados en toda la tierra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Levantó sus manos encadenadas.",
+       "pergamino": "Paráfrasis del capítulo 41: Ofreció a todos lo que él tenía en Cristo, sin sus prisiones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comentaron los asistentes al retirarse?",
+       "respuestaCorrecta": "Que Pablo no hacía nada digno de muerte ni prisión",
+       "distractores": [
+        "Que Pablo estaba loco por las muchas letras que leía",
+        "Que era un peligroso impostor que debía ser castigado",
+        "Que el apóstol merecía la cárcel perpetua por sedición"
+       ],
+       "referencia": "Hechos 26:31",
+       "explicacion": "Agripa dijo que podría ser suelto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre de la audiencia:",
+       "secuenciaCorrecta": [
+        "Festo lo llama loco",
+        "Pablo responde con verdad",
+        "Agripa casi se persuade",
+        "La asamblea se retira reconociendo su inocencia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 41",
+       "explicacion": "Fue su última oportunidad.",
+       "pergamino": "Paráfrasis del capítulo 41: Festo lo llamó loco, Pablo respondió con verdad, Agripa casi se persuadió y todos reconocieron su inocencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 42,
+   "nombre": "El viaje y el naufragio",
+   "nombreCorto": "EL VIAJE Y EL NAUFRAGIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Todos salvos en tierra",
+   "fuente": "Capítulo 42 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "En el barco rumbo a Roma, Pablo advirtió del peligro, animó a 276 personas en la tormenta y, tras el naufragio en Melita, sanó a enfermos y predicó el Evangelio.",
+   "piezaReferencia": "Hechos 27:24",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Zarpando hacia Roma",
+     "jefe": "LOS VIENTOS CONTRARIOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Las dificultades del mar que retrasan el viaje.",
+      "mentira": "«Sin buen viento nada se logra.»",
+      "comoVencerlo": "Confiar en Dios aun en la demora."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién entregaron a Pablo para el viaje a Italia?",
+       "respuestaCorrecta": "Al centurión Julio",
+       "distractores": [
+        "A Lisias en aquel momento",
+        "A Festo",
+        "A Félix"
+       ],
+       "referencia": "Hechos 27:1",
+       "explicacion": "Era de la compañía Augusta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 4:10):\n«Aristarchó, mi compañero en la ____, os saluda, y Marcos, el sobrino de…»",
+       "respuestaCorrecta": "prisión",
+       "distractores": [
+        "viaje",
+        "casa",
+        "iglesia"
+       ],
+       "referencia": "Colosenses 4:10",
+       "explicacion": "Aristarco, mi compañero en la ___, os saluda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ayudó a aliviar la dureza del viaje de Pablo?",
+       "respuestaCorrecta": "La compañía de Lucas y Aristarco",
+       "distractores": [
+        "El oro de Festo en aquel momento",
+        "Un barco veloz",
+        "Un buen clima"
+       ],
+       "referencia": "Hechos 27:2",
+       "explicacion": "Aristarco compartió su prisión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué permitió Julio en Sidón?",
+       "respuestaCorrecta": "Que Pablo visitara a sus amigos cristianos",
+       "distractores": [
+        "Que escapara",
+        "Que predicara a los marineros en aquel momento",
+        "Que descansara en Roma"
+       ],
+       "referencia": "Hechos 27:3",
+       "explicacion": "Lo trató con humanidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo del viaje:",
+       "secuenciaCorrecta": [
+        "Pablo es entregado al centurión Julio",
+        "Embarca con Lucas y Aristarco",
+        "Llega a Sidón y visita a amigos",
+        "Los vientos contrarios retrasan el barco"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "Fue un viaje lento.",
+       "pergamino": "Paráfrasis del capítulo 42: Pablo fue entregado a Julio, embarcó con Lucas y Aristarco, visitó a amigos en Sidón y los vientos contrarios retrasaron el barco."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El consejo ignorado",
+     "jefe": "LA MAYORÍA IMPRUDENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Decidir por mayoría contra la advertencia correcta.",
+      "mentira": "«La mayoría no se equivoca.»",
+      "comoVencerlo": "Escuchar a quien discierne con la guía de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué aconsejó Pablo en Buenos Puertos?",
+       "respuestaCorrecta": "Quedarse y no partir",
+       "distractores": [
+        "Zarpar de inmediato en aquel momento",
+        "Abandonar el barco",
+        "Cambiar de ruta"
+       ],
+       "referencia": "Hechos 27:10",
+       "explicacion": "Veía peligro grande."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 27:11):\n«Mas el centurión creía más al ____ y al patrón de la nave, que á lo que Pablo decía.»",
+       "respuestaCorrecta": "piloto",
+       "distractores": [
+        "soldado",
+        "preso",
+        "cocinero"
+       ],
+       "referencia": "Hechos 27:11",
+       "explicacion": "Mas el centurión creía más al ___ y al patrón de la nave, que a lo que Pablo decía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes se opusieron al consejo de Pablo?",
+       "respuestaCorrecta": "El piloto, el patrón y la mayoría",
+       "distractores": [
+        "Los soldados y el centurión con todos los presos",
+        "Solo Julio el centurión, quien mandaba la nave",
+        "Nadie se opuso porque todos aceptaron su consejo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "Querían llegar a Fenice.",
+       "pergamino": "Paráfrasis del capítulo 42: Prefirieron buscar un puerto mejor para invernar, y el centurión siguió a la mayoría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió después de zarpar con viento austro?",
+       "respuestaCorrecta": "Un viento repentino arrebató la nave",
+       "distractores": [
+        "Llegaron a Fenice",
+        "Se calmó el mar",
+        "Los atacaron piratas en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "La tormenta se desató.",
+       "pergamino": "Paráfrasis del capítulo 42: Poco después un viento tempestuoso arrebató la nave y no pudo resistir."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la decisión de zarpar:",
+       "secuenciaCorrecta": [
+        "Pablo aconseja quedarse",
+        "El piloto y el patrón discrepan",
+        "El centurión sigue a la mayoría",
+        "La nave parte de Buenos Puertos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "Sin escuchar al apóstol.",
+       "pergamino": "Paráfrasis del capítulo 42: Pablo aconsejó quedarse, el piloto discrepó, el centurión siguió a la mayoría y la nave partió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La tormenta",
+     "jefe": "LA DESESPERANZA EN LA TEMPESTAD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Sin sol ni estrellas, la esperanza se pierde.",
+      "mentira": "«Ya no hay salvación posible.»",
+      "comoVencerlo": "Aferrarse por fe al brazo del Poder Infinito."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos días estuvieron sin sol ni estrellas?",
+       "respuestaCorrecta": "Muchos días, catorce a la deriva",
+       "distractores": [
+        "Un día",
+        "Tres horas",
+        "Una semana exacta en aquel momento"
+       ],
+       "referencia": "Hechos 27:20",
+       "explicacion": "Se perdió toda esperanza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 27:24):\n«Diciendo: Pablo, no ____; es menester que seas presentado delante…»",
+       "respuestaCorrecta": "temas",
+       "distractores": [
+        "huyas",
+        "esperes",
+        "cantes"
+       ],
+       "referencia": "Hechos 27:24",
+       "explicacion": "Pablo, no ___; es menester que seas presentado delante de César."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje recibió Pablo del ángel?",
+       "respuestaCorrecta": "Que Dios le daba todos los que navegaban con él",
+       "distractores": [
+        "Que él moriría solo y los demás se salvarían del mar",
+        "Que la nave se salvaría y no habría ninguna pérdida",
+        "Que volvería a Cesarea para ser juzgado de nuevo"
+       ],
+       "referencia": "Hechos 27:22",
+       "explicacion": "Dios lo preservaría para Roma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué evitó Pablo cuando los marineros intentaron huir?",
+       "respuestaCorrecta": "Les dijo que sin ellos nadie se salvaría",
+       "distractores": [
+        "Los dejó ir porque no tenía autoridad sobre ellos",
+        "Les pagó con dinero para que se quedaran a bordo",
+        "Los encadenó a los mástiles hasta que pasara el peligro"
+       ],
+       "referencia": "Hechos 27:31",
+       "explicacion": "Los soldados cortaron los cabos del esquife."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el mensaje de esperanza:",
+       "secuenciaCorrecta": [
+        "Pablo ora por las almas del barco",
+        "Un ángel le asegura la vida de todos",
+        "Pablo anima a todos",
+        "Todos comen y se fortalecen"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "Nadie perdería la vida.",
+       "pergamino": "Paráfrasis del capítulo 42: Pablo oró, el ángel aseguró la vida de todos, Pablo animó y todos comieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Melita",
+     "jefe": "LA SUPERSTICIÓN DE LOS BÁRBAROS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Juzgar por apariencias con prejuicios.",
+      "mentira": "«Si lo muerde una víbora, es un homicida.»",
+      "comoVencerlo": "Servir con bondad y proclamar el Evangelio donde Dios nos pone."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos salieron salvos a tierra?",
+       "respuestaCorrecta": "Todos, sin faltar ninguno",
+       "distractores": [
+        "Solo los soldados en aquel momento",
+        "La mitad",
+        "Nadie"
+       ],
+       "referencia": "Hechos 27:44",
+       "explicacion": "Se repasó la nómina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 28:2):\n«Y los bárbaros nos mostraron no poca ____; porque, encendido un fuego, nos recibieron…»",
+       "respuestaCorrecta": "humanidad",
+       "distractores": [
+        "hostilidad",
+        "desprecio",
+        "temor"
+       ],
+       "referencia": "Hechos 28:2",
+       "explicacion": "Y los bárbaros nos mostraron no poca ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué creyeron los isleños al ver la víbora?",
+       "respuestaCorrecta": "Que Pablo era un homicida",
+       "distractores": [
+        "Que era un dios",
+        "Que era un médico en aquel momento",
+        "Que era un rey"
+       ],
+       "referencia": "Hechos 28:4",
+       "explicacion": "Pablo la sacudió al fuego."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién sanó Pablo en la casa de Publio?",
+       "respuestaCorrecta": "Al padre de Publio, enfermo de fiebres",
+       "distractores": [
+        "A un soldado herido por las olas durante el naufragio",
+        "A un marinero atacado por la víbora en la playa",
+        "A una viuda pobre que vivía en la isla de Melita"
+       ],
+       "referencia": "Hechos 28:8",
+       "explicacion": "Oró y le puso las manos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la estadía en Melita:",
+       "secuenciaCorrecta": [
+        "Los isleños encienden un fuego",
+        "Una víbora muerde a Pablo sin daño",
+        "Publio los hospeda",
+        "Pablo sana a enfermos y predica"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 42",
+       "explicacion": "Fueron tres meses.",
+       "pergamino": "Paráfrasis del capítulo 42: Hubo fuego, la víbora no dañó a Pablo, Publio los hospedó y Pablo sanó y predicó durante tres meses."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

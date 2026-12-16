@@ -15125,6 +15125,1159 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 40,
+   "nombre": "Balaam",
+   "nombreCorto": "BALAAM",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La estrella de Jacob",
+   "fuente": "Capítulo 40 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Dios convirtió las maldiciones de Balaam en bendiciones, pero el amor al premio de la maldad lo llevó a la perdición.",
+   "piezaReferencia": "Números 24:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La oferta de Balac",
+     "jefe": "EL PREMIO DE LA MALDAD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un profeta caído que juega con la tentación y ama el salario.",
+      "mentira": "«Pide una noche más: quizá Dios cambie de parecer.»",
+      "comoVencerlo": "Balaam sabía la voluntad de Dios desde la primera noche; la codicia lo cegó."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Balac quiso maldecir a Israel?",
+       "respuestaCorrecta": "Por temor a su avance",
+       "distractores": [
+        "Por una deuda antigua",
+        "Por un tratado roto",
+        "Por celos de Edom"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "Moab no había sido atacada, pero observaba todo.",
+       "pergamino": "Paráfrasis del capítulo 40: Moab, aterrada por las victorias de Israel sobre amorreos y Basán, decidió acudir a la hechicería para contrarrestar la obra de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 22:12):\n«…ellos, ni maldigas al pueblo; porque es ____.»",
+       "respuestaCorrecta": "bendito",
+       "distractores": [
+        "malvado",
+        "perdido",
+        "dividido"
+       ],
+       "referencia": "Números 22:12",
+       "explicacion": "La respuesta de Dios fue clara desde la primera noche."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué amó Balaam, según Pedro?",
+       "respuestaCorrecta": "El premio",
+       "distractores": [
+        "La voluntad de Dios",
+        "La paz de Israel",
+        "El silencio"
+       ],
+       "referencia": "2 Pedro 2:15",
+       "explicacion": "Fue ceguera de la avaricia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Balaam al segundo mensaje de Balac?",
+       "respuestaCorrecta": "Volvió a consultar",
+       "distractores": [
+        "Obedeció de inmediato",
+        "Huyó al desierto",
+        "Maldijo en secreto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "Como si Dios fuera un hombre persuadible.",
+       "pergamino": "Paráfrasis del capítulo 40: Aunque la voluntad de Dios era clara, rogó a los mensajeros que esperaran para consultar otra vez, como si el Infinito pudiera ser persuadido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tentación de Balaam:",
+       "secuenciaCorrecta": [
+        "Balac envió mensajeros con regalos",
+        "Dios dijo: No vayas con ellos",
+        "Balaam despidió de mala gana a los mensajeros",
+        "Balaam volvió a consultar al llegar más embajadores"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "El que juega con la tentación, cae.",
+       "pergamino": "Paráfrasis del capítulo 40: Balac envió mensajeros, Dios prohibió ir y Balaam los despidió de mala gana; cuando llegaron más embajadores, volvió a consultar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La burra que habló",
+     "jefe": "LA CEGUERA DE LA CODICIA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un profeta que no ve al ángel que su propia bestia sí ve.",
+      "mentira": "«Si Dios no me detiene claramente, puedo seguir adelante.»",
+      "comoVencerlo": "Un animal salvó la vida del profeta; la crueldad contra los animales es satánica."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién vio primero al ángel del Señor?",
+       "respuestaCorrecta": "La burra",
+       "distractores": [
+        "Balaam",
+        "El rey de Moab",
+        "Un siervo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "El hombre cegado por la codicia no lo veía.",
+       "pergamino": "Paráfrasis del capítulo 40: La burra vio al ángel con espada desenvainada y se apartó del camino mientras Balaam, cegado, solo la golpeaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 22:28):\n«Entonces Jehová abrió la boca al ____, la cual dijo á Balaam: ¿Qué te he hecho,…»",
+       "respuestaCorrecta": "asna",
+       "distractores": [
+        "mula",
+        "mano",
+        "vara"
+       ],
+       "referencia": "Números 22:28",
+       "explicacion": "Dios abrió la boca de ella para reprender al profeta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas veces golpeó Balaam al animal?",
+       "respuestaCorrecta": "Tres veces",
+       "distractores": [
+        "Una vez",
+        "Siete veces",
+        "Cada día"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "No vio la intervención divina.",
+       "pergamino": "Paráfrasis del capítulo 40: Balaam golpeó con furia tres veces a la burra, que tres veces se apartó del ángel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice Proverbios sobre quien cuida a su bestia?",
+       "respuestaCorrecta": "Atiende su vida",
+       "distractores": [
+        "Nada en especial",
+        "Es un necio",
+        "Pierde su tiempo"
+       ],
+       "referencia": "Proverbios 12:10",
+       "explicacion": "Las entrañas de los impíos son crueles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de Balaam:",
+       "secuenciaCorrecta": [
+        "Balaam salió con los príncipes de Moab",
+        "El ángel se opuso en el camino",
+        "La burra se apartó tres veces",
+        "Balaam vio al ángel con la espada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "Dios le dejó proseguir, pero sin poder maldecir.",
+       "pergamino": "Paráfrasis del capítulo 40: Balaam salió, el ángel se opuso, la burra se apartó tres veces y Balaam finalmente vio al ángel con la espada."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las bendiciones forzadas",
+     "jefe": "LA MALDICIÓN FRUSTRADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un conjuro que se rompe en la boca y sale convertido en bendición.",
+      "mentira": "«Con suficientes altares y sacrificios, Dios cambiará.»",
+      "comoVencerlo": "Dios no es hombre para que mienta: su bendición no se revoca."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría cada vez que Balaam intentaba maldecir?",
+       "respuestaCorrecta": "Bendecía",
+       "distractores": [
+        "Callaba",
+        "Huía",
+        "Maldecía a Moab"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "No podía revocar la bendición de Dios.",
+       "pergamino": "Paráfrasis del capítulo 40: Una y otra vez, desde altares distintos, Balaam fue obligado a pronunciar bendiciones mientras su corazón se llenaba de maldiciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 23:19):\n«Dios no es hombre, para que ____; ni hijo de hombre para que se arrepienta:…»",
+       "respuestaCorrecta": "mienta",
+       "distractores": [
+        "venza",
+        "duerma",
+        "huya"
+       ],
+       "referencia": "Números 23:19",
+       "explicacion": "Dios no es un hombre cualquiera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué observó Balaam en el campamento israelita?",
+       "respuestaCorrecta": "Orden y disciplina",
+       "distractores": [
+        "Desorden y caos",
+        "Una multitud rebelde",
+        "Un ejército débil"
+       ],
+       "referencia": "Números 24:5",
+       "explicacion": "Se lo habían pintado como una turba ruda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Balaam sobre Israel en Números 23:23?",
+       "respuestaCorrecta": "Sin hechizo contra él",
+       "distractores": [
+        "Israel caerá pronto",
+        "Dios dejó a Israel",
+        "Moab vencerá ya ahora"
+       ],
+       "referencia": "Números 23:23",
+       "explicacion": "Mientras Israel fuera fiel, nada podría prevalecer."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las bendiciones:",
+       "secuenciaCorrecta": [
+        "Balac llevó a Balaam a los altos de Baal",
+        "Balaam bendijo desde Pisga",
+        "Balac insistió en Peor",
+        "Balaam describió las tiendas hermosas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "El profeta no pudo callar ni alterar el mensaje.",
+       "pergamino": "Paráfrasis del capítulo 40: Balac llevó a Balaam a tres lugares sucesivos; en cada uno, el profeta pronunció bendiciones sobre Israel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La estrella y la caída",
+     "jefe": "EL CONSEJO DIABÓLICO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre que vuelve a Moab con un plan para separar a Israel de Dios.",
+      "mentira": "«Si no se les puede maldecir, hay que hacerles pecar.»",
+      "comoVencerlo": "Balaam fue muerto con los madianitas; su suerte se parece a la de Judas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué profetizó Balaam sobre el Redentor?",
+       "respuestaCorrecta": "Estrella de Jacob",
+       "distractores": [
+        "Vendrá un rey de Moab",
+        "Un faraón nuevo",
+        "Un juez de Edom"
+       ],
+       "referencia": "Números 24:17",
+       "explicacion": "Verélo, mas no ahora."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 2:14):\n«…tienes ahí los que tienen la doctrina de ____, el cual enseñaba á Balac á poner escándalo…»",
+       "respuestaCorrecta": "Balaam",
+       "distractores": [
+        "Balac",
+        "Josué",
+        "Moisés"
+       ],
+       "referencia": "Apocalipsis 2:14",
+       "explicacion": "Se recuerda su doctrina de poner tropiezo a Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué plan dio Balaam a Moab?",
+       "respuestaCorrecta": "Hacerlos idolatrar",
+       "distractores": [
+        "Atacar de noche",
+        "Envenenar los pozos",
+        "Secuestrar a Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "Separarlos de Dios era la única forma de dañarlos.",
+       "pergamino": "Paráfrasis del capítulo 40: Balaam sabía que Israel solo caería si pecaba; aconsejó inducirlos a la idolatría y al culto licencioso de Baal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo murió Balaam?",
+       "respuestaCorrecta": "Por espada",
+       "distractores": [
+        "De vejez ya",
+        "Por la burra",
+        "Por una plaga"
+       ],
+       "referencia": "Números 31:8",
+       "explicacion": "La justicia divina no dejó escapar a los tentadores."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Balaam:",
+       "secuenciaCorrecta": [
+        "Dios frustró sus maldiciones",
+        "Balaam volvió a su casa sin recompensa",
+        "La codicia lo dominó otra vez",
+        "Aconsejó la trampa de la idolatría"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 40",
+       "explicacion": "Su suerte fue semejante a la de Judas.",
+       "pergamino": "Paráfrasis del capítulo 40: Frustrado, Balaam volvió a su casa; allí dominó su codicia y aconsejó seducir a Israel hacia la idolatría."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "nombre": "La apostasía a orillas del Jordán",
+   "nombreCorto": "LA APOSTASÍA EN SITTIM",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El celo de Finees",
+   "fuente": "Capítulo 41 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Israel fue vencido en Sittim no por armas, sino por la seducción; Finees, con celo por Dios, detuvo la plaga.",
+   "piezaReferencia": "Números 25:13",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El valle de Sittim",
+     "jefe": "EL OCIO PELIGROSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un valle verde y cómodo que adormece la vigilancia del alma.",
+      "mentira": "«Aquí estamos seguros: no hace falta velar.»",
+      "comoVencerlo": "El ocio y la seguridad propia dejaron la ciudadela del alma sin defensa."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde acamparon los israelitas junto al Jordán?",
+       "respuestaCorrecta": "En Sittim",
+       "distractores": [
+        "En Hesbón",
+        "En Edrei",
+        "En Peor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Un valle de acacias frente a Jericó.",
+       "pergamino": "Paráfrasis del capítulo 41: Israel acampó en el valle de Sittim, nombre de las acacias que crecían junto al río, frente a la llanura de Jericó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 25:3):\n«Y allegóse el pueblo á ____; y el furor de Jehová se encendió contra Israel.»",
+       "respuestaCorrecta": "Baal-peor",
+       "distractores": [
+        "Jericó",
+        "Edrei-Basán",
+        "Hesbón-Arnón"
+       ],
+       "referencia": "Números 25:3",
+       "explicacion": "Allí se encendió el furor de Jehová contra Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era el ambiente religioso de la zona?",
+       "respuestaCorrecta": "Corrupto por Baal",
+       "distractores": [
+        "Santo y puro del todo",
+        "Neutro del todo",
+        "Sin dioses ni ritos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Había escenas degradantes en el culto.",
+       "pergamino": "Paráfrasis del capítulo 41: En el culto público de Baal se practicaban constantemente las escenas más degradantes, y ese ambiente corrompió a los israelitas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué condición dejó a Israel sin defensas?",
+       "respuestaCorrecta": "Ocio y descuido",
+       "distractores": [
+        "Hambre y sed",
+        "Guerra constante",
+        "Falta de jefes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Descuidaron la oración.",
+       "pergamino": "Paráfrasis del capítulo 41: Se olvidaron de Dios, descuidaron la oración y fomentaron un espíritu de seguridad propia; así entraron los pensamientos viles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descenso de Israel:",
+       "secuenciaCorrecta": [
+        "Se familiarizaron con los pensamientos viles",
+        "La vida inactiva los desmoralizó",
+        "Se alejaron de Dios casi sin notarlo",
+        "Cayeron fácilmente en la tentación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "No hay caída repentina: hay un largo proceso.",
+       "pergamino": "Paráfrasis del capítulo 41: La familiaridad con lo vil, el ocio y el alejamiento de Dios prepararon su caída."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La trampa de Balaam",
+     "jefe": "EL BANQUETE IDÓLATRA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una fiesta con música, vino y mujeres que arrastra al pueblo a Baal.",
+      "mentira": "«Es solo una fiesta: ¿qué mal puede haber?»",
+      "comoVencerlo": "Por consejo de Balaam se les tendió una trampa; vencieron sus defensas con placer."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién aconsejó la trampa de la fiesta pagana?",
+       "respuestaCorrecta": "Balaam",
+       "distractores": [
+        "Balac rey",
+        "Zimri",
+        "Og rey"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Le pareció fácil: lo veían como profeta.",
+       "pergamino": "Paráfrasis del capítulo 41: Por consejo de Balaam, Moab preparó una gran fiesta; Israel confiaba en él como profeta y asistió."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 10:8):\n«Ni forniquemos, como algunos de ellos fornicaron, y cayeron en un día ____.»",
+       "respuestaCorrecta": "veinte y tres mil",
+       "distractores": [
+        "veinte y cinco mil",
+        "treinta y tres mil",
+        "veinte y dos mil"
+       ],
+       "referencia": "1 Corintios 10:8",
+       "explicacion": "Cayeron en un solo día por este pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofuscó sus sentidos en el banquete?",
+       "respuestaCorrecta": "Vino y música",
+       "distractores": [
+        "La oscuridad total",
+        "El cansancio",
+        "La nieve fría"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Perdieron el dominio propio.",
+       "pergamino": "Paráfrasis del capítulo 41: El vino, la música y el baile quebrantaron las vallas del dominio propio, y se dejaron persuadir a postrarse ante los ídolos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes fueron los primeros en caer?",
+       "respuestaCorrecta": "Los jefes",
+       "distractores": [
+        "Los niños",
+        "Los extranjeros",
+        "Los enfermos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "La apostasía se hizo nacional.",
+       "pergamino": "Paráfrasis del capítulo 41: Los jefes y los hombres principales fueron los primeros en violar la ley, y tantos fueron culpables que la apostasía se hizo nacional."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída en Sittim:",
+       "secuenciaCorrecta": [
+        "Llegaron mujeres madianitas al campamento",
+        "Los invitaron a la fiesta de Moab",
+        "Se contaminaron con vino y lascivia",
+        "Ofrecieron sacrificios a los ídolos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Primero libertinaje, luego idolatría.",
+       "pergamino": "Paráfrasis del capítulo 41: Las mujeres madianitas entraron en el campamento, los invitaron a la fiesta y, tras la lascivia, ofrecieron sacrificios a ídolos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La plaga y el celo de Finees",
+     "jefe": "EL DESAFÍO DE ZIMRI",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un príncipe que alardea de su pecado cuando el pueblo llora en el tabernáculo.",
+      "mentira": "«Que lloren los demás: yo hago lo que quiero.»",
+      "comoVencerlo": "Finees, con celo por Dios, detuvo la plaga y recibió un pacto de paz."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Zimri mientras el pueblo lloraba?",
+       "respuestaCorrecta": "Alardeó",
+       "distractores": [
+        "Se arrepintió",
+        "Oró en el tabernáculo",
+        "Huyó del campo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Desafió a Dios y a los jueces.",
+       "pergamino": "Paráfrasis del capítulo 41: Zimri llevó a su tienda a una princesa madianita ante la congregación que lloraba, publicando su pecado como Sodoma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 25:11):\n«…furor de los hijos de Israel, llevado de ____ entre ellos: por lo cual yo no he consumido…»",
+       "respuestaCorrecta": "celo",
+       "distractores": [
+        "paz",
+        "miedo",
+        "luz"
+       ],
+       "referencia": "Números 25:11",
+       "explicacion": "Finees fue movido por un ___ por Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién detuvo la plaga?",
+       "respuestaCorrecta": "Finees",
+       "distractores": [
+        "Josué",
+        "Caleb",
+        "Aarón sumo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Tomó una lanza y actuó con celo.",
+       "pergamino": "Paráfrasis del capítulo 41: Finees, hijo del sumo sacerdote Eleazar, tomó una lanza y ejecutó el juicio, y la plaga se detuvo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibió Finees?",
+       "respuestaCorrecta": "Sacerdocio",
+       "distractores": [
+        "Una tierra propia",
+        "Mucho oro",
+        "Un cargo civil"
+       ],
+       "referencia": "Números 25:13",
+       "explicacion": "Perpetuo para su casa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio de Dios:",
+       "secuenciaCorrecta": [
+        "El pueblo apostató en Baal-peor",
+        "Estalló una pestilencia",
+        "Zimri desafió a Dios con su pecado",
+        "Finees detuvo la plaga"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Murieron decenas de millares.",
+       "pergamino": "Paráfrasis del capítulo 41: Tras la apostasía vino la plaga; Zimri desafió abiertamente y Finees intervino, deteniéndola."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La guardia del corazón",
+     "jefe": "LA SEDUCCIÓN DEL MUNDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una amistad amable que va aflojando la fidelidad.",
+      "mentira": "«Convivir con el mundo no te cambiará.»",
+      "comoVencerlo": "La separación del mundo y la guarda del corazón son defensa; pureza viene por la gracia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía el cristiano guardarse?",
+       "respuestaCorrecta": "Guardándolo",
+       "distractores": [
+        "Ignorando todo",
+        "Cediendo poco",
+        "Huyendo del mundo"
+       ],
+       "referencia": "Proverbios 4:23",
+       "explicacion": "De él mana la vida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 119:9):\n«Beth ¿Con qué limpiará el joven su camino? Con guardar tu ____.»",
+       "respuestaCorrecta": "palabra",
+       "distractores": [
+        "espada",
+        "ley mía",
+        "razón"
+       ],
+       "referencia": "Salmos 119:9",
+       "explicacion": "El joven limpia su camino guardándola."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El ambiente no nos influye». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Se contempla y se cambia",
+       "distractores": [
+        "Es cierto del todo",
+        "Solo influye a los niños",
+        "Es secundario siempre"
+       ],
+       "referencia": "Filipenses 4:8",
+       "explicacion": "Por la contemplación nos transformamos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice la amistad del mundo, según Santiago?",
+       "respuestaCorrecta": "Enemistad",
+       "distractores": [
+        "Es inofensiva",
+        "Es necesaria",
+        "Es obligatoria"
+       ],
+       "referencia": "Santiago 4:4",
+       "explicacion": "Quien quiera ser amigo del mundo se hace enemigo de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa del alma:",
+       "secuenciaCorrecta": [
+        "Pedir un corazón limpio",
+        "Guardar la mente de lo impuro",
+        "Estudiar la Palabra de Dios",
+        "Confiar en la guarda del poder divino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 41",
+       "explicacion": "Requiere oración y vigilancia incesante.",
+       "pergamino": "Paráfrasis del capítulo 41: Se pide un corazón limpio, se guarda la mente de lo impuro, se estudia la Palabra y se confía en el poder que guarda."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 42,
+   "nombre": "La repetición de la ley",
+   "nombreCorto": "LA REPETICIÓN DE LA LEY",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El libro de la ley",
+   "fuente": "Capítulo 42 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Moisés repitió la ley y puso ante Israel la vida y la muerte, la bendición y la maldición.",
+   "piezaReferencia": "Deuteronomio 30:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Josué, el sucesor",
+     "jefe": "LA PETICIÓN DE MOISÉS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un anciano profeta que pide ver la tierra prometida y escucha un «bástate».",
+      "mentira": "«Un solo pecado anula toda una vida: Moisés ya no sirve.»",
+      "comoVencerlo": "Moisés aceptó sin murmurar y pidió un pastor para el pueblo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respuesta recibió Moisés a su ruego de cruzar?",
+       "respuestaCorrecta": "No pasaría",
+       "distractores": [
+        "Que pasaría solo",
+        "Que esperara un año",
+        "Que enviara a Aarón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Podría ver la tierra desde Pisga.",
+       "pergamino": "Paráfrasis del capítulo 42: Dios dijo a Moisés: Bástate; sube a Pisga y mira, porque no pasarás este Jordán."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 27:16):\n«Ponga Jehová, Dios de los espíritus de toda carne, varón sobre la ____,»",
+       "respuestaCorrecta": "congregación",
+       "distractores": [
+        "montañas",
+        "ciudadela",
+        "ejército de él"
+       ],
+       "referencia": "Números 27:16",
+       "explicacion": "Pidió que Dios pusiera un varón sobre ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue escogido como sucesor?",
+       "respuestaCorrecta": "Josué hijo de Nun",
+       "distractores": [
+        "Caleb hijo de Jefone",
+        "Eleazar el sacerdote",
+        "Finees"
+       ],
+       "referencia": "Números 27:18",
+       "explicacion": "Hombre en quien había espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue consagrado Josué?",
+       "respuestaCorrecta": "Con imposición de manos",
+       "distractores": [
+        "Con aceite de unción real",
+        "Con una votación",
+        "Con una corona"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Ante Eleazar y toda la congregación.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés puso sus manos sobre Josué ante Eleazar y la congregación y le dio órdenes públicas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sucesión:",
+       "secuenciaCorrecta": [
+        "Moisés rogó pasar el Jordán",
+        "Dios le negó el permiso",
+        "Moisés pidió un pastor para el pueblo",
+        "Josué fue consagrado ante la congregación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Sin murmurar, Moisés se sometió.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés rogó pasar, Dios se lo negó; entonces pidió un pastor para el pueblo y Josué fue consagrado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El amor de Dios recordado",
+     "jefe": "EL OLVIDO DE LA HISTORIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una generación que no vivió el Sinaí y olvida lo que Dios hizo.",
+      "mentira": "«Lo de Egipto y el Sinaí es historia vieja: ya no importa.»",
+      "comoVencerlo": "Moisés repitió la historia para que no olvidaran el amor y el pacto de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué escogió Dios a Israel?",
+       "respuestaCorrecta": "Porque los amó",
+       "distractores": [
+        "Porque eran muchos",
+        "Porque eran fuertes",
+        "Porque eran ricos"
+       ],
+       "referencia": "Deuteronomio 7:7",
+       "explicacion": "Eran los más pocos de todos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 7:9):\n«…pues, que Jehová tu Dios es Dios, Dios ____, que guarda el pacto y la misericordia…»",
+       "respuestaCorrecta": "fiel",
+       "distractores": [
+        "justo-",
+        "sabio-",
+        "lento-"
+       ],
+       "referencia": "Deuteronomio 7:9",
+       "explicacion": "El Dios que guarda el pacto hasta mil generaciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Moisés de las leyes de Israel?",
+       "respuestaCorrecta": "Eran santas y justas",
+       "distractores": [
+        "Eran iguales a las otras",
+        "Eran impracticables",
+        "Eran temporales"
+       ],
+       "referencia": "Deuteronomio 4:6",
+       "explicacion": "Ninguna otra nación tenía leyes así."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué tardó Israel en entrar a Canaán?",
+       "respuestaCorrecta": "Incredulidad",
+       "distractores": [
+        "Por falta de armas",
+        "Por la lluvia",
+        "Por la distancia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "No fue culpa de Dios.",
+       "pergamino": "Paráfrasis del capítulo 42: Debido a su falta de confianza en Dios, a su orgullo y a su incredulidad, no estaban preparados para entrar; la demora deshonró a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el repaso de Moisés:",
+       "secuenciaCorrecta": [
+        "Recordó la liberación de Egipto",
+        "Recordó la ley en Horeb",
+        "Describió la buena tierra",
+        "Advirtió contra el olvido de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "La obediencia era condición de prosperidad.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés repasó la liberación, la ley de Horeb, la buena tierra y advirtió contra el olvido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Bendiciones y maldiciones",
+     "jefe": "EL CAMINO DE LA DESOBEDIENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que promete que ignorar la ley no traerá consecuencias.",
+      "mentira": "«Dios no cumplirá sus advertencias.»",
+      "comoVencerlo": "Moisés puso delante de ellos la vida y la muerte; la obediencia traía bendición."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué traía la obediencia?",
+       "respuestaCorrecta": "Bendición",
+       "distractores": [
+        "Castigo",
+        "Esclavitud",
+        "Nada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "En la ciudad, en el campo y en el entrar y salir.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés enumeró bendiciones para quien obedeciera: en la ciudad, en el campo, en el fruto del vientre y en sus enemigos derrotados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 4:24):\n«Porque Jehová tu Dios es ____ que consume, Dios celoso.»",
+       "respuestaCorrecta": "fuego",
+       "distractores": [
+        "viento",
+        "agua",
+        "luz"
+       ],
+       "referencia": "Deuteronomio 4:24",
+       "explicacion": "Dios es consumidor y celoso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué predijo Moisés si apostataban?",
+       "respuestaCorrecta": "Dispersión",
+       "distractores": [
+        "Prosperidad",
+        "Paz eterna",
+        "Un nuevo Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Describió incluso la destrucción de Jerusalén.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés, por el Espíritu, vio de lejos la dispersión y el asedio de Jerusalén por los ejércitos romanos como consecuencia de la apostasía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Moisés al terminar su discurso?",
+       "respuestaCorrecta": "Vida o muerte a elegir",
+       "distractores": [
+        "Un nuevo pacto sin ley",
+        "Una tregua",
+        "Un sacrificio"
+       ],
+       "referencia": "Deuteronomio 30:19",
+       "explicacion": "Escoge pues la vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el discurso de Moisés:",
+       "secuenciaCorrecta": [
+        "Presentó las bendiciones por obedecer",
+        "Anunció las maldiciones por desobedecer",
+        "Profetizó la dispersión de Israel",
+        "Exhortó a escoger la vida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "La libertad de elegir queda siempre ante el pueblo.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés presentó las bendiciones, anunció las maldiciones, profetizó la dispersión y exhortó a escoger la vida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El cántico y los hijos",
+     "jefe": "LA OBEDIENCIA EN CASA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un canto en el hogar que graba la ley en los hijos y a los hijos de los hijos.",
+      "mentira": "«La ley es asunto de sacerdotes, no de familia.»",
+      "comoVencerlo": "Moisés puso la ley en versos y mandó enseñarla a los hijos en todo momento."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se grabó la ley en la memoria del pueblo?",
+       "respuestaCorrecta": "En un cántico",
+       "distractores": [
+        "En tablas nuevas",
+        "En un tratado",
+        "En una oración corta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Era histórico y profético.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés puso las verdades en versos sagrados para que el pueblo los aprendiera, los cantara y los enseñara a sus hijos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 6:7):\n«Y las repetirás á tus ____, y hablarás de ellas estando en tu casa,…»",
+       "respuestaCorrecta": "hijos",
+       "distractores": [
+        "reyes",
+        "ciegos",
+        "vecinos"
+       ],
+       "referencia": "Deuteronomio 6:7",
+       "explicacion": "Debían repetir las palabras de Dios a sus ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde debían hablar de la ley los padres?",
+       "respuestaCorrecta": "En casa y de camino",
+       "distractores": [
+        "Solo en el templo",
+        "Solo en sábado",
+        "Solo en las fiestas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Al acostarse y al levantarse.",
+       "pergamino": "Paráfrasis del capítulo 42: Debían repetir las palabras a sus hijos estando en casa, andando por el camino, al acostarse y al levantarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se guardó el libro de la ley?",
+       "respuestaCorrecta": "Al lado del arca",
+       "distractores": [
+        "En casa de Josué",
+        "En el desierto",
+        "En el campamento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "Para su custodia.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés escribió la ley, los estatutos y el sistema de sacrificios, y el libro fue colocado al lado del arca."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la herencia de la ley:",
+       "secuenciaCorrecta": [
+        "Moisés escribió la ley",
+        "El libro se colocó al lado del arca",
+        "Los padres enseñaron a los hijos",
+        "Los hijos enseñaron a sus hijos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 42",
+       "explicacion": "La ley iba de generación en generación.",
+       "pergamino": "Paráfrasis del capítulo 42: Moisés escribió la ley; el libro se guardó junto al arca y los padres la enseñaron a sus hijos y estos a los suyos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

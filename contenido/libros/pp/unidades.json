@@ -23177,6 +23177,1157 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 61,
+   "nombre": "Saúl rechazado",
+   "nombreCorto": "SAÚL RECHAZADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El manto rasgado",
+   "fuente": "Capítulo 61 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Saúl perdonó a Agag y lo mejor del botín; Samuel declaró que obedecer es mejor que los sacrificios y que Dios lo había desechado.",
+   "piezaReferencia": "1 Samuel 15:22",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La orden contra Amalec",
+     "jefe": "EL ENEMIGO DE SIEMPRE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que desafió a Dios y atacó a Israel desde el desierto.",
+      "mentira": "«El castigo de Dios siempre se demora; nunca llega.»",
+      "comoVencerlo": "La sentencia contra Amalec se ejecutó tras cuatrocientos años."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios sentenció a Amalec?",
+       "respuestaCorrecta": "Atacó a Israel y desafió a Dios",
+       "distractores": [
+        "Por ser un pueblo numeroso y rico",
+        "Por su riqueza",
+        "Por su fuerza"
+       ],
+       "referencia": "1 Samuel 15:2",
+       "explicacion": "Se opuso al pueblo en el camino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 25:19):\n«…heredad para que la poseas, que raerás la ____ de Amalec de debajo del cielo: no te…»",
+       "respuestaCorrecta": "memoria",
+       "distractores": [
+        "nombre",
+        "tierra",
+        "historia"
+       ],
+       "referencia": "Deuteronomio 25:19",
+       "explicacion": "Raerás la ___ de Amalec de debajo del cielo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el retraso de la sentencia?",
+       "respuestaCorrecta": "Paciencia de Dios, no impunidad",
+       "distractores": [
+        "Que no se cumplirá",
+        "Que Dios olvida los pecados con el tiempo",
+        "Que era injusta"
+       ],
+       "referencia": "Isaías 28:21",
+       "explicacion": "Cuatrocientos años de espera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes se salvaron entre los amalecitas?",
+       "respuestaCorrecta": "Los cineos",
+       "distractores": [
+        "Los niños",
+        "Los pastores",
+        "Los ancianos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "Amigos de Israel.",
+       "pergamino": "Paráfrasis del capítulo 61: Los cineos, que adoraban a Dios y eran amigos de Israel, debían salvarse; de ellos procedía Obab, cuñado de Moisés."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la orden divina:",
+       "secuenciaCorrecta": [
+        "Amalec atacó a Israel en el desierto",
+        "Dios dictó sentencia por Moisés",
+        "Pasaron cuatrocientos años",
+        "Samuel transmitió la orden a Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "La justicia tardó pero llegó.",
+       "pergamino": "Paráfrasis del capítulo 61: Amalec atacó a Israel, Dios dictó sentencia por Moisés, pasaron cuatrocientos años y Samuel transmitió la orden a Saúl."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La desobediencia parcial",
+     "jefe": "EL BOTÍN PARA SACRIFICIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una excusa piadosa que esconde el deseo de quedarse con lo mejor.",
+      "mentira": "«Guardé el ganado para ofrecerlo a Dios.»",
+      "comoVencerlo": "Saúl y el pueblo perdonaron a Agag y a lo mejor del ganado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién perdonó Saúl?",
+       "respuestaCorrecta": "A Agag y a lo mejor del botín",
+       "distractores": [
+        "A todo el pueblo",
+        "A todas las mujeres y los niños",
+        "A los cineos"
+       ],
+       "referencia": "1 Samuel 15:9",
+       "explicacion": "Quería un cautivo real."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 15:14):\n«Samuel entonces dijo: ¿Pues qué ____ de ganados y bramido de bueyes es este…»",
+       "respuestaCorrecta": "balido",
+       "distractores": [
+        "ladrido",
+        "canto",
+        "grito"
+       ],
+       "referencia": "1 Samuel 15:14",
+       "explicacion": "Samuel oyó este de ganados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Saúl al reproche?",
+       "respuestaCorrecta": "Culpó al pueblo",
+       "distractores": [
+        "Se arrepintió",
+        "Ofreció su corona",
+        "Calló"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "Para escudarse.",
+       "pergamino": "Paráfrasis del capítulo 61: Saúl cargó al pueblo con la culpa de su desobediencia, para escudarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál era el verdadero objeto del pueblo?",
+       "respuestaCorrecta": "Ahorrar su propio ganado",
+       "distractores": [
+        "Honrar a Dios",
+        "Alimentar a los pobres",
+        "Vengarse de los amalecitas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "Usaban los animales como substitutos.",
+       "pergamino": "Paráfrasis del capítulo 61: El pueblo pretendía usar los animales como substitutos para economizar su propio ganado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la desobediencia:",
+       "secuenciaCorrecta": [
+        "Saúl derrotó a Amalec",
+        "Perdonó a Agag y lo mejor del botín",
+        "Samuel oyó el balido de los ganados",
+        "Saúl culpó al pueblo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "La excusa no cubría el pecado.",
+       "pergamino": "Paráfrasis del capítulo 61: Saúl derrotó a Amalec, perdonó a Agag y el botín, Samuel oyó el balido y Saúl culpó al pueblo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Obedecer es mejor",
+     "jefe": "LA RELIGIÓN SIN OBEDIENCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un celo en las formas religiosas que sustituye al arrepentimiento.",
+      "mentira": "«Un buen sacrificio compensa cualquier desobediencia.»",
+      "comoVencerlo": "Samuel declaró que obedecer es mejor que los sacrificios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es mejor que los sacrificios?",
+       "respuestaCorrecta": "Obedecer",
+       "distractores": [
+        "Ayunar",
+        "Diezmar",
+        "Cantar salmos"
+       ],
+       "referencia": "1 Samuel 15:22",
+       "explicacion": "Más que el sebo de carneros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 15:23):\n«Porque como pecado de ____ es la rebelión, y como ídolos é idolatría…»",
+       "respuestaCorrecta": "adivinación",
+       "distractores": [
+        "hechicería",
+        "profecía",
+        "superstición"
+       ],
+       "referencia": "1 Samuel 15:23",
+       "explicacion": "La rebelión es como pecado de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentencia dio Samuel al rey?",
+       "respuestaCorrecta": "Desechado para no ser rey",
+       "distractores": [
+        "Cinco años más de reinado",
+        "Exilio",
+        "Corona compartida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "Por desechar la palabra de Jehová.",
+       "pergamino": "Paráfrasis del capítulo 61: Por cuanto desechó la palabra de Jehová, Dios lo desechó para que no fuera rey."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué motivó la confesión de Saúl?",
+       "respuestaCorrecta": "Temor a perder el trono",
+       "distractores": [
+        "Un dolor sincero",
+        "Ver a Samuel llorar",
+        "La presión de los ancianos del pueblo"
+       ],
+       "referencia": "1 Samuel 15:24",
+       "explicacion": "No era arrepentimiento verdadero."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sentencia:",
+       "secuenciaCorrecta": [
+        "Samuel reprendió a Saúl",
+        "Saúl se justificó",
+        "Samuel anunció el rechazo",
+        "Saúl confesó por temor a perder la lealtad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "La confesión no era sincera.",
+       "pergamino": "Paráfrasis del capítulo 61: Samuel reprendió, Saúl se justificó, Samuel anunció el rechazo y Saúl confesó por temor a perder la lealtad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El manto rasgado",
+     "jefe": "EL RESENTIMIENTO DEL TRONO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un rey que se aferra al profeta para conservar el poder.",
+      "mentira": "«No me dejes ahora; quédate para que el pueblo me siga.»",
+      "comoVencerlo": "El manto rasgado simbolizó el reino arrebatado."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando Saúl asió el manto de Samuel?",
+       "respuestaCorrecta": "Se rasgó",
+       "distractores": [
+        "Cayó Samuel",
+        "Se dobló",
+        "Samuel cedió"
+       ],
+       "referencia": "1 Samuel 15:28",
+       "explicacion": "Señal de lo que Dios haría."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 15:29):\n«…arrepentirá: porque no es hombre para que se ____.»",
+       "respuestaCorrecta": "arrepienta",
+       "distractores": [
+        "mienta",
+        "turbe",
+        "avergüence"
+       ],
+       "referencia": "1 Samuel 15:29",
+       "explicacion": "Dios no es hombre para que se ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué distingue el arrepentimiento de Dios?",
+       "respuestaCorrecta": "Cambia las circunstancias, no su carácter",
+       "distractores": [
+        "Cambia de parecer",
+        "Se equivoca y por eso cambia siempre de decisión",
+        "Teme a los hombres"
+       ],
+       "referencia": "Santiago 1:17",
+       "explicacion": "Él es el mismo ayer, hoy y siempre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Samuel con Agag?",
+       "respuestaCorrecta": "Lo ejecutó",
+       "distractores": [
+        "Lo liberó",
+        "Lo encerró",
+        "Lo envió a Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "Por su crueldad.",
+       "pergamino": "Paráfrasis del capítulo 61: Agag, más culpable y despiadado, fue ejecutado por Samuel ante Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final:",
+       "secuenciaCorrecta": [
+        "Saúl asió el manto de Samuel",
+        "El manto se rasgó",
+        "Samuel ejecutó a Agag",
+        "Samuel y Saúl no se vieron más"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 61",
+       "explicacion": "El rey perdió a su profeta.",
+       "pergamino": "Paráfrasis del capítulo 61: Saúl asió el manto, se rasgó, Samuel ejecutó a Agag y no volvieron a verse más."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 62,
+   "nombre": "El ungimiento de David",
+   "nombreCorto": "EL UNGIMIENTO DE DAVID",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El pastor ungido",
+   "fuente": "Capítulo 62 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "Dios envió a Samuel a Belén; no miró la apariencia sino el corazón, y ungió al hijo menor, David.",
+   "piezaReferencia": "1 Samuel 16:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El mensaje a Samuel",
+     "jefe": "EL LUTO DEL PASADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una tristeza que no deja ver lo nuevo que Dios prepara.",
+      "mentira": "«Ya no hay esperanza: Saúl era el único rey posible.»",
+      "comoVencerlo": "Dios mandó a Samuel dejar de llorar y llenar su cuerno de aceite."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Adónde mandó Dios a Samuel?",
+       "respuestaCorrecta": "A Belén",
+       "distractores": [
+        "A Hebrón",
+        "A Silo",
+        "A Jerusalén"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "A casa de Isaí.",
+       "pergamino": "Paráfrasis del capítulo 62: Dios envió a Samuel a Belén, a Isaí, porque entre sus hijos se había provisto de rey."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 16:1):\n«…para que no reine sobre Israel? Hinche tu ____ de aceite, y ven, te enviaré á Isaí…»",
+       "respuestaCorrecta": "cuerno",
+       "distractores": [
+        "jarro",
+        "vaso",
+        "cántaro"
+       ],
+       "referencia": "1 Samuel 16:1",
+       "explicacion": "Hinche tu ___ de aceite."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía decir Samuel para evitar sospechas?",
+       "respuestaCorrecta": "Que iba a sacrificar",
+       "distractores": [
+        "Que iba a cazar para el rey Saúl",
+        "Que iba a ungir",
+        "Que iba a juzgar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Una becerra de la vacada.",
+       "pergamino": "Paráfrasis del capítulo 62: Dios le dijo que llevara una becerra y dijera que iba a sacrificar a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preguntaron los ancianos al verlo?",
+       "respuestaCorrecta": "Si su venida era pacífica",
+       "distractores": [
+        "Quién lo envió",
+        "Dónde estaba Saúl",
+        "Cuándo regresaría a su casa en Ramá"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Temían por el rey.",
+       "pergamino": "Paráfrasis del capítulo 62: Los ancianos le salieron con miedo y preguntaron si su venida era pacífica."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la misión:",
+       "secuenciaCorrecta": [
+        "Dios mandó a Samuel dejar de llorar",
+        "Samuel llevó aceite y una becerra",
+        "Los ancianos lo recibieron con miedo",
+        "Invitó a Isaí y sus hijos al sacrificio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Todo según la instrucción divina.",
+       "pergamino": "Paráfrasis del capítulo 62: Dios mandó dejar de llorar, Samuel llevó aceite y una becerra, los ancianos lo recibieron con miedo y invitó a Isaí y sus hijos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Dios mira el corazón",
+     "jefe": "LA ESTIMA POR EL ASPECTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una admiración por la estatura y la belleza como señal de elección.",
+      "mentira": "«El más alto y apuesto debe ser el elegido.»",
+      "comoVencerlo": "Dios rechazó a Eliab: no miró lo que el hombre mira."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién creyó Samuel que Dios había escogido?",
+       "respuestaCorrecta": "A Eliab",
+       "distractores": [
+        "A David",
+        "A Abinadab",
+        "A Sama"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Por su porte y estatura.",
+       "pergamino": "Paráfrasis del capítulo 62: Samuel pensó que Eliab, por su porte principesco, era el elegido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 16:7):\n«…delante de sus ojos, mas Jehová mira el ____.»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "rostro",
+        "carácter",
+        "nombre"
+       ],
+       "referencia": "1 Samuel 16:7",
+       "explicacion": "Jehová mira el ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da el error de Samuel?",
+       "respuestaCorrecta": "La belleza no recomienda al alma",
+       "distractores": [
+        "Los mayores reinan",
+        "La estatura y el porte son señal de elegidos",
+        "Solo Dios elige"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Sin iluminación del cielo no vemos el corazón.",
+       "pergamino": "Paráfrasis del capítulo 62: Ninguna belleza exterior recomienda el alma a Dios; la sabiduría humana no comprende el corazón sin iluminación divina."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos hijos desfilaron antes de David?",
+       "respuestaCorrecta": "Siete",
+       "distractores": [
+        "Cuatro",
+        "Diez",
+        "Doce"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Dios no eligió a ninguno.",
+       "pergamino": "Paráfrasis del capítulo 62: Siete hijos de Isaí desfilaron ante Samuel, y Dios no eligió a ninguno."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la inspección:",
+       "secuenciaCorrecta": [
+        "Entró Eliab y Samuel pensó que era él",
+        "Dios dijo que no mirara su aspecto",
+        "Desfilaron los demás hijos",
+        "Samuel preguntó por el menor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Dios buscaba otra cosa.",
+       "pergamino": "Paráfrasis del capítulo 62: Entró Eliab, Dios dijo que no mirara su aspecto, desfilaron los demás hijos y Samuel preguntó por el menor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El pastor ungido",
+     "jefe": "EL OLVIDADO DEL CAMPO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un hijo menor al que ni siquiera se invita a la ceremonia.",
+      "mentira": "«El menor, cuidando ovejas, no cuenta para nada importante.»",
+      "comoVencerlo": "Dios escogió al que nadie esperaba."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde estaba David?",
+       "respuestaCorrecta": "Cuidando las ovejas",
+       "distractores": [
+        "En el ejército de Saúl",
+        "En la corte",
+        "En el templo"
+       ],
+       "referencia": "1 Samuel 16:11",
+       "explicacion": "No era seguro dejar el rebaño."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 16:12):\n«…pues por él, é introdújolo; el cual era ____, de hermoso parecer y de bello aspecto.…»",
+       "respuestaCorrecta": "rubio",
+       "distractores": [
+        "alto",
+        "fuerte",
+        "joven"
+       ],
+       "referencia": "1 Samuel 16:12",
+       "explicacion": "David era ___, de hermoso parecer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Dios al ver a David?",
+       "respuestaCorrecta": "Levántate y úngelo",
+       "distractores": [
+        "Aún no es tiempo",
+        "Que espere a ser mayor",
+        "Llévalo a Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Éste es.",
+       "pergamino": "Paráfrasis del capítulo 62: Dijo Dios: levántate y úngelo, que éste es."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió al ser ungido?",
+       "respuestaCorrecta": "Vino sobre él el Espíritu",
+       "distractores": [
+        "Fue coronado",
+        "Dejó su rebaño",
+        "Fue llevado a la corte del rey"
+       ],
+       "referencia": "1 Samuel 16:13",
+       "explicacion": "Desde aquel día."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ungimiento:",
+       "secuenciaCorrecta": [
+        "Samuel preguntó por el menor",
+        "David fue llamado del campo",
+        "Dios dijo: levántate y úngelo",
+        "Samuel derramó el aceite"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "El secreto quedó guardado.",
+       "pergamino": "Paráfrasis del capítulo 62: Samuel preguntó por el menor, David fue llamado, Dios dijo que lo ungiera y Samuel derramó el aceite."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El pastor poeta",
+     "jefe": "LA VIDA SIN PROPÓSITO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un tiempo de espera que parece sin sentido en medio de rebaños.",
+      "mentira": "«Si estás ungido, deberías dejar tu trabajo humilde.»",
+      "comoVencerlo": "David siguió fiel en su trabajo, componiendo salmos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió David a su ungimiento?",
+       "respuestaCorrecta": "Siguió humilde con su rebaño",
+       "distractores": [
+        "Reclamó el trono",
+        "Visitó a Saúl y se presentó como rey",
+        "Se jactó ante sus hermanos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Sin ensoberbecerse.",
+       "pergamino": "Paráfrasis del capítulo 62: El honor no lo ensoberbeció; volvió a sus colinas, humilde y modesto como antes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 16:18):\n«…Isaí de Beth-lehem, que sabe tocar, y es ____ y vigoroso, y hombre de guerra, prudente…»",
+       "respuestaCorrecta": "valiente",
+       "distractores": [
+        "paciente",
+        "astuto",
+        "humilde"
+       ],
+       "referencia": "1 Samuel 16:18",
+       "explicacion": "Un criado lo describió como ___ y vigoroso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué inspiraba su música?",
+       "respuestaCorrecta": "La creación y su Creador",
+       "distractores": [
+        "Las guerras contra los filisteos",
+        "Los banquetes",
+        "Los reyes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Contemplaba la obra de Dios.",
+       "pergamino": "Paráfrasis del capítulo 62: Contemplando las obras de Dios en la naturaleza, componía cantos de alabanza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preparaba Dios en su vida solitaria?",
+       "respuestaCorrecta": "Su carácter como líder",
+       "distractores": [
+        "Su palacio",
+        "Su ejército de valientes y aliados",
+        "Sus alianzas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Con rebaños y peligros.",
+       "pergamino": "Paráfrasis del capítulo 62: En su vida solitaria entre los rebaños, Dios lo preparaba para la obra que le confiaría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su formación:",
+       "secuenciaCorrecta": [
+        "Cuidaba sus rebaños",
+        "Componía salmos con su arpa",
+        "Contemplaba la obra de Dios",
+        "Crecía en fuerza y sabiduría"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 62",
+       "explicacion": "Dios lo preparaba en lo humilde.",
+       "pergamino": "Paráfrasis del capítulo 62: Cuidaba sus rebaños, componía salmos, contemplaba la obra de Dios y crecía en fuerza y sabiduría."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 63,
+   "nombre": "David y Goliat",
+   "nombreCorto": "DAVID Y GOLIAT",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La honda y la piedra",
+   "fuente": "Capítulo 63 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Con una honda y en el nombre de Jehová, David venció al gigante que desafiaba al ejército de Israel.",
+   "piezaReferencia": "1 Samuel 17:47",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El músico del rey",
+     "jefe": "LA MELANCOLÍA DE SAÚL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un rey sumido en la tristeza y el resentimiento por su rechazo.",
+      "mentira": "«Dios me trató injustamente: no tengo por qué cambiar.»",
+      "comoVencerlo": "David calmaba el espíritu de Saúl con su arpa."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué agitaba el espíritu de Saúl?",
+       "respuestaCorrecta": "Su rechazo y su rebelión",
+       "distractores": [
+        "Una enfermedad desconocida del cuerpo",
+        "Una guerra",
+        "Una profecía"
+       ],
+       "referencia": "1 Samuel 16:14",
+       "explicacion": "No hubo arrepentimiento verdadero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 16:23):\n«…de Dios era sobre Saúl, David tomaba el ____, y tañía con su mano; y Saúl tenía refrigerio,…»",
+       "respuestaCorrecta": "arpa",
+       "distractores": [
+        "flauta",
+        "trompeta",
+        "lira"
+       ],
+       "referencia": "1 Samuel 16:23",
+       "explicacion": "David la tomaba y Saúl tenía refrigerio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía David cuando no servía al rey?",
+       "respuestaCorrecta": "Volvía a cuidar sus rebaños",
+       "distractores": [
+        "Se quedaba en palacio",
+        "Dirigía el ejército",
+        "Se retiraba a Ramá a vivir con Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Con sencillez.",
+       "pergamino": "Paráfrasis del capítulo 63: Volvía a los rebaños conservando su sencillez de espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió un criado a David?",
+       "respuestaCorrecta": "Valiente y prudente",
+       "distractores": [
+        "Altivo y cruel",
+        "Cobarde y callado",
+        "Rico, poderoso y muy conocido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Jehová es con él.",
+       "pergamino": "Paráfrasis del capítulo 63: Dijo que era valiente, vigoroso, hombre de guerra, prudente en sus palabras y que Jehová estaba con él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio:",
+       "secuenciaCorrecta": [
+        "Saúl cayó en melancolía",
+        "Sus consejeros pidieron un músico",
+        "David tocó el arpa ante él",
+        "El espíritu malo se apartó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "La música aliviaba el alma.",
+       "pergamino": "Paráfrasis del capítulo 63: Saúl cayó en melancolía, sus consejeros pidieron un músico, David tocó y el espíritu malo se apartó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El reto de Goliat",
+     "jefe": "LOS CUARENTA DÍAS DE MIEDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un gigante que desafía cada mañana y cada tarde a un ejército.",
+      "mentira": "«Nadie puede enfrentarse a un hombre así.»",
+      "comoVencerlo": "Un campeón filisteo retó al ejército de Israel cuarenta días."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto medía Goliat?",
+       "respuestaCorrecta": "Seis codos y un palmo",
+       "distractores": [
+        "Doce codos y un palmo",
+        "Tres codos",
+        "Nueve codos"
+       ],
+       "referencia": "1 Samuel 17:4",
+       "explicacion": "Cerca de tres metros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 17:26):\n«…venciere á este Filisteo, y quitare el ____ de Israel? Porque ¿quién es este Filisteo…»",
+       "respuestaCorrecta": "oprobio",
+       "distractores": [
+        "peligro",
+        "nombre",
+        "castigo"
+       ],
+       "referencia": "1 Samuel 17:26",
+       "explicacion": "Quien lo venciere quitaría el ___ de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo desafió Goliat?",
+       "respuestaCorrecta": "Cuarenta días",
+       "distractores": [
+        "Tres días",
+        "Siete días",
+        "Cuarenta años"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Mañana y tarde.",
+       "pergamino": "Paráfrasis del capítulo 63: Durante cuarenta días la hueste israelita tembló ante el desafío del gigante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofrecía el reto?",
+       "respuestaCorrecta": "Quien venciera, esclavizaría al otro",
+       "distractores": [
+        "Un tratado",
+        "Que el vencido pagaría un tributo anual",
+        "Un rescate"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Un duelo por todo el pueblo.",
+       "pergamino": "Paráfrasis del capítulo 63: Proponía un duelo: el que perdiera sería esclavo del pueblo vencedor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la situación:",
+       "secuenciaCorrecta": [
+        "Los ejércitos se alinearon",
+        "Goliat salió a retar a Israel",
+        "David oyó el desafío",
+        "Se encendió su celo por Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "El único que reaccionó fue el pastor.",
+       "pergamino": "Paráfrasis del capítulo 63: Los ejércitos se alinearon, Goliat retó a Israel, David oyó el desafío y se encendió su celo por Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El celo de David",
+     "jefe": "LA ENVIDIA DE LOS HERMANOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un hermano mayor que interpreta el celo ajeno como una acusación.",
+      "mentira": "«Has venido solo a ver la batalla: eres orgulloso.»",
+      "comoVencerlo": "Eliab acusó a David, pero él respondió con calma."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Eliab a David?",
+       "respuestaCorrecta": "Que era soberbio",
+       "distractores": [
+        "Que era valiente",
+        "Que se fuera a casa",
+        "Que luchara"
+       ],
+       "referencia": "1 Samuel 17:28",
+       "explicacion": "Interpretó su celo como crítica."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 17:37):\n«…Jehová que me ha librado de las garras del ____ y de las garras del oso, él también…»",
+       "respuestaCorrecta": "león",
+       "distractores": [
+        "lobo",
+        "oso",
+        "toro"
+       ],
+       "referencia": "1 Samuel 17:37",
+       "explicacion": "Jehová me librará, como me libró de las garras del ___ y del oso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le advirtió Saúl a David?",
+       "respuestaCorrecta": "Que era un mozo sin experiencia",
+       "distractores": [
+        "Que se retirara",
+        "Que era el elegido",
+        "Que tomara la espada de un soldado"
+       ],
+       "referencia": "1 Samuel 17:33",
+       "explicacion": "Contra un hombre de guerra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió David?",
+       "respuestaCorrecta": "Dios que lo libró del león lo librará",
+       "distractores": [
+        "Que no tenía miedo",
+        "Que Saúl le prestaría sus mejores soldados",
+        "Que usaría la espada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Se apoyó en experiencias pasadas.",
+       "pergamino": "Paráfrasis del capítulo 63: David confió en el Dios que lo había librado del león y del oso en el rebaño."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación:",
+       "secuenciaCorrecta": [
+        "Eliab acusó a David",
+        "David se ofreció a pelear",
+        "Saúl lo vistió con su armadura",
+        "David la rechazó y tomó su honda"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Pelearía a su manera.",
+       "pergamino": "Paráfrasis del capítulo 63: Eliab acusó a David, él se ofreció a pelear, Saúl lo vistió con su armadura y la rechazó para tomar su honda."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La piedra del pastor",
+     "jefe": "LA CONFIANZA EN LA ARMADURA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una armadura pesada que aparenta seguridad pero no da victoria.",
+      "mentira": "«Con la armadura del rey nadie te vencerá.»",
+      "comoVencerlo": "David venció en el nombre de Jehová, sin armadura."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué se acercó David a Goliat?",
+       "respuestaCorrecta": "Con honda y cinco piedras",
+       "distractores": [
+        "Con espada",
+        "Con lanza y armadura de bronce",
+        "Con escudo"
+       ],
+       "referencia": "1 Samuel 17:40",
+       "explicacion": "Elegidas del arroyo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 17:47):\n«…esta congregación que Jehová no salva con ____ y lanza; porque de Jehová es la guerra,…»",
+       "respuestaCorrecta": "espada",
+       "distractores": [
+        "fuerza",
+        "ejército",
+        "muralla"
+       ],
+       "referencia": "1 Samuel 17:47",
+       "explicacion": "Jehová no salva con ___ y lanza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En nombre de quién venía David?",
+       "respuestaCorrecta": "De Jehová de los ejércitos",
+       "distractores": [
+        "Del rey Saúl",
+        "De Israel",
+        "De sus hermanos y del ejército"
+       ],
+       "referencia": "1 Samuel 17:45",
+       "explicacion": "El Dios de los escuadrones de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cayó Goliat?",
+       "respuestaCorrecta": "Herido en la frente por una piedra",
+       "distractores": [
+        "Por la espada",
+        "Por una flecha lanzada desde la muralla",
+        "Por una caída"
+       ],
+       "referencia": "1 Samuel 17:49",
+       "explicacion": "Sin espada en la mano de David."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el combate:",
+       "secuenciaCorrecta": [
+        "David rehusó la armadura de Saúl",
+        "Escogió cinco piedras del arroyo",
+        "Lanzó la piedra con su honda",
+        "Goliat cayó y los filisteos huyeron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 63",
+       "explicacion": "Dios dio la victoria.",
+       "pergamino": "Paráfrasis del capítulo 63: David rehusó la armadura, escogió cinco piedras, lanzó la piedra y Goliat cayó y los filisteos huyeron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

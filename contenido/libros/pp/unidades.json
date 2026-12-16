@@ -11673,6 +11673,1157 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 31,
+   "nombre": "El pecado de Nadab y Abiú",
+   "nombreCorto": "EL FUEGO EXTRAÑO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El incensario",
+   "fuente": "Capítulo 31 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "incienso",
+   "piezaTexto": "Dios no acepta obediencia parcial: lo sagrado se sirve con reverencia, exactitud y mente despejada.",
+   "piezaReferencia": "Levítico 10:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La consagración y el fuego del cielo",
+     "jefe": "LA OBEDIENCIA A MEDIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra que dice que casi todo bien hecho es suficiente.",
+      "mentira": "«Si casi todo se hizo como Dios mandó, lo demás no importa.»",
+      "comoVencerlo": "Todo se hizo según las instrucciones de Dios, y el fuego del cielo consumió el sacrificio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto duró la consagración de los sacerdotes?",
+       "respuestaCorrecta": "Siete días",
+       "distractores": [
+        "Un solo día",
+        "Cuarenta días",
+        "Un mes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Al octavo día comenzó su ministerio.",
+       "pergamino": "Paráfrasis del capítulo 31: Fueron siete días de ceremonias, y al octavo día los sacerdotes principiaron su ministerio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 10:1):\n«…perfume, y ofrecieron delante de Jehová fuego ____, que él nunca les mandó.»",
+       "respuestaCorrecta": "extraño",
+       "distractores": [
+        "sagrado",
+        "prohibido en sábado",
+        "nuevo del cielo"
+       ],
+       "referencia": "Levítico 10:1",
+       "explicacion": "Ofrecieron fuego que él nunca les mandó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Dios al terminar los primeros sacrificios?",
+       "respuestaCorrecta": "Envió fuego",
+       "distractores": [
+        "Cerró el santuario",
+        "Envió una plaga",
+        "Apagó el altar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "El pueblo alabó y se postró.",
+       "pergamino": "Paráfrasis del capítulo 31: Descendió fuego de Dios que consumió la víctima sobre el altar, y el pueblo, reverente, alabó y se postró como en la presencia de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes eran Nadab y Abiú?",
+       "respuestaCorrecta": "Hijos de Aarón",
+       "distractores": [
+        "Siervos de Moisés",
+        "Levitas sin cargo",
+        "Jefes de otra tribu"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Habían visto la gloria de Dios en el monte.",
+       "pergamino": "Paráfrasis del capítulo 31: Después de Moisés y Aarón, Nadab y Abiú ocupaban la posición más elevada en Israel, y con los ancianos habían contemplado la gloria de Dios en el monte."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el inicio del ministerio:",
+       "secuenciaCorrecta": [
+        "Se dedicó el tabernáculo",
+        "Se consagraron los sacerdotes durante siete días",
+        "Aarón ofreció los sacrificios al octavo día",
+        "Descendió fuego y el pueblo alabó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Todo se hizo conforme a las instrucciones.",
+       "pergamino": "Paráfrasis del capítulo 31: Tras la dedicación, siete días de consagración; al octavo Aarón ofreció los sacrificios y el fuego de Dios los aceptó ante el pueblo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El fuego extraño",
+     "jefe": "EL FUEGO COMÚN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una llama ordinaria que se pasa por sagrada porque brilla igual.",
+      "mentira": "«Cualquier fuego sirve: lo que cuenta es la intención.»",
+      "comoVencerlo": "Dios exige reverencia y exactitud: ni los privilegios dan licencia para pecar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pecado cometieron Nadab y Abiú?",
+       "respuestaCorrecta": "Usaron fuego común",
+       "distractores": [
+        "Robaron las ofrendas",
+        "Mataron a un sacerdote",
+        "Entraron al lugar santísimo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Dios mismo había encendido el fuego sagrado.",
+       "pergamino": "Paráfrasis del capítulo 31: Usaron fuego común en lugar del fuego sagrado que Dios había ordenado para quemar el incienso, y salió fuego del Señor y los devoró."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 10:3):\n«…Jehová, diciendo: En mis allegados me ____, y en presencia de todo el pueblo seré…»",
+       "respuestaCorrecta": "santificaré",
+       "distractores": [
+        "callaré siempre",
+        "dormiré mucho",
+        "venceré hoy"
+       ],
+       "referencia": "Levítico 10:3",
+       "explicacion": "En mis allegados me santificaré."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué su pecado fue más grave?",
+       "respuestaCorrecta": "Tenían gran luz",
+       "distractores": [
+        "Eran desconocidos",
+        "Nadie los vio",
+        "Eran muy niños"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Los privilegios exigen santidad correspondiente.",
+       "pergamino": "Paráfrasis del capítulo 31: Por haber recibido gran luz, haber subido al monte y gozado de comunión con Dios, su pecado era más grave; los privilegios no dan licencia para pecar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Proverbios 14:12, ¿cuál es el fin del camino que parece derecho?",
+       "respuestaCorrecta": "Caminos de muerte",
+       "distractores": [
+        "Caminos de paz",
+        "Caminos de gloria",
+        "Caminos de riqueza"
+       ],
+       "referencia": "Proverbios 14:12",
+       "explicacion": "Hay camino que parece derecho al hombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tragedia:",
+       "secuenciaCorrecta": [
+        "El pueblo alababa durante el culto",
+        "Nadab y Abiú tomaron sus incensarios",
+        "Usaron fuego común en lugar del sagrado",
+        "Salió fuego de delante del Señor y los devoró"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Dios no acepta obediencia parcial.",
+       "pergamino": "Paráfrasis del capítulo 31: En medio del culto, los hijos de Aarón usaron fuego común, y el fuego del Señor los consumió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La negligencia de Aarón y la reacción",
+     "jefe": "LA FALSA SIMPATÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un consolador que excusa el pecado y arrulla al pecador para que duerma.",
+      "mentira": "«No lo llames pecado: sé compasivo y no lo hagas sentir culpable.»",
+      "comoVencerlo": "Aarón calló, reconociendo su negligencia: el castigo debía enseñar a reconocer la justicia de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué falló en la educación de Nadab y Abiú?",
+       "respuestaCorrecta": "Aarón no los disciplinó",
+       "distractores": [
+        "Nadie les enseñó a leer",
+        "Fueron criados lejos de su padre",
+        "No hubo escuela en Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Les permitió seguir sus inclinaciones.",
+       "pergamino": "Paráfrasis del capítulo 31: La disposición indulgente del padre y su falta de firmeza lo llevaron a descuidar la disciplina de sus hijos, que no aprendieron a respetar la autoridad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lamentaciones 3:37):\n«¿Quién será aquel que diga, que vino algo que el Señor no ____?»",
+       "respuestaCorrecta": "mandó",
+       "distractores": [
+        "calló",
+        "pagó",
+        "entregó"
+       ],
+       "referencia": "Lamentaciones 3:37",
+       "explicacion": "¿Quién dirá que vino algo que el Señor no mandó?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Aarón guardó silencio?",
+       "respuestaCorrecta": "No debía simpatizar",
+       "distractores": [
+        "Estaba enojado con Moisés",
+        "Estaba demasiado cansado",
+        "No entendió lo ocurrido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Reconoció su propia negligencia.",
+       "pergamino": "Paráfrasis del capítulo 31: Aarón calló: no debía mostrar dolor que pareciera simpatía por el pecado ni inducir al pueblo a murmurar contra Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué daño hace la falsa simpatía hacia el pecador?",
+       "respuestaCorrecta": "Lo arrulla al borde",
+       "distractores": [
+        "Lo ayuda a arrepentirse",
+        "Lo protege del castigo",
+        "Lo vuelve más fuerte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Quien la practica participa de su culpa.",
+       "pergamino": "Paráfrasis del capítulo 31: Quienes ciegan los ojos del pecador para que no vea el carácter del pecado se oponen a la obra del Espíritu y asumen responsabilidad por su impenitencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto del castigo en Israel:",
+       "secuenciaCorrecta": [
+        "Los dos hijos de Aarón murieron",
+        "Moisés recordó las palabras de Dios",
+        "Aarón guardó silencio",
+        "El pueblo aprendió a reconocer la justicia de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Dios quiso que otros temieran.",
+       "pergamino": "Paráfrasis del capítulo 31: Ante la muerte de sus hijos, Moisés recordó las palabras de Dios, Aarón calló y el pueblo debía aprender a reconocer su justicia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La temperancia del servicio sagrado",
+     "jefe": "LA MENTE EMBOTADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una copa que nubla la vista y borra la frontera entre lo sagrado y lo común.",
+      "mentira": "«Un poco de vino no te impedirá servir ni discernir.»",
+      "comoVencerlo": "Quienes sirven a Dios deben tener lucidez; nuestro cuerpo es templo del Espíritu."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué explica la caída de Nadab y Abiú?",
+       "respuestaCorrecta": "Bebieron vino",
+       "distractores": [
+        "Se durmieron en el santuario",
+        "Quisieron imitar a Moisés",
+        "Se distrajeron por un ruido"
+       ],
+       "referencia": "Levítico 10:9",
+       "explicacion": "Perdieron la capacidad de distinguir lo sagrado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 6:19):\n«¿O ignoráis que vuestro cuerpo es ____ del Espíritu Santo, el cual está en…»",
+       "respuestaCorrecta": "templo",
+       "distractores": [
+        "casa",
+        "siervo",
+        "trono"
+       ],
+       "referencia": "1 Corintios 6:19",
+       "explicacion": "Vuestro cuerpo es templo del Espíritu Santo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El alcohol no afecta el discernimiento espiritual». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Degrada las facultades",
+       "distractores": [
+        "No tiene efecto alguno",
+        "Solo daña al cuerpo",
+        "Solo afecta al enfermo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "La conciencia pierde sensibilidad al pecado.",
+       "pergamino": "Paráfrasis del capítulo 31: Las bebidas alcohólicas debilitan el cuerpo, confunden la mente y degradan las facultades morales, impidiendo comprender la santidad de lo sagrado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según 1 Corintios 10:31, ¿cómo debemos hacerlo todo?",
+       "respuestaCorrecta": "A gloria de Dios",
+       "distractores": [
+        "Para provecho propio",
+        "Con rapidez",
+        "En secreto"
+       ],
+       "referencia": "1 Corintios 10:31",
+       "explicacion": "Ya sea comer o beber."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el razonamiento del capítulo:",
+       "secuenciaCorrecta": [
+        "El vino embota la mente",
+        "La conciencia pierde sensibilidad al pecado",
+        "Lo común y lo sagrado pierden diferencia",
+        "El cuerpo, templo del Espíritu, debe cuidarse a gloria de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 31",
+       "explicacion": "Hay que mantener las facultades en las mejores condiciones.",
+       "pergamino": "Paráfrasis del capítulo 31: El vino embota la mente y la conciencia, borrando la diferencia entre lo común y lo sagrado; por eso cuidamos el cuerpo, templo del Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "nombre": "La ley y los dos pactos",
+   "nombreCorto": "LA LEY Y EL PACTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La ley en el corazón",
+   "fuente": "Capítulo 32 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "La ley moral es eterna y la ceremonial señalaba a Cristo; el nuevo pacto escribe la ley en el corazón.",
+   "piezaReferencia": "Jeremías 31:33",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos leyes distintas",
+     "jefe": "LA CONFUSIÓN DE LEYES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dos libros revueltos: uno de piedra y otro escrito por Moisés.",
+      "mentira": "«La ley ceremonial y el Decálogo son una sola cosa: ambas se abolieron en la cruz.»",
+      "comoVencerlo": "Una ley fue escrita por Dios en piedra y guardada en el arca; la otra, por Moisés en un libro."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se diferencia la ley moral de la ceremonial?",
+       "respuestaCorrecta": "Dios escribió la moral",
+       "distractores": [
+        "Ambas las escribió Moisés",
+        "Ambas son temporales",
+        "La ceremonial es la eterna"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "La ceremonial señalaba a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 32: Los diez mandamientos fueron escritos por Dios en tablas de piedra y guardados en el arca; la ley ceremonial fue escrita por Moisés en un libro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 2:14):\n«…quitándola de en medio y enclavándola en la ____;»",
+       "respuestaCorrecta": "cruz",
+       "distractores": [
+        "tumba",
+        "nube",
+        "tienda"
+       ],
+       "referencia": "Colosenses 2:14",
+       "explicacion": "La ley de ordenanzas fue clavada en la cruz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señalaba el sistema ceremonial?",
+       "respuestaCorrecta": "A Cristo",
+       "distractores": [
+        "Al templo de Egipto",
+        "A la riqueza de Israel",
+        "A la monarquía"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Debía durar hasta que el símbolo se cumpliera.",
+       "pergamino": "Paráfrasis del capítulo 32: El sistema ceremonial se componía de símbolos que señalaban a Cristo, su sacrificio y su sacerdocio, hasta que se cumplieran en su muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 5:17, ¿qué dijo Cristo?",
+       "respuestaCorrecta": "No vine a abrogar la ley",
+       "distractores": [
+        "Vine a anular los mandamientos",
+        "La ley ya cumplió su tiempo",
+        "Los profetas la reemplazaron"
+       ],
+       "referencia": "Mateo 5:17",
+       "explicacion": "Hasta que perezcan cielo y tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de la ley:",
+       "secuenciaCorrecta": [
+        "La ley fue dada a Adán y enseñada a sus hijos",
+        "Noé enseñó los mandamientos a sus descendientes",
+        "Dios eligió a Abrahán, que guardó sus leyes",
+        "Dios proclamó la ley en el Sinaí y la escribió en piedra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Dios quiso evitar la mezcla con tradiciones paganas.",
+       "pergamino": "Paráfrasis del capítulo 32: La ley pasó de Adán a Noé y a Abrahán, y en el Sinaí Dios la proclamó y la grabó en tablas para que no se confundiera con costumbres humanas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cristo y la ley",
+     "jefe": "LA MURALLA DIVISORIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un muro que separa a Israel del resto del mundo.",
+      "mentira": "«Dios solo ama a Israel y no se ocupa de las demás naciones.»",
+      "comoVencerlo": "Cristo estaba en el centro del sistema desde el principio y su luz era para todos."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién dio la ley en el Sinaí?",
+       "respuestaCorrecta": "Cristo",
+       "distractores": [
+        "Solo un ángel menor",
+        "Moisés por sí mismo",
+        "Aarón el sacerdote"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Él fue el que dirigía a Israel velado en la nube.",
+       "pergamino": "Paráfrasis del capítulo 32: Cristo fue quien guió a los hebreos como el Ángel en quien estaba el nombre de Jehová, y quien dio la ley en el Sinaí."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 5:19):\n«Porque ciertamente Dios estaba en Cristo ____ el mundo á sí, no imputándole sus pecados,…»",
+       "respuestaCorrecta": "reconciliando",
+       "distractores": [
+        "condenando a todos",
+        "esperando solo",
+        "vigilando siempre"
+       ],
+       "referencia": "2 Corintios 5:19",
+       "explicacion": "Dios estaba en Cristo reconciliando al mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Jesús del Antiguo Testamento?",
+       "respuestaCorrecta": "Que testifica de él",
+       "distractores": [
+        "Que ya no sirve",
+        "Que solo habla de Israel",
+        "Que fue abolido"
+       ],
+       "referencia": "Juan 5:39",
+       "explicacion": "Escudriñad las Escrituras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Nehemías 9:13, ¿cómo describe la ley dada en el Sinaí?",
+       "respuestaCorrecta": "Leyes verdaderas",
+       "distractores": [
+        "Leyes pasajeras",
+        "Estatutos sin valor",
+        "Normas humanas"
+       ],
+       "referencia": "Nehemías 9:13",
+       "explicacion": "Dios habló con ellos desde el cielo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la revelación de Cristo:",
+       "secuenciaCorrecta": [
+        "Dio la promesa a Adán",
+        "Se reveló a los patriarcas",
+        "Dio la ley en el Sinaí",
+        "Habló por medio de los profetas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Toda comunicación con la raza caída fue por Cristo.",
+       "pergamino": "Paráfrasis del capítulo 32: Cristo dio la promesa a Adán, se reveló a los patriarcas, dio la ley en el Sinaí y habló por los profetas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Israel, luz para las naciones",
+     "jefe": "EL EXCLUSIVISMO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una lámpara tapada bajo un almud que no alumbra a nadie.",
+      "mentira": "«Guarda tu luz para ti: separarte del mundo es el propósito de Dios.»",
+      "comoVencerlo": "Dios bendijo a Israel para que bendijera a otros; la luz debe brillar, no ocultarse."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué llamó Dios a Israel?",
+       "respuestaCorrecta": "Para alumbrar al mundo",
+       "distractores": [
+        "Para ocultarse del mundo",
+        "Para formar un imperio",
+        "Para ser el único salvo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Su bendición era para bendecir a otros.",
+       "pergamino": "Paráfrasis del capítulo 32: Dios llamó a Israel, lo bendijo y lo exaltó para revelarse por medio de él a todos los habitantes de la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:16):\n«Así alumbre vuestra ____ delante de los hombres, para que vean…»",
+       "respuestaCorrecta": "luz",
+       "distractores": [
+        "pan",
+        "sal",
+        "casa"
+       ],
+       "referencia": "Mateo 5:16",
+       "explicacion": "Así alumbre vuestra luz delante de los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios mandó que Israel fuera diferente de las naciones?",
+       "respuestaCorrecta": "Para no olvidarlo",
+       "distractores": [
+        "Para aislarlos del mundo",
+        "Para castigarlos",
+        "Para empobrecerlos"
+       ],
+       "referencia": "Santiago 1:27",
+       "explicacion": "Eran abominables la idolatría y sus pecados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reconoció Rahab de Jericó?",
+       "respuestaCorrecta": "Que Jehová es Dios",
+       "distractores": [
+        "Que Israel era invencible",
+        "Que su ciudad era segura",
+        "Que Moisés era rey"
+       ],
+       "referencia": "Josué 2:11",
+       "explicacion": "La fama del éxodo se extendió."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Dios por medio de sus siervos:",
+       "secuenciaCorrecta": [
+        "Abrahán fue luz en los países donde habitó",
+        "José fue representante de Cristo en Egipto",
+        "Moisés fue luz junto al trono de Faraón",
+        "La liberación del éxodo extendió el conocimiento de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Dios quiso que su luz alumbrara cerca y lejos.",
+       "pergamino": "Paráfrasis del capítulo 32: Abrahán, José y Moisés fueron luz de Dios entre los pueblos, y el éxodo extendió el conocimiento de su poder."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los dos pactos",
+     "jefe": "LA PROMESA PRECIPITADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que jura «haremos todo» confiando en sus propias fuerzas.",
+      "mentira": "«Puedes cumplir la ley tú solo: no necesitas un Salvador.»",
+      "comoVencerlo": "El nuevo pacto promete perdón y poder para obedecer, con la ley escrita en el corazón."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se hizo el pacto en el Sinaí?",
+       "respuestaCorrecta": "Mostrar su necesidad de Salvador",
+       "distractores": [
+        "Para reemplazar la promesa de Abrahán",
+        "Para eliminar el sacrificio",
+        "Para dar poder a Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Habían perdido el conocimiento del pacto de Abrahán.",
+       "pergamino": "Paráfrasis del capítulo 32: Dios quiso que el pueblo viera la santidad de Dios, la pecaminosidad de su corazón y su incapacidad de obedecer sin Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 31:33):\n«…en sus entrañas, y escribiréla en sus ____; y seré yo á ellos por Dios, y ellos…»",
+       "respuestaCorrecta": "corazones",
+       "distractores": [
+        "tablas de piedra",
+        "tiendas viejas",
+        "cuevas hondas"
+       ],
+       "referencia": "Jeremías 31:33",
+       "explicacion": "Escribiréla en sus corazones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 22:18, ¿quién traería bendición a las naciones?",
+       "respuestaCorrecta": "Su simiente",
+       "distractores": [
+        "El rey de Egipto",
+        "Los profetas",
+        "Moisés mismo"
+       ],
+       "referencia": "Génesis 22:18",
+       "explicacion": "La promesa apuntaba a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La fe anula la ley». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "La fe establece la ley",
+       "distractores": [
+        "La fe la anula",
+        "La ley sustituye a la fe",
+        "Solo las obras salvan"
+       ],
+       "referencia": "Romanos 3:31",
+       "explicacion": "El corazón renovado vive obedeciendo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la secuencia de los pactos:",
+       "secuenciaCorrecta": [
+        "Dios dio el pacto de gracia en el Edén",
+        "Renovó el pacto a Abrahán con promesa y juramento",
+        "Dio el pacto en el Sinaí, que Israel quebrantó al poco",
+        "La sangre de Cristo ratificó el nuevo pacto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 32",
+       "explicacion": "Las demandas de Dios son las mismas en ambos.",
+       "pergamino": "Paráfrasis del capítulo 32: El pacto de gracia empezó en el Edén y se renovó a Abrahán; Israel quebrantó el pacto del Sinaí y Cristo ratificó el nuevo con su sangre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "nombre": "Del Sinaí a Cades",
+   "nombreCorto": "LA MARCHA DE ISRAEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El campamento en orden",
+   "fuente": "Capítulo 33 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Dios dirigió a Israel con orden perfecto; la murmuración y la envidia ponen en riesgo a todo el pueblo.",
+   "piezaReferencia": "Números 2:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El orden del campamento",
+     "jefe": "EL DESORDEN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una multitud sin jefes ni banderas que se agolpa a la deriva.",
+      "mentira": "«El orden es innecesario: cada quien va por donde quiera.»",
+      "comoVencerlo": "Dios es un Dios de orden: todo se hizo con exactitud, bajo su bandera."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde estaba el tabernáculo en el campamento?",
+       "respuestaCorrecta": "En el centro",
+       "distractores": [
+        "Al frente de la marcha",
+        "En las afueras",
+        "Detrás de todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Allí moraba el Rey invisible.",
+       "pergamino": "Paráfrasis del capítulo 33: En el centro del campamento estaba el tabernáculo, la morada del Rey invisible; a su alrededor acampaban los sacerdotes y los levitas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 2:2):\n«…de Israel acamparán cada uno junto á su ____, según las enseñas de las casas de sus…»",
+       "respuestaCorrecta": "bandera",
+       "distractores": [
+        "tienda fuerte",
+        "vara fuerte",
+        "ciudad fuerte"
+       ],
+       "referencia": "Números 2:2",
+       "explicacion": "Cada uno acampará junto a su bandera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién llevaba el arca durante la marcha?",
+       "respuestaCorrecta": "Los hijos de Coat",
+       "distractores": [
+        "Los hijos de Aarón",
+        "Los doce jefes",
+        "Los egipcios"
+       ],
+       "referencia": "Números 10:33",
+       "explicacion": "El arca iba delante, buscándoles descanso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se comunicaban las órdenes de marcha?",
+       "respuestaCorrecta": "Con trompetas de plata",
+       "distractores": [
+        "Con banderas rojas",
+        "Con cantos",
+        "Con mensajeros a caballo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Los jefes daban las instrucciones.",
+       "pergamino": "Paráfrasis del capítulo 33: Los sacerdotes, con trompetas de plata, comunicaban las instrucciones de Moisés al pueblo y los jefes las transmitían a sus compañías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la marcha de Israel:",
+       "secuenciaCorrecta": [
+        "El arca iba a la vanguardia",
+        "Moisés y Aarón marchaban delante",
+        "Los sacerdotes tocaban las trompetas",
+        "Cada tribu seguía bajo su bandera"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Dios dirigía por la columna de nube.",
+       "pergamino": "Paráfrasis del capítulo 33: Con el arca al frente y las trompetas dando las señales, cada tribu marchaba en su lugar bajo su bandera."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La murmuración por la carne",
+     "jefe": "EL APETITO PERVERTIDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que añora ollas de carne y menosprecia el pan del cielo.",
+      "mentira": "«El maná es poco: Egipto tenía mejor mesa.»",
+      "comoVencerlo": "Dios quiso corregir su apetito y devolverlos al alimento original del Edén."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes iniciaron las quejas?",
+       "respuestaCorrecta": "La turba mixta",
+       "distractores": [
+        "Los levitas fieles",
+        "Los ancianos sabios",
+        "Moisés y Aarón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "El desafecto es contagioso.",
+       "pergamino": "Paráfrasis del capítulo 33: Las quejas se originaron entre la turba mixta, que se mantenía alerta para notar cualquier motivo de crítica."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 11:4):\n«…Israel, y dijeron: ¡Quién nos diera á comer ____!»",
+       "respuestaCorrecta": "carne",
+       "distractores": [
+        "pan fresco",
+        "agua clara",
+        "miel pura"
+       ],
+       "referencia": "Números 11:4",
+       "explicacion": "¡Quién nos diera a comer carne!"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios restringió la carne en el desierto?",
+       "respuestaCorrecta": "Corregir su apetito",
+       "distractores": [
+        "Porque no tenía recursos",
+        "Para castigarlos sin motivo",
+        "Porque Moisés lo pidió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Quería devolverlos al alimento del Edén.",
+       "pergamino": "Paráfrasis del capítulo 33: Dios quería corregir su apetito y devolverlos a una condición más saludable para que se complacieran en el alimento original: los frutos de la tierra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 78:18, ¿qué hicieron los israelitas en su corazón?",
+       "respuestaCorrecta": "Tentaron a Dios",
+       "distractores": [
+        "Alabaron a Dios por el maná",
+        "Se arrepintieron de su queja",
+        "Ayunaron por días"
+       ],
+       "referencia": "Salmos 78:18",
+       "explicacion": "Dijeron: ¿Podrá poner mesa en el desierto?"
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las murmuraciones:",
+       "secuenciaCorrecta": [
+        "Salieron del Sinaí",
+        "La turba mixta se quejó",
+        "Dios castigó con fuego en Taberah",
+        "Pidieron carne y Dios les envió codornices"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "La satisfacción de sus deseos trajo la plaga.",
+       "pergamino": "Paráfrasis del capítulo 33: Tras salir del Sinaí, la turba mixta se quejó, el fuego de Dios cayó en Taberah y el pueblo pidió carne; Dios envió codornices y una plaga."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los setenta ancianos",
+     "jefe": "EL PESO DE LA CARGA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un hombre cansado que lleva solo la carga de todo un pueblo.",
+      "mentira": "«Nadie puede ayudarte: tendrás que cargar solo con todo.»",
+      "comoVencerlo": "Dios puso su Espíritu en setenta ancianos para compartir la carga con Moisés."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Moisés se sintió desfallecer?",
+       "respuestaCorrecta": "Por la carga",
+       "distractores": [
+        "Porque su esposa lo dejó",
+        "Porque estaba enfermo",
+        "Porque Dios lo abandonó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Casi desconfió de Dios.",
+       "pergamino": "Paráfrasis del capítulo 33: Moisés, tras tantas muestras de amor, recibió la queja del pueblo y sintió desfallecer su corazón; su oración fue casi una queja."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 11:17):\n«…pondré en ellos; y llevarán contigo la ____ del pueblo, y no la llevarás tú solo.»",
+       "respuestaCorrecta": "carga",
+       "distractores": [
+        "gloria",
+        "bandera",
+        "tienda"
+       ],
+       "referencia": "Números 11:17",
+       "explicacion": "Llevarán contigo la carga del pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando el Espíritu cayó sobre los ancianos?",
+       "respuestaCorrecta": "Profetizaron",
+       "distractores": [
+        "Quedaron mudos",
+        "Huyeron",
+        "Se dispersaron"
+       ],
+       "referencia": "Lucas 24:49",
+       "explicacion": "Fueron investidos de potencia de lo alto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dijo Dios a Moisés cuando dudó de poder dar carne a todos?",
+       "respuestaCorrecta": "¿Se acortó su mano?",
+       "distractores": [
+        "Ya no te escucharé",
+        "Busca ayuda en Egipto",
+        "Confía en tu fuerza"
+       ],
+       "referencia": "Números 11:23",
+       "explicacion": "Le reprendió por su falta de confianza."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el nombramiento de los ancianos:",
+       "secuenciaCorrecta": [
+        "Moisés se desanimó por la carga",
+        "Dios mandó reunir setenta ancianos",
+        "Dios puso su Espíritu sobre ellos",
+        "Josué se opuso por celos y Moisés lo corrigió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Moisés mostró un espíritu elevado y desinteresado.",
+       "pergamino": "Paráfrasis del capítulo 33: Moisés se desanimó, Dios dispuso setenta ancianos con su Espíritu y, cuando Josué se opuso por celo, Moisés deseó que todo el pueblo profetizara."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La envidia de María y Aarón",
+     "jefe": "LA ENVIDIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un espíritu amargo que murmura contra el siervo elegido por Dios.",
+      "mentira": "«¿Acaso Dios no ha hablado también por nosotros?»",
+      "comoVencerlo": "Dios defendió a Moisés, manso y fiel; la envidia es una de las peores características satánicas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué motivó la queja de María y Aarón?",
+       "respuestaCorrecta": "Celos de Moisés",
+       "distractores": [
+        "Pobreza",
+        "Enfermedad grave",
+        "La falta de agua"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Se sintieron menospreciados.",
+       "pergamino": "Paráfrasis del capítulo 33: No fueron consultados en el nombramiento de los setenta y temieron perder su influencia; los celos los llevaron a murmurar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 12:2):\n«Y dijeron: ¿Solamente por ____ ha hablado Jehová? ¿no ha hablado también…»",
+       "respuestaCorrecta": "Moisés",
+       "distractores": [
+        "Jetro",
+        "Josué",
+        "Faraón"
+       ],
+       "referencia": "Números 12:2",
+       "explicacion": "¿Solamente por Moisés ha hablado Jehová?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Proverbios 27:4, ¿qué es más difícil de resistir que la ira?",
+       "respuestaCorrecta": "La envidia",
+       "distractores": [
+        "La pobreza",
+        "La enfermedad",
+        "El hambre"
+       ],
+       "referencia": "Proverbios 27:4",
+       "explicacion": "¿Quién parará delante de la envidia?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Murmurar de los líderes no tiene consecuencias». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Dios pide cuentas",
+       "distractores": [
+        "No tiene consecuencias",
+        "Solo importa si se prueba",
+        "Dios nunca interviene"
+       ],
+       "referencia": "1 Timoteo 5:19",
+       "explicacion": "María quedó leprosa por siete días."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio de Dios sobre la murmuración:",
+       "secuenciaCorrecta": [
+        "María y Aarón criticaron a Moisés",
+        "Dios los convocó al tabernáculo",
+        "La nube se retiró y María quedó leprosa",
+        "Moisés oró y fue sanada tras siete días"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 33",
+       "explicacion": "Debía advertirse a todo Israel.",
+       "pergamino": "Paráfrasis del capítulo 33: Dios llamó a María y Aarón, la nube se apartó y María quedó leprosa; por la oración de Moisés fue sanada y excluida siete días."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -4628,6 +4628,1159 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 13,
+   "nombre": "Días de preparación",
+   "nombreCorto": "DÍAS DE PREPARACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El desierto de Arabia",
+   "fuente": "Capítulo 13 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Tras su conversión Pablo predicó a Cristo en Damasco, se retiró a Arabia a estudiar y a comulgar con Dios, y regresó a Jerusalén hasta ser enviado a los gentiles.",
+   "piezaReferencia": "Hechos 22:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Predicación en Damasco",
+     "jefe": "EL ASOMBRO HOSTIL",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una multitud que se maravilla y luego se endurece.",
+      "mentira": "«No creas a Saulo: es un traidor.»",
+      "comoVencerlo": "Pablo predicó con pruebas proféticas y no fue refutado."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué predicó Pablo en las sinagogas de Damasco?",
+       "respuestaCorrecta": "Que Jesús era el Hijo de Dios",
+       "distractores": [
+        "Que Jesús era un maestro sabio",
+        "Que la ley había terminado",
+        "Que Roma caería pronto"
+       ],
+       "referencia": "Hechos 9:20",
+       "explicacion": "Lo hizo sin demora tras su bautismo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:21):\n«…atónitos, y decían: ¿No es éste el que ____ en Jerusalem á los que invocaban este…»",
+       "respuestaCorrecta": "asolaba",
+       "distractores": [
+        "enseñaba",
+        "sanaba",
+        "defendía"
+       ],
+       "referencia": "Hechos 9:21",
+       "explicacion": "¿No es éste el que ___ en Jerusalén a los que invocaban este nombre?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué basaba Pablo su predicación?",
+       "respuestaCorrecta": "En las profecías cumplidas en Jesús",
+       "distractores": [
+        "En sus visiones personales en aquel momento",
+        "En su fama de fariseo",
+        "En milagros propios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Su fe se fundaba en la segura palabra profética.",
+       "pergamino": "Paráfrasis del capítulo 13: Mostraba concluyentemente que las profecías sobre el primer advenimiento se habían cumplido en Jesús de Nazaret."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue su conversión una ventaja para la iglesia?",
+       "respuestaCorrecta": "Un campeón pasó al lado de Cristo",
+       "distractores": [
+        "Se debilitó el Sanedrín",
+        "Roma dejó de perseguir",
+        "Los judíos se dispersaron en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Dios le perdonó la vida.",
+       "pergamino": "Paráfrasis del capítulo 13: Dios no solo le perdonó la vida, sino que transfirió un campeón del bando del enemigo al de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Pablo:",
+       "secuenciaCorrecta": [
+        "Se bautizó y comió",
+        "Predicó a Cristo en las sinagogas",
+        "Confundió a los judíos de Damasco",
+        "La oposición creció y debió partir"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Un mensajero le ordenó salir.",
+       "pergamino": "Paráfrasis del capítulo 13: Se bautizó, predicó, confundió a los judíos y la oposición lo obligó a partir."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El desierto de Arabia",
+     "jefe": "LA PRISA DEL CELO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un afán de actuar sin haber sido formado por Dios.",
+      "mentira": "«Predica ya: no necesitas más preparación.»",
+      "comoVencerlo": "Pablo estudió y oró en la soledad."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A dónde fue Pablo al dejar Damasco?",
+       "respuestaCorrecta": "A la Arabia",
+       "distractores": [
+        "A Roma",
+        "A Antioquía",
+        "A Tarso"
+       ],
+       "referencia": "Gálatas 1:17",
+       "explicacion": "Halló un refugio seguro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Job 22:21):\n«Amístate ahora con él, y tendrás ____; y por ello te vendrá bien.»",
+       "respuestaCorrecta": "paz",
+       "distractores": [
+        "gozo",
+        "vida",
+        "honra"
+       ],
+       "referencia": "Job 22:21",
+       "explicacion": "Amístate ahora con él, y tendrás ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo en la soledad del desierto?",
+       "respuestaCorrecta": "Estudió, meditó y se arrepintió",
+       "distractores": [
+        "Escribió cartas a las iglesias",
+        "Predicó a los beduinos",
+        "Se preparó para un viaje a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Buscó a Dios con todo el corazón.",
+       "pergamino": "Paráfrasis del capítulo 13: Repasó su experiencia, se arrepintió cabalmente y buscó a Dios hasta saber que fue perdonado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibió de Jesús allí?",
+       "respuestaCorrecta": "Instrucción y una rica medida de gracia",
+       "distractores": [
+        "Un cargo en el Sanedrín",
+        "Un documento de autoridad en aquel momento",
+        "Una lista de discípulos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Vació su alma de prejuicios.",
+       "pergamino": "Paráfrasis del capítulo 13: Jesús se comunicó con él, lo estableció en la fe y le concedió sabiduría y gracia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su formación:",
+       "secuenciaCorrecta": [
+        "Repasó su experiencia pasada",
+        "Se arrepintió y fue perdonado",
+        "Vació su alma de prejuicios",
+        "Recibió instrucción de Jesús"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Esa comunión es la más alta educación.",
+       "pergamino": "Paráfrasis del capítulo 13: Repasó su pasado, se arrepintió y fue perdonado, vació su alma de prejuicios y recibió instrucción de Jesús."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Un llamamiento divino",
+     "jefe": "LA JACTANCIA HUMANA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que busca gloria en la sabiduría del mundo.",
+      "mentira": "«Predica con palabras elocuentes y sé admirado.»",
+      "comoVencerlo": "Pablo predicó con demostración del Espíritu y poder."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De quién provenía el llamamiento de Pablo?",
+       "respuestaCorrecta": "De Jesucristo y de Dios el Padre",
+       "distractores": [
+        "De los apóstoles de Jerusalén en aquel momento",
+        "De Ananías de Damasco",
+        "De los ancianos de Antioquía"
+       ],
+       "referencia": "Gálatas 1:1",
+       "explicacion": "No de los hombres."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 2:5):\n«Para que vuestra fe no esté fundada en sabiduría de hombres, mas en ____ de Dios.»",
+       "respuestaCorrecta": "poder",
+       "distractores": [
+        "sabiduría",
+        "honra",
+        "nombre"
+       ],
+       "referencia": "1 Corintios 2:5",
+       "explicacion": "Que vuestra fe esté fundada en el ___ de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo quiso predicar Pablo?",
+       "respuestaCorrecta": "Con demostración del Espíritu",
+       "distractores": [
+        "Con palabras elocuentes",
+        "Con razonamientos filosóficos",
+        "Con gran autoridad"
+       ],
+       "referencia": "1 Corintios 1:17",
+       "explicacion": "Para que no se hiciera vana la cruz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién suele escoger Dios, según Pablo?",
+       "respuestaCorrecta": "A lo necio y flaco del mundo",
+       "distractores": [
+        "A los sabios y poderosos",
+        "A los nobles y ricos",
+        "A los sacerdotes y escribas en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Para que ninguna carne se jacte.",
+       "pergamino": "Paráfrasis del capítulo 13: Dios escogió lo necio, lo flaco y lo menospreciado del mundo para que nadie se jacte en su presencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su comprensión del llamado:",
+       "secuenciaCorrecta": [
+        "Ananías le dijo que sería testigo",
+        "Jesús lo comisionó para los gentiles",
+        "Estudió las Escrituras",
+        "Entendió su llamado a ser apóstol"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Tenía una gran obra por delante.",
+       "pergamino": "Paráfrasis del capítulo 13: Ananías le dijo que sería testigo, Jesús lo comisionó, estudió las Escrituras y entendió su llamado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Regreso a Jerusalén",
+     "jefe": "LA FUGA APARENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un celo que no quiere abandonar Jerusalén aunque sea peligroso.",
+      "mentira": "«Quedarte es el único camino valiente.»",
+      "comoVencerlo": "Dios lo envió lejos a los gentiles."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde oraba Pablo cuando recibió la visión?",
+       "respuestaCorrecta": "En el templo de Jerusalén",
+       "distractores": [
+        "En la sinagoga de Damasco",
+        "En el desierto de Arabia",
+        "En la casa de Judas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Cayó en éxtasis.",
+       "pergamino": "Paráfrasis del capítulo 13: Estaba orando en el templo cuando un mensajero celestial le habló."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 22:21):\n«Y me dijo: Ve, porque yo te tengo que enviar lejos á los ____.»",
+       "respuestaCorrecta": "Gentiles",
+       "distractores": [
+        "Judíos",
+        "Griegos",
+        "Romanos y griegos"
+       ],
+       "referencia": "Hechos 22:21",
+       "explicacion": "Ve, porque yo te tengo que enviar lejos a los ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué quería Pablo quedarse en Jerusalén?",
+       "respuestaCorrecta": "Para convencer a los judíos obstinados",
+       "distractores": [
+        "Para evitar la persecución en aquel momento",
+        "Para estudiar con Gamaliel",
+        "Para conocer a Pedro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Le parecía cobarde huir.",
+       "pergamino": "Paráfrasis del capítulo 13: Le parecía cobarde huir si quedándose podía convencer a algunos de los obstinados judíos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucedió tras su partida?",
+       "respuestaCorrecta": "La iglesia gozó de sosiego y creció",
+       "distractores": [
+        "Aumentó la persecución",
+        "Se cerraron las sinagogas en aquel momento",
+        "Los apóstoles huyeron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Se multiplicaron los creyentes.",
+       "pergamino": "Paráfrasis del capítulo 13: La partida suspendió la oposición y la iglesia disfrutó de un período de sosiego en que creció."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su salida de Jerusalén:",
+       "secuenciaCorrecta": [
+        "Oró en el templo",
+        "Recibió una visión celestial",
+        "Los hermanos lo acompañaron a Cesarea",
+        "Lo enviaron a Tarso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 13",
+       "explicacion": "Dios lo envió a los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 13: Oró en el templo, recibió la visión, los hermanos lo acompañaron a Cesarea y lo enviaron a Tarso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "nombre": "Un investigador de la verdad",
+   "nombreCorto": "UN INVESTIGADOR DE LA VERDAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El lienzo del cielo",
+   "fuente": "Capítulo 14 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Pedro sanó a Eneas, resucitó a Dorcas y llevó el evangelio a Cornelio tras una visión que derribó sus prejuicios sobre los gentiles.",
+   "piezaReferencia": "Hechos 10:34",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Eneas y Dorcas",
+     "jefe": "LA PARÁLISIS Y LA MUERTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una enfermedad larga y una muerte que parecen no tener remedio.",
+      "mentira": "«Nada puede cambiarse: déjalo así.»",
+      "comoVencerlo": "Pedro actuó en el nombre de Jesucristo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo llevaba paralítico Eneas?",
+       "respuestaCorrecta": "Ocho años",
+       "distractores": [
+        "Cuarenta años",
+        "Tres años",
+        "Doce años"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Estaba postrado en cama.",
+       "pergamino": "Paráfrasis del capítulo 14: Eneas había estado ocho años postrado en cama con parálisis."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:34):\n«Y le dijo Pedro: Eneas, Jesucristo te ____; levántate, y hazte tu cama. Y luego…»",
+       "respuestaCorrecta": "sana",
+       "distractores": [
+        "salva",
+        "guía",
+        "cura"
+       ],
+       "referencia": "Hechos 9:34",
+       "explicacion": "Eneas, Jesucristo te ___; levántate, y hazte tu cama."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era recordada Dorcas?",
+       "respuestaCorrecta": "Por sus obras de bondad a los pobres",
+       "distractores": [
+        "Por su riqueza y posesiones en aquel momento",
+        "Por su elocuencia",
+        "Por su oficio de profetisa"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Sus dedos trabajaban más que su lengua.",
+       "pergamino": "Paráfrasis del capítulo 14: Su vida estaba llena de actos de bondad; servía generosamente a pobres y afligidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Pedro ante el cuerpo de Dorcas?",
+       "respuestaCorrecta": "Hizo salir a todos y oró de rodillas",
+       "distractores": [
+        "La ungió con aceite",
+        "Llamó a otros apóstoles en aquel momento",
+        "Esperó tres días"
+       ],
+       "referencia": "Hechos 9:40",
+       "explicacion": "Y dijo: Tabita, levántate."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el milagro de Dorcas:",
+       "secuenciaCorrecta": [
+        "Dorcas enfermó y murió",
+        "Las viudas lloraron mostrando sus túnicas",
+        "Pedro oró de rodillas",
+        "Dorcas abrió los ojos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "La causa de Cristo se fortaleció.",
+       "pergamino": "Paráfrasis del capítulo 14: Dorcas murió, las viudas lloraron, Pedro oró y ella abrió los ojos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cornelio",
+     "jefe": "EL PAGANO INMUNDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un prejuicio que llama inmundo a quien Dios ya conoce.",
+      "mentira": "«Un gentil no puede ser aceptado por Dios.»",
+      "comoVencerlo": "Dios conocía a Cornelio y le envió un mensaje."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era Cornelio?",
+       "respuestaCorrecta": "Un centurión romano temeroso de Dios",
+       "distractores": [
+        "Un sacerdote de Cesarea en aquel momento",
+        "Un mercader de Joppe",
+        "Un prosélito de Samaria"
+       ],
+       "referencia": "Hechos 10:2",
+       "explicacion": "Daba limosnas y oraba siempre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 10:4):\n«…es, Señor? Y díjole: Tus oraciones y tus ____ han subido en memoria á la presencia…»",
+       "respuestaCorrecta": "limosnas",
+       "distractores": [
+        "obras",
+        "cánticos",
+        "ayunos"
+       ],
+       "referencia": "Hechos 10:4",
+       "explicacion": "Tus oraciones y tus ___ han subido en memoria a la presencia de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién mandó el ángel que llamara Cornelio?",
+       "respuestaCorrecta": "A Simón, llamado Pedro",
+       "distractores": [
+        "A Felipe el evangelista",
+        "A Bernabé de Chipre",
+        "A Saulo de Tarso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Posaba en casa de Simón el curtidor.",
+       "pergamino": "Paráfrasis del capítulo 14: El ángel le indicó que enviara hombres a Joppe a buscar a Simón Pedro, que posaba en casa de un curtidor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el ángel no predicó a Cornelio?",
+       "respuestaCorrecta": "Dios usa a seres humanos como testigos",
+       "distractores": [
+        "El ángel no sabía del evangelio",
+        "Cornelio no creía en ángeles",
+        "Los ángeles no pueden hablar con paganos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Un hombre hablaría del Salvador.",
+       "pergamino": "Paráfrasis del capítulo 14: Dios escoge como representantes a seres humanos, de pasiones semejantes a quienes tratan de salvar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado de Cornelio:",
+       "secuenciaCorrecta": [
+        "Cornelio oraba",
+        "Un ángel le habló",
+        "Cornelio envió mensajeros a Joppe",
+        "Los hombres buscaron a Pedro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Cumplió con gusto.",
+       "pergamino": "Paráfrasis del capítulo 14: Cornelio oraba, un ángel le habló, envió mensajeros a Joppe y estos buscaron a Pedro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La visión del lienzo",
+     "jefe": "EL ESPÍRITU EXCLUSIVISTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una costumbre secular que cierra la puerta a los gentiles.",
+      "mentira": "«Lo que no es judío, es común e inmundo.»",
+      "comoVencerlo": "Dios limpió lo que los hombres llamaban común."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Pedro en la azotea?",
+       "respuestaCorrecta": "Un lienzo del cielo con animales",
+       "distractores": [
+        "Una luz sobre Joppe en aquel momento",
+        "Un ángel con espada",
+        "Una nube de fuego"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Le vino hambre y un éxtasis.",
+       "pergamino": "Paráfrasis del capítulo 14: Vio el cielo abierto y un gran lienzo atado de los cuatro cabos con toda clase de animales."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 10:15):\n«Y volvió la voz hacia él la segunda vez: Lo que Dios limpió, no lo llames tú ____.»",
+       "respuestaCorrecta": "común",
+       "distractores": [
+        "bueno",
+        "santo",
+        "puro"
+       ],
+       "referencia": "Hechos 10:15",
+       "explicacion": "Lo que Dios limpió, no lo llames tú ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaba la visión sobre los gentiles?",
+       "respuestaCorrecta": "Que también eran herederos de la salvación",
+       "distractores": [
+        "Que debían hacerse judíos",
+        "Que eran inferiores a Israel",
+        "Que debían guardar la circuncisión en aquel momento"
+       ],
+       "referencia": "Hechos 10:28",
+       "explicacion": "Pedro lo entendió luego."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pedro en casa de Cornelio?",
+       "respuestaCorrecta": "Que Dios no hace acepción de personas",
+       "distractores": [
+        "Que los gentiles debían circuncidarse",
+        "Que Cornelio era judío",
+        "Que debía callar"
+       ],
+       "referencia": "Hechos 10:34",
+       "explicacion": "Entendió el mensaje de la visión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación de Pedro:",
+       "secuenciaCorrecta": [
+        "Pedro tuvo hambre y oró",
+        "Vio el lienzo con animales",
+        "Llegaron los mensajeros de Cornelio",
+        "Fue con ellos a Cesarea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Obedeció el llamado.",
+       "pergamino": "Paráfrasis del capítulo 14: Pedro tuvo hambre y oró, vio el lienzo, llegaron los mensajeros y fue con ellos a Cesarea."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los gentiles reciben el Espíritu",
+     "jefe": "LA CENSURA DE LOS HERMANOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Hermanos que critican a Pedro por entrar a casa de incircuncisos.",
+      "mentira": "«Has comido con gentiles: eres un traidor.»",
+      "comoVencerlo": "Dios dio el mismo don a los gentiles y los prejuicios cayeron."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió mientras Pedro hablaba?",
+       "respuestaCorrecta": "El Espíritu Santo cayó sobre los oyentes",
+       "distractores": [
+        "Se abrió el cielo en Cesarea en aquel momento",
+        "Cornelio perdió el habla",
+        "Un ángel lo detuvo"
+       ],
+       "referencia": "Hechos 10:44",
+       "explicacion": "Igual que en Pentecostés."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 11:17):\n«…Jesucristo, ¿quién era yo que pudiese ____ á Dios?»",
+       "respuestaCorrecta": "estorbar",
+       "distractores": [
+        "juzgar",
+        "negar",
+        "desobedecer"
+       ],
+       "referencia": "Hechos 11:17",
+       "explicacion": "¿Quién era yo que pudiese ___ a Dios?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le reprocharon en Jerusalén?",
+       "respuestaCorrecta": "Haber entrado a incircuncisos y comido con ellos",
+       "distractores": [
+        "Haber huido de la cárcel con ayuda de un ángel",
+        "Haber predicado en Samaria sin autorización",
+        "Haber dejado el templo para vivir entre gentiles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Pedro explicó todo.",
+       "pergamino": "Paráfrasis del capítulo 14: Le dijeron: ¿Por qué has entrado a hombres incircuncisos, y has comido con ellos?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué concluyeron los hermanos al oír a Pedro?",
+       "respuestaCorrecta": "Que Dios dio arrepentimiento a los gentiles",
+       "distractores": [
+        "Que Pedro debía ser reprendido",
+        "Que la circuncisión era obligatoria en aquel momento",
+        "Que se debía esperar más tiempo"
+       ],
+       "referencia": "Hechos 11:18",
+       "explicacion": "Glorificaron a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la aceptación de los gentiles:",
+       "secuenciaCorrecta": [
+        "El Espíritu cayó sobre Cornelio y su casa",
+        "Pedro relató la visión en Jerusalén",
+        "Los hermanos callaron",
+        "Glorificaron a Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 14",
+       "explicacion": "Se abrió el camino a los gentiles.",
+       "pergamino": "Paráfrasis del capítulo 14: El Espíritu cayó sobre Cornelio, Pedro relató la visión, los hermanos callaron y glorificaron a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "Librado de la cárcel",
+   "nombreCorto": "LIBRADO DE LA CÁRCEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El ángel de la noche",
+   "fuente": "Capítulo 15 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Herodes mató a Jacobo y encarceló a Pedro; la iglesia oró sin cesar y un ángel lo liberó, mientras Herodes murió por no dar la gloria a Dios.",
+   "piezaReferencia": "Hechos 12:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La persecución de Herodes",
+     "jefe": "EL REY ADULADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un gobernante que persigue a la iglesia para ganar el favor de los judíos.",
+      "mentira": "«Mata a los cristianos y serás popular.»",
+      "comoVencerlo": "Herodes mató a Jacobo y encarceló a Pedro."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Herodes con Jacobo?",
+       "respuestaCorrecta": "Lo mató a espada",
+       "distractores": [
+        "Lo desterró a Patmos",
+        "Lo encarceló de por vida",
+        "Lo envió a Roma"
+       ],
+       "referencia": "Hechos 12:2",
+       "explicacion": "Era hermano de Juan."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 12:5):\n«…la cárcel; y la iglesia hacía sin cesar ____ á Dios por él.»",
+       "respuestaCorrecta": "oración",
+       "distractores": [
+        "alabanza",
+        "bendición",
+        "súplica"
+       ],
+       "referencia": "Hechos 12:5",
+       "explicacion": "La iglesia hacía sin cesar ___ a Dios por Pedro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué lo hizo Herodes?",
+       "respuestaCorrecta": "Para agradar a los judíos",
+       "distractores": [
+        "Por una orden de Roma",
+        "Por odio personal a Jacobo",
+        "Para vengar a Juan"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Buscaba conservar sus cargos.",
+       "pergamino": "Paráfrasis del capítulo 15: Deseoso de obtener el favor de los judíos y asegurar sus cargos, persiguió a la iglesia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué retrasaron la ejecución de Pedro?",
+       "respuestaCorrecta": "Por la Pascua y por temor al pueblo",
+       "distractores": [
+        "Porque Herodes viajó a Roma en aquel momento",
+        "Porque faltaban testigos",
+        "Porque Pedro estaba enfermo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Temían que la multitud se compadeciera.",
+       "pergamino": "Paráfrasis del capítulo 15: Se postergó hasta después de la Pascua y temían que el pueblo se compadeciera de Pedro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la persecución:",
+       "secuenciaCorrecta": [
+        "Herodes echó mano a la iglesia",
+        "Mató a Jacobo",
+        "Encarceló a Pedro",
+        "La iglesia oró con ayuno"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Fue durante la Pascua.",
+       "pergamino": "Paráfrasis del capítulo 15: Herodes persiguió a la iglesia, mató a Jacobo, encarceló a Pedro y la iglesia oró con ayuno."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La cárcel vigilada",
+     "jefe": "LA SEGURIDAD HUMANA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una confianza en soldados, cadenas y cerrojos.",
+      "mentira": "«Con dieciséis soldados, nadie lo salvará.»",
+      "comoVencerlo": "La situación extrema del hombre es la oportunidad de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos soldados guardaban a Pedro?",
+       "respuestaCorrecta": "Dieciséis",
+       "distractores": [
+        "Cuatro en aquel momento",
+        "Doce",
+        "Cien"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Por turnos, de día y de noche.",
+       "pergamino": "Paráfrasis del capítulo 15: Pedro quedó bajo la custodia de dieciséis soldados que cuidaban de él día y noche."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 23:38):\n«He aquí vuestra casa os es dejada ____.»",
+       "respuestaCorrecta": "desierta",
+       "distractores": [
+        "abierta",
+        "vacía",
+        "abandonada"
+       ],
+       "referencia": "Mateo 23:38",
+       "explicacion": "He aquí vuestra casa os es dejada ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estaba encadenado Pedro?",
+       "respuestaCorrecta": "Entre dos soldados con dos cadenas",
+       "distractores": [
+        "Solo en un calabozo",
+        "En un cepo de madera",
+        "Con grilletes en los pies en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "No podía moverse sin que lo supieran.",
+       "pergamino": "Paráfrasis del capítulo 15: En su celda estaba entre dos soldados, ligado por dos cadenas aseguradas a ambos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estaba Pedro la noche antes?",
+       "respuestaCorrecta": "Durmiendo con perfecta confianza",
+       "distractores": [
+        "Orando de rodillas",
+        "Angustiado y sin dormir en aquel momento",
+        "Esperando una señal"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "El ángel lo despertó.",
+       "pergamino": "Paráfrasis del capítulo 15: Pedro dormía el apacible sueño de la confianza perfecta cuando llegó el ángel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la seguridad de Herodes:",
+       "secuenciaCorrecta": [
+        "Pedro quedó entre dos soldados",
+        "Se cerraron las puertas con cerrojos",
+        "Se puso fuerte guardia",
+        "Se fijó el día de la ejecución"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Pero Dios actuó.",
+       "pergamino": "Paráfrasis del capítulo 15: Pedro quedó entre dos soldados, se cerraron las puertas, se puso fuerte guardia y se fijó la ejecución."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El ángel libertador",
+     "jefe": "EL SUEÑO DEL ASOMBRO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una maravilla que aturde al apóstol y casi le impide actuar.",
+      "mentira": "«Es un sueño: no te levantes.»",
+      "comoVencerlo": "El ángel lo liberó y Pedro reconoció la obra de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo el ángel al despertar a Pedro?",
+       "respuestaCorrecta": "Levántate prestamente",
+       "distractores": [
+        "No temas, estoy contigo",
+        "Sígueme a Jerusalén",
+        "Quédate aquí en paz"
+       ],
+       "referencia": "Hechos 12:7",
+       "explicacion": "Y las cadenas cayeron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 12:11):\n«…volviendo en sí, dijo: Ahora entiendo ____ que el Señor ha enviado su ángel, y…»",
+       "respuestaCorrecta": "verdaderamente",
+       "distractores": [
+        "claramente",
+        "finalmente",
+        "definitivamente"
+       ],
+       "referencia": "Hechos 12:11",
+       "explicacion": "Ahora entiendo ___ que el Señor ha enviado su ángel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué creyó Pedro durante la salida?",
+       "respuestaCorrecta": "Que estaba soñando o en visión",
+       "distractores": [
+        "Que lo llevaban a juicio en aquel momento",
+        "Que Herodes lo liberaba",
+        "Que los guardias dormían"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Obedecía mecánicamente.",
+       "pergamino": "Paráfrasis del capítulo 15: Pedro seguía al ángel con asombro, creyendo estar soñando o en visión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron las puertas?",
+       "respuestaCorrecta": "Se abrieron solas y se cerraron en silencio",
+       "distractores": [
+        "Fueron forzadas con violencia en aquel momento",
+        "Estaban abiertas desde antes",
+        "Las abrieron los guardias"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Sin ruido de cerrojos.",
+       "pergamino": "Paráfrasis del capítulo 15: Las puertas se abrían de por sí y se cerraban en silencio mientras los guardias estaban inmóviles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la liberación de Pedro:",
+       "secuenciaCorrecta": [
+        "El ángel despertó a Pedro",
+        "Las cadenas cayeron",
+        "Pasaron las puertas guardadas",
+        "El ángel desapareció en la calle"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Pedro volvió en sí.",
+       "pergamino": "Paráfrasis del capítulo 15: El ángel despertó a Pedro, las cadenas cayeron, pasaron las puertas y el ángel desapareció en la calle."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El fin de Herodes",
+     "jefe": "LA GLORIA ROBADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que acepta la adoración de los hombres.",
+      "mentira": "«Eres un dios: acepta su alabanza.»",
+      "comoVencerlo": "Herodes murió por no dar la gloria a Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió a Herodes al no dar la gloria a Dios?",
+       "respuestaCorrecta": "Un ángel lo hirió y murió",
+       "distractores": [
+        "Fue depuesto por Roma",
+        "Fue desterrado a Galia en aquel momento",
+        "Fue perdonado"
+       ],
+       "referencia": "Hechos 12:23",
+       "explicacion": "Murió comido de gusanos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:7):\n«…que así habrá más gozo en el cielo de un ____ que se arrepiente, que de noventa y…»",
+       "respuestaCorrecta": "pecador",
+       "distractores": [
+        "justo",
+        "santo",
+        "arrepentido"
+       ],
+       "referencia": "Lucas 15:7",
+       "explicacion": "Habrá más gozo en el cielo de un ___ que se arrepiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el cielo ante la entrega de un pecador?",
+       "respuestaCorrecta": "Los ángeles llevan las nuevas y se regocijan",
+       "distractores": [
+        "Los ángeles esperan el juicio en aquel momento",
+        "El cielo guarda silencio",
+        "Los ángeles se retiran"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Hay gran regocijo celestial.",
+       "pergamino": "Paráfrasis del capítulo 15: Cuando los pecadores se entregan, los ángeles llevan las nuevas y hay gran regocijo entre la hueste celestial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué son los ángeles según Hebreos?",
+       "respuestaCorrecta": "Espíritus administradores para los herederos",
+       "distractores": [
+        "Jueces de los hombres",
+        "Mensajeros solo del templo",
+        "Guardias de la ciudad santa en aquel momento"
+       ],
+       "referencia": "Hebreos 1:14",
+       "explicacion": "Enviados para servicio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace:",
+       "secuenciaCorrecta": [
+        "Pedro llegó a la casa de María",
+        "La iglesia se asombró",
+        "Herodes buscó a Pedro",
+        "Herodes murió por no dar gloria a Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 15",
+       "explicacion": "Dios triunfó.",
+       "pergamino": "Paráfrasis del capítulo 15: Pedro llegó a la casa de María, la iglesia se asombró, Herodes buscó a Pedro y murió por no dar gloria a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

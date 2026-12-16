@@ -26625,6 +26625,1153 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 70,
+   "nombre": "El reinado de David",
+   "nombreCorto": "EL REINADO DE DAVID",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El arca en Jerusalén",
+   "fuente": "Capítulo 70 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "David hizo de Jerusalén la capital, trajo el arca con reverencia y recibió la promesa de una casa eterna.",
+   "piezaReferencia": "2 Samuel 7:18",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Jerusalén y los filisteos",
+     "jefe": "LA CIUDAD INEXPUGNABLE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una fortaleza jebusea que se creía imposible de tomar.",
+      "mentira": "«Sin tu propia estrategia no vencerás.»",
+      "comoVencerlo": "David consultó a Jehová y siguió sus instrucciones exactas."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ciudad hizo David su capital?",
+       "respuestaCorrecta": "Jerusalén",
+       "distractores": [
+        "Hebrón, la ciudad de Judá",
+        "Betel, en la región de Efraín",
+        "Gabaa, la ciudad de Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Antes se llamaba Jebus.",
+       "pergamino": "Paráfrasis del capítulo 70: Los hebreos tomaron Jebus bajo el mando de Joab y su nombre cambió a Jerusalén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Crónicas 14:17):\n«…todas aquellas tierras: y puso Jehová ____ de David sobre todas las gentes.»",
+       "respuestaCorrecta": "temor",
+       "distractores": [
+        "respeto",
+        "terror",
+        "miedo"
+       ],
+       "referencia": "1 Crónicas 14:17",
+       "explicacion": "Jehová puso este de David sobre todas las gentes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal daría Dios para moverse?",
+       "respuestaCorrecta": "Un estruendo en los morales",
+       "distractores": [
+        "Un trueno que partiera el cielo",
+        "Una columna de fuego en el valle",
+        "Una trompeta desde Jerusalén"
+       ],
+       "referencia": "2 Samuel 5:24",
+       "explicacion": "Jehová saldría delante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lo distinguió de Saúl?",
+       "respuestaCorrecta": "Consultó a Jehová cada vez",
+       "distractores": [
+        "Decidió por su propia sabiduría",
+        "Siguió el consejo de Joab",
+        "Confió en su gran ejército"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Y obedeció al pie de la letra.",
+       "pergamino": "Paráfrasis del capítulo 70: David buscó la dirección divina y obedeció; Saúl decidía por su cuenta."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la batalla:",
+       "secuenciaCorrecta": [
+        "Los filisteos invadieron Rafaím",
+        "David consultó a Jehová",
+        "Dios le dio instrucciones precisas",
+        "Los filisteos fueron vencidos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "La obediencia dio la victoria.",
+       "pergamino": "Paráfrasis del capítulo 70: Los filisteos invadieron, David consultó a Jehová, Dios dio instrucciones y los filisteos fueron vencidos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El arca y Uza",
+     "jefe": "LA OBEDIENCIA A MEDIAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un servicio hecho con alegría pero sin atender a la instrucción de Dios.",
+      "mentira": "«Con buena intención, cualquier modo vale.»",
+      "comoVencerlo": "Dios no acepta una obediencia parcial."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió a Uza?",
+       "respuestaCorrecta": "Murió junto al arca",
+       "distractores": [
+        "Fue premiado por su celo y valor",
+        "Quedó ciego por un día entero",
+        "Fue desterrado a Obed-edom"
+       ],
+       "referencia": "2 Samuel 6:7",
+       "explicacion": "Extendió la mano al arca."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 4:15):\n«…los hijos de Coath para conducir: mas no ____ cosa santa, que morirán. Estas serán…»",
+       "respuestaCorrecta": "tocarán",
+       "distractores": [
+        "abrirán",
+        "llevarán",
+        "mirarán"
+       ],
+       "referencia": "Números 4:15",
+       "explicacion": "Los coatitas no ___ cosa santa, para no morir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué instrucción se había violado?",
+       "respuestaCorrecta": "Debía llevarse a hombros",
+       "distractores": [
+        "Debía ir en carreta con bueyes",
+        "Debía viajar de noche en secreto",
+        "Debía cargarla el propio rey"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Por los hijos de Coat.",
+       "pergamino": "Paráfrasis del capítulo 70: Sólo los coatitas debían llevar el arca sobre sus hombros por los palos; no en carreta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en casa de Obed-edom?",
+       "respuestaCorrecta": "Jehová lo bendijo",
+       "distractores": [
+        "Cayó una plaga sobre su casa",
+        "El arca fue robada por ladrones",
+        "Nadie se atrevió a acercarse"
+       ],
+       "referencia": "2 Samuel 6:11",
+       "explicacion": "Durante tres meses."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el traslado:",
+       "secuenciaCorrecta": [
+        "El arca salió sobre una carreta",
+        "Uza tocó el arca y murió",
+        "David la dejó con Obed-edom",
+        "La llevó después con reverencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Aprendió a obedecer.",
+       "pergamino": "Paráfrasis del capítulo 70: El arca salió en carreta, Uza murió, David la dejó con Obed-edom y la llevó después con reverencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Entrada en Jerusalén",
+     "jefe": "EL ORGULLO DE MICAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una mujer que mira desde la ventana y desprecia el gozo de adorar.",
+      "mentira": "«Un rey debe guardar su dignidad ante todos.»",
+      "comoVencerlo": "David adoró con humildad delante de Jehová."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es el Rey de gloria?",
+       "respuestaCorrecta": "Jehová, el poderoso",
+       "distractores": [
+        "David, rey de todo Israel",
+        "El arca de la alianza",
+        "El sumo sacerdote Sadoc"
+       ],
+       "referencia": "Salmos 24:8",
+       "explicacion": "El fuerte y valiente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 6:16):\n«…que Michál hija de Saúl miró desde una ____, y vió al rey David que saltaba con…»",
+       "respuestaCorrecta": "ventana",
+       "distractores": [
+        "muralla",
+        "cortina",
+        "terraza"
+       ],
+       "referencia": "2 Samuel 6:16",
+       "explicacion": "Mical miró desde una ___ y lo menospreció."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vistió David en el desfile?",
+       "respuestaCorrecta": "Un efod de lino",
+       "distractores": [
+        "El manto real con la corona",
+        "Una armadura de bronce",
+        "Ropas de luto con ceniza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Como un súbdito más.",
+       "pergamino": "Paráfrasis del capítulo 70: Dejó los hábitos regios y se vistió de un sencillo efod de lino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué distingue la alabanza de David de los bailes mundanos?",
+       "respuestaCorrecta": "Honraba a Dios",
+       "distractores": [
+        "Eran formas iguales de diversión",
+        "Ambos buscaban el placer propio",
+        "No hay ninguna diferencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Su objeto era el Señor.",
+       "pergamino": "Paráfrasis del capítulo 70: Su gozo recordaba a Dios y ensalzaba su nombre; los bailes modernos hacen olvidar a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fiesta:",
+       "secuenciaCorrecta": [
+        "Las puertas se abrieron al Rey",
+        "El arca entró en su tienda",
+        "Se ofrecieron holocaustos",
+        "David bendijo al pueblo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Un gran día de adoración.",
+       "pergamino": "Paráfrasis del capítulo 70: Se abrieron las puertas, el arca entró en su tienda, se ofrecieron holocaustos y David bendijo al pueblo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Pacto y guerras",
+     "jefe": "LA COALICIÓN HOSTIL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una alianza de naciones nacida de la envidia y la sospecha.",
+      "mentira": "«Un gesto de bondad siempre es una trampa.»",
+      "comoVencerlo": "Dios hizo de los peligros medios de grandeza."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no edificó David el templo?",
+       "respuestaCorrecta": "Derramó mucha sangre",
+       "distractores": [
+        "Por falta de oro y cedros",
+        "Natán se lo prohibió por pereza",
+        "Era demasiado joven aún"
+       ],
+       "referencia": "1 Crónicas 22:8",
+       "explicacion": "Lo haría su hijo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 9:1):\n«…alguno de la casa de Saúl, á quien haga yo ____ por amor de Jonathán?»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "benevolencia",
+        "compensación",
+        "indulgencia"
+       ],
+       "referencia": "2 Samuel 9:1",
+       "explicacion": "David quiso hacerla a la casa de Saúl por amor de Jonatán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién honró David por amor de Jonatán?",
+       "respuestaCorrecta": "A Mefiboset",
+       "distractores": [
+        "A Abner el general de Saúl",
+        "A Is-boset el hijo de Saúl",
+        "A Mical la hija de Saúl"
+       ],
+       "referencia": "2 Samuel 9:7",
+       "explicacion": "Era cojo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con los mensajeros a Hanún?",
+       "respuestaCorrecta": "Fueron insultados",
+       "distractores": [
+        "Fueron recibidos con honores",
+        "Fueron enviados con regalos",
+        "Recibieron una alianza de paz"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Los tomaron por espías.",
+       "pergamino": "Paráfrasis del capítulo 70: Los consejeros de Hanún torcieron el mensaje y los mensajeros fueron humillados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la guerra:",
+       "secuenciaCorrecta": [
+        "David envió condolencias a Hanún",
+        "Los amonitas insultaron a sus mensajeros",
+        "Se formó una gran coalición",
+        "David venció y extendió el reino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 70",
+       "explicacion": "Israel llegó a su mayor extensión.",
+       "pergamino": "Paráfrasis del capítulo 70: David envió condolencias, los amonitas insultaron a sus mensajeros, se formó una coalición y David venció."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 71,
+   "nombre": "El pecado de David y su arrepentimiento",
+   "nombreCorto": "EL PECADO DE DAVID Y SU ARREPENTIMIENTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El corazón contrito",
+   "fuente": "Capítulo 71 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "David cayó en adulterio y homicidio; confrontado por Natán, confesó con verdadero arrepentimiento y fue perdonado, aunque cosechó las consecuencias.",
+   "piezaReferencia": "Salmos 51:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La caída",
+     "jefe": "LA CONFIANZA EN SÍ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un siervo de Dios que, cómodo y seguro, deja de depender de Él.",
+      "mentira": "«Eres fuerte: ya no necesitas velar.»",
+      "comoVencerlo": "Quien se separa de Dios queda expuesto al tentador."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preparó la caída de David?",
+       "respuestaCorrecta": "Confianza en sí mismo",
+       "distractores": [
+        "Una grave enfermedad en la corte",
+        "La falta de un buen ejército",
+        "El consejo de los sacerdotes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Prosperidad y comodidad.",
+       "pergamino": "Paráfrasis del capítulo 71: Cuando vivía cómodo, desprevenido y seguro de sí mismo, se separó de Dios y cedió a la tentación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 6:12):\n«…lucha contra sangre y carne; sino contra ____, contra potestades, contra señores del…»",
+       "respuestaCorrecta": "principados",
+       "distractores": [
+        "gobernantes",
+        "soberanías",
+        "reinados"
+       ],
+       "referencia": "Efesios 6:12",
+       "explicacion": "Luchamos contra ___, contra potestades."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo comienza la obra del enemigo?",
+       "respuestaCorrecta": "En cosas pequeñas",
+       "distractores": [
+        "De forma abrupta y violenta",
+        "Con sorpresa total y rápida",
+        "Con una persecución abierta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Minando secretamente los principios.",
+       "pergamino": "Paráfrasis del capítulo 71: La obra del enemigo no es repentina: mina secretamente los principios, comenzando por la negligencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó David sobre Urías?",
+       "respuestaCorrecta": "Dejarlo morir en batalla",
+       "distractores": [
+        "Desterrarlo a Moab con honores",
+        "Ascenderlo a general",
+        "Confesarle su falta en secreto"
+       ],
+       "referencia": "2 Samuel 11:15",
+       "explicacion": "Lo hizo portador de su sentencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída:",
+       "secuenciaCorrecta": [
+        "David se confió en su poder",
+        "Cayó en adulterio con Betsabé",
+        "Intentó ocultar su pecado",
+        "Mandó matar a Urías"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Un pecado llevó a otro.",
+       "pergamino": "Paráfrasis del capítulo 71: David se confió, cayó en adulterio, intentó ocultarlo y mandó matar a Urías."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El profeta Natán",
+     "jefe": "LA PARÁBOLA DE LA CORDERA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una historia de agravio que despierta la conciencia del rey.",
+      "mentira": "«Tu pecado está bien escondido.»",
+      "comoVencerlo": "Nada hay encubierto que no haya de saberse."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo confrontó Natán a David?",
+       "respuestaCorrecta": "Con una parábola",
+       "distractores": [
+        "Con una carta del pueblo",
+        "Con el sacerdote Sadoc",
+        "En una asamblea pública"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "La historia de una cordera.",
+       "pergamino": "Paráfrasis del capítulo 71: Natán le contó la historia de un rico que tomó la única cordera del pobre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 12:7):\n«Entonces dijo Nathán á David: Tú eres aquel ____. Así ha dicho Jehová, Dios de Israel:…»",
+       "respuestaCorrecta": "hombre",
+       "distractores": [
+        "culpable",
+        "soldado",
+        "príncipe"
+       ],
+       "referencia": "2 Samuel 12:7",
+       "explicacion": "Natán dijo: Tú eres aquel ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña sobre el pecado oculto?",
+       "respuestaCorrecta": "Todo está abierto ante Dios",
+       "distractores": [
+        "Se olvida con el paso del tiempo",
+        "Sólo Dios lo ve si el hombre confiesa",
+        "Queda sepultado si no se descubre"
+       ],
+       "referencia": "Hebreos 4:13",
+       "explicacion": "Todo ante los ojos de quien debemos dar cuenta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consecuencia anunció Natán?",
+       "respuestaCorrecta": "Morirá el hijo nacido",
+       "distractores": [
+        "Perdería el trono de inmediato",
+        "Sería desterrado de Jerusalén",
+        "Moriría el rey en la batalla"
+       ],
+       "referencia": "2 Samuel 12:14",
+       "explicacion": "Por hacer blasfemar a los enemigos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la confrontación:",
+       "secuenciaCorrecta": [
+        "Natán contó la parábola de la cordera",
+        "David se indignó contra el rico",
+        "Natán dijo: Tú eres aquel hombre",
+        "David confesó su pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Su conciencia despertó.",
+       "pergamino": "Paráfrasis del capítulo 71: Natán contó la parábola, David se indignó, Natán dijo que era él y David confesó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El arrepentimiento",
+     "jefe": "EL CORAZÓN CONTRITO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey que no oculta su culpa ni busca excusas.",
+      "mentira": "«Con tu cargo, esto se tolera.»",
+      "comoVencerlo": "Dios no desprecia al corazón contrito y humillado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo David al ser confrontado?",
+       "respuestaCorrecta": "Pequé contra Jehová",
+       "distractores": [
+        "Fue Betsabé quien me sedujo",
+        "Soy rey y no rindo cuentas",
+        "Joab es el culpable de todo"
+       ],
+       "referencia": "2 Samuel 12:13",
+       "explicacion": "Sin excusas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 51:10):\n«Crea en mí, oh Dios, un corazón ____; y renueva un espíritu recto dentro de mí.»",
+       "respuestaCorrecta": "limpio",
+       "distractores": [
+        "sincero",
+        "humilde",
+        "fuerte"
+       ],
+       "referencia": "Salmos 51:10",
+       "explicacion": "Crea en mí, oh Dios, un corazón así."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sacrificios acepta Dios?",
+       "respuestaCorrecta": "Un espíritu quebrantado",
+       "distractores": [
+        "Los mejores toros de la manada",
+        "Los holocaustos más grandes",
+        "Las ofrendas de oro y plata"
+       ],
+       "referencia": "Salmos 51:17",
+       "explicacion": "Al corazón contrito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo David con su pecado?",
+       "respuestaCorrecta": "Lo declaró a Dios",
+       "distractores": [
+        "Lo encubrió hasta el final",
+        "Lo justificó por su cargo real",
+        "Lo atribuyó a las circunstancias"
+       ],
+       "referencia": "Salmos 32:5",
+       "explicacion": "Y Dios perdonó."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su restauración:",
+       "secuenciaCorrecta": [
+        "Su conciencia perdió la paz",
+        "Natán lo reprendió",
+        "David confesó y pidió limpieza",
+        "Dios remitió su pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Volvió a la comunión.",
+       "pergamino": "Paráfrasis del capítulo 71: Perdió la paz, Natán lo reprendió, David confesó y pidió limpieza y Dios remitió su pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Las consecuencias",
+     "jefe": "LA COSECHA AMARGA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un perdón real que no borra los frutos de la siembra.",
+      "mentira": "«Si Dios te perdona, nada cambiará.»",
+      "comoVencerlo": "El perdón no evita las consecuencias del pecado."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consecuencia fue permanente?",
+       "respuestaCorrecta": "La espada no se apartó",
+       "distractores": [
+        "Todo se olvidó rápido",
+        "Recuperó la influencia de antes",
+        "Su casa quedó en plena paz"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Dios no lo protegió de sus frutos.",
+       "pergamino": "Paráfrasis del capítulo 71: Aunque fue perdonado, cosechó lo que sembró: la violencia en su casa y la pérdida de autoridad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 32:1):\n«…BIENAVENTURADO aquel cuyas iniquidades son ____, y borrados sus pecados.»",
+       "respuestaCorrecta": "perdonadas",
+       "distractores": [
+        "castigadas",
+        "ocultadas",
+        "olvidadas"
+       ],
+       "referencia": "Salmos 32:1",
+       "explicacion": "Bienaventurado aquel cuyas iniquidades son ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se hizo pública la historia?",
+       "respuestaCorrecta": "Como advertencia",
+       "distractores": [
+        "Para ensalzar el nombre de David",
+        "Para justificar el pecado en reyes",
+        "Para desprestigiar a los profetas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "Para que aun los favorecidos velen.",
+       "pergamino": "Paráfrasis del capítulo 71: Dios quiso que sirviera de advertencia para que los bendecidos no se sientan seguros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promete Dios al arrepentido?",
+       "respuestaCorrecta": "Amplio perdón",
+       "distractores": [
+        "Que no sufrirá consecuencias",
+        "Que será rey de nuevo",
+        "Un castigo igual al anterior"
+       ],
+       "referencia": "Isaías 55:7",
+       "explicacion": "Deje el impío su camino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el legado:",
+       "secuenciaCorrecta": [
+        "David cosechó lo sembrado",
+        "Su autoridad en casa se debilitó",
+        "Escribió salmos de arrepentimiento",
+        "Dejó una advertencia para todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 71",
+       "explicacion": "La esperanza sigue en pie.",
+       "pergamino": "Paráfrasis del capítulo 71: David cosechó lo sembrado, su autoridad se debilitó, escribió salmos y dejó una advertencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 72,
+   "nombre": "La rebelión de Absalón",
+   "nombreCorto": "LA REBELIÓN DE ABSALÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El montón de piedras",
+   "fuente": "Capítulo 72 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "Los pecados de David dieron fruto en su casa: Amnón, Absalón y Ahitofel cayeron, y el rey fugitivo confió en Dios.",
+   "piezaReferencia": "2 Samuel 18:33",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Amnón y Absalón",
+     "jefe": "EL PADRE INDULGENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey que calla ante el crimen de su hijo porque se sabe culpable.",
+      "mentira": "«Sin autoridad moral no puedes corregir a nadie.»",
+      "comoVencerlo": "Cuando los padres no castigan, Dios deja que el pecado siga su curso."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto debía pagar por la cordera, según David?",
+       "respuestaCorrecta": "Cuatro tantos",
+       "distractores": [
+        "Siete veces la deuda",
+        "Una cuarta parte del reino",
+        "Diez años de destierro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Se cumplió en cuatro hijos.",
+       "pergamino": "Paráfrasis del capítulo 72: David dictó sin saberlo la sentencia contra sí mismo: cuatro de sus hijos caerían."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 13:28):\n«…el corazón de Amnón estará alegre del ____, y en diciéndoos yo, Herid á Amnón,…»",
+       "respuestaCorrecta": "vino",
+       "distractores": [
+        "enojo",
+        "sueño",
+        "festín"
+       ],
+       "referencia": "2 Samuel 13:28",
+       "explicacion": "Absalón mandó matar a Amnón cuando estuviera alegre del ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué David no castigó a Amnón?",
+       "respuestaCorrecta": "Se sentía culpable",
+       "distractores": [
+        "Lo creyó inocente del delito",
+        "Absalón se lo impidió",
+        "No conoció lo ocurrido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Su propio pecado lo condenaba.",
+       "pergamino": "Paráfrasis del capítulo 72: Sintiéndose condenado por su pecado, no llevó al delincuente a la justicia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo la mujer de Tecoa de Dios?",
+       "respuestaCorrecta": "Busca al desviado",
+       "distractores": [
+        "Condena sin remedio al pecador",
+        "Olvida a quien se aleja",
+        "Se aleja de los caídos"
+       ],
+       "referencia": "2 Samuel 14:14",
+       "explicacion": "Arbitra medio para que no sea excluido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desastre:",
+       "secuenciaCorrecta": [
+        "Amnón cometió un grave crimen",
+        "David no lo castigó",
+        "Absalón lo mató en un festín",
+        "Absalón huyó a Gesur"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "La indulgencia tuvo su precio.",
+       "pergamino": "Paráfrasis del capítulo 72: Amnón cometió el crimen, David no lo castigó, Absalón lo mató y huyó a Gesur."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El ladrón de corazones",
+     "jefe": "LA HIPOCRESÍA DE ABSALÓN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un príncipe hermoso que seduce al pueblo con halagos y falsa piedad.",
+      "mentira": "«Quien me pusiera por juez, yo les haría justicia.»",
+      "comoVencerlo": "La adulación del pueblo es una trampa; la conspiración se cubre de religión."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ganó Absalón al pueblo?",
+       "respuestaCorrecta": "Con halagos en la puerta",
+       "distractores": [
+        "Pagando los impuestos del pueblo",
+        "Venciendo a los filisteos",
+        "Predicando en el templo"
+       ],
+       "referencia": "2 Samuel 15:6",
+       "explicacion": "Robaba el corazón de Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 15:30):\n«…llevando la cabeza cubierta, y los pies ____. También todo el pueblo que tenía consigo…»",
+       "respuestaCorrecta": "descalzos",
+       "distractores": [
+        "vendados",
+        "ensangrentados",
+        "hinchados"
+       ],
+       "referencia": "2 Samuel 15:30",
+       "explicacion": "David subió llorando, con la cabeza cubierta y los pies así."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué excusa usó Absalón para ir a Hebrón?",
+       "respuestaCorrecta": "Pagar un voto",
+       "distractores": [
+        "Visitar la tumba de los patriarcas",
+        "Cobrar tributos del sur",
+        "Reunir tropas contra Moab"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Un manto de devoción.",
+       "pergamino": "Paráfrasis del capítulo 72: Dijo que debía cumplir en Hebrón un voto hecho en Gesur, y su padre lo bendijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consejero sabio se unió a Absalón?",
+       "respuestaCorrecta": "Ahitofel",
+       "distractores": [
+        "Husai el arquita",
+        "Natán el profeta",
+        "Abisai el capitán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Abuelo de Betsabé.",
+       "pergamino": "Paráfrasis del capítulo 72: Ahitofel, de gran fama de sabio y abuelo de Betsabé, se sumó a la conspiración."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conjura:",
+       "secuenciaCorrecta": [
+        "Absalón ganó al pueblo en la puerta",
+        "Pidió permiso para ir a Hebrón",
+        "Ahitofel se unió a la conjura",
+        "Sonó la trompeta de la rebelión"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "La rebelión estalló.",
+       "pergamino": "Paráfrasis del capítulo 72: Absalón ganó al pueblo, pidió ir a Hebrón, Ahitofel se unió y sonó la trompeta."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La huida de David",
+     "jefe": "EL REY FUGITIVO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca descalzo que sube llorando al monte de los Olivos.",
+      "mentira": "«Dios te ha desamparado: maldice y apedrea.»",
+      "comoVencerlo": "David vio en su pecado la causa y confió su causa a Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué abandonó David Jerusalén?",
+       "respuestaCorrecta": "Para evitar una masacre",
+       "distractores": [
+        "Por temor a perder la corona",
+        "Por consejo de los sacerdotes",
+        "Porque Joab lo abandonó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Amaba la ciudad escogida.",
+       "pergamino": "Paráfrasis del capítulo 72: No quiso que la ciudad fuera bañada en sangre y confió a Dios el conflicto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 3:5):\n«Yo me acosté, y dormí, y desperté; porque Jehová me ____.»",
+       "respuestaCorrecta": "sostuvo",
+       "distractores": [
+        "protegió",
+        "levantó",
+        "visitó"
+       ],
+       "referencia": "Salmos 3:5",
+       "explicacion": "Yo me acosté y dormí; Jehová me ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió David a Semei?",
+       "respuestaCorrecta": "Soportó con humildad",
+       "distractores": [
+        "Mandó ejecutar a Semei",
+        "Maldijo también a Semei",
+        "Ordenó a Abisai matarlo"
+       ],
+       "referencia": "2 Samuel 16:11",
+       "explicacion": "Quizá Jehová mire su aflicción."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué confesó David en su aflicción?",
+       "respuestaCorrecta": "Jehová será mi luz",
+       "distractores": [
+        "Dios me ha abandonado ya",
+        "Estoy solo y sin esperanza",
+        "No hay luz en la oscuridad"
+       ],
+       "referencia": "Miqueas 7:8",
+       "explicacion": "Soportó la ira porque pecó."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la huida:",
+       "secuenciaCorrecta": [
+        "David salió llorando por Olivos",
+        "Husai volvió a Jerusalén",
+        "Semei lo maldijo en Bahurim",
+        "Cruzó el Jordán hacia Mahanaim"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "Dios lo guardó.",
+       "pergamino": "Paráfrasis del capítulo 72: David subió llorando al monte, Husai volvió a Jerusalén, Semei lo maldijo y cruzó el Jordán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Absalón cae",
+     "jefe": "EL CONSEJO FRUSTRADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sabiduría sin temor de Dios que termina en la horca.",
+      "mentira": "«Los planes de los sabios nunca fallan.»",
+      "comoVencerlo": "Dios frustró el buen consejo de Ahitofel."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consejo prefirió Absalón?",
+       "respuestaCorrecta": "El de Husai",
+       "distractores": [
+        "El de Ahitofel el sabio",
+        "El de Amasa su general",
+        "El de los sacerdotes"
+       ],
+       "referencia": "2 Samuel 17:14",
+       "explicacion": "Jehová lo había ordenado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 89:32):\n«Entonces visitaré con vara su rebelión, y con ____ sus iniquidades.»",
+       "respuestaCorrecta": "azotes",
+       "distractores": [
+        "cadenas",
+        "espadas",
+        "castigos"
+       ],
+       "referencia": "Salmos 89:32",
+       "explicacion": "Dios visita con vara su rebelión y con ___ sus iniquidades."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo murió Absalón?",
+       "respuestaCorrecta": "Joab lo hirió colgado",
+       "distractores": [
+        "Murió ahogado en el Jordán",
+        "Cayó de su mula en el camino",
+        "Lo mató su hermano Amnón"
+       ],
+       "referencia": "2 Samuel 18:14",
+       "explicacion": "Su cabeza quedó trabada en un árbol."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lamentó David?",
+       "respuestaCorrecta": "Hijo mío Absalón",
+       "distractores": [
+        "La pérdida de su reino",
+        "La derrota de sus capitanes",
+        "La muerte de Ahitofel"
+       ],
+       "referencia": "2 Samuel 18:33",
+       "explicacion": "Quién muriera en su lugar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace:",
+       "secuenciaCorrecta": [
+        "Absalón tomó la ciudad",
+        "Ahitofel se ahorcó",
+        "Hubo batalla en el bosque",
+        "Joab reprendió el luto del rey"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 72",
+       "explicacion": "La victoria se volvió luto.",
+       "pergamino": "Paráfrasis del capítulo 72: Absalón tomó la ciudad, Ahitofel se ahorcó, hubo batalla en el bosque y Joab reprendió el luto del rey."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

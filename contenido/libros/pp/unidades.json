@@ -7057,6 +7057,1171 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 19,
+   "nombre": "El regreso a Canaán",
+   "nombreCorto": "JACOB EN SIQUEM",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El altar de Betel",
+   "fuente": "Capítulo 19 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Jacob limpió su casa de ídolos antes de subir a Betel: la adoración pide un corazón limpio.",
+   "piezaReferencia": "Génesis 35:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El altar de Siquem",
+     "jefe": "EL COMPROMISO CÓMODO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra amable que invita a vivir cerca de los paganos sin que nada pase.",
+      "mentira": "«Puedes acampar junto al mundo sin que su ambiente te toque.»",
+      "comoVencerlo": "Jacob levantó un altar y reunió a su familia para el culto de la mañana y de la noche."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jacob al establecerse en Siquem?",
+       "respuestaCorrecta": "Compró un campo y levantó un altar",
+       "distractores": [
+        "Construyó una ciudad amurallada",
+        "Pidió permiso para vivir en el templo",
+        "Envió a sus hijos a pelear con Hamor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Como Abrahán, Jacob unió la tienda con el altar.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob compró una parte del campo a los hijos de Hamor y levantó un altar a Jehová, donde reunía a su familia para el sacrificio de la mañana y de la noche."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 33:20):\n«Y erigió allí un ____, y llamóle: El Dios de Israel.»",
+       "respuestaCorrecta": "altar",
+       "distractores": [
+        "pozo",
+        "muro",
+        "trono"
+       ],
+       "referencia": "Génesis 33:20",
+       "explicacion": "Lo llamó El Dios de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pozo cavado allí visitó el Salvador siglos después?",
+       "respuestaCorrecta": "El pozo de Jacob, donde habló del agua viva",
+       "distractores": [
+        "El pozo de Betel, donde predicó a las multitudes",
+        "El pozo de Beerseba, donde sanó a un ciego",
+        "El pozo de Macpela, donde reposó de noche"
+       ],
+       "referencia": "Juan 4:14",
+       "explicacion": "Habló del agua que salta para vida eterna."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde había instalado Abrahán su primer campamento y altar en Canaán?",
+       "respuestaCorrecta": "En el valle de Siquem",
+       "distractores": [
+        "En el monte Seir",
+        "En las llanuras de Sodoma",
+        "A orillas del río Jaboc"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Jacob volvió al mismo lugar de la promesa.",
+       "pergamino": "Paráfrasis del capítulo 19: Siquem fue el sitio donde Abrahán, más de cien años antes, estableció su primer campamento y erigió su primer altar en la tierra prometida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la estancia de Jacob en Siquem:",
+       "secuenciaCorrecta": [
+        "Cruzó el Jordán y llegó sano a Siquem",
+        "Compró un campo a los hijos de Hamor",
+        "Levantó un altar llamado El Dios de Israel",
+        "Reunió a su familia para el culto diario"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "La oración en Betel había sido contestada.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob llegó sano a Siquem, compró tierra a los hijos de Hamor, levantó un altar y reunió allí a su familia para adorar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La tragedia de Dina",
+     "jefe": "EL ATRACTIVO DEL MUNDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un espejismo de fiestas ajenas que atrae a una joven lejos de su familia.",
+      "mentira": "«Solo irás a mirar: nada puede pasar entre quienes no temen a Dios.»",
+      "comoVencerlo": "Evitar la compañía de quienes no temen a Dios y no buscar placer en terreno de Satanás."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué originó la tragedia de Siquem?",
+       "respuestaCorrecta": "Dina salió a ver a las hijas del país",
+       "distractores": [
+        "Hamor invadió el campamento de Jacob",
+        "Jacob rehusó pagar por el campo",
+        "Los hermanos de Dina robaron un rebaño"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Se expuso al trato con quienes no temían a Dios.",
+       "pergamino": "Paráfrasis del capítulo 19: La única hija de la familia salió a ver a las hijas del país y se aventuró así a entrar en relaciones con los impíos; de ahí vinieron la deshonra y la violencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 34:1):\n«…cual había ésta parido á Jacob, á ver las ____ del país.»",
+       "respuestaCorrecta": "hijas",
+       "distractores": [
+        "reinas",
+        "siervas",
+        "pastoras"
+       ],
+       "referencia": "Génesis 34:1",
+       "explicacion": "Salió a ver a las hijas del país."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pecado cometieron Simeón y Leví?",
+       "respuestaCorrecta": "Matar con engaño a los siquemitas",
+       "distractores": [
+        "Rendir culto a los ídolos de Hamor",
+        "Huir del campamento por miedo",
+        "Vender a su hermana a mercaderes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Ocultaron su plan a Jacob.",
+       "pergamino": "Paráfrasis del capítulo 19: Simeón y Leví ocultaron sus intenciones a Jacob y mataron a traición a los habitantes de la ciudad; su proceder fue un grave pecado aunque tuvieran motivo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 49:7, ¿cómo describió Jacob la ira de Simeón y Leví?",
+       "respuestaCorrecta": "Maldito su furor, que fue fiero",
+       "distractores": [
+        "Bendita su valentía en la batalla",
+        "Digna su ira de la primogenitura",
+        "Justa su venganza contra el pueblo"
+       ],
+       "referencia": "Génesis 49:7",
+       "explicacion": "Casi cincuenta años después aún la recordaba con dolor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tragedia de Siquem:",
+       "secuenciaCorrecta": [
+        "Dina salió a ver a las hijas del país",
+        "Fue afligida por un joven arrebatado",
+        "Simeón y Leví tramaron una venganza traidora",
+        "Jacob quedó horrorizado ante la matanza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Un paso imprudente llevó a una cadena de males.",
+       "pergamino": "Paráfrasis del capítulo 19: La salida de Dina entre los impíos produjo su deshonra, la venganza traicionera de Simeón y Leví y el horror de Jacob."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La limpieza antes de Betel",
+     "jefe": "LOS DIOSES AJENOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Pequeñas estatuillas y aretes brillantes escondidos en las tiendas de un campamento.",
+      "mentira": "«Puedes subir a Betel sin deshacerte de tus ídolos secretos.»",
+      "comoVencerlo": "Jacob mandó quitar los dioses ajenos, limpiarse y mudar vestidos antes de subir a Betel."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Jacob antes de subir a Betel?",
+       "respuestaCorrecta": "Quitar los ídolos y purificarse",
+       "distractores": [
+        "Construir un templo en Siquem",
+        "Ayunar durante cuarenta días",
+        "Entregar la mitad de sus rebaños"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Quería su casa libre de la mancha de la idolatría.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob decidió que antes de ir al lugar sagrado su casa debía quedar libre de idolatría, y mandó quitar los dioses ajenos, purificarse y mudar de vestidos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 35:2):\n«…que con él estaban: Quitad los dioses ____ que hay entre vosotros, y limpiaos,…»",
+       "respuestaCorrecta": "ajenos",
+       "distractores": [
+        "antiguos",
+        "pequeños",
+        "dorados"
+       ],
+       "referencia": "Génesis 35:2",
+       "explicacion": "Quitadlos de entre vosotros y limpiaos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 35:5, ¿qué evitó que vengaran la matanza?",
+       "respuestaCorrecta": "Un terror enviado por Dios",
+       "distractores": [
+        "Un ejército enviado por Faraón",
+        "Una gran sequía en la región",
+        "La fuga de todos los habitantes"
+       ],
+       "referencia": "Génesis 35:5",
+       "explicacion": "Dios guardó a la familia en el camino."
+      },
+      {
+       "tipo": "unir",
+       "enunciado": "Une cada hecho con su lugar:",
+       "pares": [
+        [
+         "Altar «El Dios de Israel»",
+         "Siquem"
+        ],
+        [
+         "Dioses ajenos escondidos",
+         "Debajo de la encina"
+        ],
+        [
+         "Pacto renovado",
+         "Betel"
+        ],
+        [
+         "Muerte de Raquel",
+         "Camino a Efrata"
+        ]
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "La narración sigue un camino físico y espiritual.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob erigió el altar en Siquem, escondió los ídolos bajo la encina, recibió de nuevo la promesa en Betel y perdió a Raquel camino a Efrata."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación para Betel:",
+       "secuenciaCorrecta": [
+        "Jacob mandó quitar los dioses ajenos",
+        "Sus hijos entregaron ídolos y zarcillos",
+        "Jacob los escondió bajo la encina",
+        "La familia viajó a Betel sin ser molestada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "La limpieza precedió a la adoración.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob pidió purificar el campamento, recibió los ídolos, los enterró bajo la encina y Dios protegió el viaje hasta Betel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Elección y carácter",
+     "jefe": "LA ELECCIÓN ARBITRARIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza falsa que reparte destinos sin importar lo que cada uno decida.",
+      "mentira": "«Dios decidió de antemano quién se salva, y tú no puedes hacer nada.»",
+      "comoVencerlo": "No hay elección, excepto la propia: Dios ofrece gratuitamente la salvación a todos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se separaron Jacob y Esaú?",
+       "respuestaCorrecta": "Sus bienes y su religión",
+       "distractores": [
+        "Porque Isaac los desheredó a ambos",
+        "Porque Esaú juró vengarse de Jacob",
+        "Porque Dios se lo prohibió a Esaú"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "La separación estaba de acuerdo con el propósito divino.",
+       "pergamino": "Paráfrasis del capítulo 19: La posesión de ambos era grande y la tierra no los podía sostener; además, como se diferenciaban tanto en religión, era mejor que moraran aparte."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:36):\n«El que cree en el Hijo, tiene ____ eterna; mas el que es incrédulo al Hijo,…»",
+       "respuestaCorrecta": "vida",
+       "distractores": [
+        "gloria",
+        "tierra",
+        "paz"
+       ],
+       "referencia": "Juan 3:36",
+       "explicacion": "El que cree en el Hijo tiene vida eterna."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Se afirma: «Dios excluyó a Esaú por una decisión arbitraria». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "No hay elección arbitraria, solo la propia",
+       "distractores": [
+        "Esaú nunca conoció a Dios",
+        "Dios lo rechazó sin motivo alguno",
+        "Dios decide todo sin considerar la obediencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "Los dones de la gracia son gratuitos para todos.",
+       "pergamino": "Paráfrasis del capítulo 19: No hubo elección arbitraria de parte de Dios para excluir a Esaú; sus dones son gratuitos, y nadie perece sino por su propia elección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 7:21, ¿quién entrará en el reino?",
+       "respuestaCorrecta": "Quien obedece al Padre",
+       "distractores": [
+        "El que repite Señor, Señor",
+        "El que nació en familia fiel",
+        "El que dio más ofrendas"
+       ],
+       "referencia": "Mateo 7:21",
+       "explicacion": "No basta con decir «Señor, Señor»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación de Jacob:",
+       "secuenciaCorrecta": [
+        "Quiso lograr la bendición con astucia",
+        "Su pecado produjo corrección",
+        "Luchó en el Jaboc y salió hecho otro hombre",
+        "Vivió con sencillez, veracidad y confianza en Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 19",
+       "explicacion": "La hornaza consumió lo bajo y dejó el oro verdadero.",
+       "pergamino": "Paráfrasis del capítulo 19: Jacob había buscado la bendición con engaño, sufrió las consecuencias, fue transformado en el Jaboc y en adelante vivió con sencillez y veracidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "nombre": "José en Egipto",
+   "nombreCorto": "JOSÉ ANTE FARAÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El anillo del gobernador",
+   "fuente": "Capítulo 20 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "José, fiel de esclavo a gobernador, mostró que el carácter se forma en las pruebas pequeñas.",
+   "piezaReferencia": "Génesis 41:40",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "De hijo querido a esclavo",
+     "jefe": "LA DESESPERACIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una sombra que susurra a un joven encadenado que nadie en el cielo lo recuerda.",
+      "mentira": "«Estás solo: tu padre te perdió y tu Dios te abandonó.»",
+      "comoVencerlo": "José entregó su vida al Dios de su padre y resolvió ser fiel en cualquier circunstancia."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decidió José en el camino a Egipto?",
+       "respuestaCorrecta": "Entregarse a Dios y serle fiel",
+       "distractores": [
+        "Escapar de la caravana en el desierto",
+        "Vengarse de sus hermanos algún día",
+        "Ocultar su fe para ser aceptado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Aquel día fue el punto decisivo de su vida.",
+       "pergamino": "Paráfrasis del capítulo 20: Al pensar en el Dios de su padre, José se entregó por completo al Señor y resolvió ser fiel como súbdito del Rey de los cielos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 39:2):\n«Mas Jehová fué con José, y fué varón ____: y estaba en la casa de su señor el…»",
+       "respuestaCorrecta": "prosperado",
+       "distractores": [
+        "abandonado",
+        "desterrado",
+        "despreciado"
+       ],
+       "referencia": "Génesis 39:2",
+       "explicacion": "Jehová estaba con él en casa de su amo egipcio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vio José la ruina de su situación, según el capítulo?",
+       "respuestaCorrecta": "Como una escuela que lo corregía",
+       "distractores": [
+        "Como un castigo sin sentido",
+        "Como un destino que no podía cambiar",
+        "Como una prueba que Dios ignoraba"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "En pocas horas aprendió lo que de otra manera le habría tomado años.",
+       "pergamino": "Paráfrasis del capítulo 20: La calamidad lo transformó de niño mimado en hombre reflexivo y sereno; en pocas horas aprendió lo que de otro modo le habría costado años."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué puesto sirvió José a Potifar, según Génesis 39:6?",
+       "respuestaCorrecta": "Mayordomo de la casa",
+       "distractores": [
+        "Guardia armado del palacio",
+        "Cocinero personal del rey",
+        "Maestro de los hijos del amo"
+       ],
+       "referencia": "Génesis 39:6",
+       "explicacion": "Potifar solo sabía del pan que comía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los primeros pasos de José en Egipto:",
+       "secuenciaCorrecta": [
+        "Fue vendido por sus hermanos a mercaderes",
+        "Lloró al ver las colinas de su hogar",
+        "Entregó su vida al Dios de su padre",
+        "Sirvió con fidelidad a Potifar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "La fe de José se afirmó en el sufrimiento.",
+       "pergamino": "Paráfrasis del capítulo 20: José fue vendido, lloró por su padre, se entregó a Dios y sirvió con fidelidad en la casa de Potifar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La tentación y la cárcel",
+     "jefe": "LA TENTADORA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una mujer poderosa que ofrece favores y amenaza con la ruina a un joven esclavo.",
+      "mentira": "«Nadie te ve: cede y tendrás favor, resiste y lo perderás todo.»",
+      "comoVencerlo": "José recordó que Dios lo veía: «¿Cómo haría yo este grande mal y pecaría contra Dios?»."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué razón dio José para resistir la tentación?",
+       "respuestaCorrecta": "Pecar contra Dios",
+       "distractores": [
+        "Temía que los egipcios lo descubrieran",
+        "Quería evitar un castigo del rey",
+        "Esperaba un ascenso por su rechazo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Pensó primero en Dios, no en las consecuencias.",
+       "pergamino": "Paráfrasis del capítulo 20: José no quiso traicionar la confianza de su amo terrenal, y sobre todo dijo que no pecaría contra Dios, fueran cuales fueran las consecuencias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 39:9):\n«…haría yo este grande mal, y pecaría contra ____?»",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "Faraón",
+        "Potifar",
+        "Egipto"
+       ],
+       "referencia": "Génesis 39:9",
+       "explicacion": "¿Cómo haría yo este grande mal?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recuerdo ayuda a no pecar, según el capítulo?",
+       "respuestaCorrecta": "Que Dios ve y anota cada acto",
+       "distractores": [
+        "Que las leyes humanas siempre castigan",
+        "Que nadie sabrá lo que hacemos",
+        "Que el pecado oculto no cuenta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "No hay medianoche que sea cortina para el culpable.",
+       "pergamino": "Paráfrasis del capítulo 20: Dondequiera que estemos y hagamos lo que hagamos, estamos en la presencia de Dios; cada acto, palabra y pensamiento queda anotado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el Salmo 105:18, ¿qué sufrió José?",
+       "respuestaCorrecta": "Grillos en sus pies",
+       "distractores": [
+        "Fue azotado en la plaza de Egipto",
+        "Fue desterrado a una isla lejana",
+        "Fue vendido de nuevo a otros amos"
+       ],
+       "referencia": "Salmos 105:18",
+       "explicacion": "Hasta que se cumplió la palabra de Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la prueba de José:",
+       "secuenciaCorrecta": [
+        "La esposa de Potifar lo tentó",
+        "José respondió pensando primero en Dios",
+        "Ella lo acusó falsamente",
+        "José fue encerrado en la cárcel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Sufrió por su integridad.",
+       "pergamino": "Paráfrasis del capítulo 20: José rehusó pecar, y su tentadora se vengó acusándolo falsamente; por eso fue encerrado en prisión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Escuela de la aflicción",
+     "jefe": "LA INGRATITUD",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre libre que sonríe y olvida a quien le mostró bondad en la prisión.",
+      "mentira": "«Nadie recordará tus favores: sé duro y piensa solo en ti.»",
+      "comoVencerlo": "José ayudó a los presos y confió su caso a Dios, sin amargarse por el olvido."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo actuó José en la prisión?",
+       "respuestaCorrecta": "Alivió las penas de los demás",
+       "distractores": [
+        "Se aisló y se volvió sombrío",
+        "Planeó su fuga con los presos",
+        "Guardó rencor contra sus amos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "No caviló en sus perjuicios.",
+       "pergamino": "Paráfrasis del capítulo 20: José olvidó sus penas y trató de aliviar las ajenas; ganó la confianza del carcelero y se le confió el cuidado de todos los presos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 40:8):\n«…Entonces les dijo José: ¿No son de Dios las ____? Contádmelo ahora.»",
+       "respuestaCorrecta": "declaraciones",
+       "distractores": [
+        "interpretaciones",
+        "enseñanzas",
+        "revelaciones"
+       ],
+       "referencia": "Génesis 40:8",
+       "explicacion": "¿No son de Dios las declaraciones?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le pasó a José después de que el copero fue restituido?",
+       "respuestaCorrecta": "Fue olvidado por dos años más",
+       "distractores": [
+        "Fue puesto en libertad de inmediato",
+        "Fue premiado por el rey con joyas",
+        "Fue enviado de regreso a Canaán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Su esperanza se desvaneció poco a poco.",
+       "pergamino": "Paráfrasis del capítulo 20: El copero ya no se acordó de su benefactor, y José permaneció preso otros dos años, soportando también el aguijón de la ingratitud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 40:23, ¿qué hizo el copero principal?",
+       "respuestaCorrecta": "Se olvidó de José",
+       "distractores": [
+        "Habló a Faraón en su favor",
+        "Pagó su fianza a los carceleros",
+        "Mandó a buscarlo a la prisión"
+       ],
+       "referencia": "Génesis 40:23",
+       "explicacion": "La mano de Dios abriría la puerta a su tiempo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los sucesos con los siervos del rey:",
+       "secuenciaCorrecta": [
+        "El panadero y el copero fueron encerrados",
+        "José notó su tristeza y les preguntó",
+        "Interpretó sus sueños con ayuda de Dios",
+        "El copero volvió al palacio y olvidó a José"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Dios usaba la prisión como escuela.",
+       "pergamino": "Paráfrasis del capítulo 20: José, atento a los demás, interpretó los sueños de los dos siervos del rey; el copero fue restituido pero se olvidó de él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Gobernador de Egipto",
+     "jefe": "EL ORGULLO DEL PODER",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un trono brillante que invita al prisionero recién ascendido a olvidar su origen.",
+      "mentira": "«Ya llegaste: ahora el honor es tuyo y no hace falta ya depender de Dios.»",
+      "comoVencerlo": "José atribuyó a Dios toda sabiduría y mantuvo la misma fidelidad en el palacio que en la celda."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Faraón de José ante sus consejeros?",
+       "respuestaCorrecta": "Que en él había espíritu de Dios",
+       "distractores": [
+        "Que era el mejor mago de su reino",
+        "Que debía volver a la prisión",
+        "Que era un espía de Canaán"
+       ],
+       "referencia": "Génesis 41:38",
+       "explicacion": "La sabiduría de José convenció al rey."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 41:16):\n«…diciendo: No está en mí; Dios será el que ____ paz á Faraón.»",
+       "respuestaCorrecta": "responda",
+       "distractores": [
+        "reprenda",
+        "despierte",
+        "castigue"
+       ],
+       "referencia": "Génesis 41:16",
+       "explicacion": "No está en mí; Dios será el que responda paz a Faraón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «José llegó a gobernante por casualidad». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Su fidelidad en lo pequeño",
+       "distractores": [
+        "Fue una coincidencia de la suerte",
+        "Su familia compró su ascenso",
+        "Faraón lo eligió por su belleza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Ninguna tarea que cumplimos es realmente pequeña.",
+       "pergamino": "Paráfrasis del capítulo 20: José siguió el deber antes que la inclinación; la fidelidad en lo pequeño forjó un carácter capaz de soportar la prosperidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Job 28:28, ¿qué es la sabiduría?",
+       "respuestaCorrecta": "El temor del Señor",
+       "distractores": [
+        "La riqueza acumulada",
+        "El poder sobre los pueblos",
+        "El conocimiento de los magos"
+       ],
+       "referencia": "Job 28:28",
+       "explicacion": "Y apartarse del mal es la inteligencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ascenso de José:",
+       "secuenciaCorrecta": [
+        "Faraón soñó siete vacas y siete espigas",
+        "Nadie en el reino pudo interpretarlos",
+        "José anunció siete años de abundancia y siete de hambre",
+        "Faraón lo nombró gobernador de toda la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 20",
+       "explicacion": "Dios guió a José desde el calabozo hasta el trono.",
+       "pergamino": "Paráfrasis del capítulo 20: Ante los sueños de Faraón, que nadie podía interpretar, José anunció los siete años de abundancia y de hambre y fue puesto por gobernador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "nombre": "José y sus hermanos",
+   "nombreCorto": "JOSÉ Y SU FAMILIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El granero de José",
+   "fuente": "Capítulo 21 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "José perdonó a sus hermanos y los sustentó: Dios encamina a bien lo que otros planearon para mal.",
+   "piezaReferencia": "Génesis 50:20",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El hambre y los espías",
+     "jefe": "LA SOSPECHA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un velo que cubre el rostro de un hermano para que nadie lo reconozca.",
+      "mentira": "«Nunca verás en tu hermano más que a un extraño que te acusa.»",
+      "comoVencerlo": "José puso a prueba a sus hermanos para conocer si habían cambiado."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los hijos de Jacob cuando llegó el hambre a Canaán?",
+       "respuestaCorrecta": "Fueron a comprar grano",
+       "distractores": [
+        "Se mudaron a Siquem",
+        "Pidieron ayuda a Esaú",
+        "Mataron parte del ganado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "En Egipto había pan por la previsión de José.",
+       "pergamino": "Paráfrasis del capítulo 21: Al oír de la abundante provisión del rey de Egipto, diez hijos de Jacob fueron a comprar grano y se inclinaron ante el gobernador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 41:56):\n«…extensión del país. Entonces abrió José todo ____ donde había, y vendía á los Egipcios;…»",
+       "respuestaCorrecta": "granero",
+       "distractores": [
+        "pozo",
+        "campo",
+        "tributo"
+       ],
+       "referencia": "Génesis 41:56",
+       "explicacion": "José abrió los graneros y vendía a los egipcios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 42:8, ¿qué sucedió al presentarse los hermanos?",
+       "respuestaCorrecta": "José los conoció, pero ellos a él no",
+       "distractores": [
+        "Ellos lo reconocieron de inmediato",
+        "Nadie lo reconoció en el palacio",
+        "José los confundió con otros hombres"
+       ],
+       "referencia": "Génesis 42:8",
+       "explicacion": "Su nombre y su posición lo habían cambiado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué acusó José a sus hermanos de ser espías?",
+       "respuestaCorrecta": "Para probarlos",
+       "distractores": [
+        "Porque quería vengarse de ellos",
+        "Porque temía una invasión de Canaán",
+        "Porque le habían mentido sobre el precio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Quería averiguar si Benjamín aún vivía.",
+       "pergamino": "Paráfrasis del capítulo 21: Quería saber si tenían todavía el mismo espíritu arrogante y obtener noticias de su casa; notó que Benjamín no estaba entre ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el primer viaje de los hermanos:",
+       "secuenciaCorrecta": [
+        "Hubo hambre en Canaán",
+        "Diez hermanos viajaron a Egipto",
+        "José los acusó de ser espías",
+        "Dejaron a Simeón en prisión hasta volver con Benjamín"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "La prueba comenzó con la exigencia de traer a Benjamín.",
+       "pergamino": "Paráfrasis del capítulo 21: Los hermanos fueron a Egipto por el hambre, José los acusó de espías y retuvo a Simeón hasta que trajeran a Benjamín."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El arrepentimiento de los hermanos",
+     "jefe": "LA CONCIENCIA CULPABLE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que repite durante años una escena en un pozo vacío.",
+      "mentira": "«Tu culpa nunca se aclarará; escóndela para siempre.»",
+      "comoVencerlo": "Los hermanos confesaron su pecado y Judá se ofreció como fiador por Benjamín."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostraron los hermanos en la cárcel egipcia?",
+       "respuestaCorrecta": "Que habían cambiado",
+       "distractores": [
+        "Que seguían odiando a José",
+        "Que querían huir de Egipto",
+        "Que culpaban a Rubén de todo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Sufrieron tres días de amarga tristeza.",
+       "pergamino": "Paráfrasis del capítulo 21: Los años habían cambiado su carácter: ahora eran desinteresados, fieles unos a otros, consagrados a su padre y reflexionaban en sus pecados pasados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 42:21):\n«…Verdaderamente hemos pecado contra nuestro ____, que vimos la angustia de su alma cuando…»",
+       "respuestaCorrecta": "hermano",
+       "distractores": [
+        "familiares",
+        "compañero",
+        "servidores"
+       ],
+       "referencia": "Génesis 42:21",
+       "explicacion": "Verdaderamente hemos pecado contra nuestro hermano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué José lloró al oírlos hablar entre ellos?",
+       "respuestaCorrecta": "Los oyó confesar su culpa",
+       "distractores": [
+        "Se sintió enfermo por el hambre",
+        "Añoraba el palacio de Faraón",
+        "Recordó sus sueños en Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Los hermanos no sabían que él entendía su idioma.",
+       "pergamino": "Paráfrasis del capítulo 21: Los hermanos hablaron libremente creyendo que no entendía, se acusaron por su trato a José y él, conmovido, salió y lloró."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Judá para convencer a Jacob, según Génesis 43:9?",
+       "respuestaCorrecta": "Ser fiador de Benjamín",
+       "distractores": [
+        "Quedarse él en Egipto sin volver",
+        "Entregar sus bienes a Jacob",
+        "Dar a su propio hijo en prenda"
+       ],
+       "referencia": "Génesis 43:9",
+       "explicacion": "Se comprometió con su vida y su honor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la insistencia de Jacob:",
+       "secuenciaCorrecta": [
+        "Los hermanos contaron lo ocurrido en Egipto",
+        "Jacob se negó a enviar a Benjamín",
+        "Se agotó el grano y siguió la sequía",
+        "Judá se ofreció como garante y Jacob consintió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Solo la necesidad y la promesa de Judá lo persuadieron.",
+       "pergamino": "Paráfrasis del capítulo 21: Jacob rechazó al principio enviar a Benjamín, pero el hambre y la garantía de Judá lo llevaron a consentir y a orar por sus hijos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Yo soy José",
+     "jefe": "LA VENGANZA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un gobernador con el poder de aplastar a quienes lo vendieron y la copa de plata en la mano.",
+      "mentira": "«Ahora que tienes el poder, cobra cada lágrima que te hicieron derramar.»",
+      "comoVencerlo": "José vio en sus hermanos el fruto del arrepentimiento y les reveló quién era."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué ocultó José su copa de plata en el saco de Benjamín?",
+       "respuestaCorrecta": "Para probar su cariño",
+       "distractores": [
+        "Para encarcelar a Benjamín por robo",
+        "Para recuperar su joya perdida",
+        "Para castigar a Simeón por el viaje"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Quería un reconocimiento de su pecado.",
+       "pergamino": "Paráfrasis del capítulo 21: José quiso averiguar si los hermanos sentían hacia Benjamín la misma envidia que le habían mostrado a él y provocar el reconocimiento de su pecado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 45:5):\n«…pese de haberme vendido acá; que para ____ de vida me envió Dios delante de vosotros:»",
+       "respuestaCorrecta": "preservación",
+       "distractores": [
+        "condenaciones",
+        "destrucciones",
+        "persecuciones"
+       ],
+       "referencia": "Génesis 45:5",
+       "explicacion": "Para preservación de vida me envió Dios delante de vosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Judá, según Génesis 44:33?",
+       "respuestaCorrecta": "Ser siervo en lugar de él",
+       "distractores": [
+        "Que Benjamín merecía la pena",
+        "Que Jacob los perdonaría",
+        "Que escaparían de noche"
+       ],
+       "referencia": "Génesis 44:33",
+       "explicacion": "Judá estaba dispuesto a perder su libertad por su hermano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trató José a sus hermanos tras revelarse?",
+       "respuestaCorrecta": "Los consoló y los sustentó",
+       "distractores": [
+        "Los expulsó de Egipto",
+        "Los entregó a la cárcel",
+        "Los hizo esclavos de Faraón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Les dijo que Dios lo había enviado para salvar vidas.",
+       "pergamino": "Paráfrasis del capítulo 21: José los animó diciendo que Dios lo había enviado delante de ellos para darles vida, y los invitó a vivir en Gosén bajo su cuidado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reencuentro:",
+       "secuenciaCorrecta": [
+        "Se halló la copa en el saco de Benjamín",
+        "Judá se ofreció como siervo en lugar de su hermano",
+        "José dijo «Yo soy José» llorando",
+        "Los hermanos confesaron y pidieron perdón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "El amor de los hermanos probó su cambio de corazón.",
+       "pergamino": "Paráfrasis del capítulo 21: Tras hallar la copa, Judá se ofreció como siervo por Benjamín; José se reveló, y los hermanos confesaron y recibieron su perdón."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Jacob en Gosén y la bendición",
+     "jefe": "EL RESENTIMIENTO TARDÍO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz fría que susurra a los hermanos que José solo esperaba la muerte de su padre.",
+      "mentira": "«José solo esperó a que murió Jacob para vengarse.»",
+      "comoVencerlo": "José los tranquilizó: «Dios lo encaminó a bien» y los sustentó a ellos y a sus hijos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué aprendió Jacob al final de su vida, según el capítulo?",
+       "respuestaCorrecta": "Que dio fruto apacible",
+       "distractores": [
+        "Que su vida no tuvo sentido",
+        "Que Dios lo había abandonado",
+        "Que el pecado no tuvo consecuencias"
+       ],
+       "referencia": "Hebreos 12:11",
+       "explicacion": "Cada amarga experiencia cumplió su obra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 50:20):\n«…pensasteis mal sobre mí, mas Dios lo encaminó á ____, para hacer lo que vemos hoy, para mantener…»",
+       "respuestaCorrecta": "bien",
+       "distractores": [
+        "mal",
+        "odio",
+        "miedo"
+       ],
+       "referencia": "Génesis 50:20",
+       "explicacion": "Dios lo encaminó a bien."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «La Biblia solo muestra lo bueno de sus héroes». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Registra también sus pecados",
+       "distractores": [
+        "Oculta los defectos para animarnos",
+        "Los héroes nunca pecaron realmente",
+        "Solo registra los pecados de los impíos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "Ver cómo ellos se levantaron nos alienta en la lucha.",
+       "pergamino": "Paráfrasis del capítulo 21: La Biblia no hermosea a sus personajes ni oculta sus pecados; sus vidas nos sirven de aliento y de amonestación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 49:10, ¿qué tribu recibió el cetro?",
+       "respuestaCorrecta": "Judá",
+       "distractores": [
+        "Rubén",
+        "Leví",
+        "Simeón"
+       ],
+       "referencia": "Génesis 49:10",
+       "explicacion": "El cetro permanece hasta que venga Siloh."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los últimos años de la familia:",
+       "secuenciaCorrecta": [
+        "Jacob bendijo a Faraón y vivió en Gosén",
+        "Adoptó a Efraín y Manasés como suyos",
+        "Bendijo a sus doce hijos con profecías",
+        "José pidió que llevaran sus huesos a Canaán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 21",
+       "explicacion": "La fe en la promesa unió a los patriarcas hasta el final.",
+       "pergamino": "Paráfrasis del capítulo 21: Jacob vivió en Gosén, adoptó a los hijos de José, bendijo a sus doce hijos y José, al final, hizo jurar que llevarían sus huesos a Canaán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -3475,6 +3475,1159 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 10,
+   "nombre": "El primer mártir cristiano",
+   "nombreCorto": "EL PRIMER MÁRTIR CRISTIANO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El rostro de ángel",
+   "fuente": "Capítulo 10 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Esteban defendió su fe ante el Sanedrín con rostro de ángel, vio al Hijo del hombre y murió perdonando; su testimonio quedó grabado en Saulo.",
+   "piezaReferencia": "Hechos 7:56",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El sabio de los siete",
+     "jefe": "LA SOBERBIA DE LOS RABINOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Doctores de la ley seguros de vencer a un joven diácono.",
+      "mentira": "«Eres un simple diácono: no puedes vencernos.»",
+      "comoVencerlo": "Esteban habló con la sabiduría que Cristo prometió."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué tipo de persona era Esteban entre los siete?",
+       "respuestaCorrecta": "El más destacado, de piedad y fe profundas",
+       "distractores": [
+        "El más anciano y el más rico",
+        "El único que no hablaba griego",
+        "El que dirigía el reparto de bienes en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Predicaba en las sinagogas de los judíos griegos.",
+       "pergamino": "Paráfrasis del capítulo 10: Esteban era el más destacado de los siete, de profunda piedad y gran fe, y predicó entre los judíos de habla griega."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 6:10):\n«Mas no podían ____ á la sabiduría y al Espíritu con que hablaba.»",
+       "respuestaCorrecta": "resistir",
+       "distractores": [
+        "rechazar",
+        "contradecir",
+        "sobornar"
+       ],
+       "referencia": "Hechos 6:10",
+       "explicacion": "No podían ___ a la sabiduría y al Espíritu con que hablaba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa de Cristo se cumplió en él?",
+       "respuestaCorrecta": "Que daría boca y sabiduría invencibles",
+       "distractores": [
+        "Que ningún mal tocaría su cuerpo",
+        "Que viviría hasta ver su reino",
+        "Que sus enemigos se arrepentirían en aquel momento"
+       ],
+       "referencia": "Lucas 21:15",
+       "explicacion": "Los opositores no podrían resistir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionaron los sacerdotes ante su éxito?",
+       "respuestaCorrecta": "Con acerbo odio resolvieron matarlo",
+       "distractores": [
+        "Con respeto aceptaron su mensaje en aquel momento",
+        "Con temor huyeron de Jerusalén",
+        "Con calma pidieron más pruebas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "No pudieron refutarlo.",
+       "pergamino": "Paráfrasis del capítulo 10: En vez de rendirse a las pruebas, le cobraron odio y resolvieron acallar su voz matándolo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto con Esteban:",
+       "secuenciaCorrecta": [
+        "Esteban predicó en las sinagogas",
+        "Los rabinos entablaron discusiones",
+        "No pudieron resistir su sabiduría",
+        "Resolvieron acallarlo y lo apresaron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "La razón no los convenció.",
+       "pergamino": "Paráfrasis del capítulo 10: Esteban predicó, los rabinos discutieron, no pudieron resistirlo y resolvieron acallarlo y apresarlo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El falso testimonio",
+     "jefe": "EL TESTIGO COMPRADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Hombres sobornados que juran haberlo oído blasfemar.",
+      "mentira": "«Declara contra Esteban y recibirás pago.»",
+      "comoVencerlo": "Sobornaron testigos para acusarlo de blasfemia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué lo acusaron falsamente?",
+       "respuestaCorrecta": "De blasfemar contra el templo y la ley",
+       "distractores": [
+        "De robar los tesoros del templo en aquel momento",
+        "De huir de la sinagoga",
+        "De negar la existencia de Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Los testigos fueron sobornados.",
+       "pergamino": "Paráfrasis del capítulo 10: Sobornaron testigos que dijeron haberlo oído hablar contra el templo y las ordenanzas de Moisés."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 6:15):\n«…vieron su rostro como el rostro de un ____.»",
+       "respuestaCorrecta": "ángel",
+       "distractores": [
+        "profeta",
+        "santo",
+        "rey"
+       ],
+       "referencia": "Hechos 6:15",
+       "explicacion": "Vieron su rostro como el rostro de un ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién participó activamente contra Esteban?",
+       "respuestaCorrecta": "Saulo de Tarso",
+       "distractores": [
+        "Gamaliel el fariseo",
+        "Nicodemo el sanedrita",
+        "Caifás el romano"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Aportó la lógica rabínica.",
+       "pergamino": "Paráfrasis del capítulo 10: Saulo de Tarso estaba presente y tomó muy activa parte contra Esteban."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvo el rostro luminoso de Esteban?",
+       "respuestaCorrecta": "Muchos temblaron y se cubrieron el rostro",
+       "distractores": [
+        "Todos los jueces lo absolvieron",
+        "Los guardias huyeron del salón",
+        "Los jueces lo adoraron al instante en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Pero los magistrados siguieron obstinados.",
+       "pergamino": "Paráfrasis del capítulo 10: Muchos temblaron y encubrieron su rostro, pero la incredulidad de los magistrados no vaciló."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio:",
+       "secuenciaCorrecta": [
+        "Los enemigos echaron mano de Esteban",
+        "Lo llevaron ante el Sanedrín",
+        "Sobornaron testigos falsos",
+        "Su rostro brilló como el de un ángel"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "El Sanedrín lo juzgó.",
+       "pergamino": "Paráfrasis del capítulo 10: Echaron mano de Esteban, lo llevaron al Sanedrín, sobornaron testigos y su rostro brilló como el de un ángel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El discurso",
+     "jefe": "LA LEY SIN SALVACIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una confianza en ceremonias y en el templo que no salva.",
+      "mentira": "«El templo y la ley te bastan para ser salvo.»",
+      "comoVencerlo": "Esteban mostró que Cristo cumplía la historia de Israel."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué repasó Esteban ante el concilio?",
+       "respuestaCorrecta": "La historia del pueblo escogido de Dios",
+       "distractores": [
+        "Las leyes civiles de Roma",
+        "Los milagros de Jesús en Galilea en aquel momento",
+        "Las costumbres de los griegos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Demostró conocer la dispensación judía.",
+       "pergamino": "Paráfrasis del capítulo 10: Repasó la historia del pueblo escogido y mostró que Jesucristo estaba relacionado con toda ella."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 7:49):\n«El cielo es mi ____, y la tierra es el estrado de mis pies.…»",
+       "respuestaCorrecta": "trono",
+       "distractores": [
+        "templo",
+        "estrado",
+        "altar"
+       ],
+       "referencia": "Hechos 7:49",
+       "explicacion": "El cielo es mi ___, y la tierra es el estrado de mis pies."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué profeta de Cristo citó Esteban, según Moisés?",
+       "respuestaCorrecta": "Un profeta como él, al que oirían",
+       "distractores": [
+        "Un rey de la casa de David",
+        "Un sacerdote al estilo de Aarón en aquel momento",
+        "Un juez que castigaría a Israel"
+       ],
+       "referencia": "Hechos 7:37",
+       "explicacion": "Lo relacionó con el Mesías."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reproche lanzó a sus jueces?",
+       "respuestaCorrecta": "Resistían siempre al Espíritu Santo",
+       "distractores": [
+        "Ignoraban las leyes de Roma",
+        "Olvidaban la tradición de los ancianos",
+        "Habían abandonado el templo"
+       ],
+       "referencia": "Hechos 7:51",
+       "explicacion": "Duros de cerviz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el discurso de Esteban:",
+       "secuenciaCorrecta": [
+        "Repasó la historia de Israel",
+        "Citó la promesa del profeta como Moisés",
+        "Habló de Dios y el templo",
+        "Reprochó la resistencia al Espíritu"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Terminó abruptamente.",
+       "pergamino": "Paráfrasis del capítulo 10: Repasó la historia, citó la promesa de Moisés, habló del templo y reprochó la resistencia al Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La visión y la muerte",
+     "jefe": "LA IRA ASESINA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una furia que tapa los oídos para no oír la verdad.",
+      "mentira": "«Cállalo antes de que digan la verdad.»",
+      "comoVencerlo": "Esteban vio la gloria y murió perdonando."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Esteban antes de morir?",
+       "respuestaCorrecta": "Los cielos abiertos y al Hijo del hombre",
+       "distractores": [
+        "Un ángel con una espada",
+        "Una nube sobre el templo en aquel momento",
+        "Una luz sobre Damasco"
+       ],
+       "referencia": "Hechos 7:56",
+       "explicacion": "Cristo se levantaba como para sostenerlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 7:60):\n«…rodillas, clamó á gran voz: Señor, no les ____ este pecado. Y habiendo dicho esto,…»",
+       "respuestaCorrecta": "imputes",
+       "distractores": [
+        "perdones",
+        "cuentes",
+        "olvides"
+       ],
+       "referencia": "Hechos 7:60",
+       "explicacion": "Señor, no les ___ este pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Esteban al ser apedreado?",
+       "respuestaCorrecta": "Señor Jesús, recibe mi espíritu",
+       "distractores": [
+        "Padre, vindica mi nombre",
+        "Señor, destruye a mis enemigos",
+        "Dios, libra mi alma de la muerte"
+       ],
+       "referencia": "Hechos 7:59",
+       "explicacion": "Oró de rodillas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué impresionó mucho a Saulo del martirio?",
+       "respuestaCorrecta": "El resplandor y la constancia del mártir",
+       "distractores": [
+        "La riqueza de los acusados",
+        "El silencio de los apóstoles en aquel momento",
+        "La rapidez de la condena"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "No podía borrarlo de su memoria.",
+       "pergamino": "Paráfrasis del capítulo 10: El martirio produjo convicción en Saulo, que no podía borrar de su memoria la fe y el resplandor de Esteban."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la muerte de Esteban:",
+       "secuenciaCorrecta": [
+        "Vio los cielos abiertos",
+        "Los jueces se taparon los oídos",
+        "Lo echaron fuera y lo apedrearon",
+        "Oró por sus verdugos y durmió"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 10",
+       "explicacion": "Murió en paz.",
+       "pergamino": "Paráfrasis del capítulo 10: Vio los cielos abiertos, los jueces se taparon los oídos, lo apedrearon y él oró por sus verdugos y durmió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "nombre": "El evangelio en Samaria",
+   "nombreCorto": "EL EVANGELIO EN SAMARIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El pozo de Samaria",
+   "fuente": "Capítulo 11 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "La persecución dispersó a los creyentes y llevó el evangelio a Samaria y a un tesorero etíope; todo creyente es llamado a anunciar el mensaje.",
+   "piezaReferencia": "Hechos 8:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La dispersión",
+     "jefe": "LA COMODIDAD DE JERUSALÉN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un deseo de quedarse a proteger lo ya ganado.",
+      "mentira": "«Quédense en Jerusalén; ya hicieron bastante.»",
+      "comoVencerlo": "Dios permitió la persecución para extender el evangelio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los dispersos por la persecución?",
+       "respuestaCorrecta": "Iban anunciando la palabra por todas partes",
+       "distractores": [
+        "Se escondían en el desierto",
+        "Volvían a sus oficios en silencio en aquel momento",
+        "Huían a Roma en busca de ayuda"
+       ],
+       "referencia": "Hechos 8:4",
+       "explicacion": "La persecución dio impulso a la obra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 8:5):\n«Entonces Felipe, descendiendo á la ciudad de Samaria, les predicaba á ____.»",
+       "respuestaCorrecta": "Cristo",
+       "distractores": [
+        "Moisés",
+        "el Mesías",
+        "la ley"
+       ],
+       "referencia": "Hechos 8:5",
+       "explicacion": "Felipe descendió a Samaria y les predicaba a ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué permitió Dios la persecución?",
+       "respuestaCorrecta": "Para dispersar a sus representantes a otros lugares",
+       "distractores": [
+        "Para probar la fe de los diáconos desde el principio",
+        "Para castigar a los helenistas",
+        "Para que Roma interviniera"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Corrían el riesgo de quedarse en Jerusalén.",
+       "pergamino": "Paráfrasis del capítulo 11: Dios permitió que fueran perseguidos para dispersar a sus representantes, donde pudieran trabajar para otros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Nicodemo tras la cruz?",
+       "respuestaCorrecta": "Salió en defensa de la iglesia y se hizo pobre",
+       "distractores": [
+        "Se alejó de los discípulos con miedo en aquel momento",
+        "Pidió más pruebas del milagro",
+        "Huyó con José a Samaria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Antes visitaba a Jesús de noche.",
+       "pergamino": "Paráfrasis del capítulo 11: Libre de cautela, estimuló la fe de los discípulos, empleó su riqueza en la iglesia y llegó a ser pobre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de Nicodemo:",
+       "secuenciaCorrecta": [
+        "Visitó a Jesús de noche",
+        "Defendió a Cristo en el Sanedrín",
+        "Sufragó con José la sepultura",
+        "Defendió la fe con osadía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Su valor creció.",
+       "pergamino": "Paráfrasis del capítulo 11: Visitó a Jesús de noche, lo defendió en el Sanedrín, sufragó con José la sepultura y defendió la fe con osadía."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Samaria recibe el mensaje",
+     "jefe": "EL PREJUICIO ANTIGUO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Enemistad antigua entre judíos y samaritanos.",
+      "mentira": "«Con los samaritanos no se trata ni se predica.»",
+      "comoVencerlo": "Felipe predicó en Samaria y hubo gran gozo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió la gente de Samaria a Felipe?",
+       "respuestaCorrecta": "Escuchó atenta y unánime",
+       "distractores": [
+        "Lo expulsó de la ciudad en aquel momento",
+        "Lo ignoró durante días",
+        "Lo apedreó en la plaza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Veían las señales que hacía.",
+       "pergamino": "Paráfrasis del capítulo 11: Las gentes escuchaban atentamente unánimes lo que decía Felipe, oyendo y viendo las señales que hacía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 8:8):\n«Así que había gran ____ en aquella ciudad.»",
+       "respuestaCorrecta": "gozo",
+       "distractores": [
+        "temor",
+        "silencio",
+        "tumulto"
+       ],
+       "referencia": "Hechos 8:8",
+       "explicacion": "Hubo gran ___ en aquella ciudad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué fruto había dado el mensaje de Cristo en Sicar?",
+       "respuestaCorrecta": "Muchos samaritanos creyeron en él",
+       "distractores": [
+        "Nadie quiso escucharlo",
+        "Lo expulsaron del pueblo en aquel momento",
+        "Solo la mujer creyó"
+       ],
+       "referencia": "Juan 4:29",
+       "explicacion": "La samaritana fue a avisar a los demás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comprendieron entonces los apóstoles?",
+       "respuestaCorrecta": "El alcance de «hasta lo último de la tierra»",
+       "distractores": [
+        "Que Samaria era un desvío",
+        "Que Jerusalén bastaba",
+        "Que los gentiles no se salvarían en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Felipe pidió ayuda.",
+       "pergamino": "Paráfrasis del capítulo 11: Los apóstoles comprendieron más plenamente las palabras: me seréis testigos en Jerusalén, Judea, Samaria y hasta lo último de la tierra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la expansión del evangelio:",
+       "secuenciaCorrecta": [
+        "Cristo habló a la samaritana",
+        "Felipe predicó en Samaria",
+        "Los apóstoles enviaron ayuda",
+        "Se cumplió la promesa de ser testigos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "El plan avanzaba.",
+       "pergamino": "Paráfrasis del capítulo 11: Cristo habló a la samaritana, Felipe predicó, los apóstoles enviaron ayuda y se cumplió la promesa de ser testigos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El etíope",
+     "jefe": "EL VELO DE LA PROFECÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una Escritura leída sin quien la explique.",
+      "mentira": "«Lee solo y no preguntes a nadie.»",
+      "comoVencerlo": "Felipe explicó Isaías 53 al etíope."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era el hombre en el carro?",
+       "respuestaCorrecta": "Un tesorero de la reina de Etiopía",
+       "distractores": [
+        "Un soldado romano de Gaza",
+        "Un mercader griego de Tiro en aquel momento",
+        "Un sacerdote de Samaria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Leía al profeta Isaías.",
+       "pergamino": "Paráfrasis del capítulo 11: Era un etíope, eunuco, puesto sobre los tesoros de Candace, que había venido a adorar a Jerusalén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 8:30):\n«Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿____ lo que lees?»",
+       "respuestaCorrecta": "entiendes",
+       "distractores": [
+        "crees",
+        "recuerdas",
+        "ves"
+       ],
+       "referencia": "Hechos 8:30",
+       "explicacion": "Felipe preguntó: ¿___ lo que lees?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió el etíope a Felipe?",
+       "respuestaCorrecta": "¿Cómo podré, si alguno no me enseñare?",
+       "distractores": [
+        "Ya lo entiendo todo bien",
+        "Déjame solo con mi libro",
+        "Dime cuánto cuesta aprender en aquel momento"
+       ],
+       "referencia": "Hechos 8:31",
+       "explicacion": "Le rogó que subiera al carro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le anunció Felipe desde ese pasaje?",
+       "respuestaCorrecta": "El evangelio de Jesús",
+       "distractores": [
+        "La ley de los sacrificios",
+        "La historia de Etiopía",
+        "Los deberes del tesorero"
+       ],
+       "referencia": "Hechos 8:35",
+       "explicacion": "Comenzando desde Isaías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro:",
+       "secuenciaCorrecta": [
+        "Un ángel envió a Felipe",
+        "Felipe se acercó al carro",
+        "Explicó la profecía de Isaías",
+        "El etíope se bautizó y siguió gozoso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Se cumplió el plan de Dios.",
+       "pergamino": "Paráfrasis del capítulo 11: Un ángel envió a Felipe, se acercó al carro, explicó Isaías y el etíope se bautizó y siguió gozoso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Todos somos enviados",
+     "jefe": "EL OCIOSO EN LA PLAZA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un creyente que se excusa por no ser pastor ordenado.",
+      "mentira": "«Predicar es solo tarea del ministro.»",
+      "comoVencerlo": "Todo creyente es llamado a invitar al mundo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Sobre quién recae el deber de salir a predicar?",
+       "respuestaCorrecta": "Sobre todo el que ha recibido a Cristo",
+       "distractores": [
+        "Solo sobre el pastor ordenado en aquel momento",
+        "Solo sobre los ancianos",
+        "Solo sobre los misioneros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "La invitación es para toda la iglesia.",
+       "pergamino": "Paráfrasis del capítulo 11: Todo el que ha recibido a Cristo está llamado a trabajar por la salvación de sus prójimos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 22:17):\n«Y el Espíritu y la Esposa dicen: ____. Y el que oye, diga: Ven. Y el que tiene…»",
+       "respuestaCorrecta": "Ven",
+       "distractores": [
+        "Ve",
+        "Oye",
+        "Cree"
+       ],
+       "referencia": "Apocalipsis 22:17",
+       "explicacion": "El Espíritu y la Esposa dicen: ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pregunta hace Cristo a los ociosos?",
+       "respuestaCorrecta": "¿Por qué estáis aquí todo el día ociosos?",
+       "distractores": [
+        "¿Quién te envió a la viña?",
+        "¿Cuánto pagaron por vuestro trabajo? en aquel momento",
+        "¿Dónde está vuestro Señor?"
+       ],
+       "referencia": "Mateo 20:6",
+       "explicacion": "Los llama a su viña."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrirá cuando cada miembro trabaje?",
+       "respuestaCorrecta": "El mundo será amonestado y vendrá Cristo",
+       "distractores": [
+        "Cesará toda persecución",
+        "Los pastores dejarán de trabajar en aquel momento",
+        "Se levantará un reino terrenal"
+       ],
+       "referencia": "Mateo 24:14",
+       "explicacion": "Entonces vendrá el fin."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la misión de la iglesia:",
+       "secuenciaCorrecta": [
+        "Todo creyente recibe la comisión",
+        "Cada miembro trabaja según su capacidad",
+        "Se ayuda a los campos necesitados",
+        "El mundo es amonestado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 11",
+       "explicacion": "Cristo vuelve.",
+       "pergamino": "Paráfrasis del capítulo 11: Todo creyente recibe la comisión, cada miembro trabaja, se ayuda a los campos necesitados y el mundo es amonestado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "nombre": "De perseguidor a discípulo",
+   "nombreCorto": "DE PERSEGUIDOR A DISCÍPULO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La luz de Damasco",
+   "fuente": "Capítulo 12 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Saulo, perseguidor celoso, fue detenido por Cristo en el camino a Damasco; Ananías lo bautizó y Dios lo escogió como instrumento para los gentiles.",
+   "piezaReferencia": "Hechos 9:15",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El celo equivocado",
+     "jefe": "EL FARISEO PERSEGUIDOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un joven rabino brillante, convencido de defender a Dios.",
+      "mentira": "«Estás defendiendo la verdadera fe.»",
+      "comoVencerlo": "Saulo sofocó su conciencia y siguió a los sacerdotes."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se describía Saulo a sí mismo?",
+       "respuestaCorrecta": "Hebreo de hebreos, fariseo y perseguidor",
+       "distractores": [
+        "Gentil educado en Atenas en aquel momento",
+        "Sacerdote del templo",
+        "Soldado romano"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Era de la tribu de Benjamín.",
+       "pergamino": "Paráfrasis del capítulo 12: Era del linaje de Israel, tribu de Benjamín, hebreo de hebreos, fariseo y perseguidor de la iglesia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:1):\n«Y Saulo, respirando aún ____ y muerte contra los discípulos del Señor,…»",
+       "respuestaCorrecta": "amenazas",
+       "distractores": [
+        "alabanzas",
+        "promesas",
+        "oraciones"
+       ],
+       "referencia": "Hechos 9:1",
+       "explicacion": "Respirando aún ___ y muerte contra los discípulos del Señor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dudas tuvo Saulo tras la muerte de Esteban?",
+       "respuestaCorrecta": "Dudó de la justicia de su causa",
+       "distractores": [
+        "Dudó de su ciudadanía en aquel momento",
+        "Dudó del Sanedrín",
+        "Dudó de ir a Damasco"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Pero consultó a los sacerdotes.",
+       "pergamino": "Paráfrasis del capítulo 12: Las evidencias de Dios con el mártir lo indujeron a dudar de la causa que defendía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo resolvió Saulo esa duda?",
+       "respuestaCorrecta": "Confiando en los sacerdotes y rabinos",
+       "distractores": [
+        "Leyendo las profecías él mismo en aquel momento",
+        "Huyendo de Jerusalén",
+        "Hablando con los discípulos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Su orgullo y prejuicios prevalecieron.",
+       "pergamino": "Paráfrasis del capítulo 12: Los argumentos de los sacerdotes lo convencieron y se rebeló contra la voz de la conciencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el celo de Saulo:",
+       "secuenciaCorrecta": [
+        "Participó en la muerte de Esteban",
+        "Dudó de su causa",
+        "Se afirmó con los sacerdotes",
+        "Pidió cartas para Damasco"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Fue a perseguir.",
+       "pergamino": "Paráfrasis del capítulo 12: Participó en la muerte de Esteban, dudó, se afirmó con los sacerdotes y pidió cartas para Damasco."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La luz en el camino",
+     "jefe": "LA CEGUERA ESPIRITUAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una convicción sincera pero equivocada.",
+      "mentira": "«Tu certeza prueba que tienes razón.»",
+      "comoVencerlo": "Cristo se reveló y Saulo comprendió su error."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Saulo cerca de Damasco?",
+       "respuestaCorrecta": "Una luz del cielo más brillante que el sol",
+       "distractores": [
+        "Un ángel con una espada desde el principio",
+        "Un carro de fuego",
+        "Una nube oscura"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Cayó postrado en tierra.",
+       "pergamino": "Paráfrasis del capítulo 12: Súbitamente vio una luz del cielo que sobrepujaba el resplandor del sol y cayó al suelo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:4):\n«Y cayendo en tierra, oyó una voz que le decía: Saulo, Saulo, ¿por qué me ____?»",
+       "respuestaCorrecta": "persigues",
+       "distractores": [
+        "enseñas",
+        "buscas",
+        "rechazas más"
+       ],
+       "referencia": "Hechos 9:4",
+       "explicacion": "Saulo, Saulo, ¿por qué me ___?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió la voz a la pregunta «¿Quién eres?»",
+       "respuestaCorrecta": "Yo soy Jesús a quien tú persigues",
+       "distractores": [
+        "Yo soy el ángel de Jehová en aquel momento",
+        "Yo soy el Dios de Abraham",
+        "Yo soy tu juez"
+       ],
+       "referencia": "Hechos 9:5",
+       "explicacion": "Cristo se identificó con su pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comprendió Saulo en ese instante?",
+       "respuestaCorrecta": "Que perseguía a Cristo y hacía obra de Satanás",
+       "distractores": [
+        "Que Jesús era un profeta más desde el principio",
+        "Que había cumplido la ley",
+        "Que debía huir de Damasco"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Las profecías se le abrieron.",
+       "pergamino": "Paráfrasis del capítulo 12: Vio que al perseguir a los seguidores de Jesús hacía obra de Satanás y que Jesús era el Mesías."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro con Cristo:",
+       "secuenciaCorrecta": [
+        "Una luz lo rodeó",
+        "Cayó postrado en tierra",
+        "Oyó la voz de Jesús",
+        "Preguntó qué debía hacer"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Quedó ciego.",
+       "pergamino": "Paráfrasis del capítulo 12: Una luz lo rodeó, cayó postrado, oyó la voz de Jesús y preguntó qué debía hacer."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La ceguera y la oración",
+     "jefe": "EL ORGULLO QUEBRANTADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una soberbia humillada que ahora necesita ayuda.",
+      "mentira": "«Resuelve tu vida solo, sin la iglesia.»",
+      "comoVencerlo": "Saulo oró y esperó la dirección de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó el Señor a Saulo?",
+       "respuestaCorrecta": "Entrar en la ciudad y esperar instrucciones",
+       "distractores": [
+        "Volver a Jerusalén",
+        "Predicar en Damasco de inmediato en aquel momento",
+        "Escribir a los apóstoles"
+       ],
+       "referencia": "Hechos 9:6",
+       "explicacion": "Se le diría lo que debía hacer."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:18):\n«Y luego le cayeron de los ojos como ____, y recibió al punto la vista: y levantándose,…»",
+       "respuestaCorrecta": "escamas",
+       "distractores": [
+        "sombras",
+        "vendas",
+        "velos"
+       ],
+       "referencia": "Hechos 9:18",
+       "explicacion": "Le cayeron de los ojos como ___ y recibió la vista."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pensó Saulo de su ceguera?",
+       "respuestaCorrecta": "Que era castigo por perseguir a los santos",
+       "distractores": [
+        "Que era un engaño de los discípulos en aquel momento",
+        "Que era una enfermedad",
+        "Que pasaría pronto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Palpaba en tinieblas.",
+       "pergamino": "Paráfrasis del capítulo 12: Creyó que su ceguera era el castigo de Dios por su cruel persecución de los seguidores de Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde estaba hospedado Saulo en Damasco?",
+       "respuestaCorrecta": "En casa de Judas, en la calle Derecha",
+       "distractores": [
+        "En la sinagoga de Damasco en aquel momento",
+        "En casa de Ananías",
+        "En el templo de Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Oraba y suplicaba.",
+       "pergamino": "Paráfrasis del capítulo 12: Continuaba orando en la casa de Judas, en la calle que se llama la Derecha."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la humillación de Saulo:",
+       "secuenciaCorrecta": [
+        "Quedó ciego tras la luz",
+        "Lo llevaron de la mano a Damasco",
+        "Oró y suplicó en casa de Judas",
+        "Esperó la visita de Ananías"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Dios lo preparaba.",
+       "pergamino": "Paráfrasis del capítulo 12: Quedó ciego, lo llevaron de la mano a Damasco, oró en casa de Judas y esperó a Ananías."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Ananías y la iglesia",
+     "jefe": "EL TEMOR DE ANANÍAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un discípulo que duda de acercarse al antiguo perseguidor.",
+      "mentira": "«No vayas: ese hombre es peligroso.»",
+      "comoVencerlo": "Dios envió a Ananías y puso a Saulo en relación con la iglesia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué dudó Ananías?",
+       "respuestaCorrecta": "Conocía los males que Saulo había hecho",
+       "distractores": [
+        "No conocía la calle Derecha en aquel momento",
+        "Temía a los romanos",
+        "Estaba enfermo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Era un perseguidor temible.",
+       "pergamino": "Paráfrasis del capítulo 12: Había oído a muchos acerca de los males que Saulo hizo a los santos y de su facultad para prender."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 9:15):\n«Y le dijo el Señor: Ve: porque ____ escogido me es éste, para que lleve…»",
+       "respuestaCorrecta": "instrumento",
+       "distractores": [
+        "siervo",
+        "vaso",
+        "profeta de Dios"
+       ],
+       "referencia": "Hechos 9:15",
+       "explicacion": "Ve: porque ___ escogido me es éste."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué fue escogido Saulo?",
+       "respuestaCorrecta": "Para llevar su nombre ante gentiles y reyes",
+       "distractores": [
+        "Para gobernar Jerusalén",
+        "Para escribir la ley nueva en aquel momento",
+        "Para fundar un templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Y ante los hijos de Israel.",
+       "pergamino": "Paráfrasis del capítulo 12: El Señor lo escogió para que llevara su nombre ante los gentiles, los reyes y los hijos de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Ananías al llegar?",
+       "respuestaCorrecta": "Puso las manos sobre él y lo llamó hermano",
+       "distractores": [
+        "Lo reprendió por sus pecados en aquel momento",
+        "Lo llevó a la sinagoga",
+        "Lo envió a Jerusalén"
+       ],
+       "referencia": "Hechos 9:17",
+       "explicacion": "Saulo recibió la vista y el Espíritu."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la conversión de Saulo:",
+       "secuenciaCorrecta": [
+        "Cristo se le reveló en el camino",
+        "Ananías recibió una visión",
+        "Ananías puso las manos sobre Saulo",
+        "Saulo fue bautizado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 12",
+       "explicacion": "Se unió a la iglesia.",
+       "pergamino": "Paráfrasis del capítulo 12: Cristo se le reveló, Ananías recibió una visión, le impuso las manos y Saulo fue bautizado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

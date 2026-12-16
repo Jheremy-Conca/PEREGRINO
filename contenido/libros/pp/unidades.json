@@ -24328,6 +24328,1156 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 64,
+   "nombre": "David fugitivo",
+   "nombreCorto": "DAVID FUGITIVO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La ventana de Mical",
+   "fuente": "Capítulo 64 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Perseguido por los celos de Saúl, David escapó por una ventana y halló refugio en Samuel, en Nob y en la cueva de Adulam.",
+   "piezaReferencia": "1 Samuel 22:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los celos del rey",
+     "jefe": "EL DEMONIO DE LOS CELOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una envidia que envenena al rey cuando oye alabar a otro más que a él.",
+      "mentira": "«Si el pueblo ama a otro, tu trono está perdido.»",
+      "comoVencerlo": "Quien vive para agradar a los hombres no está seguro."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sintió Saúl al oír el canto de las mujeres?",
+       "respuestaCorrecta": "Celos y enojo",
+       "distractores": [
+        "Gozo y gratitud por la victoria",
+        "Orgullo por su fiel general",
+        "Temor de que lo olvidaran"
+       ],
+       "referencia": "1 Samuel 18:7",
+       "explicacion": "Prefirió a Saúl sus miles, pero David sus diez miles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 18:1):\n«…hablar con Saúl, el alma de Jonathán fué ____ con la de David, y amólo Jonathán como…»",
+       "respuestaCorrecta": "ligada",
+       "distractores": [
+        "separada",
+        "dividida",
+        "enemistada"
+       ],
+       "referencia": "1 Samuel 18:1",
+       "explicacion": "El alma de Jonatán quedó unida a la de David."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué entregó Jonatán a David en su pacto?",
+       "respuestaCorrecta": "Su ropa, espada y arco",
+       "distractores": [
+        "Su corona de príncipe heredero",
+        "Un anillo de oro con su sello real",
+        "La mitad de sus tierras en Gabaa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Un pacto de hermanos.",
+       "pergamino": "Paráfrasis del capítulo 64: Jonatán se desnudó la ropa, y le dio sus vestidos, su espada, su arco y su talabarte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué temía Saúl a David?",
+       "respuestaCorrecta": "Jehová estaba con él",
+       "distractores": [
+        "Tenía un ejército más numeroso",
+        "Había sido ungido por el pueblo",
+        "Poseía el arca del pacto"
+       ],
+       "referencia": "1 Samuel 18:12",
+       "explicacion": "Y se había apartado de Saúl."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el origen del odio:",
+       "secuenciaCorrecta": [
+        "David venció a Goliat",
+        "Las mujeres cantaron sus alabanzas",
+        "Saúl sintió celos y rabia",
+        "Procuró quitarle la vida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "La envidia crece hasta el homicidio.",
+       "pergamino": "Paráfrasis del capítulo 64: David venció a Goliat, las mujeres lo alabaron, Saúl sintió celos y procuró matarlo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La lanza y la ventana",
+     "jefe": "EL REY DE LA LANZA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca que pasa de la furia al abatimiento y arroja su arma.",
+      "mentira": "«Quita de en medio a quien te hace sombra.»",
+      "comoVencerlo": "Dios desvió la lanza y salvó a su ungido."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué intentó Saúl matar a David?",
+       "respuestaCorrecta": "Con una lanza",
+       "distractores": [
+        "Con una espada afilada de guerra",
+        "Con una flecha lanzada desde lejos",
+        "Con veneno puesto en su copa"
+       ],
+       "referencia": "1 Samuel 19:10",
+       "explicacion": "Mientras David tocaba el arpa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 19:12):\n«Y descolgó Michál á David por una ____; y él se fué, y huyó, y escapóse.»",
+       "respuestaCorrecta": "ventana",
+       "distractores": [
+        "muralla",
+        "cortina",
+        "azotea"
+       ],
+       "referencia": "1 Samuel 19:12",
+       "explicacion": "Mical lo descolgó para que huyera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién desvió la lanza de Saúl?",
+       "respuestaCorrecta": "Un ángel del Señor",
+       "distractores": [
+        "Los siervos del rey",
+        "Su propia agilidad y fuerza",
+        "Jonatán con un escudo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Dios protegía a su siervo.",
+       "pergamino": "Paráfrasis del capítulo 64: El ángel del Señor desvió el arma mortal, y David escapó a su casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién acudió David primero?",
+       "respuestaCorrecta": "A Samuel en Rama",
+       "distractores": [
+        "A Nob, donde estaba el tabernáculo",
+        "A los filisteos en Gat",
+        "A la cueva de Adulam en Judá"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Allí había una escuela de profetas.",
+       "pergamino": "Paráfrasis del capítulo 64: Huyó adonde vivía Samuel, en Rama, que lo recibió sin temer el desagrado del rey."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la huida:",
+       "secuenciaCorrecta": [
+        "Saúl arrojó la lanza",
+        "David huyó a su casa",
+        "Mical lo bajó por la ventana",
+        "Se refugió con Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Dios abrió una salida.",
+       "pergamino": "Paráfrasis del capítulo 64: Saúl arrojó la lanza, David huyó a su casa, Mical lo bajó por la ventana y se refugió con Samuel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El pacto de los amigos",
+     "jefe": "LA SOMBRA DE LA CORTE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una mesa de banquete donde el lugar vacío delata las intenciones del rey.",
+      "mentira": "«Ni tu mejor amigo puede protegerte de mí.»",
+      "comoVencerlo": "Jonatán y David juraron lealtad delante de Jehová."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió David su peligro a Jonatán?",
+       "respuestaCorrecta": "Un paso de la muerte",
+       "distractores": [
+        "Saúl se había calmado por completo",
+        "No corría ningún peligro en palacio",
+        "Jonatán lo defendería con un ejército"
+       ],
+       "referencia": "1 Samuel 20:3",
+       "explicacion": "Apenas había un paso."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 133:1):\n«…gradual: de David. ¡MIRAD cuán bueno y cuán ____ es habitar los hermanos igualmente en…»",
+       "respuestaCorrecta": "delicioso",
+       "distractores": [
+        "agradecido",
+        "misterioso",
+        "imposible"
+       ],
+       "referencia": "Salmos 133:1",
+       "explicacion": "Es habitar los hermanos igualmente en uno."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Saúl a la ausencia de David?",
+       "respuestaCorrecta": "Se enfureció",
+       "distractores": [
+        "Se alegró de que descansara",
+        "Mandó una carta de disculpa",
+        "No notó que faltaba"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Y exigió ejecutarlo.",
+       "pergamino": "Paráfrasis del capítulo 64: Al saber que David no vino, su ira se desenfrenó y exigió que lo trajeran para matarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Saúl con su lanza ante Jonatán?",
+       "respuestaCorrecta": "La arrojó contra su hijo",
+       "distractores": [
+        "La clavó en el suelo y calló",
+        "Se la entregó a David como señal",
+        "La rompió y pidió perdón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Por defender a David.",
+       "pergamino": "Paráfrasis del capítulo 64: Jonatán intercedió, y Saúl arrojó contra él la lanza que había destinado a David."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la despedida:",
+       "secuenciaCorrecta": [
+        "David se escondió en el campo",
+        "Saúl notó su ausencia en la mesa",
+        "Jonatán avisó con las flechas",
+        "Los amigos se despidieron llorando"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Se separaron con un juramento.",
+       "pergamino": "Paráfrasis del capítulo 64: David se escondió, Saúl notó su ausencia, Jonatán avisó con flechas y los amigos se despidieron llorando."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Nob y Adulam",
+     "jefe": "EL ENGAÑO DEL MIEDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un temor que lleva al siervo de Dios a engañar y a desconfiar.",
+      "mentira": "«En el peligro vale cualquier mentira.»",
+      "comoVencerlo": "Dios requiere que la verdad distinga siempre a los suyos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué error cometió David ante Ahimelec?",
+       "respuestaCorrecta": "Engañó al sacerdote",
+       "distractores": [
+        "Le pidió ayuda sin explicarle nada",
+        "Se negó a recibir su pan sagrado",
+        "Lo acusó ante el rey Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Su falta de fe tuvo consecuencias.",
+       "pergamino": "Paráfrasis del capítulo 64: Dijo que el rey lo enviaba en misión secreta, y ese engaño costó la vida del sumo sacerdote."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 21:13):\n«…su habla delante de ellos, y fingióse ____ entre sus manos, y escribía en las portadas…»",
+       "respuestaCorrecta": "loco",
+       "distractores": [
+        "ciego",
+        "enfermo",
+        "débil"
+       ],
+       "referencia": "1 Samuel 21:13",
+       "explicacion": "Así engañó David a Aquis en Gat."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Doeg el edomita?",
+       "respuestaCorrecta": "Mató a los sacerdotes",
+       "distractores": [
+        "Protegió a Ahimelec con su espada",
+        "Huyó con David a la cueva",
+        "Advirtió a David del peligro"
+       ],
+       "referencia": "1 Samuel 22:18",
+       "explicacion": "Ochenta y cinco varones vestidos de efod."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes se unieron a David en Adulam?",
+       "respuestaCorrecta": "Afligidos y endeudados",
+       "distractores": [
+        "Soldados del ejército de Saúl",
+        "Sacerdotes y levitas de Israel",
+        "Príncipes de las tribus del norte"
+       ],
+       "referencia": "1 Samuel 22:2",
+       "explicacion": "Cuatrocientos hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fuga:",
+       "secuenciaCorrecta": [
+        "David pidió pan en Nob",
+        "Recibió la espada de Goliat",
+        "Fingió locura ante Aquis",
+        "Huyó a la cueva de Adulam"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 64",
+       "explicacion": "Dios lo preparaba como líder.",
+       "pergamino": "Paráfrasis del capítulo 64: David pidió pan en Nob, recibió la espada de Goliat, fingió locura ante Aquis y huyó a Adulam."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 65,
+   "nombre": "La magnanimidad de David",
+   "nombreCorto": "LA MAGNANIMIDAD DE DAVID",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La orilla del manto",
+   "fuente": "Capítulo 65 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "David perdonó dos veces la vida a Saúl y se dejó aconsejar por Abigail; así venció la venganza con mansedumbre.",
+   "piezaReferencia": "1 Samuel 24:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Amigos en el desierto",
+     "jefe": "EL DESIERTO DE ZIF",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un camino con pocos puntos luminosos, donde cada aliado cuenta.",
+      "mentira": "«Estás solo: nadie te cree ya.»",
+      "comoVencerlo": "Jonatán lo fortaleció y David cantó alabanzas."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién escapó de la matanza de Nob y se unió a David?",
+       "respuestaCorrecta": "Abiatar",
+       "distractores": [
+        "Doeg el edomita",
+        "Ahimelec el sumo sacerdote",
+        "Abner el general de Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Hijo de Ahimelec.",
+       "pergamino": "Paráfrasis del capítulo 65: Abiatar, hijo de Ahimelec, escapó y le contó a David lo que Saúl había hecho."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 23:17):\n«…y tú reinarás sobre Israel, y yo seré ____ después de ti; y aun Saúl mi padre así…»",
+       "respuestaCorrecta": "segundo",
+       "distractores": [
+        "primero",
+        "príncipe",
+        "soberano"
+       ],
+       "referencia": "1 Samuel 23:17",
+       "explicacion": "Jonatán dijo que él sería así después de David."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jonatán en su visita a David?",
+       "respuestaCorrecta": "Fortaleció su corazón",
+       "distractores": [
+        "Le entregó el trono de su padre",
+        "Le ofreció un ejército de mil hombres",
+        "Lo escondió en el palacio real"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Recordándole el plan de Dios.",
+       "pergamino": "Paráfrasis del capítulo 65: Le recordó que reinaría sobre Israel y renovaron su alianza delante de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo animó David su alma después?",
+       "respuestaCorrecta": "Cantó alabanzas",
+       "distractores": [
+        "Marchó contra los zifitas",
+        "Se rindió ante el rey Saúl",
+        "Ofreció sacrificios en Silo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Con su arpa.",
+       "pergamino": "Paráfrasis del capítulo 65: Después de la visita de Jonatán, David animó su alma con cantos de alabanza."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los sucesos:",
+       "secuenciaCorrecta": [
+        "David salvó a Keila de los filisteos",
+        "Se refugió en el desierto de Zif",
+        "Jonatán lo visitó y lo animó",
+        "Los zifitas lo delataron a Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Nunca halló descanso.",
+       "pergamino": "Paráfrasis del capítulo 65: David salvó a Keila, se refugió en Zif, Jonatán lo animó y los zifitas lo delataron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La cueva de Engadi",
+     "jefe": "EL ATAJO AL TRONO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una oportunidad que parece la mano de Dios para quitarse del medio al enemigo.",
+      "mentira": "«Dios mismo te lo entregó: aprovecha.»",
+      "comoVencerlo": "David no tocó al ungido de Jehová."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos hombres llevaba Saúl en su búsqueda?",
+       "respuestaCorrecta": "Tres mil escogidos",
+       "distractores": [
+        "Seiscientos de la tribu de Judá",
+        "Diez mil de todo Israel unido",
+        "Cuatrocientos jinetes del desierto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Contra los seiscientos de David.",
+       "pergamino": "Paráfrasis del capítulo 65: Tomó tres mil hombres escogidos de todo Israel para buscar a David."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 24:6):\n«…golpeaba, porque había cortado la orilla del ____ de Saúl.»",
+       "respuestaCorrecta": "manto",
+       "distractores": [
+        "vestido",
+        "cinturón",
+        "estandarte"
+       ],
+       "referencia": "1 Samuel 24:6",
+       "explicacion": "David cortó la orilla del ___ de Saúl y su corazón le golpeó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Saúl al hablarle David?",
+       "respuestaCorrecta": "Lloró y reconoció su error",
+       "distractores": [
+        "Ordenó prenderlo a sus soldados",
+        "Se burló de sus palabras ante todos",
+        "Huyó de la cueva sin responder"
+       ],
+       "referencia": "1 Samuel 24:17",
+       "explicacion": "Más justo eres tú que yo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué David no mató a Saúl?",
+       "respuestaCorrecta": "Era el ungido de Jehová",
+       "distractores": [
+        "Temía a los soldados de Abner",
+        "No tenía fuerza para hacerlo",
+        "Jonatán se lo había prohibido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Una voz de conciencia.",
+       "pergamino": "Paráfrasis del capítulo 65: La conciencia le dijo: no toques al ungido de Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro:",
+       "secuenciaCorrecta": [
+        "Saúl entró solo en la cueva",
+        "David cortó la orilla del manto",
+        "David se postró y habló al rey",
+        "Saúl lloró y reconoció su falta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "La bondad ablandó al rey.",
+       "pergamino": "Paráfrasis del capítulo 65: Saúl entró solo, David cortó el manto, se postró y habló, y Saúl lloró y reconoció su falta."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Nabal y Abigail",
+     "jefe": "EL RICO NECIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre brutal y mezquino que paga con insultos la protección recibida.",
+      "mentira": "«No debes nada a quien no conoces.»",
+      "comoVencerlo": "Abigail aplacó la ira de David con sabiduría."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Nabal a la petición de David?",
+       "respuestaCorrecta": "Con desprecio",
+       "distractores": [
+        "Con generosidad y gratitud",
+        "Enviando sólo pan y agua",
+        "Pidiendo disculpas por la demora"
+       ],
+       "referencia": "1 Samuel 25:10",
+       "explicacion": "¿Quién es David?"
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 25:33):\n«Y bendito sea tu ____, y bendita tú, que me has estorbado…»",
+       "respuestaCorrecta": "razonamiento",
+       "distractores": [
+        "entendimiento",
+        "agradecimiento",
+        "pensamiento"
+       ],
+       "referencia": "1 Samuel 25:33",
+       "explicacion": "David bendijo el buen ___ de Abigail."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Abigail al saber lo ocurrido?",
+       "respuestaCorrecta": "Llevó provisiones a David",
+       "distractores": [
+        "Maldijo a David ante sus siervos",
+        "Huyó sola al desierto de Parán",
+        "Escondió el ganado en las cuevas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Sin consultar a su marido.",
+       "pergamino": "Paráfrasis del capítulo 65: Cargó asnos con abastecimientos y salió al encuentro de David."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibió David el consejo de Abigail?",
+       "respuestaCorrecta": "Con gratitud",
+       "distractores": [
+        "Con enojo y desconfianza",
+        "Ignorándola y siguiendo adelante",
+        "Mandando castigar a la mujer"
+       ],
+       "referencia": "Salmos 141:5",
+       "explicacion": "La reprensión es un bálsamo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el episodio:",
+       "secuenciaCorrecta": [
+        "Nabal rechazó la petición de David",
+        "David salió armado en venganza",
+        "Abigail le salió al encuentro",
+        "David bendijo su consejo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Un acto de paz evitó la sangre.",
+       "pergamino": "Paráfrasis del capítulo 65: Nabal rechazó la petición, David salió armado, Abigail lo encontró y David bendijo su consejo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La lanza y la botija",
+     "jefe": "LA DESESPERANZA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una segunda ocasión de venganza que la fe sabe rechazar.",
+      "mentira": "«Perdonar dos veces es debilidad.»",
+      "comoVencerlo": "David volvió a respetar la vida del ungido."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo David a Abisai en el campamento?",
+       "respuestaCorrecta": "No le mates",
+       "distractores": [
+        "Hiérelo de un solo golpe ahora",
+        "Despierta a Abner y a los soldados",
+        "Llévalo vivo hasta mi campamento"
+       ],
+       "referencia": "1 Samuel 26:9",
+       "explicacion": "Nadie extiende su mano contra el ungido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 26:12):\n«…pues todos dormían: porque un profundo ____ enviado de Jehová había caído sobre…»",
+       "respuestaCorrecta": "sueño",
+       "distractores": [
+        "viento",
+        "temblor",
+        "silencio"
+       ],
+       "referencia": "1 Samuel 26:12",
+       "explicacion": "Jehová envió un profundo ___ sobre el campamento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se llevó David del lado de Saúl?",
+       "respuestaCorrecta": "La lanza y el jarro",
+       "distractores": [
+        "La corona y el cetro del rey",
+        "El arca y las tablas de la ley",
+        "La espada de Abner y su escudo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "Como prueba de su perdón.",
+       "pergamino": "Paráfrasis del capítulo 65: Tomó la lanza y la botija de agua de la cabecera del rey, y se fue sin ser visto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decidió David después?",
+       "respuestaCorrecta": "Huir a Filistea",
+       "distractores": [
+        "Entregarse al rey en Gabaa",
+        "Volver a la cueva de Adulam",
+        "Pedir ayuda a Moab y Edom"
+       ],
+       "referencia": "1 Samuel 27:1",
+       "explicacion": "Sin consultar a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la noche:",
+       "secuenciaCorrecta": [
+        "David tomó la lanza y el jarro",
+        "Gritó desde el monte a Abner",
+        "Saúl confesó: he pecado",
+        "David se fue a Gat con Aquis"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 65",
+       "explicacion": "La fe vaciló después.",
+       "pergamino": "Paráfrasis del capítulo 65: David tomó la lanza y el jarro, gritó a Abner, Saúl confesó su pecado y David se fue a Gat."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 66,
+   "nombre": "La muerte de Saúl",
+   "nombreCorto": "LA MUERTE DE SAÚL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El monte Gilboa",
+   "fuente": "Capítulo 66 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Saúl consultó a una adivina en Endor y murió en Gilboa; la Escritura prohíbe consultar a los muertos, que nada saben.",
+   "piezaReferencia": "1 Crónicas 10:13",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Silencio del cielo",
+     "jefe": "EL REY SIN RESPUESTA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un monarca asustado ante el ejército filisteo, sin profeta ni sacerdote.",
+      "mentira": "«Dios guarda silencio porque ya no le importas.»",
+      "comoVencerlo": "Saúl había cortado todos los medios de comunicación con Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde acamparon los filisteos?",
+       "respuestaCorrecta": "En Sunem",
+       "distractores": [
+        "Junto al mar Muerto en Engadi",
+        "En el valle de Ela, frente a Gat",
+        "Cerca del monte Hermón al norte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Saúl acampó al pie de Gilboa.",
+       "pergamino": "Paráfrasis del capítulo 66: Los filisteos asentaron campo en Sunem, y Saúl al pie del monte de Gilboa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 28:6):\n«…no le respondió, ni por sueños, ni por ____, ni por profetas.»",
+       "respuestaCorrecta": "Urim",
+       "distractores": [
+        "ephod",
+        "Tumim",
+        "señales"
+       ],
+       "referencia": "1 Samuel 28:6",
+       "explicacion": "Dios no respondió ni por sueños ni por ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no respondió a Saúl?",
+       "respuestaCorrecta": "Rechazó los medios divinos",
+       "distractores": [
+        "Dios estaba ocupado con David",
+        "El sacerdote no estaba presente",
+        "Su oración fue demasiado corta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Había desechado a Samuel y matado a los sacerdotes.",
+       "pergamino": "Paráfrasis del capítulo 66: Había rechazado al profeta, desterrado a David y dado muerte a los sacerdotes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba en realidad Saúl?",
+       "respuestaCorrecta": "Librarse de sus enemigos",
+       "distractores": [
+        "El perdón de su pecado",
+        "Reconciliarse con David",
+        "Dar gracias por la victoria"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "No buscaba arrepentirse.",
+       "pergamino": "Paráfrasis del capítulo 66: No buscaba el perdón ni la reconciliación con Dios, sino ser librado de sus enemigos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su angustia:",
+       "secuenciaCorrecta": [
+        "Saúl vio el ejército filisteo",
+        "Su corazón se turbó",
+        "Dios no le respondió",
+        "Buscó a una adivina en Endor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Rechazó el camino del arrepentimiento.",
+       "pergamino": "Paráfrasis del capítulo 66: Vio al ejército filisteo, se turbó, Dios no le respondió y buscó a una adivina en Endor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La adivina de Endor",
+     "jefe": "LA MENSAJERA DEL INFIERNO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una mujer que dice invocar a los muertos y revela cosas ocultas.",
+      "mentira": "«Los muertos te aconsejan desde el más allá.»",
+      "comoVencerlo": "La ley de Dios prohíbe consultar a los muertos."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice la ley sobre consultar a los muertos?",
+       "respuestaCorrecta": "Lo prohíbe",
+       "distractores": [
+        "Lo permite en tiempos de guerra",
+        "Lo permite sólo a los reyes",
+        "Lo permite con permiso del sacerdote"
+       ],
+       "referencia": "Deuteronomio 18:11",
+       "explicacion": "Es una abominación a Jehová."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 19:31):\n«…os volváis á los encantadores y á los ____: no los consultéis ensuciándoos con…»",
+       "respuestaCorrecta": "adivinos",
+       "distractores": [
+        "profetas",
+        "ancianos",
+        "sacerdotes"
+       ],
+       "referencia": "Levítico 19:31",
+       "explicacion": "No os volváis a los encantadores ni a los ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién se presentó realmente en Endor?",
+       "respuestaCorrecta": "Un espíritu engañador",
+       "distractores": [
+        "El profeta Samuel resucitado",
+        "El alma inmortal de Samuel",
+        "Un ángel enviado por Dios"
+       ],
+       "referencia": "2 Corintios 11:14",
+       "explicacion": "Satanás se hace pasar por ángel de luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la Biblia de los muertos?",
+       "respuestaCorrecta": "No saben nada",
+       "distractores": [
+        "Vigilan desde el cielo a los vivos",
+        "Aconsejan en sueños a los reyes",
+        "Hablan por medio de médiums"
+       ],
+       "referencia": "Eclesiastés 9:5",
+       "explicacion": "Su memoria es puesta en olvido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visita:",
+       "secuenciaCorrecta": [
+        "Saúl se disfrazó de noche",
+        "Llegó a la casa de la adivina",
+        "Pidió que invocara a Samuel",
+        "Oyó su sentencia de muerte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Un consuelo falso lo hundió.",
+       "pergamino": "Paráfrasis del capítulo 66: Saúl se disfrazó, llegó a Endor, pidió invocar a Samuel y oyó su sentencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La sentencia",
+     "jefe": "LA DESESPERACIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mensaje que exagera el pecado y cierra toda esperanza de perdón.",
+      "mentira": "«Ya no hay perdón para ti: acaba con todo.»",
+      "comoVencerlo": "Satanás empuja a la desesperación; Dios llama al arrepentimiento."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció la aparición a Saúl?",
+       "respuestaCorrecta": "Derrota y muerte",
+       "distractores": [
+        "Victoria total sobre los filisteos",
+        "Una larga paz para el reino",
+        "El perdón de todos sus pecados"
+       ],
+       "referencia": "1 Samuel 28:19",
+       "explicacion": "Él y sus hijos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Crónicas 10:13):\n«Así murió Saúl por su ____ con que prevaricó contra Jehová, contra…»",
+       "respuestaCorrecta": "rebelión",
+       "distractores": [
+        "vejez",
+        "soberbia",
+        "tristeza"
+       ],
+       "referencia": "1 Crónicas 10:13",
+       "explicacion": "Así murió Saúl por su ___ contra Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo le afectó la sentencia?",
+       "respuestaCorrecta": "Cayó sin fuerzas",
+       "distractores": [
+        "Se llenó de valor y de esperanza",
+        "Se arrepintió y ofreció sacrificios",
+        "Mandó matar a la adivina"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Estaba cansado y sin comer.",
+       "pergamino": "Paráfrasis del capítulo 66: Su cuerpo osciló como una encina y cayó postrado en tierra, aterrorizado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba Satanás con la predicción?",
+       "respuestaCorrecta": "Llevarlo a la desesperación",
+       "distractores": [
+        "Animarlo a pedir perdón a Dios",
+        "Reconciliarlo con David",
+        "Fortalecer su fe en la batalla"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Para que se destruyera.",
+       "pergamino": "Paráfrasis del capítulo 66: Presentó la enormidad de su pecado para destruir su valor, confundir su juicio e inducirlo a destruirse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la noche:",
+       "secuenciaCorrecta": [
+        "La adivina le dio de comer",
+        "Saúl volvió al campamento antes del alba",
+        "Israel huyó de los filisteos",
+        "Cayeron tres de sus hijos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "La profecía se cumplió.",
+       "pergamino": "Paráfrasis del capítulo 66: La adivina le dio de comer, volvió al campamento, Israel huyó y cayeron tres de sus hijos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Gilboa y Jabes",
+     "jefe": "EL FIN DEL PRIMER REY",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un rey caído sin honor, cuyo cuerpo es colgado en el muro de Betsán.",
+      "mentira": "«Quien se rebela contra Dios, triunfa.»",
+      "comoVencerlo": "Un acto noble, años antes, aseguró manos misericordiosas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo murió Saúl?",
+       "respuestaCorrecta": "Se mató con su espada",
+       "distractores": [
+        "Un arquero filisteo lo hirió",
+        "Cayó del carro en plena huida",
+        "Lo mató su escudero fiel"
+       ],
+       "referencia": "1 Samuel 31:4",
+       "explicacion": "Su escudero se negó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 31:13):\n«Y tomando sus huesos, sepultáronlos debajo de un árbol en Jabes, y ____ siete días.»",
+       "respuestaCorrecta": "ayunaron",
+       "distractores": [
+        "lloraron",
+        "celebraron",
+        "descansaron"
+       ],
+       "referencia": "1 Samuel 31:13",
+       "explicacion": "Los de Jabes sepultaron sus huesos y ___ siete días."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde pusieron los filisteos sus armas?",
+       "respuestaCorrecta": "En el templo de Astarot",
+       "distractores": [
+        "En el templo de Jehová en Silo",
+        "En el palacio del rey de Gat",
+        "Sobre la tumba del rey Saúl"
+       ],
+       "referencia": "1 Samuel 31:10",
+       "explicacion": "Atribuyeron la victoria a sus dioses."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes rescataron los cuerpos?",
+       "respuestaCorrecta": "Los de Jabes de Galaad",
+       "distractores": [
+        "Los soldados leales de David",
+        "Abner y los soldados de Israel",
+        "Los criados de la casa de Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Saúl los había librado años antes.",
+       "pergamino": "Paráfrasis del capítulo 66: Agradecidos por su liberación en años mejores, cruzaron el Jordán de noche y los rescataron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final:",
+       "secuenciaCorrecta": [
+        "Cayeron Saúl y sus hijos",
+        "Los filisteos tomaron su armadura",
+        "Colgaron los cuerpos en Betsán",
+        "Los de Jabes los sepultaron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 66",
+       "explicacion": "Terminó el reinado sin Dios.",
+       "pergamino": "Paráfrasis del capítulo 66: Cayeron Saúl y sus hijos, los filisteos tomaron su armadura, colgaron los cuerpos y los de Jabes los sepultaron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

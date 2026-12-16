@@ -19575,6 +19575,1154 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 52,
+   "nombre": "Firme hasta el fin",
+   "nombreCorto": "FIRME HASTA EL FIN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La escalera del cielo",
+   "fuente": "Capítulo 52 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Pedro, ante su martirio cercano, mostró la escalera del progreso cristiano, advirtió contra falsos doctores y burladores y reafirmó la promesa del regreso de Cristo y de cielos nuevos.",
+   "piezaReferencia": "2 Pedro 1:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La escalera de la fe",
+     "jefe": "LA FE ESTANCADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una fe que no sube ni un peldaño.",
+      "mentira": "«Con haber creído una vez ya llegaste al final.»",
+      "comoVencerlo": "Añadir virtud, ciencia, templanza, paciencia, piedad, amor."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe añadir el creyente a su fe, según Pedro?",
+       "respuestaCorrecta": "Virtud, y en la virtud ciencia",
+       "distractores": [
+        "Solo riquezas y poder",
+        "Solo ceremonias externas en aquel momento",
+        "Solo silencio y retiro"
+       ],
+       "referencia": "2 Pedro 1:5",
+       "explicacion": "Poniendo toda diligencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 1:4):\n«…ellas fueseis hechos participantes de la ____ divina, habiendo huído de la corrupción…»",
+       "respuestaCorrecta": "naturaleza",
+       "distractores": [
+        "inmortalidad",
+        "majestad",
+        "herencia"
+       ],
+       "referencia": "2 Pedro 1:4",
+       "explicacion": "…para que por ellas fueseis hechos participantes de la ___ divina…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe el capítulo la escalera cristiana?",
+       "respuestaCorrecta": "Se sube escalón tras escalón, sin detenerse",
+       "distractores": [
+        "Se sube de golpe, sin esfuerzo alguno en aquel momento",
+        "Se sube solo una vez en la vida",
+        "Se sube por mérito de los más ricos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "No debe haber detenciones.",
+       "pergamino": "Paráfrasis del capítulo 52: Fe, virtud, ciencia, temperancia, paciencia, piedad, fraternidad y amor son los peldaños."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Dios mientras el hombre añade gracia sobre gracia?",
+       "respuestaCorrecta": "Obra para él multiplicando su gracia y paz",
+       "distractores": [
+        "Lo deja solo con su esfuerzo",
+        "Le quita las pruebas por completo en aquel momento",
+        "Lo premia con riquezas materiales"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Adición y multiplicación.",
+       "pergamino": "Paráfrasis del capítulo 52: El creyente coopera con perseverancia y Dios obra según el plan de multiplicación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los primeros peldaños de la escalera:",
+       "secuenciaCorrecta": [
+        "Fe",
+        "Virtud",
+        "Ciencia",
+        "Templanza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Cada peldaño se apoya en el anterior.",
+       "pergamino": "Paráfrasis del capítulo 52: La escalera comienza con fe y asciende por virtud, ciencia y templanza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Una vocación firme",
+     "jefe": "EL CAÍDO SIN MEMORIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Quien olvida su purificación y pierde lo ganado.",
+      "mentira": "«Ya no necesitas vigilar tu camino.»",
+      "comoVencerlo": "Hacer firme la vocación y la elección."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa añade Pedro a quien haga firme su vocación?",
+       "respuestaCorrecta": "No caerá jamás",
+       "distractores": [
+        "Será rico en la tierra",
+        "Nunca sufrirá ninguna prueba",
+        "Será famoso entre todos"
+       ],
+       "referencia": "2 Pedro 1:10",
+       "explicacion": "Haciendo estas cosas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 1:19):\n«…hacéis bien de estar atentos como á una ____ que alumbra en lugar oscuro hasta que…»",
+       "respuestaCorrecta": "antorcha",
+       "distractores": [
+        "estandarte",
+        "corona",
+        "columna"
+       ],
+       "referencia": "2 Pedro 1:19",
+       "explicacion": "…como á una ___ que alumbra en lugar oscuro hasta que el día esclarezca…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde procede la profecía de la Escritura?",
+       "respuestaCorrecta": "De hombres inspirados por el Espíritu Santo",
+       "distractores": [
+        "De la voluntad humana",
+        "De filósofos y sabios griegos",
+        "De tradiciones antiguas del pueblo en aquel momento"
+       ],
+       "referencia": "2 Pedro 1:21",
+       "explicacion": "No es de interpretación particular."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Pedro con sus ojos, según su carta?",
+       "respuestaCorrecta": "La majestad de Cristo en el monte santo",
+       "distractores": [
+        "Un ángel en el desierto",
+        "El arca de la alianza en Jerusalén en aquel momento",
+        "El templo lleno de humo y fuego"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Y oyó la voz del cielo.",
+       "pergamino": "Paráfrasis del capítulo 52: Pedro recordó la transfiguración como evidencia de la esperanza cristiana."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el recuerdo de Pedro:",
+       "secuenciaCorrecta": [
+        "Fue testigo de la majestad de Cristo",
+        "Oyó la voz del Padre en el monte",
+        "Exaltó la palabra profética",
+        "Advirtió contra los falsos maestros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Su testimonio es firme.",
+       "pergamino": "Paráfrasis del capítulo 52: Pedro vio la majestad de Cristo, oyó la voz del cielo, exaltó la profecía y advirtió de los falsos doctores."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Falsos maestros y burladores",
+     "jefe": "EL BURLADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Quien ridiculiza la promesa de la venida de Cristo.",
+      "mentira": "«Todo sigue igual desde la creación; nada vendrá.»",
+      "comoVencerlo": "Velar con paciencia y esperar los cielos nuevos."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué introducirán los falsos doctores?",
+       "respuestaCorrecta": "Herejías de perdición, negando al Señor",
+       "distractores": [
+        "Solo cantos nuevos para el culto",
+        "Nuevas fiestas para el pueblo entero en aquel momento",
+        "Reformas útiles para toda la iglesia"
+       ],
+       "referencia": "2 Pedro 2:1",
+       "explicacion": "Encubiertamente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 3:3):\n«…esto, que en los postrimeros días vendrán ____, andando según sus propias concupiscencias,»",
+       "respuestaCorrecta": "burladores",
+       "distractores": [
+        "predicadores",
+        "pastores",
+        "profetas"
+       ],
+       "referencia": "2 Pedro 3:3",
+       "explicacion": "…en los postrimeros días vendrán ___, andando según sus propias concupiscencias,"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué parece tardar la promesa del Señor?",
+       "respuestaCorrecta": "Porque es paciente y quiere que todos se arrepientan",
+       "distractores": [
+        "Porque se olvidó de su pueblo",
+        "Porque aún no ha sido decretado",
+        "Porque espera la fuerza de los hombres en aquel momento"
+       ],
+       "referencia": "2 Pedro 3:9",
+       "explicacion": "No queriendo que nadie perezca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué compara Pedro a los falsos maestros?",
+       "respuestaCorrecta": "A fuentes sin agua y nubes llevadas por el viento",
+       "distractores": [
+        "A lámparas de aceite agotado",
+        "A árboles cargados de fruto maduro en aquel momento",
+        "A ríos que riegan toda la tierra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Les espera oscuridad.",
+       "pergamino": "Paráfrasis del capítulo 52: Su apariencia engaña, pero no tienen nada que dar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el aviso de Pedro:",
+       "secuenciaCorrecta": [
+        "Los falsos maestros se infiltran",
+        "Los burladores dudan de la promesa",
+        "El Señor tiene paciencia",
+        "Viene el día del Señor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Hay que velar.",
+       "pergamino": "Paráfrasis del capítulo 52: Se infiltran falsos maestros, hay burladores, el Señor es paciente y el día vendrá."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Cielos nuevos",
+     "jefe": "EL TEMOR AL MARTIRIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un miedo a perder la vida que paraliza.",
+      "mentira": "«Es mejor callar que morir por el Señor.»",
+      "comoVencerlo": "Vivir en santidad esperando cielos nuevos y tierra nueva."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperamos según las promesas de Dios?",
+       "respuestaCorrecta": "Cielos nuevos y tierra nueva donde mora la justicia",
+       "distractores": [
+        "Un reino terrenal con coronas",
+        "Una Jerusalén reconstruida por hombres en aquel momento",
+        "Una paz lograda por acuerdos humanos"
+       ],
+       "referencia": "2 Pedro 3:13",
+       "explicacion": "Estando en esperanza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 3:18):\n«Mas ____ en la gracia y conocimiento de nuestro…»",
+       "respuestaCorrecta": "creced",
+       "distractores": [
+        "dormid",
+        "esperad",
+        "callad"
+       ],
+       "referencia": "2 Pedro 3:18",
+       "explicacion": "Mas ___ en la gracia y conocimiento de nuestro Señor y Salvador Jesucristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le profetizó Jesús a Pedro sobre su vejez?",
+       "respuestaCorrecta": "Que extendería sus manos y otro lo llevaría",
+       "distractores": [
+        "Que moriría durmiendo en paz",
+        "Que reinaría sobre Jerusalén",
+        "Que viviría hasta ver la venida en aquel momento"
+       ],
+       "referencia": "Juan 21:18",
+       "explicacion": "Daba a entender su muerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Pedro a sus verdugos antes de morir?",
+       "respuestaCorrecta": "Ser crucificado cabeza abajo",
+       "distractores": [
+        "Que lo dejaran vivir",
+        "Ser decapitado como ciudadano",
+        "Que lo exiliaran a una isla"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Se sentía indigno.",
+       "pergamino": "Paráfrasis del capítulo 52: Aun perdonado, no podía olvidar su negación y consideró demasiado honor morir como el Señor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de Pedro:",
+       "secuenciaCorrecta": [
+        "Escribe su segunda carta",
+        "Nerón lo manda prender en Roma",
+        "Es condenado a azotes y cruz",
+        "Muere crucificado cabeza abajo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 52",
+       "explicacion": "Fiel hasta el fin.",
+       "pergamino": "Paráfrasis del capítulo 52: Pedro escribió su carta, fue apresado en Roma, condenado y murió crucificado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 53,
+   "nombre": "Juan el amado",
+   "nombreCorto": "JUAN EL AMADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El discípulo del amor",
+   "fuente": "Capítulo 53 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Juan, el discípulo amado, tenía graves defectos —mal genio, ambición, exclusivismo—; el amor de Cristo lo transformó hasta reflejar su carácter y hablar del amor del Padre.",
+   "piezaReferencia": "1 Juan 3:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hijos del trueno",
+     "jefe": "EL MAL GENIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un deseo de venganza disfrazado de celo.",
+      "mentira": "«Quien nos rechaza merece fuego del cielo.»",
+      "comoVencerlo": "Mirar con la misericordia con que Cristo salva."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús al pedido de bajar fuego sobre Samaria?",
+       "respuestaCorrecta": "Que no vino a perder almas, sino a salvarlas",
+       "distractores": [
+        "Que descendiera de inmediato el fuego en aquel momento",
+        "Que esperaran a que fuese de noche",
+        "Que Elías vendría a decidirlo"
+       ],
+       "referencia": "Lucas 9:56",
+       "explicacion": "Los reprendió con ternura."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 9:39):\n«Y Jesús dijo: No se lo ____; porque ninguno hay que haga milagro…»",
+       "respuestaCorrecta": "prohibáis",
+       "distractores": [
+        "condenéis",
+        "alabéis",
+        "imitéis"
+       ],
+       "referencia": "Marcos 9:39",
+       "explicacion": "Y Jesús dijo: No se lo ___; porque ninguno hay que haga milagro en mi nombre…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los llamaban «hijos del trueno»?",
+       "respuestaCorrecta": "Por su mal genio, orgullo y deseo de venganza",
+       "distractores": [
+        "Por su voz fuerte al predicar",
+        "Por su origen en un pueblo de pescadores en aquel momento",
+        "Por su afición a las tormentas del mar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Eran Santiago y Juan.",
+       "pergamino": "Paráfrasis del capítulo 53: Bajo ese carácter, Jesús veía un corazón ardiente, sincero y amante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Cristo con los defectos de Juan?",
+       "respuestaCorrecta": "Reprendía su egoísmo y probaba su fe para transformarlo",
+       "distractores": [
+        "Los ignoraba por completo",
+        "Lo apartaba del grupo de los doce",
+        "Lo dejaba sin guía para madurar solo desde el principio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Reveló la hermosura de la santidad.",
+       "pergamino": "Paráfrasis del capítulo 53: El Maestro divino mostró a Juan el poder transformador del amor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cambio de Juan:",
+       "secuenciaCorrecta": [
+        "Tiene mal genio y ambición",
+        "Cristo lo reprende con paciencia",
+        "Aprende mansedumbre y humildad",
+        "Refleja el carácter de su Maestro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Fue un proceso de gracia.",
+       "pergamino": "Paráfrasis del capítulo 53: Juan comenzó con defectos graves, fue corregido y llegó a reflejar a Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La petición ambiciosa",
+     "jefe": "LA AMBICIÓN DE HONOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Querer el puesto más alto sin pagar el precio.",
+      "mentira": "«El lugar cercano al trono se obtiene por favor.»",
+      "comoVencerlo": "Servir como el Hijo del hombre, hasta dar la vida."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preguntó Jesús a Santiago y Juan?",
+       "respuestaCorrecta": "Si podían beber el vaso y ser bautizados con su bautismo",
+       "distractores": [
+        "Si sabían predicar a los gentiles de todas partes del imperio",
+        "Si podían reunir a toda la nación en el templo de Jerusalén",
+        "Si tenían suficiente fe para sanar a los enfermos de la ciudad"
+       ],
+       "referencia": "Mateo 20:22",
+       "explicacion": "Ellos respondieron: Podemos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 20:28):\n«Como el Hijo del hombre no vino para ser ____, sino para servir, y para dar su vida…»",
+       "respuestaCorrecta": "servido",
+       "distractores": [
+        "alabado",
+        "temido",
+        "coronado"
+       ],
+       "referencia": "Mateo 20:28",
+       "explicacion": "Como el Hijo del hombre no vino para ser ___, sino para servir…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se alcanza un puesto en el reino de Dios?",
+       "respuestaCorrecta": "Es resultado del carácter, no del favoritismo",
+       "distractores": [
+        "Por una gracia arbitraria",
+        "Por la fama del discípulo",
+        "Por pedirlo mediante la madre en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "La cruz y el trono son símbolos.",
+       "pergamino": "Paráfrasis del capítulo 53: No se gana por favor sino por conquista propia mediante la gracia de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promete Cristo al que venciere?",
+       "respuestaCorrecta": "Sentarse con él en su trono",
+       "distractores": [
+        "Ser rey de Judea",
+        "Ser libre de toda tentación",
+        "Ser exento de la muerte física"
+       ],
+       "referencia": "Apocalipsis 3:21",
+       "explicacion": "Como él venció."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el pedido de los hijos de Zebedeo:",
+       "secuenciaCorrecta": [
+        "La madre pide los puestos de honor",
+        "Jesús pregunta por el vaso",
+        "Ellos responden «podemos»",
+        "Jesús habla del servicio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "La grandeza es servir.",
+       "pergamino": "Paráfrasis del capítulo 53: Se pidió el honor, Jesús habló del vaso, respondieron con confianza y él enseñó el servicio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Un discípulo transformado",
+     "jefe": "EL ESPÍRITU EXCLUSIVISTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un celo mezquino que cree defender a Cristo.",
+      "mentira": "«Solo nosotros podemos obrar en su nombre.»",
+      "comoVencerlo": "Mostrar la amplia simpatía que Cristo mostró."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué descubrieron al detener al hombre que echaba demonios?",
+       "respuestaCorrecta": "Que habían mostrado celo por sí mismos",
+       "distractores": [
+        "Que ese hombre era un impostor en aquel momento",
+        "Que debían castigarlo",
+        "Que no tenía poder alguno"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Aceptaron la reprensión.",
+       "pergamino": "Paráfrasis del capítulo 53: Reconocieron su error y aprendieron a no tener un espíritu mezquino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 1:14):\n«…como del unigénito del Padre), lleno de ____ y de verdad.»",
+       "respuestaCorrecta": "gracia",
+       "distractores": [
+        "gloria",
+        "ley",
+        "fuerza"
+       ],
+       "referencia": "Juan 1:14",
+       "explicacion": "…lleno de ___ y de verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comenzó a discernir Juan de la gloria de Cristo?",
+       "respuestaCorrecta": "No pompa mundana, sino gracia y verdad",
+       "distractores": [
+        "Una pompa mundana y un trono de oro y plata",
+        "Un ejército invencible bajo su mando absoluto",
+        "Una corte de reyes y sabios a su servicio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Gloria como del unigénito.",
+       "pergamino": "Paráfrasis del capítulo 53: Gloria como del unigénito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Juan era el discípulo más receptivo?",
+       "respuestaCorrecta": "Era el más joven y abrió su corazón con confianza infantil",
+       "distractores": [
+        "Porque era el más estudioso y sabio de todos los doce discípulos",
+        "Porque nunca cometió errores durante todo su camino con Jesús",
+        "Porque era el más rico y respetado de todos los discípulos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Estaba siempre cerca de Jesús.",
+       "pergamino": "Paráfrasis del capítulo 53: Su amor era efecto, no causa, del amor de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación del discípulo:",
+       "secuenciaCorrecta": [
+        "Contempla a Cristo",
+        "Se aparta de su yo",
+        "Se vuelve manso y humilde",
+        "Habla del amor del Padre"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Contemplando se es transformado.",
+       "pergamino": "Paráfrasis del capítulo 53: Juan contempló al Salvador, escondió su yo en él, se volvió manso y habló del amor del Padre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Hijos de Dios",
+     "jefe": "EL ORGULLO DE SÍ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un yo que ocupa el lugar de Cristo.",
+      "mentira": "«Nada hay que transformar en ti.»",
+      "comoVencerlo": "Escondernos en Jesús y reflejar su carácter."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué seremos cuando él aparezca?",
+       "respuestaCorrecta": "Semejantes a él, porque le veremos como él es",
+       "distractores": [
+        "Más sabios que los ángeles",
+        "Los jueces de este mundo",
+        "Exentos de toda memoria del mal en aquel momento"
+       ],
+       "referencia": "1 Juan 3:2",
+       "explicacion": "Aún no se ha manifestado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:1):\n«Mirad cuál amor nos ha dado el ____, que seamos llamados hijos de Dios:…»",
+       "respuestaCorrecta": "Padre",
+       "distractores": [
+        "Hijo",
+        "Señor",
+        "Espíritu"
+       ],
+       "referencia": "1 Juan 3:1",
+       "explicacion": "Mirad cuál amor nos ha dado el ___, que seamos llamados hijos de Dios…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era «el discípulo al cual amaba Jesús»?",
+       "respuestaCorrecta": "Juan, que se recostó en su pecho en la cena",
+       "distractores": [
+        "Pedro, que caminó sobre el mar",
+        "Andrés, hermano de Pedro",
+        "Tomás, que quiso tocar sus heridas en aquel momento"
+       ],
+       "referencia": "Juan 21:20",
+       "explicacion": "Estuvo en la transfiguración y la cruz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lugar ocupaba Juan en la cruz?",
+       "respuestaCorrecta": "Permaneció junto a ella y recibió el cuidado de María",
+       "distractores": [
+        "Huyó con los demás discípulos y se escondió en un huerto",
+        "Observó desde lejos, sin atreverse a acercarse a la cruz",
+        "Se ocultó en la sala del juicio hasta que todo terminó"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Con ardiente devoción.",
+       "pergamino": "Paráfrasis del capítulo 53: Por amor a su Maestro desafió los peligros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las pruebas de confianza de Cristo a Juan:",
+       "secuenciaCorrecta": [
+        "Presencia la transfiguración",
+        "Ve la agonía en Getsemaní",
+        "Permanece junto a la cruz",
+        "Corre al sepulcro vacío"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 53",
+       "explicacion": "Siempre cerca del Señor.",
+       "pergamino": "Paráfrasis del capítulo 53: Juan estuvo en la transfiguración, en Getsemaní, al pie de la cruz y corrió al sepulcro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 54,
+   "nombre": "Un testigo fiel",
+   "nombreCorto": "UN TESTIGO FIEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Amor y verdad en equilibrio",
+   "fuente": "Capítulo 54 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "Juan escribió con pluma de amor, pero advirtió con firmeza: el amor verdadero no cubre el pecado ni transige con el error; su testimonio nació de lo que vio, oyó y tocó.",
+   "piezaReferencia": "1 Juan 4:8",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El mandamiento nuevo",
+     "jefe": "EL ODIO FRATERNO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Críticas y sospechas dentro de la iglesia.",
+      "mentira": "«Amar a Dios no exige amar al hermano.»",
+      "comoVencerlo": "Poner la vida por los hermanos, como Cristo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué declara Juan de quien no ama?",
+       "respuestaCorrecta": "Que no conoce a Dios, porque Dios es amor",
+       "distractores": [
+        "Que conoce a Dios en secreto",
+        "Que está en luz sin saberlo",
+        "Que es nacido de Dios igualmente en aquel momento"
+       ],
+       "referencia": "1 Juan 4:8",
+       "explicacion": "El amor es de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:16):\n«…esto hemos conocido el amor, porque él ____ su vida por nosotros: también nosotros…»",
+       "respuestaCorrecta": "puso",
+       "distractores": [
+        "guardó",
+        "entregó",
+        "compró"
+       ],
+       "referencia": "1 Juan 3:16",
+       "explicacion": "En esto hemos conocido el amor, porque él ___ su vida por nosotros…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice Juan del que aborrece a su hermano?",
+       "respuestaCorrecta": "Que aún está en tinieblas",
+       "distractores": [
+        "Que está en luz con timidez",
+        "Que será salvo de todos modos",
+        "Que solo se equivoca de camino"
+       ],
+       "referencia": "1 Juan 2:9",
+       "explicacion": "Aunque diga estar en luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucedió gradualmente entre los creyentes?",
+       "respuestaCorrecta": "Buscaron defectos en otros y perdieron el amor fraterno",
+       "distractores": [
+        "Se multiplicaron las ofrendas y creció el número de iglesias",
+        "Aumentó el interés por las lenguas y los dones espirituales",
+        "Cesó toda forma de persecución y llegó una época de paz"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Sin darse cuenta.",
+       "pergamino": "Paráfrasis del capítulo 54: Se volvieron más estrictos en lo exterior que en la práctica de la fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída del amor fraternal:",
+       "secuenciaCorrecta": [
+        "Los creyentes buscan defectos ajenos",
+        "La crítica dura crece",
+        "Pierden de vista al Salvador",
+        "Caminan en tinieblas sin notarlo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Fue gradual.",
+       "pergamino": "Paráfrasis del capítulo 54: Buscaron defectos, criticaron, perdieron de vista a Cristo y caminaron en tinieblas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Amor que no es de palabra",
+     "jefe": "LA FE DE LABIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un amor declarado que no se traduce en obras.",
+      "mentira": "«Basta decir que amas; los hechos sobran.»",
+      "comoVencerlo": "Amar de obra y en verdad."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debemos amar, según Juan?",
+       "respuestaCorrecta": "De obra y en verdad, no solo de palabra",
+       "distractores": [
+        "Solo con palabras amables",
+        "Solo en la iglesia, no en el hogar en aquel momento",
+        "Solo a quienes nos aman primero"
+       ],
+       "referencia": "1 Juan 3:18",
+       "explicacion": "Hijitos míos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 4:19):\n«Nosotros le amamos á él, porque él nos amó ____.»",
+       "respuestaCorrecta": "primero",
+       "distractores": [
+        "siempre",
+        "último",
+        "mejor"
+       ],
+       "referencia": "1 Juan 4:19",
+       "explicacion": "Nosotros le amamos á él, porque él nos amó ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es el mayor peligro de la iglesia?",
+       "respuestaCorrecta": "El mal acariciado en el corazón de los creyentes",
+       "distractores": [
+        "La oposición abierta del mundo contra la fe cristiana",
+        "La pobreza material de los miembros de la comunidad",
+        "El silencio de los líderes ante las dificultades"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Envidia, sospecha, crítica, malicia.",
+       "pergamino": "Paráfrasis del capítulo 54: Nada destruye más la espiritualidad que abrigar rencor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el testimonio más fuerte de que Dios envió a su Hijo?",
+       "respuestaCorrecta": "La armonía entre hombres de distintos caracteres",
+       "distractores": [
+        "Los milagros más grandes",
+        "Las grandes multitudes en las iglesias en aquel momento",
+        "Los templos más hermosos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Es el privilegio del cristiano.",
+       "pergamino": "Paráfrasis del capítulo 54: Un solo cuerpo unido en Cristo da testimonio al mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se difunde el amor:",
+       "secuenciaCorrecta": [
+        "Cristo nos amó primero",
+        "El corazón es renovado por la gracia",
+        "El amor gobierna los impulsos",
+        "Endulza la vida de quienes nos rodean"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Es un principio divino.",
+       "pergamino": "Paráfrasis del capítulo 54: El amor de Cristo renueva el corazón, domina los impulsos y endulza la vida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Confianza y perdón",
+     "jefe": "EL TEMOR AL JUICIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un miedo que impide acercarse a Dios.",
+      "mentira": "«Tus pecados son demasiado grandes para el perdón.»",
+      "comoVencerlo": "Confesar, apartarse y confiar en el abogado Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el perfecto amor con el temor?",
+       "respuestaCorrecta": "Lo echa fuera",
+       "distractores": [
+        "Lo duplica",
+        "Lo aplaza hasta el juicio",
+        "Lo convierte en orgullo"
+       ],
+       "referencia": "1 Juan 4:18",
+       "explicacion": "El temor tiene pena."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 5:14):\n«…demandáremos alguna cosa conforme á su ____, él nos oye.»",
+       "respuestaCorrecta": "voluntad",
+       "distractores": [
+        "necesidad",
+        "orden",
+        "plan"
+       ],
+       "referencia": "1 Juan 5:14",
+       "explicacion": "…si demandáremos alguna cosa conforme á su ___, él nos oye."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre si confesamos nuestros pecados?",
+       "respuestaCorrecta": "Él es fiel y justo para perdonarnos y limpiarnos",
+       "distractores": [
+        "Debemos hacer una larga peregrinación",
+        "Debemos cumplir una penitencia dolorosa en aquel momento",
+        "Debemos esperar un largo castigo"
+       ],
+       "referencia": "1 Juan 1:9",
+       "explicacion": "Sin obras penosas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Cristo en los atrios celestiales?",
+       "respuestaCorrecta": "Intercede por su iglesia con su sangre",
+       "distractores": [
+        "Espera sentado en silencio",
+        "Escribe las obras de los hombres para castigar",
+        "Prepara el ejército de los ángeles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Nuestro abogado.",
+       "pergamino": "Paráfrasis del capítulo 54: Nada nos separa del amor de Dios que es en Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino del perdón:",
+       "secuenciaCorrecta": [
+        "Se reconoce el pecado",
+        "Se confiesa a Dios",
+        "Se aparta de él",
+        "Se alcanza misericordia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "El que confiesa y se aparta alcanza misericordia.",
+       "pergamino": "Paráfrasis del capítulo 54: Se reconoce, se confiesa, se abandona el pecado y se alcanza la misericordia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Amor y verdad firme",
+     "jefe": "EL ENGAÑADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Quien niega a Cristo en la práctica.",
+      "mentira": "«El amor verdadero cubre el pecado sin confesar.»",
+      "comoVencerlo": "Perseverar en la doctrina de Cristo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advierte Juan de quienes no confiesan que Jesús vino en carne?",
+       "respuestaCorrecta": "Que son engañadores y anticristo",
+       "distractores": [
+        "Que son simples inexpertos",
+        "Que son útiles para la iglesia",
+        "Que merecen ser recibidos sin examen"
+       ],
+       "referencia": "2 Juan 7",
+       "explicacion": "Escribió a una señora de influencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:4):\n«…traspasa también la ley; pues el pecado es ____ de la ley.»",
+       "respuestaCorrecta": "transgresión",
+       "distractores": [
+        "desobediencia",
+        "virtud",
+        "sombra"
+       ],
+       "referencia": "1 Juan 3:4",
+       "explicacion": "…pues el pecado es ___ de la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña Juan sobre el amor y el pecado?",
+       "respuestaCorrecta": "El amor verdadero no transige con el mal",
+       "distractores": [
+        "Debe cubrir cualquier falta",
+        "Debe callar frente al error",
+        "Se manifiesta uniéndose a los rebeldes en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Con cortesía cristiana.",
+       "pergamino": "Paráfrasis del capítulo 54: Se puede ser cortés y a la vez hablar claro del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo dio Juan su testimonio?",
+       "respuestaCorrecta": "Declaró lo que vio, oyó y palpó, sin disputas fastidiosas",
+       "distractores": [
+        "Con largas controversias y disputas fastidiosas con opositores",
+        "Con argumentos filosóficos y debates públicos con los sabios",
+        "Con relatos de segunda mano que había escuchado de otros"
+       ],
+       "referencia": "1 Juan 1:3",
+       "explicacion": "Estuvo con Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Juan:",
+       "secuenciaCorrecta": [
+        "Oyó las enseñanzas de Cristo",
+        "Vio sus poderosos milagros",
+        "Palpó al Verbo de vida",
+        "Lo anunció con amor a todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 54",
+       "explicacion": "Testigo ocular.",
+       "pergamino": "Paráfrasis del capítulo 54: Juan oyó, vio, palpó al Verbo y lo anunció con corazón rebosante."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

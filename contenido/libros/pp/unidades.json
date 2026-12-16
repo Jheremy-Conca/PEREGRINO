@@ -13973,6 +13973,1158 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 37,
+   "nombre": "La roca herida",
+   "nombreCorto": "LA ROCA HERIDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La roca de Cades",
+   "fuente": "Capítulo 37 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "Cristo es la Roca herida una sola vez; Moisés, con un golpe impaciente, perdió el privilegio de entrar en Canaán.",
+   "piezaReferencia": "1 Corintios 10:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La roca y el agua viva",
+     "jefe": "LA SED DEL DESIERTO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una sequía que sofoca y hace olvidar la mano que siempre dio agua.",
+      "mentira": "«Aquí no hay agua: Dios se olvidó del pueblo.»",
+      "comoVencerlo": "Cristo, la Roca verdadera, acompañó a Israel y les dio agua en todo el viaje."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era la piedra espiritual que seguía a Israel?",
+       "respuestaCorrecta": "Cristo",
+       "distractores": [
+        "Moisés",
+        "Aarón",
+        "El ángel Gabriel"
+       ],
+       "referencia": "1 Corintios 10:4",
+       "explicacion": "Él fue la fuente de todas las bendiciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 105:41):\n«Abrió la ____, y fluyeron aguas; corrieron por los secadales como un río.»",
+       "respuestaCorrecta": "peña",
+       "distractores": [
+        "roca fuerte",
+        "nube densa",
+        "mar rojo"
+       ],
+       "referencia": "Salmos 105:41",
+       "explicacion": "Abrió la peña y corrieron aguas por los secadales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué era figura la roca herida?",
+       "respuestaCorrecta": "De Cristo herido",
+       "distractores": [
+        "De la ley dada",
+        "Del maná del cielo",
+        "Del arca santa"
+       ],
+       "referencia": "Hebreos 9:28",
+       "explicacion": "De ella fluye la corriente de salvación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas veces debía ser herida la roca?",
+       "respuestaCorrecta": "Una vez",
+       "distractores": [
+        "Dos veces",
+        "Siete veces",
+        "Cada día"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Cristo fue ofrecido una vez.",
+       "pergamino": "Paráfrasis del capítulo 37: Como la roca fue herida una vez, Cristo fue ofrecido una vez; después bastaba pedir sus bendiciones en el nombre de Jesús."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el simbolismo del agua:",
+       "secuenciaCorrecta": [
+        "La roca fue herida en Horeb",
+        "El agua fluyó para Israel",
+        "Cristo fue ofrecido una sola vez",
+        "Hoy se pide en su nombre y la gracia fluye"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Cristo combina los símbolos: es la roca y el agua viva.",
+       "pergamino": "Paráfrasis del capítulo 37: La roca herida una vez dio agua a Israel, anticipando que Cristo sería ofrecido una vez y que hoy basta pedir en su nombre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La fiesta del agua",
+     "jefe": "LAS FIESTAS VACÍAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una celebración con música y agua, pero con la sed del corazón intacta.",
+      "mentira": "«La ceremonia basta: no hace falta la fuente verdadera.»",
+      "comoVencerlo": "Jesús, en el último día de la fiesta, se ofreció como la fuente del agua viva."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué fiesta se sacaba agua de Siloé?",
+       "respuestaCorrecta": "En la de las cabañas",
+       "distractores": [
+        "En la Pascua",
+        "En Pentecostés",
+        "En el día de la expiación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Durante siete días los sacerdotes iban a la fuente.",
+       "pergamino": "Paráfrasis del capítulo 37: Durante siete días de la fiesta de las cabañas los sacerdotes sacaban agua de la fuente de Siloé con música y cantos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 12:3):\n«Sacaréis aguas con ____ de las fuentes de la salud.»",
+       "respuestaCorrecta": "gozo",
+       "distractores": [
+        "miedo",
+        "dolor",
+        "tardar"
+       ],
+       "referencia": "Isaías 12:3",
+       "explicacion": "Sacaréis aguas de las fuentes de la salud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué clamó Jesús en el último día de la fiesta?",
+       "respuestaCorrecta": "Que viniera a él el sediento",
+       "distractores": [
+        "Que se callaran todos",
+        "Que se fuera el pueblo",
+        "Que se hiciera un sacrificio"
+       ],
+       "referencia": "Juan 7:37",
+       "explicacion": "Se ofreció como la fuente de agua viva."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simbolizaba esa agua según el capítulo?",
+       "respuestaCorrecta": "La gracia",
+       "distractores": [
+        "La ley antigua",
+        "El maná diario",
+        "El dinero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Purifica, refrigera y fortalece el alma.",
+       "pergamino": "Paráfrasis del capítulo 37: El agua que brota en tierra seca es emblema de la gracia que solo Cristo da, y que purifica, refrigera y fortalece el alma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rito del agua:",
+       "secuenciaCorrecta": [
+        "Los sacerdotes iban a Siloé",
+        "Sacaban agua en un recipiente de oro",
+        "La llevaban al templo con trompetas",
+        "La derramaban sobre el altar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Todo apuntaba al Cristo que había de venir.",
+       "pergamino": "Paráfrasis del capítulo 37: Los sacerdotes sacaban agua de Siloé en un recipiente de oro, la llevaban al templo con trompetas y la derramaban sobre el altar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El golpe de Cades",
+     "jefe": "LA IRA DE MOISÉS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un anciano cansado de la queja que levanta la vara con enojo en lugar de hablar a la roca.",
+      "mentira": "«¿Os hemos de hacer salir aguas de esta peña?»",
+      "comoVencerlo": "Dios mandó hablar a la peña; la fe habría honrado a Dios ante el pueblo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mandó Dios a Moisés?",
+       "respuestaCorrecta": "Hablarle",
+       "distractores": [
+        "Herir la peña",
+        "Orar tres días",
+        "Rodear el monte"
+       ],
+       "referencia": "Números 20:8",
+       "explicacion": "Debía bastar su palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 20:10):\n«…delante de la peña, y díjoles: Oid ahora, ____: ¿os hemos de hacer salir aguas de esta…»",
+       "respuestaCorrecta": "rebeldes",
+       "distractores": [
+        "mansos",
+        "hermanos",
+        "sabios"
+       ],
+       "referencia": "Números 20:10",
+       "explicacion": "Moisés habló movido por la irritación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Moisés en vez de hablar a la roca?",
+       "respuestaCorrecta": "La hirió dos veces",
+       "distractores": [
+        "La rodeó siete veces",
+        "Oró de rodillas",
+        "Se negó a obedecer"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Destruyó el significado de la figura.",
+       "pergamino": "Paráfrasis del capítulo 37: Moisés, irritado, golpeó la roca dos veces con la vara; así se destruyó la figura de Cristo ofrecido una sola vez."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pecado mostraron Moisés y Aarón?",
+       "respuestaCorrecta": "Ira y duda",
+       "distractores": [
+        "Ídolo de oro",
+        "Robo de ofrendas",
+        "Falso testimonio"
+       ],
+       "referencia": "Salmos 106:33",
+       "explicacion": "Se pusieron en lugar de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis en Cades:",
+       "secuenciaCorrecta": [
+        "El agua dejó de fluir",
+        "El pueblo murmuró contra los jefes",
+        "Moisés hirió la roca con ira",
+        "Dios les negó entrar en Canaán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "La reprensión cayó sobre los dos jefes.",
+       "pergamino": "Paráfrasis del capítulo 37: Al faltar el agua, el pueblo murmuró; Moisés hirió la roca con ira y Dios les negó la entrada a Canaán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La sentencia y la lección",
+     "jefe": "EL ENSALZAMIENTO PROPIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un espíritu que halaga a los grandes y les dice que su fidelidad pasada excusa sus faltas.",
+      "mentira": "«Un siervo tan fiel como Moisés merece que le pasen una falta.»",
+      "comoVencerlo": "Dios no hace acepción de personas: mayor luz, mayor responsabilidad."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentencia recibieron Moisés y Aarón?",
+       "respuestaCorrecta": "No entrar a Canaán",
+       "distractores": [
+        "Ser desterrados",
+        "Perder la vista",
+        "Morir de inmediato"
+       ],
+       "referencia": "Números 20:12",
+       "explicacion": "No introducirían la congregación en la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 3:26):\n«Mas Jehová se había ____ contra mí por causa de vosotros, por…»",
+       "respuestaCorrecta": "enojado",
+       "distractores": [
+        "alegrado",
+        "dormido",
+        "honrado"
+       ],
+       "referencia": "Deuteronomio 3:26",
+       "explicacion": "Moisés pidió que lo revocara, pero no fue oído."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Moisés fue tan fiel que su falta se perdona». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Más luz, más culpa",
+       "distractores": [
+        "Se le perdonó todo ya",
+        "Era un error leve",
+        "Dios cambió su ley"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Dios no podía tratar el pecado de los caudillos como el de los acaudillados.",
+       "pergamino": "Paráfrasis del capítulo 37: Cuanto mayor luz y privilegios, mayor responsabilidad; la fidelidad pasada no expía una sola mala acción."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña esto sobre Dios?",
+       "respuestaCorrecta": "Es imparcial",
+       "distractores": [
+        "Es parcial",
+        "Es indiferente",
+        "Es caprichoso"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "El pueblo vio que Dios castiga al transgresor.",
+       "pergamino": "Paráfrasis del capítulo 37: Al castigar a su siervo más fiel, el pueblo comprendió que Dios no hace acepción de personas y no justifica el pecado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección final:",
+       "secuenciaCorrecta": [
+        "Moisés guardó su espíritu humilde antes",
+        "Perdió el dominio propio ante la provocación",
+        "Dios aceptó su arrepentimiento pero no revocó la pena",
+        "El pueblo supo que Dios no hace acepción de personas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 37",
+       "explicacion": "Ni las mayores tentaciones pueden excusar el pecado.",
+       "pergamino": "Paráfrasis del capítulo 37: Moisés perdió el dominio propio; Dios aceptó su contrición pero mantuvo la pena para que el pueblo viera su imparcialidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "nombre": "El viaje alrededor de Edom",
+   "nombreCorto": "EL RODEO DE EDOM",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La serpiente de bronce",
+   "fuente": "Capítulo 38 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Israel rodeó Edom por su incredulidad; la serpiente levantada mostró que solo mirando a Cristo hay vida.",
+   "piezaReferencia": "Juan 3:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El camino negado",
+     "jefe": "EL REY DE EDOM",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey hermano que cierra el camino con soldados armados.",
+      "mentira": "«No pasarás por mi país, o saldré contra ti armado.»",
+      "comoVencerlo": "Dios mandó respetar a Edom; la tardanza y la murmuración cerraron la puerta."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respuesta dio el rey de Edom?",
+       "respuestaCorrecta": "No pasarás",
+       "distractores": [
+        "Pasa en paz",
+        "Pasa de noche",
+        "Paga y pasa"
+       ],
+       "referencia": "Números 20:21",
+       "explicacion": "Armó grupos en los pasos difíciles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 2:5):\n«…un pie; porque yo he dado por heredad á ____ el monte de Seir.»",
+       "respuestaCorrecta": "Esaú",
+       "distractores": [
+        "Isaac",
+        "Jacob-",
+        "Lot-"
+       ],
+       "referencia": "Deuteronomio 2:5",
+       "explicacion": "Dios había dado el monte de Seir como heredad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no debían atacar a Edom?",
+       "respuestaCorrecta": "Eran hermanos",
+       "distractores": [
+        "Eran más fuertes",
+        "Eran muy pobres",
+        "Eran sus aliados"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "Eran descendientes de Abrahán e Isaac.",
+       "pergamino": "Paráfrasis del capítulo 38: Los edomitas descendían de Abrahán e Isaac, y por amor a ellos Dios los trataba con misericordia mientras vivían su tiempo de gracia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer Israel con Edom según Dios?",
+       "respuestaCorrecta": "Comprar con dinero",
+       "distractores": [
+        "Saquear sus campos",
+        "Robar su agua",
+        "Ignorarlos"
+       ],
+       "referencia": "Levítico 19:18",
+       "explicacion": "Pagar puntualmente por todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el intento de pasar:",
+       "secuenciaCorrecta": [
+        "Enviaron mensaje cortés al rey",
+        "El rey respondió con amenaza",
+        "Insistieron prometiendo pagar el agua",
+        "El rey volvió a negar el paso"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "No debían usar la fuerza.",
+       "pergamino": "Paráfrasis del capítulo 38: Israel envió un mensaje cortés y recibió una amenaza; insistieron prometiendo pagar y el rey volvió a negar el paso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La muerte de Aarón",
+     "jefe": "EL FIN DE UN SACERDOTE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una cumbre solitaria donde un anciano deja sus vestiduras a su hijo.",
+      "mentira": "«Su vida tuvo faltas: su ministerio no valió nada.»",
+      "comoVencerlo": "Aarón murió con humildad; Dios entierra a los suyos sin pompas."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué monte subieron Moisés, Aarón y Eleazar?",
+       "respuestaCorrecta": "Al monte Hor",
+       "distractores": [
+        "Al monte Sinaí",
+        "Al monte Nebo",
+        "Al Carmelo"
+       ],
+       "referencia": "Números 20:28",
+       "explicacion": "Allí moriría Aarón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 20:29):\n«…Aarón era muerto, hiciéronle duelo por ____ días todas las familias de Israel.»",
+       "respuestaCorrecta": "treinta",
+       "distractores": [
+        "siete",
+        "cuarenta",
+        "ciento"
+       ],
+       "referencia": "Números 20:29",
+       "explicacion": "Duelo de todas las familias de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién sucedió a Aarón como sumo sacerdote?",
+       "respuestaCorrecta": "Eleazar",
+       "distractores": [
+        "Itamar",
+        "Josué hijo de Nun",
+        "Caleb hijo de Jefone"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "Moisés le puso las vestiduras sagradas.",
+       "pergamino": "Paráfrasis del capítulo 38: Moisés despojó a Aarón de sus vestiduras santas y las puso a Eleazar, su sucesor por nombramiento divino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue el entierro de Aarón?",
+       "respuestaCorrecta": "Sencillo",
+       "distractores": [
+        "Con grandes honras",
+        "Con banquete real",
+        "En un mausoleo"
+       ],
+       "referencia": "Deuteronomio 10:6",
+       "explicacion": "Solo dos de sus deudos lo acompañaron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la despedida de Aarón:",
+       "secuenciaCorrecta": [
+        "Dios ordenó subir a Hor",
+        "Moisés quitó las vestiduras a Aarón",
+        "Eleazar recibió el cargo de sumo sacerdote",
+        "Israel hizo duelo treinta días"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "La tumba quedó oculta para siempre.",
+       "pergamino": "Paráfrasis del capítulo 38: Subieron a Hor; las vestiduras pasaron a Eleazar y, tras la muerte de Aarón, Israel hizo duelo por treinta días."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Las serpientes ardientes",
+     "jefe": "LA INGRATITUD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que desprecia el pan del cielo y llama a Egipto un hogar.",
+      "mentira": "«No hay pan ni agua, y este pan liviano nos da fastidio.»",
+      "comoVencerlo": "Dios retiró su protección; la muerte pidió arrepentimiento y confesión."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo el pueblo del maná?",
+       "respuestaCorrecta": "Que daba fastidio",
+       "distractores": [
+        "Que era un tesoro",
+        "Que era escaso",
+        "Que debía guardarse"
+       ],
+       "referencia": "Números 21:5",
+       "explicacion": "Hablaron contra Dios y contra Moisés."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 8:15):\n«…por un desierto grande y espantoso, de ____ ardientes, y de escorpiones, y de sed,…»",
+       "respuestaCorrecta": "serpientes",
+       "distractores": [
+        "leopardos",
+        "camellos",
+        "escorpiones"
+       ],
+       "referencia": "Deuteronomio 8:15",
+       "explicacion": "Dios los guió por un desierto grande y espantoso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué retiró Dios para disciplinarlos?",
+       "respuestaCorrecta": "Su protección",
+       "distractores": [
+        "El maná del cielo",
+        "La columna de nube",
+        "La ley de Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "Murieron muchos por las mordeduras.",
+       "pergamino": "Paráfrasis del capítulo 38: Cuando la mano protectora de Dios se apartó, muchísimas personas fueron atacadas por serpientes ardientes y hubo muertos en casi todas las tiendas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué confesaron al humillarse?",
+       "respuestaCorrecta": "Pecado hemos",
+       "distractores": [
+        "Todo está bien",
+        "No fue culpa nuestra",
+        "Dios no existe"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "Pidieron a Moisés que intercediera.",
+       "pergamino": "Paráfrasis del capítulo 38: El pueblo se humilló y fue a Moisés diciendo: «Pecado hemos»; le pidieron que rogara a Jehová que quitara las serpientes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el castigo de las serpientes:",
+       "secuenciaCorrecta": [
+        "El pueblo murmuró del pan",
+        "Dios apartó su protección",
+        "Muchos murieron mordidos",
+        "El pueblo confesó su pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "La confesión llegó con la prueba.",
+       "pergamino": "Paráfrasis del capítulo 38: Tras la queja, Dios retiró su protección, murieron muchos por mordeduras y por fin el pueblo confesó su pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Mirar y vivir",
+     "jefe": "LA DUDA ANTE LA CURA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una voz que exige entender todo el misterio antes de mirar la cura.",
+      "mentira": "«No miraré hasta que me expliquen cómo funciona.»",
+      "comoVencerlo": "Quien mira con fe a lo que Dios proveyó, vive; quien deliberó, murió."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Dios a Moisés hacer?",
+       "respuestaCorrecta": "Una serpiente",
+       "distractores": [
+        "Un altar de piedra",
+        "Una torre alta",
+        "Un puente grande"
+       ],
+       "referencia": "Números 21:8",
+       "explicacion": "La levantó sobre una bandera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:14):\n«Y como Moisés ____ la serpiente en el desierto, así es…»",
+       "respuestaCorrecta": "levantó",
+       "distractores": [
+        "bajara",
+        "guardó",
+        "vendería"
+       ],
+       "referencia": "Juan 3:14",
+       "explicacion": "Anuncia al Hijo del hombre levantado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simbolizaba la serpiente levantada?",
+       "respuestaCorrecta": "A Cristo",
+       "distractores": [
+        "A Satanás",
+        "A Moisés",
+        "A los ángeles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "No tenía virtud en sí; sanaba solo Dios.",
+       "pergamino": "Paráfrasis del capítulo 38: La serpiente era símbolo de Cristo: no tenía virtud en sí misma, sino que enseñaba la necesidad de fe en sus méritos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Lo que sana es la serpiente de bronce». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Sanaba solo Dios",
+       "distractores": [
+        "Sí, tenía poder",
+        "Era magia antigua",
+        "Era una medicina"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "Mirar demostraba fe en lo provisto por Dios.",
+       "pergamino": "Paráfrasis del capítulo 38: La gente sabía que la virtud curativa venía únicamente de Dios; mirar demostraba fe en la provisión divina."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la curación:",
+       "secuenciaCorrecta": [
+        "Dios mandó levantar la serpiente",
+        "Los heridos fueron llamados a mirar",
+        "Los que creyeron miraron",
+        "Los que creyeron vivieron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 38",
+       "explicacion": "La fe, no el esfuerzo propio, salvó.",
+       "pergamino": "Paráfrasis del capítulo 38: Dios mandó levantar la serpiente; los heridos miraron con fe y los que creyeron vivieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "nombre": "La conquista de Basán",
+   "nombreCorto": "LA CONQUISTA DE BASÁN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El lecho de Og",
+   "fuente": "Capítulo 39 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre2",
+   "piezaTexto": "Dios venció a los gigantes de Basán; lo que fue miedo en Cades se volvió victoria por la fe.",
+   "piezaReferencia": "Deuteronomio 3:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Moab, Amón y los amorreos",
+     "jefe": "LA ADVERTENCIA AMORREA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey que reúne sus ejércitos para negar el paso al pueblo de Dios.",
+      "mentira": "«No pasarás: nos bastan nuestros ejércitos.»",
+      "comoVencerlo": "Moisés miró la columna de nube y confió en la orden de Dios de avanzar."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué pueblos no debía molestar Israel?",
+       "respuestaCorrecta": "A Moab y Amón",
+       "distractores": [
+        "A Amalec y Madián",
+        "A Egipto",
+        "A los filisteos"
+       ],
+       "referencia": "Deuteronomio 2:9",
+       "explicacion": "Eran descendientes de Lot."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 15:16):\n«…porque aun no está cumplida la maldad del ____ hasta aquí.»",
+       "respuestaCorrecta": "Amorrheo",
+       "distractores": [
+        "Egipcios",
+        "filisteos",
+        "madianitas"
+       ],
+       "referencia": "Génesis 15:16",
+       "explicacion": "Dios esperó hasta que se colmara su maldad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era el rey de los amorreos?",
+       "respuestaCorrecta": "Sehón",
+       "distractores": [
+        "Og",
+        "Balac",
+        "Faraón"
+       ],
+       "referencia": "Números 21:34",
+       "explicacion": "Reinaba en Hesbón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Moisés al pueblo asustado?",
+       "respuestaCorrecta": "La nube",
+       "distractores": [
+        "El arca solamente",
+        "Su vara solamente",
+        "Sus espías"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "La presencia de Dios aún los guiaba.",
+       "pergamino": "Paráfrasis del capítulo 39: Moisés mantuvo la mirada en la columna de nube y animó al pueblo a hacer todo esfuerzo humano para prepararse para la guerra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro con Sehón:",
+       "secuenciaCorrecta": [
+        "Moisés pidió paso pacífico",
+        "Sehón se negó y reunió su ejército",
+        "Israel cruzó el Arnón",
+        "Israel venció y tomó la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Dios dio la victoria.",
+       "pergamino": "Paráfrasis del capítulo 39: Moisés pidió paso pacífico, Sehón lo negó y se armó; Israel cruzó el Arnón y tomó su tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La paciencia de Dios con los paganos",
+     "jefe": "LA COPA LLENA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que ha tenido siglos para arrepentirse y se aferra a sus ídolos.",
+      "mentira": "«Dios nunca juzgará: lleva siglos callado.»",
+      "comoVencerlo": "Dios fue paciente cuatrocientos años antes de ejecutar su juicio."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto toleró Dios a los amorreos?",
+       "respuestaCorrecta": "400 años",
+       "distractores": [
+        "Cuarenta años",
+        "Siete años",
+        "Mil años"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Les dio pruebas de que Él es el único Dios.",
+       "pergamino": "Paráfrasis del capítulo 39: Aunque eran idólatras, Dios los toleró cuatrocientos años para darles pruebas de que Él era el Hacedor de los cielos y la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 2:25):\n«…el cielo; los cuales oirán tu fama, y ____, y angustiarse han delante de ti.»",
+       "respuestaCorrecta": "temblarán",
+       "distractores": [
+        "dormirán",
+        "cantarán",
+        "sembrarán"
+       ],
+       "referencia": "Deuteronomio 2:25",
+       "explicacion": "Dios pondría su temor sobre los pueblos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obtuvo Israel al ser tan pacífico con otros pueblos?",
+       "respuestaCorrecta": "Su honra ante todos",
+       "distractores": [
+        "Permiso para atacar",
+        "Más oro",
+        "Menos enemigos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "No hizo daño a Edom, Moab ni Amón.",
+       "pergamino": "Paráfrasis del capítulo 39: Israel no manifestó hostilidad ante Edom, Moab ni Amón, y solo cuando el amorreo desafió con la guerra se colmó su iniquidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se colmó la iniquidad amorrea?",
+       "respuestaCorrecta": "Al desafiar",
+       "distractores": [
+        "Al adorar a Dios",
+        "Cuando firmaron paz",
+        "Cuando huyeron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Rechazaron la luz.",
+       "pergamino": "Paráfrasis del capítulo 39: Cuando el rey amorreo rehusó con desafío y reunió ejércitos, se llenó la copa de su maldad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la paciencia de Dios:",
+       "secuenciaCorrecta": [
+        "Dios prometió la tierra a Abrahán",
+        "Esperó cuatrocientos años",
+        "Les dio pruebas de su poder",
+        "Se colmó su maldad y vino el juicio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Dios se complace en la misericordia.",
+       "pergamino": "Paráfrasis del capítulo 39: Dios prometió la tierra a Abrahán, esperó cuatrocientos años y dio pruebas de su poder; cuando se colmó su maldad, ejecutó el juicio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Og, el rey gigante",
+     "jefe": "EL GIGANTE DE BASÁN",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un gigante entre gigantes tras ciudades de piedra negra y fortalezas escarpadas.",
+      "mentira": "«No hay quien pueda vencer murallas de piedra y gigantes.»",
+      "comoVencerlo": "El mismo Capitán de la hueste de Jehová peleó por Israel."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué rey gobernaba Basán?",
+       "respuestaCorrecta": "Og",
+       "distractores": [
+        "Sehón",
+        "Balac",
+        "Hadad"
+       ],
+       "referencia": "Deuteronomio 3:11",
+       "explicacion": "Era gigante entre gigantes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 3:2):\n«Y díjome Jehová: No tengas ____ de él, porque en tu mano he entregado…»",
+       "respuestaCorrecta": "temor",
+       "distractores": [
+        "hambre",
+        "tardar",
+        "gozo"
+       ],
+       "referencia": "Deuteronomio 3:2",
+       "explicacion": "Dios le dijo a Moisés que no tuviera de él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué estaban hechas las casas de Basán?",
+       "respuestaCorrecta": "Piedra negra",
+       "distractores": [
+        "De adobe",
+        "De cedro",
+        "De mármol blanco"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Eran inexpugnables.",
+       "pergamino": "Paráfrasis del capítulo 39: Las casas eran de enormes piedras negras, con sesenta ciudades de alto muro, puertas y barras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ánimo mostró Moisés al ver a Og?",
+       "respuestaCorrecta": "Calma y firme fe",
+       "distractores": [
+        "Miedo y retirada",
+        "Ira contra el pueblo",
+        "Duda"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Confiaba en la promesa de Dios.",
+       "pergamino": "Paráfrasis del capítulo 39: Moisés estaba sereno y firme porque Dios había dicho que no temiera, y su fe inspiró al pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la batalla:",
+       "secuenciaCorrecta": [
+        "Israel llegó a Edrei",
+        "Og salió con su ejército",
+        "Moisés recordó la promesa de Dios",
+        "El Señor derrotó a Og y su pueblo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "La victoria vino del Capitán de la hueste de Jehová.",
+       "pergamino": "Paráfrasis del capítulo 39: Israel llegó a Edrei; Og salió con su ejército, Moisés recordó la promesa y Dios dio la victoria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La prueba que se repite",
+     "jefe": "LA LECCIÓN DE CADES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La voz del miedo que vuelve con más fuerza cuando se desobedece una vez.",
+      "mentira": "«Si fallaste antes, ya no hay segunda oportunidad.»",
+      "comoVencerlo": "Cuando la prueba no se supera, vuelve más estrecha; la fe la vence."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vieron ahora los hebreos de los espías?",
+       "respuestaCorrecta": "Desconfiar de Dios",
+       "distractores": [
+        "Que no mintieron",
+        "Que fueron exagerados",
+        "Que el mapa era falso"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Las ciudades eran en verdad grandes.",
+       "pergamino": "Paráfrasis del capítulo 39: Vieron que el informe de las ciudades y los gigantes era correcto, pero el error fatal de sus padres fue desconfiar del poder de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 3:22):\n«No los temáis; que Jehová vuestro Dios, él es el que ____ por vosotros.»",
+       "respuestaCorrecta": "pelea",
+       "distractores": [
+        "tarda",
+        "huye",
+        "cede"
+       ],
+       "referencia": "Deuteronomio 3:22",
+       "explicacion": "Dios mismo luchaba por Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre si Dios prueba y no se supera?",
+       "respuestaCorrecta": "Vuelve más dura",
+       "distractores": [
+        "Se olvida luego",
+        "Desaparece",
+        "Se anula sola"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Hasta superarla o perder la luz.",
+       "pergamino": "Paráfrasis del capítulo 39: Si no soportan la prueba, Dios los lleva al mismo punto, y la segunda vez será más estrecha y severa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué tenían ahora que no tuvieron en Cades?",
+       "respuestaCorrecta": "Moisés y el arca",
+       "distractores": [
+        "Más armas ahora",
+        "Menos enemigos",
+        "Un nuevo rey más"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Antes habían salido sin Dios.",
+       "pergamino": "Paráfrasis del capítulo 39: Ahora Moisés estaba con ellos, la columna de nube los guiaba y el arca acompañaba al ejército."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección:",
+       "secuenciaCorrecta": [
+        "Rehusaron avanzar en Cades",
+        "Pasaron treinta y ocho años",
+        "La prueba volvió más dura en Basán",
+        "Con fe vencieron a los gigantes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 39",
+       "explicacion": "Dios manda: Seguid adelante.",
+       "pergamino": "Paráfrasis del capítulo 39: Rehusaron avanzar en Cades, vagaron treinta y ocho años y la prueba volvió más dura; con fe vencieron a Og."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -12674,6 +12674,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 34,
+   "nombre": "Un ministerio consagrado",
+   "nombreCorto": "UN MINISTERIO CONSAGRADO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El atalaya sobre el muro",
+   "fuente": "Capítulo 34 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "El ministro de Cristo sirve como Él sirvió: vela como atalaya, vive en comunión con Dios, visita los hogares, no se embaraza en negocios y forma obreros jóvenes.",
+   "piezaReferencia": "Ezequiel 33:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El servicio de Cristo",
+     "jefe": "EL AFÁN DE PREEMINENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El deseo de ser el primero y ser servido.",
+      "mentira": "«Grande es el que manda, no el que sirve.»",
+      "comoVencerlo": "Servir como el Hijo del hombre, que vino a servir y dar su vida."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ley gobernó toda la vida de Jesús?",
+       "respuestaCorrecta": "La ley del servicio",
+       "distractores": [
+        "La ley del descanso",
+        "La ley del honor",
+        "La ley de la fama"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Servía y ministraba a todos.",
+       "pergamino": "Paráfrasis del capítulo 34: Jesús dio la perfecta ejemplificación del ministerio abnegado que nace en Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:45):\n«…que está en los cielos: que hace que su ____ salga sobre malos y buenos, y llueve…»",
+       "respuestaCorrecta": "sol",
+       "distractores": [
+        "viento",
+        "fuego",
+        "trueno"
+       ],
+       "referencia": "Mateo 5:45",
+       "explicacion": "Que hace que su ___ salga sobre malos y buenos, y llueve sobre justos e injustos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús a Santiago y Juan, que pedían preeminencia?",
+       "respuestaCorrecta": "El que quiera ser grande, sea servidor",
+       "distractores": [
+        "Que se sentarían a su lado en aquel momento",
+        "Que callaran",
+        "Que fueran a Roma"
+       ],
+       "referencia": "Mateo 20:26",
+       "explicacion": "Entre ellos no sería así."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ha continuado Cristo su obra desde su ascensión?",
+       "respuestaCorrecta": "Mediante embajadores escogidos",
+       "distractores": [
+        "Sin intermediarios en aquel momento",
+        "Solo por ángeles",
+        "Por reyes y jueces"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Habla y ministra por ellos.",
+       "pergamino": "Paráfrasis del capítulo 34: Cristo dirige su obra mediante hombres ordenados por Dios para representarlo ante los demás."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ideal del ministerio:",
+       "secuenciaCorrecta": [
+        "Dios ministra al sostener todas las cosas",
+        "El Padre encomienda ese ideal al Hijo",
+        "Jesús lo vive en su servicio",
+        "Envía embajadores a continuar su obra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "El servicio nace en Dios.",
+       "pergamino": "Paráfrasis del capítulo 34: Dios ministra, encomienda el ideal al Hijo, Jesús lo vive y envía embajadores a continuar su obra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El atalaya",
+     "jefe": "EL SUEÑO DEL CENTINELA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un adormecimiento que deja sin aviso al pueblo.",
+      "mentira": "«El peligro no existe; no hace falta vigilar.»",
+      "comoVencerlo": "Vivir tan cerca de Dios que pueda advertir con voz de trompeta."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían los centinelas sobre los muros antiguos?",
+       "respuestaCorrecta": "Daban la voz de alarma ante el enemigo",
+       "distractores": [
+        "Cobraban impuestos a los viajeros en las puertas",
+        "Vendían pan y vino a los habitantes de la ciudad",
+        "Cantaban salmos para entretener a los guardias"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "De su fidelidad dependía la ciudad.",
+       "pergamino": "Paráfrasis del capítulo 34: Se llamaban unos a otros a intervalos para confirmar que todos velaban, y alertaban si se acercaba el enemigo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 33:7):\n«…pues, hijo del hombre, yo te he puesto por ____ á la casa de Israel, y oirás la palabra…»",
+       "respuestaCorrecta": "atalaya",
+       "distractores": [
+        "pastor",
+        "sacerdote",
+        "guerrero"
+       ],
+       "referencia": "Ezequiel 33:7",
+       "explicacion": "Tú pues, hijo del hombre, yo te he puesto por ___ a la casa de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre si el atalaya no advierte al impío?",
+       "respuestaCorrecta": "Dios demandará su sangre de su mano",
+       "distractores": [
+        "Nada le sucede",
+        "El impío se salva solo en aquel momento",
+        "Dios lo felicita"
+       ],
+       "referencia": "Ezequiel 33:8",
+       "explicacion": "Es una grave responsabilidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo han de sonar las voces de los atalayas de Sión?",
+       "respuestaCorrecta": "Con tonos de trompeta, sin nota vacilante",
+       "distractores": [
+        "En voz baja",
+        "Con silencios largos",
+        "Con dudas e incertidumbre en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Han de advertir el resultado seguro de la transgresión.",
+       "pergamino": "Paráfrasis del capítulo 34: Deben advertir con claridad y proteger los intereses de la iglesia sin descuidar jamás su vigilancia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tarea del atalaya:",
+       "secuenciaCorrecta": [
+        "Vive cerca de Dios",
+        "Percibe la amenaza del enemigo",
+        "Da la nota de alarma",
+        "Señala el lugar de seguridad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Así salva a las almas.",
+       "pergamino": "Paráfrasis del capítulo 34: El atalaya vive cerca de Dios, percibe el peligro, da la alarma y señala el lugar de seguridad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Comunión y visitación",
+     "jefe": "LA COMODIDAD DEL PASTOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ministerio que predica pero no visita.",
+      "mentira": "«Con el sermón basta; no hace falta ir a las casas.»",
+      "comoVencerlo": "Orar, estudiar y visitar a la gente en sus hogares."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde saca fuerzas el ministro para su obra?",
+       "respuestaCorrecta": "De la comunión con Dios, en oración y estudio",
+       "distractores": [
+        "De su elocuencia y de su habilidad para persuadir",
+        "De su cargo y de la autoridad que le dio la iglesia",
+        "De los aplausos y el reconocimiento de la gente"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Es la fuente de la fortaleza.",
+       "pergamino": "Paráfrasis del capítulo 34: La comunión con Dios imparte a sus esfuerzos más poder que la influencia de su predicación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 14:23):\n«…al siervo: Ve por los caminos y por los ____, y fuérza los á entrar, para que se…»",
+       "respuestaCorrecta": "vallados",
+       "distractores": [
+        "puentes",
+        "torres",
+        "jardines"
+       ],
+       "referencia": "Lucas 14:23",
+       "explicacion": "Ve por los caminos y por los ___, y fuérzalos a entrar, para que se llene mi casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué trabajo comienza después de predicar un sermón?",
+       "respuestaCorrecta": "La obra personal de visitar y orar",
+       "distractores": [
+        "El descanso total",
+        "La redacción de otro sermón en aquel momento",
+        "El cobro de ofrendas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Hay familias que solo así serán alcanzadas.",
+       "pergamino": "Paráfrasis del capítulo 34: Después del sermón, el ministro debe visitar hogares, hablar y orar con fervor y humildad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo a los ancianos de Éfeso sobre su enseñanza?",
+       "respuestaCorrecta": "Que enseñó públicamente y por las casas",
+       "distractores": [
+        "Que enseñó solo en la sinagoga en aquel momento",
+        "Que enseñó en secreto",
+        "Que enseñó solo a ricos"
+       ],
+       "referencia": "Hechos 20:20",
+       "explicacion": "No rehuyó anunciar nada útil."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del Salvador:",
+       "secuenciaCorrecta": [
+        "Iba de casa en casa",
+        "Sanaba a los enfermos",
+        "Consolaba a los afligidos",
+        "Infundía esperanza y fuerza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Era siervo de todos.",
+       "pergamino": "Paráfrasis del capítulo 34: Jesús iba de casa en casa, sanaba a los enfermos, consolaba a los afligidos e infundía esperanza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Consagración sin reservas",
+     "jefe": "EL AMOR AL DINERO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una ambición de riquezas que desvía al ministro.",
+      "mentira": "«Un buen negocio no estorba el ministerio.»",
+      "comoVencerlo": "Entregar a Dios las mejores facultades y buscar el tesoro eterno."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo del soldado que milita?",
+       "respuestaCorrecta": "Que no se embaraza en negocios de la vida",
+       "distractores": [
+        "Que cobra un gran sueldo",
+        "Que descansa en la guerra en aquel momento",
+        "Que busca ricos"
+       ],
+       "referencia": "2 Timoteo 2:4",
+       "explicacion": "Quiere agradar a quien lo tomó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Timoteo 6:10):\n«Porque el amor del ____ es la raíz de todos los males: el cual…»",
+       "respuestaCorrecta": "dinero",
+       "distractores": [
+        "trabajo",
+        "estudio",
+        "poder"
+       ],
+       "referencia": "1 Timoteo 6:10",
+       "explicacion": "Porque el amor del ___ es la raíz de todos los males."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pregunta responde el ministro a las ofertas de ganancia?",
+       "respuestaCorrecta": "¿Qué aprovechará ganar el mundo y perder el alma?",
+       "distractores": [
+        "¿Cuánto me pagarán por aceptar esa oferta tan lucrativa?",
+        "¿Quién más aceptará este negocio para acompañarme en él?",
+        "¿Cuándo termina el plazo para decidir sobre el negocio?"
+       ],
+       "referencia": "Marcos 8:36",
+       "explicacion": "Satanás ofreció lo mismo a Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Pablo con jóvenes en sus viajes misioneros?",
+       "respuestaCorrecta": "Los preparaba para ser obreros",
+       "distractores": [
+        "Los dejaba sin guía en aquel momento",
+        "Los enviaba a casa",
+        "Los ignoraba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "Timoteo y Tito fueron ejemplos.",
+       "pergamino": "Paráfrasis del capítulo 34: Pablo llevaba consigo a jóvenes para que ganaran experiencia y asumieran cargos de responsabilidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el trabajo de Pablo con las iglesias:",
+       "secuenciaCorrecta": [
+        "Predicaba y establecía iglesias",
+        "Volvía a visitarlas con Bernabé",
+        "Escogía hombres para prepararlos",
+        "Les enseñaba con cartas a Timoteo y Tito"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 34",
+       "explicacion": "No olvidaba a sus iglesias.",
+       "pergamino": "Paráfrasis del capítulo 34: Pablo predicaba y establecía iglesias, las visitaba, escogía y preparaba hombres y les escribía cartas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "nombre": "La salvación ofrecida a los judíos",
+   "nombreCorto": "LA SALVACIÓN A LOS JUDÍOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El olivo y el injerto",
+   "fuente": "Capítulo 35 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "En su carta a Roma, Pablo expuso la justificación por la fe y mostró que Dios no desechó a Israel: el remanente es la raíz y los gentiles son ramas injertadas.",
+   "piezaReferencia": "Romanos 11:18",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La carta a Roma",
+     "jefe": "EL MENOSPRECIO DEL EVANGELIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un desprecio de la justificación por la fe.",
+      "mentira": "«Basta cumplir ceremonias para salvarse.»",
+      "comoVencerlo": "Confiar en la justicia de Dios que se descubre de fe en fe."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba lograr Pablo con su carta a Roma?",
+       "respuestaCorrecta": "Preparar su visita y exponer el Evangelio",
+       "distractores": [
+        "Cobrar las deudas pendientes de las iglesias romanas",
+        "Fundar un imperio político con ayuda de los gentiles",
+        "Anunciar su retiro definitivo de la obra misionera"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Esperaba llegar hasta España.",
+       "pergamino": "Paráfrasis del capítulo 35: Pablo expuso los principios del Evangelio y anunció su visita y su esperanza de enarbolar la cruz en España."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 1:17):\n«…de fe en fe; como está escrito: Mas el ____ vivirá por la fe.»",
+       "respuestaCorrecta": "justo",
+       "distractores": [
+        "rico",
+        "fuerte",
+        "sabio"
+       ],
+       "referencia": "Romanos 1:17",
+       "explicacion": "Porque en él la justicia de Dios se descubre de fe en fe: el ___ vivirá por la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué verdad sostuvo la carta a través de los siglos?",
+       "respuestaCorrecta": "La justificación por la fe en Cristo",
+       "distractores": [
+        "La salvación por obras",
+        "La necesidad de ceremonias en aquel momento",
+        "La superioridad humana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Fue un faro para los pecadores.",
+       "pergamino": "Paráfrasis del capítulo 35: Esa luz disipó las tinieblas de Lutero y ha guiado a miles de almas al perdón y la paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Pablo no se avergonzaba del Evangelio?",
+       "respuestaCorrecta": "Es potencia de Dios para salvar a todo creyente",
+       "distractores": [
+        "Era popular entre los filósofos y los gobernantes",
+        "Era fácil de aceptar para todas las personas del mundo",
+        "Era antiguo y respetado por todas las naciones paganas"
+       ],
+       "referencia": "Romanos 1:16",
+       "explicacion": "Judío primeramente y también griego."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan de Pablo:",
+       "secuenciaCorrecta": [
+        "Llega a Corinto y halla creyentes fieles",
+        "Vislumbra nuevos campos de servicio",
+        "Escribe a los romanos",
+        "Espera plantar la cruz en España"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Pensaba en Roma.",
+       "pergamino": "Paráfrasis del capítulo 35: Pablo llegó a Corinto, vislumbró nuevos campos, escribió a los romanos y esperaba llevar la cruz a España."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El pueblo escogido",
+     "jefe": "EL ENDURECIMIENTO DE CORAZÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una incredulidad que rechaza al Mesías.",
+      "mentira": "«Dios ya desechó a su pueblo para siempre.»",
+      "comoVencerlo": "Recordar que Dios no desechó a quien antes conoció."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentía Pablo por sus hermanos judíos?",
+       "respuestaCorrecta": "Gran tristeza y continuo dolor",
+       "distractores": [
+        "Indiferencia desde el principio",
+        "Desprecio",
+        "Alegría"
+       ],
+       "referencia": "Romanos 10:1",
+       "explicacion": "Oraba por su salvación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 11:4):\n«…que no han doblado la rodilla delante de ____.»",
+       "respuestaCorrecta": "Baal",
+       "distractores": [
+        "Moloc",
+        "Dagón",
+        "Astarot"
+       ],
+       "referencia": "Romanos 11:4",
+       "explicacion": "He dejado para mí siete mil hombres que no han doblado la rodilla delante de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Pablo a «¿Ha desechado Dios a su pueblo?»",
+       "respuestaCorrecta": "En ninguna manera",
+       "distractores": [
+        "Sí, para siempre",
+        "Solo a los de Jerusalén",
+        "No sabemos"
+       ],
+       "referencia": "Romanos 11:1",
+       "explicacion": "Él mismo era israelita de Benjamín."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vino a los gentiles por el tropiezo de Israel?",
+       "respuestaCorrecta": "La salvación",
+       "distractores": [
+        "La ley ceremonial",
+        "La condenación",
+        "El destierro"
+       ],
+       "referencia": "Romanos 11:11",
+       "explicacion": "Para provocar a celos a Israel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el drama de Israel:",
+       "secuenciaCorrecta": [
+        "Dios escogió a Israel como pueblo",
+        "Los profetas anunciaron al Redentor",
+        "Israel rechazó a su Hijo",
+        "Dios conservó un remanente fiel"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Quedó una raíz santa.",
+       "pergamino": "Paráfrasis del capítulo 35: Dios escogió a Israel, los profetas anunciaron al Redentor, Israel lo rechazó y Dios conservó un remanente fiel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El olivo y el injerto",
+     "jefe": "LA JACTANCIA GENTIL",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que presume de ser mejor que Israel.",
+      "mentira": "«Las ramas naturales ya no cuentan.»",
+      "comoVencerlo": "Recordar que la raíz sustenta a las ramas, no al revés."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué comparó Pablo a los gentiles creyentes?",
+       "respuestaCorrecta": "A ramas de un olivo silvestre injertadas",
+       "distractores": [
+        "A frutos del desierto desde el principio",
+        "A una vid seca",
+        "A espigas de trigo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Se unían a la cepa madre.",
+       "pergamino": "Paráfrasis del capítulo 35: Los gentiles fueron injertados en el olivo noble de Israel, junto al remanente fiel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 11:18):\n«…jactas, sabe que no sustentas tú á la ____, sino la raíz á ti.»",
+       "respuestaCorrecta": "raíz",
+       "distractores": [
+        "hoja",
+        "fruta",
+        "semilla"
+       ],
+       "referencia": "Romanos 11:18",
+       "explicacion": "No te jactes contra las ramas; no sustentas tú a la ___, sino la raíz a ti."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fueron quebradas algunas ramas naturales?",
+       "respuestaCorrecta": "Por su incredulidad",
+       "distractores": [
+        "Por su pobreza",
+        "Por su juventud",
+        "Por su ignorancia en aquel momento"
+       ],
+       "referencia": "Romanos 11:20",
+       "explicacion": "Y los gentiles se sostienen por la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué podría hacer Dios con las ramas quebradas que no persistan en incredulidad?",
+       "respuestaCorrecta": "Volverlas a injertar",
+       "distractores": [
+        "Quemarlas para siempre",
+        "Ignorarlas",
+        "Cambiarlas por piedras"
+       ],
+       "referencia": "Romanos 11:23",
+       "explicacion": "Dios es poderoso."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del olivo:",
+       "secuenciaCorrecta": [
+        "Hay un olivo noble con raíz santa",
+        "Algunas ramas son quebradas",
+        "Se injerta un acebuche en su lugar",
+        "El acebuche se sostiene por la fe"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Es gracia.",
+       "pergamino": "Paráfrasis del capítulo 35: Hay un olivo, se quiebran ramas, se injerta el acebuche y este se sostiene por la fe."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Misericordia para todos",
+     "jefe": "LA DESESPERANZA JUDÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La idea de que Israel no tiene ya remedio.",
+      "mentira": "«Para ellos ya no hay esperanza.»",
+      "comoVencerlo": "Confiar en que Dios es capaz de transformar a judíos y gentiles."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrirá cuando haya entrado la plenitud de los gentiles?",
+       "respuestaCorrecta": "El libertador quitará la impiedad de Jacob",
+       "distractores": [
+        "Israel será destruido sin esperanza de volver a Dios",
+        "Cesará el Evangelio y terminará la obra de Dios",
+        "Roma gobernará todas las naciones y a Israel"
+       ],
+       "referencia": "Romanos 11:26",
+       "explicacion": "El pacto con ellos permanece."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 11:32):\n«Porque Dios encerró á todos en incredulidad, para tener ____ de todos.»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "justicia estricta",
+        "indiferencia total",
+        "esperanza lejana"
+       ],
+       "referencia": "Romanos 11:32",
+       "explicacion": "Porque Dios encerró a todos en incredulidad, para tener ___ de todos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Pablo ante los caminos de Dios?",
+       "respuestaCorrecta": "Exclamó sobre su profundidad y sabiduría",
+       "distractores": [
+        "Dudó de ellos y los consideró injustos y confusos",
+        "Los criticó porque no los entendía por completo",
+        "Los ocultó para que nadie pudiera conocerlos jamás"
+       ],
+       "referencia": "Romanos 11:33",
+       "explicacion": "Son inescrutables."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibe quien acepta a Cristo?",
+       "respuestaCorrecta": "Potestad de ser hecho hijo de Dios",
+       "distractores": [
+        "Un cargo en Roma",
+        "Riquezas",
+        "Exención de la ley en aquel momento"
+       ],
+       "referencia": "Juan 1:12",
+       "explicacion": "Vale para judíos y gentiles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la esperanza de Israel:",
+       "secuenciaCorrecta": [
+        "Jerusalén fue destruida y Israel dispersado",
+        "Dios oyó a quienes lo buscaban de corazón",
+        "Algunos reconocieron al Mesías en Jesús",
+        "Dios espera que sus mensajeros los busquen"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 35",
+       "explicacion": "Dios no los olvida.",
+       "pergamino": "Paráfrasis del capítulo 35: Israel fue dispersado, Dios oyó a los sinceros, algunos hallaron al Mesías y envía mensajeros a ellos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "nombre": "Apostasía en Galacia",
+   "nombreCorto": "APOSTASÍA EN GALACIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La libertad en Cristo",
+   "fuente": "Capítulo 36 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Pablo reprendió con firmeza a los gálatas, engañados por falsos maestros que mezclaban ceremonias judías con el Evangelio, y los llamó a la libertad que Cristo da.",
+   "piezaReferencia": "Gálatas 5:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Otro evangelio",
+     "jefe": "LOS FALSOS MAESTROS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Hombres que mezclan tradiciones con el Evangelio.",
+      "mentira": "«Los gentiles deben guardar la ley ceremonial.»",
+      "comoVencerlo": "Mantenerse en la gracia de Cristo y no escuchar otro evangelio."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué causaba la apostasía en las iglesias de Galacia?",
+       "respuestaCorrecta": "Falsos maestros venidos de Jerusalén",
+       "distractores": [
+        "Una persecución romana en aquel momento",
+        "Una sequía",
+        "Un terremoto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Mezclaban tradiciones judías.",
+       "pergamino": "Paráfrasis del capítulo 36: Instaban a los conversos gentiles a observar la ley ceremonial, ignorando la decisión del concilio de Jerusalén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 1:6):\n«Estoy maravillado de que tan ____ os hayáis traspasado del que os llamó…»",
+       "respuestaCorrecta": "pronto",
+       "distractores": [
+        "lentamente",
+        "tarde",
+        "despacio"
+       ],
+       "referencia": "Gálatas 1:6",
+       "explicacion": "Estoy maravillado de que tan ___ os hayáis traspasado del que os llamó a la gracia de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo de quien anunciara otro evangelio?",
+       "respuestaCorrecta": "Sea anatema",
+       "distractores": [
+        "Sea escuchado",
+        "Sea honrado",
+        "Sea ordenado"
+       ],
+       "referencia": "Gálatas 1:8",
+       "explicacion": "Aunque fuera un ángel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué perdía su lugar cuando se exaltaban las ceremonias?",
+       "respuestaCorrecta": "Cristo, el verdadero fundamento",
+       "distractores": [
+        "El templo de Jerusalén y sus sacerdotes",
+        "La ciudad de Antioquía y sus ancianos",
+        "El idioma griego usado por los gentiles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "El error se había desenmascarado.",
+       "pergamino": "Paráfrasis del capítulo 36: Cristo era virtualmente desplazado por las anticuadas ceremonias del judaísmo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis de Galacia:",
+       "secuenciaCorrecta": [
+        "Aparecen falsos maestros",
+        "Exigen la ley ceremonial",
+        "La división se extiende",
+        "Pablo escribe su carta de reproche"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "La situación era crítica.",
+       "pergamino": "Paráfrasis del capítulo 36: Aparecen falsos maestros, exigen la ley ceremonial, crece la división y Pablo escribe su reproche."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "¡Oh Gálatas insensatos!",
+     "jefe": "LA RELIGIÓN DE LA CARNE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Querer perfeccionarse por esfuerzo propio.",
+      "mentira": "«Comenzaste con el Espíritu; termina con tus obras.»",
+      "comoVencerlo": "Recordar que el Espíritu se recibe por el oír de la fe."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué tribunal emplazó Pablo a los gálatas?",
+       "respuestaCorrecta": "Al de su propia conciencia",
+       "distractores": [
+        "Al de Roma",
+        "Al del templo en aquel momento",
+        "Al de Atenas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Debían recordar su comienzo.",
+       "pergamino": "Paráfrasis del capítulo 36: Pablo les pidió considerar cuidadosamente el comienzo de su vida cristiana."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 3:3):\n«…necios sois? ¿habiendo comenzado por el ____, ahora os perfeccionáis por la carne?»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "sacrificio",
+        "templo",
+        "nombre"
+       ],
+       "referencia": "Gálatas 3:3",
+       "explicacion": "¿Habiendo comenzado por el ___, ahora os perfeccionáis por la carne?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué los había fascinado, según Pablo?",
+       "respuestaCorrecta": "Algo que los apartó de obedecer la verdad",
+       "distractores": [
+        "Una gran riqueza que prometían los falsos maestros",
+        "Una luz del cielo que los cegó durante el viaje",
+        "Un largo viaje que les hizo olvidar sus promesas"
+       ],
+       "referencia": "Gálatas 3:1",
+       "explicacion": "Jesús fue descrito crucificado ante ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trató Pablo a Corinto y cómo a Galacia?",
+       "respuestaCorrecta": "Con ternura a Corinto, con severidad a Galacia",
+       "distractores": [
+        "Con severidad a Corinto y con ternura a Galacia siempre",
+        "Igual a ambas iglesias, con idéntica dureza y rapidez",
+        "Con silencio total a Galacia y con ruegos a Corinto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Adaptó su método a cada caso.",
+       "pergamino": "Paráfrasis del capítulo 36: En Corinto bastaba cautela y paciencia; en Galacia el error abierto exigía decisión y amonestación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento de Pablo:",
+       "secuenciaCorrecta": [
+        "Recuerda su propia conversión",
+        "Defiende su apostolado",
+        "Reprende el error de los gálatas",
+        "Los llama a volver a su fe primera"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Escribió con firme convicción.",
+       "pergamino": "Paráfrasis del capítulo 36: Pablo recuerda su conversión, defiende su apostolado, reprende el error y los llama a su fe primera."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La ley y la gracia",
+     "jefe": "EL PRETEXTO DE HONRAR A CRISTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Menospreciar la ley moral con piadosos pretextos.",
+      "mentira": "«Honra a Cristo y desprecia la ley de Dios.»",
+      "comoVencerlo": "Aceptar a Cristo y obedecer la ley de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ven los falsos guías la religión, según el capítulo?",
+       "respuestaCorrecta": "Como una rutina de ceremonias para ganar favor",
+       "distractores": [
+        "Como un cambio del corazón",
+        "Como un servicio al prójimo desde el principio",
+        "Como una gracia gratuita"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Querían una fe sin sacrificio.",
+       "pergamino": "Paráfrasis del capítulo 36: Esperaban ganar el favor de Dios con ceremonias, sin la santidad de corazón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:3):\n«…cierto, de cierto te digo, que el que no ____ otra vez, no puede ver el reino de Dios.»",
+       "respuestaCorrecta": "naciere",
+       "distractores": [
+        "creciere",
+        "muriere",
+        "viajare"
+       ],
+       "referencia": "Juan 3:3",
+       "explicacion": "El que no ___ otra vez, no puede ver el reino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el enemigo hoy con la ley moral?",
+       "respuestaCorrecta": "Induce a creer que sus preceptos pueden transgredirse",
+       "distractores": [
+        "La exalta por encima de Cristo y de toda su gracia salvadora",
+        "La traduce a otros idiomas para enseñarla a los gentiles",
+        "La olvida por completo y no vuelve a mencionarla jamás"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Lo hace con pretexto de honrar a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 36: Hoy, como entonces, Satanás aparta a muchos de la obediencia a la ley de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe hacer el siervo de Dios ante los pervertidores de la fe?",
+       "respuestaCorrecta": "Resistirlos y exponer sus errores con la Palabra",
+       "distractores": [
+        "Callar por amor a la paz y evitar toda controversia",
+        "Imitarlos para atraer a más personas a la iglesia",
+        "Huir de la iglesia y buscar refugio en el desierto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Es un deber firme.",
+       "pergamino": "Paráfrasis del capítulo 36: El siervo debe oponerse con la palabra de verdad y descubrir denodadamente sus errores."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tentación del enemigo:",
+       "secuenciaCorrecta": [
+        "Adapta sus tentaciones a los prejuicios",
+        "Induce a exaltar la ley ceremonial",
+        "Aleja de la fe en Cristo",
+        "Hoy lleva a despreciar la ley moral"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Cambia de método.",
+       "pergamino": "Paráfrasis del capítulo 36: El enemigo adapta sus tentaciones, exaltó la ley ceremonial, apartó de Cristo y hoy desprecia la ley moral."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Libres en Cristo",
+     "jefe": "LA ESCLAVITUD DEL YUGO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un yugo de servidumbre que ata al creyente.",
+      "mentira": "«Vuelve a la servidumbre; es más seguro.»",
+      "comoVencerlo": "Estar firme en la libertad con que Cristo nos hizo libres."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De quién recibió Pablo su comisión de apóstol?",
+       "respuestaCorrecta": "De Jesucristo y Dios el Padre",
+       "distractores": [
+        "De los hombres en aquel momento",
+        "De un concilio",
+        "De Bernabé"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "No fue de origen humano.",
+       "pergamino": "Paráfrasis del capítulo 36: Pablo declaró que no recibió su comisión de hombres, sino de la más alta autoridad del cielo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 5:1):\n«…en la libertad con que Cristo nos hizo ____, y no volváis otra vez á ser presos…»",
+       "respuestaCorrecta": "libres",
+       "distractores": [
+        "esclavos",
+        "reyes",
+        "siervos"
+       ],
+       "referencia": "Gálatas 5:1",
+       "explicacion": "Estad firmes en la libertad con que Cristo nos hizo ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostraban los gálatas que volvieron al Evangelio?",
+       "respuestaCorrecta": "Los frutos del Espíritu",
+       "distractores": [
+        "Mucha riqueza",
+        "Un templo nuevo",
+        "Un gran ejército en aquel momento"
+       ],
+       "referencia": "Gálatas 5:22",
+       "explicacion": "Caridad, gozo y paz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Pablo a los que lo desprestigiaban?",
+       "respuestaCorrecta": "Que en nada fue inferior a los grandes apóstoles",
+       "distractores": [
+        "Que renunciaba a su apostolado y se retiraba a su casa",
+        "Que se vengaría de ellos con la ayuda de los romanos",
+        "Que no importaba lo que dijeran porque nada era cierto"
+       ],
+       "referencia": "2 Corintios 11:5",
+       "explicacion": "No buscaba exaltarse, sino la gracia de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la restauración de Galacia:",
+       "secuenciaCorrecta": [
+        "Pablo ruega con argumentos firmes",
+        "El Espíritu obra con poder",
+        "Los gálatas vuelven a su fe primera",
+        "Se mantienen firmes y muchos se agregan"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 36",
+       "explicacion": "Su ruego no fue estéril.",
+       "pergamino": "Paráfrasis del capítulo 36: Pablo ruega, el Espíritu obra, los gálatas vuelven a la fe y muchos son agregados a los creyentes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

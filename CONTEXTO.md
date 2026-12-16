@@ -319,3 +319,8 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - Personajes nuevos: 43 (uno por capítulo, `gc01`…`gc43`, desbloqueo `u:{libro:'gc',b,lv:3}`), en total 182 con Jesús. Los jefes tienen diseño único (`herramientas/jefes_unicos.py` incluye `gc` en ORDEN y FORZAR; tras correrlo, `git checkout contenido/libros/creencias/unidades.json`).
 - El código del juego va dividido en un archivo por libro (`libro-gc`, `libro-dtg`…) y Phaser aparte (`nuxt.config.js`, `manualChunks`), porque un solo archivo pasaba de 2 MiB y el service worker no lo precargaba.
 - El Juicio de gc se abre al completar 4 unidades (`EXAMEN_MIN`). Barrio de Sion: «Gran Muralla». Música propia (`base.js`).
+
+## Patriarcas y profetas (pp) — completo (16 dic 2026)
+- Libro activo en la Biblioteca (`on:1`, `total:73`): el autor aportó el PDF (no se sube al repo). **Hechos los 73 capítulos** (`contenido/libros/pp/unidades.json` → `juego/game/libros/pp/unidad-01..73.js`), uno por unidad, 4 niveles × 5 retos. Preguntas y pergaminos son paráfrasis propia con `referencia: "Patriarcas y profetas, cap. N"`; la Biblia va en RV1909. Ninguna referencia bíblica se repite en todo el libro (lo impone el revisor).
+- Personajes nuevos: 73 (`pp01`…`pp73`, desbloqueo `u:{libro:'pp',b,lv:3}`), en total 255 con Jesús. Jefes con diseño único (`herramientas/jefes_unicos.py` incluye `pp` en ORDEN y FORZAR; tras correrlo, `git checkout contenido/libros/creencias/unidades.json`).
+- Barrio de Sion: «Barrio de los Patriarcas». Música propia (`base.js`). Etiqueta «capítulo». El Juicio de pp se abre con `EXAMEN_MIN`.

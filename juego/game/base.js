@@ -28,7 +28,8 @@ export const MELS={
  creencias:[220,0,262,0,330,0,262,0,196,0,247,0,294,0,247,0],
  cc:[262,0,330,392,330,0,294,0,262,0,330,0,392,440,392,0],
  gc:[196,0,196,233,0,196,0,175,0,175,208,0,175,0,147,0],
- dtg:[294,0,349,0,440,0,392,349,0,294,0,330,0,349,0,0]};
+ dtg:[294,0,349,0,440,0,392,349,0,294,0,330,0,349,0,0],
+ pp:[247,0,294,0,330,370,330,0,294,0,247,0,220,0,247,0]};
 export const mel=MELS.creencias;
 let libroMusica='creencias';
 export function music(on,libro){clearInterval(mt);if(libro)libroMusica=libro;if(!on||muted)return;const m=MELS[libroMusica]||mel;let i=0;mt=setInterval(()=>{const n=m[i++%m.length];if(n)beep(n,.18,'triangle',.035)},libroMusica==='gc'?290:230)}
@@ -46,7 +47,7 @@ export function registrarUnidad(libro,c){
  (BIBLIOTECA[libro]||(BIBLIOTECA[libro]=[]))[c.num-1]=c
 }
 // Nombre de cada unidad en pantalla, por libro
-export const ETQ={creencias:'creencia',cc:'capítulo',dtg:'capítulo',gc:'capítulo'};
+export const ETQ={creencias:'creencia',cc:'capítulo',dtg:'capítulo',gc:'capítulo',pp:'capítulo'};
 // Id del jefe de un nivel (también es el nombre de su textura). En «creencias» se conserva el formato antiguo b<n>_<nivel>.
 export const JK=(libro,bi,lv)=>(libro==='creencias'?'b':libro+'_')+bi+'_'+lv;
 

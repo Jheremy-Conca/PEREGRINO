@@ -8082,6 +8082,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 22,
+   "nombre": "Tesalónica",
+   "nombreCorto": "TESALÓNICA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El cetro de Judá",
+   "fuente": "Capítulo 22 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "En Tesalónica Pablo mostró desde las profecías que Jesús es el Mesías; los judíos incrédulos alborotaron la ciudad y los hermanos enviaron a Pablo y Silas a Berea.",
+   "piezaReferencia": "Hechos 17:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "En la sinagoga",
+     "jefe": "LA VERGÜENZA DE LOS AZOTES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Dos predicadores marcados por el maltrato de Filipos.",
+      "mentira": "«Con esas heridas, nadie te creerá.»",
+      "comoVencerlo": "Pablo y Silas exaltaron a Dios en lugar de a sí mismos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo explicaron su aspecto maltratado?",
+       "respuestaCorrecta": "Magnificando a Aquel que los había librado",
+       "distractores": [
+        "Acusando a los magistrados de Filipos en aquel momento",
+        "Ocultándolo con su ropa",
+        "Pidiendo ayuda a los hermanos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "No se ensalzaron a sí mismos.",
+       "pergamino": "Paráfrasis del capítulo 22: Explicaron lo ocurrido sin ensalzarse, magnificando a Aquel que los había librado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:2):\n«…acostumbraba, entró á ellos, y por tres ____ disputó con ellos de las Escrituras,»",
+       "respuestaCorrecta": "sábados",
+       "distractores": [
+        "semanas",
+        "meses",
+        "años"
+       ],
+       "referencia": "Hechos 17:2",
+       "explicacion": "Pablo, por tres ___, disputó con ellos de las Escrituras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué basó Pablo su predicación?",
+       "respuestaCorrecta": "En las profecías del Antiguo Testamento",
+       "distractores": [
+        "En sus visiones personales",
+        "En la tradición de los fariseos en aquel momento",
+        "En milagros de sanidad"
+       ],
+       "referencia": "Lucas 24:27",
+       "explicacion": "Siguió el ejemplo de Cristo, Pedro y Esteban."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sostuvo Pablo sobre el Cristo?",
+       "respuestaCorrecta": "Que convenía que padeciese y resucitase",
+       "distractores": [
+        "Que reinaría de inmediato en Jerusalén en aquel momento",
+        "Que destruiría a Roma",
+        "Que no moriría"
+       ],
+       "referencia": "Hechos 17:3",
+       "explicacion": "Y que Jesús era ese Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su predicación:",
+       "secuenciaCorrecta": [
+        "Llegaron a Tesalónica",
+        "Entraron en la sinagoga",
+        "Disputaron tres sábados con las Escrituras",
+        "Probaron que Jesús era el Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Fue su método habitual.",
+       "pergamino": "Paráfrasis del capítulo 22: Llegaron a Tesalónica, entraron en la sinagoga, disputaron con las Escrituras y probaron que Jesús era el Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las promesas del Mesías",
+     "jefe": "EL SILENCIO DE LOS PROFETAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una idea de que el Antiguo Testamento no habla de Cristo.",
+      "mentira": "«Moisés y los profetas no hablan de Jesús.»",
+      "comoVencerlo": "Desde Adán la voz de Cristo hablaba por los profetas."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa recibió Adán?",
+       "respuestaCorrecta": "La de un Redentor que heriría a Satanás",
+       "distractores": [
+        "La de un nuevo paraíso",
+        "La de un templo eterno",
+        "La de un reino terrenal en aquel momento"
+       ],
+       "referencia": "Génesis 3:15",
+       "explicacion": "Enemistad pondré entre ti y la mujer."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Miqueas 5:2):\n«Mas tú, ____ Ephrata, pequeña para ser en los millares…»",
+       "respuestaCorrecta": "Beth-lehem",
+       "distractores": [
+        "Nazaret",
+        "Jerusalén",
+        "Capernaum de Galilea"
+       ],
+       "referencia": "Miqueas 5:2",
+       "explicacion": "Mas tú, ___ Ephrata, pequeña para ser en los millares de Judá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué linaje sería el Mesías?",
+       "respuestaCorrecta": "De la casa de David",
+       "distractores": [
+        "De la tribu de Leví",
+        "De los sacerdotes de Aarón",
+        "De los reyes de Egipto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Jacob profetizó el cetro de Judá.",
+       "pergamino": "Paráfrasis del capítulo 22: Las profecías de Jacob, Isaías y Jeremías lo mostraron como descendiente de David y de Judá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién se dijo «en tu simiente serán benditas todas las gentes»?",
+       "respuestaCorrecta": "A Abrahán",
+       "distractores": [
+        "A Isaac",
+        "A Moisés en aquel momento",
+        "A David"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Pablo explica que la simiente es Cristo.",
+       "pergamino": "Paráfrasis del capítulo 22: Se prometió a Abrahán que de su descendencia vendría el Salvador del mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las promesas del Mesías:",
+       "secuenciaCorrecta": [
+        "A Adán, la simiente de la mujer",
+        "A Abrahán, la simiente de bendición",
+        "A Moisés, el profeta como él",
+        "A David, el renuevo justo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Todas señalan a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 22: Se prometió a Adán la simiente, a Abrahán la bendición, a Moisés un profeta y a David un renuevo justo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La obra del Siervo",
+     "jefe": "EL MESÍAS ESPERADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un Mesías imaginado como rey militar.",
+      "mentira": "«El Mesías vendrá con ejércitos, no con sufrimiento.»",
+      "comoVencerlo": "Isaías mostró un Siervo que vendaría corazones."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué haría el Ungido, según Isaías?",
+       "respuestaCorrecta": "Predicar buenas nuevas a los abatidos",
+       "distractores": [
+        "Conquistar las naciones con espada en aquel momento",
+        "Reedificar el templo",
+        "Cobrar tributos a Israel"
+       ],
+       "referencia": "Isaías 61:1",
+       "explicacion": "Vendar a los quebrantados de corazón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 42:3):\n«No quebrará la ____ cascada, ni apagará el pábilo que humeare:…»",
+       "respuestaCorrecta": "caña",
+       "distractores": [
+        "rama",
+        "vara",
+        "flor"
+       ],
+       "referencia": "Isaías 42:3",
+       "explicacion": "No quebrará la ___ cascada, ni apagará el pábilo que humeare."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo sería el carácter del Siervo?",
+       "respuestaCorrecta": "Manso y sin alzar la voz en plazas",
+       "distractores": [
+        "Duro y de voz altiva",
+        "Callado e indiferente en aquel momento",
+        "Impaciente y airado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Sacaría el juicio a verdad.",
+       "pergamino": "Paráfrasis del capítulo 22: Describe a un Siervo que no clamará ni alzará su voz en las plazas y que no se cansará hasta poner justicia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Pablo con las Escrituras?",
+       "respuestaCorrecta": "Que era necesario que el Cristo padeciese",
+       "distractores": [
+        "Que Cristo evitaría la cruz",
+        "Que el sacrificio era innecesario en aquel momento",
+        "Que la ley bastaba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Y que resucitara.",
+       "pergamino": "Paráfrasis del capítulo 22: Pablo arguyó, fundado en el Antiguo Testamento, que convenía que el Cristo padeciese y resucitase."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del Mesías:",
+       "secuenciaCorrecta": [
+        "Fue anunciado por los profetas",
+        "Padeció por los hombres",
+        "Resucitó de los muertos",
+        "Reina como sumo sacerdote"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Cumplió las profecías.",
+       "pergamino": "Paráfrasis del capítulo 22: Fue anunciado por los profetas, padeció, resucitó y reina como sumo sacerdote."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El alboroto",
+     "jefe": "LOS CELOS RELIGIOSOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una envidia que reúne malos hombres para alborotar la ciudad.",
+      "mentira": "«Los apóstoles quitan tu influencia.»",
+      "comoVencerlo": "Los incrédulos acusaron a Jasón y a los hermanos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se alborotaron los judíos incrédulos?",
+       "respuestaCorrecta": "Por celos",
+       "distractores": [
+        "Por una orden de Roma",
+        "Por un mal negocio",
+        "Por una fiesta"
+       ],
+       "referencia": "Hechos 17:5",
+       "explicacion": "Tomaron a ociosos y malos hombres."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:7):\n«…todos estos hacen contra los decretos de ____, diciendo que hay otro rey, Jesús.»",
+       "respuestaCorrecta": "César",
+       "distractores": [
+        "Herodes",
+        "Pilato",
+        "Claudio"
+       ],
+       "referencia": "Hechos 17:7",
+       "explicacion": "Todos estos hacen contra los decretos de ___, diciendo que hay otro rey, Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién llevaron ante los gobernadores?",
+       "respuestaCorrecta": "A Jasón y a algunos hermanos",
+       "distractores": [
+        "A Pablo y Silas",
+        "A Timoteo y Lucas",
+        "A Aquila y Priscila en aquel momento"
+       ],
+       "referencia": "Hechos 17:6",
+       "explicacion": "No hallaron a los apóstoles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los hermanos esa noche?",
+       "respuestaCorrecta": "Enviaron a Pablo y Silas a Berea",
+       "distractores": [
+        "Los escondieron en la ciudad en aquel momento",
+        "Los entregaron a los jueces",
+        "Los enviaron a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Por temor a la violencia.",
+       "pergamino": "Paráfrasis del capítulo 22: Temiendo violencias adicionales, los hermanos enviaron de noche a Pablo y a Silas a Berea."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el alboroto:",
+       "secuenciaCorrecta": [
+        "Los judíos se llenaron de celos",
+        "Asaltaron la casa de Jasón",
+        "Acusaron a los hermanos ante los gobernadores",
+        "Pablo y Silas partieron a Berea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 22",
+       "explicacion": "Dios los protegió.",
+       "pergamino": "Paráfrasis del capítulo 22: Los judíos se llenaron de celos, asaltaron la casa de Jasón, acusaron a los hermanos y Pablo y Silas partieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "nombre": "Berea y Atenas",
+   "nombreCorto": "BEREA Y ATENAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El altar al Dios no conocido",
+   "fuente": "Capítulo 23 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Los bereanos escudriñaron las Escrituras; Pablo, solo en Atenas, anunció al Dios no conocido en el Areópago y algunos creyeron.",
+   "piezaReferencia": "Hechos 17:23",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los nobles bereanos",
+     "jefe": "EL PREJUICIO CERRADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un corazón que se niega a examinar la verdad.",
+      "mentira": "«No investigues: ya sabes todo lo que necesitas.»",
+      "comoVencerlo": "Los bereanos estudiaban las Escrituras cada día."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fueron más nobles los bereanos?",
+       "respuestaCorrecta": "Escudriñaban cada día las Escrituras",
+       "distractores": [
+        "Daban más limosnas",
+        "Eran más ricos",
+        "Tenían un templo mayor en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Para ver si las cosas eran así.",
+       "pergamino": "Paráfrasis del capítulo 23: Para ver si las cosas eran así."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:11):\n«…Tesalónica, pues recibieron la palabra con toda ____, escudriñando cada día las Escrituras,…»",
+       "respuestaCorrecta": "solicitud",
+       "distractores": [
+        "alegría",
+        "duda",
+        "prisa y temor"
+       ],
+       "referencia": "Hechos 17:11",
+       "explicacion": "Recibieron la palabra con toda ___, escudriñando cada día las Escrituras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué los acompañaba mientras comparaban Escritura con Escritura?",
+       "respuestaCorrecta": "Ángeles que iluminaban sus mentes",
+       "distractores": [
+        "Los apóstoles día y noche en aquel momento",
+        "Los maestros de Jerusalén",
+        "Una nube de gloria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Estudiaban por sinceridad, no por curiosidad.",
+       "pergamino": "Paráfrasis del capítulo 23: Al comparar escritura con escritura, los ángeles celestiales estaban junto a ellos iluminando sus mentes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes los persiguieron desde Tesalónica?",
+       "respuestaCorrecta": "Judíos incrédulos llenos de celo",
+       "distractores": [
+        "Soldados romanos",
+        "Sacerdotes de Júpiter en aquel momento",
+        "Fariseos de Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "No se conformaron con ahuyentarlos.",
+       "pergamino": "Paráfrasis del capítulo 23: Los judíos incrédulos de Tesalónica los siguieron a Berea y despertaron contra ellos a la clase inferior."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo ocurrido en Berea:",
+       "secuenciaCorrecta": [
+        "Pablo predicó en la sinagoga",
+        "Los bereanos escudriñaron las Escrituras",
+        "Muchos creyeron",
+        "Llegaron los judíos de Tesalónica"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Pablo partió a Atenas.",
+       "pergamino": "Paráfrasis del capítulo 23: Pablo predicó, los bereanos escudriñaron las Escrituras, muchos creyeron y llegaron los judíos de Tesalónica."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Solo en Atenas",
+     "jefe": "LA SOLEDAD DEL OBRERO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un sentimiento de soledad ante obstáculos aparentemente insuperables.",
+      "mentira": "«Estás solo: no podrás hacer nada.»",
+      "comoVencerlo": "Pablo esperó a sus compañeros sin quedar ocioso."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentía Pablo en Atenas?",
+       "respuestaCorrecta": "Soledad y celo por Dios",
+       "distractores": [
+        "Orgullo por su cultura",
+        "Indiferencia hacia la ciudad",
+        "Alegría por el arte"
+       ],
+       "referencia": "Hechos 17:16",
+       "explicacion": "Veía a Dios deshonrado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 3:1):\n«Por lo cual, no pudiendo esperar más, acordamos quedarnos ____ en Atenas,»",
+       "respuestaCorrecta": "solos",
+       "distractores": [
+        "juntos",
+        "pronto",
+        "libres"
+       ],
+       "referencia": "1 Tesalonicenses 3:1",
+       "explicacion": "Acordamos quedarnos ___ en Atenas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Atenas?",
+       "respuestaCorrecta": "La metrópoli del paganismo y del arte",
+       "distractores": [
+        "Una aldea rural",
+        "Una ciudad judía",
+        "Una fortaleza militar en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Famosa por su inteligencia y cultura.",
+       "pergamino": "Paráfrasis del capítulo 23: Era la metrópoli del paganismo, famosa por su cultura, con estatuas, templos y esculturas por doquier."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Pablo mientras esperaba?",
+       "respuestaCorrecta": "Disputaba en la sinagoga y en la plaza",
+       "distractores": [
+        "Descansaba en silencio",
+        "Viajaba a Roma",
+        "Escribía cartas a Jerusalén en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "No estaba ocioso.",
+       "pergamino": "Paráfrasis del capítulo 23: Disputaba en la sinagoga con los judíos y en la plaza cada día con los que le ocurrían."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la llegada a Atenas:",
+       "secuenciaCorrecta": [
+        "Los hermanos lo escoltaron",
+        "Pablo envió por Silas y Timoteo",
+        "Pablo recorrió la ciudad",
+        "Disputó en la sinagoga y la plaza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "La ciudad era de arte e idolatría.",
+       "pergamino": "Paráfrasis del capítulo 23: Los hermanos lo escoltaron, envió por Silas y Timoteo, recorrió la ciudad y disputó en la sinagoga y la plaza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El Areópago",
+     "jefe": "EL DIOS DESCONOCIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un altar a un dios que se honra sin conocer.",
+      "mentira": "«Cualquier dios sirve, mientras sea sincero.»",
+      "comoVencerlo": "Pablo anunció al Dios que hizo el mundo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué inscripción vio Pablo en un altar?",
+       "respuestaCorrecta": "Al Dios no conocido",
+       "distractores": [
+        "Al Dios del cielo",
+        "Al dios Mercurio",
+        "A los dioses ocultos"
+       ],
+       "referencia": "Hechos 17:23",
+       "explicacion": "Les anunció a ese Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:24):\n«…del cielo y de la tierra, no habita en ____ hechos de manos,»",
+       "respuestaCorrecta": "templos",
+       "distractores": [
+        "palacios",
+        "ciudades",
+        "montes"
+       ],
+       "referencia": "Hechos 17:24",
+       "explicacion": "Dios, Señor del cielo y de la tierra, no habita en ___ hechos de manos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Pablo sobre Dios?",
+       "respuestaCorrecta": "Que hizo el mundo y no está lejos",
+       "distractores": [
+        "Que es solo un espíritu lejano en aquel momento",
+        "Que vive en estatuas",
+        "Que es uno entre muchos"
+       ],
+       "referencia": "Hechos 17:27",
+       "explicacion": "Para que lo buscasen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunció sobre el futuro?",
+       "respuestaCorrecta": "Un día de juicio con justicia",
+       "distractores": [
+        "Una era sin ley",
+        "Un nuevo imperio",
+        "El fin de la naturaleza en aquel momento"
+       ],
+       "referencia": "Hechos 17:31",
+       "explicacion": "Garantizado por la resurrección de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el discurso:",
+       "secuenciaCorrecta": [
+        "Habló del altar al Dios no conocido",
+        "Dijo que Dios hizo el mundo",
+        "Llamó al arrepentimiento",
+        "Anunció el juicio y la resurrección"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Algunos creyeron.",
+       "pergamino": "Paráfrasis del capítulo 23: Habló del altar, dijo que Dios hizo el mundo, llamó al arrepentimiento y anunció el juicio y la resurrección."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Respuestas en Atenas",
+     "jefe": "LA BURLA DEL SABIO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una sabiduría mundana que se burla de la resurrección.",
+      "mentira": "«Un muerto que resucita: qué tontería.»",
+      "comoVencerlo": "Algunos se burlaron, otros creyeron."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondieron los atenienses a la resurrección?",
+       "respuestaCorrecta": "Unos se burlaron y otros dijeron: otra vez",
+       "distractores": [
+        "Todos creyeron de inmediato en aquel momento",
+        "Todos lo expulsaron",
+        "Todos callaron"
+       ],
+       "referencia": "Hechos 17:32",
+       "explicacion": "Pocos creyeron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 17:34):\n«Mas algunos ____, juntándose con él; entre los cuales…»",
+       "respuestaCorrecta": "creyeron",
+       "distractores": [
+        "dudaron",
+        "callaron",
+        "huyeron"
+       ],
+       "referencia": "Hechos 17:34",
+       "explicacion": "Mas algunos ___, juntándose con él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Pablo después sobre la sabiduría humana?",
+       "respuestaCorrecta": "Que Dios escogió lo necio para avergonzar a los sabios",
+       "distractores": [
+        "Que los sabios no pueden salvarse nunca jamás en el juicio",
+        "Que la sabiduría humana es mala en sí misma",
+        "Que Dios ignora por completo a los sabios"
+       ],
+       "referencia": "1 Corintios 1:27",
+       "explicacion": "Lo flaco avergüenza a lo fuerte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo deben actuar los obreros con las clases altas?",
+       "respuestaCorrecta": "Con fe firme aprovechando cada oportunidad",
+       "distractores": [
+        "Con silencio total ante los eruditos del mundo",
+        "Con miedo a su fama y a su posición",
+        "Con largas discusiones y argumentos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "Algunos serán humildes aprendices.",
+       "pergamino": "Paráfrasis del capítulo 23: Los obreros necesitan fe firme y deben aprovechar toda oportunidad de comunicar la verdad a los eruditos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de Atenas:",
+       "secuenciaCorrecta": [
+        "Pablo habló de la resurrección",
+        "Unos se burlaron",
+        "Otros pidieron oírle otra vez",
+        "Algunos creyeron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 23",
+       "explicacion": "La semilla quedó sembrada.",
+       "pergamino": "Paráfrasis del capítulo 23: Pablo habló de la resurrección, unos se burlaron, otros pidieron oírle otra vez y algunos creyeron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "Corinto",
+   "nombreCorto": "CORINTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La tienda de Aquila",
+   "fuente": "Capítulo 24 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "En el corrupto Corinto Pablo trabajó haciendo tiendas con Aquila y Priscila y predicó a Cristo crucificado; el Señor lo animó y Galión lo defendió.",
+   "piezaReferencia": "Hechos 18:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La ciudad de Venus",
+     "jefe": "LA INMORALIDAD DE CORINTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ciudad de placeres y ritos corruptos.",
+      "mentira": "«Aquí nadie quiere oír del evangelio.»",
+      "comoVencerlo": "Pablo cambió su plan de predicación."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deidad favorita tenía Corinto?",
+       "respuestaCorrecta": "Venus",
+       "distractores": [
+        "Júpiter",
+        "Diana",
+        "Apolo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Con ritos desmoralizadores.",
+       "pergamino": "Paráfrasis del capítulo 24: La ciudad estaba entregada a la idolatría; Venus era la deidad favorita con ritos desmoralizadores."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 18:3):\n«…trabajaba; porque el oficio de ellos era hacer ____.»",
+       "respuestaCorrecta": "tiendas",
+       "distractores": [
+        "redes",
+        "sandalias",
+        "telares"
+       ],
+       "referencia": "Hechos 18:3",
+       "explicacion": "El oficio de ellos era hacer ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con quién posó Pablo en Corinto?",
+       "respuestaCorrecta": "Con Aquila y Priscila",
+       "distractores": [
+        "Con Silas y Timoteo",
+        "Con Lidia y Jasón",
+        "Con Crispo y Sóstenes"
+       ],
+       "referencia": "Hechos 18:2",
+       "explicacion": "Eran del mismo oficio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambio hizo Pablo en su método?",
+       "respuestaCorrecta": "Evitó argumentos y predicó la cruz",
+       "distractores": [
+        "Citó a más filósofos",
+        "Dejó de predicar",
+        "Predicó solo a los judíos en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Su fruto en Atenas fue poco.",
+       "pergamino": "Paráfrasis del capítulo 24: Decidió evitar discusiones complicadas y predicar solo a Jesucristo crucificado, con demostración del Espíritu."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo en Corinto:",
+       "secuenciaCorrecta": [
+        "Pablo llegó a la ciudad",
+        "Posó con Aquila y Priscila",
+        "Trabajó en el oficio de hacer tiendas",
+        "Predicó en la sinagoga"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Comenzó su obra allí.",
+       "pergamino": "Paráfrasis del capítulo 24: Pablo llegó, posó con Aquila y Priscila, trabajó haciendo tiendas y predicó en la sinagoga."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La cruz, locura y poder",
+     "jefe": "EL ESCÁNDALO DE LA CRUZ",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mensaje visto como locura por los sabios.",
+      "mentira": "«Predica filosofía, no al Crucificado.»",
+      "comoVencerlo": "Para Pablo la cruz era el centro del mensaje."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué era la cruz para judíos y gentiles?",
+       "respuestaCorrecta": "Tropezadero y locura",
+       "distractores": [
+        "Esperanza y gloria en aquel momento",
+        "Honor y poder",
+        "Orgullo y fama"
+       ],
+       "referencia": "1 Corintios 1:23",
+       "explicacion": "Pablo aun así la predicó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 1:14):\n«A Griegos y á bárbaros, á sabios y á no sabios soy ____.»",
+       "respuestaCorrecta": "deudor",
+       "distractores": [
+        "siervo",
+        "amigo",
+        "enemigo"
+       ],
+       "referencia": "Romanos 1:14",
+       "explicacion": "A griegos y a bárbaros, a sabios y a no sabios soy ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué creían los griegos para elevar al hombre?",
+       "respuestaCorrecta": "La filosofía y la ciencia",
+       "distractores": [
+        "La ley de Moisés",
+        "La fe en un dios",
+        "La obediencia al César en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "No la cruz.",
+       "pergamino": "Paráfrasis del capítulo 24: Consideraban el estudio de la filosofía y la ciencia como único medio para elevar al hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dio a Pablo fuerza cuando flaqueaba?",
+       "respuestaCorrecta": "Una mirada a la cruz",
+       "distractores": [
+        "El apoyo del imperio",
+        "Un buen descanso",
+        "Las alabanzas de la gente"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Su motor era el amor de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 24: Si su ardor flaqueaba, una mirada a la cruz y al amor allí revelado bastaba para que avanzara."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación de Pablo:",
+       "secuenciaCorrecta": [
+        "Persiguió a los discípulos",
+        "Cristo se le reveló",
+        "Contempló el amor de la cruz",
+        "Dedicó su vida a predicar al Crucificado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Fue un nuevo hombre.",
+       "pergamino": "Paráfrasis del capítulo 24: Persiguió a los discípulos, Cristo se le reveló, contempló el amor de la cruz y dedicó su vida a predicar al Crucificado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El testimonio",
+     "jefe": "LA OPOSICIÓN JUDÍA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Judíos que se oponen al mensaje del Mesías.",
+      "mentira": "«Este Jesús no es el Cristo.»",
+      "comoVencerlo": "Pablo testificó que Jesús era el Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué testificó Pablo a los judíos?",
+       "respuestaCorrecta": "Que Jesús era el Cristo",
+       "distractores": [
+        "Que Moisés era el Mesías",
+        "Que la ley había terminado",
+        "Que el templo caería"
+       ],
+       "referencia": "Hechos 18:5",
+       "explicacion": "Desde Moisés y los profetas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 18:8):\n«Y ____, el prepósito de la sinagoga, creyó…»",
+       "respuestaCorrecta": "Crispo",
+       "distractores": [
+        "Sóstenes",
+        "Aquila",
+        "Silas"
+       ],
+       "referencia": "Hechos 18:8",
+       "explicacion": "___, el prepósito de la sinagoga, creyó al Señor con toda su casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes llegaron de Macedonia?",
+       "respuestaCorrecta": "Silas y Timoteo",
+       "distractores": [
+        "Lucas y Tito",
+        "Bernabé y Marcos",
+        "Pedro y Juan"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Traían noticias de Tesalónica.",
+       "pergamino": "Paráfrasis del capítulo 24: Silas y Timoteo vinieron de Macedonia y alentaron a Pablo en su testimonio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró Pablo de la obra del Redentor?",
+       "respuestaCorrecta": "Su sacrificio y ministerio en el santuario celestial",
+       "distractores": [
+        "Su reinado terrenal e inmediato en la ciudad de Jerusalén",
+        "La abolición de toda la ley moral de Dios",
+        "Su fundación de un templo nuevo en Corinto"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Cumplía lo prefigurado.",
+       "pergamino": "Paráfrasis del capítulo 24: Explicó que Cristo expiaba el pecado una vez y emprendía su ministerio en el santuario celestial."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rechazo y la apertura:",
+       "secuenciaCorrecta": [
+        "Pablo testificó en la sinagoga",
+        "Los judíos se opusieron",
+        "Pablo se volvió a los gentiles",
+        "Crispo y muchos corintios creyeron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Hubo conversiones.",
+       "pergamino": "Paráfrasis del capítulo 24: Pablo testificó, los judíos se opusieron, se volvió a los gentiles y Crispo y muchos corintios creyeron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Galión",
+     "jefe": "EL TRIBUNAL INJUSTO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un proceso para detener la obra con acusaciones.",
+      "mentira": "«Condena a Pablo ante el procónsul.»",
+      "comoVencerlo": "El Señor protegió a Pablo y Galión desestimó el caso."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dijo el Señor a Pablo en visión?",
+       "respuestaCorrecta": "No temas, sino habla, y no calles",
+       "distractores": [
+        "Huye de la ciudad ahora en aquel momento",
+        "Vuelve a Jerusalén",
+        "Calla un tiempo"
+       ],
+       "referencia": "Hechos 18:9",
+       "explicacion": "Porque estaba con él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 18:10):\n«Porque yo estoy ____, y ninguno te podrá hacer mal; porque…»",
+       "respuestaCorrecta": "contigo",
+       "distractores": [
+        "delante",
+        "sobre",
+        "cerca"
+       ],
+       "referencia": "Hechos 18:10",
+       "explicacion": "Porque yo estoy ___, y ninguno te podrá hacer mal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo se quedó Pablo en Corinto?",
+       "respuestaCorrecta": "Un año y seis meses",
+       "distractores": [
+        "Tres meses en aquel momento",
+        "Cinco años",
+        "Una semana"
+       ],
+       "referencia": "Hechos 18:11",
+       "explicacion": "Enseñando la palabra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el procónsul Galión?",
+       "respuestaCorrecta": "Desestimó la acusación contra Pablo",
+       "distractores": [
+        "Condenó a Pablo",
+        "Pidió consejo a Roma",
+        "Encarceló a los judíos en aquel momento"
+       ],
+       "referencia": "Hechos 18:15",
+       "explicacion": "Dijo que eran cuestiones de la ley judía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio de Galión:",
+       "secuenciaCorrecta": [
+        "Los judíos llevaron a Pablo al tribunal",
+        "Galión no dejó que hablara",
+        "Desestimó el caso",
+        "Los griegos golpearon a Sóstenes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 24",
+       "explicacion": "Fue una victoria para el evangelio.",
+       "pergamino": "Paráfrasis del capítulo 24: Los judíos llevaron a Pablo al tribunal, Galión no lo dejó hablar, desestimó el caso y los griegos golpearon a Sóstenes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

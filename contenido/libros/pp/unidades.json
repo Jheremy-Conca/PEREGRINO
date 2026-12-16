@@ -20878,6 +20878,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 55,
+   "nombre": "El niño Samuel",
+   "nombreCorto": "EL NIÑO SAMUEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El manto de Ana",
+   "fuente": "Capítulo 55 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Ana oró con fe y dedicó a su hijo Samuel a Dios; el niño creció fiel en el tabernáculo.",
+   "piezaReferencia": "1 Samuel 1:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La oración de Ana",
+     "jefe": "LOS CELOS DE PENINNA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una rival que echa en cara la esterilidad como señal de desagrado divino.",
+      "mentira": "«Si Dios no te da hijos, es porque no te aprueba.»",
+      "comoVencerlo": "Ana derramó su alma ante Jehová en silencio y con fe."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué sufría Ana en su hogar?",
+       "respuestaCorrecta": "Estéril y burlada",
+       "distractores": [
+        "Era muy pobre",
+        "Era una viuda",
+        "Era una extranjera"
+       ],
+       "referencia": "1 Samuel 1:8",
+       "explicacion": "Peninna la provocaba cada año."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 1:11):\n«E hizo ____, diciendo: Jehová de los ejércitos,…»",
+       "respuestaCorrecta": "voto",
+       "distractores": [
+        "pacto",
+        "canto",
+        "grito"
+       ],
+       "referencia": "1 Samuel 1:11",
+       "explicacion": "Ana hizo uno a Jehová de los ejércitos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué creyó Elí al verla orar?",
+       "respuestaCorrecta": "Que estaba ebria",
+       "distractores": [
+        "Que estaba enferma",
+        "Que era profetisa",
+        "Que era viuda"
+       ],
+       "referencia": "1 Samuel 1:15",
+       "explicacion": "Movía los labios sin sonido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Elí tras su explicación?",
+       "respuestaCorrecta": "La bendijo",
+       "distractores": [
+        "La expulsó",
+        "La ignoró",
+        "La multó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Ve en paz.",
+       "pergamino": "Paráfrasis del capítulo 55: Conmovido, Elí dejó de reprenderla y pronunció una bendición: que el Dios de Israel le otorgara su petición."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la petición de Ana:",
+       "secuenciaCorrecta": [
+        "Peninna la provocaba cada año",
+        "Ana oró en silencio en el tabernáculo",
+        "Elí la bendijo",
+        "Nació Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Dios contestó su oración.",
+       "pergamino": "Paráfrasis del capítulo 55: Peninna la provocaba, Ana oró en silencio, Elí la bendijo y nació Samuel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El voto cumplido",
+     "jefe": "EL TESORO RETENIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un apego que no quiere devolver a Dios lo que Él ha dado.",
+      "mentira": "«Es mi único hijo; no tengo por qué dedicarlo.»",
+      "comoVencerlo": "Ana devolvió al Señor lo que había pedido."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa Samuel?",
+       "respuestaCorrecta": "Pedido a Dios",
+       "distractores": [
+        "Don de la paz",
+        "Fuerza del Señor",
+        "Hijo de Elí hoy"
+       ],
+       "referencia": "1 Samuel 1:20",
+       "explicacion": "Lo pidió a Jehová."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 1:28):\n«…vuelvo también á Jehová: todos los días que ____, será de Jehová. Y adoró allí á Jehová.»",
+       "respuestaCorrecta": "viviere",
+       "distractores": [
+        "quisiere",
+        "pudiere",
+        "muriere"
+       ],
+       "referencia": "1 Samuel 1:28",
+       "explicacion": "Todos los días que ___, será de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Ana al destetar al niño?",
+       "respuestaCorrecta": "Lo llevó a Silo",
+       "distractores": [
+        "Lo escondió",
+        "Lo vendió",
+        "Lo envió a Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Lo presentó al sacerdote.",
+       "pergamino": "Paráfrasis del capítulo 55: Ana cumplió su voto: subió a Silo y presentó al niño al sacerdote, devolviéndolo a Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sintió Elí ante la devoción de Ana?",
+       "respuestaCorrecta": "Reproche propio",
+       "distractores": [
+        "Envidia de ella",
+        "Indiferencia total",
+        "Orgullo por Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Era un padre excesivamente indulgente.",
+       "pergamino": "Paráfrasis del capítulo 55: Siendo él mismo padre indulgente, Elí quedó asombrado y humillado y adoró ante el Señor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el voto de Ana:",
+       "secuenciaCorrecta": [
+        "Prometió dedicar a su hijo",
+        "Nació Samuel",
+        "Lo crió enseñándole a amar a Dios",
+        "Lo presentó en Silo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Cumplió lo prometido.",
+       "pergamino": "Paráfrasis del capítulo 55: Ana prometió dedicar a su hijo, nació Samuel, lo crió amando a Dios y lo presentó en Silo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El canto de Ana",
+     "jefe": "LA ARROGANCIA DE LOS FUERTES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una soberbia que habla grandezas contra Dios y sus siervos.",
+      "mentira": "«El fuerte prevalece y el humilde queda aplastado.»",
+      "comoVencerlo": "Dios levanta al pobre y no hay santo como Jehová."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué proclamó el cántico de Ana?",
+       "respuestaCorrecta": "No hay santo como Él",
+       "distractores": [
+        "La venganza contra Peninna",
+        "Un nuevo reino de paz",
+        "Un tributo para Silo"
+       ],
+       "referencia": "1 Samuel 2:2",
+       "explicacion": "Su corazón se regocijaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 2:9):\n«…tinieblas; porque nadie será fuerte por su ____.»",
+       "respuestaCorrecta": "fuerza",
+       "distractores": [
+        "sabiduría",
+        "riqueza",
+        "espada"
+       ],
+       "referencia": "1 Samuel 2:9",
+       "explicacion": "Nadie será fuerte por su ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién levanta Jehová del polvo?",
+       "respuestaCorrecta": "Al pobre",
+       "distractores": [
+        "Al poderoso",
+        "Al sacerdote",
+        "Al rey"
+       ],
+       "referencia": "1 Samuel 2:8",
+       "explicacion": "Para sentarlo con príncipes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anunciaba el canto proféticamente?",
+       "respuestaCorrecta": "Al Mesías",
+       "distractores": [
+        "Una guerra civil",
+        "La caída de Silo",
+        "Un nuevo templo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Y el triunfo del pueblo redimido.",
+       "pergamino": "Paráfrasis del capítulo 55: Era profético: apuntaba a David como rey y al Mesías, el ungido del Señor, y al triunfo del pueblo redimido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cántico:",
+       "secuenciaCorrecta": [
+        "Ana se regocijó en Jehová",
+        "Declaró que no hay santo como Él",
+        "Reprendió la arrogancia",
+        "Profetizó el triunfo del Ungido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "La oración terminó en profecía.",
+       "pergamino": "Paráfrasis del capítulo 55: Ana se regocijó, declaró que no hay santo como Jehová, reprendió la arrogancia y profetizó el triunfo del Ungido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fiel en lo pequeño",
+     "jefe": "LA INFLUENCIA CORRUPTORA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un entorno de pecado que arrastra a los jóvenes aun dentro del santuario.",
+      "mentira": "«En un lugar así, nadie puede mantenerse puro.»",
+      "comoVencerlo": "Samuel creció sirviendo con fidelidad lejos de los malos ejemplos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vestía Samuel en el santuario?",
+       "respuestaCorrecta": "Con un efod",
+       "distractores": [
+        "Con túnica real",
+        "Con mantos de oro",
+        "Con ropa de pastor"
+       ],
+       "referencia": "1 Samuel 2:18",
+       "explicacion": "Señal de consagración."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 2:26):\n«Y el joven Samuel iba ____, y adelantando delante de Dios y delante de los hombres.»",
+       "respuestaCorrecta": "creciendo",
+       "distractores": [
+        "durmiendo",
+        "callando",
+        "huyendo"
+       ],
+       "referencia": "1 Samuel 2:26",
+       "explicacion": "El joven Samuel iba ___ delante de Dios y de los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Ana cada año?",
+       "respuestaCorrecta": "Le tejía un manto",
+       "distractores": [
+        "Le enviaba oro",
+        "Lo visitaba sin ropa",
+        "Le traía un cordero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Orando por él con cada hilo.",
+       "pergamino": "Paráfrasis del capítulo 55: Cada año le hacía un manto con sus manos y, mientras tejía, pedía que fuera puro, noble y leal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cumplía Samuel sus deberes humildes?",
+       "respuestaCorrecta": "Como obra de Dios",
+       "distractores": [
+        "Con desgano",
+        "Solo bajo órdenes",
+        "Para ser visto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Introducía su religión en todo.",
+       "pergamino": "Paráfrasis del capítulo 55: Se consideraba siervo de Dios y miraba su obra como obra de Dios, aun en lo humilde y desagradable."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la juventud de Samuel:",
+       "secuenciaCorrecta": [
+        "Ana lo dejó con Elí",
+        "Se le dio un efod de lino",
+        "Recibió deberes cada vez mayores",
+        "Creció en gracia ante Dios y los hombres"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 55",
+       "explicacion": "Fiel en lo poco.",
+       "pergamino": "Paráfrasis del capítulo 55: Ana lo dejó con Elí, recibió el efod, tuvo deberes mayores y creció en gracia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 56,
+   "nombre": "Elí y sus hijos",
+   "nombreCorto": "ELÍ Y SUS HIJOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La casa descuidada",
+   "fuente": "Capítulo 56 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Elí no corrigió a sus hijos; Ofni y Finees profanaron las ofrendas y Dios anunció juicio sobre su casa.",
+   "piezaReferencia": "1 Samuel 2:30",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El padre indulgente",
+     "jefe": "LA AUTORIDAD ABANDONADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un padre que prefiere la paz a corregir y cede ante sus hijos.",
+      "mentira": "«Son jóvenes: ya cambiarán cuando crezcan.»",
+      "comoVencerlo": "Elí gobernaba a Israel pero no gobernaba su casa."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cargos tenía Elí?",
+       "respuestaCorrecta": "Sacerdote y juez",
+       "distractores": [
+        "Rey y profeta",
+        "Levita y escriba",
+        "Profeta y general"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "La mayor autoridad de la nación.",
+       "pergamino": "Paráfrasis del capítulo 56: Elí era sacerdote y juez de Israel, con los puestos más altos entre el pueblo de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 18:19):\n«Porque yo lo he conocido, sé que ____ á sus hijos y á su casa después de sí,…»",
+       "respuestaCorrecta": "mandará",
+       "distractores": [
+        "librará",
+        "guiará",
+        "herirá"
+       ],
+       "referencia": "Génesis 18:19",
+       "explicacion": "Dios conocía que Abrahán lo haría con sus hijos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue el error de Elí?",
+       "respuestaCorrecta": "No los corregía",
+       "distractores": [
+        "Los castigaba mucho",
+        "Los maldijo en público",
+        "Los exilió del país"
+       ],
+       "referencia": "1 Samuel 2:12",
+       "explicacion": "Prefería la comodidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué carácter tenían Ofni y Finees?",
+       "respuestaCorrecta": "Impíos",
+       "distractores": [
+        "Fieles y humildes",
+        "Sabios y justos",
+        "Tímidos y piadosos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "No conocían a Jehová.",
+       "pergamino": "Paráfrasis del capítulo 56: Eran impíos, sin conocimiento de Jehová; veían el servicio como algo común y habían perdido todo sentido de su santidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de la casa de Elí:",
+       "secuenciaCorrecta": [
+        "Elí no corrigió a sus hijos",
+        "Los hijos crecieron irreverentes",
+        "Fueron puestos como sacerdotes",
+        "Dios anunció juicio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "La negligencia se heredó.",
+       "pergamino": "Paráfrasis del capítulo 56: Elí no corrigió a sus hijos, crecieron irreverentes, fueron puestos como sacerdotes y Dios anunció juicio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las ofrendas profanadas",
+     "jefe": "EL SERVICIO CONVERTIDO EN NEGOCIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un ministerio que sirve para el provecho propio y no para Dios.",
+      "mentira": "«El sacerdocio es una oportunidad de enriquecerse.»",
+      "comoVencerlo": "Los hijos de Elí tomaban lo que no les correspondía."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían los hijos de Elí con las ofrendas?",
+       "respuestaCorrecta": "Tomaban más de lo debido",
+       "distractores": [
+        "Las quemaban enteras",
+        "Las repartían a los pobres",
+        "Las devolvían"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Incluso antes de quemar la grasa.",
+       "pergamino": "Paráfrasis del capítulo 56: Exigían más que su parte y se negaban a esperar que la grasa se quemara; amenazaban con tomarla por la fuerza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 2:17):\n«…porque los hombres menospreciaban los ____ de Jehová.»",
+       "respuestaCorrecta": "sacrificios",
+       "distractores": [
+        "holocaustos",
+        "sacerdocios",
+        "tabernáculo"
+       ],
+       "referencia": "1 Samuel 2:17",
+       "explicacion": "Los hombres menospreciaban los ___ de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvo en el pueblo?",
+       "respuestaCorrecta": "Dejaron de subir al culto",
+       "distractores": [
+        "Aumentó el fervor",
+        "Se hicieron más generosos",
+        "Pidieron un rey"
+       ],
+       "referencia": "1 Samuel 2:23",
+       "explicacion": "Asociaron el culto con los pecadores."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué apuntaban los sacrificios?",
+       "respuestaCorrecta": "A Cristo, el Redentor",
+       "distractores": [
+        "A la liberación política",
+        "A la prosperidad",
+        "A la tierra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Conservaban la fe en el Mesías.",
+       "pergamino": "Paráfrasis del capítulo 56: Los sacrificios señalaban la futura muerte de Cristo, para mantener en el corazón del pueblo la fe en el Redentor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las faltas:",
+       "secuenciaCorrecta": [
+        "Exigieron una porción adicional",
+        "Rehusaron esperar la grasa",
+        "Amenazaron con tomarla por fuerza",
+        "El pueblo menospreció el culto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "El abuso trajo desprecio.",
+       "pergamino": "Paráfrasis del capítulo 56: Exigieron más, no esperaron la grasa, amenazaron con la fuerza y el pueblo menospreció el culto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El mensaje del varón de Dios",
+     "jefe": "LA HONRA DEL HIJO SOBRE DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un afecto ciego que protege la reputación de los hijos y no la de Dios.",
+      "mentira": "«Prefiero encubrir a mi hijo antes que avergonzarlo.»",
+      "comoVencerlo": "Dios acusó a Elí de honrar a sus hijos más que a Él."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué acusó Dios a Elí?",
+       "respuestaCorrecta": "De honrar más a sus hijos",
+       "distractores": [
+        "De no ofrecer sacrificios",
+        "De idolatría",
+        "De avaricia"
+       ],
+       "referencia": "1 Samuel 2:30",
+       "explicacion": "Antes que avergonzarlos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 2:25):\n«…si alguno pecare contra Jehová, ¿quién ____ por él? Mas ellos no oyeron la voz de…»",
+       "respuestaCorrecta": "rogará",
+       "distractores": [
+        "sanará",
+        "guiará",
+        "pagará"
+       ],
+       "referencia": "1 Samuel 2:25",
+       "explicacion": "Si alguien peca contra Jehová, ¿quién ___ por él?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Dios en lugar de Elí?",
+       "respuestaCorrecta": "Un sacerdote fiel",
+       "distractores": [
+        "Un nuevo rey ungido",
+        "Un profeta ciego",
+        "Una ciudad fuerte"
+       ],
+       "referencia": "1 Samuel 2:35",
+       "explicacion": "Que haga conforme a su corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no había expiación para los hijos?",
+       "respuestaCorrecta": "Profanaron el culto",
+       "distractores": [
+        "Eran niños aún",
+        "Elí intercedía por ellos",
+        "Eran extranjeros"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Ni su padre podía interceder.",
+       "pergamino": "Paráfrasis del capítulo 56: Sus pecados estaban entretejidos con el ministerio de los sacrificios y no había expiación aceptable para ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reproche:",
+       "secuenciaCorrecta": [
+        "Dios envió a un varón a Elí",
+        "Le recordó lo que había dado a su casa",
+        "Lo acusó de honrar a sus hijos más",
+        "Anunció el fin de su sacerdocio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Dios honra a los que lo honran.",
+       "pergamino": "Paráfrasis del capítulo 56: Dios envió un varón, recordó lo que había dado a su casa, acusó a Elí y anunció el fin de su sacerdocio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Lecciones para la familia",
+     "jefe": "LA MALDICIÓN DE LA INDULGENCIA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un hogar sin límites que cría hijos sin respeto por Dios ni por el hombre.",
+      "mentira": "«Son demasiado jóvenes para ser disciplinados.»",
+      "comoVencerlo": "Los hijos criados sin freno llevan consecuencias toda la vida."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice que es peor en una casa?",
+       "respuestaCorrecta": "Dejarlos a su gusto",
+       "distractores": [
+        "La pobreza grande",
+        "La enfermedad larga",
+        "La soledad total"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Pierden respeto por todo.",
+       "pergamino": "Paráfrasis del capítulo 56: No hay maldición mayor en una casa que permitir a los niños hacer su propia voluntad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 6:6):\n«…mismos al Hijo de Dios, y exponiéndole á ____.»",
+       "respuestaCorrecta": "vituperio",
+       "distractores": [
+        "asombros",
+        "silencios",
+        "abandonos"
+       ],
+       "referencia": "Hebreos 6:6",
+       "explicacion": "Exponer al Hijo de Dios a ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es más responsable del mal que impide corregir?",
+       "respuestaCorrecta": "Quien pudo evitarlo",
+       "distractores": [
+        "Solo quien lo comete",
+        "Solo el pueblo todo",
+        "Ninguno de ellos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Somos responsables de lo que pudimos impedir.",
+       "pergamino": "Paráfrasis del capítulo 56: Somos tan responsables de los males que pudimos impedir con la autoridad paterna o pastoral como si los hubiéramos cometido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la mejor prueba del cristianismo en el hogar?",
+       "respuestaCorrecta": "El carácter",
+       "distractores": [
+        "La asistencia",
+        "Los discursos",
+        "Los bienes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "Las acciones hablan más alto.",
+       "pergamino": "Paráfrasis del capítulo 56: La mejor prueba del cristianismo en un hogar es la clase de carácter que su influencia engendra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección:",
+       "secuenciaCorrecta": [
+        "Los padres corrigen a tiempo",
+        "Los hijos aprenden respeto",
+        "La familia da buen testimonio",
+        "La verdad queda honrada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 56",
+       "explicacion": "La disciplina a tiempo evita males.",
+       "pergamino": "Paráfrasis del capítulo 56: Los padres corrigen a tiempo, los hijos aprenden respeto, la familia da buen testimonio y la verdad queda honrada."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 57,
+   "nombre": "El arca tomada por los filisteos",
+   "nombreCorto": "EL ARCA TOMADA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Ichabod",
+   "fuente": "Capítulo 57 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Samuel oyó la voz de Dios, Israel perdió el arca por su pecado, y la arca, devuelta, mostró el poder de Jehová.",
+   "piezaReferencia": "1 Samuel 7:12",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La voz en la noche",
+     "jefe": "EL SILENCIO DEL CIELO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un tiempo sin visión en que la palabra de Dios era escasa.",
+      "mentira": "«Dios ya no habla a su pueblo; nadie lo oye.»",
+      "comoVencerlo": "Dios llamó a un niño en lugar del sacerdote."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la palabra de Jehová en aquellos días?",
+       "respuestaCorrecta": "Escasa",
+       "distractores": [
+        "Abundante",
+        "Un pergamino perdido",
+        "Dada por los reyes"
+       ],
+       "referencia": "1 Samuel 3:1",
+       "explicacion": "El pecado excluía al Espíritu."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 3:4):\n«Jehová llamó á Samuel; y él respondió: ____ aquí.»",
+       "respuestaCorrecta": "Heme",
+       "distractores": [
+        "Dime",
+        "Vengo",
+        "Dame"
+       ],
+       "referencia": "1 Samuel 3:4",
+       "explicacion": "Respuesta de Samuel al ser llamado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas veces llamó Dios a Samuel antes de que entendiera?",
+       "respuestaCorrecta": "Tres",
+       "distractores": [
+        "Una",
+        "Siete",
+        "Doce"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Creía que era Elí.",
+       "pergamino": "Paráfrasis del capítulo 57: Tres veces fue llamado y tres veces acudió a Elí, quien entonces comprendió que era Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué aconsejó Elí a Samuel responder?",
+       "respuestaCorrecta": "Habla, que oye",
+       "distractores": [
+        "Heme aquí otra vez",
+        "Dime quién eres",
+        "No hablaré más"
+       ],
+       "referencia": "1 Samuel 3:10",
+       "explicacion": "Con sumisión y sin envidia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado:",
+       "secuenciaCorrecta": [
+        "Samuel dormía en el templo",
+        "Dios lo llamó tres veces",
+        "Elí lo instruyó",
+        "Samuel respondió: habla, que tu siervo oye"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Dios habló al niño, no al sacerdote.",
+       "pergamino": "Paráfrasis del capítulo 57: Samuel dormía, Dios lo llamó tres veces, Elí lo instruyó y respondió: habla, que tu siervo oye."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje de condenación",
+     "jefe": "LA CONFESIÓN SIN ARREPENTIMIENTO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote que reconoce su culpa pero no abandona el pecado.",
+      "mentira": "«Dios hará lo que le parezca: ya no hay nada que cambiar.»",
+      "comoVencerlo": "Elí se sometió al juicio, pero no cambió su conducta."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje recibió Samuel?",
+       "respuestaCorrecta": "Juicio sobre Elí",
+       "distractores": [
+        "Una victoria total",
+        "Una bendición real",
+        "Un nuevo templo"
+       ],
+       "referencia": "1 Samuel 3:13",
+       "explicacion": "Por la iniquidad que él sabe."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 3:18):\n«Y Samuel se lo ____ todo, sin encubrirle nada. Entonces…»",
+       "respuestaCorrecta": "manifestó",
+       "distractores": [
+        "escondió",
+        "encubrió",
+        "recordando"
+       ],
+       "referencia": "1 Samuel 3:18",
+       "explicacion": "Samuel se lo ___ todo, sin encubrirle nada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Elí?",
+       "respuestaCorrecta": "Se sometió",
+       "distractores": [
+        "Dijo que era mentira",
+        "Pidió perdón al pueblo",
+        "Expulsó a sus hijos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Se postró en sumisión.",
+       "pergamino": "Paráfrasis del capítulo 57: Elí se sometió al juicio: Jehová es; haga lo que bien le pareciere."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué faltó en Elí tras el mensaje?",
+       "respuestaCorrecta": "Cambiar",
+       "distractores": [
+        "Valor para hablar",
+        "Obediencia al rey",
+        "Memoria para todo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Confesó, pero no renunció.",
+       "pergamino": "Paráfrasis del capítulo 57: Confesó su culpa pero no renunció al pecado ni tomó medidas eficaces para corregir los males del santuario."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el mensaje a Elí:",
+       "secuenciaCorrecta": [
+        "Samuel recibió el juicio",
+        "Temió contárselo a Elí",
+        "Elí le ordenó que lo dijera todo",
+        "Elí aceptó la sentencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "La verdad se dijo sin encubrir.",
+       "pergamino": "Paráfrasis del capítulo 57: Samuel recibió el juicio, temió decirlo, Elí le ordenó que lo contara todo y aceptó la sentencia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El arca en el campamento",
+     "jefe": "LA FE EN UN OBJETO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una confianza en el símbolo sin obedecer lo que representa.",
+      "mentira": "«Con el arca entre nosotros, la victoria es segura.»",
+      "comoVencerlo": "El arca no ayudó porque Israel no obedecía la ley que contenía."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucedió en la primera batalla?",
+       "respuestaCorrecta": "Israel fue derrotado",
+       "distractores": [
+        "Israel venció",
+        "Hubo tregua",
+        "Los filisteos huyeron"
+       ],
+       "referencia": "1 Samuel 4:3",
+       "explicacion": "Cuatro mil muertos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 4:21):\n«…niño Ichábod, diciendo: ¡Traspasada es la ____ de Israel! por el arca de Dios que fué…»",
+       "respuestaCorrecta": "gloria",
+       "distractores": [
+        "fuerza",
+        "casa",
+        "paz"
+       ],
+       "referencia": "1 Samuel 4:21",
+       "explicacion": "Traspasada es la ___ de Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los ancianos?",
+       "respuestaCorrecta": "Trajeron el arca",
+       "distractores": [
+        "Oraron y ayunaron",
+        "Pidieron un profeta",
+        "Se rindieron ya"
+       ],
+       "referencia": "1 Samuel 4:11",
+       "explicacion": "Sin orden de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trataban el arca?",
+       "respuestaCorrecta": "Como un ídolo",
+       "distractores": [
+        "Con reverencia",
+        "Como un recuerdo",
+        "Como un tesoro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Como si tuviera poder en sí misma.",
+       "pergamino": "Paráfrasis del capítulo 57: La consideraban como las naciones idólatras a sus dioses, como si el arca poseyera en sí el poder; no le sirvió más que un cofre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la derrota:",
+       "secuenciaCorrecta": [
+        "Israel perdió la primera batalla",
+        "Trajeron el arca",
+        "Los filisteos atacaron con ferocidad",
+        "El arca fue tomada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Sin obediencia, el símbolo no salva.",
+       "pergamino": "Paráfrasis del capítulo 57: Israel perdió la primera batalla, trajo el arca, los filisteos atacaron con ferocidad y el arca fue tomada."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Ichabod y Dagón",
+     "jefe": "LA GLORIA QUE SE FUE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una nación que ve partir la gloria al perder lo que despreció.",
+      "mentira": "«Sin el arca, todo está perdido para siempre.»",
+      "comoVencerlo": "El arca derribó a Dagón y trajo plaga a los filisteos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa Ichabod?",
+       "respuestaCorrecta": "Sin gloria",
+       "distractores": [
+        "Hijo del arca",
+        "Nuevo comienzo",
+        "Don de Dios"
+       ],
+       "referencia": "1 Samuel 4:18",
+       "explicacion": "Lo dijo la esposa de Finees."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 5:3):\n«…Asdod se levantaron de mañana, y he aquí ____ postrado en tierra delante del arca…»",
+       "respuestaCorrecta": "Dagón",
+       "distractores": [
+        "Baal",
+        "Moloc",
+        "Astarté"
+       ],
+       "referencia": "1 Samuel 5:3",
+       "explicacion": "El ídolo que cayó ante el arca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo murió Elí?",
+       "respuestaCorrecta": "Cayó de su silla",
+       "distractores": [
+        "En batalla",
+        "De vejez dormido",
+        "Ahogado"
+       ],
+       "referencia": "1 Samuel 5:6",
+       "explicacion": "Al oír que el arca fue tomada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió a los filisteos con el arca?",
+       "respuestaCorrecta": "Plagas",
+       "distractores": [
+        "Paz y riquezas",
+        "Victoria sobre Israel",
+        "Un tratado de paz"
+       ],
+       "referencia": "1 Samuel 5:10",
+       "explicacion": "Pasó de Asdod a Gat y Ecrón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje del arca:",
+       "secuenciaCorrecta": [
+        "Fue tomada y llevada a Asdod",
+        "Dagón cayó ante ella",
+        "Pasó a Gat y Ecrón con plagas",
+        "Volvió a Israel en un carro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 57",
+       "explicacion": "Dios defendió su honor.",
+       "pergamino": "Paráfrasis del capítulo 57: Fue tomada y llevada a Asdod, Dagón cayó ante ella, pasó a Gat y Ecrón con plagas y volvió en un carro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

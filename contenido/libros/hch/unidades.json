@@ -16117,6 +16117,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 43,
+   "nombre": "En Roma",
+   "nombreCorto": "EN ROMA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El preso de la plaza de Apio",
+   "fuente": "Capítulo 43 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Pablo llegó a Roma encadenado, fue recibido por los hermanos, vivió dos años en casa alquilada predicando sin impedimento y escribió a Filemón para que perdonara a Onésimo.",
+   "piezaReferencia": "Hechos 28:31",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hacia la plaza de Apio",
+     "jefe": "LA TRISTEZA DEL PRESO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un desaliento por llegar a Roma como encadenado.",
+      "mentira": "«Así encadenado, nada puedes lograr en Roma.»",
+      "comoVencerlo": "Dar gracias a Dios y tomar aliento."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué barco siguió el viaje a Roma desde Melita?",
+       "respuestaCorrecta": "En el «Cástor y Pólux», de Alejandría",
+       "distractores": [
+        "En una nave de Tarso",
+        "En un bote de pescadores en aquel momento",
+        "En un barco de guerra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Había invernado en Melita.",
+       "pergamino": "Paráfrasis del capítulo 43: Un buque alejandrino que había invernado en la isla los llevó a Puteolos, en Italia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 28:15):\n«…Tabernas: á los cuales como Pablo vió, dió ____ á Dios, y tomó aliento.»",
+       "respuestaCorrecta": "gracias",
+       "distractores": [
+        "quejas",
+        "señales",
+        "ofrendas"
+       ],
+       "referencia": "Hechos 28:15",
+       "explicacion": "Los hermanos salieron a recibirlo, y Pablo, al verlos, dio ___ a Dios, y tomó aliento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentían los cristianos de Roma por Pablo?",
+       "respuestaCorrecta": "Mayor cariño por sus sufrimientos",
+       "distractores": [
+        "Vergüenza por sus cadenas en aquel momento",
+        "Indiferencia",
+        "Temor a los soldados"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "No se avergonzaban de sus cadenas.",
+       "pergamino": "Paráfrasis del capítulo 43: Desde su carta a los romanos esperaban su visita; verlo preso despertó aún más amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué libertad recibió Pablo en Roma?",
+       "respuestaCorrecta": "Vivir en casa alquilada, con un soldado",
+       "distractores": [
+        "Quedar libre de guardia en aquel momento",
+        "Ir a la cárcel pública",
+        "Viajar a España"
+       ],
+       "referencia": "Hechos 28:16",
+       "explicacion": "Podía recibir a sus amigos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la llegada a Roma:",
+       "secuenciaCorrecta": [
+        "Puteolos: siete días con cristianos",
+        "Los hermanos salen a recibirlo",
+        "Pablo da gracias y toma aliento",
+        "Entra en Roma y vive en casa alquilada"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Su ánimo renació.",
+       "pergamino": "Paráfrasis del capítulo 43: Pablo pasó siete días en Puteolos, los hermanos salieron a su encuentro, dio gracias y entró en Roma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Predicación sin impedimento",
+     "jefe": "EL PREJUICIO JUDÍO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Judíos que rehúsan aceptar el testimonio de las Escrituras.",
+      "mentira": "«Esta secta es contradicha en todas partes.»",
+      "comoVencerlo": "Presentar a Jesús por la ley y los profetas."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes convocó Pablo tres días después?",
+       "respuestaCorrecta": "A los principales de los judíos",
+       "distractores": [
+        "A los senadores",
+        "A los soldados",
+        "A los gobernantes de Roma en aquel momento"
+       ],
+       "referencia": "Hechos 28:17",
+       "explicacion": "Quería explicar su situación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 28:23):\n«…los cuales declaraba y testificaba el ____ de Dios, persuadiéndoles lo concerniente…»",
+       "respuestaCorrecta": "reino",
+       "distractores": [
+        "templo",
+        "pueblo",
+        "camino"
+       ],
+       "referencia": "Hechos 28:23",
+       "explicacion": "Les declaraba y testificaba el ___ de Dios, persuadiéndoles lo concerniente a Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué escritos persuadía Pablo a los judíos?",
+       "respuestaCorrecta": "Con la ley de Moisés y los profetas",
+       "distractores": [
+        "Con tradiciones romanas en aquel momento",
+        "Con filosofía griega",
+        "Con cartas de Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Desde la mañana hasta la tarde.",
+       "pergamino": "Paráfrasis del capítulo 43: Mostró que Moisés y los profetas apuntaban a Cristo como remedio del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Pablo sobre la religión?",
+       "respuestaCorrecta": "Que es un poder salvador y experiencia personal",
+       "distractores": [
+        "Que consiste únicamente en ritos y ceremonias externas",
+        "Que consiste solamente en credos y teorías de la mente",
+        "Que es una filosofía que el hombre descubre por sí solo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "No solo ceremonias.",
+       "pergamino": "Paráfrasis del capítulo 43: La religión no son ritos ni teorías, sino el poder renovador de Dios en el alma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio en Roma:",
+       "secuenciaCorrecta": [
+        "Pablo llama a los principales judíos",
+        "Les explica su apelación a César",
+        "Fijan un día para oír el Evangelio",
+        "Algunos creen y otros rechazan"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Hubo división.",
+       "pergamino": "Paráfrasis del capítulo 43: Pablo convocó a los judíos, explicó su caso, fijaron un día para oírlo y unos creyeron y otros rechazaron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Dos años de ministerio",
+     "jefe": "LA OBRA DETENIDA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La creencia de que la cárcel apaga el servicio.",
+      "mentira": "«Preso, ya no sirve para nada.»",
+      "comoVencerlo": "Servir desde donde Dios nos pone, aun con cadenas."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo predicó Pablo en su casa alquilada?",
+       "respuestaCorrecta": "Dos años enteros",
+       "distractores": [
+        "Seis meses en aquel momento",
+        "Diez años",
+        "Una semana"
+       ],
+       "referencia": "Hechos 28:30",
+       "explicacion": "Con toda libertad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 28:31):\n«…Señor Jesucristo con toda libertad, sin ____.»",
+       "respuestaCorrecta": "impedimento",
+       "distractores": [
+        "restricción",
+        "permiso",
+        "demora"
+       ],
+       "referencia": "Hechos 28:31",
+       "explicacion": "Predicando el reino de Dios y enseñando lo que es del Señor Jesucristo con toda libertad, sin ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía Pablo con las iglesias mientras estaba preso?",
+       "respuestaCorrecta": "Les escribía y enviaba obreros",
+       "distractores": [
+        "Las olvidaba",
+        "Las dejaba a su suerte en aquel momento",
+        "Las cerraba"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Mantenía comunicación constante.",
+       "pergamino": "Paráfrasis del capítulo 43: Desde Roma enviaba obreros y cartas de instrucción a iglesias que había fundado y a otras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue el «médico amado» que lo acompañaba?",
+       "respuestaCorrecta": "Lucas",
+       "distractores": [
+        "Marcos",
+        "Demas",
+        "Timoteo"
+       ],
+       "referencia": "Colosenses 4:14",
+       "explicacion": "Estuvo con él en todo el viaje."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Marcos y Demas:",
+       "secuenciaCorrecta": [
+        "Marcos se profundiza en la fe",
+        "Demas acompaña a Pablo en Roma",
+        "Demas ama el siglo presente y se va",
+        "Marcos permanece fiel hasta el fin"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Dos caminos opuestos.",
+       "pergamino": "Paráfrasis del capítulo 43: Marcos creció en fe; Demas acompañó a Pablo, luego amó el siglo presente y se fue, mientras Marcos permaneció fiel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Onésimo y Filemón",
+     "jefe": "LA ESCLAVITUD Y EL RENCOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un amo irritado por la fuga y el perjuicio de su esclavo.",
+      "mentira": "«Un siervo fugitivo merece castigo.»",
+      "comoVencerlo": "Recibir al arrepentido como a un hermano amado."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué había hecho Onésimo?",
+       "respuestaCorrecta": "Perjudicó a su amo Filemón y huyó a Roma",
+       "distractores": [
+        "Fundó una iglesia",
+        "Robó en el templo",
+        "Fue enviado por Filemón en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Pablo lo convirtió.",
+       "pergamino": "Paráfrasis del capítulo 43: Onésimo escapó a Roma, oyó el Evangelio de Pablo y se convirtió a Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filemón 18):\n«Y si en algo te dañó, ó te debe, ponlo á mi ____.»",
+       "respuestaCorrecta": "cuenta",
+       "distractores": [
+        "nombre",
+        "deuda",
+        "casa"
+       ],
+       "referencia": "Filemón 18",
+       "explicacion": "Y si en algo te dañó, o te debe, ponlo a mi ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo pidió Pablo que Filemón recibiera a Onésimo?",
+       "respuestaCorrecta": "Como hermano amado, no ya como siervo",
+       "distractores": [
+        "Como esclavo castigado en aquel momento",
+        "Como extraño",
+        "Como prisionero"
+       ],
+       "referencia": "Filemón 16",
+       "explicacion": "Pablo se ofreció como pagador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra la oferta de Pablo de pagar la deuda?",
+       "respuestaCorrecta": "El amor de Cristo, que paga por el pecador",
+       "distractores": [
+        "La riqueza de Pablo y su generosidad personal",
+        "El poder del imperio romano sobre los esclavos",
+        "La ley de Moisés sobre las deudas y los siervos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "Jesús se interpone entre el pecador y Dios.",
+       "pergamino": "Paráfrasis del capítulo 43: Así como Pablo pagaría por Onésimo, Jesús paga la deuda del pecador arrepentido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Onésimo:",
+       "secuenciaCorrecta": [
+        "Onésimo huye a Roma",
+        "Conoce a Pablo y se convierte",
+        "Regresa con Tíquico y una carta",
+        "Filemón lo recibe como hermano"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 43",
+       "explicacion": "El Evangelio lo transformó.",
+       "pergamino": "Paráfrasis del capítulo 43: Onésimo huyó, se convirtió, regresó con Tíquico y la carta, y Filemón debía recibirlo como hermano."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 44,
+   "nombre": "En la casa de César",
+   "nombreCorto": "EN LA CASA DE CÉSAR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cadenas que predican",
+   "fuente": "Capítulo 44 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Las prisiones de Pablo sirvieron al Evangelio: llegó hasta el palacio de Nerón, y sus cadenas animaron a muchos hermanos a hablar sin temor.",
+   "piezaReferencia": "Filipenses 4:22",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El Evangelio y los humildes",
+     "jefe": "LA ARROGANCIA DE LOS CÉSARES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un poder imperial que desprecia al Nazareno.",
+      "mentira": "«El Evangelio es para esclavos, no para palacios.»",
+      "comoVencerlo": "Confiar en que la palabra de Dios no está presa."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Entre qué clases tuvo mayor éxito el Evangelio?",
+       "respuestaCorrecta": "Entre las clases humildes",
+       "distractores": [
+        "Entre los nobles",
+        "Entre los generales en aquel momento",
+        "Entre los senadores"
+       ],
+       "referencia": "1 Corintios 1:26",
+       "explicacion": "No muchos sabios ni nobles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 2:9):\n«…malhechor; mas la palabra de Dios no está ____.»",
+       "respuestaCorrecta": "presa",
+       "distractores": [
+        "callada",
+        "vencida",
+        "oculta"
+       ],
+       "referencia": "2 Timoteo 2:9",
+       "explicacion": "Mas la palabra de Dios no está ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Hasta dónde se dilató la influencia de la obra de Pablo?",
+       "respuestaCorrecta": "Hasta el palacio del emperador",
+       "distractores": [
+        "Hasta Egipto",
+        "Hasta las afueras en aquel momento",
+        "Solo la cárcel"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "En menos de dos años.",
+       "pergamino": "Paráfrasis del capítulo 44: En menos de dos años el Evangelio pasó de la morada del preso a las salas imperiales."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era el ambiente de la corte de Nerón?",
+       "respuestaCorrecta": "Cruel, degradado y corrompido",
+       "distractores": [
+        "Piadoso, humilde y lleno de temor de Dios",
+        "Tranquilo, ordenado y favorable a los cristianos",
+        "Sencillo, honesto y abierto al Evangelio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Parecía imposible para el cristianismo.",
+       "pergamino": "Paráfrasis del capítulo 44: Nerón parecía llevar la estampa de Satanás y su corte era del mismo carácter."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance del Evangelio:",
+       "secuenciaCorrecta": [
+        "Pablo trabaja con los humildes",
+        "Convierte a siervos de la casa imperial",
+        "Sus cadenas son conocidas en el pretorio",
+        "El Evangelio llega al palacio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Dios usó la prisión.",
+       "pergamino": "Paráfrasis del capítulo 44: Pablo ganó a los humildes, convirtió a siervos de la casa imperial, sus cadenas se hicieron célebres y el Evangelio llegó al palacio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las cadenas que predican",
+     "jefe": "LA DESILUSIÓN DE LOS CREYENTES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La decepción por ver al campeón de la fe preso.",
+      "mentira": "«Un Evangelio con un predicador encadenado fracasará.»",
+      "comoVencerlo": "Reconocer que los propósitos de Dios no fracasan."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaban los cristianos de la visita de Pablo a Roma?",
+       "respuestaCorrecta": "Un marcado triunfo del Evangelio",
+       "distractores": [
+        "Un fracaso rotundo y la dispersión de todos",
+        "Un destierro inmediato hacia tierras lejanas",
+        "Una condena a muerte sin ningún juicio previo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Se desvanecieron sus esperanzas.",
+       "pergamino": "Paráfrasis del capítulo 44: Esperaban que desde Roma se propagase a todas las naciones, pero llegó preso."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filipenses 1:12):\n«…me han sucedido, han redundado más en ____ del evangelio;»",
+       "respuestaCorrecta": "provecho",
+       "distractores": [
+        "perjuicio",
+        "retraso",
+        "castigo"
+       ],
+       "referencia": "Filipenses 1:12",
+       "explicacion": "Quiero que sepáis que las cosas que me han sucedido han redundado más en ___ del evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué efecto tuvieron las prisiones en los hermanos?",
+       "respuestaCorrecta": "Los animaron a hablar sin temor",
+       "distractores": [
+        "Los asustaron",
+        "Los dispersaron en aquel momento",
+        "Los silenciaron"
+       ],
+       "referencia": "Filipenses 1:14",
+       "explicacion": "Pablo era un sermón continuo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se hizo célebre en todo el pretorio?",
+       "respuestaCorrecta": "Las prisiones de Pablo en Cristo",
+       "distractores": [
+        "Su elocuencia desde el principio",
+        "Su riqueza",
+        "Sus milagros"
+       ],
+       "referencia": "Filipenses 1:13",
+       "explicacion": "Fue un testimonio de fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de la prisión:",
+       "secuenciaCorrecta": [
+        "Pablo es encarcelado en Roma",
+        "Su paciencia es un sermón continuo",
+        "Muchos hermanos pierden el temor",
+        "La casa de César recibe el Evangelio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Fue un plan de Dios.",
+       "pergamino": "Paráfrasis del capítulo 44: Pablo fue encarcelado, su paciencia predicó, los hermanos perdieron el temor y la casa de César oyó el Evangelio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Conversos en el palacio",
+     "jefe": "LAS EXCUSAS DE LA DIFICULTAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Presentar los obstáculos como razón para no testificar.",
+      "mentira": "«En mi situación no puedo ser fiel.»",
+      "comoVencerlo": "Mirar a Jesús y testificar donde Dios nos puso."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mandó el saludo de Pablo a los filipenses?",
+       "respuestaCorrecta": "Que los de la casa de César los saludaban",
+       "distractores": [
+        "Que Nerón los saludaba",
+        "Que los soldados los saludaban en aquel momento",
+        "Que Roma los saludaba"
+       ],
+       "referencia": "Filipenses 4:22",
+       "explicacion": "Algunos permanecieron allí."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 56:3):\n«En el día que temo, yo en ti ____.»",
+       "respuestaCorrecta": "confío",
+       "distractores": [
+        "temo",
+        "callo",
+        "espero"
+       ],
+       "referencia": "Salmos 56:3",
+       "explicacion": "En el día que temo, yo en ti ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los conversos de la casa imperial?",
+       "respuestaCorrecta": "Permanecieron allí y testificaron",
+       "distractores": [
+        "Huyeron",
+        "Renunciaron a su fe en aquel momento",
+        "Se escondieron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "La verdad los encontró allí.",
+       "pergamino": "Paráfrasis del capítulo 44: No abandonaron su puesto; su vida cambiada testificaba del poder de la nueva fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué conclusión da el capítulo sobre las excusas?",
+       "respuestaCorrecta": "No hay excusa razonable para no obedecer",
+       "distractores": [
+        "Hay muchas excusas válidas",
+        "Dios es injusto",
+        "Solo los libres pueden servir en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Dios da gracia suficiente.",
+       "pergamino": "Paráfrasis del capítulo 44: Aceptar una excusa significaría que Dios impone condiciones imposibles, y eso es falso."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la fidelidad en el palacio:",
+       "secuenciaCorrecta": [
+        "La verdad alcanza a un siervo imperial",
+        "Acepta la luz a cualquier costo",
+        "Permanece en su puesto",
+        "Su vida testifica ante los demás"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Su luz iluminó a otros.",
+       "pergamino": "Paráfrasis del capítulo 44: La verdad alcanza al siervo, él acepta la luz, permanece en su puesto y su vida testifica."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El triunfo de la fe",
+     "jefe": "LA PRUEBA SIN PROPÓSITO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La idea de que el sufrimiento no sirve de nada.",
+      "mentira": "«Si Dios no te libra, no obra por ti.»",
+      "comoVencerlo": "Desarrollar carácter en medio de la prueba."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se desarrolla el carácter cristiano?",
+       "respuestaCorrecta": "En medio de la prueba",
+       "distractores": [
+        "Lejos del mundo",
+        "En la comodidad",
+        "En la soledad total en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "No fuera de ella.",
+       "pergamino": "Paráfrasis del capítulo 44: Ante las contrariedades se aprende a vigilar y a orar con más fervor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 10:4):\n«…nuestra milicia no son carnales, sino ____ en Dios para la destrucción de fortalezas;)»",
+       "respuestaCorrecta": "poderosas",
+       "distractores": [
+        "débiles",
+        "lentas",
+        "pasajeras"
+       ],
+       "referencia": "2 Corintios 10:4",
+       "explicacion": "Las armas de nuestra milicia son ___ en Dios para la destrucción de fortalezas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué suele permitir Dios cuando retira a un siervo del servicio activo?",
+       "respuestaCorrecta": "Una obra que de otra manera no se hubiese hecho",
+       "distractores": [
+        "Un castigo por la falta de fe de ese siervo",
+        "Un olvido total de su obra y de su nombre",
+        "Un abandono de la causa por parte de Dios mismo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Los testigos nunca son puestos a un lado.",
+       "pergamino": "Paráfrasis del capítulo 44: A veces una providencia misteriosa prepara el cumplimiento de una obra especial."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué brotó de las cenizas de los mártires?",
+       "respuestaCorrecta": "Una abundante cosecha para Dios",
+       "distractores": [
+        "Una guerra",
+        "Un silencio",
+        "Una dispersión en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Muchos se decidieron por Cristo.",
+       "pergamino": "Paráfrasis del capítulo 44: Cuando los fieles sellaron su testimonio con su sangre, muchas almas dudosas se decidieron por Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el triunfo de la fe:",
+       "secuenciaCorrecta": [
+        "Se sufre la prueba con paciencia",
+        "Se vigila y se ora más",
+        "Se desarrolla confianza en Dios",
+        "Se gana la corona de gloria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 44",
+       "explicacion": "Es el triunfo cristiano.",
+       "pergamino": "Paráfrasis del capítulo 44: Se sufre con paciencia, se vigila y ora, crece la confianza y se gana la corona de gloria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 45,
+   "nombre": "Cartas escritas desde Roma",
+   "nombreCorto": "CARTAS DESDE ROMA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La carta a los colosenses",
+   "fuente": "Capítulo 45 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "perla",
+   "piezaTexto": "Desde la prisión Pablo escribió a Colosas y a Filipos: Cristo es el fundamento, la fe resiste filosofías vanas, y Dios obra en nosotros el querer y el hacer.",
+   "piezaReferencia": "Colosenses 3:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Cristo, Creador y Redentor",
+     "jefe": "EL ENGAÑO DE LAS FILOSOFÍAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Doctrinas humanas que apartan de la sencillez del Evangelio.",
+      "mentira": "«Cristo no basta; añade filosofía y tradiciones.»",
+      "comoVencerlo": "Andar en Cristo, arraigados y confirmados en la fe."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién trajo a Pablo las buenas noticias de Colosas?",
+       "respuestaCorrecta": "Epafras",
+       "distractores": [
+        "Tíquico",
+        "Timoteo",
+        "Lucas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Era un compañero de prisión.",
+       "pergamino": "Paráfrasis del capítulo 45: Epafras declaró su amor en el Espíritu y la constancia de los colosenses en la fe."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 1:17):\n«Y él es antes de todas las cosas, y por él todas las cosas ____:»",
+       "respuestaCorrecta": "subsisten",
+       "distractores": [
+        "desaparecen",
+        "cambian",
+        "cesan"
+       ],
+       "referencia": "Colosenses 1:17",
+       "explicacion": "Y él es antes de todas las cosas, y por él todas las cosas ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió Pablo a Cristo?",
+       "respuestaCorrecta": "Creador de todo y Redentor por su sangre",
+       "distractores": [
+        "Un profeta más entre los grandes de Israel",
+        "Un maestro sabio, pero sin poder para salvar",
+        "Un ángel poderoso enviado desde los cielos"
+       ],
+       "referencia": "Colosenses 1:16",
+       "explicacion": "La mano que sostiene los mundos fue clavada en la cruz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advirtió Pablo sobre las filosofías?",
+       "respuestaCorrecta": "Que nadie los engañe con vanas sutilezas",
+       "distractores": [
+        "Que las estudien más para ganar a los sabios",
+        "Que las enseñen en las iglesias con cuidado",
+        "Que las ignoren y nunca hablen de ellas jamás"
+       ],
+       "referencia": "Colosenses 2:8",
+       "explicacion": "Cristo debe ser la norma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ciencia de la salvación:",
+       "secuenciaCorrecta": [
+        "Cristo crucificado por el pecado",
+        "Cristo resucitado de entre los muertos",
+        "Cristo ascendido a lo alto",
+        "Cristo es la norma para probar las doctrinas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Esa es la ciencia a enseñar.",
+       "pergamino": "Paráfrasis del capítulo 45: Se enseña a Cristo crucificado, resucitado, ascendido y como norma para probar toda doctrina."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Peligros del tiempo del fin",
+     "jefe": "LA ALTA CRÍTICA Y EL ESPIRITISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Teorías que destruyen la fe en la Biblia como revelación.",
+      "mentira": "«La Biblia es un libro humano más.»",
+      "comoVencerlo": "Considerar la Biblia como la voz de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra hace la «alta crítica», según el capítulo?",
+       "respuestaCorrecta": "Destruye la fe en la Biblia como revelación divina",
+       "distractores": [
+        "Fortalece la fe y confirma la autoridad divina de la Biblia",
+        "Aclara los pasajes difíciles y anima a todos los lectores",
+        "Defiende a Cristo contra todos los ataques de los hombres"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Priva a la Palabra de su poder.",
+       "pergamino": "Paráfrasis del capítulo 45: Al criticar y reconstruir, priva a la Palabra de Dios del poder de guiar y levantar vidas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 2:3):\n«En el cual están escondidos todos los ____ de sabiduría y conocimiento.»",
+       "respuestaCorrecta": "tesoros",
+       "distractores": [
+        "caminos",
+        "secretos",
+        "soldados"
+       ],
+       "referencia": "Colosenses 2:3",
+       "explicacion": "En el cual están escondidos todos los ___ de sabiduría y conocimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el espiritismo a las multitudes?",
+       "respuestaCorrecta": "Que el deseo es la mayor ley",
+       "distractores": [
+        "Que la ley es eterna",
+        "Que Dios es único",
+        "Que el hombre debe obedecer en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Confunde licencia con libertad.",
+       "pergamino": "Paráfrasis del capítulo 45: Induce a pensar que la licencia es libertad y que el hombre solo responde ante sí mismo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué fundamento dijo Pablo que ya está puesto?",
+       "respuestaCorrecta": "Jesucristo",
+       "distractores": [
+        "La tradición",
+        "La filosofía",
+        "El templo"
+       ],
+       "referencia": "1 Corintios 3:11",
+       "explicacion": "Nadie puede poner otro."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la defensa del creyente:",
+       "secuenciaCorrecta": [
+        "Reconoce la Biblia como voz de Dios",
+        "Estudia la Palabra con oración",
+        "Descarta ideas contrarias a Cristo",
+        "Camina hacia adelante con los ojos en Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Así halla sabiduría.",
+       "pergamino": "Paráfrasis del capítulo 45: Reconoce la Biblia, la estudia, descarta lo contrario a Cristo y camina mirando a Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Nueva criatura",
+     "jefe": "LOS HÁBITOS ANTIGUOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Tendencias hereditarias hacia el mal que se disputan el dominio.",
+      "mentira": "«Una vez convertido, ya no hay batalla.»",
+      "comoVencerlo": "Renovar cada día la consagración y velar apoyado en Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo del que está en Cristo?",
+       "respuestaCorrecta": "Que es nueva criatura",
+       "distractores": [
+        "Que sigue igual",
+        "Que es siervo del pecado",
+        "Que es esclavo"
+       ],
+       "referencia": "2 Corintios 5:17",
+       "explicacion": "Las cosas viejas pasaron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 3:14):\n«Y sobre todas estas cosas vestíos de ____, la cual es el vínculo de la perfección.»",
+       "respuestaCorrecta": "caridad",
+       "distractores": [
+        "esfuerzo",
+        "ley",
+        "trabajo"
+       ],
+       "referencia": "Colosenses 3:14",
+       "explicacion": "Y sobre todas estas cosas vestíos de ___, la cual es el vínculo de la perfección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde debe poner la mira el que resucitó con Cristo?",
+       "respuestaCorrecta": "En las cosas de arriba",
+       "distractores": [
+        "En las de la tierra en aquel momento",
+        "En la riqueza",
+        "En la fama"
+       ],
+       "referencia": "Colosenses 3:1",
+       "explicacion": "Allí está Cristo a la diestra de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué paz debe gobernar el corazón?",
+       "respuestaCorrecta": "La paz de Dios",
+       "distractores": [
+        "La paz del mundo",
+        "La paz de Roma",
+        "La paz de la fama"
+       ],
+       "referencia": "Colosenses 3:15",
+       "explicacion": "Para ser agradecidos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el crecimiento cristiano:",
+       "secuenciaCorrecta": [
+        "Se arrepiente y cree en Cristo",
+        "Es justificado y tiene paz con Dios",
+        "Renueva cada día su consagración",
+        "Vela contra los hábitos antiguos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "La batalla continúa.",
+       "pergamino": "Paráfrasis del capítulo 45: Se arrepiente y cree, es justificado, renueva su consagración y vela contra los hábitos antiguos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La carta a los filipenses",
+     "jefe": "LA QUEJA Y LA MURMURACIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Reproches contra Dios por el infortunio.",
+      "mentira": "«Si te va mal, Dios es negligente.»",
+      "comoVencerlo": "Ocuparse en la salvación porque Dios obra en nosotros."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién envió la iglesia de Filipos con regalos para Pablo?",
+       "respuestaCorrecta": "A Epafrodito",
+       "distractores": [
+        "A Timoteo",
+        "A Tito",
+        "A Aristarco en aquel momento"
+       ],
+       "referencia": "Filipenses 2:25",
+       "explicacion": "Estuvo enfermo de muerte."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filipenses 2:8):\n«…obediente hasta la muerte, y muerte de ____.»",
+       "respuestaCorrecta": "cruz",
+       "distractores": [
+        "espada",
+        "tumba",
+        "muralla"
+       ],
+       "referencia": "Filipenses 2:8",
+       "explicacion": "Hecho obediente hasta la muerte, y muerte de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cooperación se requiere para la salvación?",
+       "respuestaCorrecta": "Dios obra y el hombre obra",
+       "distractores": [
+        "Solo Dios obra",
+        "Solo el hombre obra en aquel momento",
+        "Nadie obra"
+       ],
+       "referencia": "Filipenses 2:12",
+       "explicacion": "Es una operación mancomunada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje resonó en las cartas desde la prisión?",
+       "respuestaCorrecta": "Una nota de triunfo y gozo",
+       "distractores": [
+        "Una queja constante",
+        "Un llamado a la venganza en aquel momento",
+        "Un adiós definitivo"
+       ],
+       "referencia": "Filipenses 4:4",
+       "explicacion": "Gozaos en el Señor siempre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la humillación de Cristo (Fil. 2):",
+       "secuenciaCorrecta": [
+        "Estaba en forma de Dios",
+        "Se anonadó a sí mismo",
+        "Tomó forma de siervo",
+        "Fue obediente hasta la muerte de cruz"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 45",
+       "explicacion": "Es el ejemplo de la fe.",
+       "pergamino": "Paráfrasis del capítulo 45: Estaba en forma de Dios, se anonadó, tomó forma de siervo y fue obediente hasta la cruz."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

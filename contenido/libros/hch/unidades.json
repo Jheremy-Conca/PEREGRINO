@@ -1161,6 +1161,1164 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 4,
+   "nombre": "Pentecostés",
+   "nombreCorto": "PENTECOSTÉS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Las lenguas de fuego",
+   "fuente": "Capítulo 4 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Tras diez días de oración unánime, el Espíritu descendió sobre los discípulos y tres mil personas se convirtieron en un solo día.",
+   "piezaReferencia": "Hechos 2:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La espera",
+     "jefe": "LA ESPERA OCIOSA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una pereza que cree que esperar es no hacer nada.",
+      "mentira": "«Espera sin orar: el poder llegará solo.»",
+      "comoVencerlo": "Esperaron orando, confesando y unidos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo esperaron los discípulos la promesa?",
+       "respuestaCorrecta": "Orando y alabando a Dios",
+       "distractores": [
+        "Callados y encerrados en casa",
+        "Repartiendo bienes a los pobres",
+        "Discutiendo su rango en el reino"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "No esperaron ociosos.",
+       "pergamino": "Paráfrasis del capítulo 4: Aguardaron en Jerusalén, de continuo en el templo, alabando y bendiciendo a Dios y orando."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 8:34):\n«…está á la diestra de Dios, el que también ____ por nosotros.»",
+       "respuestaCorrecta": "intercede",
+       "distractores": [
+        "predica",
+        "ordena",
+        "administra"
+       ],
+       "referencia": "Romanos 8:34",
+       "explicacion": "Cristo está a la diestra de Dios y ___ por nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron con sus corazones en esos días?",
+       "respuestaCorrecta": "Se arrepintieron y confesaron incredulidad",
+       "distractores": [
+        "Se justificaron ante los demás",
+        "Se dividieron por tareas y por cargos importantes",
+        "Sintieron orgullo de sus años con Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Fueron días de profundo escudriñamiento.",
+       "pergamino": "Paráfrasis del capítulo 4: Humillaron sus corazones con arrepentimiento y confesaron su incredulidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dejaron a un lado mientras oraban?",
+       "respuestaCorrecta": "Toda diferencia y deseo de supremacía",
+       "distractores": [
+        "Todo trabajo y toda oración",
+        "Todo estudio de las Escrituras",
+        "El culto diario en el templo de Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Se unieron en compañerismo cristiano.",
+       "pergamino": "Paráfrasis del capítulo 4: Pusieron aparte toda diferencia y deseo de supremacía, y se unieron en estrecho compañerismo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación:",
+       "secuenciaCorrecta": [
+        "Obedecieron la orden de esperar",
+        "Oraron unidos en el nombre de Jesús",
+        "Confesaron su incredulidad",
+        "Pidieron poder para salvar almas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "No pedían solo para sí.",
+       "pergamino": "Paráfrasis del capítulo 4: Esperaron, oraron unidos, confesaron su incredulidad y pidieron poder para salvar almas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El derramamiento",
+     "jefe": "EL ESTRUENDO DEL MIEDO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una sombra tras la puerta que impide hablar con valor.",
+      "mentira": "«Si el Espíritu viene, serás avergonzado.»",
+      "comoVencerlo": "El Espíritu llegó con plenitud y sello celestial."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal acompañó la llegada del Espíritu?",
+       "respuestaCorrecta": "Un viento recio y lenguas de fuego",
+       "distractores": [
+        "Un terremoto en el templo",
+        "Una nube de gloria sobre el monte santo",
+        "Una luz en el Olivar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Fue un emblema del don concedido.",
+       "pergamino": "Paráfrasis del capítulo 4: Vino un estruendo como de viento recio y lenguas repartidas, como de fuego, se asentaron sobre cada uno."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 2:4):\n«…Santo, y comenzaron á hablar en otras ____, como el Espíritu les daba que hablasen.»",
+       "respuestaCorrecta": "lenguas",
+       "distractores": [
+        "visiones",
+        "cánticos",
+        "señales"
+       ],
+       "referencia": "Hechos 2:4",
+       "explicacion": "Fueron llenos del Espíritu Santo y hablaron en otras ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significaba el fuego sobre ellos?",
+       "respuestaCorrecta": "El celo y poder de su obra",
+       "distractores": [
+        "La destrucción de Jerusalén",
+        "El juicio contra el templo",
+        "La fuerza de los guerreros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Era un emblema de su misión.",
+       "pergamino": "Paráfrasis del capítulo 4: La apariencia de fuego significaba el celo ferviente de los apóstoles y el poder de su obra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señalaba el derramamiento del Espíritu en el cielo?",
+       "respuestaCorrecta": "Que Cristo ya ministraba allí",
+       "distractores": [
+        "Que Cristo seguía sobre la tierra",
+        "Que el templo había sido salvado",
+        "Que el reino terrenal comenzaba"
+       ],
+       "referencia": "Juan 16:7",
+       "explicacion": "Cristo fue entronizado y glorificado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el derramamiento:",
+       "secuenciaCorrecta": [
+        "Cristo fue entronizado en el cielo",
+        "El Espíritu descendió en Pentecostés",
+        "Hablaron en otros idiomas",
+        "La multitud se juntó atónita"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "El don fue una evidencia del cielo.",
+       "pergamino": "Paráfrasis del capítulo 4: Cristo fue entronizado, el Espíritu descendió, hablaron en otros idiomas y la multitud se juntó atónita."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El mensaje de Pedro",
+     "jefe": "LA ACUSACIÓN DE EMBRIAGUEZ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un sacerdote burlón que explica el milagro con vino nuevo.",
+      "mentira": "«Están borrachos: no escuchen su mensaje.»",
+      "comoVencerlo": "Pedro mostró que era el cumplimiento de Joel."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijeron los sacerdotes del milagro?",
+       "respuestaCorrecta": "Que los discípulos estaban borrachos",
+       "distractores": [
+        "Que era obra de un ángel del cielo",
+        "Que era un truco de magia",
+        "Que era un engaño venido desde Roma mismo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Quisieron explicarlo de forma natural.",
+       "pergamino": "Paráfrasis del capítulo 4: Declararon que estaban borrachos por el vino nuevo de la fiesta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué profeta citó Pedro como cumplido?",
+       "respuestaCorrecta": "Joel",
+       "distractores": [
+        "Isaías",
+        "Jeremías",
+        "Daniel"
+       ],
+       "referencia": "Hechos 2:17",
+       "explicacion": "Derramaré de mi Espíritu sobre toda carne."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién citó Pedro para probar la resurrección?",
+       "respuestaCorrecta": "A David",
+       "distractores": [
+        "A Moisés",
+        "A Abraham",
+        "A Elías"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Los judíos lo veneraban como patriarca.",
+       "pergamino": "Paráfrasis del capítulo 4: Pedro habló de David, cuyo sepulcro seguía allí, y apuntó a Cristo, cuya carne no vio corrupción."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 2:37):\n«…otros apóstoles: Varones hermanos, ¿qué ____?»",
+       "respuestaCorrecta": "haremos",
+       "distractores": [
+        "diremos",
+        "veremos",
+        "daremos"
+       ],
+       "referencia": "Hechos 2:37",
+       "explicacion": "Compungidos, preguntaron: Varones hermanos, ¿qué ___?"
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el sermón de Pentecostés:",
+       "secuenciaCorrecta": [
+        "Pedro respondió a la acusación",
+        "Explicó la profecía de Joel",
+        "Testificó de la muerte y resurrección",
+        "Llamó al arrepentimiento y bautismo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Convenció a miles.",
+       "pergamino": "Paráfrasis del capítulo 4: Pedro respondió a la acusación, explicó a Joel, testificó de Cristo y llamó al arrepentimiento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La cosecha",
+     "jefe": "EL PREJUICIO ENDURECIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un velo de tradición que impide ver a Jesús.",
+      "mentira": "«Espera a que los sacerdotes lo aprueben primero.»",
+      "comoVencerlo": "El Espíritu aplicó la palabra a los corazones."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué instó Pedro a los oyentes?",
+       "respuestaCorrecta": "A arrepentirse y bautizarse",
+       "distractores": [
+        "A guardar la tradición",
+        "A huir de Jerusalén",
+        "A pagar un tributo al templo"
+       ],
+       "referencia": "Hechos 2:38",
+       "explicacion": "Para perdón de los pecados y don del Espíritu."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 2:41):\n«…fueron añadidas á ellos aquel día como ____ personas.»",
+       "respuestaCorrecta": "tres mil",
+       "distractores": [
+        "mil",
+        "cien",
+        "trescientas"
+       ],
+       "referencia": "Hechos 2:41",
+       "explicacion": "Aquel día fueron añadidas a ellos como ___ personas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde venía esa cosecha, según el relato?",
+       "respuestaCorrecta": "Del trabajo sembrado por Cristo",
+       "distractores": [
+        "De la elocuencia de Pedro",
+        "De milagros de sanidad en el templo",
+        "De la presión de la multitud"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Los discípulos entraron en labores ajenas.",
+       "pergamino": "Paráfrasis del capítulo 4: Eran el resultado de la siembra de Cristo, que había regado la semilla con su sangre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo penetrar los argumentos en los corazones?",
+       "respuestaCorrecta": "El Espíritu Santo",
+       "distractores": [
+        "La fuerza de la multitud",
+        "La autoridad del templo",
+        "El miedo a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Fueron como saetas agudas.",
+       "pergamino": "Paráfrasis del capítulo 4: El Espíritu Santo hizo penetrar los argumentos con poder divino, convenciendo de culpa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación de los discípulos:",
+       "secuenciaCorrecta": [
+        "Sintieron su necesidad del Espíritu",
+        "Recibieron el don de Pentecostés",
+        "Fueron unánimes y unidos",
+        "Salieron a testificar con celo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 4",
+       "explicacion": "Eran como su Maestro.",
+       "pergamino": "Paráfrasis del capítulo 4: Sintieron su necesidad, recibieron el Espíritu, fueron unánimes y salieron a testificar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "El don del Espíritu",
+   "nombreCorto": "EL DON DEL ESPÍRITU",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La lluvia tardía",
+   "fuente": "Capítulo 5 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "El Espíritu Santo, prometido por Cristo, convence de pecado, guía a la verdad y es dado hoy a quienes lo piden y se entregan.",
+   "piezaReferencia": "Juan 14:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La promesa",
+     "jefe": "EL CORAZÓN SIN SED",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una indiferencia que no pide lo que el cielo ofrece.",
+      "mentira": "«No necesitas el Espíritu; basta tu esfuerzo.»",
+      "comoVencerlo": "Cristo prometió otro Consolador para siempre."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo llamó Cristo al Espíritu Santo?",
+       "respuestaCorrecta": "Otro Consolador",
+       "distractores": [
+        "Un nuevo legislador",
+        "El juez del mundo",
+        "El rey de los ángeles"
+       ],
+       "referencia": "Juan 14:16",
+       "explicacion": "Estaría con ellos para siempre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 16:8):\n«Y cuando él viniere redargüirá al mundo de ____, y de justicia, y de juicio:»",
+       "respuestaCorrecta": "pecado",
+       "distractores": [
+        "templo",
+        "hambre",
+        "ley"
+       ],
+       "referencia": "Juan 16:8",
+       "explicacion": "El Espíritu redargüirá al mundo de ___, de justicia y de juicio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa no se limita a una época ni raza?",
+       "respuestaCorrecta": "La del Espíritu Santo",
+       "distractores": [
+        "La del templo de Salomón",
+        "La de la tierra prometida",
+        "La de la ley de Moisés"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Es para todos los que se entregan al Señor.",
+       "pergamino": "Paráfrasis del capítulo 5: La promesa del Espíritu no se limita a ninguna edad ni raza; es para todos los que se entregan."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el Espíritu tras Pentecostés?",
+       "respuestaCorrecta": "Llevó el evangelio por todo el mundo",
+       "distractores": [
+        "Calmó la oposición de Roma",
+        "Reconstruyó el templo de Jerusalén pronto",
+        "Aisló a los creyentes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Hubo conversos de todas direcciones.",
+       "pergamino": "Paráfrasis del capítulo 5: Las nuevas de un Salvador resucitado llegaron a las partes más lejanas y los conversos afluían."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del Espíritu en la iglesia:",
+       "secuenciaCorrecta": [
+        "Cristo prometió el Consolador",
+        "El Espíritu fue derramado",
+        "Los corazones se entregaron al mensaje",
+        "Los opositores se hicieron campeones"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Cambió vidas.",
+       "pergamino": "Paráfrasis del capítulo 5: Cristo prometió el Consolador, fue derramado, los corazones se entregaron y opositores se hicieron campeones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El oficio del Espíritu",
+     "jefe": "EL MISTERIO CURIOSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una curiosidad que quiere definir lo que Dios no ha revelado.",
+      "mentira": "«Debes explicar exactamente qué es el Espíritu.»",
+      "comoVencerlo": "Su obra es convencer, guiar y santificar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el Espíritu con el pecador?",
+       "respuestaCorrecta": "Lo convence de pecado",
+       "distractores": [
+        "Lo condena de inmediato",
+        "Lo deja sin remedio",
+        "Lo ignora hasta el juicio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Lo lleva al arrepentimiento.",
+       "pergamino": "Paráfrasis del capítulo 5: El Espíritu convence de pecado y, si el pecador responde, lo lleva al arrepentimiento y a la obediencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 16:13):\n«Pero cuando viniere aquel Espíritu de ____, él os guiará á toda verdad; porque…»",
+       "respuestaCorrecta": "verdad",
+       "distractores": [
+        "gracia",
+        "historia",
+        "justicia"
+       ],
+       "referencia": "Juan 16:13",
+       "explicacion": "El Espíritu de ___ os guiará a toda ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién revela el Espíritu al arrepentido?",
+       "respuestaCorrecta": "Al Cordero de Dios",
+       "distractores": [
+        "Al ángel de la muerte",
+        "A los grandes profetas",
+        "A los sacerdotes del templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Quita el pecado del mundo.",
+       "pergamino": "Paráfrasis del capítulo 5: Al pecador arrepentido le revela al Cordero de Dios que quita el pecado del mundo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice el libro sobre su naturaleza?",
+       "respuestaCorrecta": "Es un misterio que Dios no reveló",
+       "distractores": [
+        "Que se puede definir bien",
+        "Que ya está del todo explicada",
+        "Que depende de la opinión de cada uno"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Los hombres no pueden explicarla.",
+       "pergamino": "Paráfrasis del capítulo 5: La naturaleza del Espíritu Santo es un misterio; el Señor no se la ha revelado a los hombres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la acción del Espíritu:",
+       "secuenciaCorrecta": [
+        "Convence de pecado",
+        "Presenta la norma de justicia",
+        "Quita los afectos de lo terrenal",
+        "Llena el alma de deseo de santidad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Lleva a la santificación.",
+       "pergamino": "Paráfrasis del capítulo 5: Convence de pecado, presenta la justicia, quita los afectos terrenales y llena de deseo de santidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La santidad",
+     "jefe": "EL ÉXTASIS ENGAÑOSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una emoción pasajera que se confunde con la santidad.",
+      "mentira": "«Si sientes arrobamiento, ya eres cristiano.»",
+      "comoVencerlo": "La santidad es entrega completa de la voluntad a Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es la santidad según el capítulo?",
+       "respuestaCorrecta": "Entrega completa de la voluntad a Dios",
+       "distractores": [
+        "Un éxtasis en circunstancias raras",
+        "Un conocimiento profundo de la doctrina",
+        "Una fama entre los hermanos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "No es arrobamiento.",
+       "pergamino": "Paráfrasis del capítulo 5: La santidad es entrega completa de la voluntad a Dios, no arrobamiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 11:13):\n«…¿cuánto más vuestro Padre celestial dará el ____ Santo á los que lo pidieren de él?»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "Consuelo",
+        "Reino",
+        "Pan"
+       ],
+       "referencia": "Lucas 11:13",
+       "explicacion": "El Padre celestial dará el ___ Santo a los que lo pidieren."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué evidencia del cristiano no basta?",
+       "respuestaCorrecta": "El éxtasis en circunstancias raras",
+       "distractores": [
+        "La obediencia en la prueba",
+        "La fe en la oscuridad",
+        "La confianza sin vacilar ante el peligro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Importa caminar por fe.",
+       "pergamino": "Paráfrasis del capítulo 5: No es evidencia concluyente que alguien manifieste éxtasis espiritual en circunstancias extraordinarias."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué falta a veces el poder del Espíritu?",
+       "respuestaCorrecta": "Porque no se aprecia la promesa",
+       "distractores": [
+        "Porque Dios la retiró",
+        "Porque no hay promesa hoy",
+        "Porque hay pocos creyentes en la tierra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "La restricción no viene de Dios.",
+       "pergamino": "Paráfrasis del capítulo 5: Si la promesa no se cumple, es porque no es apreciada debidamente; Dios no impone restricción."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la santidad:",
+       "secuenciaCorrecta": [
+        "Entregar la voluntad a Dios",
+        "Vivir de toda palabra de Dios",
+        "Confiar en la prueba y en la oscuridad",
+        "Descansar en su amor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Es caminar por fe.",
+       "pergamino": "Paráfrasis del capítulo 5: Entregar la voluntad, vivir de su Palabra, confiar en la prueba y descansar en su amor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La lluvia temprana y tardía",
+     "jefe": "LA SEQUÍA ESPIRITUAL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un desierto interior que no busca el don diario.",
+      "mentira": "«Espera un poder futuro sin pedir hoy.»",
+      "comoVencerlo": "Se pide hoy el Espíritu para estar listo para la siega."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se ve donde se piensa poco en el Espíritu?",
+       "respuestaCorrecta": "Sequía y decadencia espirituales",
+       "distractores": [
+        "Gran crecimiento y abundante fruto",
+        "Orden y paz",
+        "Más sabiduría humana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Falta el poder que Dios ofrece.",
+       "pergamino": "Paráfrasis del capítulo 5: Donde se piensa poco en el Espíritu hay sequía, oscuridad, decadencia y muerte espirituales."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Zacarías 10:1):\n«Pedid á Jehová lluvia en la sazón ____: Jehová hará relámpagos, y os dará lluvia…»",
+       "respuestaCorrecta": "tardía",
+       "distractores": [
+        "abundante",
+        "temprana",
+        "nueva"
+       ],
+       "referencia": "Zacarías 10:1",
+       "explicacion": "Pedid a Jehová lluvia en la sazón ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe pedir cada obrero a diario?",
+       "respuestaCorrecta": "El bautismo diario del Espíritu",
+       "distractores": [
+        "Un cargo de dirección",
+        "Un milagro de sanidad inmediato",
+        "Una gran audiencia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Debe orar por ello cada mañana.",
+       "pergamino": "Paráfrasis del capítulo 5: Cada obrero debiera elevar su petición a Dios por el bautismo diario del Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplo da Cristo al obrero?",
+       "respuestaCorrecta": "Buscaba a su Padre cada día",
+       "distractores": [
+        "Evitaba las multitudes",
+        "Descansaba de la oración",
+        "Confiaba en su propio poder"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Salía de la comunión a bendecir.",
+       "pergamino": "Paráfrasis del capítulo 5: Aun Cristo buscaba a su Padre diariamente en procura de gracia y salía a fortalecer a otros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación para la siega:",
+       "secuenciaCorrecta": [
+        "Mantener las lámparas ardiendo",
+        "Recibir diaria nueva gracia",
+        "Entregarse cada día a Dios",
+        "Servir donde uno esté"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 5",
+       "explicacion": "Hay que estar listos.",
+       "pergamino": "Paráfrasis del capítulo 5: Mantener las lámparas, recibir nueva gracia, entregarse a diario y servir donde uno esté."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "nombre": "A la puerta del templo",
+   "nombreCorto": "A LA PUERTA DEL TEMPLO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La puerta Hermosa",
+   "fuente": "Capítulo 6 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "Pedro y Juan sanaron a un cojo en el nombre de Jesús y, ante el Sanedrín, afirmaron que hay que obedecer a Dios antes que a los hombres.",
+   "piezaReferencia": "Hechos 4:19",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El cojo de la puerta",
+     "jefe": "LA PARÁLISIS DE LA LIMOSNA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un mendigo sentado cuarenta años a la puerta del templo.",
+      "mentira": "«Solo mereces limosna; nada más.»",
+      "comoVencerlo": "Pedro dio lo que tenía: el nombre de Jesús."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde estaba el cojo?",
+       "respuestaCorrecta": "A la puerta Hermosa del templo",
+       "distractores": [
+        "A la puerta de Damasco",
+        "Junto al estanque de Betesda en la ciudad",
+        "En el pórtico de los gentiles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Pedía limosna cada día.",
+       "pergamino": "Paráfrasis del capítulo 6: Pedro y Juan subieron al templo y vieron en la puerta la Hermosa a un cojo de cuarenta años."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 3:6):\n«Y Pedro dijo: Ni tengo ____ ni oro; mas lo que tengo te doy: en…»",
+       "respuestaCorrecta": "plata",
+       "distractores": [
+        "bronce",
+        "pan",
+        "casa"
+       ],
+       "referencia": "Hechos 3:6",
+       "explicacion": "Pedro dijo: Ni tengo ___ ni oro; mas lo que tengo te doy."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba el cojo de los apóstoles?",
+       "respuestaCorrecta": "Una limosna",
+       "distractores": [
+        "Una sanidad inmediata",
+        "Un lugar en el templo",
+        "Una invitación a comer"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Su semblante decayó al oír que no tenían plata.",
+       "pergamino": "Paráfrasis del capítulo 6: Al pedir limosna esperaba algo de ellos; Pedro le dijo que no tenía plata ni oro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ocurrió su sanidad?",
+       "respuestaCorrecta": "En el nombre de Jesucristo",
+       "distractores": [
+        "Por la fuerza de Pedro",
+        "Por un rito del templo",
+        "Por una oración larga en el templo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Fue por la fe en su nombre.",
+       "pergamino": "Paráfrasis del capítulo 6: Pedro dijo: en el nombre de Jesucristo de Nazaret, levántate y anda."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la sanidad:",
+       "secuenciaCorrecta": [
+        "Pidió limosna a Pedro y Juan",
+        "Pedro lo miró y le habló",
+        "Lo tomó de la mano derecha",
+        "Entró andando, saltando y alabando"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "La multitud se asombró.",
+       "pergamino": "Paráfrasis del capítulo 6: Pidió limosna, Pedro lo miró, lo tomó de la mano y entró andando, saltando y alabando."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mensaje en el pórtico",
+     "jefe": "LA ADMIRACIÓN HUMANA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una multitud que mira a los apóstoles en vez de a Jesús.",
+      "mentira": "«Tú hiciste el milagro: tuya es la gloria.»",
+      "comoVencerlo": "Pedro dirigió la gloria a Jesús y llamó al arrepentimiento."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo corrigió Pedro la admiración del pueblo?",
+       "respuestaCorrecta": "Dijo que fue por el poder de Jesús",
+       "distractores": [
+        "Aceptó la gloria del milagro",
+        "Pidió una ofrenda para el santo templo",
+        "Calló ante todos los presentes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "No fue su virtud ni su piedad.",
+       "pergamino": "Paráfrasis del capítulo 6: Pedro les preguntó por qué ponían los ojos en ellos, como si con su virtud hubiesen hecho andar al cojo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 3:19):\n«Así que, ____ y convertíos, para que sean borrados…»",
+       "respuestaCorrecta": "arrepentíos",
+       "distractores": [
+        "reconciliaos",
+        "velad",
+        "callad"
+       ],
+       "referencia": "Hechos 3:19",
+       "explicacion": "Así que, ___ y convertíos, para que sean borrados vuestros pecados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pedro sobre la ignorancia de los judíos?",
+       "respuestaCorrecta": "Lo hicieron por ignorancia",
+       "distractores": [
+        "Lo hicieron con pleno saber",
+        "Lo hizo solo Pilato",
+        "No hubo culpa alguna"
+       ],
+       "referencia": "Hechos 3:17",
+       "explicacion": "Hubo esperanza de perdón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Pedro del pacto con Abraham?",
+       "respuestaCorrecta": "Que todas las familias serán benditas",
+       "distractores": [
+        "Que solo Israel será salvo",
+        "Que la ley era eterna",
+        "Que Roma sería juzgada por Dios pronto"
+       ],
+       "referencia": "Hechos 3:25",
+       "explicacion": "En su simiente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el discurso de Pedro:",
+       "secuenciaCorrecta": [
+        "Negó mérito propio",
+        "Acusó el rechazo de Jesús",
+        "Los llamó al arrepentimiento",
+        "Prometió tiempos de refrigerio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "No los hundió en la desesperación.",
+       "pergamino": "Paráfrasis del capítulo 6: Negó mérito propio, acusó el rechazo de Jesús, los llamó al arrepentimiento y prometió refrigerio."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Ante el sacerdote",
+     "jefe": "LA OBSTINACIÓN DE LOS SACERDOTES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Jefes que endurecen el corazón ante la evidencia.",
+      "mentira": "«Si cedes ahora, perderás tu autoridad.»",
+      "comoVencerlo": "Rechazaron la luz una y otra vez; no pudieron ceder, no quisieron."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se indignaron los saduceos?",
+       "respuestaCorrecta": "Predicaban la resurrección",
+       "distractores": [
+        "Cobraban por sanar",
+        "Desobedecían a Roma",
+        "Pisaban el atrio sagrado del templo"
+       ],
+       "referencia": "Hechos 4:1",
+       "explicacion": "Estaba en juego su doctrina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:10):\n«…Israel, que en el nombre de Jesucristo de ____, al que vosotros crucificasteis y Dios…»",
+       "respuestaCorrecta": "Nazaret",
+       "distractores": [
+        "Belén",
+        "Egipto",
+        "Galilea"
+       ],
+       "referencia": "Hechos 4:10",
+       "explicacion": "El hombre fue sanado en el nombre de Jesucristo de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue el destino de los jefes que se endurecieron?",
+       "respuestaCorrecta": "Se obstinaron cada vez más",
+       "distractores": [
+        "Se arrepintieron de inmediato",
+        "Perdieron la memoria",
+        "Se dividieron entre sí"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Cada resistencia reforzaba la siguiente.",
+       "pergamino": "Paráfrasis del capítulo 6: Cada acto de resistencia les daba más incentivo para persistir en su rebelión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué los convenció sin quererlo?",
+       "respuestaCorrecta": "La prueba de la resurrección",
+       "distractores": [
+        "La fuerza de los apóstoles y su fama",
+        "El miedo al pueblo y a Roma",
+        "El consejo de los romanos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Aun así endurecieron el corazón.",
+       "pergamino": "Paráfrasis del capítulo 6: No pudieron menos que convencerse de que Jesús había resucitado, pero endurecieron sus corazones."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el arresto:",
+       "secuenciaCorrecta": [
+        "Pedro y Juan predicaban al pueblo",
+        "Los sacerdotes los encontraron",
+        "Los encerraron en la cárcel",
+        "Los llevaron ante el Sanedrín"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Era ya tarde.",
+       "pergamino": "Paráfrasis del capítulo 6: Predicaban, los sacerdotes sobrevinieron, los encerraron y los llevaron ante el Sanedrín."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Obedecer a Dios",
+     "jefe": "EL MIEDO A LAS AUTORIDADES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un temor que quiere callar a los testigos.",
+      "mentira": "«Es mejor callar que desafiar al consejo.»",
+      "comoVencerlo": "Obedecer a Dios antes que a los hombres."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondieron Pedro y Juan al mandato de callar?",
+       "respuestaCorrecta": "Que obedecer a Dios es lo justo",
+       "distractores": [
+        "Que callarían un tiempo",
+        "Que apelarían a Roma ante el César",
+        "Que pedirían permiso"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "No podían dejar de hablar de lo visto y oído.",
+       "pergamino": "Paráfrasis del capítulo 6: Dijeron: juzgad si es justo obedecer antes a vosotros que a Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:19):\n«…respondiendo, les dijeron: Juzgad si es ____ delante de Dios obedecer antes á vosotros…»",
+       "respuestaCorrecta": "justo",
+       "distractores": [
+        "lícito",
+        "sabio",
+        "posible"
+       ],
+       "referencia": "Hechos 4:19",
+       "explicacion": "Juzgad si es ___ delante de Dios obedecer antes a vosotros que a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidieron los creyentes en oración?",
+       "respuestaCorrecta": "Valor para hablar la palabra",
+       "distractores": [
+        "Que cesara toda oposición",
+        "Un lugar seguro donde esconderse",
+        "Menos trabajo"
+       ],
+       "referencia": "Hechos 4:29",
+       "explicacion": "Querían hablar con confianza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió mientras oraban?",
+       "respuestaCorrecta": "El lugar tembló y fueron llenos",
+       "distractores": [
+        "Cayó fuego del cielo",
+        "Se abrieron las puertas de la cárcel",
+        "Vino un ángel"
+       ],
+       "referencia": "Hechos 4:31",
+       "explicacion": "Respondió Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta de la iglesia:",
+       "secuenciaCorrecta": [
+        "Los apóstoles fueron soltados",
+        "Los creyentes oraron unánimes",
+        "El lugar tembló",
+        "Salieron a hablar con valor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 6",
+       "explicacion": "Dios respondió.",
+       "pergamino": "Paráfrasis del capítulo 6: Fueron soltados, la iglesia oró unánime, el lugar tembló y salieron a hablar con valor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

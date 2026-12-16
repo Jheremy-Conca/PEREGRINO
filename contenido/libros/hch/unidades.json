@@ -20723,6 +20723,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 55,
+   "nombre": "Transformado por gracia",
+   "nombreCorto": "TRANSFORMADO POR GRACIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El camino de la santificación",
+   "fuente": "Capítulo 55 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "Juan y Judas tuvieron las mismas oportunidades: uno se dejó transformar y otro resistió. La santificación es obra de toda la vida, fruto de la fe y del amor, sin jactarse nunca de impecabilidad.",
+   "piezaReferencia": "1 Tesalonicenses 4:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos discípulos",
+     "jefe": "JUDAS EL RESISTENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un discípulo que solo tenía la forma de la piedad.",
+      "mentira": "«Puedes oír la verdad sin cambiar nada.»",
+      "comoVencerlo": "Humillar el corazón y confesar el pecado."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia hubo entre Juan y Judas?",
+       "respuestaCorrecta": "Juan se dejó transformar; Judas resistió la gracia",
+       "distractores": [
+        "Juan tuvo más oportunidades que Judas",
+        "Judas no escuchó nunca a Jesús",
+        "Juan no tuvo ningún defecto de carácter en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Ambos tuvieron las mismas oportunidades.",
+       "pergamino": "Paráfrasis del capítulo 55: Los dos tuvieron defectos graves y acceso a la gracia; uno aprendió con humildad, el otro fue solo oidor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:3):\n«Y cualquiera que tiene esta esperanza en él, se ____, como él también es limpio.»",
+       "respuestaCorrecta": "purifica",
+       "distractores": [
+        "alegra",
+        "levanta",
+        "enriquece"
+       ],
+       "referencia": "1 Juan 3:3",
+       "explicacion": "Y cualquiera que tiene esta esperanza en él, se ___, como él también es limpio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué logró Juan al contemplar la ternura de Jesús?",
+       "respuestaCorrecta": "Se perdió de vista a sí mismo por amor a su Maestro",
+       "distractores": [
+        "Se volvió ambicioso y violento",
+        "Se retiró del grupo de discípulos desde el principio",
+        "Dejó de necesitar corrección"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Día tras día.",
+       "pergamino": "Paráfrasis del capítulo 55: Sometió su temperamento resentido al poder modelador de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué acarició Judas hasta que Satanás lo dominó?",
+       "respuestaCorrecta": "Codicia, venganza y pensamientos sombríos",
+       "distractores": [
+        "Humildad y mansedumbre",
+        "Oraciones largas y ayunos",
+        "Obras de misericordia en secreto en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Violó su conciencia.",
+       "pergamino": "Paráfrasis del capítulo 55: Eligió andar en tinieblas, no en la luz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación de un discípulo:",
+       "secuenciaCorrecta": [
+        "Contempla a Cristo",
+        "Reconoce sus defectos",
+        "Somete su carácter a la gracia",
+        "Es transformado de gloria en gloria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Contemplando se es transformado.",
+       "pergamino": "Paráfrasis del capítulo 55: Se contempla a Cristo, se ven las deficiencias, se somete el carácter y se es transformado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Obra de toda la vida",
+     "jefe": "LA SANTIFICACIÓN INSTANTÁNEA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que un arranque de emoción basta.",
+      "mentira": "«Una sola experiencia te hace santo para siempre.»",
+      "comoVencerlo": "Morir al pecado cada día y vivir para Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es la voluntad de Dios para nosotros?",
+       "respuestaCorrecta": "Nuestra santificación",
+       "distractores": [
+        "Nuestra riqueza",
+        "Nuestro éxito terrenal",
+        "Nuestra comodidad"
+       ],
+       "referencia": "1 Tesalonicenses 4:3",
+       "explicacion": "Su propósito con la iglesia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 4:16):\n«Y nosotros hemos conocido y creído el ____ que Dios tiene para con nosotros. Dios…»",
+       "respuestaCorrecta": "amor",
+       "distractores": [
+        "poder",
+        "gloria",
+        "verdad"
+       ],
+       "referencia": "1 Juan 4:16",
+       "explicacion": "Dios es ___; y el que vive en amor, vive en Dios, y Dios en él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se logra la verdadera santificación?",
+       "respuestaCorrecta": "Con un trabajo prolongado, perseverante y diario",
+       "distractores": [
+        "En un momento de emoción intensa",
+        "Con esfuerzos débiles e intermitentes en aquel momento",
+        "Sin lucha ni disciplina alguna"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "No es obra de un día.",
+       "pergamino": "Paráfrasis del capítulo 55: No hay un lugar donde decir «alcancé plenamente el blanco»; es obediencia de toda la vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué deben aprender primero quienes anhelan santidad?",
+       "respuestaCorrecta": "El significado de la abnegación",
+       "distractores": [
+        "A ser reconocidos por los hombres",
+        "A evitar toda dificultad",
+        "A confiar solo en su esfuerzo"
+       ],
+       "referencia": "Mateo 16:24",
+       "explicacion": "La cruz es la columna central."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la santificación:",
+       "secuenciaCorrecta": [
+        "Aceptar el llamado de Cristo",
+        "Negarse a sí mismo cada día",
+        "Vencer el pecado con disciplina",
+        "Seguir adelante hasta el fin"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Es una obra constante.",
+       "pergamino": "Paráfrasis del capítulo 55: Se acepta el llamado, se muere al yo, se vence el pecado y se persevera."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Humildad del santo",
+     "jefe": "LA JACTANCIA DE IMPECABILIDAD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Quien declara «no tengo pecado».",
+      "mentira": "«Los santos ya no pecan ni necesitan confesar.»",
+      "comoVencerlo": "Mirar en el espejo de la ley y confesar."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué confesó Pablo de sí mismo?",
+       "respuestaCorrecta": "Que no había alcanzado la perfección, pero proseguía",
+       "distractores": [
+        "Que ya era perfecto en toda obra",
+        "Que estaba libre de toda tentación desde el principio",
+        "Que no necesitaba la gracia"
+       ],
+       "referencia": "Filipenses 3:12",
+       "explicacion": "Aunque fue llevado al tercer cielo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 1:8):\n«Si dijéremos que no tenemos pecado, nos ____ á nosotros mismos, y no hay verdad en…»",
+       "respuestaCorrecta": "engañamos",
+       "distractores": [
+        "alegramos",
+        "perdonamos",
+        "salvamos"
+       ],
+       "referencia": "1 Juan 1:8",
+       "explicacion": "Si dijéremos que no tenemos pecado, nos ___ á nosotros mismos…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre al acercarnos más a Cristo?",
+       "respuestaCorrecta": "Vemos mejor la gravedad del pecado",
+       "distractores": [
+        "Dejamos de tentarnos",
+        "Nos sentimos mejores que otros en aquel momento",
+        "Perdemos todo temor de Dios"
+       ],
+       "referencia": "Romanos 7:18",
+       "explicacion": "Mayor arrepentimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué espejo deben mirar quienes presumen de santidad?",
+       "respuestaCorrecta": "La ley de Dios",
+       "distractores": [
+        "Su propia opinión",
+        "La fama entre hermanos",
+        "Los dones recibidos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Discierne pensamientos e intentos.",
+       "pergamino": "Paráfrasis del capítulo 55: Ante la amplitud de la ley nadie se jacta de impecabilidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la humildad:",
+       "secuenciaCorrecta": [
+        "Contemplar la pureza de Cristo",
+        "Ver la gravedad del pecado",
+        "Confesar con humillación",
+        "Confiar solo en su justicia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Cristo es la suficiencia.",
+       "pergamino": "Paráfrasis del capítulo 55: Se contempla a Cristo, se ve el pecado, se confiesa y se confía en su justicia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Obediencia y oración",
+     "jefe": "LA PROFESIÓN SIN OBEDIENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Quien dice conocer a Dios y no guarda sus mandamientos.",
+      "mentira": "«Puedes recibir las promesas sin obedecer.»",
+      "comoVencerlo": "Obedecer por fe y amor, y orar con fe."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es el mentiroso, según Juan?",
+       "respuestaCorrecta": "Quien dice conocer a Dios y no guarda sus mandamientos",
+       "distractores": [
+        "Quien guarda sus mandamientos por amor",
+        "Quien confiesa sus pecados con humildad en aquel momento",
+        "Quien ora con perseverancia cada día"
+       ],
+       "referencia": "1 Juan 2:4",
+       "explicacion": "No hay verdad en él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:24):\n«Y el que guarda sus ____, está en él, y él en él. Y en esto sabemos…»",
+       "respuestaCorrecta": "mandamientos",
+       "distractores": [
+        "instrucciones",
+        "recomendaciones",
+        "advertencias"
+       ],
+       "referencia": "1 Juan 3:24",
+       "explicacion": "Y el que guarda sus ___, está en él, y él en él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el medio ordenado para vencer el pecado?",
+       "respuestaCorrecta": "La oración de fe",
+       "distractores": [
+        "La buena intención",
+        "La fuerza de voluntad",
+        "La opinión de los demás"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Se os dará.",
+       "pergamino": "Paráfrasis del capítulo 55: Por la oración se piden perdón, el Espíritu y un temperamento semejante al de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se ilustra la manera de impartir la verdad?",
+       "respuestaCorrecta": "Como el alba, hasta la plena luz del mediodía",
+       "distractores": [
+        "Como un relámpago instantáneo en aquel momento",
+        "Como una tormenta repentina",
+        "Como una noche sin luna"
+       ],
+       "referencia": "Oseas 6:3",
+       "explicacion": "Gradualmente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hacia la perfección:",
+       "secuenciaCorrecta": [
+        "Entregar todo el corazón a Dios",
+        "Orar con fe",
+        "Obedecer por amor",
+        "Crecer hacia la perfección"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 55",
+       "explicacion": "Es una entrega total.",
+       "pergamino": "Paráfrasis del capítulo 55: Dios pide todo el corazón; se ora con fe, se obedece por amor y se avanza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 56,
+   "nombre": "Patmos",
+   "nombreCorto": "PATMOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La puerta del cielo",
+   "fuente": "Capítulo 56 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Juan, el último sobreviviente de los discípulos, fue juzgado en Roma, librado de la caldera de aceite y desterrado a Patmos; allí, en una isla árida, recibió las visiones más grandes y fue puerta del cielo.",
+   "piezaReferencia": "Apocalipsis 1:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El juicio en Roma",
+     "jefe": "EL EMPERADOR DOMICIANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un gobernante lleno de ira que quiere acallar un testimonio.",
+      "mentira": "«Si callas al testigo, la verdad se olvidará.»",
+      "comoVencerlo": "Defender con claridad y sencillez la fe en Cristo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los gobernantes judíos odiaban a Juan?",
+       "respuestaCorrecta": "Por su inmutable fidelidad a Cristo",
+       "distractores": [
+        "Por su riqueza",
+        "Por su cargo político",
+        "Por su origen extranjero en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Su testimonio repercutía.",
+       "pergamino": "Paráfrasis del capítulo 56: Para olvidar a Jesús había que acallar al valiente testigo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 3:14):\n«…de muerte á vida, en que amamos á los ____. El que no ama á su hermano, está en…»",
+       "respuestaCorrecta": "hermanos",
+       "distractores": [
+        "enemigos",
+        "pobres",
+        "extranjeros"
+       ],
+       "referencia": "1 Juan 3:14",
+       "explicacion": "Nosotros sabemos que hemos pasado de muerte á vida, en que amamos á los ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué lo acusaron los testigos falsos en Roma?",
+       "respuestaCorrecta": "De enseñar herejías sediciosas",
+       "distractores": [
+        "De robar al templo",
+        "De blasfemar contra el emperador",
+        "De practicar la magia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Querían su muerte.",
+       "pergamino": "Paráfrasis del capítulo 56: Juan se defendió con tanta sencillez y candor que sus oyentes quedaron atónitos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando lo echaron a una caldera de aceite hirviente?",
+       "respuestaCorrecta": "El Señor preservó su vida",
+       "distractores": [
+        "Perdió el conocimiento",
+        "Fue rescatado por soldados",
+        "Fue consumido por el aceite"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Como los tres hebreos.",
+       "pergamino": "Paráfrasis del capítulo 56: Fue retirado de la caldera por los mismos hombres que lo habían echado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la persecución de Juan:",
+       "secuenciaCorrecta": [
+        "Es llamado a Roma",
+        "Testigos falsos lo acusan",
+        "Es echado a la caldera de aceite",
+        "Es desterrado a Patmos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "El Señor lo guardó.",
+       "pergamino": "Paráfrasis del capítulo 56: Fue llamado a Roma, acusado falsamente, librado del aceite y desterrado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La isla de destierro",
+     "jefe": "EL DESTIERRO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un lugar árido pensado para acabar con el apóstol.",
+      "mentira": "«En Patmos tu voz se apagará para siempre.»",
+      "comoVencerlo": "Hacer del exilio una puerta del cielo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fue desterrado Juan a Patmos?",
+       "respuestaCorrecta": "Por la palabra de Dios y el testimonio de Jesucristo",
+       "distractores": [
+        "Por cometer un grave crimen civil contra el emperador de Roma",
+        "Por rebelarse contra el gobierno de Roma y sus autoridades",
+        "Por evadir los impuestos que se le exigían a su comunidad"
+       ],
+       "referencia": "Apocalipsis 1:9",
+       "explicacion": "Isla árida del mar Egeo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 8:18):\n«…que en este tiempo se padece, no es de ____ con la gloria venidera que en nosotros…»",
+       "respuestaCorrecta": "comparar",
+       "distractores": [
+        "equivocar",
+        "contar",
+        "medir"
+       ],
+       "referencia": "Romanos 8:18",
+       "explicacion": "…lo que en este tiempo se padece, no es de ___ con la gloria venidera…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué llegó a ser Patmos para el siervo de Dios?",
+       "respuestaCorrecta": "La puerta del cielo",
+       "distractores": [
+        "Su prisión definitiva",
+        "Un lugar de olvido",
+        "Una tumba anticipada"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Fue acompañado por Cristo y los ángeles.",
+       "pergamino": "Paráfrasis del capítulo 56: Allí recibió instrucciones para guiar a la iglesia de todos los tiempos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibió Juan en su destierro?",
+       "respuestaCorrecta": "Más comunicaciones del cielo que en toda su vida anterior",
+       "distractores": [
+        "Un silencio absoluto, sin comunicación celestial ni visiones",
+        "Una orden de regresar a Roma para ser juzgado de nuevo allí",
+        "Un período de descanso total, sin mensajes ni visiones del cielo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Siendo ya anciano.",
+       "pergamino": "Paráfrasis del capítulo 56: Dios usó al obrero anciano que muchos veían como caña quebrada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que Juan vivió en Patmos:",
+       "secuenciaCorrecta": [
+        "Repasó su vida pasada",
+        "Meditó en la creación",
+        "Oró desde las rocas",
+        "Recibió las visiones del cielo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Fue un tiempo de comunión.",
+       "pergamino": "Paráfrasis del capítulo 56: En Patmos repasó su vida, contempló la creación, oró y recibió las visiones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Creación y fidelidad",
+     "jefe": "EL ABATIMIENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El desánimo que ve solo un paisaje desolado.",
+      "mentira": "«Un lugar tan árido no tiene nada que enseñar.»",
+      "comoVencerlo": "Ver en las rocas y el mar la mano del Creador."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordaban las rocas de Patmos a Juan?",
+       "respuestaCorrecta": "El diluvio y la ira de Dios contra la transgresión",
+       "distractores": [
+        "La belleza de los huertos de Galilea en aquel momento",
+        "La victoria de Josué",
+        "La ciudad de Jerusalén"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Vestigios en la isla.",
+       "pergamino": "Paráfrasis del capítulo 56: Las rocas extraídas de los abismos le hablaban de los terrores de aquel juicio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:8):\n«…conozco tus obras: he aquí, he dado una ____ abierta delante de ti, la cual ninguno…»",
+       "respuestaCorrecta": "puerta",
+       "distractores": [
+        "ventana",
+        "torre",
+        "llave"
+       ],
+       "referencia": "Apocalipsis 3:8",
+       "explicacion": "…he aquí, he dado una ___ abierta delante de ti, la cual ninguno puede cerrar…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién recordaba Juan al mirar las rocas?",
+       "respuestaCorrecta": "A Cristo, la Roca de su fortaleza",
+       "distractores": [
+        "A los profetas antiguos",
+        "A los emperadores de Roma en aquel momento",
+        "A los ángeles del cielo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Refugio sin temor.",
+       "pergamino": "Paráfrasis del capítulo 56: De la rocosa isla subían sus más ardientes oraciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste notaba entre las olas y los mortales?",
+       "respuestaCorrecta": "Las olas obedecen límites; los mortales se glorían",
+       "distractores": [
+        "Las olas son más frágiles que los hombres que las miran",
+        "Los mortales son más fuertes que el mar y todo su poder",
+        "No encontraba ninguna diferencia entre el mar y los mortales"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Gusanos del polvo.",
+       "pergamino": "Paráfrasis del capítulo 56: Los mortales ponen sus corazones contra el Rey del universo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena lo que Juan contempló:",
+       "secuenciaCorrecta": [
+        "Vio las rocas del diluvio",
+        "Oyó la voz de muchas aguas",
+        "Observó el mar azotado",
+        "Recordó a Cristo, la Roca"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "La naturaleza hablaba de Dios.",
+       "pergamino": "Paráfrasis del capítulo 56: Vio las rocas del diluvio, oyó las aguas, observó el mar y recordó a Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fieles en la persecución",
+     "jefe": "LA PERSECUCIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Hombres perversos que torturan el cuerpo y no pueden tocar el espíritu.",
+      "mentira": "«Si te encierran, tu espíritu también queda preso.»",
+      "comoVencerlo": "Confiar en que el Padre empuña el timón."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué no pueden hacer los perseguidores?",
+       "respuestaCorrecta": "Destruir la vida escondida con Cristo en Dios",
+       "distractores": [
+        "Encerrar el cuerpo dentro de las paredes de una cárcel",
+        "Torturar y matar a los fieles del Señor",
+        "Desterrar a los apóstoles a islas lejanas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Ni amarrar el espíritu.",
+       "pergamino": "Paráfrasis del capítulo 56: Pueden matar el cuerpo, pero no destruir la vida espiritual."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 2:10):\n«…tendréis tribulación de diez días. Sé ____ hasta la muerte, y yo te daré la corona…»",
+       "respuestaCorrecta": "fiel",
+       "distractores": [
+        "rico",
+        "sabio",
+        "fuerte"
+       ],
+       "referencia": "Apocalipsis 2:10",
+       "explicacion": "…Sé ___ hasta la muerte, y yo te daré la corona de la vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperan a los que viven píamente en Cristo Jesús?",
+       "respuestaCorrecta": "Persecuciones y vituperios",
+       "distractores": [
+        "Riquezas terrenas",
+        "Una vida libre de pruebas en aquel momento",
+        "Honores del mundo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "El espíritu de la persecución es el mismo desde Abel.",
+       "pergamino": "Paráfrasis del capítulo 56: Jesús no ofreció gloria terrenal sino el camino de la abnegación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da la historia de Juan sobre los obreros ancianos?",
+       "respuestaCorrecta": "Dios sigue usándolos y deben ser honrados",
+       "distractores": [
+        "Deben retirarse de la obra",
+        "Ya no tienen utilidad",
+        "Solo deben dar consejos de cortesía en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Eran vistos como caña quebrada.",
+       "pergamino": "Paráfrasis del capítulo 56: Pueden dar consejo valioso por su experiencia en las pruebas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena a los testigos perseguidos:",
+       "secuenciaCorrecta": [
+        "José fue calumniado",
+        "Daniel fue echado al foso",
+        "Esteban fue apedreado",
+        "Juan fue desterrado a Patmos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 56",
+       "explicacion": "Fieles a pesar de todo.",
+       "pergamino": "Paráfrasis del capítulo 56: José, Daniel, Esteban y Juan sufrieron por mantenerse fieles a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 57,
+   "nombre": "El Apocalipsis",
+   "nombreCorto": "EL APOCALIPSIS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La revelación abierta",
+   "fuente": "Capítulo 57 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "En Patmos, un sábado, Cristo glorificado se reveló a Juan entre siete candeleros; el Apocalipsis no es libro sellado sino revelación para toda la era cristiana, con mensajes a siete iglesias y la promesa de la ciudad santa.",
+   "piezaReferencia": "Apocalipsis 1:3",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La iglesia que perdió su fervor",
+     "jefe": "EL ENFRIAMIENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un celo que decae hasta la frialdad.",
+      "mentira": "«Las verdades repetidas ya no te sirven; busca novedades.»",
+      "comoVencerlo": "Recordar de dónde se cayó y hacer las primeras obras."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje dio Cristo a una iglesia que perdió su primer amor?",
+       "respuestaCorrecta": "Recordar de dónde cayó, arrepentirse y hacer las primeras obras",
+       "distractores": [
+        "Separarse de las demás iglesias y vivir aparte para siempre más",
+        "Buscar doctrinas más novedosas que resulten placenteras a todos",
+        "Descansar de toda actividad misionera hasta nuevo aviso del cielo"
+       ],
+       "referencia": "Apocalipsis 2:5",
+       "explicacion": "Un mensaje de ternura."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:20):\n«He aquí, yo estoy á la ____ y llamo: si alguno oyere mi voz y abriere…»",
+       "respuestaCorrecta": "puerta",
+       "distractores": [
+        "ventana",
+        "mesa",
+        "tienda"
+       ],
+       "referencia": "Apocalipsis 3:20",
+       "explicacion": "He aquí, yo estoy á la ___ y llamo: si alguno oyere mi voz y abriere…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la iglesia al principio?",
+       "respuestaCorrecta": "Sencilla, fervorosa y unida por el amor a Cristo",
+       "distractores": [
+        "Rica y poderosa ante los gobernantes del mundo entero",
+        "Dividida en facciones por asuntos de doctrina y de rango",
+        "Cerrada a los extraños y a los recién llegados a la fe"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "El amor era la cadena de oro.",
+       "pergamino": "Paráfrasis del capítulo 57: Visitaban a huérfanos y viudas y ardían en deseos de predicar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué desvió la vista de muchos de Jesús?",
+       "respuestaCorrecta": "Doctrinas falsas y discusiones sin importancia",
+       "distractores": [
+        "La persecución de Roma",
+        "La falta de maestros",
+        "Las dificultades económicas desde el principio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Más novedades, menos Evangelio.",
+       "pergamino": "Paráfrasis del capítulo 57: Se perdió tiempo que debía dedicarse a predicar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el enfriamiento de la iglesia:",
+       "secuenciaCorrecta": [
+        "Fervor y sencillez del principio",
+        "El celo comienza a disminuir",
+        "Se introducen doctrinas novedosas",
+        "La piedad mengua"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Fue gradual.",
+       "pergamino": "Paráfrasis del capítulo 57: Del fervor inicial se pasó al enfriamiento, las novedades y la pérdida de piedad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La visión en Patmos",
+     "jefe": "EL TEMOR ANTE LA GLORIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El pavor de ver al Señor glorificado.",
+      "mentira": "«Quien ve a Dios como es, solo puede morir de miedo.»",
+      "comoVencerlo": "Escuchar el «No temas» de su diestra."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo se le manifestó a Juan la gloria del Señor?",
+       "respuestaCorrecta": "En el día del Señor, el sábado",
+       "distractores": [
+        "En un día de la semana",
+        "En una noche de tormenta en aquel momento",
+        "En la fiesta de Pascua"
+       ],
+       "referencia": "Apocalipsis 1:10",
+       "explicacion": "Juan guardaba el sábado en Patmos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 1:17):\n«…puso su diestra sobre mí, diciéndome: No ____: yo soy el primero y el último;»",
+       "respuestaCorrecta": "temas",
+       "distractores": [
+        "llores",
+        "corras",
+        "calles"
+       ],
+       "referencia": "Apocalipsis 1:17",
+       "explicacion": "…Y él puso su diestra sobre mí, diciéndome: No ___…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Juan entre los siete candeleros?",
+       "respuestaCorrecta": "Uno semejante al Hijo del hombre",
+       "distractores": [
+        "Un ángel con una espada en aquel momento",
+        "Un trono vacío",
+        "Un león rugiente"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Con vestiduras de brillantez celestial.",
+       "pergamino": "Paráfrasis del capítulo 57: Su rostro brillaba como el sol y de su boca salía una espada aguda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simboliza la espada que salía de su boca?",
+       "respuestaCorrecta": "El poder de su palabra",
+       "distractores": [
+        "La guerra contra Roma",
+        "El castigo de los apóstatas",
+        "La muerte de los mártires"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Es un emblema.",
+       "pergamino": "Paráfrasis del capítulo 57: Es una espada de dos filos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visión de Juan:",
+       "secuenciaCorrecta": [
+        "Oye una voz como de trompeta",
+        "Se vuelve a ver la voz",
+        "Ve al Hijo del hombre entre los candeleros",
+        "Cae como muerto y es fortalecido"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Cristo lo fortalece.",
+       "pergamino": "Paráfrasis del capítulo 57: Oye la voz, se vuelve, ve al Hijo del hombre, cae y recibe el «No temas»."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Un libro abierto",
+     "jefe": "EL LIBRO SELLADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La idea de que el Apocalipsis no puede entenderse.",
+      "mentira": "«Es un libro sellado y sus secretos no se pueden explicar.»",
+      "comoVencerlo": "Estudiar con diligencia la revelación de Jesucristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué bendición promete el Apocalipsis?",
+       "respuestaCorrecta": "Al que lee, oye y guarda sus palabras",
+       "distractores": [
+        "Solo a los sabios que lo interpretan en aquel momento",
+        "Solo a los ministros ordenados",
+        "Solo a los ancianos de la iglesia"
+       ],
+       "referencia": "Apocalipsis 1:3",
+       "explicacion": "El tiempo está cerca."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 12:4):\n«Tú empero Daniel, cierra las palabras y ____ el libro hasta el tiempo del fin: pasarán…»",
+       "respuestaCorrecta": "sella",
+       "distractores": [
+        "abre",
+        "guarda",
+        "lee"
+       ],
+       "referencia": "Daniel 12:4",
+       "explicacion": "Tú empero Daniel, cierra las palabras y ___ el libro hasta el tiempo del fin…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué libro fue el sellado?",
+       "respuestaCorrecta": "La porción de Daniel sobre los últimos días",
+       "distractores": [
+        "El Apocalipsis de Juan entero, desde el comienzo",
+        "El libro de los Salmos del rey David",
+        "La carta a los Hebreos escrita a los judíos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "El Apocalipsis es una revelación.",
+       "pergamino": "Paráfrasis del capítulo 57: El nombre «revelación» contradice la idea de que sea un libro sellado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representan los siete candeleros?",
+       "respuestaCorrecta": "Las siete iglesias, símbolo de la iglesia en diferentes períodos",
+       "distractores": [
+        "Los siete días de la creación y del sábado final del Señor Dios",
+        "Los siete sellos del libro profético de Daniel en el tiempo final",
+        "Los siete ángeles que gobiernan toda la tierra y sus reinos todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Siete indica algo completo.",
+       "pergamino": "Paráfrasis del capítulo 57: Cristo camina en medio de ellas y las vigila."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la finalidad del Apocalipsis:",
+       "secuenciaCorrecta": [
+        "Cristo da la revelación a Juan",
+        "Juan la escribe en un libro",
+        "La envía a las siete iglesias",
+        "Es estudiada hasta el fin"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Revelada para todos.",
+       "pergamino": "Paráfrasis del capítulo 57: Cristo da la revelación, Juan la escribe, se envía a las iglesias y se estudia hasta el fin."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Vencedores en la ciudad santa",
+     "jefe": "LA APOSTASÍA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La tentación de abandonar la fe en la prueba.",
+      "mentira": "«No vale la pena ser fiel hasta la muerte.»",
+      "comoVencerlo": "Seguir al Cordero con confianza, amor y obediencia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promete Cristo al que venciere?",
+       "respuestaCorrecta": "Vestiduras blancas y conservar su nombre en el libro de la vida",
+       "distractores": [
+        "Una corona de oro y muchas riquezas en este mundo presente",
+        "Honores entre los hombres y poder sobre reinos terrenales",
+        "Libertad total de toda prueba y tentación hasta el fin del mundo"
+       ],
+       "referencia": "Apocalipsis 3:5",
+       "explicacion": "Lo confesará ante el Padre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 5:5):\n«…ancianos me dice: No llores: he aquí el ____ de la tribu de Judá, la raíz de David,…»",
+       "respuestaCorrecta": "león",
+       "distractores": [
+        "cordero",
+        "águila",
+        "buey"
+       ],
+       "referencia": "Apocalipsis 5:5",
+       "explicacion": "…he aquí el ___ de la tribu de Judá, la raíz de David, que ha vencido…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nos asegura el símbolo del Cordero y del león?",
+       "respuestaCorrecta": "La unión del poder omnipotente con el sacrificio de amor",
+       "distractores": [
+        "Que Dios es solo juez y nunca ofrece perdón a nadie",
+        "Que el poder de Dios no tiene importancia para su pueblo",
+        "Que el amor de Dios no guarda relación con su justicia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Terrible para quienes rechazan su gracia.",
+       "pergamino": "Paráfrasis del capítulo 57: Es Cordero para el obediente y fiel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Juan de la nueva Jerusalén?",
+       "respuestaCorrecta": "Descendía del cielo, ataviada como una esposa",
+       "distractores": [
+        "Era una ciudad hecha por hombres en aquel momento",
+        "Estaba llena de templos de oro",
+        "Permanecía oculta en el desierto"
+       ],
+       "referencia": "Apocalipsis 21:2",
+       "explicacion": "No hay templo en ella."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el triunfo final del pueblo de Dios:",
+       "secuenciaCorrecta": [
+        "Cristo regresa con ángeles y trompeta",
+        "Los justos resucitan",
+        "Los redimidos se reúnen con Dios",
+        "Habitan en la ciudad santa"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 57",
+       "explicacion": "Dios será su Dios.",
+       "pergamino": "Paráfrasis del capítulo 57: Cristo regresa, los justos resucitan, se reúnen con Dios y habitan en la ciudad santa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

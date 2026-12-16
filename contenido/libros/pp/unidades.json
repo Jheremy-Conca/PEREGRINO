@@ -12824,6 +12824,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 34,
+   "nombre": "Los doce espías",
+   "nombreCorto": "LOS DOCE ESPÍAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El racimo de Escol",
+   "fuente": "Capítulo 34 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "La tierra era buena, pero la incredulidad de diez espías hizo perder a Israel cuarenta años.",
+   "piezaReferencia": "Números 13:23",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La exploración",
+     "jefe": "EL TEMOR DE EXPLORAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una sombra que susurra que la tierra prometida nunca será alcanzable.",
+      "mentira": "«Mejor ni mirar: la tierra no es para ustedes.»",
+      "comoVencerlo": "Dios autorizó la exploración; un jefe por tribu fue a ver la tierra con fe."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos días tardó el pueblo de Horeb a Cades?",
+       "respuestaCorrecta": "Once días",
+       "distractores": [
+        "Cuarenta días",
+        "Tres semanas enteras",
+        "Un mes y medio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Llegaron a la frontera misma de la tierra prometida.",
+       "pergamino": "Paráfrasis del capítulo 34: Once días después de dejar Horeb, la hueste acampó en Cades, en el desierto de Parán, cerca de la frontera de la tierra prometida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 13:28):\n«…enviaste, la que ciertamente fluye leche y ____; y este es el fruto de ella.»",
+       "respuestaCorrecta": "miel",
+       "distractores": [
+        "sal",
+        "aceite",
+        "vino"
+       ],
+       "referencia": "Números 13:28",
+       "explicacion": "La tierra fluía leche y miel, como Dios prometió."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos espías se enviaron?",
+       "respuestaCorrecta": "Doce, uno por tribu",
+       "distractores": [
+        "Setenta ancianos",
+        "Tres, uno por familia",
+        "Cien soldados"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Eran jefes escogidos de cada tribu.",
+       "pergamino": "Paráfrasis del capítulo 34: Moisés presentó el asunto al Señor, y Dios permitió elegir a uno de los jefes de cada tribu para reconocer el país."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué traían los espías como muestra del fruto?",
+       "respuestaCorrecta": "Un racimo enorme",
+       "distractores": [
+        "Una vasija de oro",
+        "Un cordero joven",
+        "Un saco de trigo"
+       ],
+       "referencia": "Números 13:23",
+       "explicacion": "Dos hombres tuvieron que cargarlo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la exploración:",
+       "secuenciaCorrecta": [
+        "El pueblo propuso enviar espías",
+        "Moisés lo presentó a Dios",
+        "Doce jefes recorrieron la tierra",
+        "Volvieron con frutos tras cuarenta días"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "El pueblo esperaba el informe con alegría.",
+       "pergamino": "Paráfrasis del capítulo 34: Tras la propuesta del pueblo, Dios lo permitió, los doce jefes recorrieron el país y volvieron con frutos después de cuarenta días."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mal informe",
+     "jefe": "EL INFORME DE LOS DIEZ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Diez hombres que cuentan murallas y gigantes, pero olvidan al Dios del mar Rojo.",
+      "mentira": "«Imposible vencerlos: éramos como langostas ante ellos.»",
+      "comoVencerlo": "Caleb y Josué confiaron en la promesa de Dios y no en lo que veían."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijeron diez de los espías?",
+       "respuestaCorrecta": "Que no ganarían",
+       "distractores": [
+        "Que sería fácil ganar",
+        "Que no había frutos",
+        "Que convenía esperar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Hablaron solo de murallas y gigantes.",
+       "pergamino": "Paráfrasis del capítulo 34: Los diez hablaron de ciudades amuralladas, de pueblos fuertes y de los hijos de Anac, y dijeron que era inútil intentar la conquista."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 13:33):\n«…éramos nosotros, á nuestro parecer, como ____; y así les parecíamos á ellos.»",
+       "respuestaCorrecta": "langostas",
+       "distractores": [
+        "gigantes",
+        "leopardos",
+        "pastores"
+       ],
+       "referencia": "Números 13:33",
+       "explicacion": "Se vieron pequeños ante los gigantes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue la mentira de los diez?",
+       "respuestaCorrecta": "Que traga a su gente",
+       "distractores": [
+        "Que no tenía agua nunca",
+        "Que no había frutos allí",
+        "Que era muy pequeña"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Era una inconsecuencia: la tierra era fructífera.",
+       "pergamino": "Paráfrasis del capítulo 34: Decir que la tierra devoraba a sus moradores era una mentira: una tierra tan próspera no podía ser tan malsana."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué aconsejó Caleb ante el pueblo?",
+       "respuestaCorrecta": "Subir y poseerla",
+       "distractores": [
+        "Esperar otro año más",
+        "Regresar a Egipto ya",
+        "Pedir ayuda a Moab"
+       ],
+       "referencia": "Números 13:30",
+       "explicacion": "Dios había prometido la tierra a Israel."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto del informe:",
+       "secuenciaCorrecta": [
+        "Los espías mostraron los frutos",
+        "Los diez enumeraron los peligros",
+        "Caleb pidió subir de inmediato",
+        "El pueblo lloró toda la noche"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "La incredulidad sombreó al pueblo.",
+       "pergamino": "Paráfrasis del capítulo 34: Los espías mostraron los frutos y luego enumeraron los peligros; Caleb pidió subir, pero el pueblo lloró aquella noche."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La rebelión",
+     "jefe": "LA REBELIÓN DE CADES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una multitud que culpa a Dios y nombra a un capitán para regresar a la esclavitud.",
+      "mentira": "«Hagamos un capitán y volvamos a Egipto.»",
+      "comoVencerlo": "Caleb y Josué rasgaron sus vestiduras; la gloria de Dios detuvo a la turba."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decidió el pueblo en su rebelión?",
+       "respuestaCorrecta": "Volver a Egipto",
+       "distractores": [
+        "Fundar una ciudad",
+        "Atacar a Moab",
+        "Esperar a Moisés"
+       ],
+       "referencia": "Números 14:4",
+       "explicacion": "Acusaron a Dios de engañarlos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 14:9):\n«Por tanto, no seáis ____ contra Jehová, ni temáis al pueblo de…»",
+       "respuestaCorrecta": "rebeldes",
+       "distractores": [
+        "mansos",
+        "ingenuos",
+        "sabios"
+       ],
+       "referencia": "Números 14:9",
+       "explicacion": "No se rebelen contra Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo la multitud contra Caleb y Josué?",
+       "respuestaCorrecta": "Quiso apedrearlos",
+       "distractores": [
+        "Los hizo capitanes",
+        "Los desterró de noche",
+        "Los encarceló"
+       ],
+       "referencia": "Números 14:10",
+       "explicacion": "Asieron piedras para matarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué detuvo a la turba?",
+       "respuestaCorrecta": "La gloria del Señor",
+       "distractores": [
+        "Una tormenta fuerte",
+        "La voz de Moisés",
+        "El ejército enemigo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Iluminó el tabernáculo.",
+       "pergamino": "Paráfrasis del capítulo 34: La gloria de Dios iluminó el tabernáculo como una luz fulgurante, y nadie se atrevió a seguir resistiendo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis de Cades:",
+       "secuenciaCorrecta": [
+        "Los diez desalentaron al pueblo",
+        "El pueblo pidió volver a Egipto",
+        "Caleb y Josué rasgaron sus vestiduras",
+        "La gloria de Dios iluminó el tabernáculo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Dios intervino contra el propósito homicida.",
+       "pergamino": "Paráfrasis del capítulo 34: Tras el desaliento y la petición de volver, Caleb y Josué protestaron y la gloria de Dios intervino."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La sentencia y la presunción",
+     "jefe": "LA PRESUNCIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un ejército sin arca ni Moisés que sube a la montaña por su cuenta.",
+      "mentira": "«Ahora sí subiremos y pelearemos con nuestras fuerzas.»",
+      "comoVencerlo": "Dios dio la sentencia justa; Caleb recibió otro espíritu y la obediencia habría traído victoria."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo peregrinaría Israel en el desierto?",
+       "respuestaCorrecta": "Cuarenta años",
+       "distractores": [
+        "Cuarenta días",
+        "Doce años",
+        "Cuatro años"
+       ],
+       "referencia": "Números 14:34",
+       "explicacion": "Un año por cada día de exploración."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 14:24):\n«…siervo Caleb, por cuanto hubo en él otro ____, y cumplió de ir en pos de mí, yo le…»",
+       "respuestaCorrecta": "espíritu",
+       "distractores": [
+        "corazones",
+        "caminos",
+        "anillos"
+       ],
+       "referencia": "Números 14:24",
+       "explicacion": "Caleb tuvo otro espíritu y siguió a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Su llanto prueba arrepentimiento». ¿Qué responde el capítulo?",
+       "respuestaCorrecta": "Lloraban el castigo",
+       "distractores": [
+        "Era sincero siempre",
+        "Dios los perdonó",
+        "Cambiaron de corazón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "No lloraban por su pecado, sino por sus consecuencias.",
+       "pergamino": "Paráfrasis del capítulo 34: Se entristecían por el resultado de su mal camino, no por reconocer su ingratitud; su dolor no era arrepentimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó cuando atacaron sin el arca?",
+       "respuestaCorrecta": "Fueron derrotados",
+       "distractores": [
+        "Ganaron la batalla",
+        "Huyeron los cananeos",
+        "Moisés los guió"
+       ],
+       "referencia": "Deuteronomio 1:45",
+       "explicacion": "Dios no los escuchó cuando lloraron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Israel:",
+       "secuenciaCorrecta": [
+        "Dios decretó cuarenta años de desierto",
+        "El pueblo lloró por el castigo",
+        "Subieron al monte contra la orden",
+        "Los cananeos los derrotaron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 34",
+       "explicacion": "Su obediencia llegó tarde y sin corazón.",
+       "pergamino": "Paráfrasis del capítulo 34: Tras el decreto, el pueblo lloró y, desobedeciendo, subió al monte; los cananeos los derrotaron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "nombre": "La rebelión de Coré",
+   "nombreCorto": "LA REBELIÓN DE CORÉ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La vara florecida",
+   "fuente": "Capítulo 35 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol2",
+   "piezaTexto": "Dios confirmó con una vara que floreció a quién había escogido; la envidia y la ambición destruyen a quien las abriga.",
+   "piezaReferencia": "Números 17:8",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La conspiración",
+     "jefe": "LA AMBICIÓN DE CORÉ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un levita capaz e influyente que no se conforma con su servicio y codicia el sacerdocio.",
+      "mentira": "«Todos somos santos: ¿por qué Moisés y Aarón mandan?»",
+      "comoVencerlo": "La envidia nace en secreto y crece; Dios ya había advertido con el caso de María."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue el instigador de la rebelión?",
+       "respuestaCorrecta": "Coré, levita",
+       "distractores": [
+        "Datán, rubenita",
+        "Josué, efraimita",
+        "Caleb, judío"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Era primo de Moisés y servía en el tabernáculo.",
+       "pergamino": "Paráfrasis del capítulo 35: Coré era un levita de la familia de Coat, primo de Moisés, hombre capaz e influyente que aspiraba a la dignidad del sacerdocio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 16:3):\n«…toda la congregación, todos ellos son ____, y en medio de ellos está Jehová: ¿por…»",
+       "respuestaCorrecta": "santos",
+       "distractores": [
+        "sabios",
+        "fuertes",
+        "libres"
+       ],
+       "referencia": "Números 16:3",
+       "explicacion": "Con esa frase pretendían igualarse al caudillo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué príncipes de Rubén apoyaron a Coré?",
+       "respuestaCorrecta": "Datán y Abiram",
+       "distractores": [
+        "Nadab y Abiú",
+        "Caleb y Josué",
+        "Eleazar e Itamar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Alegaban ser descendientes del hijo mayor de Jacob.",
+       "pergamino": "Paráfrasis del capítulo 35: Datán y Abiram, príncipes de Rubén, acampaban cerca de Coré y reclamaron la autoridad civil por descender del primogénito de Jacob."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos príncipes famosos se unieron al movimiento?",
+       "respuestaCorrecta": "Unos 250",
+       "distractores": [
+        "Setenta ancianos",
+        "Doce tribus",
+        "Tres mil hombres"
+       ],
+       "referencia": "Números 16:2",
+       "explicacion": "Eran hombres de renombre en la congregación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo creció la rebelión:",
+       "secuenciaCorrecta": [
+        "Los celos provocaron envidia",
+        "Susurraron su descontento",
+        "Ganaron a doscientos cincuenta príncipes",
+        "Acusaron públicamente a Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Los celos habían provocado la envidia; y la envidia, la rebelión.",
+       "pergamino": "Paráfrasis del capítulo 35: Los celos, susurrados primero, ganaron príncipes y terminaron en una acusación pública contra Moisés y Aarón."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La prueba de los incensarios",
+     "jefe": "EL INCENSARIO PROHIBIDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una brasa ofrecida por manos no autorizadas ante el tabernáculo.",
+      "mentira": "«Ofreceremos incienso nosotros, aunque nadie nos lo haya mandado.»",
+      "comoVencerlo": "Moisés apeló a Dios y señaló la regla: solo los ordenados oficiaban."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Moisés ante la acusación?",
+       "respuestaCorrecta": "Cayó sobre su rostro",
+       "distractores": [
+        "Los expulsó del campo",
+        "Pidió una votación",
+        "Huyó del campamento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Había recibido instrucciones divinas.",
+       "pergamino": "Paráfrasis del capítulo 35: Moisés no sospechaba una maquinación tan arraigada; cayó postrado en súplica y luego se levantó sereno y fuerte."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 16:5):\n«…diciendo: Mañana mostrará Jehová quién es ____, y al santo harálo llegar á sí; y al…»",
+       "respuestaCorrecta": "suyo",
+       "distractores": [
+        "mío",
+        "justo",
+        "nuestro"
+       ],
+       "referencia": "Números 16:5",
+       "explicacion": "La prueba se fijó para el día siguiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debían traer los aspirantes al sacerdocio?",
+       "respuestaCorrecta": "Un incensario",
+       "distractores": [
+        "Un cordero sano",
+        "Una vara florida",
+        "Una bandera de tribu"
+       ],
+       "referencia": "Números 16:7",
+       "explicacion": "Debían ofrecer incienso ante la congregación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué era grave su presunción?",
+       "respuestaCorrecta": "Era oficio ordenado",
+       "distractores": [
+        "El fuego se acababa pronto",
+        "Faltaba incienso ese día",
+        "Moisés lo prohibió ese día"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Nadab y Abiú ya habían perecido por fuego extraño.",
+       "pergamino": "Paráfrasis del capítulo 35: La ley decía que solo los ordenados oficiaban en el santuario; Nadab y Abiú habían perecido por ofrecer fuego extraño."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desafío:",
+       "secuenciaCorrecta": [
+        "Coré acusó a Moisés y Aarón",
+        "Moisés propuso la prueba del incienso",
+        "Los doscientos cincuenta trajeron incensarios",
+        "La gloria de Dios apareció"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Los rebeldes convocaron al pueblo ellos mismos.",
+       "pergamino": "Paráfrasis del capítulo 35: Tras la acusación, Moisés propuso la prueba; los príncipes trajeron incensarios y la gloria de Dios apareció."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El juicio de Dios",
+     "jefe": "LA TIERRA ABIERTA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una grieta en la tierra que se traga tiendas y a los que no se apartaron.",
+      "mentira": "«Dios no hará nada: Moisés solo habla por sí mismo.»",
+      "comoVencerlo": "Dios mostró con una señal nueva quién lo había enviado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal pidió Moisés para probar su misión?",
+       "respuestaCorrecta": "Que la tierra se abra",
+       "distractores": [
+        "Una lluvia de fuego del cielo",
+        "Un eclipse de sol total",
+        "Una mudez general del pueblo"
+       ],
+       "referencia": "Números 16:30",
+       "explicacion": "Si morían como todos, Moisés no era enviado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 16:35):\n«Y salió ____ de Jehová, y consumió los doscientos…»",
+       "respuestaCorrecta": "fuego",
+       "distractores": [
+        "agua",
+        "viento",
+        "nube"
+       ],
+       "referencia": "Números 16:35",
+       "explicacion": "Cayó sobre los que ofrecían incienso."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con los doscientos cincuenta príncipes?",
+       "respuestaCorrecta": "Fueron consumidos",
+       "distractores": [
+        "Fueron perdonados",
+        "Se arrepintieron",
+        "Huyeron de noche"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Se les dio oportunidad de arrepentirse.",
+       "pergamino": "Paráfrasis del capítulo 35: Un fuego de la nube consumió a los príncipes que ofrecían incienso; habían visto el fin de los jefes y no se arrepintieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo el pueblo al día siguiente?",
+       "respuestaCorrecta": "Moisés mató al pueblo",
+       "distractores": [
+        "Dios tiene la razón",
+        "Pidamos perdón a Dios",
+        "Moisés es muy manso"
+       ],
+       "referencia": "Números 16:41",
+       "explicacion": "Murmuraron de nuevo contra sus jefes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el juicio:",
+       "secuenciaCorrecta": [
+        "Moisés apartó al pueblo de las tiendas",
+        "La tierra se abrió bajo los rebeldes",
+        "El fuego consumió a los príncipes",
+        "El pueblo huyó aterrorizado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "No fue un castigo sin aviso.",
+       "pergamino": "Paráfrasis del capítulo 35: Moisés mandó apartarse de las tiendas; la tierra tragó a los rebeldes, el fuego consumió a los príncipes y el pueblo huyó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La vara de Aarón",
+     "jefe": "LA ENVIDIA DE SATANÁS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que viene del cielo caído y que aún susurra celos contra los siervos de Dios.",
+      "mentira": "«Si criticamos a los siervos de Dios, no pasa nada.»",
+      "comoVencerlo": "Dios confirmó con una vara florecida; el pecado contra el Espíritu Santo cierra la puerta."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién detuvo la plaga con incienso?",
+       "respuestaCorrecta": "Aarón con incienso",
+       "distractores": [
+        "Josué con su vara",
+        "Moisés con su oración",
+        "Caleb con su espada"
+       ],
+       "referencia": "Números 16:48",
+       "explicacion": "Se puso entre los muertos y los vivos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 17:8):\n«…flores, y arrojado renuevos, y producido ____.»",
+       "respuestaCorrecta": "almendras",
+       "distractores": [
+        "manzanitas",
+        "espigas",
+        "granadas"
+       ],
+       "referencia": "Números 17:8",
+       "explicacion": "La vara reverdeció durante la noche."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos murieron en la plaga?",
+       "respuestaCorrecta": "Catorce mil",
+       "distractores": [
+        "Doscientos mil",
+        "Setenta mil",
+        "Tres mil más"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "Evidencia de la culpa de la murmuración.",
+       "pergamino": "Paráfrasis del capítulo 35: Catorce mil israelitas yacieron muertos antes de que la plaga se detuviera, como prueba de la culpa que entraña la murmuración."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Rechazar a quien Dios envía es poco». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Es insultar a Dios",
+       "distractores": [
+        "No tiene gravedad",
+        "Solo afecta a Moisés",
+        "Dios lo pasa por alto"
+       ],
+       "referencia": "Mateo 12:32",
+       "explicacion": "Rechazar sus instrumentos es rechazarlo a Él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la confirmación del sacerdocio:",
+       "secuenciaCorrecta": [
+        "Cada tribu escribió su nombre en una vara",
+        "Las varas se pusieron ante el testimonio",
+        "La vara de Aarón floreció",
+        "El pueblo confesó su pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 35",
+       "explicacion": "La vara se guardó como testimonio.",
+       "pergamino": "Paráfrasis del capítulo 35: Cada tribu puso su vara en el tabernáculo; la de Aarón brotó, floreció y dio almendras, y el pueblo confesó su pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "nombre": "En el desierto",
+   "nombreCorto": "EN EL DESIERTO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El maná de cada día",
+   "fuente": "Capítulo 36 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Durante cuarenta años Dios sostuvo a Israel en el desierto; nada les faltó, aunque cada semana el maná les recordaba el sábado.",
+   "piezaReferencia": "Deuteronomio 2:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Años de disciplina",
+     "jefe": "EL OLVIDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una niebla que borra a una generación entera en la arena del desierto.",
+      "mentira": "«Dios los abandonó en el desierto: no les queda esperanza.»",
+      "comoVencerlo": "Dios no los abandonó: la nube, el maná y el tabernáculo siguieron con ellos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos años duró la marcha de Cades al arroyo de Zered?",
+       "respuestaCorrecta": "38 años",
+       "distractores": [
+        "Siete años",
+        "Doce años",
+        "Cuarenta días"
+       ],
+       "referencia": "Deuteronomio 2:14",
+       "explicacion": "Hasta que se acabó la generación de los hombres de guerra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 2:7):\n«…Dios fué contigo; y ninguna cosa te ha ____.»",
+       "respuestaCorrecta": "faltado",
+       "distractores": [
+        "sobrado",
+        "cargado",
+        "vendido"
+       ],
+       "referencia": "Deuteronomio 2:7",
+       "explicacion": "Cuarenta años con ellos, y no les faltó nada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué rito no se practicó en esos años?",
+       "respuestaCorrecta": "La circuncisión",
+       "distractores": [
+        "El sábado",
+        "El sacrificio diario",
+        "La oración"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Eran infieles a su pacto.",
+       "pergamino": "Paráfrasis del capítulo 36: Por haber sido infieles al pacto, no recibieron la señal de él, la circuncisión, ni celebraron la Pascua."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostraba que Dios no los había abandonado?",
+       "respuestaCorrecta": "El santuario",
+       "distractores": [
+        "Una nueva ley",
+        "Un ejército fuerte",
+        "La tierra de Basán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Su providencia siguió supliendo sus necesidades.",
+       "pergamino": "Paráfrasis del capítulo 36: Aunque estaban bajo reprensión, el servicio del tabernáculo seguía atestiguando que Dios no había abandonado del todo a su pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los años en el desierto:",
+       "secuenciaCorrecta": [
+        "Rechazaron a Dios en Cades",
+        "Regresaron a vagar en el desierto",
+        "Murió la generación rebelde",
+        "Los hijos se prepararon para entrar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Dios los disciplinó y los cuidó a la vez.",
+       "pergamino": "Paráfrasis del capítulo 36: Tras la rebelión de Cades vagaron en el desierto; murió la generación rebelde y sus hijos se prepararon para entrar a Canaán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El cuidado de Dios",
+     "jefe": "EL HAMBRE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una mesa vacía en medio del desierto que parece negar la ayuda de Dios.",
+      "mentira": "«El desierto es una tumba: no hay pan ni agua que los sostenga.»",
+      "comoVencerlo": "Dios los sustentó con maná y la nube; aun el castigo era disciplina de padre."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué los sustentó cuarenta años según Nehemías?",
+       "respuestaCorrecta": "El maná y el agua",
+       "distractores": [
+        "Las cosechas",
+        "Las codornices solo",
+        "La caza"
+       ],
+       "referencia": "Nehemías 9:21",
+       "explicacion": "Ni sus vestidos se envejecieron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 8:3):\n«…hízote tener hambre, y te sustentó con ____, comida que no conocías tú, ni tus padres…»",
+       "respuestaCorrecta": "maná",
+       "distractores": [
+        "trigo",
+        "higos",
+        "agua"
+       ],
+       "referencia": "Deuteronomio 8:3",
+       "explicacion": "Dios los afligió, y los sustentó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué los probó Dios en el desierto?",
+       "respuestaCorrecta": "Para saber su corazón",
+       "distractores": [
+        "Para castigarlos sin fin",
+        "Para olvidarlos",
+        "Para que huyeran"
+       ],
+       "referencia": "Deuteronomio 8:2",
+       "explicacion": "Era la disciplina de un padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cuidó Dios a su pueblo, según Moisés?",
+       "respuestaCorrecta": "Como a su ojo",
+       "distractores": [
+        "Como a un siervo",
+        "Como a un extraño",
+        "Como a un enemigo"
+       ],
+       "referencia": "Deuteronomio 32:10",
+       "explicacion": "En toda angustia de ellos él fue angustiado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección del desierto:",
+       "secuenciaCorrecta": [
+        "Dios los afligió y los probó",
+        "Dios les dio hambre",
+        "Dios los sustentó con maná",
+        "Aprendieron que el hombre vive de su palabra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "La palabra de Dios es el verdadero sustento.",
+       "pergamino": "Paráfrasis del capítulo 36: Dios los afligió y los probó con hambre, los sustentó con maná y así les enseñó que se vive de toda palabra de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El blasfemo y el recolector",
+     "jefe": "LA IRREVERENCIA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un hombre airado que maldice el nombre de Dios cuando un fallo no le favorece.",
+      "mentira": "«Un desahogo en el enojo no merece castigo alguno.»",
+      "comoVencerlo": "El nombre de Dios debe reverenciarse; la sentencia advirtió a todos."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién cometió la blasfemia en el campamento?",
+       "respuestaCorrecta": "Un hijo de egipcio",
+       "distractores": [
+        "Un levita",
+        "Un príncipe de Judá",
+        "Un anciano"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Era parte de la multitud mixta.",
+       "pergamino": "Paráfrasis del capítulo 36: El hijo de una israelita y un egipcio, miembro del populacho mixto, maldijo al juez y blasfemó el nombre de Dios tras perder una disputa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 24:16):\n«Y el que ____ el nombre de Jehová, ha de ser muerto:…»",
+       "respuestaCorrecta": "blasfemare",
+       "distractores": [
+        "bendijere",
+        "maldijeres",
+        "alabarlos"
+       ],
+       "referencia": "Levítico 24:16",
+       "explicacion": "La ley mandaba la pena para quien hiciera esto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la pena fue severa?",
+       "respuestaCorrecta": "Enseñar respeto",
+       "distractores": [
+        "Por venganza fría",
+        "Por capricho",
+        "Por rencor propio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "El amor y la justicia exigen mostrar que es gran pecado.",
+       "pergamino": "Paráfrasis del capítulo 36: El castigo del primer ofensor advirtió a los demás que el nombre de Dios debe reverenciarse; de lo contrario muchos se habrían desmoralizado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué problema traía la multitud mixta?",
+       "respuestaCorrecta": "Contiendas",
+       "distractores": [
+        "Falta de pan",
+        "Exceso de oro",
+        "Ninguna ayuda"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Eran los primeros en quejarse.",
+       "pergamino": "Paráfrasis del capítulo 36: La multitud mixta suscitaba contiendas y tentaciones: sus hábitos estaban en parte corrompidos por la idolatría y la irreverencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el caso del blasfemo:",
+       "secuenciaCorrecta": [
+        "Disputó con un israelita",
+        "Los jueces fallaron contra él",
+        "Maldijo al juez y blasfemó",
+        "Dios decretó la pena y se dictó la ley"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "La blasfemia era menosprecio a Dios.",
+       "pergamino": "Paráfrasis del capítulo 36: Tras la disputa y el fallo adverso, maldijo y blasfemó; Dios decretó la pena y se promulgó la ley para casos semejantes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El sábado profanado",
+     "jefe": "LA PRESUNCIÓN DEL SÁBADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un hombre que recoge leña en sábado para desafiar abiertamente a Dios.",
+      "mentira": "«El sábado es una institución judía que ya no obliga.»",
+      "comoVencerlo": "El sábado fue creado en el Edén; el maná lo recordaba cada semana."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el hombre que violó el sábado?",
+       "respuestaCorrecta": "Recogió leña",
+       "distractores": [
+        "Cazó codornices",
+        "Atacó a Moisés",
+        "Cavó un pozo"
+       ],
+       "referencia": "Números 15:32",
+       "explicacion": "Fue un pecado de presunción, no de negligencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Números 15:35):\n«…Jehová dijo á Moisés: Irremisiblemente ____ aquel hombre; apedréelo con piedras…»",
+       "respuestaCorrecta": "muera",
+       "distractores": [
+        "viva",
+        "huya",
+        "calle"
+       ],
+       "referencia": "Números 15:35",
+       "explicacion": "Dios mismo dictó la sentencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Se afirma: «El sábado es solo para los judíos». ¿Qué argumento da el capítulo?",
+       "respuestaCorrecta": "Aplica a todos los diez",
+       "distractores": [
+        "El sábado se acabó con Moisés",
+        "La pena nunca existió",
+        "Nadie lo guardó jamás"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Si ese argumento anulara el cuarto, anularía casi los diez.",
+       "pergamino": "Paráfrasis del capítulo 36: El argumento de la pena de muerte vale por igual para el tercero, el quinto o casi todos los mandamientos, no solo para el cuarto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decía Dios sobre su sábado en Ezequiel?",
+       "respuestaCorrecta": "Lo profanaron",
+       "distractores": [
+        "Lo guardaron bien",
+        "Lo ampliaron",
+        "Lo cambiaron"
+       ],
+       "referencia": "Ezequiel 20:13",
+       "explicacion": "Por eso excluyó a la primera generación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de la generación:",
+       "secuenciaCorrecta": [
+        "Israel salió de Egipto con cantos",
+        "Se rebelaron en Cades",
+        "Murió la generación en el desierto",
+        "María murió y fue sepultada en Cades"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 36",
+       "explicacion": "Millones fueron a la sepultura del desierto.",
+       "pergamino": "Paráfrasis del capítulo 36: Salieron con cantos de Egipto, se rebelaron en Cades y murieron en el desierto; allí murió también María."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

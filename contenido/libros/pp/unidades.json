@@ -16278,6 +16278,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 43,
+   "nombre": "La muerte de Moisés",
+   "nombreCorto": "LA MUERTE DE MOISÉS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La tumba oculta",
+   "fuente": "Capítulo 43 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "Moisés murió en Moab, los ángeles lo sepultaron y Cristo lo resucitó, y el Israel fiel entra a la tierra mejor.",
+   "piezaReferencia": "Deuteronomio 34:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Justicia y misericordia",
+     "jefe": "EL DESCUIDO DEL JUICIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un susurro que presenta a Dios solo como ternura, sin justicia ni ley.",
+      "mentira": "«Dios es solo amor: nunca castigará ningún pecado.»",
+      "comoVencerlo": "Dios es padre tierno y también juez justo; ambas verdades andan juntas."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se muestra Dios en toda la Biblia?",
+       "respuestaCorrecta": "Padre y juez justo",
+       "distractores": [
+        "Solo como padre tierno",
+        "Solo como juez severo",
+        "Como un dios lejano"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Amor y justicia no se contradicen.",
+       "pergamino": "Paráfrasis del capítulo 43: En todo el trato con su pueblo se ve su misericordia mezclada con una justicia estricta e imparcial."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 31:23):\n«…Josué hijo de Nun, y dijo: Esfuérzate y ____, que tú meterás los hijos de Israel…»",
+       "respuestaCorrecta": "anímate",
+       "distractores": [
+        "obedece",
+        "descansa",
+        "retírate"
+       ],
+       "referencia": "Deuteronomio 31:23",
+       "explicacion": "Palabra de aliento a Josué, el sucesor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibió Josué ante el pueblo?",
+       "respuestaCorrecta": "El encargo solemne",
+       "distractores": [
+        "La corona de Moisés",
+        "Una nueva ley",
+        "El arca como herencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Fue en el tabernáculo, ante la nube.",
+       "pergamino": "Paráfrasis del capítulo 43: En el tabernáculo, con la columna de nube a la puerta, el pueblo le fue encargado solemnemente a Josué."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sentía Israel al ver partir a Moisés?",
+       "respuestaCorrecta": "Tristeza y culpa",
+       "distractores": [
+        "Alivio y alegría",
+        "Total indiferencia",
+        "Deseo de rebelarse"
+       ],
+       "referencia": "Deuteronomio 33:27",
+       "explicacion": "Sabían que su pecado lo había arrastrado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las últimas horas de Moisés:",
+       "secuenciaCorrecta": [
+        "Encargó el pueblo a Josué",
+        "Bendijo a las tribus",
+        "Subió solo al monte Nebo",
+        "Contempló la tierra desde Pisga"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Todo en obediencia a la orden divina.",
+       "pergamino": "Paráfrasis del capítulo 43: Moisés encargó el pueblo a Josué, bendijo a las tribus y subió solo al Nebo para ver la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La visión desde Pisga",
+     "jefe": "EL VELO DE LA DESESPERANZA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que dice que toda una vida de labores fue en vano.",
+      "mentira": "«Tantos años de trabajo y solo dos entraron: viviste en vano.»",
+      "comoVencerlo": "Moisés vio la tierra, la obra de Cristo y la tierra nueva, y su fe se renovó."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos adultos del éxodo entraron a Canaán?",
+       "respuestaCorrecta": "Solo dos",
+       "distractores": [
+        "Doce",
+        "La mitad",
+        "Todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Josué y Caleb.",
+       "pergamino": "Paráfrasis del capítulo 43: De todo el vasto ejército que salió de Egipto, solo dos adultos fueron hallados bastante fieles para entrar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 34:5):\n«…Moisés siervo de Jehová, en la tierra de ____, conforme al dicho de Jehová.»",
+       "respuestaCorrecta": "Moab",
+       "distractores": [
+        "Egipto",
+        "Sinaí",
+        "Basán"
+       ],
+       "referencia": "Deuteronomio 34:5",
+       "explicacion": "Allí murió el siervo de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Moisés al repasar su pecado?",
+       "respuestaCorrecta": "Perdón en Jesús",
+       "distractores": [
+        "Entrar a Canaán ya",
+        "Un nuevo cargo real",
+        "Que lo olvidaran"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Se le aseguró que bastaba arrepentimiento y fe.",
+       "pergamino": "Paráfrasis del capítulo 43: Se le aseguró que Dios solo pedía arrepentimiento y fe en el sacrificio prometido; Moisés confesó e imploró perdón en el nombre de Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Moisés además de Canaán?",
+       "respuestaCorrecta": "Israel y a Cristo",
+       "distractores": [
+        "Solo su sepulcro",
+        "Solo la conquista",
+        "Solo su propia vida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Desde Belén hasta la tierra nueva.",
+       "pergamino": "Paráfrasis del capítulo 43: Se le mostró la historia de Israel, el primer advenimiento de Cristo, su cruz, resurrección y segunda venida, y la tierra libre de maldición."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visión de Moisés:",
+       "secuenciaCorrecta": [
+        "Vio la tierra prometida como un segundo Edén",
+        "Vio la historia de Israel y su caída",
+        "Vio a Cristo, su cruz y su triunfo",
+        "Vio la tierra nueva sin pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "La esperanza llegó hasta la eternidad.",
+       "pergamino": "Paráfrasis del capítulo 43: Moisés vio la tierra como un Edén, la historia de Israel, a Cristo y su triunfo, y finalmente la tierra nueva."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La tumba y la resurrección",
+     "jefe": "EL ACUSADOR DE LA TUMBA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un adversario que reclama a los muertos y acusa de pecado al siervo caído.",
+      "mentira": "«Moisés también pecó: la tumba es mía y nadie saldrá de ella.»",
+      "comoVencerlo": "Cristo no discutió: dijo «El Señor te reprenda» y dio vida a Moisés."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién enterró a Moisés?",
+       "respuestaCorrecta": "Ángeles de Dios",
+       "distractores": [
+        "Josué y los ancianos",
+        "Su familia",
+        "Los levitas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Para que nadie adorara su tumba.",
+       "pergamino": "Paráfrasis del capítulo 43: Los ángeles de Dios enterraron a su siervo fiel y vigilaron la tumba para evitar la idolatría con su cuerpo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Judas 9):\n«…contra él, sino que dijo: El Señor te ____.»",
+       "respuestaCorrecta": "reprenda",
+       "distractores": [
+        "condene",
+        "juzgue",
+        "destruya"
+       ],
+       "referencia": "Judas 9",
+       "explicacion": "Palabras de Cristo al contender con el diablo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Cristo a las acusaciones de Satanás?",
+       "respuestaCorrecta": "No entró en disputa",
+       "distractores": [
+        "Lo refutó punto por punto",
+        "Lo ignoró sin hablar",
+        "Lo expulsó con fuerza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Lo confió todo al Padre.",
+       "pergamino": "Paráfrasis del capítulo 43: Cristo no se rebajó a controversia: lo confió todo a su Padre y comenzó allí a quebrantar el poder del enemigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró la resurrección de Moisés?",
+       "respuestaCorrecta": "La resurrección",
+       "distractores": [
+        "Que Moisés no pecó",
+        "Que Satanás es fuerte",
+        "Que la ley terminó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Fue el primero que Cristo resucitó.",
+       "pergamino": "Paráfrasis del capítulo 43: Fue la primera vez que Cristo dio vida a uno de los muertos, prenda segura de la resurrección de los justos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena de la tumba:",
+       "secuenciaCorrecta": [
+        "Moisés murió en Moab",
+        "Los ángeles lo sepultaron",
+        "Satanás reclamó el cuerpo",
+        "Cristo lo resucitó y lo llevó al cielo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "La victoria fue completa.",
+       "pergamino": "Paráfrasis del capítulo 43: Moisés murió, los ángeles lo sepultaron, Satanás lo reclamó y Cristo lo resucitó y lo llevó al cielo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Tipo de Cristo",
+     "jefe": "EL OLVIDO DEL VERDADERO PROFETA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un velo que oculta que Moisés apuntaba a Alguien mayor.",
+      "mentira": "«Moisés es suficiente: no hace falta otro profeta.»",
+      "comoVencerlo": "Moisés fue figura de Cristo, el Profeta superior que conduce a la Canaán celestial."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no entró Moisés a Canaán?",
+       "respuestaCorrecta": "Por su pecado en Cades",
+       "distractores": [
+        "Por su vejez",
+        "Por una orden de Josué",
+        "Por falta de fuerzas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "No dio a Dios la gloria.",
+       "pergamino": "Paráfrasis del capítulo 43: Dios le vedó la entrada para enseñar que exige obediencia estricta y que no hay que atribuirse su gloria."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 18:15):\n«____ de en medio de ti, de tus hermanos,…»",
+       "respuestaCorrecta": "Profeta",
+       "distractores": [
+        "Sacerdote",
+        "Príncipe",
+        "Guerrero"
+       ],
+       "referencia": "Deuteronomio 18:15",
+       "explicacion": "Dios levantaría uno como Moisés."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo fue Moisés respecto a la casa de Dios?",
+       "respuestaCorrecta": "Fiel como siervo",
+       "distractores": [
+        "Fiel como hijo",
+        "Dueño de la casa",
+        "Hijo del Padre"
+       ],
+       "referencia": "Hebreos 3:5",
+       "explicacion": "Cristo lo supera como Hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde apareció Moisés con Elías junto a Cristo?",
+       "respuestaCorrecta": "En el monte santo",
+       "distractores": [
+        "En el monte Sinaí",
+        "En el monte Hermón",
+        "En el río Jordán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Fue una oración contestada.",
+       "pergamino": "Paráfrasis del capítulo 43: En el monte de la transfiguración, Moisés estuvo con Elías (transfiguración) como portador de luz para el Hijo, cumpliendo su antigua oración."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Moisés:",
+       "secuenciaCorrecta": [
+        "Fue disciplinado en la escuela de la aflicción",
+        "Condujo a Israel por el desierto",
+        "Murió en Moab sin entrar a Canaán",
+        "Apareció glorificado en la transfiguración"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 43",
+       "explicacion": "Sus pruebas tuvieron un cierre glorioso.",
+       "pergamino": "Paráfrasis del capítulo 43: Moisés fue disciplinado en la aflicción, condujo a Israel, murió en Moab y apareció glorificado en el monte santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 44,
+   "nombre": "El cruce del Jordán",
+   "nombreCorto": "EL CRUCE DEL JORDÁN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El arca en el cauce",
+   "fuente": "Capítulo 44 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Las aguas se detuvieron cuando los pies de los sacerdotes tocaron el Jordán, y Israel pisó la tierra prometida.",
+   "piezaReferencia": "Josué 4:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Josué, el nuevo jefe",
+     "jefe": "EL MIEDO DEL RELEVO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un temor que susurra que nadie puede reemplazar a Moisés.",
+      "mentira": "«Sin Moisés, el pueblo está perdido y tú no estás a la altura.»",
+      "comoVencerlo": "Dios prometió a Josué: «como fui con Moisés, seré contigo»."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recordó Israel a Moisés?",
+       "respuestaCorrecta": "Treinta días de luto",
+       "distractores": [
+        "Con una fiesta nacional",
+        "Sin ninguna señal",
+        "Con un monumento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Valoraron al fin sus consejos.",
+       "pergamino": "Paráfrasis del capítulo 44: Los israelitas lloraron su partida y dedicaron treinta días de servicios especiales a honrar su memoria."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 1:9):\n«Mira que te mando que te esfuerces y seas ____: no temas ni desmayes, porque Jehová…»",
+       "respuestaCorrecta": "valiente",
+       "distractores": [
+        "paciente",
+        "sabio",
+        "rápido"
+       ],
+       "referencia": "Josué 1:9",
+       "explicacion": "Dios ordenó a Josué ser esforzado y ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué carácter tenía Josué?",
+       "respuestaCorrecta": "Valeroso y de fe",
+       "distractores": [
+        "Orgulloso y militar",
+        "Tímido y callado",
+        "Rico e influyente"
+       ],
+       "referencia": "Josué 1:5",
+       "explicacion": "Fue primer ministro de Moisés."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer Josué con el libro de la ley?",
+       "respuestaCorrecta": "Meditarlo de día y noche",
+       "distractores": [
+        "Guardarlo cerrado",
+        "Enseñarlo solo a sacerdotes",
+        "Reescribirlo"
+       ],
+       "referencia": "Josué 1:8",
+       "explicacion": "La obediencia le daría prosperidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo de Josué:",
+       "secuenciaCorrecta": [
+        "Murió Moisés y Israel lo lloró",
+        "Dios animó a Josué",
+        "Josué envió espías a Jericó",
+        "Josué ordenó preparar el avance"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Su autoridad nació de la fe.",
+       "pergamino": "Paráfrasis del capítulo 44: Tras llorar a Moisés, Dios animó a Josué, quien envió espías a Jericó y ordenó preparar el avance."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Rahab y los espías",
+     "jefe": "LA CIUDAD ATERRORIZADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una ciudad fortificada que se esconde tras sus murallas y sospecha de todos.",
+      "mentira": "«Ningún extranjero merece protección: entrégalos.»",
+      "comoVencerlo": "Rahab arriesgó su vida y fue salvada por su fe."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ciudad era la llave del país?",
+       "respuestaCorrecta": "Jericó",
+       "distractores": [
+        "Hai",
+        "Gilgal",
+        "Sittim"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Quedaba frente al campamento.",
+       "pergamino": "Paráfrasis del capítulo 44: Jericó, grande y fortificada, era virtualmente la llave de todo el país y un obstáculo formidable."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 11:31):\n«Por fe ____ la ramera no pereció juntamente con…»",
+       "respuestaCorrecta": "Rahab",
+       "distractores": [
+        "Débora",
+        "Raquel",
+        "Miriam"
+       ],
+       "referencia": "Hebreos 11:31",
+       "explicacion": "Por fe no pereció con los incrédulos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Rahab por los espías?",
+       "respuestaCorrecta": "Los salvó",
+       "distractores": [
+        "Los entregó al rey",
+        "Los dejó huir sin ayuda",
+        "Los engañó a todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Pidió a cambio protección.",
+       "pergamino": "Paráfrasis del capítulo 44: Rahab arriesgó su vida para salvarlos, y ellos le prometieron protección cuando la ciudad cayera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decían de Israel en Jericó?",
+       "respuestaCorrecta": "Les tenían miedo",
+       "distractores": [
+        "Les despreciaban",
+        "Esperaban su paz",
+        "Los ignoraban"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Conocían lo del mar Rojo.",
+       "pergamino": "Paráfrasis del capítulo 44: Los habitantes habían oído del mar Rojo y de Sehón y Og, y su corazón había desmayado por el temor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el episodio de los espías:",
+       "secuenciaCorrecta": [
+        "Josué envió dos espías a Jericó",
+        "Rahab los escondió",
+        "Los espías volvieron con el informe",
+        "Josué ordenó preparar el avance"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "«Jehová ha entregado toda la tierra.»",
+       "pergamino": "Paráfrasis del capítulo 44: Dos espías fueron a Jericó, Rahab los escondió, volvieron con el informe y Josué ordenó avanzar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El arca abre el río",
+     "jefe": "LA CORRIENTE DESBORDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un río crecido que parece un muro imposible de cruzar.",
+      "mentira": "«Sin puente ni vado, el Jordán no se puede pasar.»",
+      "comoVencerlo": "Cuando los sacerdotes con el arca tocaron el agua, el cauce quedó seco."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer el pueblo antes del cruce?",
+       "respuestaCorrecta": "Santificarse",
+       "distractores": [
+        "Ayunar un mes",
+        "Construir balsas",
+        "Esperar a la luna"
+       ],
+       "referencia": "Josué 3:5",
+       "explicacion": "Dios haría maravillas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 3:15):\n«Cuando los que llevaban el ____ entraron en el Jordán, así como los…»",
+       "respuestaCorrecta": "arca",
+       "distractores": [
+        "tienda",
+        "torre",
+        "nube"
+       ],
+       "referencia": "Josué 3:15",
+       "explicacion": "Los sacerdotes la llevaban al entrar al Jordán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes llevaron el arca al río?",
+       "respuestaCorrecta": "Los sacerdotes",
+       "distractores": [
+        "Los guerreros escogidos",
+        "Los ancianos del pueblo",
+        "Los príncipes de tribu"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Iban al frente.",
+       "pergamino": "Paráfrasis del capítulo 44: El arca, a hombros de los sacerdotes, encabezó la marcha hasta la corriente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió al tocar el agua?",
+       "respuestaCorrecta": "Se secó el cauce",
+       "distractores": [
+        "Se enfrió el agua",
+        "Bajó una nube",
+        "Se abrió un puente"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Las aguas de arriba se detuvieron.",
+       "pergamino": "Paráfrasis del capítulo 44: Cuando los pies de los portadores tocaron el agua, las de arriba se detuvieron y el lecho se vació."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cruce:",
+       "secuenciaCorrecta": [
+        "Josué mandó santificarse",
+        "El arca avanzó hacia el río",
+        "Las aguas se detuvieron",
+        "Todo el pueblo pasó en seco"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "El mismo poder del mar Rojo.",
+       "pergamino": "Paráfrasis del capítulo 44: El pueblo se santificó, el arca avanzó, las aguas se detuvieron y todos pasaron en seco."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Gilgal y las doce piedras",
+     "jefe": "EL OLVIDO DEL MILAGRO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una generación que olvida las piedras del monumento y deja de contar la historia.",
+      "mentira": "«Los milagros pasados no importan; solo cuenta el presente.»",
+      "comoVencerlo": "Doce piedras recordaron que el Dios viviente cruzó a su pueblo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas piedras se tomaron del cauce?",
+       "respuestaCorrecta": "Doce",
+       "distractores": [
+        "Siete",
+        "Diez",
+        "Cuarenta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "Una por tribu.",
+       "pergamino": "Paráfrasis del capítulo 44: Doce hombres, uno de cada tribu, tomaron cada uno una piedra del lecho del río para el monumento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 4:7):\n«…se partieron: y estas piedras serán por ____ á los hijos de Israel para siempre.»",
+       "respuestaCorrecta": "memoria",
+       "distractores": [
+        "advertencia",
+        "recompensa",
+        "frontera"
+       ],
+       "referencia": "Josué 4:7",
+       "explicacion": "Las piedras serían para siempre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa Gilgal?",
+       "respuestaCorrecta": "Rodadura",
+       "distractores": [
+        "Montañas",
+        "Fuentes",
+        "Coronas"
+       ],
+       "referencia": "Josué 5:9",
+       "explicacion": "Se quitó el oprobio de Egipto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cesó al comer del fruto de la tierra?",
+       "respuestaCorrecta": "El maná",
+       "distractores": [
+        "La pascua",
+        "La nube",
+        "El agua"
+       ],
+       "referencia": "Josué 5:12",
+       "explicacion": "Llegaba a su fin el desierto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena Gilgal:",
+       "secuenciaCorrecta": [
+        "El pueblo acampó en Gilgal",
+        "Se restableció la circuncisión",
+        "Se celebró la pascua",
+        "Cesó el maná"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 44",
+       "explicacion": "El pacto fue reconocido otra vez.",
+       "pergamino": "Paráfrasis del capítulo 44: Acamparon en Gilgal, se restableció la circuncisión, celebraron la pascua y el maná cesó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 45,
+   "nombre": "La caída de Jericó",
+   "nombreCorto": "LA CAÍDA DE JERICÓ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El muro caído",
+   "fuente": "Capítulo 45 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "muralla",
+   "piezaTexto": "Los muros cayeron por fe después de siete días de marcha, pero el pecado oculto de Acán trajo derrota en Hai.",
+   "piezaReferencia": "Hebreos 11:30",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El Príncipe del ejército",
+     "jefe": "LA CIUDAD DE ASTARTÉ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una ciudad de lujo y de vicio que desafía a Dios desde sus murallas.",
+      "mentira": "«Jericó es inconquistable: sus muros son demasiado altos.»",
+      "comoVencerlo": "El Capitán de la hueste prometió la ciudad a Josué."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué culto dominaba en Jericó?",
+       "respuestaCorrecta": "El de Astarté",
+       "distractores": [
+        "El de Jehová",
+        "El de los ángeles",
+        "El del sol de Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Una diosa de la luna.",
+       "pergamino": "Paráfrasis del capítulo 45: Jericó era sede principal de la idolatría, dedicada al culto de Astarté, diosa de la luna."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 5:14):\n«Y él respondió: No; mas ____ del ejército de Jehová, ahora he venido.…»",
+       "respuestaCorrecta": "Príncipe",
+       "distractores": [
+        "Capitán",
+        "Profetas",
+        "Mensajero"
+       ],
+       "referencia": "Josué 5:14",
+       "explicacion": "Así se presentó el guerrero a Josué."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién era el forastero armado?",
+       "respuestaCorrecta": "Cristo",
+       "distractores": [
+        "Un espía de Jericó",
+        "Un ángel menor",
+        "Moisés"
+       ],
+       "referencia": "Josué 6:2",
+       "explicacion": "Le pidió quitar su calzado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Josué ante Él?",
+       "respuestaCorrecta": "Cayó y adoró",
+       "distractores": [
+        "Desenvainó su espada",
+        "Huyó al campamento",
+        "Le exigió un nombre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Era tierra santa.",
+       "pergamino": "Paráfrasis del capítulo 45: Dominado por santo temor, Josué cayó sobre su rostro y adoró, y escuchó las instrucciones."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro:",
+       "secuenciaCorrecta": [
+        "Josué oró retirado del campamento",
+        "Vio al guerrero con espada desnuda",
+        "Se quitó el calzado y adoró",
+        "Recibió el plan para tomar la ciudad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "La victoria vendría del cielo.",
+       "pergamino": "Paráfrasis del capítulo 45: Josué oró aparte, vio al guerrero, se descalzó y adoró, y recibió el plan para tomar la ciudad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Siete días de marcha",
+     "jefe": "LA BURLA DE LOS MUROS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Murallas que se burlan de una procesión sin armas ni asedio.",
+      "mentira": "«Dar vueltas y tocar cuernos no derriba murallas.»",
+      "comoVencerlo": "Israel marchó en silencio, y al séptimo día el muro cayó."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas vueltas dieron el séptimo día?",
+       "respuestaCorrecta": "Siete",
+       "distractores": [
+        "Una",
+        "Doce",
+        "Cuarenta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Cada día antes, una sola.",
+       "pergamino": "Paráfrasis del capítulo 45: Seis días rodearon la ciudad una vez, y el séptimo marcharon siete veces."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 6:20):\n«…el pueblo grita con gran vocerío, y el ____ cayó á plomo. El pueblo subió luego…»",
+       "respuestaCorrecta": "muro",
+       "distractores": [
+        "templo",
+        "camino",
+        "arca"
+       ],
+       "referencia": "Josué 6:20",
+       "explicacion": "Cayó a plomo cuando el pueblo dio grita."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué rodeaba la procesión?",
+       "respuestaCorrecta": "Arca y trompetas",
+       "distractores": [
+        "Carros de guerra",
+        "Torres de asedio",
+        "Estandartes de oro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Sin asalto ni armas.",
+       "pergamino": "Paráfrasis del capítulo 45: Guerreros escogidos, siete sacerdotes con trompetas, el arca y el ejército marcharon en silencio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cayó la ciudad?",
+       "respuestaCorrecta": "Por la fe",
+       "distractores": [
+        "Por el asedio",
+        "Por traición",
+        "Por hambre"
+       ],
+       "referencia": "Hebreos 11:30",
+       "explicacion": "No fue por habilidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Jericó:",
+       "secuenciaCorrecta": [
+        "Marcharon seis días en silencio",
+        "El séptimo rodearon siete veces",
+        "Sonaron las trompetas y gritó el pueblo",
+        "Los muros cayeron y entraron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Dios obró sobre la obediencia.",
+       "pergamino": "Paráfrasis del capítulo 45: Marcharon seis días, el séptimo siete vueltas; sonaron las trompetas, gritó el pueblo y los muros cayeron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Anatema y Rahab",
+     "jefe": "EL BOTÍN DEDICADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un deseo de quedarse con parte del despojo que pertenece al Señor.",
+      "mentira": "«Un poco de botín no hará daño a nadie.»",
+      "comoVencerlo": "La ciudad fue consagrada a Dios; solo Rahab y los suyos se salvaron."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacerse con el oro y la plata de Jericó?",
+       "respuestaCorrecta": "Darlos al tabernáculo",
+       "distractores": [
+        "Repartirlos al ejército",
+        "Enterrarlos bajo tierra",
+        "Quemarlos con la ciudad"
+       ],
+       "referencia": "Josué 6:17",
+       "explicacion": "Eran primicias de la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 6:26):\n«…de Jehová el hombre que se levantare y ____ esta ciudad de Jericó. En su primogénito…»",
+       "respuestaCorrecta": "reedificare",
+       "distractores": [
+        "destruyere",
+        "conquistare",
+        "observare"
+       ],
+       "referencia": "Josué 6:26",
+       "explicacion": "Quien la levantara sería maldito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién se salvó en Jericó?",
+       "respuestaCorrecta": "Rahab y su casa",
+       "distractores": [
+        "Solo los niños pequeños",
+        "Los ancianos y sabios",
+        "Nadie sobrevivió"
+       ],
+       "referencia": "Josué 6:25",
+       "explicacion": "Fiel a su promesa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios ordenó destruir a los cananeos?",
+       "respuestaCorrecta": "Su maldad extrema",
+       "distractores": [
+        "Por pura venganza",
+        "Por su riqueza",
+        "Por su número"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Se les dio tiempo para arrepentirse.",
+       "pergamino": "Paráfrasis del capítulo 45: Habían tenido amplias oportunidades de arrepentirse y vivían sólo para blasfemar y corromper la tierra, por lo que amor y justicia exigían su fin."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ley del anatema:",
+       "secuenciaCorrecta": [
+        "Dios mandó no tocar el botín",
+        "Jericó cayó y fue consagrada a Dios",
+        "Se quemó la ciudad",
+        "Josué maldijo a quien la reedificara"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "La gloria era solo de Jehová.",
+       "pergamino": "Paráfrasis del capítulo 45: Dios mandó no tocar el botín, Jericó fue consagrada, se quemó y Josué maldijo a quien la reedificara."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Hai y Acán",
+     "jefe": "EL PECADO ESCONDIDO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una codicia que se esconde bajo la tienda mientras todo el campo pierde la victoria.",
+      "mentira": "«Nadie lo verá: nada se perderá por un solo robo.»",
+      "comoVencerlo": "Dios mostró el pecado oculto y Acán confesó."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué fracasó el ataque a Hai?",
+       "respuestaCorrecta": "Confiaron en sí",
+       "distractores": [
+        "Eran muy pocos",
+        "Les faltó comida",
+        "Hubo una traición"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "No consultaron a Dios.",
+       "pergamino": "Paráfrasis del capítulo 45: Tras la victoria de Jericó, los israelitas se llenaron de confianza propia y atacaron sin buscar el consejo de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 7:25):\n«Y dijo Josué: ¿Por qué nos has ____? Túrbete Jehová en este día. Y todos…»",
+       "respuestaCorrecta": "turbado",
+       "distractores": [
+        "librado",
+        "salvado",
+        "probado"
+       ],
+       "referencia": "Josué 7:25",
+       "explicacion": "Josué preguntó a Acán por qué los había ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué causó la derrota?",
+       "respuestaCorrecta": "El pecado de Acán",
+       "distractores": [
+        "La falta de armas",
+        "El número enemigo",
+        "La lluvia"
+       ],
+       "referencia": "Josué 7:12",
+       "explicacion": "Dios dijo que no estaría con ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lo llevó a pecar?",
+       "respuestaCorrecta": "Codicia",
+       "distractores": [
+        "El hambre",
+        "El miedo",
+        "La pereza"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Es el pecado que se toma a la ligera.",
+       "pergamino": "Paráfrasis del capítulo 45: La codicia, el pecado más común y considerado con más liviandad, lo llevó a desafiar la advertencia y robar a Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descubrimiento:",
+       "secuenciaCorrecta": [
+        "Israel fue derrotado en Hai",
+        "Dios señaló el anatema en el campamento",
+        "La suerte señaló a Acán",
+        "Acán confesó y fue juzgado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 45",
+       "explicacion": "Dios descubrió el pecado paso a paso.",
+       "pergamino": "Paráfrasis del capítulo 45: Israel fue derrotado, Dios señaló el anatema, la suerte alcanzó a Acán y este confesó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

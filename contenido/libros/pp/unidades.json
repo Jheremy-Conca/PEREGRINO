@@ -4744,6 +4744,1161 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 13,
+   "nombre": "La prueba de la fe",
+   "nombreCorto": "ABRAHÁN E ISAAC EN MORIA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cordero Provisto",
+   "fuente": "Capítulo 13 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Dios proveyó un cordero en lugar de Isaac: así proveyó al Cordero para el mundo.",
+   "piezaReferencia": "Génesis 22:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El atajo de Agar",
+     "jefe": "EL PLAN IMPACIENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reloj de arena roto y una mano que arrastra a otra hacia una tienda, empujando la promesa.",
+      "mentira": "«Dios tarda; ayúdalo con tus propios medios y a tu manera.»",
+      "comoVencerlo": "Esperar la promesa en el tiempo de Dios; el atajo trajo discordia (Gn 16:12)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué error cometieron Abrahán y Sara al esperar la promesa?",
+       "respuestaCorrecta": "Dudaron de Dios y recurrieron a Agar",
+       "distractores": [
+        "Rechazaron la promesa de un hijo de plano",
+        "Esperaron con paciencia demasiado tiempo",
+        "Pidieron a Dios un hijo mayor que Isaac"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "La poligamia violaba la ley de Dios y destruía la paz del hogar.",
+       "pergamino": "Paráfrasis del capítulo 13: Sara propuso que Abrahán tomara a Agar como esposa secundaria. Fue un mal para su casa y las generaciones futuras: ambos desconfiaron del poder de Dios para cumplir su palabra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 16:12):\n«Y él será hombre fiero; su ____ contra todos, y las manos de todos contra…»",
+       "respuestaCorrecta": "mano",
+       "distractores": [
+        "voz",
+        "casa",
+        "tienda"
+       ],
+       "referencia": "Génesis 16:12",
+       "explicacion": "Ismael vivió como jefe del desierto, en lucha con todos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa el nombre Ismael?",
+       "respuestaCorrecta": "Dios oirá",
+       "distractores": [
+        "Dios proveerá",
+        "Dios es mi juez",
+        "Dios recuerda"
+       ],
+       "referencia": "Génesis 16:11",
+       "explicacion": "Fue un recordatorio perpetuo de la misericordia divina hacia Agar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué mandó Dios alejar a Agar e Ismael?",
+       "respuestaCorrecta": "Para restablecer la armonía del hogar",
+       "distractores": [
+        "Porque Dios los había rechazado por completo",
+        "Porque Abrahán los odiaba por su orgullo",
+        "Porque Agar quería quedarse con la herencia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Dios prometió que Ismael no sería abandonado.",
+       "pergamino": "Paráfrasis del capítulo 13: Ismael se burló del heredero de la promesa y fue fuente de discordia. Dios ordenó a Abrahán acceder a Sara, y prometió que Ismael no sería abandonado y sería padre de una gran nación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las consecuencias del atajo:",
+       "secuenciaCorrecta": [
+        "Abrahán tomó a Agar por esposa secundaria",
+        "Agar se enorgulleció y menospreció a Sara",
+        "Los celos perturbaron la paz del hogar",
+        "Después del nacimiento de Isaac, Ismael fue enviado lejos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "El plan humano trajo dolor para generaciones.",
+       "pergamino": "Paráfrasis del capítulo 13: El matrimonio con Agar causó orgullo, celos y discordia. Cuando nació Isaac y Ismael se burló, por mandato divino Abrahán los separó de su casa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mandato más duro",
+     "jefe": "EL SUSURRO DE LA DUDA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que murmura «Dios no te pediría esto» junto a una tienda en la penumbra.",
+      "mentira": "«La ley dice no matarás; esto no puede ser de Dios.»",
+      "comoVencerlo": "Abrahán rechazó las sugerencias de Satanás y obedeció al pie de la letra (Gn 22:2)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Dios a Abrahán, según el capítulo 13?",
+       "respuestaCorrecta": "Ofrecer a Isaac en holocausto",
+       "distractores": [
+        "Expulsar a Ismael y a Agar de la casa",
+        "Dejar a Isaac en Beerseba con Sara",
+        "Construir un altar en Siquem de nuevo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Era la mayor prueba que se haya impuesto a hombre alguno.",
+       "pergamino": "Paráfrasis del capítulo 13: En una visión nocturna Dios ordenó a Abrahán, de ciento veinte años, ir a Moria y ofrecer a su hijo Isaac en holocausto, en un monte que se le indicaría."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 22:2):\n«Y dijo: Toma ahora tu hijo, tu ____, Isaac, á quien amas, y vete á tierra…»",
+       "respuestaCorrecta": "único",
+       "distractores": [
+        "mayor",
+        "querido",
+        "joven"
+       ],
+       "referencia": "Génesis 22:2",
+       "explicacion": "Isaac era el heredero de la promesa y la luz del hogar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal vio Abrahán al tercer día?",
+       "respuestaCorrecta": "Una nube de gloria sobre Moria",
+       "distractores": [
+        "Un ángel que bajaba con una espada",
+        "Un carnero atrapado en un zarzal",
+        "Una estrella que guiaba su camino"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Comprendió que la voz procedía del cielo.",
+       "pergamino": "Paráfrasis del capítulo 13: Mirando hacia el norte, Abrahán vio la señal prometida: una nube de gloria sobre el monte Moria, y comprendió que la voz que le había hablado procedía del cielo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Hebreos 11:19, ¿qué consideró Abrahán sobre Dios?",
+       "respuestaCorrecta": "Que podía resucitarlo",
+       "distractores": [
+        "Que no exigiría realmente ese sacrificio",
+        "Que enviaría un ángel para rescatar a Isaac",
+        "Que le daría otro hijo en lugar de Isaac"
+       ],
+       "referencia": "Hebreos 11:19",
+       "explicacion": "Su fe miró más allá de lo visible."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el viaje a Moria:",
+       "secuenciaCorrecta": [
+        "Abrahán oró y no buscó excusas",
+        "Salió con Isaac, leña y dos siervos",
+        "Al tercer día vio la nube de gloria sobre Moria",
+        "Dejó a los siervos y subió con Isaac al monte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "No murmuró: fortaleció su alma en la bondad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 13: Abrahán partió de madrugada con Isaac y los siervos. Tras tres días vio la señal de la gloria sobre Moria, dejó a los siervos y subió con su hijo al monte."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El sacrificio y el cordero",
+     "jefe": "LA RESISTENCIA A ENTREGAR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un padre que se aferra a un niño dormido y mira hacia un monte con lágrimas.",
+      "mentira": "«Lo que Dios te dio es tuyo: no se lo devuelvas.»",
+      "comoVencerlo": "Dios proveyó un carnero; el amor de Abrahán anticipó el del Padre que dio a su Hijo (Gn 22:12)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Isaac cuando conoció el propósito de Dios?",
+       "respuestaCorrecta": "Se sometió y animó a su padre",
+       "distractores": [
+        "Se resistió y huyó del monte hacia el valle",
+        "Pidió a su padre que esperara un día más",
+        "Culpó a Dios por la orden recibida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Desde niño se le enseñó a obedecer pronta y confiadamente.",
+       "pergamino": "Paráfrasis del capítulo 13: Isaac, que participaba de la fe de Abrahán, aceptó con sumisión voluntaria y trató con ternura de aliviar el dolor de su padre, animando sus manos para atarlo al altar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 22:12):\n«…muchacho, ni le hagas nada; que ya conozco que ____ á Dios, pues que no me rehusaste tu…»",
+       "respuestaCorrecta": "temes",
+       "distractores": [
+        "amas",
+        "sirves",
+        "honras"
+       ],
+       "referencia": "Génesis 22:12",
+       "explicacion": "Abrahán no rehusó a Dios ni a su hijo, su único."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué proveyó Dios para el sacrificio?",
+       "respuestaCorrecta": "Un carnero trabado en un zarzal",
+       "distractores": [
+        "Un cordero blanco del rebaño de Abrahán",
+        "Un becerro traído por los siervos",
+        "Fuego que descendió del cielo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Abrahán llamó al lugar «Jehová proveerá».",
+       "pergamino": "Paráfrasis del capítulo 13: Un ángel detuvo el brazo de Abrahán y él vio un carnero trabado en un zarzal; lo ofreció en lugar de su hijo y llamó al lugar «Jehová Yireh»: Jehová proveerá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 22:8, ¿qué respondió Abrahán a Isaac sobre el cordero?",
+       "respuestaCorrecta": "Dios se proveerá de cordero",
+       "distractores": [
+        "Lo traerán nuestros siervos más tarde",
+        "Lo encontraremos en el camino de regreso",
+        "Yo lo compraré en la próxima ciudad"
+       ],
+       "referencia": "Génesis 22:8",
+       "explicacion": "Sus palabras fueron una profecía de lo que Dios haría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena en el monte:",
+       "secuenciaCorrecta": [
+        "Construyeron el altar y pusieron la leña",
+        "Abrahán reveló a Isaac el mandato de Dios",
+        "Ataron a Isaac y Abrahán levantó el cuchillo",
+        "El ángel lo detuvo y Dios renovó el pacto con juramento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "Dios confirmó la bendición por todas las generaciones.",
+       "pergamino": "Paráfrasis del capítulo 13: Tras construir el altar, Abrahán reveló el mandato y ató a Isaac. Cuando levantó el cuchillo, un ángel lo detuvo y Dios renovó su pacto con juramento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Fe y obras",
+     "jefe": "LA FE SIN OBRAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza con un solo plato vacío y un hombre que dice «creo» sin moverse.",
+      "mentira": "«Basta creer en Cristo; no hace falta obedecer la ley.»",
+      "comoVencerlo": "La verdadera fe se manifiesta por la obediencia (Stg 2:17)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Basta creer, no hace falta guardar la ley». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "La fe verdadera se manifiesta en obediencia",
+       "distractores": [
+        "La fe y las obras no tienen ninguna relación",
+        "Las obras reemplazan a la fe en Cristo",
+        "La ley fue abolida y la obediencia es opcional"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "La fe se hizo perfecta por las obras.",
+       "pergamino": "Paráfrasis del capítulo 13: Abrahán creyó y su fe se manifestó por sus obras. Quien dice conocer a Dios y no guarda sus mandamientos es mentiroso: la fe, si no tiene obras, es muerta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Santiago 2:17):\n«Así también la fe, si no tuviere obras, es ____ en sí misma.»",
+       "respuestaCorrecta": "muerta",
+       "distractores": [
+        "débiles",
+        "vanas",
+        "breves"
+       ],
+       "referencia": "Santiago 2:17",
+       "explicacion": "La fe sin obras no tiene vida en sí misma."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Gálatas 3:7, ¿quiénes son hijos de Abraham?",
+       "respuestaCorrecta": "Los que son de fe",
+       "distractores": [
+        "Los que nacen en su linaje",
+        "Los que viven en Canaán",
+        "Los que ofrecen sacrificios"
+       ],
+       "referencia": "Gálatas 3:7",
+       "explicacion": "Los hijos de Abrahán hacen las obras de Abrahán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 26:5, ¿qué guardó Abraham?",
+       "respuestaCorrecta": "Sus mandamientos y sus leyes",
+       "distractores": [
+        "Solo el pacto de la circuncisión",
+        "Únicamente las ofrendas del altar",
+        "Los ritos de los pueblos vecinos"
+       ],
+       "referencia": "Génesis 26:5",
+       "explicacion": "Dios mismo declaró que Abraham obedeció su voz."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se desarrolla la fe viva:",
+       "secuenciaCorrecta": [
+        "Abrahán creyó la promesa de Dios",
+        "Esa fe se probó con una orden costosa",
+        "Obedeció sin excusas ni discusiones",
+        "Dios lo llamó amigo y confirmó su pacto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 13",
+       "explicacion": "La obediencia perfeccionó su fe.",
+       "pergamino": "Paráfrasis del capítulo 13: Abrahán creyó, fue probado con la orden más dura y obedeció sin excusas. Su fe se perfeccionó por las obras y Dios renovó su pacto con juramento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "nombre": "La destrucción de Sodoma",
+   "nombreCorto": "LOT, EL HOSPEDADOR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Llama de Advertencia",
+   "fuente": "Capítulo 14 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Escapa por tu vida y no mires atrás: la advertencia de Dios sigue en pie.",
+   "piezaReferencia": "Génesis 19:17",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La ciudad del lujo",
+     "jefe": "LA OCIOSIDAD DEL VALLE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una figura reclinada entre copas y cojines, con las manos vacías y los ojos apagados.",
+      "mentira": "«Con riquezas y tiempo libre ya no necesitas a Dios ni a nadie.»",
+      "comoVencerlo": "Soberbia, hartura de pan y ociosidad, sin ayudar al pobre: ese fue el pecado de Sodoma (Ez 16:49)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pecados señala Ezequiel como origen de la ruina de Sodoma?",
+       "respuestaCorrecta": "Soberbia, abundancia de pan y ociosidad",
+       "distractores": [
+        "Idolatría ante imágenes de oro y plata",
+        "Guerra constante contra los pueblos vecinos",
+        "Desprecio del sacerdocio y del templo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "No ayudaron al afligido ni al menesteroso.",
+       "pergamino": "Paráfrasis del capítulo 14: Según Ezequiel, la maldad de Sodoma fue soberbia, hartura de pan y abundancia de ociosidad, sin sostener la mano del afligido y del menesteroso; ello condujo a abominaciones."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 16:49):\n«…soberbia, hartura de pan, y abundancia de ____ tuvo ella y sus hijas; y no corroboró…»",
+       "respuestaCorrecta": "ociosidad",
+       "distractores": [
+        "honradez",
+        "alegría",
+        "paciencia"
+       ],
+       "referencia": "Ezequiel 16:49",
+       "explicacion": "La ociosidad abre puertas a las tentaciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Sodoma, según el capítulo 14?",
+       "respuestaCorrecta": "Hermosa, pero entregada al placer",
+       "distractores": [
+        "Pobre y sin riqueza alguna en sus campos",
+        "Pequeña, aislada y sin comercio con otros",
+        "Pacífica y respetuosa de la ley de Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "La abundancia general produjo lujo y orgullo.",
+       "pergamino": "Paráfrasis del capítulo 14: Sodoma era la más bella ciudad del valle, fértil y rica, pero su abundancia produjo lujo, orgullo y entrega a placeres, festines y violencia, desafiando públicamente a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 13:13, ¿cómo eran los hombres de Sodoma ante Jehová?",
+       "respuestaCorrecta": "Malos y pecadores en gran manera",
+       "distractores": [
+        "Sabios y respetuosos de sus leyes",
+        "Pobres pero llenos de humildad",
+        "Valientes y fieles a su pacto"
+       ],
+       "referencia": "Génesis 13:13",
+       "explicacion": "Lot lo ignoró o le dio poca importancia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el descenso moral de Sodoma:",
+       "secuenciaCorrecta": [
+        "Abundancia y comercio enriquecieron la ciudad",
+        "Surgieron el lujo y el orgullo",
+        "El amor al placer y la ociosidad dominaron al pueblo",
+        "Las pasiones más viles quedaron sin freno"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "La ociosidad y las riquezas endurecen el corazón.",
+       "pergamino": "Paráfrasis del capítulo 14: Con riqueza y ociosidad vinieron el lujo y el orgullo, luego el placer sensual y, al final, las pasiones más viles y la violencia desafiaron públicamente a Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los huéspedes de Lot",
+     "jefe": "EL CORAZÓN CERRADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un portero que corre cerrojos y apaga las velas ante dos viajeros cansados.",
+      "mentira": "«No abras tu casa al forastero; no vaya a ser una molestia.»",
+      "comoVencerlo": "Lot hospedó a los viajeros por costumbre aprendida de Abrahán; en lo pequeño se prueba el carácter (Gn 19:1)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué acogió Lot a los dos forasteros?",
+       "respuestaCorrecta": "Por la hospitalidad que aprendió",
+       "distractores": [
+        "Porque los reconoció de inmediato como ángeles",
+        "Porque buscaba ganar el favor de los extraños",
+        "Porque el pueblo se lo había ordenado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "No conocía su verdadero carácter, pero su hospitalidad lo salvó.",
+       "pergamino": "Paráfrasis del capítulo 14: Lot no sabía quiénes eran; la cortesía y hospitalidad eran costumbre en él, lecciones de Abrahán. Si no las hubiera cultivado, habría perecido con los demás."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 19:1):\n«…dos ángeles á Sodoma á la caída de la ____: y Lot estaba sentado á la puerta de…»",
+       "respuestaCorrecta": "tarde",
+       "distractores": [
+        "mañana",
+        "noche",
+        "aurora"
+       ],
+       "referencia": "Génesis 19:1",
+       "explicacion": "Los ángeles llegaron al caer la tarde a la puerta de la ciudad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con la turba que rodeó la casa de Lot?",
+       "respuestaCorrecta": "Los ángeles los hirieron con ceguera",
+       "distractores": [
+        "Los ángeles los hicieron huir con fuego",
+        "Lot los convenció con sus palabras",
+        "Se retiraron al amanecer sin daño"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Aun así, se fatigaban por hallar la puerta.",
+       "pergamino": "Paráfrasis del capítulo 14: Los ángeles metieron a Lot en casa, cerraron la puerta e hirieron con ceguera a la turba, desde el menor hasta el mayor; con todo, se fatigaban por hallar la puerta."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo 14, ¿qué prueban las cosas pequeñas?",
+       "respuestaCorrecta": "El carácter de la persona",
+       "distractores": [
+        "La riqueza de la persona",
+        "La fuerza de la persona",
+        "El conocimiento de la persona"
+       ],
+       "referencia": "Lucas 16:10",
+       "explicacion": "La fidelidad en lo pequeño puede abrir grandes bendiciones."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la noche en Sodoma:",
+       "secuenciaCorrecta": [
+        "Dos forasteros llegaron a la puerta de la ciudad",
+        "Lot los invitó a su casa con insistencia",
+        "Una turba rodeó la casa exigiendo a los huéspedes",
+        "Los ángeles hirieron con ceguera a los agresores"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Aquella noche colmó la culpabilidad de Sodoma.",
+       "pergamino": "Paráfrasis del capítulo 14: Lot insistió y los acogió; una multitud rodeó la casa y los ángeles, que eran heraldos del juicio, rescataron a Lot y cegaron a la turba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Salir sin mirar atrás",
+     "jefe": "EL APEGO AL VALLE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una mujer vuelta hacia las llamas con una joya en la mano, convertida en estatua de sal.",
+      "mentira": "«No dejes tu casa ni tus bienes, aunque Dios lo pida.»",
+      "comoVencerlo": "Dios mandó: escapa por tu vida, no mires atrás; quien volvió el corazón a Sodoma perdió la vida (Gn 19:17)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibieron los yernos la advertencia de Lot?",
+       "respuestaCorrecta": "Pensaron que bromeaba y se rieron de él",
+       "distractores": [
+        "Prepararon sus cosas y salieron con él",
+        "Pidieron tiempo para hablar con el pueblo",
+        "Enviaron mensajeros a Abrahán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Estaban perfectamente bien donde estaban.",
+       "pergamino": "Paráfrasis del capítulo 14: Los yernos creyeron que Lot bromeaba y se rieron de sus supuestos temores supersticiosos; no veían señal alguna de peligro y tenían grandes haciendas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 19:17):\n«…fuera, dijo: Escapa por tu vida; no mires ____ ti, ni pares en toda esta llanura; escapa…»",
+       "respuestaCorrecta": "tras",
+       "distractores": [
+        "ante",
+        "sobre",
+        "junto"
+       ],
+       "referencia": "Génesis 19:17",
+       "explicacion": "Mirar atrás habría sido fatal para los fugitivos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con la mujer de Lot?",
+       "respuestaCorrecta": "Su corazón siguió en Sodoma",
+       "distractores": [
+        "Se separó de su familia para huir sola",
+        "Se quedó en la casa a esperar a sus hijos",
+        "Corrió demasiado y cayó enferma en el monte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Su corazón se asía de Sodoma y con Sodoma pereció.",
+       "pergamino": "Paráfrasis del capítulo 14: Mientras su cuerpo estaba en la llanura, su corazón se asía de Sodoma; miró hacia atrás deseando la vida de los que habían despreciado la advertencia, y pereció."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Lucas 17:32, ¿de quién debemos acordarnos?",
+       "respuestaCorrecta": "De la mujer de Lot",
+       "distractores": [
+        "De la hija de Lot",
+        "De los yernos de Lot",
+        "De la ciudad de Zoar"
+       ],
+       "referencia": "Lucas 17:32",
+       "explicacion": "Cristo usó su ejemplo como advertencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el escape de Lot:",
+       "secuenciaCorrecta": [
+        "Los ángeles tomaron de la mano a Lot y a su familia",
+        "Los sacaron fuera de la ciudad",
+        "Les mandaron escapar al monte sin mirar atrás",
+        "Lot pidió refugiarse en la pequeña ciudad de Zoar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "La demora de Lot casi les cuesta la vida.",
+       "pergamino": "Paráfrasis del capítulo 14: Lot se demoraba hasta que los ángeles tomaron de la mano a su familia y los sacaron. Les mandaron huir al monte sin mirar atrás; Lot pidió ir a Zoar y le fue concedido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Una advertencia para siempre",
+     "jefe": "LA SEGURIDAD FALSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ciudad iluminada que ríe bajo una nube de azufre que nadie ve.",
+      "mentira": "«Nada ha pasado hasta ahora; nada pasará nunca.»",
+      "comoVencerlo": "Hay un límite a la paciencia de Dios; la suerte de Sodoma advierte a quienes juegan con la luz (Ap 2:4)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la destrucción de Sodoma sobre la misericordia de Dios?",
+       "respuestaCorrecta": "Hay un límite a su paciencia",
+       "distractores": [
+        "Dios nunca ejecuta su juicio sobre los pueblos",
+        "Dios destruye de inmediato a los pecadores",
+        "La misericordia de Dios es ilimitada para todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Cuando se pasa ese límite, se retira la gracia.",
+       "pergamino": "Paráfrasis del capítulo 14: Dios tiene mucha paciencia con el transgresor, pero hay un límite más allá del cual los hombres no pueden seguir en sus pecados: entonces se retira la gracia y comienza el juicio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 2:4):\n«Pero tengo contra ti que has dejado tu primer ____.»",
+       "respuestaCorrecta": "amor",
+       "distractores": [
+        "celo",
+        "fe",
+        "ley"
+       ],
+       "referencia": "Apocalipsis 2:4",
+       "explicacion": "Cristo advirtió a Éfeso que había dejado su primer amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Solo los pecados grandes merecen juicio». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Que rechazar el Evangelio es más grave",
+       "distractores": [
+        "Que solo los pecados manifiestos son condenados",
+        "Que Sodoma fue la ciudad más culpable de la historia",
+        "Que la luz recibida no aumenta la responsabilidad"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "El pecado de quienes conocen a Dios y niegan a Cristo es aún mayor.",
+       "pergamino": "Paráfrasis del capítulo 14: Quienes oyen la invitación del Evangelio y no hacen caso son más culpables que los de Sidim; mayor aún el pecado de quienes dicen conocer a Dios y niegan a Cristo en su vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Malaquías 3:7, ¿qué promete Dios a los que se vuelven a él?",
+       "respuestaCorrecta": "Que él se volverá a ellos",
+       "distractores": [
+        "Que los dejará de oír para siempre",
+        "Que los pondrá en espera un tiempo",
+        "Que los enviará a otros pueblos"
+       ],
+       "referencia": "Malaquías 3:7",
+       "explicacion": "Dios anhela que respondamos a su amor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la manera en que Dios trata con el pecado:",
+       "secuenciaCorrecta": [
+        "Da amplia oportunidad de arrepentirse",
+        "Envía advertencias y mensajeros",
+        "Retira su gracia cuando se pasa el límite",
+        "Ejecuta el juicio sobre los incorregibles"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 14",
+       "explicacion": "Las llamas de Sodoma advierten a todas las edades.",
+       "pergamino": "Paráfrasis del capítulo 14: Dios soporta con paciencia, advierte, y al llegar el límite retira su gracia y ejecuta el juicio, como en Sodoma, cuyo ejemplo sirve de advertencia a todas las generaciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "El casamiento de Isaac",
+   "nombreCorto": "ELIEZER, EL SIERVO FIEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Cántaro del Pozo",
+   "fuente": "Capítulo 15 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "Una doncella cortés junto al pozo fue la respuesta de Dios a una oración sencilla.",
+   "piezaReferencia": "Génesis 24:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El encargo de Abrahán",
+     "jefe": "LA INFLUENCIA DE LOS IDÓLATRAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una puerta entreabierta hacia un campamento de ídolos mientras un joven mira desde su tienda.",
+      "mentira": "«Casarse con quien no teme a Dios no tiene consecuencias.»",
+      "comoVencerlo": "Abrahán buscó una esposa que conservara puro el culto al Dios vivo (Gn 24:7)."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no quiso Abrahán una esposa cananea para Isaac?",
+       "respuestaCorrecta": "Por el peligro de apostasía",
+       "distractores": [
+        "Por la distancia entre las tiendas",
+        "Por diferencias de costumbres y riquezas",
+        "Por las leyes de herencia de Canaán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Dios había prohibido tales uniones, que llevaban a la apostasía.",
+       "pergamino": "Paráfrasis del capítulo 15: Los habitantes de Canaán eran idólatras y Dios había prohibido el matrimonio con ellos. Abrahán temía el efecto sobre Isaac, de naturaleza benigna y condescendiente."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 24:7):\n«…simiente daré esta tierra; él enviará su ____ delante de ti, y tú tomarás de allá…»",
+       "respuestaCorrecta": "ángel",
+       "distractores": [
+        "siervo",
+        "profeta",
+        "mensajero"
+       ],
+       "referencia": "Génesis 24:7",
+       "explicacion": "Dios prometió enviar su ángel delante del siervo de Abrahán."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién confió Abrahán la misión de buscar esposa?",
+       "respuestaCorrecta": "Al servidor más anciano de su casa",
+       "distractores": [
+        "A su sobrino Lot, que vivía en Zoar",
+        "A su hijo Ismael, ya adulto y experimentado",
+        "A Isaac, que debía viajar con la caravana"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Era piadoso, experimentado y de sano juicio.",
+       "pergamino": "Paráfrasis del capítulo 15: Abrahán confió esta importante misión al servidor más anciano de su casa, hombre piadoso, experimentado y de sano juicio, que lo había servido fiel y largamente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 24:6, ¿qué ordenó Abrahán sobre Isaac?",
+       "respuestaCorrecta": "Que no lo llevaran a Mesopotamia",
+       "distractores": [
+        "Que lo llevaran a conocer a la novia",
+        "Que lo dejaran con su madre Sara",
+        "Que lo prepararan para el viaje largo"
+       ],
+       "referencia": "Génesis 24:6",
+       "explicacion": "Isaac no debía salir de Canaán."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los pasos del encargo:",
+       "secuenciaCorrecta": [
+        "Abrahán sabía que pronto moriría",
+        "Quiso asegurar el futuro de Isaac con una esposa fiel",
+        "Hizo jurar al siervo no tomar mujer cananea",
+        "El siervo partió con diez camellos y regalos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Un acto más debía cumplirse para asegurar la promesa.",
+       "pergamino": "Paráfrasis del capítulo 15: Anciano, Abrahán quiso casar a Isaac con quien temiera a Dios; hizo jurar al siervo y este partió sin demora con diez camellos y regalos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Oración junto al pozo",
+     "jefe": "LA ELECCIÓN APRESURADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una brújula girando sin rumbo sobre un pozo vacío al atardecer.",
+      "mentira": "«Elige tú solo, rápido y por impulso; para qué orar.»",
+      "comoVencerlo": "El siervo oró y pidió una señal de cortesía; Dios respondió antes de que terminara (Gn 24:14)."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el siervo al llegar a Harán antes de elegir?",
+       "respuestaCorrecta": "Rogó a Dios que lo dirigiera con una señal",
+       "distractores": [
+        "Preguntó a los ancianos de la ciudad por una novia",
+        "Esperó a Isaac para que escogiera él mismo",
+        "Decidió por la belleza de la primera doncella"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "La elección tendría consecuencias para generaciones.",
+       "pergamino": "Paráfrasis del capítulo 15: El siervo se detuvo junto al pozo y rogó a Dios con fervor que lo guiara mediante un acto de cortesía que señalara a la doncella elegida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 24:12):\n«Y dijo: ____, Dios de mi señor Abraham, dame, te…»",
+       "respuestaCorrecta": "Jehová",
+       "distractores": [
+        "Señor",
+        "Adonai",
+        "Eterno"
+       ],
+       "referencia": "Génesis 24:12",
+       "explicacion": "El siervo clamó al Dios de su amo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cualidad mostró Rebeca junto al pozo?",
+       "respuestaCorrecta": "Cortesía y bondad activa",
+       "distractores": [
+        "Orgullo por la belleza de su rostro",
+        "Timidez ante los extranjeros",
+        "Impaciencia ante la espera"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Ofreció sacar agua también para los camellos.",
+       "pergamino": "Paráfrasis del capítulo 15: Rebeca fue amable con el forastero y se ofreció a sacar agua para sus camellos: un servicio que incluso las hijas de los príncipes prestaban. Era la señal esperada."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 24:63, ¿qué hacía Isaac al atardecer?",
+       "respuestaCorrecta": "Había salido a orar al campo",
+       "distractores": [
+        "Cuidaba el ganado de su padre",
+        "Trabajaba en un altar",
+        "Dormía junto a su tienda"
+       ],
+       "referencia": "Génesis 24:63",
+       "explicacion": "Isaac esperaba en oración el regreso del mensajero."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo Dios respondió:",
+       "secuenciaCorrecta": [
+        "El siervo pidió una señal de cortesía",
+        "Rebeca ofreció agua a él y a los camellos",
+        "El siervo adoró al saber que era sobrina de Abrahán",
+        "Fue recibido en casa de Betuel como huésped"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "La respuesta llegó apenas formulada la oración.",
+       "pergamino": "Paráfrasis del capítulo 15: El siervo oró y Rebeca ofreció agua y sacó para los camellos. Al saber que era hija de Betuel, sobrino de Abrahán, adoró a Jehová y fue hospedado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Una respuesta de fe",
+     "jefe": "LA DUDA DEL LARGO VIAJE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una larga caravana con un solo camello detenido ante un horizonte inmenso.",
+      "mentira": "«Es demasiado lejos para confiar en una promesa.»",
+      "comoVencerlo": "Rebeca creyó que Dios la guiaba y respondió: «Sí, iré» (Gn 24:58)."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo la familia de Rebeca al conocer la historia del siervo?",
+       "respuestaCorrecta": "De Jehová ha salido esto",
+       "distractores": [
+        "No podemos decidir sin esperar más",
+        "Consultaremos a otros dioses antes",
+        "Que venga Isaac a conocernos primero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Reconocieron la dirección divina y consintieron.",
+       "pergamino": "Paráfrasis del capítulo 15: Laban y Betuel respondieron: «De Jehová ha salido esto; no podemos hablarte malo ni bueno». Entregaron a Rebeca para ser mujer del hijo de Abrahán."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 24:58):\n«…con este varón? Y ella respondió: Sí, ____.»",
+       "respuestaCorrecta": "iré",
+       "distractores": [
+        "vendré",
+        "volveré",
+        "esperaré"
+       ],
+       "referencia": "Génesis 24:58",
+       "explicacion": "Rebeca creyó que Dios la había elegido para Isaac."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el siervo al conseguir el sí de la familia?",
+       "respuestaCorrecta": "Quiso partir a la mañana siguiente",
+       "distractores": [
+        "Esperó una semana para comprobarlo",
+        "Pidió un nuevo permiso a Abrahán",
+        "Fue a buscar a Isaac para casarlo allí"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Previó la alegría de su amo por el éxito de su misión.",
+       "pergamino": "Paráfrasis del capítulo 15: El siervo, previendo la alegría de su amo por el éxito, no pudo contener su deseo de irse y a la mañana siguiente se pusieron en camino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Génesis 24:67, ¿qué sintió Isaac por Rebeca?",
+       "respuestaCorrecta": "La amó y se consoló",
+       "distractores": [
+        "La temió por ser una extranjera",
+        "La ignoró por un tiempo prolongado",
+        "La envió de regreso a su tierra"
+       ],
+       "referencia": "Génesis 24:67",
+       "explicacion": "Es un cuadro tierno de felicidad doméstica."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final del viaje:",
+       "secuenciaCorrecta": [
+        "Rebeca aceptó partir con el siervo",
+        "La caravana recorrió el camino hasta Beerseba",
+        "Isaac salió a orar y vio llegar los camellos",
+        "Rebeca se cubrió con el velo y Isaac la tomó por esposa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Isaac, a los cuarenta años, aceptó el juicio de su padre.",
+       "pergamino": "Paráfrasis del capítulo 15: Rebeca aceptó el viaje; al llegar, Isaac oraba en el campo. Ella descendió del camello, se cubrió con el velo y Isaac la introdujo en la tienda de su madre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Matrimonio y hogar",
+     "jefe": "EL YUGO DESIGUAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Dos bueyes uncidos a un mismo yugo, tirando cada uno hacia lados opuestos.",
+      "mentira": "«El creyente y el incrédulo pueden vivir en perfecta armonía de propósito.»",
+      "comoVencerlo": "La felicidad del matrimonio depende de la unidad entre los esposos (2 Co 6:14)."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Con quién me casaré es solo asunto mío». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Conviene buscar consejo y dirección",
+       "distractores": [
+        "Los jóvenes no necesitan orientación alguna",
+        "Nadie debe opinar en cuestiones de afecto",
+        "Lo decide solo el impulso del momento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Pocos años de matrimonio bastan para ver el error de una elección apresurada.",
+       "pergamino": "Paráfrasis del capítulo 15: Los jóvenes creen a menudo que solo ellos deciden sus afectos, pero el matrimonio debe considerarse con consejo experimentado, la Biblia como consejera y dirección divina en oración."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 6:14):\n«No os juntéis en ____ con los infieles: porque ¿qué compañía…»",
+       "respuestaCorrecta": "yugo",
+       "distractores": [
+        "pacto",
+        "lazo",
+        "voto"
+       ],
+       "referencia": "2 Corintios 6:14",
+       "explicacion": "No hay concordia entre creyentes e incrédulos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplos ve el capítulo de uniones con quienes no temen a Dios?",
+       "respuestaCorrecta": "Ismael y Lot,",
+       "distractores": [
+        "Isaac y Rebeca, con su gran felicidad",
+        "Jacob y Raquel, con su pacto familiar",
+        "Noé y Sem, con su larga bendición"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "Cada una trajo males por generaciones.",
+       "pergamino": "Paráfrasis del capítulo 15: Abrahán tenía ante sí las consecuencias de su matrimonio con Agar y las de Ismael y Lot: la unión con quienes no temen a Dios arrastra al pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿cómo deben guiar los padres a sus hijos?",
+       "respuestaCorrecta": "Con ejemplo y amor desde la infancia",
+       "distractores": [
+        "Imponiendo su autoridad con severidad",
+        "Dejando que decidan solos todo en la vida",
+        "Alejándolos de toda amistad con otros jóvenes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "La autoridad paterna debe fundarse en el amor y el bienestar.",
+       "pergamino": "Paráfrasis del capítulo 15: Los padres deben guiar los afectos de los jóvenes con enseñanza y ejemplo desde la infancia; su autoridad no es dominio egoísta, sino amor que busca el bienestar de los hijos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se prepara un hogar feliz:",
+       "secuenciaCorrecta": [
+        "Los padres forman el carácter con ejemplo y amor",
+        "Los hijos aprenden obediencia en la casa paterna",
+        "Los jóvenes buscan consejo antes de elegir cónyuge",
+        "El matrimonio llega a ser el verdadero principio del amor"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 15",
+       "explicacion": "El amor verdadero es un principio santo y elevado.",
+       "pergamino": "Paráfrasis del capítulo 15: Un hogar lleno de amor forma jóvenes que respetan el consejo, eligen con cuidado y llegan a un matrimonio donde el amor es el verdadero principio y no el final."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

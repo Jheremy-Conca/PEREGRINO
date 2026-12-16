@@ -10377,6 +10377,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 28,
+   "nombre": "Días de trabajo y de prueba",
+   "nombreCorto": "DÍAS DE PRUEBA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El templo de Diana vencido",
+   "fuente": "Capítulo 28 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "templo",
+   "piezaTexto": "Pablo salió de Éfeso tras el tumulto de Demetrio; el escribano vindicó a los cristianos y Dios guardó a su apóstol, que siguió con ardor hasta Macedonia.",
+   "piezaReferencia": "Hechos 20:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El plan de Pablo",
+     "jefe": "LA FIESTA DE DIANA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una gran fiesta pagana que humilla a los creyentes.",
+      "mentira": "«Los nuevos creyentes no resistirán la burla.»",
+      "comoVencerlo": "Fe firme en medio de la burla y el reproche."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ciudad era el centro de la obra de Pablo por más de tres años?",
+       "respuestaCorrecta": "Éfeso",
+       "distractores": [
+        "Corinto",
+        "Atenas",
+        "Filipos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Desde allí se extendió el evangelio a Asia.",
+       "pergamino": "Paráfrasis del capítulo 28: Éfeso fue el centro de su obra y desde allí el evangelio llegó a toda la provincia de Asia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:21):\n«…estado allá, me será menester ver también á ____.»",
+       "respuestaCorrecta": "Roma",
+       "distractores": [
+        "Atenas",
+        "Antioquía",
+        "Corinto"
+       ],
+       "referencia": "Hechos 19:21",
+       "explicacion": "Después de andada Macedonia y Acaya, me será menester ver también a ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes envió Pablo a Macedonia?",
+       "respuestaCorrecta": "A Timoteo y Erasto",
+       "distractores": [
+        "A Silas y Lucas",
+        "A Tito y Apolos",
+        "A Aquila y Priscila"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Quería quedarse en Éfeso hasta Pentecostés.",
+       "pergamino": "Paráfrasis del capítulo 28: Envió a Timoteo y Erasto, y él decidió permanecer en Éfeso porque la causa allí lo necesitaba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ponía a prueba a los creyentes nuevos en Éfeso?",
+       "respuestaCorrecta": "La gran fiesta anual en honor de Diana",
+       "distractores": [
+        "La visita del César",
+        "Una larga sequía",
+        "Una peste en la ciudad en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Se burlaban de la escuela de Tirano.",
+       "pergamino": "Paráfrasis del capítulo 28: Durante las fiestas de Diana los creyentes eran objeto de ridículo, reproche e insulto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan de Pablo:",
+       "secuenciaCorrecta": [
+        "Se propuso ir a Jerusalén",
+        "Pasaría por Macedonia y Acaya",
+        "Enviaría antes a Timoteo y Erasto",
+        "Después vería también Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Era un plan misionero amplio.",
+       "pergamino": "Paráfrasis del capítulo 28: Se propuso ir a Jerusalén pasando por Macedonia y Acaya, envió antes a Timoteo y Erasto y pensaba luego ver Roma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Demetrio",
+     "jefe": "EL NEGOCIO DE LOS ÍDOLOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Artesanos que temen perder sus ganancias.",
+      "mentira": "«Pablo arruina nuestro negocio y nuestra diosa.»",
+      "comoVencerlo": "Reconocer que el evangelio desenmascara los intereses egoístas."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál era el oficio de Demetrio?",
+       "respuestaCorrecta": "Platero, hacía templecillos de Diana",
+       "distractores": [
+        "Calderero y herrero en aquel momento",
+        "Pescador del lago",
+        "Curtidor de pieles"
+       ],
+       "referencia": "Hechos 19:24",
+       "explicacion": "Daba ganancia a muchos artífices."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:26):\n«…no son dioses los que se hacen con las ____.»",
+       "respuestaCorrecta": "manos",
+       "distractores": [
+        "piedras",
+        "reyes",
+        "fuegos"
+       ],
+       "referencia": "Hechos 19:26",
+       "explicacion": "No son dioses los que se hacen con las ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué afectaba la enseñanza de Pablo a los fabricantes?",
+       "respuestaCorrecta": "Sus ganancias disminuían",
+       "distractores": [
+        "Su salud física",
+        "Su amistad con Roma en aquel momento",
+        "Sus herramientas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Era la verdadera causa del tumulto.",
+       "pergamino": "Paráfrasis del capítulo 28: Los ingresos de artesanos y sacerdotes paganos estaban en peligro, y esa fue la raíz de la oposición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué gritaba la multitud llena de ira?",
+       "respuestaCorrecta": "Grande es Diana de los efesios",
+       "distractores": [
+        "Muera el César",
+        "Libertad para Roma",
+        "Viva Pablo el apóstol en aquel momento"
+       ],
+       "referencia": "Hechos 19:28",
+       "explicacion": "Gritaron casi por dos horas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el tumulto:",
+       "secuenciaCorrecta": [
+        "Demetrio reunió a los artífices",
+        "Les advirtió del peligro para el negocio",
+        "La gente se llenó de ira",
+        "La ciudad se llenó de confusión"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "La pasión creció rápido.",
+       "pergamino": "Paráfrasis del capítulo 28: Demetrio reunió a los artífices, les advirtió del peligro para su negocio, la gente se llenó de ira y la ciudad se confundió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El teatro",
+     "jefe": "LA TURBA SIN RAZÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una multitud confusa que no sabe por qué grita.",
+      "mentira": "«Lo que importa es gritar más fuerte.»",
+      "comoVencerlo": "Dios envió ángeles y amigos a proteger a Pablo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes arrebató la turba en lugar de a Pablo?",
+       "respuestaCorrecta": "A Gayo y Aristarco",
+       "distractores": [
+        "A Timoteo y Erasto",
+        "A Tíquico y Trófimo",
+        "A Silas y Lucas"
+       ],
+       "referencia": "Hechos 19:29",
+       "explicacion": "Eran compañeros de Pablo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:31):\n«…él rogando que no se presentase en el ____.»",
+       "respuestaCorrecta": "teatro",
+       "distractores": [
+        "templo",
+        "palacio",
+        "mercado"
+       ],
+       "referencia": "Hechos 19:31",
+       "explicacion": "Rogaron que no se presentase en el ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los discípulos no dejaron que Pablo fuera al teatro?",
+       "respuestaCorrecta": "Su vida corría gran peligro",
+       "distractores": [
+        "Era día de reposo",
+        "No tenía permiso de Roma en aquel momento",
+        "Estaba enfermo en cama"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Sus amigos de Asia también le rogaron.",
+       "pergamino": "Paráfrasis del capítulo 28: La turba habría descargado su ira contra él y no habría habido posibilidad humana de salvarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Dios por su apóstol?",
+       "respuestaCorrecta": "Envió ángeles para guardarlo",
+       "distractores": [
+        "Lo trasladó a Roma",
+        "Lo hizo invisible a todos en aquel momento",
+        "Lo envió a prisión"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Su hora de morir no había llegado.",
+       "pergamino": "Paráfrasis del capítulo 28: Ángeles de Dios guardaron al apóstol porque aún no era el tiempo de su martirio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rescate de Pablo:",
+       "secuenciaCorrecta": [
+        "Los hermanos lo escondieron",
+        "La turba arrebató a Gayo y Aristarco",
+        "Pablo quiso ir al teatro",
+        "Los discípulos y amigos se lo impidieron"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Dios lo guardó.",
+       "pergamino": "Paráfrasis del capítulo 28: Los hermanos lo escondieron, la turba arrebató a sus compañeros, Pablo quiso ir y los discípulos y amigos se lo impidieron."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El escribano",
+     "jefe": "LA ACUSACIÓN FALSA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un orador que intenta culpar a los cristianos.",
+      "mentira": "«Pablo y sus compañeros son blasfemos y sediciosos.»",
+      "comoVencerlo": "Dios levantó a un magistrado para vindicar al apóstol."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fue el orador elegido por los judíos?",
+       "respuestaCorrecta": "Alejandro el calderero",
+       "distractores": [
+        "Demetrio el platero",
+        "Aristarco el macedonio",
+        "Gayo de Derbe"
+       ],
+       "referencia": "2 Timoteo 4:14",
+       "explicacion": "Más tarde causó mucho daño a Pablo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:35):\n«…diosa Diana, y de la imagen venida de ____?»",
+       "respuestaCorrecta": "Júpiter",
+       "distractores": [
+        "Apolo",
+        "Mercurio",
+        "Venus"
+       ],
+       "referencia": "Hechos 19:35",
+       "explicacion": "La imagen venida de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo el escribano sobre los compañeros de Pablo?",
+       "respuestaCorrecta": "Que no eran sacrílegos ni blasfemos",
+       "distractores": [
+        "Que debían ser castigados",
+        "Que eran enemigos del César en aquel momento",
+        "Que huyeran de la ciudad"
+       ],
+       "referencia": "Hechos 19:37",
+       "explicacion": "Les pidió usar la vía legal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró este final del tumulto?",
+       "respuestaCorrecta": "Otro triunfo del cristianismo sobre el error",
+       "distractores": [
+        "La derrota del evangelio",
+        "El fin de la obra en Asia",
+        "La expulsión de Pablo por Roma en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Dios vindicó a su apóstol.",
+       "pergamino": "Paráfrasis del capítulo 28: Un gran magistrado declaró inocente a Pablo y detuvo a la turba, así que el cristianismo no cobró mala fama."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final del alboroto:",
+       "secuenciaCorrecta": [
+        "El escribano calmó a la gente",
+        "Mostró que no había motivo",
+        "Recordó la vía legal",
+        "Despidió la asamblea"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 28",
+       "explicacion": "Terminó sin daños.",
+       "pergamino": "Paráfrasis del capítulo 28: El escribano calmó a la gente, mostró que no había motivo, recordó la vía legal y despidió la asamblea."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "nombre": "Amonestación y súplica",
+   "nombreCorto": "AMONESTACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La carta a Corinto",
+   "fuente": "Capítulo 29 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Pablo escribió a una iglesia dividida y tentada una carta de reprensión y amor: unidad en Cristo, pureza, y la esperanza segura de la resurrección.",
+   "piezaReferencia": "1 Corintios 15:58",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Una iglesia en peligro",
+     "jefe": "LA CIZAÑA DE CORINTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Malas hierbas sembradas por el enemigo entre el trigo.",
+      "mentira": "«Sin Pablo, nadie los corregirá.»",
+      "comoVencerlo": "Pablo pidió consejo a Dios con lágrimas y escribió con claridad."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo trabajó Pablo en Corinto?",
+       "respuestaCorrecta": "Un año y medio",
+       "distractores": [
+        "Tres meses en aquel momento",
+        "Diez años",
+        "Una semana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Les señaló a Cristo crucificado y resucitado.",
+       "pergamino": "Paráfrasis del capítulo 29: Trabajó entre ellos un año y medio mostrándoles a Cristo crucificado y resucitado como único medio de salvación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 1:2):\n«…santificados en Cristo Jesús, llamados ____, y á todos los que invocan el nombre…»",
+       "respuestaCorrecta": "santos",
+       "distractores": [
+        "justos",
+        "siervos",
+        "sabios"
+       ],
+       "referencia": "1 Corintios 1:2",
+       "explicacion": "A la iglesia de Dios que está en Corinto, llamados ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes informaron a Pablo del estado de la iglesia?",
+       "respuestaCorrecta": "Los de la casa de Cloé",
+       "distractores": [
+        "Los de Aquila y Priscila",
+        "Los enviados de Apolos",
+        "Los de Crispo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Le dijeron que había divisiones.",
+       "pergamino": "Paráfrasis del capítulo 29: Miembros de la casa de Cloé contaron que la iglesia estaba desgarrada por divisiones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocultaba la carta que la iglesia envió a Pablo?",
+       "respuestaCorrecta": "Los graves pecados entre ellos",
+       "distractores": [
+        "Sus ofrendas generosas",
+        "Su deseo de volver a Judea en aquel momento",
+        "Sus conversiones numerosas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "El Espíritu le mostró la verdad.",
+       "pergamino": "Paráfrasis del capítulo 29: La carta pedía consejo en varios asuntos pero callaba los graves pecados, y el Espíritu impresionó a Pablo para ver la verdad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo respondió Pablo:",
+       "secuenciaCorrecta": [
+        "Supo del estado de la iglesia",
+        "Pidió consejo a Dios con lágrimas",
+        "Envió a Tito a preparar el terreno",
+        "Escribió una carta clara y poderosa"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Actuó con sabiduría.",
+       "pergamino": "Paráfrasis del capítulo 29: Pablo supo del estado de la iglesia, pidió consejo a Dios con lágrimas, envió a Tito y escribió una carta clara y poderosa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Unidad en Cristo",
+     "jefe": "EL ESPÍRITU DE DIVISIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Contiendas que parten a la iglesia en bandos.",
+      "mentira": "«Cada uno tiene derecho a su propia opinión.»",
+      "comoVencerlo": "Unirse en una misma mente en torno a Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Pablo a los hermanos de Corinto?",
+       "respuestaCorrecta": "Que hablaran una misma cosa y no hubiera divisiones",
+       "distractores": [
+        "Que eligieran un solo maestro y siguieran solo a él",
+        "Que se separaran en grupos pequeños y fieles a su guía",
+        "Que dejaran la sinagoga y el culto antiguo por completo"
+       ],
+       "referencia": "1 Corintios 1:10",
+       "explicacion": "Por el nombre de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 3:9):\n«Porque nosotros, ____ somos de Dios; y vosotros labranza de…»",
+       "respuestaCorrecta": "coadjutores",
+       "distractores": [
+        "maestros de la ley",
+        "dueños de la obra",
+        "jueces de todos"
+       ],
+       "referencia": "1 Corintios 3:9",
+       "explicacion": "Nosotros somos ___ de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se describió Pablo a sí mismo en su obra?",
+       "respuestaCorrecta": "Como perito arquitecto que puso el fundamento",
+       "distractores": [
+        "Como el dueño de la obra",
+        "Como un juez de la iglesia desde el principio",
+        "Como un soldado de Roma"
+       ],
+       "referencia": "1 Corintios 3:10",
+       "explicacion": "Otros edifican encima."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibieron los sinceros la reprensión de Pablo?",
+       "respuestaCorrecta": "Como expresión del pensamiento de Cristo",
+       "distractores": [
+        "Como un simple consejo humano en aquel momento",
+        "Como una opinión personal",
+        "Como una amenaza de Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Fue escrita bajo inspiración.",
+       "pergamino": "Paráfrasis del capítulo 29: Aunque no recibió nueva revelación para esa ocasión, los que buscaban la luz aceptaron su mensaje como inspirado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado a la unidad:",
+       "secuenciaCorrecta": [
+        "Pablo mencionó las contiendas",
+        "Pidió una misma mente",
+        "Recordó que son coadjutores de Dios",
+        "Los señaló de nuevo a Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Cristo es el centro.",
+       "pergamino": "Paráfrasis del capítulo 29: Pablo mencionó las contiendas, pidió una misma mente, recordó que son coadjutores de Dios y los señaló a Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La levadura",
+     "jefe": "EL PECADO TOLERADO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "El mal permitido que contamina toda la masa.",
+      "mentira": "«Un poco de pecado no daña a nadie.»",
+      "comoVencerlo": "Quitar la levadura vieja y vivir con pureza."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra la levadura en 1 Corintios?",
+       "respuestaCorrecta": "Que un poco de mal leuda toda la masa",
+       "distractores": [
+        "Que el pan es bueno",
+        "Que la fiesta es larga",
+        "Que la masa es abundante en aquel momento"
+       ],
+       "referencia": "1 Corintios 5:6",
+       "explicacion": "Un solo pecado contamina."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 5:7):\n«…como sois sin levadura: porque nuestra ____, que es Cristo, fué sacrificada por…»",
+       "respuestaCorrecta": "pascua",
+       "distractores": [
+        "ofrenda",
+        "cordero",
+        "semana"
+       ],
+       "referencia": "1 Corintios 5:7",
+       "explicacion": "Nuestra ___, que es Cristo, fue sacrificada por nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué problema había entre hermanos de Corinto?",
+       "respuestaCorrecta": "Se llevaban a juicio ante los injustos",
+       "distractores": [
+        "No se saludaban",
+        "No cantaban juntos",
+        "Eran demasiado pocos desde el principio"
+       ],
+       "referencia": "1 Corintios 6:1",
+       "explicacion": "Cristo dio otro camino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Cristo cuando un hermano peca contra ti?",
+       "respuestaCorrecta": "Hablar con él a solas primero",
+       "distractores": [
+        "Acusarlo públicamente en aquel momento",
+        "Callar para siempre",
+        "Llevarlo ante el juez"
+       ],
+       "referencia": "Mateo 18:15",
+       "explicacion": "Luego con testigos y la iglesia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de Cristo:",
+       "secuenciaCorrecta": [
+        "Hablarle a solas",
+        "Llevar uno o dos testigos",
+        "Decirlo a la iglesia",
+        "Tratarlo como a un extraño si no oye"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "Es el orden del Salvador.",
+       "pergamino": "Paráfrasis del capítulo 29: Se habla a solas, luego con testigos, después a la iglesia y, si no oye, se le trata como a un extraño."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Templo y esperanza",
+     "jefe": "LA CARNE Y LA MUERTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pasiones que dominan el cuerpo y el temor al sepulcro.",
+      "mentira": "«El cuerpo es solo tuyo y todo termina en la tumba.»",
+      "comoVencerlo": "Glorificar a Dios en el cuerpo y esperar la resurrección."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es el cuerpo del creyente?",
+       "respuestaCorrecta": "Templo del Espíritu Santo",
+       "distractores": [
+        "Un asunto privado",
+        "Una casa temporal",
+        "Un instrumento del César en aquel momento"
+       ],
+       "referencia": "1 Corintios 6:19",
+       "explicacion": "No es suyo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 6:20):\n«Porque comprados sois por ____: glorificad pues á Dios en vuestro cuerpo…»",
+       "respuestaCorrecta": "precio",
+       "distractores": [
+        "premio",
+        "pacto",
+        "pecado"
+       ],
+       "referencia": "1 Corintios 6:20",
+       "explicacion": "Comprados sois por ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es Cristo resucitado según Pablo?",
+       "respuestaCorrecta": "Primicias de los que durmieron",
+       "distractores": [
+        "El último de los profetas en aquel momento",
+        "Un maestro sabio",
+        "Un ejemplo de bondad"
+       ],
+       "referencia": "1 Corintios 15:20",
+       "explicacion": "Garantiza la resurrección."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cerró Pablo su carta en cuanto al trabajo?",
+       "respuestaCorrecta": "Estad firmes, que vuestro trabajo no es vano",
+       "distractores": [
+        "Dejad toda obra y esperad",
+        "Volved a vuestro oficio antiguo en aquel momento",
+        "Esperad en silencio sin obrar"
+       ],
+       "referencia": "1 Corintios 15:58",
+       "explicacion": "Una exhortación final."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la esperanza del creyente:",
+       "secuenciaCorrecta": [
+        "Cristo resucitó primero",
+        "Los santos duermen en la tumba",
+        "Suena la trompeta final",
+        "Los muertos serán levantados incorruptibles"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 29",
+       "explicacion": "La muerte será vencida.",
+       "pergamino": "Paráfrasis del capítulo 29: Cristo resucitó primero, los santos duermen, suena la trompeta final y los muertos serán levantados incorruptibles."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "nombre": "Llamamiento a alcanzar una norma más alta",
+   "nombreCorto": "NORMA MÁS ALTA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La corona incorruptible",
+   "fuente": "Capítulo 30 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Pablo comparó la vida cristiana con las carreras de Corinto: disciplina, renuncia y esfuerzo constante para alcanzar una corona incorruptible.",
+   "piezaReferencia": "1 Corintios 9:25",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El estadio de Corinto",
+     "jefe": "LA CARRERA PEDESTRE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una carrera antigua que exigía dominio total.",
+      "mentira": "«Para ganar basta con ser veloz.»",
+      "comoVencerlo": "Entrenarse con disciplina y reglas estrictas."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué carreras eran las más antiguas y estimadas entre los griegos?",
+       "respuestaCorrecta": "Las carreras pedestres",
+       "distractores": [
+        "Las luchas con fieras",
+        "Los combates de barcos",
+        "Las carreras de carros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Las veían reyes y nobles.",
+       "pergamino": "Paráfrasis del capítulo 30: Entre los juegos griegos y romanos, las carreras pedestres eran las más antiguas y estimadas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 9:25):\n«…una corona corruptible; mas nosotros, ____.»",
+       "respuestaCorrecta": "incorruptible",
+       "distractores": [
+        "pasajera y breve",
+        "dorada y brillante",
+        "laureada y hermosa"
+       ],
+       "referencia": "1 Corintios 9:25",
+       "explicacion": "Ellos, para recibir una corona corruptible; mas nosotros, ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debían hacer los competidores antes de correr?",
+       "respuestaCorrecta": "Someterse a un severo entrenamiento",
+       "distractores": [
+        "Descansar mucho",
+        "Comer sin límites desde el principio",
+        "Dormir a mediodía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Cuidaban su vigor físico.",
+       "pergamino": "Paráfrasis del capítulo 30: Debían someterse a entrenamiento estricto y evitar toda complacencia del apetito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibía el vencedor en el estadio?",
+       "respuestaCorrecta": "Una corona de laurel y una palma",
+       "distractores": [
+        "Una espada de oro en aquel momento",
+        "Una casa en Roma",
+        "Un cargo de juez"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "El premio era perecedero.",
+       "pergamino": "Paráfrasis del capítulo 30: El juez le otorgaba una corona de laurel y una palma en la mano derecha."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la carrera griega:",
+       "secuenciaCorrecta": [
+        "Se proclamaban los nombres",
+        "Se establecían las reglas",
+        "Todos partían juntos",
+        "El juez daba el premio al vencedor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Así se decidía el campeón.",
+       "pergamino": "Paráfrasis del capítulo 30: Se proclamaban los nombres, se establecían las reglas, todos partían juntos y el juez daba el premio al vencedor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Disciplina",
+     "jefe": "EL APETITO SIN FRENO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una pasión que debilita al corredor cristiano.",
+      "mentira": "«Cuídate poco, nadie te juzga.»",
+      "comoVencerlo": "Someter apetitos y pasiones a la voluntad de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo de la manera en que corría?",
+       "respuestaCorrecta": "No como a cosa incierta",
+       "distractores": [
+        "Sin rumbo y sin meta en aquel momento",
+        "Con descanso diario",
+        "Solo en domingo"
+       ],
+       "referencia": "1 Corintios 9:26",
+       "explicacion": "Corría con propósito."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 9:27):\n«Antes hiero mi cuerpo, y lo pongo en ____; no sea que, habiendo predicado á otros,…»",
+       "respuestaCorrecta": "servidumbre",
+       "distractores": [
+        "libertad total ahora",
+        "descanso permanente",
+        "reposo absoluto ya"
+       ],
+       "referencia": "1 Corintios 9:27",
+       "explicacion": "Hiero mi cuerpo, y lo pongo en ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacer el cristiano con todo peso que estorba?",
+       "respuestaCorrecta": "Dejarlo y correr con paciencia",
+       "distractores": [
+        "Llevarlo con orgullo en aquel momento",
+        "Esconderlo",
+        "Venderlo"
+       ],
+       "referencia": "Hebreos 12:1",
+       "explicacion": "Poniendo los ojos en Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pesos debe dejar el cristiano?",
+       "respuestaCorrecta": "Envidia, malicia, malos pensamientos y codicia",
+       "distractores": [
+        "Sus estudios bíblicos y sus oraciones diarias de siempre",
+        "Su trabajo honrado y su servicio a los demás siempre",
+        "Su familia, sus amigos y todos sus vínculos queridos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Para correr con éxito.",
+       "pergamino": "Paráfrasis del capítulo 30: La envidia, la malicia, los malos pensamientos, las malas palabras y la codicia estorban la carrera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación cristiana:",
+       "secuenciaCorrecta": [
+        "Entregar el corazón a Dios",
+        "Someter apetitos a la razón iluminada",
+        "Dejar todo peso y pecado",
+        "Correr con paciencia hacia Jesús"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Es un camino de disciplina.",
+       "pergamino": "Paráfrasis del capítulo 30: Se entrega el corazón, se someten los apetitos, se dejan los pesos y se corre con paciencia hacia Jesús."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El blanco",
+     "jefe": "LA FALSA CARRERA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión de profesión sin comunión con Dios.",
+      "mentira": "«Predicar a otros te asegura la salvación.»",
+      "comoVencerlo": "Mantener el blanco: la justicia de Dios por la fe."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué teme Pablo si no vive lo que predica?",
+       "respuestaCorrecta": "Venir a ser reprobado",
+       "distractores": [
+        "Perder su oficio",
+        "Quedar sin discípulos",
+        "Perder la ciudadanía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "No basta predicar a otros.",
+       "pergamino": "Paráfrasis del capítulo 30: Entendía que si no cumplía en su vida lo que enseñaba, sus labores por otros no valdrían."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Filipenses 3:14):\n«Prosigo al ____, al premio de la soberana vocación de Dios en Cristo Jesús.»",
+       "respuestaCorrecta": "blanco",
+       "distractores": [
+        "reposo",
+        "camino",
+        "tesoro"
+       ],
+       "referencia": "Filipenses 3:14",
+       "explicacion": "Prosigo al ___, al premio de la soberana vocación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué justicia buscaba Pablo?",
+       "respuestaCorrecta": "La que es de Dios por la fe",
+       "distractores": [
+        "La que viene de la ley en aquel momento",
+        "La que da el mundo",
+        "La que otorga Roma"
+       ],
+       "referencia": "Filipenses 3:9",
+       "explicacion": "Era su blanco constante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién puede ganar la corona inmortal?",
+       "respuestaCorrecta": "Todo el que viva conforme a Cristo por la gracia",
+       "distractores": [
+        "Solo el más veloz y el más fuerte de todos ellos",
+        "Solo los líderes y los más reconocidos de todos",
+        "Únicamente quien nunca haya cometido errores en su vida"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "No hay chasco para el perseverante.",
+       "pergamino": "Paráfrasis del capítulo 30: En la carrera cristiana nadie que cumpla las condiciones se chasqueará, ni el santo más débil."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la meta del apóstol:",
+       "secuenciaCorrecta": [
+        "Pablo se sometió a disciplina",
+        "No corrió como a cosa incierta",
+        "Mantuvo el blanco delante",
+        "Esperó la corona incorruptible"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Persistió hasta el fin.",
+       "pergamino": "Paráfrasis del capítulo 30: Pablo se sometió a disciplina, no corrió a lo incierto, mantuvo el blanco y esperó la corona incorruptible."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Lección de Israel",
+     "jefe": "LA CONFIANZA PROPIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La seguridad de quien cree que no puede caer.",
+      "mentira": "«Ya estás firme, no necesitas vigilar.»",
+      "comoVencerlo": "Velar, orar y confiar en el Dios fiel."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Pablo del antiguo Israel?",
+       "respuestaCorrecta": "Que todos estuvieron bajo la nube y pasaron el mar",
+       "distractores": [
+        "Que nadie salió de Egipto con vida ni con fe alguna",
+        "Que todos vieron a Moisés cara a cara siempre y sin velo",
+        "Que todos viajaron juntos a Roma por el mar abierto"
+       ],
+       "referencia": "1 Corintios 10:1",
+       "explicacion": "Fueron guiados y aun así cayeron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 10:12):\n«Así que, el que piensa estar firme, mire no ____.»",
+       "respuestaCorrecta": "caiga",
+       "distractores": [
+        "duerma",
+        "tarde",
+        "falle"
+       ],
+       "referencia": "1 Corintios 10:12",
+       "explicacion": "El que piensa estar firme, mire no ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa da Dios en la tentación?",
+       "respuestaCorrecta": "Una salida para poder aguantar",
+       "distractores": [
+        "Un aviso de angustia en aquel momento",
+        "Un descanso forzoso",
+        "Un viaje largo"
+       ],
+       "referencia": "1 Corintios 10:13",
+       "explicacion": "Es fiel y no nos deja solos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué necesitaban más los corintios?",
+       "respuestaCorrecta": "Una experiencia más profunda con Dios",
+       "distractores": [
+        "Más ceremonias y más edificios sagrados",
+        "Más debates entre los maestros de la iglesia",
+        "Más honores y más títulos en la comunidad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Querían ver su gloria.",
+       "pergamino": "Paráfrasis del capítulo 30: Pablo deseaba que fueran llenos de toda la plenitud de Dios y prosiguieran hasta la plenitud de la fe."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia de Pablo:",
+       "secuenciaCorrecta": [
+        "Israel fue guiado por la nube",
+        "Pasó el mar milagrosamente",
+        "Muchos cayeron en el desierto",
+        "Los corintios debían velar"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 30",
+       "explicacion": "Es una lección viva.",
+       "pergamino": "Paráfrasis del capítulo 30: Israel fue guiado por la nube, pasó el mar, muchos cayeron en el desierto y los corintios debían velar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

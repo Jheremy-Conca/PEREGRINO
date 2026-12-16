@@ -5781,6 +5781,1156 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 16,
+   "nombre": "El evangelio en Antioquía",
+   "nombreCorto": "EL EVANGELIO EN ANTIOQUÍA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El nombre de cristianos",
+   "fuente": "Capítulo 16 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "En la lujosa Antioquía el evangelio fue recibido con gozo; Bernabé trajo a Pablo, los discípulos fueron llamados cristianos y la iglesia envió a sus misioneros.",
+   "piezaReferencia": "Hechos 11:26",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La ciudad del placer",
+     "jefe": "EL LUJO Y EL VICIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una gran ciudad de comercio, comodidad y placer.",
+      "mentira": "«Aquí nadie quiere oír del evangelio.»",
+      "comoVencerlo": "Discípulos anónimos llevaron el mensaje a Antioquía."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Antioquía en tiempos de los apóstoles?",
+       "respuestaCorrecta": "Una ciudad de lujo y vicio",
+       "distractores": [
+        "Una aldea humilde de pastores",
+        "Un centro de estudios judíos",
+        "Una fortaleza militar de Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Era capital de Siria y punto de reunión.",
+       "pergamino": "Paráfrasis del capítulo 16: Era un populoso centro de comercio que llegó a ser ciudad de lujo y vicio, atractiva por su comodidad y riqueza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 11:21):\n«Y la mano del Señor era con ellos: y creyendo, gran número se ____ al Señor.»",
+       "respuestaCorrecta": "convirtió",
+       "distractores": [
+        "negó",
+        "alejó",
+        "volvió a pie"
+       ],
+       "referencia": "Hechos 11:21",
+       "explicacion": "Creyendo, gran número se ___ al Señor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes predicaron primero en Antioquía?",
+       "respuestaCorrecta": "Discípulos de Chipre y Cirene",
+       "distractores": [
+        "Los apóstoles de Jerusalén en aquel momento",
+        "Pablo y Bernabé",
+        "Pedro y Juan"
+       ],
+       "referencia": "Hechos 11:20",
+       "explicacion": "Hablaron a los griegos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró que Dios obraba con ellos?",
+       "respuestaCorrecta": "La mano del Señor era con ellos",
+       "distractores": [
+        "Un terremoto sacudió la ciudad en aquel momento",
+        "Los muros del templo cayeron",
+        "Un ángel apareció en la plaza"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Su labor produjo fruto.",
+       "pergamino": "Paráfrasis del capítulo 16: La mano del Señor era con ellos y gran número creyó y se convirtió."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la llegada del evangelio:",
+       "secuenciaCorrecta": [
+        "La persecución dispersó a los discípulos",
+        "Algunos llegaron hasta Antioquía",
+        "Anunciaron a Jesús a los griegos",
+        "Gran número se convirtió"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "La obra creció.",
+       "pergamino": "Paráfrasis del capítulo 16: La persecución dispersó a los discípulos, algunos llegaron a Antioquía, anunciaron a Jesús y gran número se convirtió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Bernabé busca a Pablo",
+     "jefe": "LA SOLEDAD DEL OBRERO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un obrero que lleva solo una obra que crece.",
+      "mentira": "«Hazlo todo tú solo, sin ayuda.»",
+      "comoVencerlo": "Bernabé buscó un compañero en Pablo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién enviaron desde Jerusalén a Antioquía?",
+       "respuestaCorrecta": "A Bernabé",
+       "distractores": [
+        "A Pedro",
+        "A Santiago",
+        "A Felipe"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Vio la gracia de Dios y se regocijó.",
+       "pergamino": "Paráfrasis del capítulo 16: Vio la gracia de Dios y se regocijó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 11:26):\n«…gente; y los discípulos fueron llamados ____ primeramente en Antioquía.»",
+       "respuestaCorrecta": "Cristianos",
+       "distractores": [
+        "Nazarenos",
+        "Galileos",
+        "Discípulos"
+       ],
+       "referencia": "Hechos 11:26",
+       "explicacion": "Los discípulos fueron llamados ___ primeramente en Antioquía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A dónde fue Bernabé a buscar ayuda?",
+       "respuestaCorrecta": "A Tarso, en busca de Pablo",
+       "distractores": [
+        "A Jerusalén, en busca de Pedro",
+        "A Damasco, en busca de Ananías",
+        "A Chipre, en busca de Marcos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Pablo trabajaba en Siria y Cilicia.",
+       "pergamino": "Paráfrasis del capítulo 16: Bernabé fue a Tarso, encontró a Pablo y lo persuadió a volver con él como compañero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo trabajaron juntos en Antioquía?",
+       "respuestaCorrecta": "Todo un año",
+       "distractores": [
+        "Seis meses en aquel momento",
+        "Cinco años",
+        "Una semana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Enseñaron a mucha gente.",
+       "pergamino": "Paráfrasis del capítulo 16: Durante un año trabajaron unidos en fiel ministerio, enseñando a mucha gente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el trabajo en Antioquía:",
+       "secuenciaCorrecta": [
+        "Bernabé llegó y se regocijó",
+        "Fue a Tarso en busca de Pablo",
+        "Pablo volvió con él",
+        "Trabajaron juntos un año"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "La obra prosperó.",
+       "pergamino": "Paráfrasis del capítulo 16: Bernabé llegó y se regocijó, fue a Tarso, Pablo volvió con él y trabajaron un año."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El nombre de cristianos",
+     "jefe": "EL NOMBRE VERGONZOSO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un título que otros dan para despreciar.",
+      "mentira": "«Cristiano es un nombre para avergonzarse.»",
+      "comoVencerlo": "El nombre vino porque Cristo era el tema de su vida."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los llamaron cristianos?",
+       "respuestaCorrecta": "Porque Cristo era el tema de su predicación",
+       "distractores": [
+        "Porque seguían una escuela filosófica en aquel momento",
+        "Porque venían de Cristo, una ciudad",
+        "Porque tenían un cargo especial"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Hablaban de su vida y sufrimientos.",
+       "pergamino": "Paráfrasis del capítulo 16: Se les dio el nombre porque Cristo era el tema principal de su predicación, enseñanza y conversación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 4:16):\n«Pero si alguno padece como ____, no se avergüence; antes glorifique…»",
+       "respuestaCorrecta": "Cristiano",
+       "distractores": [
+        "pecador",
+        "forastero",
+        "discípulo"
+       ],
+       "referencia": "1 Pedro 4:16",
+       "explicacion": "Si alguno padece como ___, no se avergüence."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De quién fue el nombre, según el libro?",
+       "respuestaCorrecta": "De Dios, un nombre real",
+       "distractores": [
+        "De los paganos solamente",
+        "De los judíos de Jerusalén",
+        "De Pablo y Bernabé"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Se da a todos los que se unen con Cristo.",
+       "pergamino": "Paráfrasis del capítulo 16: Fue Dios el que les dio el nombre de cristianos; es un nombre real para los unidos con Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra en nosotros Dios?",
+       "respuestaCorrecta": "El querer como el hacer",
+       "distractores": [
+        "Solo el hacer",
+        "Solo el creer",
+        "Solo el pensar en aquel momento"
+       ],
+       "referencia": "Filipenses 2:13",
+       "explicacion": "Por su buena voluntad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el testimonio de Antioquía:",
+       "secuenciaCorrecta": [
+        "Hablaban de la vida de Cristo",
+        "Recordaban su pasión y resurrección",
+        "Oraban al Padre por medio de él",
+        "Los paganos los llamaron cristianos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Su vida lo mostraba.",
+       "pergamino": "Paráfrasis del capítulo 16: Hablaban de la vida de Cristo, recordaban su pasión y resurrección, oraban al Padre y los llamaron cristianos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Obreros en la gran ciudad",
+     "jefe": "LA IGLESIA QUE DELEGA TODO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una idea de que solo los pastores pueden alcanzar la ciudad.",
+      "mentira": "«Deja la obra a los ministros.»",
+      "comoVencerlo": "Todos los miembros deben trabajar por las almas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién debe trabajar por las almas en las ciudades?",
+       "respuestaCorrecta": "Los miembros usando sus talentos",
+       "distractores": [
+        "Solo los pastores ordenados en aquel momento",
+        "Solo los ancianos",
+        "Solo los diáconos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Dios llama a muchos más.",
+       "pergamino": "Paráfrasis del capítulo 16: Dios quiere que los miembros que viven en las ciudades usen sus talentos trabajando por las almas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 11:23):\n«…exhortó á todos á que permaneciesen en el ____ del corazón en el Señor.»",
+       "respuestaCorrecta": "propósito",
+       "distractores": [
+        "camino",
+        "deber",
+        "consejo firme"
+       ],
+       "referencia": "Hechos 11:23",
+       "explicacion": "Exhortó a todos a permanecer en el ___ del corazón en el Señor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes llama Dios, además de los ministros?",
+       "respuestaCorrecta": "A médicos, enfermeros, colportores y laicos",
+       "distractores": [
+        "Solo a profesionales en arte en aquel momento",
+        "Solo a los jóvenes",
+        "Solo a los extranjeros"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Para las ciudades sin amonestar.",
+       "pergamino": "Paráfrasis del capítulo 16: Llama a médicos, enfermeros, colportores, obreros bíblicos y laicos consagrados para las ciudades."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué convicción reforzó en Pablo el trabajo en Antioquía?",
+       "respuestaCorrecta": "Su llamado a los gentiles",
+       "distractores": [
+        "Su cargo en el Sanedrín en aquel momento",
+        "Su regreso a Jerusalén",
+        "Su futuro como escritor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Dios lo había escogido.",
+       "pergamino": "Paráfrasis del capítulo 16: Las labores en Antioquía le fortalecieron en su convicción de que Dios le llamó a una obra especial entre los gentiles."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado de Pablo:",
+       "secuenciaCorrecta": [
+        "Cristo lo escogió en Damasco",
+        "Ananías le confirmó el llamado",
+        "Bernabé lo trajo a Antioquía",
+        "La iglesia lo apartó para la obra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 16",
+       "explicacion": "Se preparaba su misión.",
+       "pergamino": "Paráfrasis del capítulo 16: Cristo lo escogió, Ananías lo confirmó, Bernabé lo trajo a Antioquía y la iglesia lo apartó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "nombre": "Heraldos del evangelio",
+   "nombreCorto": "HERALDOS DEL EVANGELIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La trompeta de Chipre",
+   "fuente": "Capítulo 17 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Pablo y Bernabé, enviados por el Espíritu, vencieron al mago Elimas en Chipre, afrontaron el desánimo de Marcos y llevaron el evangelio a Antioquía de Pisidia.",
+   "piezaReferencia": "Hechos 13:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Enviados por el Espíritu",
+     "jefe": "LA INCOMODIDAD DEL CAMINO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una tentación de quedarse donde hay comodidad.",
+      "mentira": "«Quédate en Antioquía: el viaje es peligroso.»",
+      "comoVencerlo": "El Espíritu apartó a Bernabé y Saulo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién apartó a Bernabé y a Saulo?",
+       "respuestaCorrecta": "El Espíritu Santo",
+       "distractores": [
+        "Los apóstoles de Jerusalén",
+        "El sumo sacerdote",
+        "El procónsul de Chipre"
+       ],
+       "referencia": "Hechos 13:2",
+       "explicacion": "Mientras ayunaban y ministraban."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 13:3):\n«Entonces habiendo ____ y orado, y puesto las manos encima de ellos, despidiéronlos.»",
+       "respuestaCorrecta": "ayunado",
+       "distractores": [
+        "cantado",
+        "predicado",
+        "esperado"
+       ],
+       "referencia": "Hechos 13:3",
+       "explicacion": "Habiendo ___ y orado, les impusieron las manos y los despidieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A dónde fueron primero?",
+       "respuestaCorrecta": "A Chipre",
+       "distractores": [
+        "A Roma",
+        "A Atenas",
+        "A Éfeso"
+       ],
+       "referencia": "Hechos 4:36",
+       "explicacion": "Bernabé era natural de allí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién los acompañó como ayudante?",
+       "respuestaCorrecta": "Juan Marcos",
+       "distractores": [
+        "Timoteo en aquel momento",
+        "Silas",
+        "Lucas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Pariente de Bernabé.",
+       "pergamino": "Paráfrasis del capítulo 17: Los acompañó Juan Marcos, pariente de Bernabé, cuya madre tenía su casa abierta en Jerusalén."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo del viaje:",
+       "secuenciaCorrecta": [
+        "La iglesia ayunó y oró",
+        "Pusieron las manos sobre ellos",
+        "Descendieron a Seleucia",
+        "Navegaron a Chipre"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Fue su primer viaje.",
+       "pergamino": "Paráfrasis del capítulo 17: La iglesia ayunó y oró, les puso las manos, descendieron a Seleucia y navegaron a Chipre."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Elimas el encantador",
+     "jefe": "EL HECHICERO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un mago que quiere apartar al procónsul de la fe.",
+      "mentira": "«No escuches a esos hombres: son engañadores.»",
+      "comoVencerlo": "Pablo reprendió a Elimas y fue cegado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quería Elimas?",
+       "respuestaCorrecta": "Apartar al procónsul de la fe",
+       "distractores": [
+        "Ayudar a Pablo en la predicación",
+        "Ser bautizado en Chipre",
+        "Dirigir una escuela de magia"
+       ],
+       "referencia": "Hechos 13:8",
+       "explicacion": "Resistía a los apóstoles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 13:10):\n«Dijo: Oh, lleno de todo ____ y de toda maldad, hijo del diablo, enemigo…»",
+       "respuestaCorrecta": "engaño",
+       "distractores": [
+        "poder",
+        "honor",
+        "temeridad"
+       ],
+       "referencia": "Hechos 13:10",
+       "explicacion": "Oh, lleno de todo ___ y de toda maldad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le sucedió a Elimas?",
+       "respuestaCorrecta": "Quedó ciego por un tiempo",
+       "distractores": [
+        "Quedó mudo para siempre",
+        "Fue desterrado de Chipre en aquel momento",
+        "Fue encarcelado"
+       ],
+       "referencia": "Hechos 13:11",
+       "explicacion": "Fue una ceguera temporal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el procónsul al verlo?",
+       "respuestaCorrecta": "Creyó, maravillado de la doctrina",
+       "distractores": [
+        "Echó a los apóstoles de la isla en aquel momento",
+        "Se burló de lo sucedido",
+        "Pidió más pruebas"
+       ],
+       "referencia": "Hechos 13:12",
+       "explicacion": "Sergio Paulo era varón prudente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro en Pafos:",
+       "secuenciaCorrecta": [
+        "Elimas resistió a los apóstoles",
+        "Pablo lo reprendió lleno del Espíritu",
+        "Elimas quedó ciego",
+        "El procónsul creyó"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Satanás perdió.",
+       "pergamino": "Paráfrasis del capítulo 17: Elimas resistió, Pablo lo reprendió lleno del Espíritu, Elimas quedó ciego y el procónsul creyó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La deserción de Marcos",
+     "jefe": "EL DESALIENTO DEL OBRERO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un temor que hace retroceder ante el peligro.",
+      "mentira": "«El camino es demasiado duro: vuelve atrás.»",
+      "comoVencerlo": "Bernabé creyó en Marcos y Dios lo transformó."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Marcos en Perge?",
+       "respuestaCorrecta": "Volvió a Jerusalén por temor",
+       "distractores": [
+        "Se casó con una conversa en aquel momento",
+        "Se quedó a predicar solo",
+        "Se unió a los romanos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "No supo soportar las durezas.",
+       "pergamino": "Paráfrasis del capítulo 17: Abrumado por el temor y el desaliento, perdió valor y volvió a Jerusalén."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 13:52):\n«Y los discípulos estaban llenos de ____, y del Espíritu Santo.»",
+       "respuestaCorrecta": "gozo",
+       "distractores": [
+        "luz",
+        "honor",
+        "temor"
+       ],
+       "referencia": "Hechos 13:52",
+       "explicacion": "Los discípulos estaban llenos de ___, y del Espíritu Santo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo juzgó Pablo a Marcos?",
+       "respuestaCorrecta": "Con severidad por un tiempo",
+       "distractores": [
+        "Con total indiferencia en aquel momento",
+        "Con perdón inmediato",
+        "Con admiración"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Bernabé lo excusaba.",
+       "pergamino": "Paráfrasis del capítulo 17: Pablo lo juzgó desfavorable y severamente por un tiempo, mientras Bernabé se inclinaba a excusarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué resultó de la paciencia de Bernabé?",
+       "respuestaCorrecta": "Marcos fue un valioso obrero",
+       "distractores": [
+        "Marcos abandonó la fe",
+        "Marcos fundó una iglesia en Roma",
+        "Marcos fue desterrado"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Pablo se reconcilió con él.",
+       "pergamino": "Paráfrasis del capítulo 17: Bajo la enseñanza de Bernabé, Marcos se transformó en valioso obrero y Pablo se reconcilió con él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Marcos:",
+       "secuenciaCorrecta": [
+        "Quiso acompañar a los apóstoles",
+        "Se desalentó en el camino",
+        "Volvió a Jerusalén",
+        "Se transformó en valioso obrero"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Dios lo restauró.",
+       "pergamino": "Paráfrasis del capítulo 17: Quiso acompañarlos, se desalentó, volvió a Jerusalén y más tarde fue un valioso obrero."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Antioquía de Pisidia",
+     "jefe": "EL PREJUICIO JUDÍO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Judíos incrédulos que cierran la puerta a los gentiles.",
+      "mentira": "«La salvación es solo para Israel.»",
+      "comoVencerlo": "Los apóstoles se volvieron a los gentiles."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje anunció Pablo en la sinagoga?",
+       "respuestaCorrecta": "El perdón de pecados por medio de Jesús",
+       "distractores": [
+        "La caída de Roma",
+        "La reconstrucción del templo en aquel momento",
+        "La ley de los sacrificios"
+       ],
+       "referencia": "Hechos 13:38",
+       "explicacion": "Predicó con denuedo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 13:47):\n«…el Señor, diciendo: Te he puesto para ____ de los Gentiles, para que seas salud…»",
+       "respuestaCorrecta": "luz",
+       "distractores": [
+        "paz",
+        "fe",
+        "vida"
+       ],
+       "referencia": "Hechos 13:47",
+       "explicacion": "Te he puesto para ___ de los gentiles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los apóstoles tras el rechazo?",
+       "respuestaCorrecta": "Se volvieron a los gentiles",
+       "distractores": [
+        "Volvieron a Jerusalén en aquel momento",
+        "Callaron en la ciudad",
+        "Pidieron ayuda a Roma"
+       ],
+       "referencia": "Hechos 13:46",
+       "explicacion": "Los gentiles se alegraron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los judíos incrédulos?",
+       "respuestaCorrecta": "Incitaron a una persecución y los echaron",
+       "distractores": [
+        "Se convirtieron en masa",
+        "Pidieron perdón a los apóstoles en aquel momento",
+        "Les dieron una ofrenda"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "Concitaron mujeres y principales.",
+       "pergamino": "Paráfrasis del capítulo 17: Incitaron a mujeres piadosas y a los principales de la ciudad, levantaron persecución y los echaron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la predicación en Pisidia:",
+       "secuenciaCorrecta": [
+        "Pablo predicó en la sinagoga",
+        "Los judíos rechazaron el mensaje",
+        "Se volvieron a los gentiles",
+        "Los discípulos quedaron llenos de gozo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 17",
+       "explicacion": "El mensaje avanzó.",
+       "pergamino": "Paráfrasis del capítulo 17: Pablo predicó, los judíos rechazaron, se volvieron a los gentiles y los discípulos quedaron gozosos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "nombre": "La predicación entre los paganos",
+   "nombreCorto": "LA PREDICACIÓN ENTRE LOS PAGANOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El Dios vivo de Listra",
+   "fuente": "Capítulo 18 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "En Iconio y Listra Pablo y Bernabé afrontaron oposición, sanaron a un lisiado, rechazaron ser adorados y organizaron iglesias al volver de su primer viaje.",
+   "piezaReferencia": "Hechos 14:15",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Iconio",
+     "jefe": "LA ENVIDIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un odio que corrompe los ánimos contra los hermanos.",
+      "mentira": "«Hay que callarlos con falsas acusaciones.»",
+      "comoVencerlo": "Los apóstoles perseveraron y Dios confirmó su palabra."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Iconio a la predicación?",
+       "respuestaCorrecta": "Creyó una gran multitud de judíos y griegos",
+       "distractores": [
+        "Los apóstoles fueron apedreados enseguida en aquel momento",
+        "Solo los romanos escucharon",
+        "Nadie se interesó"
+       ],
+       "referencia": "Hechos 14:1",
+       "explicacion": "Pero otros incitaron a los gentiles."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 14:3):\n«…palabra de su gracia, dando que señales y ____ fuesen hechos por las manos de ellos.»",
+       "respuestaCorrecta": "milagros",
+       "distractores": [
+        "visiones",
+        "profecías",
+        "sanidades"
+       ],
+       "referencia": "Hechos 14:3",
+       "explicacion": "El Señor daba testimonio a su palabra con señales y ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se defendían ante las autoridades?",
+       "respuestaCorrecta": "Con una exposición clara y serena",
+       "distractores": [
+        "Con amenazas al pueblo en aquel momento",
+        "Con silencio total",
+        "Pidiendo ayuda a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Los magistrados no se atrevieron a condenarlos.",
+       "pergamino": "Paráfrasis del capítulo 18: Su defensa era tan clara y sensata que los magistrados, aunque prevenidos, no se atrevieron a condenarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decidieron los jefes judíos ante el fracaso?",
+       "respuestaCorrecta": "Lograr sus fines por violencia",
+       "distractores": [
+        "Pedir perdón a los apóstoles en aquel momento",
+        "Aceptar el mensaje",
+        "Dejar la ciudad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Crearon un tumulto.",
+       "pergamino": "Paráfrasis del capítulo 18: Decidieron lograr sus fines por la violencia, despertando las pasiones de la turba."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la oposición en Iconio:",
+       "secuenciaCorrecta": [
+        "Predicaron en la sinagoga",
+        "Los incrédulos incitaron a los gentiles",
+        "Fueron acusados ante las autoridades",
+        "Salieron en secreto de la ciudad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Escaparon de ser apedreados.",
+       "pergamino": "Paráfrasis del capítulo 18: Predicaron, los incrédulos incitaron a los gentiles, fueron acusados y salieron en secreto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Listra y el lisiado",
+     "jefe": "LA SUPERSTICIÓN DE JÚPITER",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que mezcla el evangelio con su culto pagano.",
+      "mentira": "«Estos son los dioses que bajaron.»",
+      "comoVencerlo": "Pablo sanó a un hombre que tenía fe."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo empezaron los apóstoles a hablar a los paganos?",
+       "respuestaCorrecta": "Con las obras admirables del Creador",
+       "distractores": [
+        "Con la ley de Moisés",
+        "Con las profecías de Daniel en aquel momento",
+        "Con la historia de Abraham"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Mostraron el orden de la naturaleza.",
+       "pergamino": "Paráfrasis del capítulo 18: Primero atrajeron su atención a las obras admirables de Dios en el sol, las estaciones y las montañas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 14:10):\n«Dijo á gran voz: ____ derecho sobre tus pies. Y saltó, y anduvo.»",
+       "respuestaCorrecta": "Levántate",
+       "distractores": [
+        "Camina",
+        "Ven",
+        "Sígueme ya"
+       ],
+       "referencia": "Hechos 14:10",
+       "explicacion": "Dijo a gran voz: ___ derecho sobre tus pies."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Pablo en el lisiado?",
+       "respuestaCorrecta": "Que tenía fe para ser sano",
+       "distractores": [
+        "Que era de familia rica en aquel momento",
+        "Que pedía limosna",
+        "Que era judío"
+       ],
+       "referencia": "Hechos 14:9",
+       "explicacion": "Hasta entonces nunca había caminado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo la gente al ver el milagro?",
+       "respuestaCorrecta": "Que dioses semejantes a hombres habían bajado",
+       "distractores": [
+        "Que Pablo era un mago de gran habilidad",
+        "Que era un truco preparado de antemano",
+        "Que debían apedrearlos por blasfemar contra Júpiter"
+       ],
+       "referencia": "Hechos 14:11",
+       "explicacion": "En lengua licaónica."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el milagro de Listra:",
+       "secuenciaCorrecta": [
+        "Pablo predicó sobre Cristo sanador",
+        "Vio al lisiado con fe",
+        "Ordenó que se pusiera de pie",
+        "El hombre saltó y anduvo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "La multitud se asombró.",
+       "pergamino": "Paráfrasis del capítulo 18: Pablo predicó, vio al lisiado con fe, le ordenó ponerse de pie y el hombre saltó y anduvo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "No somos dioses",
+     "jefe": "LA ADORACIÓN HUMANA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La tentación de aceptar honores que solo pertenecen a Dios.",
+      "mentira": "«Acepta ser adorado: eres un dios.»",
+      "comoVencerlo": "Los apóstoles rechazaron los honores."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron Pablo y Bernabé al oír que querían adorarlos?",
+       "respuestaCorrecta": "Rasgaron sus ropas y lo impidieron",
+       "distractores": [
+        "Aceptaron el sacrificio en aquel momento",
+        "Huyeron de la ciudad",
+        "Callaron avergonzados"
+       ],
+       "referencia": "Hechos 14:14",
+       "explicacion": "Corrieron hacia la multitud."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 14:15):\n«…qué hacéis esto? Nosotros también somos ____ semejantes á vosotros, que os anunciamos…»",
+       "respuestaCorrecta": "hombres",
+       "distractores": [
+        "dioses",
+        "ángeles",
+        "siervos"
+       ],
+       "referencia": "Hechos 14:15",
+       "explicacion": "Nosotros también somos ___ semejantes a vosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién los llamaron a volverse?",
+       "respuestaCorrecta": "Al Dios vivo, Creador del cielo y la tierra",
+       "distractores": [
+        "A Júpiter, padre de los dioses en aquel momento",
+        "A un dios desconocido",
+        "A los antepasados"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "De estas vanidades.",
+       "pergamino": "Paráfrasis del capítulo 18: Los exhortaron a convertirse de estas vanidades al Dios vivo, que hizo el cielo, la tierra y el mar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué testimonio dejó Dios entre los paganos?",
+       "respuestaCorrecta": "Las lluvias y tiempos fructíferos",
+       "distractores": [
+        "Un templo en Listra en aquel momento",
+        "Un profeta en Derbe",
+        "Una ley escrita"
+       ],
+       "referencia": "Hechos 14:17",
+       "explicacion": "Hizo bien a todos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rechazo de la adoración:",
+       "secuenciaCorrecta": [
+        "El pueblo los llamó dioses",
+        "El sacerdote trajo toros y guirnaldas",
+        "Rasgaron sus ropas",
+        "Predicaron al Dios vivo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Evitaron honores indebidos.",
+       "pergamino": "Paráfrasis del capítulo 18: El pueblo los llamó dioses, el sacerdote trajo toros, rasgaron sus ropas y predicaron al Dios vivo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El regreso y las iglesias",
+     "jefe": "EL PUÑO CONTRA LA FE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Judíos que persuaden a una multitud a apedrear a Pablo.",
+      "mentira": "«Apedréalo: así acabará la obra.»",
+      "comoVencerlo": "Pablo volvió y organizó iglesias con ancianos."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le hicieron a Pablo en Listra?",
+       "respuestaCorrecta": "Lo apedrearon y lo dieron por muerto",
+       "distractores": [
+        "Lo encarcelaron un año",
+        "Lo desterraron a Chipre en aquel momento",
+        "Lo azotaron en público"
+       ],
+       "referencia": "Hechos 14:19",
+       "explicacion": "Vinieron judíos de Antioquía e Iconio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 14:22):\n«…la fe, y que es menester que por muchas ____ entremos en el reino de Dios.»",
+       "respuestaCorrecta": "tribulaciones",
+       "distractores": [
+        "dificultades",
+        "bendiciones",
+        "persecuciones"
+       ],
+       "referencia": "Hechos 14:22",
+       "explicacion": "Es menester que por muchas ___ entremos en el reino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron al regresar por las ciudades?",
+       "respuestaCorrecta": "Confirmaron a los discípulos y pusieron ancianos",
+       "distractores": [
+        "Escondieron a los convertidos desde el principio",
+        "Fundaron escuelas bíblicas",
+        "Cobraron tributos"
+       ],
+       "referencia": "Hechos 14:23",
+       "explicacion": "Oraron con ayunos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué relataron al volver a Antioquía?",
+       "respuestaCorrecta": "Cómo Dios abrió a los gentiles la puerta de la fe",
+       "distractores": [
+        "Cómo escaparon de todos los peligros en aquel momento",
+        "Cómo ganaron riquezas",
+        "Cómo fundaron una escuela"
+       ],
+       "referencia": "Hechos 14:27",
+       "explicacion": "Reunieron la iglesia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final del primer viaje:",
+       "secuenciaCorrecta": [
+        "Fueron apedreados en Listra",
+        "Volvieron a las iglesias",
+        "Nombraron ancianos",
+        "Regresaron a Antioquía"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 18",
+       "explicacion": "Terminó el primer viaje.",
+       "pergamino": "Paráfrasis del capítulo 18: Fueron apedreados en Listra, volvieron a las iglesias, nombraron ancianos y regresaron a Antioquía."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

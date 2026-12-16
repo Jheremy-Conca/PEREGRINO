@@ -10524,6 +10524,1155 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 28,
+   "nombre": "La idolatría en el Sinaí",
+   "nombreCorto": "EL BECERRO DE ORO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El rostro de Moisés",
+   "fuente": "Capítulo 28 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "Moisés intercedió por Israel y su rostro reflejó la gloria de Dios: la comunión con Dios transforma.",
+   "piezaReferencia": "Éxodo 33:18",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La espera y el becerro",
+     "jefe": "LA IMPACIENCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pueblo inquieto que mira el monte envuelto en nubes y se cansa de esperar.",
+      "mentira": "«Moisés no vuelve: fabrícate un dios que puedas ver.»",
+      "comoVencerlo": "Habían oído el Decálogo, pero no usaron la espera para humillarse ante Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se volvió el pueblo a la idolatría?",
+       "respuestaCorrecta": "Querían un dios visible",
+       "distractores": [
+        "Aarón los obligó con amenazas",
+        "No conocían el Decálogo",
+        "Los egipcios los atacaron"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Estaban acostumbrados a representaciones materiales.",
+       "pergamino": "Paráfrasis del capítulo 28: Acostumbrados a imágenes en Egipto, les costaba confiar en un Ser invisible; al tardar Moisés, se volvieron descuidados y pidieron una imagen."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 32:1):\n«…Aarón, y dijéronle: Levántate, haznos ____ que vayan delante de nosotros; porque…»",
+       "respuestaCorrecta": "dioses",
+       "distractores": [
+        "tiendas",
+        "armas",
+        "pastores"
+       ],
+       "referencia": "Éxodo 32:1",
+       "explicacion": "Haznos dioses que vayan delante de nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes iniciaron la apostasía?",
+       "respuestaCorrecta": "La multitud mixta",
+       "distractores": [
+        "Los levitas",
+        "Josué y los jefes",
+        "Las mujeres de Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Primero cayeron en la murmuración.",
+       "pergamino": "Paráfrasis del capítulo 28: La multitud mixta fue la primera en entregarse a la impaciencia, y de ella salieron los cabecillas de la apostasía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el Salmo 106:19, ¿qué hicieron en Horeb?",
+       "respuestaCorrecta": "Adoraron un becerro",
+       "distractores": [
+        "Construyeron un santuario",
+        "Ofrecieron un sacrificio a Jehová",
+        "Erigieron doce columnas"
+       ],
+       "referencia": "Salmos 106:19",
+       "explicacion": "Trocaron su gloria por la imagen de un buey."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la apostasía:",
+       "secuenciaCorrecta": [
+        "Moisés subió al monte y tardó",
+        "El pueblo pidió un dios visible a Aarón",
+        "Aarón recibió los aretes de oro",
+        "Se fundió el becerro y se proclamó la fiesta"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "La fiesta «a Jehová» era una orgía idólatra.",
+       "pergamino": "Paráfrasis del capítulo 28: Al tardar Moisés, el pueblo exigió un dios visible; Aarón fundió el oro en un becerro y proclamó una fiesta que se volvió licenciosa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La debilidad de Aarón",
+     "jefe": "EL COMPLACIENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un líder de rostro amable que cede a cada demanda para evitar conflictos.",
+      "mentira": "«Dales lo que piden: la paz del momento vale más que la verdad.»",
+      "comoVencerlo": "Aarón debió sostener lo recto sin importar las consecuencias; ceder fue más pecado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué falta tuvo Aarón?",
+       "respuestaCorrecta": "Cedió ante la multitud",
+       "distractores": [
+        "Se negó a hacer cualquier cosa",
+        "Huyó del campamento",
+        "Mandó matar a los idólatras"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Su sumisión llevó al pueblo más hondo.",
+       "pergamino": "Paráfrasis del capítulo 28: Aarón reconvino débilmente y, temiendo por su seguridad, cedió a las exigencias; su tranquila sumisión hundió al pueblo más de lo que habían pensado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 32:4):\n«…y formólo con buril, é hizo de ello un ____ de fundición. Entonces dijeron: Israel,…»",
+       "respuestaCorrecta": "becerro",
+       "distractores": [
+        "cántaro viejo",
+        "árbol seco",
+        "arca santa"
+       ],
+       "referencia": "Éxodo 32:4",
+       "explicacion": "Lo fundió e hizo de ello un becerro de fundición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué excusa dio Aarón a Moisés?",
+       "respuestaCorrecta": "Que el pueblo era inclinado al mal",
+       "distractores": [
+        "Que el oro se convirtió solo en becerro",
+        "Que Moisés lo había autorizado",
+        "Que fue un error de su hermano"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Dijo que echó el oro al fuego y salió el becerro.",
+       "pergamino": "Paráfrasis del capítulo 28: Aarón culpó al pueblo y quiso hacer creer que el oro, al arrojarse al fuego, se convirtió en becerro por sí solo; sus excusas no le valieron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Deuteronomio 9:20, ¿qué sucedió con Aarón?",
+       "respuestaCorrecta": "Moisés intercedió por él",
+       "distractores": [
+        "Dios lo destruyó de inmediato",
+        "Dios lo ascendió a rey",
+        "Nada le ocurrió"
+       ],
+       "referencia": "Deuteronomio 9:20",
+       "explicacion": "Se humilló y fue restituido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el pecado de Aarón:",
+       "secuenciaCorrecta": [
+        "Se le encargó el gobierno en ausencia de Moisés",
+        "Reconvino débilmente a la multitud",
+        "Cedió, fundió el becerro y levantó un altar",
+        "Se arrepintió tras la intercesión de Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "El que anima al mal comete el pecado más grave.",
+       "pergamino": "Paráfrasis del capítulo 28: Aarón, encargado del pueblo, reconvino sin firmeza, cedió ante la multitud y se arrepintió tras la intercesión de Moisés."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La intercesión y el castigo",
+     "jefe": "LA JUSTICIA SIN MISERICORDIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una balanza que condena a todos sin ver a nadie que interceda.",
+      "mentira": "«Que perezcan todos: no hay esperanza para Israel.»",
+      "comoVencerlo": "Moisés prefirió ser raído del libro antes que ver destruido a su pueblo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo entendió Moisés el «déjame» de Dios?",
+       "respuestaCorrecta": "Como un llamado",
+       "distractores": [
+        "Como una prohibición",
+        "Como un castigo para sí",
+        "Como una orden de huir"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Vio base de esperanza donde había motivos de ira.",
+       "pergamino": "Paráfrasis del capítulo 28: Moisés entendió las palabras de Dios no como prohibición sino como aliciente a interceder: nada, excepto sus oraciones, podía salvar a Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 32:32):\n«Que perdones ahora su pecado, y si no, ráeme ahora de tu ____ que has escrito.»",
+       "respuestaCorrecta": "libro",
+       "distractores": [
+        "pueblo",
+        "altar",
+        "monte"
+       ],
+       "referencia": "Éxodo 32:32",
+       "explicacion": "Ráeme ahora de tu libro que has escrito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió al quebrar Moisés las tablas?",
+       "respuestaCorrecta": "Pacto roto",
+       "distractores": [
+        "Cayeron por accidente",
+        "Las lanzó contra el becerro",
+        "Las escondió en una cueva"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "Así como ellos lo rompieron, Dios rompía su pacto.",
+       "pergamino": "Paráfrasis del capítulo 28: Al arrojar las tablas, Moisés dio a entender que así como el pueblo había roto el pacto, Dios rompía el suyo con ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué llamado hizo Moisés en Éxodo 32:26?",
+       "respuestaCorrecta": "¿Quién es de Jehová?",
+       "distractores": [
+        "¿Quién es el más fuerte?",
+        "¿Quién tiene oro?",
+        "¿Quién desea volver a Egipto?"
+       ],
+       "referencia": "Éxodo 32:26",
+       "explicacion": "La tribu de Leví se puso de su lado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las consecuencias:",
+       "secuenciaCorrecta": [
+        "Moisés quebró las tablas al ver la fiesta",
+        "Quemó y molió el becerro y lo hizo beber",
+        "Mandó separar a los fieles de los rebeldes",
+        "Cayeron unos tres mil rebeldes por la espada"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "El mal debía eliminarse con inflexible severidad.",
+       "pergamino": "Paráfrasis del capítulo 28: Moisés quebró las tablas, destruyó el becerro, llamó a los fieles a su lado y cayeron unos tres mil rebeldes que persistían."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La gloria y el rostro resplandeciente",
+     "jefe": "LA GLORIA DE DIOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una luz intensa que ciega a quien no tiene la conciencia en paz.",
+      "mentira": "«No necesitas su presencia: bastan los planes y la fuerza propia.»",
+      "comoVencerlo": "Moisés pidió la presencia de Dios más que cualquier ventaja; su rostro reflejó la gloria divina."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió Moisés tras el pecado de Israel?",
+       "respuestaCorrecta": "La presencia de Dios",
+       "distractores": [
+        "Un nuevo líder fuerte",
+        "Un camino más corto",
+        "Más rebaños y tierras"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "No bastaba que la nube estuviera sobre la tienda.",
+       "pergamino": "Paráfrasis del capítulo 28: Pidió una garantía de que la presencia de Dios continuaría con ellos; sin ella no quería salir de allí, porque esa presencia los distinguía de los pueblos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 33:18):\n«El entonces dijo: Ruégote que me muestres tu ____.»",
+       "respuestaCorrecta": "gloria",
+       "distractores": [
+        "ley",
+        "vara",
+        "ciudad"
+       ],
+       "referencia": "Éxodo 33:18",
+       "explicacion": "Ruégote que me muestres tu gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Moisés velaba su rostro por vergüenza». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Temían por su culpa",
+       "distractores": [
+        "Moisés lo hacía por su edad",
+        "Era una costumbre egipcia",
+        "Dios se lo prohibió ver"
+       ],
+       "referencia": "Hechos 6:15",
+       "explicacion": "En la culpabilidad hay temor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se proclamó Dios en Éxodo 34:6?",
+       "respuestaCorrecta": "Misericordioso",
+       "distractores": [
+        "Airado y sin perdón",
+        "Distante e indiferente",
+        "Solo justo y severo"
+       ],
+       "referencia": "Éxodo 34:6",
+       "explicacion": "Perdona la iniquidad pero no justifica al malvado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la renovación del pacto:",
+       "secuenciaCorrecta": [
+        "Moisés intercedió una vez más",
+        "Dios prometió su presencia",
+        "Moisés recibió nuevas tablas de piedra",
+        "Su rostro resplandeció y se puso un velo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 28",
+       "explicacion": "La comunión con Dios transforma.",
+       "pergamino": "Paráfrasis del capítulo 28: Moisés oró de nuevo, obtuvo la promesa de la presencia de Dios y recibió nuevas tablas; su rostro resplandeció y usó un velo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "nombre": "La enemistad de Satanás hacia la ley",
+   "nombreCorto": "LA LEY VINDICADA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La ley de Dios",
+   "fuente": "Capítulo 29 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Satanás guerrea contra cada precepto del Decálogo, pero la ley de Dios será vindicada ante el universo.",
+   "piezaReferencia": "Salmos 119:89",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La rebelión desde el principio",
+     "jefe": "EL ACUSADOR DE DIOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que insinúa que Dios es injusto por permitir la prueba.",
+      "mentira": "«Si Dios sabía lo que pasaría, ¿por qué permitió que pecaras?»",
+      "comoVencerlo": "Dios creó al hombre libre; nunca se le coloca en una prueba que no pueda resistir."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo presentó Satanás a Dios tras la caída?",
+       "respuestaCorrecta": "Como injusto",
+       "distractores": [
+        "Como demasiado débil",
+        "Como ausente del universo",
+        "Como un ser desconocido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Quería incitar la rebelión de la raza caída.",
+       "pergamino": "Paráfrasis del capítulo 29: Para incitar la rebelión, Satanás hizo aparecer a Dios como injusto por haber permitido que el hombre violara su ley y pereciera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 8:44):\n«…de vuestro padre queréis cumplir. El, ____ ha sido desde el principio, y no permaneció…»",
+       "respuestaCorrecta": "homicida",
+       "distractores": [
+        "pastor fiel",
+        "maestro sabio",
+        "viajero fiel"
+       ],
+       "referencia": "Juan 8:44",
+       "explicacion": "Satanás fue homicida desde el principio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no forzó la voluntad del hombre?",
+       "respuestaCorrecta": "Sería un autómata",
+       "distractores": [
+        "Porque no podía impedir el pecado",
+        "Porque no se interesaba en él",
+        "Porque el pecado era necesario"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "No es el propósito de Dios forzar a nadie.",
+       "pergamino": "Paráfrasis del capítulo 29: Quitarle la libertad de elegir lo robaría de su prerrogativa como ser racional y lo convertiría en un mero autómata."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Isaías 26:9, ¿qué aprenden los moradores del mundo cuando hay juicios de Dios?",
+       "respuestaCorrecta": "Justicia",
+       "distractores": [
+        "Soberbia",
+        "Miedo",
+        "Idolatría"
+       ],
+       "referencia": "Isaías 26:9",
+       "explicacion": "Pero el impío no aprende justicia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto contra la ley:",
+       "secuenciaCorrecta": [
+        "Satanás se rebeló contra la ley en el cielo",
+        "Fue desterrado y tentó al hombre",
+        "Los antediluvianos rechazaron la autoridad de Dios",
+        "Dios hizo un pacto con Abrahán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Dios siempre apartó un pueblo fiel.",
+       "pergamino": "Paráfrasis del capítulo 29: Tras la rebelión en el cielo y la caída del hombre, el mundo antediluviano rechazó la ley hasta que Dios apartó a Abrahán."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Egipto y el Sinaí",
+     "jefe": "EL ENGAÑADOR",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un tentador que busca seducir al pueblo escogido antes de que reciba la ley.",
+      "mentira": "«Hagamos un dios que podamos ver: no hace falta el invisible.»",
+      "comoVencerlo": "Dios proclamó su ley con su voz para librar a Israel de la influencia pagana."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Faraón rechazó a Jehová?",
+       "respuestaCorrecta": "Por odio y desafío, no por ignorancia",
+       "distractores": [
+        "Por desconocimiento del Dios verdadero",
+        "Por consejo de José",
+        "Por miedo a Moisés"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Su oposición creció hasta su exaltación.",
+       "pergamino": "Paráfrasis del capítulo 29: Desde el principio hasta el fin, la oposición de Faraón no fue resultado de la ignorancia sino del odio y de un espíritu de desafío."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 10:10):\n«…Dios es la verdad; él es Dios vivo y Rey ____: á su ira tiembla la tierra, y las gentes…»",
+       "respuestaCorrecta": "eterno",
+       "distractores": [
+        "lejano",
+        "pequeño",
+        "dormido"
+       ],
+       "referencia": "Jeremías 10:10",
+       "explicacion": "Jehová es Dios vivo y Rey eterno."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se proponía Satanás al llevar a Israel a la idolatría?",
+       "respuestaCorrecta": "Destruir todo culto",
+       "distractores": [
+        "Mejorar el culto",
+        "Unir a los pueblos",
+        "Fortalecer a Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Pretendía arrebatar al pueblo escogido.",
+       "pergamino": "Paráfrasis del capítulo 29: Satanás quería destruir la eficacia de todo culto y que el hombre olvidara su parentesco divino y adorara lo inferior, abriendo paso a la licencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 105:45, ¿para qué libró Dios a Israel?",
+       "respuestaCorrecta": "Para que guardasen sus estatutos",
+       "distractores": [
+        "Para que fueran un reino militar",
+        "Para que dejasen su ley",
+        "Para que olvidaran su historia"
+       ],
+       "referencia": "Salmos 105:45",
+       "explicacion": "Les dio las tierras de las naciones."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del adversario:",
+       "secuenciaCorrecta": [
+        "Los sacerdotes se alarmaron ante la luz de Dios",
+        "Faraón endureció su corazón ante los milagros",
+        "Dios libró a Israel con juicios sobre los dioses de Egipto",
+        "En el Sinaí volvió a arrastrarlos a la idolatría"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Cada derrota del enemigo exaltó el poder de Dios.",
+       "pergamino": "Paráfrasis del capítulo 29: Satanás se opuso con Faraón; Dios libró a Israel y en el Sinaí el adversario volvió a intentar arrastrarlo a la idolatría."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cada precepto bajo ataque",
+     "jefe": "EL ENEMIGO DE LA LEY",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una sombra que cambia cada mandamiento por un sustituto engañoso.",
+      "mentira": "«Si borras el sábado, el hombre olvidará al Creador y servirá solo a sí mismo.»",
+      "comoVencerlo": "El sábado es recordatorio del poder creador de Dios y testimonio perpetuo de su existencia."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué busca Satanás con el segundo mandamiento?",
+       "respuestaCorrecta": "Degradar a Dios",
+       "distractores": [
+        "Que se ame al prójimo",
+        "Que se honre su nombre",
+        "Que se descanse más hoy"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "La idolatría rebaja la idea de Dios.",
+       "pergamino": "Paráfrasis del capítulo 29: Al hacer violar el segundo mandamiento se propuso degradar el concepto que tenían del Ser divino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 51:7):\n«…justicia, pueblo en cuyo corazón está mi ____. No temáis afrenta de hombre, ni desmayéis…»",
+       "respuestaCorrecta": "ley",
+       "distractores": [
+        "espada",
+        "fe",
+        "casa"
+       ],
+       "referencia": "Isaías 51:7",
+       "explicacion": "Pueblo en cuyo corazón está mi ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué busca al atacar el cuarto mandamiento?",
+       "respuestaCorrecta": "Que olviden a Dios",
+       "distractores": [
+        "Que adoren más a Dios",
+        "Que trabajen menos",
+        "Que descansen siempre"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "Es el monumento recordativo del Creador.",
+       "pergamino": "Paráfrasis del capítulo 29: Anulando el cuarto mandamiento, Satanás haría olvidar completamente a Dios; si el sábado se hubiera santificado siempre, no habría ateos ni idólatras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Jeremías 10:12, ¿cómo hizo Dios la tierra?",
+       "respuestaCorrecta": "Con su potencia",
+       "distractores": [
+        "Con la ayuda de ángeles",
+        "Con materiales eternos",
+        "Con el consejo de otros dioses"
+       ],
+       "referencia": "Jeremías 10:12",
+       "explicacion": "Puso en orden el mundo con su saber."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el origen del sábado:",
+       "secuenciaCorrecta": [
+        "Dios descansó el séptimo día al terminar la creación",
+        "Los patriarcas lo observaron desde el principio",
+        "En Egipto los hebreos perdieron el conocimiento de su santidad",
+        "En el Sinaí Dios mandó acordarse del sábado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "No se instituyó en el Sinaí; se recordó.",
+       "pergamino": "Paráfrasis del capítulo 29: El sábado nació en la creación, fue observado por los patriarcas, olvidado en parte en Egipto y recordado en el Sinaí."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La ley vindicada",
+     "jefe": "EL TRIUNFO APARENTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un trono vacío al que se le acerca el fuego de la última sentencia.",
+      "mentira": "«Nunca llegará el juicio: la ley no será vindicada.»",
+      "comoVencerlo": "Dios desenmascarará la obra de Satanás y restaurará la tierra para los obedientes."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustraban los terrores del Sinaí?",
+       "respuestaCorrecta": "El juicio final",
+       "distractores": [
+        "El éxodo de Egipto",
+        "El diluvio",
+        "El nacimiento de Cristo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "La trompeta llamó a presentarse ante Dios.",
+       "pergamino": "Paráfrasis del capítulo 29: Los terrores del Sinaí daban al pueblo una idea de las escenas del juicio; ¡cuán pavoroso será cuando Cristo venga a aplicar el juicio de sus estatutos!"
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Malaquías 4:1):\n«…he aquí, viene el día ardiente como un ____; y todos los soberbios, y todos los…»",
+       "respuestaCorrecta": "horno",
+       "distractores": [
+        "río",
+        "valle",
+        "mar"
+       ],
+       "referencia": "Malaquías 4:1",
+       "explicacion": "Viene el día ardiente como un horno."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Satanás nunca será juzgado». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Será extirpado",
+       "distractores": [
+        "Será coronado rey",
+        "Quedará libre para siempre",
+        "Seguirá gobernando la tierra"
+       ],
+       "referencia": "Mateo 25:31",
+       "explicacion": "Se pondrá fin al pecado y a la aflicción."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Daniel 7:18, ¿quién poseerá el reino?",
+       "respuestaCorrecta": "Los santos",
+       "distractores": [
+        "Los reyes de la tierra",
+        "Los ángeles caídos",
+        "Los impíos"
+       ],
+       "referencia": "Daniel 7:18",
+       "explicacion": "Lo poseerán por los siglos de los siglos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace del gran conflicto:",
+       "secuenciaCorrecta": [
+        "Cristo vendrá en gloria con sus ángeles",
+        "Los impíos no podrán resistir su presencia",
+        "Satanás y sus obradores serán extirpados",
+        "La tierra será renovada para los redimidos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 29",
+       "explicacion": "La ley de Dios será honrada en todo el universo.",
+       "pergamino": "Paráfrasis del capítulo 29: Cristo vendrá con sus ángeles, los impíos no resistirán su gloria, el pecado será extirpado y la tierra restaurada para los redimidos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "nombre": "El tabernáculo y sus servicios",
+   "nombreCorto": "EL SANTUARIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El tabernáculo",
+   "fuente": "Capítulo 30 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "templo",
+   "piezaTexto": "El santuario terrenal era copia del celestial: sus servicios enseñaban la obra de Cristo, desde el sacrificio hasta la purificación final.",
+   "piezaReferencia": "Hebreos 8:5",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La construcción del santuario",
+     "jefe": "LA OFRENDA FORZADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un cobrador que exige oro a un pueblo reacio para levantar una casa sin alma.",
+      "mentira": "«Dios exige riquezas por la fuerza: da por obligación.»",
+      "comoVencerlo": "Solo ofrendas voluntarias, de corazón: tanto que Moisés mandó parar."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debían darse las ofrendas?",
+       "respuestaCorrecta": "De corazón",
+       "distractores": [
+        "Por impuesto obligatorio",
+        "Por sorteo",
+        "Solo por los ricos"
+       ],
+       "referencia": "Éxodo 25:2",
+       "explicacion": "Devoción y sacrificio fueron los primeros requisitos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 25:8):\n«Y hacerme han un ____, y yo habitaré entre ellos.»",
+       "respuestaCorrecta": "santuario",
+       "distractores": [
+        "pozo hondo",
+        "palacio real",
+        "granero fiel"
+       ],
+       "referencia": "Éxodo 25:8",
+       "explicacion": "Me harán un santuario y habitaré entre ellos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó con las ofrendas?",
+       "respuestaCorrecta": "Sobraron y se detuvo",
+       "distractores": [
+        "Faltaron y hubo que pedir más",
+        "Se rechazaron algunas",
+        "Se destinaron a guerras"
+       ],
+       "referencia": "Éxodo 36:6",
+       "explicacion": "Se les impidió seguir ofreciendo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué modelo siguió Moisés para el santuario?",
+       "respuestaCorrecta": "El del monte",
+       "distractores": [
+        "El de los templos de Egipto",
+        "Uno que él imaginó",
+        "El de los pueblos vecinos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Era copia en miniatura del templo celestial.",
+       "pergamino": "Paráfrasis del capítulo 30: Dios presentó ante Moisés en el monte una visión del santuario celestial, y le ordenó hacer todo conforme al modelo mostrado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la construcción del santuario:",
+       "secuenciaCorrecta": [
+        "Dios mandó hacerle un santuario en el monte",
+        "Moisés transmitió el plan a los jefes",
+        "El pueblo trajo ofrendas voluntarias",
+        "Moisés ordenó parar las ofrendas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "La obra se hizo como Dios mandó.",
+       "pergamino": "Paráfrasis del capítulo 30: Dios dio el plano, Moisés lo comunicó, el pueblo ofrendó con generosidad y, al sobrar materiales, Moisés mandó cesar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El mobiliario y el arca",
+     "jefe": "LA JUSTICIA SIN GRACIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una ley severa sin propiciatorio que la cubra.",
+      "mentira": "«La ley exige la muerte del transgresor y no hay remedio.»",
+      "comoVencerlo": "Sobre la ley, el propiciatorio mostraba que la misericordia y la verdad se encuentran en Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué guardaba el arca del testamento?",
+       "respuestaCorrecta": "Las diez palabras",
+       "distractores": [
+        "La vara de Aarón",
+        "El maná del cielo",
+        "Las ofrendas de oro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Por eso se llamaba arca de la alianza.",
+       "pergamino": "Paráfrasis del capítulo 30: El arca era el repositorio de las tablas en las que Dios grabó los diez mandamientos, base de la alianza con Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 85:10):\n«La ____ y la verdad se encontraron: la justicia y la paz se besaron.»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "espada fuerte",
+        "tormenta fuerte",
+        "hambre grave"
+       ],
+       "referencia": "Salmos 85:10",
+       "explicacion": "La misericordia y la verdad se encontraron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representaba el propiciatorio sobre la ley?",
+       "respuestaCorrecta": "Perdón",
+       "distractores": [
+        "El castigo del pecador",
+        "Un trono humano",
+        "Un adorno de oro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Encima de la ley estaba el propiciatorio.",
+       "pergamino": "Paráfrasis del capítulo 30: La ley determinaba la muerte del transgresor, pero encima estaba el propiciatorio, donde en virtud de la expiación se otorgaba perdón al pecador arrepentido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió al terminar el tabernáculo?",
+       "respuestaCorrecta": "La gloria de Jehová lo llenó",
+       "distractores": [
+        "Cayó fuego del cielo sobre el pueblo",
+        "El monte Sinaí se estremeció de nuevo",
+        "La nube se retiró"
+       ],
+       "referencia": "Éxodo 40:34",
+       "explicacion": "Ni Moisés pudo entrar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los lugares del santuario:",
+       "secuenciaCorrecta": [
+        "El atrio con el altar del holocausto y la fuente",
+        "El lugar santo con la mesa, el candelero y el altar del incienso",
+        "El velo interior",
+        "El lugar santísimo con el arca y el propiciatorio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Cada lugar tenía su significado.",
+       "pergamino": "Paráfrasis del capítulo 30: Del atrio al lugar santísimo, cada espacio llevaba al pueblo de la expiación a la intercesión y a la presencia de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sacerdotes y servicio diario",
+     "jefe": "EL CULTO SIN CORAZÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un rito rutinario que se repite sin que nadie examine su alma.",
+      "mentira": "«Basta cumplir la ceremonia: no hace falta confesar ni creer.»",
+      "comoVencerlo": "El sacrificio sin defecto, la imposición de manos y el incienso apuntaban al Salvador."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía ser el sacrificio ofrecido?",
+       "respuestaCorrecta": "Sin defecto",
+       "distractores": [
+        "El más barato",
+        "Cualquier animal",
+        "El que sobrara"
+       ],
+       "referencia": "Éxodo 12:5",
+       "explicacion": "Representaba la pureza de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 1:19):\n«…sangre preciosa de Cristo, como de un ____ sin mancha y sin contaminación:»",
+       "respuestaCorrecta": "cordero",
+       "distractores": [
+        "pastor fiel",
+        "siervo fiel",
+        "vaso fino"
+       ],
+       "referencia": "1 Pedro 1:19",
+       "explicacion": "Cordero sin mancha y sin contaminación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacía el pecador al ofrecer su sacrificio?",
+       "respuestaCorrecta": "Confesaba sobre el animal",
+       "distractores": [
+        "Mataba al sacerdote",
+        "Mantenía el pecado en secreto",
+        "Pagaba una multa"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Así transfería simbólicamente su pecado.",
+       "pergamino": "Paráfrasis del capítulo 30: El pecador traía la ofrenda, ponía la mano sobre la víctima y confesaba sus pecados, trasladándolos simbólicamente a la víctima inocente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué llevaba el sumo sacerdote sobre el corazón?",
+       "respuestaCorrecta": "Las doce tribus",
+       "distractores": [
+        "Las diez palabras",
+        "El incensario",
+        "Una espada"
+       ],
+       "referencia": "Éxodo 28:29",
+       "explicacion": "Cristo lleva el nombre de cada arrepentido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio del pecador arrepentido:",
+       "secuenciaCorrecta": [
+        "Traía su ofrenda a la puerta del tabernáculo",
+        "Ponía la mano sobre la cabeza y confesaba",
+        "Mataba el animal con su propia mano",
+        "El sacerdote llevaba la sangre al lugar santo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "El pecado se transfería simbólicamente al santuario.",
+       "pergamino": "Paráfrasis del capítulo 30: El pecador traía la ofrenda, confesaba, la mataba él mismo y el sacerdote llevaba la sangre al lugar santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El día de la expiación y el santuario celestial",
+     "jefe": "EL BORRADO DEL JUICIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un registro que acumula faltas mientras alguien dice que nunca se limpiará.",
+      "mentira": "«Tu pecado quedará registrado para siempre: no hay purificación final.»",
+      "comoVencerlo": "El santuario se limpiaba una vez al año; en el juicio final los pecados de los arrepentidos serán borrados y puestos sobre Satanás."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría el día de la expiación con los dos machos cabríos?",
+       "respuestaCorrecta": "Uno al desierto",
+       "distractores": [
+        "Ambos eran sacrificados",
+        "Ambos eran dejados libres",
+        "Uno servía de alimento"
+       ],
+       "referencia": "Levítico 16:8",
+       "explicacion": "Se echaba suerte por Jehová y por Azazel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 9:24):\n«…figura del verdadero, sino en el mismo ____ para presentarse ahora por nosotros…»",
+       "respuestaCorrecta": "cielo",
+       "distractores": [
+        "Egipto",
+        "Sinaí",
+        "Betel"
+       ],
+       "referencia": "Hebreos 9:24",
+       "explicacion": "Cristo entró en el mismo cielo para presentarse por nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «El santuario terrenal no tenía ningún modelo celestial». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Era figura celestial",
+       "distractores": [
+        "No tenía significado",
+        "Fue invento de los sacerdotes",
+        "Reemplazó al cielo"
+       ],
+       "referencia": "Hebreos 8:5",
+       "explicacion": "Moisés lo hizo según el modelo del monte."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Juan en el cielo, según Apocalipsis 11:19?",
+       "respuestaCorrecta": "El templo y el arca",
+       "distractores": [
+        "Un templo de oro en la tierra",
+        "Un trono vacío",
+        "Un altar de piedra"
+       ],
+       "referencia": "Apocalipsis 11:19",
+       "explicacion": "El arca de su testamento fue vista."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ciclo de la expiación en símbolo y realidad:",
+       "secuenciaCorrecta": [
+        "El pecado se trasladaba al santuario con la sangre durante el año",
+        "El día de la expiación se limpiaba el santuario",
+        "Los pecados se confesaban sobre el macho cabrío vivo",
+        "El macho cabrío los llevaba al desierto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 30",
+       "explicacion": "Así se enseñaba la purificación final del universo.",
+       "pergamino": "Paráfrasis del capítulo 30: En el símbolo, la sangre trasladaba los pecados durante el año, el día de la expiación se purificaba el santuario y el macho cabrío vivo los llevaba al desierto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -9373,6 +9373,1157 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 25,
+   "nombre": "El éxodo",
+   "nombreCorto": "EL MAR ROJO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La columna de nube y fuego",
+   "fuente": "Capítulo 25 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Dios abrió un camino en el mar a quien avanzó con fe: la nube fue luz para Israel y tinieblas para Egipto.",
+   "piezaReferencia": "Éxodo 14:15",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La salida de Egipto",
+     "jefe": "LA MULTITUD MEZCLADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una fila inmensa de gente de toda clase, unos con fe y otros solo por curiosidad.",
+      "mentira": "«Sal con la multitud: no hace falta que creas.»",
+      "comoVencerlo": "Israel salió con riqueza, como Dios lo había anunciado a Abrahán, y con los huesos de José."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos hombres salieron, sin contar niños?",
+       "respuestaCorrecta": "Unos seiscientos mil",
+       "distractores": [
+        "Unos diez mil hombres",
+        "Unos cien mil hombres",
+        "Unos setenta mil hombres"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Con ellos subió también una multitud mezclada.",
+       "pergamino": "Paráfrasis del capítulo 25: Salieron como seiscientos mil hombres de a pie sin contar niños, y con ellos subió una grande multitud de diversa suerte de gentes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 15:14):\n«…yo; y después de esto saldrán con grande ____.»",
+       "respuestaCorrecta": "riqueza",
+       "distractores": [
+        "pobreza",
+        "tristeza",
+        "guerra"
+       ],
+       "referencia": "Génesis 15:14",
+       "explicacion": "Después saldrían con grande riqueza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué precioso legado llevaron los israelitas?",
+       "respuestaCorrecta": "Los huesos de José",
+       "distractores": [
+        "El arca del pacto",
+        "Las tablas de la ley",
+        "La vara de Aarón"
+       ],
+       "referencia": "Éxodo 13:19",
+       "explicacion": "Habían esperado el cumplimiento de la promesa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no los llevó por Filistea?",
+       "respuestaCorrecta": "No estaban listos para pelear",
+       "distractores": [
+        "Porque era un camino más largo",
+        "Porque los filisteos eran amigos",
+        "Porque no había agua allí"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Se habrían desanimado y vuelto a Egipto.",
+       "pergamino": "Paráfrasis del capítulo 25: Los israelitas carecían de armas y de experiencia en guerra, y habrían sido aterrorizados por los filisteos; por eso Dios los guió por la ruta del mar Rojo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la salida de Israel:",
+       "secuenciaCorrecta": [
+        "Comieron la pascua con los lomos ceñidos",
+        "Dejaron Egipto antes de la mañana",
+        "Tomaron los huesos de José y la riqueza de Egipto",
+        "Siguieron la ruta del mar Rojo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Dios los guió con compasión y juicio.",
+       "pergamino": "Paráfrasis del capítulo 25: Tras la pascua, Israel salió antes del amanecer, con los huesos de José y la riqueza de Egipto, por la ruta del mar Rojo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La columna de nube y de fuego",
+     "jefe": "LA DUDA EN EL CAMINO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz que susurra «adónde nos llevan» mientras el pueblo sigue una nube.",
+      "mentira": "«La nube se equivocó: nos lleva a un callejón sin salida.»",
+      "comoVencerlo": "La nube guiaba de día y el fuego alumbraba de noche: Dios iba delante."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué señal guiaba a Israel?",
+       "respuestaCorrecta": "Nube y fuego",
+       "distractores": [
+        "Una estrella en el cielo",
+        "Un ángel con una espada",
+        "Las instrucciones de Aarón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Nunca se apartó del pueblo.",
+       "pergamino": "Paráfrasis del capítulo 25: Jehová iba delante de ellos de día en una columna de nube y de noche en una columna de fuego, y nunca se apartó de ellos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 13:21):\n«…delante de ellos de día en una columna de ____, para guiarlos por el camino; y de noche…»",
+       "respuestaCorrecta": "nube",
+       "distractores": [
+        "luz",
+        "tienda",
+        "estrella"
+       ],
+       "referencia": "Éxodo 13:21",
+       "explicacion": "Jehová iba delante de ellos en una columna."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué servía la nube de día, además de guiar?",
+       "respuestaCorrecta": "Daba sombra contra el calor",
+       "distractores": [
+        "Daba cosechas en el desierto",
+        "Ahuyentaba a las fieras",
+        "Guardaba el agua"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "De noche iluminaba el campamento.",
+       "pergamino": "Paráfrasis del capítulo 25: Durante el día la nube dirigía su camino y se extendía como dosel, protegiéndolos del calcinante sol con sombra y frescura."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 105:39, ¿qué extendió Dios por cubierta?",
+       "respuestaCorrecta": "Una nube",
+       "distractores": [
+        "Una tienda",
+        "Un manto de lana",
+        "Un escudo"
+       ],
+       "referencia": "Salmos 105:39",
+       "explicacion": "Y fuego para alumbrar la noche."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hacia el mar:",
+       "secuenciaCorrecta": [
+        "Salieron de Sucot",
+        "Acamparon en Etam, a la entrada del desierto",
+        "Dios los desvió hacia un desfiladero junto al mar",
+        "Faraón los persiguió con sus carros"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Dios dirigió todo para ser honrado.",
+       "pergamino": "Paráfrasis del capítulo 25: Israel salió de Sucot, acampó en Etam y fue dirigido hacia el mar; Faraón, cambiando de opinión, los persiguió con sus carros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El camino por el mar",
+     "jefe": "EL MIEDO PARALIZANTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una barrera de agua delante, un ejército detrás, y una voz que dice «no hay salida».",
+      "mentira": "«Es mejor volver a la esclavitud que morir en el desierto.»",
+      "comoVencerlo": "Moisés dijo: «No temáis; estad quietos»; Dios mandó marchar y abrió el mar."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reclamó el pueblo al ver al ejército egipcio?",
+       "respuestaCorrecta": "Que Moisés los mataría",
+       "distractores": [
+        "Que Dios los había olvidado",
+        "Que pidieron armas",
+        "Que Faraón era justo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Prefirieron servir a Egipto.",
+       "pergamino": "Paráfrasis del capítulo 25: Aterrorizados, la mayor parte se quejó a Moisés: ¿no había sepulcros en Egipto? Decían que era mejor servir a los egipcios que morir en el desierto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 14:14):\n«Jehová ____rá por vosotros, y vosotros estaréis quedos.»",
+       "respuestaCorrecta": "pelea",
+       "distractores": [
+        "duerme",
+        "calla",
+        "huye"
+       ],
+       "referencia": "Éxodo 14:14",
+       "explicacion": "Jehová peleará por vosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Dios a Moisés, según Éxodo 14:15?",
+       "respuestaCorrecta": "Que Israel marchara",
+       "distractores": [
+        "Esperar sin moverse",
+        "Volver a Egipto",
+        "Construir un puente"
+       ],
+       "referencia": "Éxodo 14:15",
+       "explicacion": "No bastaba clamar: había que avanzar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo la nube entre Israel y Egipto?",
+       "respuestaCorrecta": "Oscuridad y luz",
+       "distractores": [
+        "Se disipó por completo",
+        "Guio a los egipcios",
+        "Cubrió el mar con niebla"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Los egipcios no pudieron localizar el campamento.",
+       "pergamino": "Paráfrasis del capítulo 25: La columna se interpuso: para los egipcios fue muralla de tinieblas y para los hebreos gran luz que iluminó el campamento como de día."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cruce del mar Rojo:",
+       "secuenciaCorrecta": [
+        "Los egipcios se acercaron y el pueblo tuvo miedo",
+        "La nube se interpuso entre ambos campamentos",
+        "Moisés alzó la vara y las aguas se dividieron",
+        "Israel cruzó en seco y las aguas cubrieron al ejército"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Fue por la fe que cruzaron el mar.",
+       "pergamino": "Paráfrasis del capítulo 25: Ante la persecución, la nube separó los campamentos; las aguas se dividieron, Israel cruzó a pie enjuto y el ejército de Faraón fue cubierto por el mar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El cántico de la victoria",
+     "jefe": "LA ALABANZA OLVIDADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una canción que se apaga porque nadie recuerda quién abrió el camino.",
+      "mentira": "«Fue casualidad: no hace falta dar gracias.»",
+      "comoVencerlo": "Israel cantó a Jehová su fortaleza y canción; hoy el pueblo de Dios canta el cántico de Moisés y del Cordero."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién dirigió a las mujeres en el canto?",
+       "respuestaCorrecta": "María, la hermana de Moisés",
+       "distractores": [
+        "Séfora, la esposa de Moisés",
+        "Jocabed, su madre",
+        "La hija de Faraón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Cantaban con panderos y danzaban.",
+       "pergamino": "Paráfrasis del capítulo 25: María, hermana de Moisés, dirigió a las demás mujeres, que cantaron con panderos y danzaron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 15:2):\n«Jehová es mi ____, y mi canción, y hame sido por salud:…»",
+       "respuestaCorrecta": "fortaleza",
+       "distractores": [
+        "espada de guerra",
+        "ciudad fuerte",
+        "herencia grande"
+       ],
+       "referencia": "Éxodo 15:2",
+       "explicacion": "Jehová es mi fortaleza y mi canción."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Salmos 50:23, ¿quién honra a Dios?",
+       "respuestaCorrecta": "El que sacrifica alabanza",
+       "distractores": [
+        "El que ofrece oro",
+        "El que hace largos viajes",
+        "El que calla ante todos"
+       ],
+       "referencia": "Salmos 50:23",
+       "explicacion": "La gratitud honra a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Hay que esperar a que no haya obstáculos para obedecer». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Avanzar sin ver todo el camino",
+       "distractores": [
+        "Hay que esperar a ver todo claro",
+        "Obedecer solo si no hay riesgo",
+        "Dios abre camino a quien no se mueve"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "Si hubieran retrocedido, Dios no habría abierto el camino.",
+       "pergamino": "Paráfrasis del capítulo 25: Los que postergan la obediencia hasta que desaparezca toda sombra de incertidumbre nunca obedecerán; la fe avanza esperándolo y creyéndolo todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cántico y su significado:",
+       "secuenciaCorrecta": [
+        "Dios libró a Israel del ejército egipcio",
+        "Moisés dirigió el himno de acción de gracias",
+        "Las mujeres se unieron con panderos",
+        "El canto se proyecta al cántico de Moisés y del Cordero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 25",
+       "explicacion": "El cántico señala la victoria final del Israel de Dios.",
+       "pergamino": "Paráfrasis del capítulo 25: Tras la liberación, Moisés dirigió el himno, las mujeres se unieron, y el cántico apunta a la victoria final: el cántico de Moisés y del Cordero."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "Del Mar Rojo al Sinaí",
+   "nombreCorto": "EL DESIERTO DE SIN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El maná del cielo",
+   "fuente": "Capítulo 26 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Dios sustentó a Israel cada día con maná y les recordó con él el sábado: confiar es recibir el pan de hoy.",
+   "piezaReferencia": "Éxodo 16:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Las aguas amargas",
+     "jefe": "LA MURMURACIÓN",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una voz amarga que reprocha al guía por el camino que Dios mismo marcó.",
+      "mentira": "«Moisés los trajo a morir de sed: tu líder se equivocó.»",
+      "comoVencerlo": "Moisés clamó a Dios, no al pueblo, y las aguas se endulzaron."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasó tras tres días sin agua?",
+       "respuestaCorrecta": "El agua de Mara era amarga",
+       "distractores": [
+        "Hallaron un oasis abundante",
+        "Cayó lluvia del cielo",
+        "Un río se abrió en la roca"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Reprocharon a Moisés.",
+       "pergamino": "Paráfrasis del capítulo 26: Después de tres días sin agua llegaron a Mara y el agua era amarga; reprocharon a Moisés olvidando que la nube los guiaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 15:26):\n«…enviaré á ti; porque yo soy Jehová tu ____.»",
+       "respuestaCorrecta": "Sanador",
+       "distractores": [
+        "Guerrero",
+        "Pastor",
+        "Juez"
+       ],
+       "referencia": "Éxodo 15:26",
+       "explicacion": "Yo soy Jehová tu Sanador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Moisés ante el reproche del pueblo?",
+       "respuestaCorrecta": "Clamó a Dios",
+       "distractores": [
+        "Reprendió al pueblo",
+        "Huyó del campamento",
+        "Golpeó el agua con su vara"
+       ],
+       "referencia": "Éxodo 15:25",
+       "explicacion": "Hizo lo que ellos se habían olvidado de hacer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Dios si obedecían?",
+       "respuestaCorrecta": "Ninguna enfermedad",
+       "distractores": [
+        "Que no habría más desierto",
+        "Que no tendrían enemigos",
+        "Que vivirían sin esfuerzo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Dios es su Sanador.",
+       "pergamino": "Paráfrasis del capítulo 26: Si oían la voz de Jehová y hacían lo recto, ninguna enfermedad de las que envió a los egipcios les sobrevendría."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino hasta el desierto de Sin:",
+       "secuenciaCorrecta": [
+        "Cruzaron el mar Rojo y cantaron",
+        "Anduvieron tres días sin agua",
+        "Llegaron a Mara donde el agua era amarga",
+        "Acamparon en Elim con doce fuentes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Después llegaron al desierto de Sin.",
+       "pergamino": "Paráfrasis del capítulo 26: Después del cántico, Israel caminó tres días sin agua, halló las aguas amargas de Mara, fue sanado y acampó en Elim."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El maná y las codornices",
+     "jefe": "LA ANSIEDAD DEL MAÑANA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una nube de preocupaciones que cubre la despensa vacía de un campamento.",
+      "mentira": "«Dios te sacó de Egipto para dejarte morir de hambre.»",
+      "comoVencerlo": "Dios envió pan del cielo cada mañana y enseñó a confiar día tras día."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió el pueblo al faltar el alimento?",
+       "respuestaCorrecta": "Volver a Egipto",
+       "distractores": [
+        "Más tiempo para viajar",
+        "Un nuevo líder",
+        "Armas para pelear"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Olvidaron los beneficios de Dios.",
+       "pergamino": "Paráfrasis del capítulo 26: El pueblo, incluso jefes y ancianos, murmuró recordando las ollas de carne de Egipto y acusando de sacarlos para matarlos de hambre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 16:4):\n«…Jehová dijo á Moisés: He aquí yo os haré ____ pan del cielo; y el pueblo saldrá, y…»",
+       "respuestaCorrecta": "llover",
+       "distractores": [
+        "recoger",
+        "cocinar",
+        "guardar"
+       ],
+       "referencia": "Éxodo 16:4",
+       "explicacion": "He aquí yo os haré llover pan del cielo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección tenía la provisión diaria?",
+       "respuestaCorrecta": "Confiar cada día",
+       "distractores": [
+        "Almacenar para años",
+        "Pedir ayuda a vecinos",
+        "Cultivar en el desierto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Lo guardado para el siguiente día se echaba a perder.",
+       "pergamino": "Paráfrasis del capítulo 26: Se debía recoger la porción de cada día y no guardar para el siguiente; así aprendían a confiar en la provisión diaria de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según Mateo 11:28, ¿qué ofrece Jesús a los cansados?",
+       "respuestaCorrecta": "Descanso",
+       "distractores": [
+        "Riquezas",
+        "Ejércitos",
+        "Honores"
+       ],
+       "referencia": "Mateo 11:28",
+       "explicacion": "Invita a llevar su yugo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la provisión milagrosa:",
+       "secuenciaCorrecta": [
+        "El pueblo murmuró por falta de comida",
+        "Dios prometió carne y pan",
+        "Vinieron codornices al atardecer",
+        "Al amanecer cayó el maná"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Dios proveyó para todos.",
+       "pergamino": "Paráfrasis del capítulo 26: Tras la murmuración, Dios prometió carne y pan; por la tarde vinieron codornices y por la mañana el maná cubrió el desierto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El sábado y el maná",
+     "jefe": "LA SUPUESTA NOVEDAD",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un calendario que pretende que el sábado nació de golpe en el Sinaí.",
+      "mentira": "«El sábado se instituyó en el Sinaí: antes nadie lo conocía.»",
+      "comoVencerlo": "El maná recordaba cada semana la santidad del sábado, antes del Sinaí."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría con el maná el viernes?",
+       "respuestaCorrecta": "Caía doble porción",
+       "distractores": [
+        "No caía maná",
+        "Se echaba a perder",
+        "Caía solo la mitad"
+       ],
+       "referencia": "Éxodo 16:23",
+       "explicacion": "El séptimo día no caía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 16:26):\n«En los seis días lo recogeréis; mas el ____ día es sábado, en el cual no se hallará.»",
+       "respuestaCorrecta": "séptimo",
+       "distractores": [
+        "primero",
+        "tercero",
+        "décimo día"
+       ],
+       "referencia": "Éxodo 16:26",
+       "explicacion": "En el séptimo día es sábado y no se hallará."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prueba da el maná sobre el sábado?",
+       "respuestaCorrecta": "Existía antes del Sinaí",
+       "distractores": [
+        "Que se instituyó en el Sinaí",
+        "Que es una ley solo para judíos",
+        "Que fue abolido en el desierto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Ya sabían que debían guardarlo.",
+       "pergamino": "Paráfrasis del capítulo 26: Antes de llegar al Sinaí los israelitas comprendían la obligación de guardar el sábado; el maná se lo recordaba cada semana."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representaba el maná?",
+       "respuestaCorrecta": "A Jesús",
+       "distractores": [
+        "A Moisés el libertador",
+        "A Faraón el gobernante",
+        "A Jetro el sacerdote"
+       ],
+       "referencia": "Juan 6:48",
+       "explicacion": "Él dijo: «Yo soy el pan de vida»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la semana del maná:",
+       "secuenciaCorrecta": [
+        "Cinco días se recogía la porción diaria",
+        "El viernes se recogían dos porciones",
+        "El sábado no caía maná",
+        "La porción del sábado se conservaba sin dañarse"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Cada semana era un triple milagro.",
+       "pergamino": "Paráfrasis del capítulo 26: Seis días caía el maná; el sexto, doble porción; el séptimo, ninguno; y la ración del sábado no se descomponía."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Refidín y Amalec",
+     "jefe": "EL ENEMIGO QUE ATACA AL DÉBIL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un guerrero feroz que acecha a los rezagados al final de la columna.",
+      "mentira": "«Atacaré a los cansados: nadie los defenderá.»",
+      "comoVencerlo": "Dios defiende a los más débiles; con las manos en alto de Moisés, Israel vencía."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en Refidín?",
+       "respuestaCorrecta": "Faltó agua",
+       "distractores": [
+        "Cayó un gran terremoto",
+        "Moisés abandonó el campamento",
+        "Los amalecitas rindieron homenaje"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Moisés hirió la peña y brotó agua.",
+       "pergamino": "Paráfrasis del capítulo 26: En Refidín no había agua y el pueblo exigió agua con ira, hasta estar a punto de apedrear a Moisés; Dios mandó herir la peña y salió agua."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 17:6):\n«…que yo estoy delante de ti allí sobre la ____ en Horeb; y herirás la peña, y saldrán…»",
+       "respuestaCorrecta": "peña",
+       "distractores": [
+        "nube",
+        "tierra",
+        "arena"
+       ],
+       "referencia": "Éxodo 17:6",
+       "explicacion": "Herirás la peña y saldrán de ella aguas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría con Moisés y las manos alzadas?",
+       "respuestaCorrecta": "Israel vencía",
+       "distractores": [
+        "El enemigo huía siempre",
+        "Josué quedaba sin armas",
+        "Israel perdía si las alzaba"
+       ],
+       "referencia": "Éxodo 17:11",
+       "explicacion": "Aarón y Hur le sostuvieron las manos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Basta orar; el esfuerzo humano sobra». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Dios y el esfuerzo",
+       "distractores": [
+        "Dios no necesita nuestro esfuerzo",
+        "Solo el esfuerzo basta",
+        "Moisés no necesitaba oración"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "Mientras Moisés oraba, Josué peleaba.",
+       "pergamino": "Paráfrasis del capítulo 26: Moisés no creyó que Dios vencería mientras Israel permaneciese inactivo: mientras él oraba, Josué y sus soldados hacían cuanto podían."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la batalla contra Amalec:",
+       "secuenciaCorrecta": [
+        "Los amalecitas atacaron a los rezagados",
+        "Moisés mandó a Josué escoger soldados",
+        "Moisés oró con las manos en alto",
+        "Aarón y Hur sostuvieron sus manos hasta el atardecer"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 26",
+       "explicacion": "La victoria fue de Dios.",
+       "pergamino": "Paráfrasis del capítulo 26: Amalec atacó a los rezagados, Josué dirigió a los escogidos, y mientras Moisés oraba con las manos sostenidas por Aarón y Hur, Israel venció."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "nombre": "La ley dada a Israel",
+   "nombreCorto": "LA LEY EN EL SINAÍ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Las tablas de la ley",
+   "fuente": "Capítulo 27 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Dios habló su ley desde el Sinaí: diez preceptos breves y eternos, fundados en el amor.",
+   "piezaReferencia": "Éxodo 20:2",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El pacto en el Sinaí",
+     "jefe": "LA PROMESA IMPRUDENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un pueblo que promete obedecer sin entender cuánto abarca el pacto.",
+      "mentira": "«Prometan todo ahora: ya se verá cómo cumplirlo.»",
+      "comoVencerlo": "Dios les dio a conocer la ley para que supieran cuánto abarcaba su pacto."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Dios a Israel si guardaba su pacto?",
+       "respuestaCorrecta": "Ser su tesoro especial",
+       "distractores": [
+        "Riqueza sin trabajo",
+        "Un rey humano fuerte",
+        "Un ejército invencible"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Los había tomado sobre alas de águilas.",
+       "pergamino": "Paráfrasis del capítulo 27: Dios les prometió que serían su especial tesoro sobre todos los pueblos, un reino de sacerdotes y gente santa si guardaban su pacto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 19:5):\n«…mi pacto, vosotros seréis mi especial ____ sobre todos los pueblos; porque mía…»",
+       "respuestaCorrecta": "tesoro",
+       "distractores": [
+        "reino",
+        "siervo",
+        "ejército"
+       ],
+       "referencia": "Éxodo 19:5",
+       "explicacion": "Seréis mi especial tesoro si guardáis mi pacto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió el pueblo a la propuesta de Dios?",
+       "respuestaCorrecta": "Haremos todo lo dicho",
+       "distractores": [
+        "Haremos solo lo que podamos",
+        "Pensaremos con calma",
+        "Que hable otro por nosotros"
+       ],
+       "referencia": "Éxodo 19:8",
+       "explicacion": "Así concertaron un solemne pacto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía prepararse el pueblo?",
+       "respuestaCorrecta": "Lavar sus vestidos",
+       "distractores": [
+        "Ofrecer un holocausto",
+        "Construir un altar",
+        "Coser túnicas nuevas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Debían humillarse, ayunar y orar.",
+       "pergamino": "Paráfrasis del capítulo 27: Se les ordenó santificarse, lavar sus vestidos y estar listos para el tercer día; debían humillarse, ayunar y orar para que sus corazones fueran limpiados."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación del Sinaí:",
+       "secuenciaCorrecta": [
+        "Moisés subió al monte y recibió el mensaje",
+        "El pueblo prometió obedecer",
+        "Se santificaron y lavaron sus vestidos",
+        "Dios descendió en fuego sobre el monte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "El pueblo debía ver la grandeza de la ley.",
+       "pergamino": "Paráfrasis del capítulo 27: Moisés subió, trajo el mensaje, el pueblo prometió obedecer, se preparó y al tercer día Dios descendió en fuego sobre el monte."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los primeros cuatro mandamientos",
+     "jefe": "EL DIOS HECHO A MEDIDA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una estatua tosca que pretende representar al Dios eterno.",
+      "mentira": "«Puedes adorar a Dios con imágenes: solo son símbolos.»",
+      "comoVencerlo": "Solo Jehová merece veneración suprema; imágenes y nombre usado a la ligera deshonran al Creador."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se presentó Dios al dar los mandamientos?",
+       "respuestaCorrecta": "Como su libertador",
+       "distractores": [
+        "Como un desconocido",
+        "Como un juez lejano",
+        "Como un guerrero extranjero"
+       ],
+       "referencia": "Éxodo 20:2",
+       "explicacion": "Los conocían como guía y libertador."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 20:3):\n«No tendrás dioses ajenos ____ de mí.»",
+       "respuestaCorrecta": "delante",
+       "distractores": [
+        "encima de",
+        "contra",
+        "detrás de"
+       ],
+       "referencia": "Éxodo 20:3",
+       "explicacion": "No tendrás otros dioses delante de mí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prohíbe el segundo mandamiento?",
+       "respuestaCorrecta": "Adorar con imágenes",
+       "distractores": [
+        "Pintar paisajes",
+        "Hablar del Creador",
+        "Descansar en sábado"
+       ],
+       "referencia": "Éxodo 20:4",
+       "explicacion": "Degrada el concepto de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué distingue al verdadero Dios de los falsos según el cuarto mandamiento?",
+       "respuestaCorrecta": "El sábado",
+       "distractores": [
+        "La riqueza de su templo",
+        "El número de fieles",
+        "Sus sacrificios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Contiene el nombre y título del Legislador.",
+       "pergamino": "Paráfrasis del capítulo 27: El sábado señala a Dios como Hacedor de cielos y tierra y distingue al verdadero Dios de los falsos; es el mandamiento que contiene el sello de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los primeros cuatro mandamientos:",
+       "secuenciaCorrecta": [
+        "No tendrás otros dioses delante de mí",
+        "No harás imagen de escultura",
+        "No tomarás en vano el nombre del Señor",
+        "Acuérdate del día de sábado para santificarlo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Abarcan los deberes del hombre hacia Dios.",
+       "pergamino": "Paráfrasis del capítulo 27: Los cuatro primeros mandamientos tratan de los deberes hacia Dios: un solo Dios, sin imágenes, respeto por su nombre y sábado santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los seis mandamientos hacia el prójimo",
+     "jefe": "EL CORAZÓN QUE CODICIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una mirada que desea lo ajeno en secreto antes de actuar.",
+      "mentira": "«Si no lo haces, no hay pecado: el deseo no cuenta.»",
+      "comoVencerlo": "La ley alcanza a las intenciones del corazón: el décimo mandamiento ataca la raíz del pecado."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué incluye el sexto mandamiento además del homicidio?",
+       "respuestaCorrecta": "El odio y el descuido",
+       "distractores": [
+        "Solo el asesinato público",
+        "Solo las guerras",
+        "Solo el aborto"
+       ],
+       "referencia": "1 Juan 3:15",
+       "explicacion": "Quien aborrece a su hermano es homicida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 6:2):\n«Honra á tu padre y á tu madre, que es el primer mandamiento con ____,»",
+       "respuestaCorrecta": "promesa",
+       "distractores": [
+        "castigo",
+        "ayuda",
+        "riqueza"
+       ],
+       "referencia": "Efesios 6:2",
+       "explicacion": "Honra a tu padre y a tu madre: primer mandamiento con promesa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué abarca el noveno mandamiento?",
+       "respuestaCorrecta": "Todo engaño intencional",
+       "distractores": [
+        "Solo el perjurio",
+        "Solo la calumnia pública",
+        "Solo los juramentos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Se puede mentir con una mirada o un gesto.",
+       "pergamino": "Paráfrasis del capítulo 27: La falsedad consiste en la intención de engañar; incluye exageraciones, insinuaciones, calumnias, chismes y la supresión intencional de la verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ataca el décimo mandamiento?",
+       "respuestaCorrecta": "El deseo egoísta",
+       "distractores": [
+        "Solo el hurto",
+        "Solo la violencia",
+        "Solo la idolatría"
+       ],
+       "referencia": "Éxodo 20:17",
+       "explicacion": "Del deseo nace el acto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los últimos seis mandamientos:",
+       "secuenciaCorrecta": [
+        "Honra a tu padre y a tu madre",
+        "No matarás",
+        "No cometerás adulterio, no hurtarás",
+        "No darás falso testimonio ni codiciarás"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Su base es el amor al prójimo.",
+       "pergamino": "Paráfrasis del capítulo 27: Los últimos seis mandamientos tratan de los deberes hacia el prójimo, desde el respeto a los padres hasta la prohibición de codiciar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El pacto sellado",
+     "jefe": "EL PRETEXTO DE LA OBRA SANTA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una excusa piadosa que justifica trabajar en sábado para servir a Dios.",
+      "mentira": "«La obra del santuario es tan urgente que podrás trabajar en sábado.»",
+      "comoVencerlo": "Ni la obra más sagrada justifica quebrantar el sábado; Dios mandó guardarlo tres veces."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué leyes se añadieron para explicar el Decálogo?",
+       "respuestaCorrecta": "Los derechos",
+       "distractores": [
+        "Un nuevo Decálogo",
+        "Solo normas de culto",
+        "Normas para sacerdotes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Se daban en privado a Moisés.",
+       "pergamino": "Paráfrasis del capítulo 27: Se añadieron «derechos»: leyes que ilustraban y aplicaban los principios de los diez mandamientos, dadas en privado a Moisés."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 23:9):\n«Y no angustiarás al ____: pues vosotros sabéis cómo se halla…»",
+       "respuestaCorrecta": "extranjero",
+       "distractores": [
+        "sacerdote",
+        "maestro de ley",
+        "siervo de otro"
+       ],
+       "referencia": "Éxodo 23:9",
+       "explicacion": "No angustiarás al extranjero."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se ratificó el pacto, según Éxodo 24:7?",
+       "respuestaCorrecta": "Con sangre rociada",
+       "distractores": [
+        "Con un banquete real",
+        "Con un sorteo",
+        "Con un tributo"
+       ],
+       "referencia": "Éxodo 24:7",
+       "explicacion": "El pueblo prometió obedecer todo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Alguien dice: «Solo era un cuerpo de leyes nacionales». ¿Qué enseña el capítulo?",
+       "respuestaCorrecta": "Es para toda la humanidad",
+       "distractores": [
+        "Fue solo para los hebreos",
+        "Fue solo para sacerdotes",
+        "Lo reemplazó el tabernáculo"
+       ],
+       "referencia": "Éxodo 31:13",
+       "explicacion": "Israel era guardián de la ley para el mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Moisés en el monte:",
+       "secuenciaCorrecta": [
+        "Subió con Aarón, Nadab, Abiú y setenta ancianos",
+        "Esperó seis días en la nube",
+        "Entró en la nube el día séptimo",
+        "Estuvo cuarenta días recibiendo instrucciones"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 27",
+       "explicacion": "Recibió las tablas escritas por Dios.",
+       "pergamino": "Paráfrasis del capítulo 27: Moisés subió con los ancianos, esperó seis días y entró en la nube el séptimo; permaneció cuarenta días y recibió las tablas del Decálogo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

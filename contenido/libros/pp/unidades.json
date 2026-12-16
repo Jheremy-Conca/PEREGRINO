@@ -18587,6 +18587,1156 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 49,
+   "nombre": "Las últimas palabras de Josué",
+   "nombreCorto": "LAS ÚLTIMAS PALABRAS DE JOSUÉ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La piedra testigo",
+   "fuente": "Capítulo 49 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "piedra",
+   "piezaTexto": "Josué renovó el pacto en Siquem: «yo y mi casa serviremos a Jehová»; la piedra quedó por testigo contra el pueblo.",
+   "piezaReferencia": "Josué 24:27",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El anciano jefe",
+     "jefe": "EL REPOSO PELIGROSO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una comodidad que adormece al pueblo cuando ya no hay guerra.",
+      "mentira": "«Ya hay paz: no hace falta terminar la obra ni vigilar el pecado.»",
+      "comoVencerlo": "Josué exhortó a no acomodarse y a completar lo que Dios mandó."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde vivía Josué al final de la conquista?",
+       "respuestaCorrecta": "En Timnat-sera",
+       "distractores": [
+        "En Silo de Efraín",
+        "En Gilgal de Jericó",
+        "En Siquem de Efraín"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Se retiró a su hogar.",
+       "pergamino": "Paráfrasis del capítulo 49: Acabadas las guerras, Josué se retiró a la apacible vida de su hogar en Timnat-sera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 23:3):\n«…presencia; porque Jehová vuestro Dios ha ____ por vosotros.»",
+       "respuestaCorrecta": "peleado",
+       "distractores": [
+        "trabajado",
+        "mandado",
+        "caminado"
+       ],
+       "referencia": "Josué 23:3",
+       "explicacion": "Jehová vuestro Dios ha ___ por vosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mal veía brotar Josué en el pueblo?",
+       "respuestaCorrecta": "Los viejos males",
+       "distractores": [
+        "Un nuevo faraón",
+        "El hambre en la tierra",
+        "La peste en el campo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Los que antes habían traído castigo.",
+       "pergamino": "Paráfrasis del capítulo 49: Pasados algunos años, ya brotaban los mismos males que antes habían atraído castigos sobre Israel."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué los exhortó a no hacer?",
+       "respuestaCorrecta": "Acomodarse",
+       "distractores": [
+        "Cruzar de nuevo el Jordán",
+        "Reedificar la ciudad de Jericó",
+        "Hacer más sacrificios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "La obra estaba sin terminar.",
+       "pergamino": "Paráfrasis del capítulo 49: Aunque los cananeos estaban subyugados, seguían poseyendo parte de la tierra; Josué exhortó a no establecerse cómodamente."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia de Josué:",
+       "secuenciaCorrecta": [
+        "Acabaron las guerras de conquista",
+        "Josué convocó a todo Israel",
+        "Recordó lo que Dios había hecho",
+        "Los exhortó a obedecer la ley"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Su ansiedad era por el futuro.",
+       "pergamino": "Paráfrasis del capítulo 49: Terminadas las guerras, Josué convocó a Israel, recordó las obras de Dios y los exhortó a obedecer la ley."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Promesa y amenaza",
+     "jefe": "EL PERDÓN SIN CONDICIONES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una teoría plausible que dice que el amor de Dios excusará el pecado.",
+      "mentira": "«Dios es tan bueno que sus amenazas no se cumplirán.»",
+      "comoVencerlo": "Dios cumple sus promesas y también sus advertencias."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Josué sobre las promesas de Dios?",
+       "respuestaCorrecta": "Ninguna falló",
+       "distractores": [
+        "Una había fallado ya",
+        "Todas eran futuras",
+        "Eran solo simbólicas"
+       ],
+       "referencia": "Josué 23:14",
+       "explicacion": "Pidió reconocerlo de todo corazón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 24:19):\n«…podréis servir á Jehová, porque él es Dios ____, y Dios celoso; no sufrirá vuestras…»",
+       "respuestaCorrecta": "santo",
+       "distractores": [
+        "bueno",
+        "justo",
+        "manso"
+       ],
+       "referencia": "Josué 24:19",
+       "explicacion": "No podréis servir a Jehová porque es Dios ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué engaño usa Satanás sobre el amor de Dios?",
+       "respuestaCorrecta": "Que excusa todo",
+       "distractores": [
+        "Que Dios no existe",
+        "Que Dios es cruel",
+        "Que Dios está lejos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Dice que las amenazas no se cumplirán.",
+       "pergamino": "Paráfrasis del capítulo 49: Satanás sostiene que el amor de Dios es tan grande que excusará el pecado y que sus amenazas no se cumplirán literalmente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sería un perdón incondicional?",
+       "respuestaCorrecta": "Dejar la justicia",
+       "distractores": [
+        "Mayor misericordia",
+        "Un ejemplo de fe",
+        "Una forma de gracia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Llenaría de consternación al universo.",
+       "pergamino": "Paráfrasis del capítulo 49: Un perdón sin condiciones sería abandonar los principios de justicia que son el fundamento del gobierno de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el argumento de Josué:",
+       "secuenciaCorrecta": [
+        "Dios cumplió sus promesas",
+        "Dios cumplirá también sus amenazas",
+        "Israel perecería si desobedecía",
+        "Solo Cristo lleva la maldición del pecado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "La justicia y la gracia van juntas.",
+       "pergamino": "Paráfrasis del capítulo 49: Dios cumplió sus promesas, cumplirá sus amenazas, Israel perecería desobedeciendo y solo Cristo lleva la maldición."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Escogeos hoy",
+     "jefe": "LOS DIOSES DE LOS AMORREOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Ídolos viejos y de la tierra que algunos aún guardan en secreto.",
+      "mentira": "«Es mejor servir a los dioses de los padres o de la tierra.»",
+      "comoVencerlo": "Josué dijo: «yo y mi casa serviremos a Jehová»."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se reunió el pueblo por última vez?",
+       "respuestaCorrecta": "En Siquem",
+       "distractores": [
+        "En Silo",
+        "En Gilgal",
+        "En Hebrón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Con ecos de Abrahán y Jacob.",
+       "pergamino": "Paráfrasis del capítulo 49: Los jefes se reunieron otra vez en Siquem, lugar de pactos sagrados, con el arca traída de Silo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 24:15):\n«Y si mal os parece servir á Jehová, ____ hoy á quién sirváis; si á los dioses…»",
+       "respuestaCorrecta": "escogeos",
+       "distractores": [
+        "entregaos",
+        "cuidaos",
+        "alejaos"
+       ],
+       "referencia": "Josué 24:15",
+       "explicacion": "Josué: ___ hoy a quién sirváis."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo deseaba Josué que sirvieran a Dios?",
+       "respuestaCorrecta": "Voluntariamente",
+       "distractores": [
+        "A la fuerza bruta",
+        "Por puro miedo",
+        "Por puro interés"
+       ],
+       "referencia": "Josué 24:14",
+       "explicacion": "El amor es el fundamento de la religión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál fue su decisión personal?",
+       "respuestaCorrecta": "Servir a Jehová",
+       "distractores": [
+        "Dejar el liderazgo",
+        "Servir a los amorreos",
+        "No decidir aún"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Mientras otros dudaban.",
+       "pergamino": "Paráfrasis del capítulo 49: Josué declaró: yo y mi casa serviremos a Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena Siquem:",
+       "secuenciaCorrecta": [
+        "Josué repasó la historia de Israel",
+        "Los invitó a escoger a quién servir",
+        "Declaró su propia decisión",
+        "El pueblo prometió servir a Jehová"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Las promesas debían pensarse bien.",
+       "pergamino": "Paráfrasis del capítulo 49: Josué repasó la historia, invitó a escoger, declaró su decisión y el pueblo prometió servir a Jehová."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El pacto y la piedra",
+     "jefe": "LA PROMESA SIN FUERZA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un voto hecho con la fuerza propia que no puede cumplirse.",
+      "mentira": "«Nosotros podemos obedecer por nuestra cuenta; no necesitamos un Salvador.»",
+      "comoVencerlo": "Solo por la fe en el Salvador podrían cumplir lo que prometían."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Josué dijo que no podrían servir a Dios?",
+       "respuestaCorrecta": "Por su incapacidad",
+       "distractores": [
+        "Por falta de armas",
+        "Por la distancia",
+        "Por su vejez actual"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "Debían depender de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 49: Debían sentir su incapacidad de obedecer por sí mismos y confiar por completo en los méritos del Salvador prometido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Josué 24:24):\n«Y el pueblo respondió á Josué: A Jehová nuestro Dios serviremos, y á su voz ____.»",
+       "respuestaCorrecta": "obedeceremos",
+       "distractores": [
+        "recordaremos",
+        "conoceremos",
+        "sabremos"
+       ],
+       "referencia": "Josué 24:24",
+       "explicacion": "Respuesta final del pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué levantó Josué como testigo?",
+       "respuestaCorrecta": "Una piedra",
+       "distractores": [
+        "Un altar nuevo",
+        "Un estandarte",
+        "Un árbol"
+       ],
+       "referencia": "Josué 24:27",
+       "explicacion": "Había oído todas las palabras de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se juzgó a la generación de Josué?",
+       "respuestaCorrecta": "Sirvió a Jehová",
+       "distractores": [
+        "Se rebeló pronto",
+        "Olvidó el pacto",
+        "Se dividió"
+       ],
+       "referencia": "Josué 24:31",
+       "explicacion": "Mientras vivieron los ancianos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre del libro:",
+       "secuenciaCorrecta": [
+        "Josué hizo alianza en Siquem",
+        "Escribió el pacto en el libro",
+        "Levantó la piedra por testigo",
+        "Despidió al pueblo a sus heredades"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 49",
+       "explicacion": "La obra de Josué había terminado.",
+       "pergamino": "Paráfrasis del capítulo 49: Josué hizo alianza en Siquem, escribió el pacto, levantó la piedra por testigo y despidió al pueblo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 50,
+   "nombre": "Los diezmos y las ofrendas",
+   "nombreCorto": "LOS DIEZMOS Y LAS OFRENDAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El alfolí",
+   "fuente": "Capítulo 50 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "El diezmo es santo para Jehová; los primeros frutos y las ofrendas reconocen que Dios es el dueño y el dador de todo.",
+   "piezaReferencia": "Malaquías 3:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El diezmo desde antiguo",
+     "jefe": "EL DUEÑO EQUIVOCADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una voz que dice que todo lo que tienes es solo tuyo.",
+      "mentira": "«Lo que gano me pertenece por completo.»",
+      "comoVencerlo": "Dios reservó una parte para sí: el diezmo es de Jehová."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué parte de las rentas reservaba Dios?",
+       "respuestaCorrecta": "La décima",
+       "distractores": [
+        "La mitad",
+        "La tercera",
+        "La centésima"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Era para el culto público.",
+       "pergamino": "Paráfrasis del capítulo 50: En la economía hebrea, una décima parte de las rentas se reservaba para sufragar los gastos del culto público."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 27:30):\n«…tierra como del fruto de los árboles, de ____ son: es cosa consagrada á Jehová.»",
+       "respuestaCorrecta": "Jehová",
+       "distractores": [
+        "Leví",
+        "Moisés",
+        "Aarón"
+       ],
+       "referencia": "Levítico 27:30",
+       "explicacion": "Las décimas de la tierra son de él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién pagó diezmos a Melquisedec?",
+       "respuestaCorrecta": "Abrahán",
+       "distractores": [
+        "Isaac su hijo",
+        "Moisés el juez",
+        "Lot su sobrino"
+       ],
+       "referencia": "Génesis 14:20",
+       "explicacion": "Antes de que existieran los hebreos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Jacob en Bet-el?",
+       "respuestaCorrecta": "Dar el diezmo",
+       "distractores": [
+        "Edificar un muro",
+        "Dejar Canaán ya",
+        "Matar un cordero"
+       ],
+       "referencia": "Génesis 28:22",
+       "explicacion": "De todo lo que Dios le diera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia del diezmo:",
+       "secuenciaCorrecta": [
+        "Abrahán pagó diezmos a Melquisedec",
+        "Jacob prometió el diezmo en Bet-el",
+        "Moisés confirmó la ley del diezmo",
+        "Israel diezmó en la tierra prometida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Un principio anterior a la ley.",
+       "pergamino": "Paráfrasis del capítulo 50: Abrahán dio diezmos, Jacob lo prometió, Moisés confirmó la ley y Israel diezmó en la tierra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Dios, dueño de todo",
+     "jefe": "LA AVARICIA SILENCIOSA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una codicia que niega a Dios su parte y niega a la obra sus medios.",
+      "mentira": "«Mi dinero es mío: nadie tiene derecho a una porción.»",
+      "comoVencerlo": "Todo viene de Dios; el diezmo y las ofrendas lo reconocen."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué verdad grababa el sistema de ofrendas?",
+       "respuestaCorrecta": "Dios da todo",
+       "distractores": [
+        "Dios necesita oro",
+        "El hombre es dueño",
+        "El diezmo es opcional"
+       ],
+       "referencia": "Hechos 17:25",
+       "explicacion": "Fuente de toda bendición."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hageo 2:8):\n«Mía es la ____, y mío el oro, dice Jehová de los ejércitos.»",
+       "respuestaCorrecta": "plata",
+       "distractores": [
+        "hierro",
+        "trigo",
+        "vino"
+       ],
+       "referencia": "Hageo 2:8",
+       "explicacion": "Mía es la ___, y mío el oro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué da Dios al hombre según Moisés?",
+       "respuestaCorrecta": "Poder de enriquecer",
+       "distractores": [
+        "Un tesoro oculto",
+        "Una herencia de oro",
+        "Un trabajo fácil ya"
+       ],
+       "referencia": "Deuteronomio 8:18",
+       "explicacion": "Por eso le pertenece lo que da."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué se compara el diezmo en la forma de expresarse?",
+       "respuestaCorrecta": "Con el sábado",
+       "distractores": [
+        "Con la pascua",
+        "Con la circuncisión",
+        "Con el jubileo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Una porción específica reservada.",
+       "pergamino": "Paráfrasis del capítulo 50: El diezmo usa el mismo lenguaje que el sábado: Dios reservó una porción específica del tiempo y de los recursos para sí."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reconocimiento:",
+       "secuenciaCorrecta": [
+        "Dios da vida y todas las cosas",
+        "Dios da poder para hacer riquezas",
+        "El hombre devuelve el diezmo",
+        "El culto de Dios es sostenido"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Es una expresión de gratitud.",
+       "pergamino": "Paráfrasis del capítulo 50: Dios da vida y todo, da poder para hacer riquezas, el hombre devuelve el diezmo y el culto es sostenido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Primicias y ofrendas",
+     "jefe": "EL OFRENDANTE SIN GRATITUD",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una ofrenda traída sin recordar lo que Dios hizo por el pueblo.",
+      "mentira": "«Dar es una pérdida: no hay por qué agradecer.»",
+      "comoVencerlo": "El ofrendante recordaba su historia y presentaba las primicias."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién se destinaba el diezmo?",
+       "respuestaCorrecta": "A los levitas",
+       "distractores": [
+        "A los pobres solamente",
+        "A Josué",
+        "A los reyes"
+       ],
+       "referencia": "Números 18:21",
+       "explicacion": "Los apartados para el santuario."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 11:24):\n«Hay quienes ____, y les es añadido más: y hay quienes…»",
+       "respuestaCorrecta": "reparten",
+       "distractores": [
+        "acumulan",
+        "esconden",
+        "atesoran"
+       ],
+       "referencia": "Proverbios 11:24",
+       "explicacion": "Hay quienes ___ y les es añadido más."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se construyó el tabernáculo?",
+       "respuestaCorrecta": "Con ofrendas",
+       "distractores": [
+        "Con un impuesto real",
+        "Con botín de guerra",
+        "Con trabajo forzado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Tan generosas que Moisés mandó parar.",
+       "pergamino": "Paráfrasis del capítulo 50: Se erigió totalmente con ofrendas voluntarias, tan abundantes que Moisés mandó al pueblo no traer más."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decía el ofrendante al presentar primicias?",
+       "respuestaCorrecta": "Recordaba su historia",
+       "distractores": [
+        "Pedía más lluvia",
+        "Pedía perdón por pecados",
+        "Negociaba el precio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Un siro a punto de perecer.",
+       "pergamino": "Paráfrasis del capítulo 50: Recordaba a Egipto, la liberación con mano fuerte y la tierra de leche y miel, y presentaba las primicias."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la presentación de primicias:",
+       "secuenciaCorrecta": [
+        "Cosechaba los primeros frutos",
+        "Los llevaba al santuario",
+        "Recitaba la historia de Dios con Israel",
+        "El sacerdote recibía la ofrenda"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Reconocían la bondad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 50: Cosechaba las primicias, las llevaba al santuario, recitaba la historia de Dios con Israel y el sacerdote recibía la ofrenda."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Bendición y mayordomía",
+     "jefe": "EL DEVORADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una sequía y una pobreza que llegan cuando se retiene lo que es de Dios.",
+      "mentira": "«Si retengo el diezmo, tendré más.»",
+      "comoVencerlo": "Dios prometió abrir las ventanas del cielo y reprender al devorador."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué prometió Dios a quien traía el diezmo?",
+       "respuestaCorrecta": "Reprender devorador",
+       "distractores": [
+        "Riquezas inmediatas",
+        "Poder político real",
+        "Una nueva tierra"
+       ],
+       "referencia": "Malaquías 3:11",
+       "explicacion": "El fruto no se corrompería."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Malaquías 3:10):\n«Traed todos los diezmos al ____, y haya alimento en mi casa; y probadme…»",
+       "respuestaCorrecta": "alfolí",
+       "distractores": [
+        "templo",
+        "altar",
+        "camino"
+       ],
+       "referencia": "Malaquías 3:10",
+       "explicacion": "Traed todos los diezmos al ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el pueblo en tiempos de Hageo?",
+       "respuestaCorrecta": "Dejó la obra",
+       "distractores": [
+        "Dio más diezmos",
+        "Se arrepintió pronto",
+        "Expulsó al profeta"
+       ],
+       "referencia": "Hageo 1:9",
+       "explicacion": "Entonces vino una sequía."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debe darse según Pablo?",
+       "respuestaCorrecta": "Con alegría",
+       "distractores": [
+        "Con tristeza",
+        "Por necesidad",
+        "Con queja"
+       ],
+       "referencia": "2 Corintios 9:7",
+       "explicacion": "Dios ama al dador alegre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección de Hageo:",
+       "secuenciaCorrecta": [
+        "El pueblo regresó de Babilonia",
+        "Abandonó la obra del templo",
+        "Vino la sequía y la escasez",
+        "Reanudó la obra y Dios bendijo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 50",
+       "explicacion": "Dios honra a los que lo honran.",
+       "pergamino": "Paráfrasis del capítulo 50: Regresaron de Babilonia, abandonaron la obra, vino la sequía, reanudaron la obra y Dios los bendijo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 51,
+   "nombre": "Dios cuida de los pobres",
+   "nombreCorto": "DIOS CUIDA DE LOS POBRES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El jubileo",
+   "fuente": "Capítulo 51 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "El segundo diezmo, la rebusca, el año sabático y el jubileo garantizaban que nadie quedara sin lo necesario.",
+   "piezaReferencia": "Levítico 25:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El segundo diezmo",
+     "jefe": "EL FESTÍN VACÍO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una fiesta que olvida a los levitas, extranjeros, huérfanos y viudas.",
+      "mentira": "«Cada uno que coma lo suyo; los pobres no son nuestro asunto.»",
+      "comoVencerlo": "Se pedía un segundo diezmo para fiestas y para los necesitados."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué servía el segundo diezmo?",
+       "respuestaCorrecta": "Fiestas y pobres",
+       "distractores": [
+        "Pagar impuestos",
+        "Armar el ejército",
+        "Construir muros"
+       ],
+       "referencia": "Deuteronomio 14:23",
+       "explicacion": "Todos comían en el santuario."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 26:12):\n«…darás también al Levita, al extranjero, al ____ y á la viuda; y comerán en tus villas,…»",
+       "respuestaCorrecta": "huérfano",
+       "distractores": [
+        "príncipe",
+        "soldado",
+        "mercader"
+       ],
+       "referencia": "Deuteronomio 26:12",
+       "explicacion": "Se daba al levita, al extranjero, a la viuda y al ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes participaban del festín religioso?",
+       "respuestaCorrecta": "Levitas y necesitados",
+       "distractores": [
+        "Solo los ricos y jefes",
+        "Solo los sacerdotes",
+        "Solo los reyes y ancianos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Con una porción para el sacerdote.",
+       "pergamino": "Paráfrasis del capítulo 51: Tras presentar la ofrenda de gratitud, el remanente se usaba en un festín donde participaban levitas, extranjeros, huérfanos y viudas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría cada tercer año?",
+       "respuestaCorrecta": "Era para los pobres",
+       "distractores": [
+        "Se suspendía del todo",
+        "Se pagaba doble",
+        "Se enviaba a Egipto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Fondo caritativo y hospitalario.",
+       "pergamino": "Paráfrasis del capítulo 51: Cada tercer año el segundo diezmo se empleaba en casa para agasajar a levitas y pobres."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el uso del segundo diezmo:",
+       "secuenciaCorrecta": [
+        "Se separaba el diezmo",
+        "Se llevaba al santuario",
+        "Se presentaba la ofrenda",
+        "Se compartía el remanente con todos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Era un acto de gratitud y caridad.",
+       "pergamino": "Paráfrasis del capítulo 51: Se separaba el diezmo, se llevaba al santuario, se presentaba la ofrenda y se compartía el remanente."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La rebusca y la hospitalidad",
+     "jefe": "EL CORAZÓN CERRADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un propietario que no quiere dejar nada para el hambriento.",
+      "mentira": "«Mis campos son para mí; que el pobre se las arregle.»",
+      "comoVencerlo": "La ley dio al pobre derecho sobre una parte de la cosecha."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué derecho tenía el hambriento?",
+       "respuestaCorrecta": "Comer del campo ajeno",
+       "distractores": [
+        "Tomar el ganado",
+        "Entrar a cualquier casa",
+        "Cobrar impuestos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Hasta saciarse, no llevar.",
+       "pergamino": "Paráfrasis del capítulo 51: Cualquiera con hambre podía comer del grano o la fruta del vecino hasta saciarse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Deuteronomio 24:19):\n«…tu mies en tu campo, y olvidares alguna ____ en el campo, no volverás á tomarla:…»",
+       "respuestaCorrecta": "gavilla",
+       "distractores": [
+        "semilla",
+        "canasta",
+        "sandalia"
+       ],
+       "referencia": "Deuteronomio 24:19",
+       "explicacion": "Si olvidabas una en el campo, no volvías por ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para quién eran las espigas olvidadas?",
+       "respuestaCorrecta": "Los desvalidos",
+       "distractores": [
+        "Para los levitas",
+        "Para el dueño",
+        "Para los reyes"
+       ],
+       "referencia": "Levítico 19:9",
+       "explicacion": "Recuerda que fuiste siervo en Egipto."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promesa acompañaba al que dejaba la rebusca?",
+       "respuestaCorrecta": "Bendición",
+       "distractores": [
+        "Una cosecha doble",
+        "Honores públicos",
+        "Riquezas ocultas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Para que te bendiga Jehová.",
+       "pergamino": "Paráfrasis del capítulo 51: Se dejaba lo olvidado para que Dios lo bendijera en toda obra de sus manos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la cosecha:",
+       "secuenciaCorrecta": [
+        "Segabas tu mies",
+        "Olvidabas una gavilla",
+        "No volvías por ella",
+        "El pobre la recogía"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Una generosidad hecha ley.",
+       "pergamino": "Paráfrasis del capítulo 51: Segabas, olvidabas una gavilla, no volvías por ella y el pobre la recogía."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El sábado de la tierra",
+     "jefe": "EL AÑO SIN COSECHA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un temor al año sin siembra que cuestiona la provisión de Dios.",
+      "mentira": "«Si no sembramos, moriremos de hambre.»",
+      "comoVencerlo": "Dios prometió bendición el sexto año para tres años de fruto."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía hacerse en el año sabático?",
+       "respuestaCorrecta": "Dejarla descansar",
+       "distractores": [
+        "Sembrar el doble",
+        "Vender la cosecha",
+        "Prender fuego al campo"
+       ],
+       "referencia": "Éxodo 23:11",
+       "explicacion": "Para los pobres y los animales."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 25:21):\n«Entonces yo os enviaré mi bendición el ____ año, y hará fruto por tres años.»",
+       "respuestaCorrecta": "sexto",
+       "distractores": [
+        "primero",
+        "cuarto",
+        "octavo"
+       ],
+       "referencia": "Levítico 25:21",
+       "explicacion": "Dios enviaría bendición el año ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo subsistiría el pueblo?",
+       "respuestaCorrecta": "Con lo guardado",
+       "distractores": [
+        "Con importación",
+        "Con maná del cielo",
+        "Con diezmos extra"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Fruto para tres años.",
+       "pergamino": "Paráfrasis del capítulo 51: La bendición del sexto año daría fruto por tres años: se comería del añejo hasta el noveno."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué beneficios traía el año sabático al pueblo?",
+       "respuestaCorrecta": "Descanso y estudio",
+       "distractores": [
+        "Más impuestos reales",
+        "Más guerras santas",
+        "Más trabajo duro"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Tiempo para la oración y la familia.",
+       "pergamino": "Paráfrasis del capítulo 51: Era un año de descanso físico, de meditación y oración, de familiarizarse con la ley e instruir a la familia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ciclo sabático:",
+       "secuenciaCorrecta": [
+        "Se cosechaba el sexto año con bendición",
+        "En el séptimo no se sembraba",
+        "Se liberaba a los esclavos y se remitían deudas",
+        "En el octavo se sembraba comiendo lo añejo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Dios proveía abundantemente.",
+       "pergamino": "Paráfrasis del capítulo 51: El sexto año traía bendición, el séptimo no se sembraba, se liberaba a los esclavos y en el octavo se sembraba comiendo lo añejo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El año del jubileo",
+     "jefe": "LA TIERRA ACAPARADA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una clase que acumula tierras mientras otra cae en la miseria.",
+      "mentira": "«Que los ricos acumulen todo; la tierra es para quien la compre.»",
+      "comoVencerlo": "En el jubileo cada uno volvía a su posesión y a su familia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo sonaba la trompeta del jubileo?",
+       "respuestaCorrecta": "En la expiación",
+       "distractores": [
+        "En la fiesta de pascua",
+        "En pentecostés",
+        "En un sábado"
+       ],
+       "referencia": "Levítico 25:10",
+       "explicacion": "Cada cincuenta años."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Levítico 25:23):\n«Y la ____ no se venderá rematadamente, porque…»",
+       "respuestaCorrecta": "tierra",
+       "distractores": [
+        "casa",
+        "ciudad",
+        "herencia"
+       ],
+       "referencia": "Levítico 25:23",
+       "explicacion": "La ___ no se venderá rematadamente: mía es."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué distinguía al jubileo?",
+       "respuestaCorrecta": "La restitución",
+       "distractores": [
+        "Más diezmos",
+        "Una guerra santa",
+        "Un nuevo censo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "A la familia del poseedor original.",
+       "pergamino": "Paráfrasis del capítulo 51: Distinguía al jubileo la restitución de toda propiedad inmueble a la familia del poseedor original."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué decía Dios que no se podía vender la tierra?",
+       "respuestaCorrecta": "Porque es suya",
+       "distractores": [
+        "Por ser escasa",
+        "Por ley romana",
+        "Por ser estéril"
+       ],
+       "referencia": "Levítico 25:36",
+       "explicacion": "Israel era peregrino."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el jubileo:",
+       "secuenciaCorrecta": [
+        "Se contaban siete semanas de años",
+        "Sonaba la trompeta en el día de la expiación",
+        "Se proclamaba libertad",
+        "Cada uno volvía a su posesión"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 51",
+       "explicacion": "Nadie quedaba para siempre desposeído.",
+       "pergamino": "Paráfrasis del capítulo 51: Se contaban siete semanas de años, sonaba la trompeta en la expiación, se proclamaba libertad y cada uno volvía a su posesión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

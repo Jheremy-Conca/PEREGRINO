@@ -22027,6 +22027,1156 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 58,
+   "nombre": "Las escuelas de los profetas",
+   "nombreCorto": "LAS ESCUELAS DE LOS PROFETAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La escuela de Rama",
+   "fuente": "Capítulo 58 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "ventana",
+   "piezaTexto": "Samuel fundó escuelas para formar jóvenes en la ley y en la comunión con Dios, y para restaurar la imagen divina en el alma.",
+   "piezaReferencia": "Proverbios 9:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La educación en el hogar",
+     "jefe": "LA ENSEÑANZA DELEGADA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una costumbre de dejar la instrucción espiritual a manos extrañas.",
+      "mentira": "«Que otros enseñen a mis hijos lo que Dios requiere.»",
+      "comoVencerlo": "Padre y madre debían enseñar a sus hijos de Dios con amor."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién tocaba instruir a los hijos de Israel?",
+       "respuestaCorrecta": "A sus propios padres",
+       "distractores": [
+        "A los sacerdotes",
+        "A los maestros pagados",
+        "A los vecinos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "No debía delegarse a otros.",
+       "pergamino": "Paráfrasis del capítulo 58: Era un deber especial de todo padre de familia, que no debía delegarse en labios extraños."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Timoteo 1:5):\n«…hay en ti, la cual residió primero en tu ____ Loida, y en tu madre Eunice; y estoy…»",
+       "respuestaCorrecta": "abuela",
+       "distractores": [
+        "vecina",
+        "maestra",
+        "hermana"
+       ],
+       "referencia": "2 Timoteo 1:5",
+       "explicacion": "Loida, la ___ de Timoteo, le enseñó la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se grababan las lecciones en la memoria?",
+       "respuestaCorrecta": "Con símbolos",
+       "distractores": [
+        "Con castigos",
+        "Con largos discursos",
+        "Con premios"
+       ],
+       "referencia": "2 Timoteo 3:15",
+       "explicacion": "Y con las escenas de la naturaleza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién más recibió esta educación familiar?",
+       "respuestaCorrecta": "Samuel y Jesús",
+       "distractores": [
+        "Solo los levitas",
+        "Solo los reyes",
+        "Solo los profetas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "En humildes hogares.",
+       "pergamino": "Paráfrasis del capítulo 58: La recibieron Moisés, Samuel por Ana, David, Daniel, Jesús en Nazaret y Timoteo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la educación del hogar hebreo:",
+       "secuenciaCorrecta": [
+        "Los padres enseñaban las obras de Dios",
+        "Se asociaba a Dios con la vida diaria",
+        "La naturaleza hablaba del Creador",
+        "El santuario y los profetas revelaban a Dios"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Un conjunto de lecciones diarias.",
+       "pergamino": "Paráfrasis del capítulo 58: Los padres enseñaban las obras de Dios, lo asociaban con la vida diaria, la naturaleza hablaba del Creador y los profetas lo revelaban."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las escuelas de Samuel",
+     "jefe": "LA CORRUPCIÓN DE LA JUVENTUD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una ola de corrupción que arrastra a los jóvenes sin protección.",
+      "mentira": "«La juventud no necesita una formación especial.»",
+      "comoVencerlo": "Samuel fundó escuelas para formar líderes y proteger a la juventud."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién fundó las escuelas de los profetas?",
+       "respuestaCorrecta": "Samuel",
+       "distractores": [
+        "Moisés",
+        "Josué",
+        "Elí"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Eran una barrera contra la corrupción.",
+       "pergamino": "Paráfrasis del capítulo 58: Samuel las fundó para servir de barrera contra la corrupción y proveer hombres capacitados como jefes y consejeros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 3:9):\n«Porque nosotros, ____ somos de Dios; y vosotros labranza de…»",
+       "respuestaCorrecta": "coadjutores",
+       "distractores": [
+        "espectadores",
+        "mayordomos",
+        "compañeros"
+       ],
+       "referencia": "1 Corintios 3:9",
+       "explicacion": "Padres y maestros son ___ de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se llamaba a los alumnos?",
+       "respuestaCorrecta": "Hijos de profetas",
+       "distractores": [
+        "Hijos de los levitas",
+        "Escribas de Dios",
+        "Jóvenes del arca"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Piadosos, inteligentes y estudiosos.",
+       "pergamino": "Paráfrasis del capítulo 58: A estos jóvenes se les llamaba hijos de los profetas, y su sabiduría crecía con la comunión con Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En qué ciudades hubo escuelas en su tiempo?",
+       "respuestaCorrecta": "Rama y Kiriat",
+       "distractores": [
+        "Silo y Hebrón",
+        "Gilgal y Jericó",
+        "Belén y Jerusalén"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Donde vivía el profeta y estaba el arca.",
+       "pergamino": "Paráfrasis del capítulo 58: En tiempo de Samuel había una escuela en Rama y otra en Kiriat-jearim, donde estaba el arca."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la preparación del joven:",
+       "secuenciaCorrecta": [
+        "Era escogido piadoso y estudioso",
+        "Estudiaba la ley y la historia sagrada",
+        "Aprendía música y poesía",
+        "Llegaba a ser maestro en Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Un camino hacia la sabiduría.",
+       "pergamino": "Paráfrasis del capítulo 58: Era escogido piadoso, estudiaba la ley y la historia, aprendía música y poesía y llegaba a ser maestro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Estudio y trabajo",
+     "jefe": "EL TRABAJO DESPRECIADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que considera degradante el trabajo manual.",
+      "mentira": "«Un maestro religioso no debe ensuciarse las manos.»",
+      "comoVencerlo": "Todo niño aprendía un oficio, incluso los maestros."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se sostenían los alumnos?",
+       "respuestaCorrecta": "Con trabajo manual",
+       "distractores": [
+        "Con limosnas",
+        "Con tributos",
+        "Con regalos reales"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Algún trabajo útil.",
+       "pergamino": "Paráfrasis del capítulo 58: Se sostenían cultivando la tierra o con algún trabajo manual, algo honroso y normal en Israel."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 18:3):\n«…trabajaba; porque el oficio de ellos era hacer ____.»",
+       "respuestaCorrecta": "tiendas",
+       "distractores": [
+        "redes",
+        "vasijas",
+        "sandalias"
+       ],
+       "referencia": "Hechos 18:3",
+       "explicacion": "Pablo y Aquila hacían estas como oficio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se consideraba un crimen en Israel?",
+       "respuestaCorrecta": "Niño sin oficio",
+       "distractores": [
+        "Estudiar la ley",
+        "Enseñar en casa",
+        "Trabajar en sábado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Por orden divina.",
+       "pergamino": "Paráfrasis del capítulo 58: Se consideraba un crimen permitir que los niños crecieran sin aprender algún trabajo útil."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuáles eran las asignaturas principales?",
+       "respuestaCorrecta": "Ley y canto",
+       "distractores": [
+        "Retórica y filosofía",
+        "Astronomía y guerra",
+        "Comercio y leyes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Toda para conocer la voluntad de Dios.",
+       "pergamino": "Paráfrasis del capítulo 58: Estudiaban la ley de Dios, la historia sagrada, la música sagrada y la poesía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el día del alumno:",
+       "secuenciaCorrecta": [
+        "Trabajaba para su sustento",
+        "Estudiaba la ley de Dios",
+        "Aprendía a orar y cantar",
+        "Recibía el Espíritu y profetizaba"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Cuerpo, mente y espíritu.",
+       "pergamino": "Paráfrasis del capítulo 58: Trabajaba para su sustento, estudiaba la ley, aprendía a orar y cantar, y recibía el Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El propósito de la educación",
+     "jefe": "LA EDUCACIÓN SIN DIOS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una enseñanza que despierta orgullo y rivalidad en lugar de amor a la verdad.",
+      "mentira": "«Estudia para superar a los demás.»",
+      "comoVencerlo": "El verdadero fin de la educación es restaurar la imagen de Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el verdadero propósito de la educación?",
+       "respuestaCorrecta": "Restaurar imagen",
+       "distractores": [
+        "Obtener honores",
+        "Aprender un oficio",
+        "Vencer a otros"
+       ],
+       "referencia": "Salmos 119:172",
+       "explicacion": "Perdida casi por el pecado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 9:10):\n«El temor de Jehová es el ____ de la sabiduría; y la ciencia de los…»",
+       "respuestaCorrecta": "principio",
+       "distractores": [
+        "comienzos",
+        "finalidad",
+        "fundamentos"
+       ],
+       "referencia": "Proverbios 9:10",
+       "explicacion": "El temor de Jehová es el ___ de la sabiduría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde conocemos a Dios, según el capítulo?",
+       "respuestaCorrecta": "Palabra y creación",
+       "distractores": [
+        "Solo en el templo",
+        "Solo en la ciencia",
+        "En la tradición"
+       ],
+       "referencia": "Salmos 119:104",
+       "explicacion": "Dos libros: inspiración y naturaleza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo enseñaba Jesús?",
+       "respuestaCorrecta": "Con naturaleza",
+       "distractores": [
+        "Con tratados largos",
+        "Con castigos",
+        "Con leyes nuevas"
+       ],
+       "referencia": "Proverbios 19:23",
+       "explicacion": "Pájaros, flores y semillas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan de la educación:",
+       "secuenciaCorrecta": [
+        "Dios creó al hombre a su imagen",
+        "El pecado la dañó",
+        "Se ideó el plan de salvación",
+        "La educación coopera para restaurarla"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 58",
+       "explicacion": "Padres y maestros son colaboradores de Dios.",
+       "pergamino": "Paráfrasis del capítulo 58: Dios creó al hombre a su imagen, el pecado la dañó, se ideó el plan de salvación y la educación coopera para restaurarla."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 59,
+   "nombre": "El primer rey de Israel",
+   "nombreCorto": "EL PRIMER REY DE ISRAEL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La unción de Saúl",
+   "fuente": "Capítulo 59 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Israel pidió un rey para ser como las naciones; Dios les dio a Saúl, de la tribu de Benjamín, con sus advertencias.",
+   "piezaReferencia": "1 Samuel 8:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La petición del pueblo",
+     "jefe": "COMO TODAS LAS GENTES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "El deseo de parecerse a los vecinos paganos y su monarquía.",
+      "mentira": "«Queremos un rey que nos juzgue, como todas las gentes.»",
+      "comoVencerlo": "Israel pidió un rey para imitar a las naciones."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se gobernaba Israel en nombre de Dios?",
+       "respuestaCorrecta": "Como una teocracia",
+       "distractores": [
+        "Como una monarquía",
+        "Como un consejo",
+        "Como una república"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Los jueces solo hacían cumplir la ley.",
+       "pergamino": "Paráfrasis del capítulo 59: El gobierno se administraba en nombre y por autoridad de Dios; los jueces solo hacían cumplir las leyes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 8:20):\n«…nosotros seremos también como todas las ____, y nuestro rey nos gobernará, y saldrá…»",
+       "respuestaCorrecta": "gentes",
+       "distractores": [
+        "reinos",
+        "tribus",
+        "ciudades"
+       ],
+       "referencia": "1 Samuel 8:20",
+       "explicacion": "Seremos también como todas las ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué pedían los ancianos un rey?",
+       "respuestaCorrecta": "Orgullo",
+       "distractores": [
+        "Había una invasión",
+        "Faltaba el alimento",
+        "Samuel había muerto"
+       ],
+       "referencia": "1 Samuel 8:3",
+       "explicacion": "Los hijos recibían cohecho."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién habían rechazado realmente?",
+       "respuestaCorrecta": "A Dios",
+       "distractores": [
+        "A Samuel",
+        "A Josué",
+        "A los jueces"
+       ],
+       "referencia": "1 Samuel 8:7",
+       "explicacion": "No te han desechado a ti."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la petición:",
+       "secuenciaCorrecta": [
+        "Los hijos de Samuel pervirtieron el derecho",
+        "Los ancianos fueron a Rama",
+        "Pidieron un rey como las naciones",
+        "Samuel oró y Dios le respondió"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Una petición impulsada por el orgullo.",
+       "pergamino": "Paráfrasis del capítulo 59: Los hijos pervirtieron el derecho, los ancianos fueron a Rama, pidieron un rey y Samuel oró y Dios respondió."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La advertencia de Samuel",
+     "jefe": "LA CARGA DEL REY",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un orgullo que prefiere ignorar las cargas de la monarquía.",
+      "mentira": "«Un rey nos dará fuerza; no pasará nada.»",
+      "comoVencerlo": "Samuel les advirtió las cargas que traería la monarquía."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cobraría el rey?",
+       "respuestaCorrecta": "Tributos y décima parte",
+       "distractores": [
+        "Nada",
+        "Solo el diezmo del templo",
+        "Un impuesto único"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Más de lo que se pagaba a Dios.",
+       "pergamino": "Paráfrasis del capítulo 59: Tomaría jóvenes, hijas, tierras y siervos y exigiría una décima parte de sus rentas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Oseas 13:11):\n«Díte rey en mi ____, y quitélo en mi ira.»",
+       "respuestaCorrecta": "furor",
+       "distractores": [
+        "gracia",
+        "amor",
+        "honra"
+       ],
+       "referencia": "Oseas 13:11",
+       "explicacion": "Dios dio rey en su ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió el pueblo?",
+       "respuestaCorrecta": "No, habrá rey",
+       "distractores": [
+        "Lo pensaremos más",
+        "Que decida Samuel",
+        "Que sea Samuel rey"
+       ],
+       "referencia": "1 Samuel 8:19",
+       "explicacion": "Querían ser como las naciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué privilegio despreciaron?",
+       "respuestaCorrecta": "Ser distintos",
+       "distractores": [
+        "Ser numerosos",
+        "Ser pacíficos",
+        "Ser ricos y fuertes"
+       ],
+       "referencia": "1 Pedro 2:9",
+       "explicacion": "Dios los había separado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia:",
+       "secuenciaCorrecta": [
+        "Samuel oyó a Dios",
+        "Anunció los tributos del rey",
+        "El pueblo rechazó la advertencia",
+        "Dios dijo que les pusiera rey"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Dios permitió su elección.",
+       "pergamino": "Paráfrasis del capítulo 59: Samuel oyó a Dios, anunció los tributos, el pueblo rechazó la advertencia y Dios dijo que les pusiera rey."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Saúl el escogido",
+     "jefe": "EL ASPECTO REGIO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un porte noble que oculta un carácter sin dominio de sí.",
+      "mentira": "«Un rey alto y apuesto basta para gobernar bien.»",
+      "comoVencerlo": "Saúl era hermoso, pero sin la gracia que renueva."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué tribu era Saúl?",
+       "respuestaCorrecta": "De Benjamín",
+       "distractores": [
+        "De Judá hoy",
+        "De Efraín hoy",
+        "De Leví hoy"
+       ],
+       "referencia": "1 Samuel 9:21",
+       "explicacion": "La más pequeña."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 10:1):\n«Tomando entonces Samuel una ____ de aceite, derramóla sobre su cabeza,…»",
+       "respuestaCorrecta": "ampolla",
+       "distractores": [
+        "jarrones",
+        "coronas",
+        "vasijas"
+       ],
+       "referencia": "1 Samuel 10:1",
+       "explicacion": "Samuel tomó una de aceite para ungirlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaba Saúl cuando conoció a Samuel?",
+       "respuestaCorrecta": "Unas asnas",
+       "distractores": [
+        "Un trono real",
+        "Un profeta joven",
+        "Una esposa fiel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Con un criado.",
+       "pergamino": "Paráfrasis del capítulo 59: Buscaba unas asnas perdidas de su padre y fue a consultar al vidente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo cambió Saúl al ser ungido?",
+       "respuestaCorrecta": "Otro hombre",
+       "distractores": [
+        "No cambió en nada",
+        "Se hizo orgulloso",
+        "Se hizo sacerdote"
+       ],
+       "referencia": "1 Samuel 10:6",
+       "explicacion": "El Espíritu lo arrebató."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena su ascenso:",
+       "secuenciaCorrecta": [
+        "Buscó las asnas perdidas",
+        "Consultó a Samuel",
+        "Fue ungido con aceite",
+        "Profetizó con los profetas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Dios lo preparó para su cargo.",
+       "pergamino": "Paráfrasis del capítulo 59: Buscó las asnas, consultó a Samuel, fue ungido y profetizó con los profetas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La asamblea de Mizpa",
+     "jefe": "EL REY SIN PODER REAL",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un descontento de tribus grandes que se niegan a obedecer al rey elegido.",
+      "mentira": "«Un benjaminita no puede ser nuestro rey.»",
+      "comoVencerlo": "Saúl fue designado por suertes, con el derecho del reino por escrito."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se designó al rey ante el pueblo?",
+       "respuestaCorrecta": "Por suertes",
+       "distractores": [
+        "Por votación",
+        "Por herencia",
+        "Por batalla"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "Tribu, familia, casa y hombre.",
+       "pergamino": "Paráfrasis del capítulo 59: Se echaron suertes: la tribu, la familia, la casa y finalmente Saúl fue designado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 10:23):\n«…pueblo, desde el hombro arriba era más ____ que todo el pueblo.»",
+       "respuestaCorrecta": "alto",
+       "distractores": [
+        "joven",
+        "fuerte",
+        "sabio"
+       ],
+       "referencia": "1 Samuel 10:23",
+       "explicacion": "Era más ___ que todo el pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde estaba Saúl cuando lo señalaron?",
+       "respuestaCorrecta": "Escondido",
+       "distractores": [
+        "En el campo",
+        "En batalla",
+        "En Rama"
+       ],
+       "referencia": "1 Samuel 10:24",
+       "explicacion": "Abrumado por la responsabilidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Samuel con los principios del reino?",
+       "respuestaCorrecta": "Los escribió en un libro",
+       "distractores": [
+        "Los guardó en la memoria",
+        "Los anuló",
+        "Los envió a Egipto"
+       ],
+       "referencia": "1 Samuel 10:25",
+       "explicacion": "El rey no sería absoluto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la asamblea:",
+       "secuenciaCorrecta": [
+        "Samuel convocó al pueblo en Mizpa",
+        "Se echaron suertes",
+        "Saúl fue señalado y traído",
+        "El pueblo gritó: ¡Viva el rey!"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 59",
+       "explicacion": "El reino quedó establecido.",
+       "pergamino": "Paráfrasis del capítulo 59: Samuel convocó en Mizpa, se echaron suertes, Saúl fue traído y el pueblo gritó: ¡Viva el rey!"
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 60,
+   "nombre": "La presunción de Saúl",
+   "nombreCorto": "LA PRESUNCIÓN DE SAÚL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El sacrificio prohibido",
+   "fuente": "Capítulo 60 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Saúl desobedeció en Gilgal y ofreció él mismo el sacrificio; Dios buscó un hombre conforme a su corazón.",
+   "piezaReferencia": "1 Samuel 13:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El ejército desarmado",
+     "jefe": "LA OPRESIÓN FILISTEA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un enemigo que prohíbe herreros para dejar a Israel sin armas.",
+      "mentira": "«Sin armas, no hay manera de resistir.»",
+      "comoVencerlo": "Los israelitas sin armas dependían de los filisteos y de su propio temor."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo desarmaron los filisteos a Israel?",
+       "respuestaCorrecta": "Sin herreros",
+       "distractores": [
+        "Quemando las armas",
+        "Rindiendo las ciudades",
+        "Con un tratado"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Para evitar espadas y lanzas.",
+       "pergamino": "Paráfrasis del capítulo 60: Prohibieron a los israelitas ser herreros, para que no fabricaran armas; solo Saúl y Jonatán tenían lanza y espada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 13:22):\n«…día de la batalla no se halló espada ni ____ en mano de alguno de todo el pueblo…»",
+       "respuestaCorrecta": "lanza",
+       "distractores": [
+        "rueda",
+        "vara",
+        "flecha"
+       ],
+       "referencia": "1 Samuel 13:22",
+       "explicacion": "No se halló espada ni ___ en mano del pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Saúl tras vencer a Amón?",
+       "respuestaCorrecta": "Licenció a todos",
+       "distractores": [
+        "Atacó a Filistea",
+        "Pidió un tratado",
+        "Huyó a un monte"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Fue un grave error.",
+       "pergamino": "Paráfrasis del capítulo 60: Licenció el ejército entusiasmado por la victoria, cuando pudo dar un golpe decisivo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jonatán primero?",
+       "respuestaCorrecta": "Atacó a Gabaa",
+       "distractores": [
+        "Huyó a Egipto",
+        "Se rindió ya",
+        "Pidió ayuda a Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "En el segundo año de Saúl.",
+       "pergamino": "Paráfrasis del capítulo 60: El primer golpe contra los filisteos lo dio Jonatán al vencer la fortaleza de Gabaa."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto:",
+       "secuenciaCorrecta": [
+        "Saúl licenció el ejército",
+        "Jonatán atacó Gabaa",
+        "Los filisteos reunieron un ejército enorme",
+        "El pueblo se aterrorizó y desertó"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "La derrota se veía venir.",
+       "pergamino": "Paráfrasis del capítulo 60: Saúl licenció el ejército, Jonatán atacó Gabaa, los filisteos reunieron un ejército enorme y el pueblo desertó."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El sacrificio en Gilgal",
+     "jefe": "LA IMPACIENCIA DEL REY",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un rey que no espera el plazo y toma el lugar del sacerdote.",
+      "mentira": "«Si Samuel no viene, yo mismo ofreceré el sacrificio.»",
+      "comoVencerlo": "Saúl ofreció el holocausto antes de que llegara Samuel."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántos días debía esperar Saúl?",
+       "respuestaCorrecta": "Siete",
+       "distractores": [
+        "Tres",
+        "Diez",
+        "Cuarenta"
+       ],
+       "referencia": "1 Samuel 10:8",
+       "explicacion": "Hasta que Samuel viniera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 13:9):\n«Entonces dijo Saúl: Traedme ____ y sacrificios pacíficos. Y ofreció el holocausto.»",
+       "respuestaCorrecta": "holocausto",
+       "distractores": [
+        "cántico",
+        "presente",
+        "cordero nuevo"
+       ],
+       "referencia": "1 Samuel 13:9",
+       "explicacion": "Saúl dijo: Traedme ___ y sacrificios pacíficos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué ofreció él el sacrificio?",
+       "respuestaCorrecta": "Impaciencia",
+       "distractores": [
+        "Por fe",
+        "Por orden de Samuel",
+        "Por costumbre"
+       ],
+       "referencia": "1 Samuel 13:8",
+       "explicacion": "El pueblo desertaba."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué era grave su acto?",
+       "respuestaCorrecta": "Era del sacerdote",
+       "distractores": [
+        "Era día de reposo",
+        "Era un mal momento",
+        "Faltaba el cordero"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Era presunción.",
+       "pergamino": "Paráfrasis del capítulo 60: Dios había ordenado que solo los consagrados presentaran los sacrificios; Saúl usurpó ese servicio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la prueba de Saúl:",
+       "secuenciaCorrecta": [
+        "Samuel le ordenó esperar siete días",
+        "El pueblo desertaba",
+        "Saúl ofreció el holocausto",
+        "Llegó Samuel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Faltó solo unos instantes.",
+       "pergamino": "Paráfrasis del capítulo 60: Samuel le ordenó esperar, el pueblo desertaba, Saúl ofreció el holocausto y llegó Samuel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El reproche de Samuel",
+     "jefe": "LA EXCUSA DEL REY",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un corazón que se justifica en lugar de arrepentirse.",
+      "mentira": "«Lo hice porque no tenía otro remedio.»",
+      "comoVencerlo": "Samuel anunció que el reino no sería durable."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Samuel a Saúl?",
+       "respuestaCorrecta": "Locamente",
+       "distractores": [
+        "Bien has hecho",
+        "Esperaste bien",
+        "Dios te honra"
+       ],
+       "referencia": "1 Samuel 13:13",
+       "explicacion": "No guardó el mandamiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 13:14):\n«…durable: Jehová se ha buscado varón según su ____, al cual Jehová ha mandado que sea capitán…»",
+       "respuestaCorrecta": "corazón",
+       "distractores": [
+        "pueblo",
+        "reino",
+        "consejo"
+       ],
+       "referencia": "1 Samuel 13:14",
+       "explicacion": "Dios se ha buscado un varón según su ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué habría hecho Dios si Saúl obedecía?",
+       "respuestaCorrecta": "Afirmar su reino",
+       "distractores": [
+        "Darle riquezas",
+        "Quitarle a Samuel",
+        "Hacerle sacerdote"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Su reino no será durable.",
+       "pergamino": "Paráfrasis del capítulo 60: Jehová habría confirmado su reino sobre Israel para siempre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó Saúl tras la reprensión?",
+       "respuestaCorrecta": "Se justificó",
+       "distractores": [
+        "Se arrepintió ya",
+        "Abdicó del trono",
+        "Huyó del país"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "No humilló su corazón.",
+       "pergamino": "Paráfrasis del capítulo 60: Saúl había perdido el favor de Dios, y sin embargo no quiso humillar su corazón con arrepentimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el reproche:",
+       "secuenciaCorrecta": [
+        "Samuel preguntó qué había hecho",
+        "Saúl se excusó",
+        "Samuel anunció el fin de su dinastía",
+        "Dios buscó un varón conforme a su corazón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Su reino no sería durable.",
+       "pergamino": "Paráfrasis del capítulo 60: Samuel preguntó, Saúl se excusó, Samuel anunció el fin de su dinastía y Dios buscó un varón conforme a su corazón."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Jonatán y el juramento",
+     "jefe": "EL JURAMENTO TEMERARIO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una orden precipitada impuesta por ambición propia.",
+      "mentira": "«Quien coma antes de la venganza sea maldito.»",
+      "comoVencerlo": "Jonatán liberó a Israel por fe; Saúl casi lo mata por su juramento."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Jonatán antes de atacar?",
+       "respuestaCorrecta": "Dios salva con pocos",
+       "distractores": [
+        "Esperemos a mi padre",
+        "Pidamos más refuerzos",
+        "Huyamos al monte"
+       ],
+       "referencia": "1 Samuel 14:6",
+       "explicacion": "Con fe y oración."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 14:23):\n«Así ____ Jehová á Israel aquel día. Y llegó el alcance hasta Beth-aven.»",
+       "respuestaCorrecta": "salvó",
+       "distractores": [
+        "visitó",
+        "probó",
+        "guardó"
+       ],
+       "referencia": "1 Samuel 14:23",
+       "explicacion": "Así ___ Jehová a Israel aquel día."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió con los filisteos?",
+       "respuestaCorrecta": "Se mataron",
+       "distractores": [
+        "Huyeron sin lucha",
+        "Se rindieron ya",
+        "Pidieron la paz"
+       ],
+       "referencia": "1 Samuel 14:20",
+       "explicacion": "Pánico y confusión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Saúl sin necesidad?",
+       "respuestaCorrecta": "No comer",
+       "distractores": [
+        "Retirarse ya",
+        "Un ayuno de oración",
+        "Seguir sin dormir"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "Bajo maldición.",
+       "pergamino": "Paráfrasis del capítulo 60: Prohibió comer hasta la tarde, bajo maldición, movido por su ambición de ensalzarse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la victoria:",
+       "secuenciaCorrecta": [
+        "Jonatán y su escudero atacaron",
+        "Los filisteos se mataron entre sí",
+        "Saúl se unió a la persecución",
+        "Prohibió comer bajo juramento"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 60",
+       "explicacion": "El rey buscaba la gloria.",
+       "pergamino": "Paráfrasis del capítulo 60: Jonatán y su escudero atacaron, los filisteos se mataron entre sí, Saúl se unió a la persecución y prohibió comer."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

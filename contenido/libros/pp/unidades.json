@@ -25478,6 +25478,1153 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 67,
+   "nombre": "La magia antigua y moderna",
+   "nombreCorto": "LA MAGIA ANTIGUA Y MODERNA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La ley y el testimonio",
+   "fuente": "Capítulo 67 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "candelabro",
+   "piezaTexto": "Los muertos nada saben; el espiritismo, antiguo y moderno, repite la primera mentira, y la Palabra de Dios es la única luz segura.",
+   "piezaReferencia": "Isaías 8:20",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Endor, ¿quién habló?",
+     "jefe": "EL FALSO SAMUEL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una aparición que imita a un profeta para arrastrar a un rey a la ruina.",
+      "mentira": "«El profeta mismo te habla desde el más allá.»",
+      "comoVencerlo": "Dios no habla por agentes de Satanás."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué causa da la Escritura de la caída de Saúl?",
+       "respuestaCorrecta": "No consultó a Jehová",
+       "distractores": [
+        "No haber ofrecido suficientes sacrificios",
+        "Haber perdonado la vida de David",
+        "Haberse casado con una extranjera"
+       ],
+       "referencia": "1 Crónicas 10:14",
+       "explicacion": "Consultó al pitón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 146:4):\n«Saldrá su espíritu, tornaráse en su tierra: en aquel día perecerán sus ____.»",
+       "respuestaCorrecta": "pensamientos",
+       "distractores": [
+        "sentimientos",
+        "acontecimientos",
+        "sufrimientos"
+       ],
+       "referencia": "Salmos 146:4",
+       "explicacion": "Al morir, el espíritu sale y perecen los pensamientos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no pudo ser el verdadero Samuel?",
+       "respuestaCorrecta": "Dios no usa hechiceras",
+       "distractores": [
+        "Samuel prefirió no volver a ver a Saúl",
+        "Satanás podía bajar a Samuel del cielo",
+        "Samuel estaba de viaje en Rama"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Dios ya se había negado a hablarle.",
+       "pergamino": "Paráfrasis del capítulo 67: Dios se había negado a comunicarse con Saúl por sueños, Urim y profetas, y no usaría a una agente de Satanás para dar un mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál era el objeto del mensaje?",
+       "respuestaCorrecta": "Incitarlo a destruirse",
+       "distractores": [
+        "Llevarlo al arrepentimiento sincero",
+        "Fortalecerlo para la batalla",
+        "Guiarlo a pedir perdón a David"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Eso no es obra de Dios.",
+       "pergamino": "Paráfrasis del capítulo 67: El mensaje no buscaba el arrepentimiento sino empujar a Saúl a la desesperación; tal no es la obra de Dios sino de Satanás."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los hechos:",
+       "secuenciaCorrecta": [
+        "Dios cerró sus medios de respuesta",
+        "Saúl acudió a una hechicera",
+        "Satanás presentó un Samuel falso",
+        "El rey cayó en la desesperación"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Un camino de ruina.",
+       "pergamino": "Paráfrasis del capítulo 67: Dios cerró sus medios, Saúl fue a una hechicera, Satanás presentó un Samuel falso y el rey cayó en la desesperación."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El culto a los muertos",
+     "jefe": "LA IDOLATRÍA PAGANA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una religión entera basada en la comunión con los difuntos deificados.",
+      "mentira": "«Los dioses son los antepasados que nos guían.»",
+      "comoVencerlo": "Detrás del culto a los muertos Dios ve el culto a los demonios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué comió Israel en Baal-peor?",
+       "respuestaCorrecta": "Sacrificios de los muertos",
+       "distractores": [
+        "Pan sin levadura de los sacerdotes",
+        "Primicias de la tierra de Moab",
+        "Ofrendas de paz en Silo"
+       ],
+       "referencia": "Salmos 106:28",
+       "explicacion": "Se unieron a Baal-peor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 10:20):\n«…lo que los Gentiles sacrifican, á los ____ lo sacrifican, y no á Dios: y no querría…»",
+       "respuestaCorrecta": "demonios",
+       "distractores": [
+        "espíritus",
+        "ancestros",
+        "faraones"
+       ],
+       "referencia": "1 Corintios 10:20",
+       "explicacion": "Lo que sacrifican los gentiles, a los ___ lo sacrifican."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué advirtió Dios a quien atiende a adivinos?",
+       "respuestaCorrecta": "Pondré mi rostro contra él",
+       "distractores": [
+        "Será perdonado si ofrece un cordero",
+        "Sólo pagará una multa al sacerdote",
+        "Nada, pues es una práctica inofensiva"
+       ],
+       "referencia": "Levítico 20:6",
+       "explicacion": "Y lo cortaré de su pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué eran en realidad los espíritus adivinadores?",
+       "respuestaCorrecta": "Ángeles malos",
+       "distractores": [
+        "Espíritus de los difuntos",
+        "Almas de héroes deificados",
+        "Ángeles buenos disfrazados"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Mensajeros de Satanás.",
+       "pergamino": "Paráfrasis del capítulo 67: No eran espíritus de muertos, sino ángeles malos que se hacían pasar por ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el engaño antiguo:",
+       "secuenciaCorrecta": [
+        "Israel pecó en Baal-peor",
+        "Comieron sacrificios de los muertos",
+        "Dios prohibió consultar a los muertos",
+        "Los profetas llamaron a la ley y al testimonio"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "La advertencia fue clara.",
+       "pergamino": "Paráfrasis del capítulo 67: Israel pecó en Baal-peor, comió sacrificios de los muertos, Dios prohibió consultarlos y los profetas llamaron a la ley."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La primera mentira",
+     "jefe": "EL PADRE DE LAS MENTIRAS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una voz antigua que promete que no hay muerte, ni juicio, ni castigo.",
+      "mentira": "«No moriréis: sois semidioses.»",
+      "comoVencerlo": "El espiritismo moderno renueva la mentira del Edén."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mentira engañó a Adán y Eva?",
+       "respuestaCorrecta": "No moriréis",
+       "distractores": [
+        "Seréis iguales a los ángeles y reyes",
+        "Dios no ha dicho nada del fruto",
+        "El fruto sólo da sabiduría y vida"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Dijo la serpiente.",
+       "pergamino": "Paráfrasis del capítulo 67: La serpiente dijo a la mujer: No moriréis; de esa mentira nacen la hechicería y el espiritismo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Eclesiastés 9:6):\n«También su amor, y su odio y su ____, feneció ya: ni tiene ya más parte en…»",
+       "respuestaCorrecta": "envidia",
+       "distractores": [
+        "alegría",
+        "ambición",
+        "tristeza"
+       ],
+       "referencia": "Eclesiastés 9:6",
+       "explicacion": "Su amor, su odio y su ___ ya feneció."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué profetizó Pablo para los últimos tiempos?",
+       "respuestaCorrecta": "Algunos apostatarían",
+       "distractores": [
+        "Todos aceptarían la sana doctrina",
+        "La iglesia estaría libre de engaños",
+        "No quedarían falsos maestros"
+       ],
+       "referencia": "1 Timoteo 4:1",
+       "explicacion": "Escuchando a espíritus de error."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué precede a la venida de Cristo?",
+       "respuestaCorrecta": "Milagros mentirosos",
+       "distractores": [
+        "Una paz mundial duradera",
+        "El fin de toda hechicería",
+        "La conversión de las naciones"
+       ],
+       "referencia": "2 Tesalonicenses 2:9",
+       "explicacion": "Operación de Satanás."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la cadena del engaño:",
+       "secuenciaCorrecta": [
+        "Satanás dijo: no moriréis",
+        "Los paganos adoraron a los muertos",
+        "Israel fue tentado por la hechicería",
+        "El espiritismo renueva la misma mentira"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Todo nace de la misma raíz.",
+       "pergamino": "Paráfrasis del capítulo 67: Satanás dijo no moriréis, los paganos adoraron a los muertos, Israel fue tentado y el espiritismo renueva la mentira."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "A la ley y al testimonio",
+     "jefe": "LA CURIOSIDAD DEL FUTURO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un impulso que no soporta la incertidumbre y busca lo que Dios veló.",
+      "mentira": "«Necesitas saber ya lo que viene.»",
+      "comoVencerlo": "Dios dio en su Palabra todo lo esencial; hay que velar y orar."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe hacer el pueblo ante los médiums?",
+       "respuestaCorrecta": "Ir a la ley y al testimonio",
+       "distractores": [
+        "Escucharlos con atención y respeto",
+        "Consultarlos sólo en secreto",
+        "Pagarles para que predigan"
+       ],
+       "referencia": "Isaías 8:20",
+       "explicacion": "Si no hablan conforme a esto..."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 17:9):\n«Engañoso es el corazón más que todas las cosas, y ____; ¿quién lo conocerá?»",
+       "respuestaCorrecta": "perverso",
+       "distractores": [
+        "orgulloso",
+        "ambicioso",
+        "soberbio"
+       ],
+       "referencia": "Jeremías 17:9",
+       "explicacion": "Engañoso es el corazón, y ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué atrae el espiritismo?",
+       "respuestaCorrecta": "Promete descorrer el futuro",
+       "distractores": [
+        "Exige una vida de austeridad",
+        "Enseña que todos los dioses son uno",
+        "Demuestra la fe con curaciones"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Revela lo que Dios veló.",
+       "pergamino": "Paráfrasis del capítulo 67: Su atractivo es su supuesto poder de descorrer el velo del futuro y revelar lo que Dios ocultó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué consejo da Jesús ante la tentación?",
+       "respuestaCorrecta": "Velad y orad",
+       "distractores": [
+        "Confiar en la propia fuerza",
+        "Esperar a que pase la prueba",
+        "Huir al desierto con otros"
+       ],
+       "referencia": "Marcos 14:38",
+       "explicacion": "Para no entrar en tentación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída:",
+       "secuenciaCorrecta": [
+        "Se agita por el futuro incierto",
+        "Descuida la oración y la Palabra",
+        "Acude a médiums y adivinos",
+        "Cae bajo el poder del enemigo"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 67",
+       "explicacion": "Así cayó Saúl.",
+       "pergamino": "Paráfrasis del capítulo 67: Se agita por el futuro, descuida la oración, acude a médiums y cae bajo el poder del enemigo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 68,
+   "nombre": "David en Siclag",
+   "nombreCorto": "DAVID EN SICLAG",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La presa de David",
+   "fuente": "Capítulo 68 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "En Siclag David perdió todo, se esforzó en Jehová y recuperó a los cautivos; luego lloró a Saúl y a Jonatán.",
+   "piezaReferencia": "1 Samuel 30:6",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Entre los filisteos",
+     "jefe": "LA TRAMPA DEL REFUGIO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una seguridad prestada entre los enemigos de Dios, que pronto se vuelve peligro.",
+      "mentira": "«Entre los filisteos estás a salvo.»",
+      "comoVencerlo": "Dios libró a David por medio de los príncipes filisteos."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exigieron los príncipes filisteos?",
+       "respuestaCorrecta": "Que David fuera despedido",
+       "distractores": [
+        "Que David dirigiera el ataque",
+        "Que David jurara lealtad a Dagón",
+        "Que David entregara a su familia"
+       ],
+       "referencia": "1 Samuel 29:4",
+       "explicacion": "No se fiaban de él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 29:6):\n«…y díjole: Vive Jehová, que tú has sido ____, y que me ha parecido bien tu salida…»",
+       "respuestaCorrecta": "recto",
+       "distractores": [
+        "sincero",
+        "honrado",
+        "valiente"
+       ],
+       "referencia": "1 Samuel 29:6",
+       "explicacion": "Aquis dijo que David había sido así."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dilema enfrentaba David?",
+       "respuestaCorrecta": "Luchar contra su pueblo",
+       "distractores": [
+        "Elegir entre dos reinos igual de justos",
+        "Decidir cómo repartir el botín",
+        "Escoger a qué dioses adorar"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Era imposible de aceptar.",
+       "pergamino": "Paráfrasis del capítulo 68: No podía luchar contra Israel sin ser traidor, ni retirarse sin faltar a Aquis."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién movió a los filisteos a protestar?",
+       "respuestaCorrecta": "Los ángeles del Señor",
+       "distractores": [
+        "El rey Saúl con sus mensajeros",
+        "Abner por medio de espías",
+        "Los sacerdotes de Dagón"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Dios lo libró de su error.",
+       "pergamino": "Paráfrasis del capítulo 68: Los mensajeros celestiales movieron a los príncipes a protestar contra la presencia de David."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el rescate:",
+       "secuenciaCorrecta": [
+        "David acompañó a los filisteos",
+        "Los príncipes lo rechazaron",
+        "Aquis lo despidió en paz",
+        "Marchó de vuelta a Siclag"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Dios abrió la puerta.",
+       "pergamino": "Paráfrasis del capítulo 68: David acompañó a los filisteos, los príncipes lo rechazaron, Aquis lo despidió y volvió a Siclag."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Siclag en ruinas",
+     "jefe": "LA CIUDAD HUMEANTE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una ciudad quemada y un grupo de hombres que culpan a su jefe.",
+      "mentira": "«Todo es culpa tuya: apedréenlo.»",
+      "comoVencerlo": "En lugar de hundirse, David se esforzó en Jehová."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué halló David al volver a Siclag?",
+       "respuestaCorrecta": "La ciudad quemada",
+       "distractores": [
+        "Su casa intacta y sus familiares sanos",
+        "A los amalecitas celebrando en la ciudad",
+        "Un mensaje de paz del rey Saúl"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Sus familias habían sido llevadas.",
+       "pergamino": "Paráfrasis del capítulo 68: Los amalecitas habían quemado la ciudad y llevado cautivos a mujeres y niños."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 30:4):\n«…gente que con él estaba, alzaron su voz y ____, hasta que les faltaron las fuerzas…»",
+       "respuestaCorrecta": "lloraron",
+       "distractores": [
+        "clamaron",
+        "gritaron",
+        "cantaron"
+       ],
+       "referencia": "1 Samuel 30:4",
+       "explicacion": "David y su gente alzaron su voz y así hasta no tener fuerzas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo David en su mayor angustia?",
+       "respuestaCorrecta": "Se esforzó en Jehová",
+       "distractores": [
+        "Culpó a sus soldados por lo ocurrido",
+        "Abandonó a sus hombres en Siclag",
+        "Huyó al desierto sin decir nada"
+       ],
+       "referencia": "1 Samuel 30:6",
+       "explicacion": "Aunque quisieron apedrearlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué expresó su corazón?",
+       "respuestaCorrecta": "En ti confío",
+       "distractores": [
+        "Todo está perdido, no hay salida",
+        "Dios me ha abandonado por completo",
+        "Mis enemigos serán destruidos hoy"
+       ],
+       "referencia": "Salmos 56:3",
+       "explicacion": "En el día que temo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la crisis:",
+       "secuenciaCorrecta": [
+        "Los amalecitas incendiaron Siclag",
+        "Se llevaron a mujeres y niños",
+        "Los soldados quisieron apedrear a David",
+        "David se fortaleció en Jehová"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "La fe fue su respuesta.",
+       "pergamino": "Paráfrasis del capítulo 68: Los amalecitas incendiaron Siclag, se llevaron a mujeres y niños, los soldados amenazaron a David y él se fortaleció en Jehová."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La persecución",
+     "jefe": "LOS RAPTORES AMALECITAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Una banda que festeja el botín sin sospechar que el castigo viene tras ellos.",
+      "mentira": "«Nadie nos alcanzará: celebremos.»",
+      "comoVencerlo": "Dios respondió al que lo consultó."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jehová a David?",
+       "respuestaCorrecta": "Síguela, la alcanzarás",
+       "distractores": [
+        "Espera tres días más en Siclag",
+        "Regresa y reconstruye la ciudad",
+        "Pide ayuda al rey Aquis"
+       ],
+       "referencia": "1 Samuel 30:8",
+       "explicacion": "Y librarás la presa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Samuel 30:13):\n«…¿y de dónde eres? Y respondió el mozo ____: Yo soy siervo de un Amalecita, y dejóme…»",
+       "respuestaCorrecta": "Egipcio",
+       "distractores": [
+        "Amorreo",
+        "Cananeo",
+        "Edomita"
+       ],
+       "referencia": "1 Samuel 30:13",
+       "explicacion": "El mozo que encontraron era de este pueblo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién guió a David al campamento enemigo?",
+       "respuestaCorrecta": "Un esclavo egipcio",
+       "distractores": [
+        "Un pastor de Besor casi muerto",
+        "Un espía enviado por Aquis",
+        "Abiatar el sacerdote"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Su amo lo había dejado morir.",
+       "pergamino": "Paráfrasis del capítulo 68: Un esclavo egipcio, abandonado por su amo amalecita, los llevó hasta el campamento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo repartió David el botín?",
+       "respuestaCorrecta": "Parte igual para todos",
+       "distractores": [
+        "Todo para los que pelearon",
+        "La mitad para el rey y su casa",
+        "Todo para los ancianos de Judá"
+       ],
+       "referencia": "1 Samuel 30:24",
+       "explicacion": "También a los que guardaron el bagaje."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la campaña:",
+       "secuenciaCorrecta": [
+        "David consultó a Jehová",
+        "Marchó hasta el arroyo de Besor",
+        "Un esclavo egipcio los guió",
+        "Recobró a todos los cautivos"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "No faltó nadie.",
+       "pergamino": "Paráfrasis del capítulo 68: David consultó a Jehová, llegó a Besor, un esclavo egipcio los guió y recobró a todos los cautivos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La noticia de Gilboa",
+     "jefe": "EL MENSAJERO JACTANCIOSO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un forastero que espera un premio por un crimen que se atribuye.",
+      "mentira": "«Mata al caído y recibe la recompensa del sucesor.»",
+      "comoVencerlo": "David lloró y no se alegró de la caída de su enemigo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué trajo el mensajero amalecita?",
+       "respuestaCorrecta": "La corona y el brazalete",
+       "distractores": [
+        "Una carta de Jonatán a David",
+        "El escudo y la lanza del rey",
+        "La espada y el arco de Abner"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Se jactó de haber matado a Saúl.",
+       "pergamino": "Paráfrasis del capítulo 68: Dijo haber matado a Saúl a pedido de éste, y traía la corona y el brazalete como prueba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 1:16):\n«Y David le dijo: Tu ____ sea sobre tu cabeza, pues que tu boca…»",
+       "respuestaCorrecta": "sangre",
+       "distractores": [
+        "castigo",
+        "culpa",
+        "maldición"
+       ],
+       "referencia": "2 Samuel 1:16",
+       "explicacion": "Tu ___ sea sobre tu cabeza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reprochó David al amalecita?",
+       "respuestaCorrecta": "Matar al ungido de Jehová",
+       "distractores": [
+        "Haber llegado tarde a Siclag",
+        "No traer el cuerpo de Saúl",
+        "Haber huido de la batalla"
+       ],
+       "referencia": "2 Samuel 1:14",
+       "explicacion": "Él nunca lo hizo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó David ante la muerte de Saúl?",
+       "respuestaCorrecta": "Lloró y ayunó",
+       "distractores": [
+        "Celebró y repartió regalos",
+        "Marchó de inmediato a tomar el trono",
+        "Premió al mensajero por su noticia"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Rasgó sus vestidos.",
+       "pergamino": "Paráfrasis del capítulo 68: Rasgó sus vestidos, lloró y ayunó por Saúl, por Jonatán y por el pueblo de Jehová."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena:",
+       "secuenciaCorrecta": [
+        "El mensajero se jactó de la muerte",
+        "David rasgó sus vestidos",
+        "Ejecutó al mensajero amalecita",
+        "Compuso el lamento por Saúl y Jonatán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 68",
+       "explicacion": "Su dolor fue sincero.",
+       "pergamino": "Paráfrasis del capítulo 68: El mensajero se jactó, David rasgó sus vestidos, ejecutó al amalecita y compuso el lamento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 69,
+   "nombre": "David llevado al trono",
+   "nombreCorto": "DAVID LLEVADO AL TRONO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La corona de Hebrón",
+   "fuente": "Capítulo 69 de Patriarcas y profetas. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "Tras años de espera, Dios abrió el camino y todo Israel ungió a David como rey en Hebrón.",
+   "piezaReferencia": "2 Samuel 5:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Hebrón",
+     "jefe": "EL REGRESO A JUDÁ",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Una ciudad entre colinas fértiles donde reposan los patriarcas.",
+      "mentira": "«No te muevas sin ganar antes por la fuerza.»",
+      "comoVencerlo": "David subió sólo cuando Jehová se lo indicó."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo David antes de volver a Judá?",
+       "respuestaCorrecta": "Consultó a Jehová",
+       "distractores": [
+        "Reunió a los príncipes de Judá",
+        "Pidió permiso a Aquis",
+        "Marchó sin dar aviso a nadie"
+       ],
+       "referencia": "2 Samuel 2:1",
+       "explicacion": "Y Jehová respondió: Sube."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 2:4):\n«Y vinieron los varones de Judá, y ____ allí á David por rey sobre la casa de…»",
+       "respuestaCorrecta": "ungieron",
+       "distractores": [
+        "coronaron",
+        "proclamaron",
+        "aclamaron"
+       ],
+       "referencia": "2 Samuel 2:4",
+       "explicacion": "Los de Judá así hicieron rey a David en Hebrón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cueva había junto a Hebrón?",
+       "respuestaCorrecta": "Macpela",
+       "distractores": [
+        "Adulam, donde se escondió David",
+        "Engadi, junto al mar Muerto",
+        "Bet-el, donde soñó Jacob"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "Allí están sepultados los patriarcas.",
+       "pergamino": "Paráfrasis del capítulo 69: Hebrón, antes Quiriat-arba y Mamré, estaba junto a la cueva de Macpela, sepultura de los patriarcas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mensaje envió David a Jabes?",
+       "respuestaCorrecta": "Su bendición y gratitud",
+       "distractores": [
+        "Una orden de pagar tributo",
+        "Una advertencia por enterrar a Saúl",
+        "Una petición de soldados y armas"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "Por sepultar a Saúl.",
+       "pergamino": "Paráfrasis del capítulo 69: Los bendijo por la misericordia hecha con Saúl y les prometió hacerles bien."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el regreso:",
+       "secuenciaCorrecta": [
+        "David consultó a Jehová",
+        "Marchó a Hebrón con sus hombres",
+        "Judá lo ungió rey",
+        "Envió un mensaje a Jabes"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "No usó la fuerza.",
+       "pergamino": "Paráfrasis del capítulo 69: David consultó a Jehová, marchó a Hebrón, Judá lo ungió y envió un mensaje a Jabes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El rey rival",
+     "jefe": "LA AMBICIÓN DE ABNER",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un general orgulloso que levanta a un rey débil para conservar su poder.",
+      "mentira": "«Que reine otro: tú gobernarás detrás.»",
+      "comoVencerlo": "El trono de David fue establecido por Dios, no por la fuerza."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién hizo rey a Is-boset?",
+       "respuestaCorrecta": "Abner",
+       "distractores": [
+        "Joab, jefe de David",
+        "Los filisteos de Gat",
+        "El profeta Gad"
+       ],
+       "referencia": "2 Samuel 2:8",
+       "explicacion": "Jefe del ejército de Saúl."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 3:1):\n«…Saúl y la casa de David; mas David se iba ____, y la casa de Saúl iba en disminución.»",
+       "respuestaCorrecta": "fortificando",
+       "distractores": [
+        "debilitando",
+        "empobreciendo",
+        "desanimándose"
+       ],
+       "referencia": "2 Samuel 3:1",
+       "explicacion": "David se iba así, y la casa de Saúl en disminución."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era Is-boset frente a David?",
+       "respuestaCorrecta": "Débil e incompetente",
+       "distractores": [
+        "Más fuerte y capacitado que David",
+        "Más sabio y justo que su padre",
+        "Amado por todas las tribus"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "No era un rey capaz.",
+       "pergamino": "Paráfrasis del capítulo 69: Era un débil e incompetente representante de la casa de Saúl."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Abner no quería a David?",
+       "respuestaCorrecta": "Orgullo herido y ambición",
+       "distractores": [
+        "Dios se lo había prohibido por Samuel",
+        "David lo había maldecido en la corte",
+        "Quería honrar a Jonatán"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "Recordaba el reproche de David.",
+       "pergamino": "Paráfrasis del capítulo 69: El reproche de David por no cuidar al rey le dolió, y sus ambiciones egoístas lo llevaron a oponerse."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el conflicto:",
+       "secuenciaCorrecta": [
+        "Abner proclamó a Is-boset",
+        "Hubo larga guerra entre las casas",
+        "David se fortalecía",
+        "Abner desertó hacia David"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "La perfidia derrocó el trono.",
+       "pergamino": "Paráfrasis del capítulo 69: Abner proclamó a Is-boset, hubo larga guerra, David se fortalecía y Abner desertó hacia David."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Abner y Joab",
+     "jefe": "LA VENGANZA DE JOAB",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una cuenta de sangre pendiente que se cobra con engaño.",
+      "mentira": "«Mata al rival antes de que te quite el puesto.»",
+      "comoVencerlo": "David repudió el crimen y lo dejó a la justicia de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién mató a Abner?",
+       "respuestaCorrecta": "Joab",
+       "distractores": [
+        "Abisai, hermano de Joab",
+        "Is-boset, el rey de Israel",
+        "Los filisteos en Hebrón"
+       ],
+       "referencia": "2 Samuel 3:27",
+       "explicacion": "Por la muerte de Asael."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 3:33):\n«Y endechando el rey al mismo Abner, decía: ¿Murió Abner como muere un ____?»",
+       "respuestaCorrecta": "villano",
+       "distractores": [
+        "criminal",
+        "cobarde",
+        "esclavo"
+       ],
+       "referencia": "2 Samuel 3:33",
+       "explicacion": "David preguntó si Abner murió como muere un ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo David de los hijos de Sarvia?",
+       "respuestaCorrecta": "Que Jehová les pague",
+       "distractores": [
+        "Que serían ascendidos por su valor",
+        "Que eran inocentes de la muerte",
+        "Que debían ser desterrados ya"
+       ],
+       "referencia": "2 Samuel 3:39",
+       "explicacion": "Él no podía castigarlos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo honró David a Abner?",
+       "respuestaCorrecta": "Lo lloró en su entierro",
+       "distractores": [
+        "Mandó erigirle un templo en Hebrón",
+        "Ordenó una fiesta pública por él",
+        "No asistió a sus funerales"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "Siguió el féretro.",
+       "pergamino": "Paráfrasis del capítulo 69: Ayunó, siguió el féretro como principal doliente y pronunció una elegía."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tragedia:",
+       "secuenciaCorrecta": [
+        "Abner ofreció traer las tribus",
+        "Joab lo asesinó en Hebrón",
+        "David repudió el crimen públicamente",
+        "Siguió el féretro con luto"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "Ganó la confianza de Israel.",
+       "pergamino": "Paráfrasis del capítulo 69: Abner ofreció traer las tribus, Joab lo asesinó, David repudió el crimen y siguió el féretro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La coronación",
+     "jefe": "EL TRONO IMPACIENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un reino que pudo ser tomado por traición pero que Dios entregó a su tiempo.",
+      "mentira": "«Acepta la ayuda del asesino y reina ya.»",
+      "comoVencerlo": "David esperó pacientemente y Dios cumplió su promesa."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo David con los asesinos de Is-boset?",
+       "respuestaCorrecta": "Los mandó ejecutar",
+       "distractores": [
+        "Los premió con tierras en Judá",
+        "Los nombró capitanes de su ejército",
+        "Los dejó ir con una advertencia"
+       ],
+       "referencia": "2 Samuel 4:11",
+       "explicacion": "No quiso ayuda de la traición."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Samuel 5:1):\n«…hablaron, diciendo: He aquí nosotros somos tus ____ y tu carne.»",
+       "respuestaCorrecta": "huesos",
+       "distractores": [
+        "hermanos",
+        "siervos",
+        "soldados"
+       ],
+       "referencia": "2 Samuel 5:1",
+       "explicacion": "Las tribus dijeron: somos tus ___ y tu carne."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo David con los ancianos en Hebrón?",
+       "respuestaCorrecta": "Hizo alianza con ellos",
+       "distractores": [
+        "Les exigió tributo de guerra",
+        "Los desterró por ser rebeldes",
+        "Les negó el acceso a su corte"
+       ],
+       "referencia": "2 Samuel 5:3",
+       "explicacion": "Delante de Jehová."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se dice de David al reinar?",
+       "respuestaCorrecta": "Dios era con él",
+       "distractores": [
+        "Venció sin consultar a nadie",
+        "Se hizo temer de todo Israel",
+        "Reinó sólo con su fuerza"
+       ],
+       "referencia": "2 Samuel 5:10",
+       "explicacion": "Iba creciendo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la coronación:",
+       "secuenciaCorrecta": [
+        "Cayó el trono de Is-boset",
+        "Las tribus vinieron a Hebrón",
+        "Los ancianos hicieron alianza",
+        "Lo ungieron rey de todo Israel"
+       ],
+       "referencia": "Patriarcas y profetas, cap. 69",
+       "explicacion": "La promesa se cumplió.",
+       "pergamino": "Paráfrasis del capítulo 69: Cayó el trono de Is-boset, las tribus vinieron a Hebrón, los ancianos hicieron alianza y lo ungieron rey de todo Israel."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

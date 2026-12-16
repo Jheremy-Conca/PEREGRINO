@@ -9231,6 +9231,1152 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 25,
+   "nombre": "Las cartas a los Tesalonicenses",
+   "nombreCorto": "TESALONICENSES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La trompeta de Dios",
+   "fuente": "Capítulo 25 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trompeta",
+   "piezaTexto": "Pablo escribió a los tesalonicenses para consolarlos: los muertos en Cristo resucitarán primero y los vivos serán arrebatados para estar siempre con el Señor.",
+   "piezaReferencia": "1 Tesalonicenses 4:16",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Buenas noticias",
+     "jefe": "EL DESALIENTO DE PABLO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una carga que pesa sobre un siervo cansado.",
+      "mentira": "«Tu obra en Tesalónica fue en vano.»",
+      "comoVencerlo": "Silas y Timoteo trajeron noticias de fe firme."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes trajeron noticias de Tesalónica?",
+       "respuestaCorrecta": "Silas y Timoteo",
+       "distractores": [
+        "Lucas y Tito",
+        "Aquila y Priscila",
+        "Crispo y Galión"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Llegaron a Corinto.",
+       "pergamino": "Paráfrasis del capítulo 25: Silas y Timoteo volvieron de Macedonia con buenas noticias de la fe y el amor de los tesalonicenses."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 1:9):\n«…vosotros; y cómo os convertisteis de los ____ á Dios, para servir al Dios vivo y verdadero,»",
+       "respuestaCorrecta": "ídolos",
+       "distractores": [
+        "templos",
+        "sacrificios",
+        "sacerdotes"
+       ],
+       "referencia": "1 Tesalonicenses 1:9",
+       "explicacion": "Se convirtieron de los ___ a Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibió Pablo la noticia de su fe?",
+       "respuestaCorrecta": "Con gratitud y consuelo",
+       "distractores": [
+        "Con indiferencia en aquel momento",
+        "Con enojo",
+        "Con temor a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Su ánimo se renovó.",
+       "pergamino": "Paráfrasis del capítulo 25: Pablo se llenó de gratitud y consuelo al saber que seguían firmes en la verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplo dieron los creyentes de Tesalónica?",
+       "respuestaCorrecta": "Fueron modelo para Macedonia y Acaya",
+       "distractores": [
+        "Fundaron un gran templo en aquel momento",
+        "Gobernaron la ciudad",
+        "Enviaron dinero a Roma"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Su fe era conocida.",
+       "pergamino": "Paráfrasis del capítulo 25: Su fe se hizo conocida y fue ejemplo para todos los creyentes de Macedonia y Acaya."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo llegó el consuelo a Pablo:",
+       "secuenciaCorrecta": [
+        "Pablo trabajaba en Corinto",
+        "Llegaron Silas y Timoteo",
+        "Contaron de la fe de la iglesia",
+        "Pablo escribió con gratitud"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "La carta nació de la alegría.",
+       "pergamino": "Paráfrasis del capítulo 25: Pablo estaba en Corinto, llegaron Silas y Timoteo, contaron de la fe de la iglesia y él escribió con gratitud."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El corazón de un ministro",
+     "jefe": "LA ACUSACIÓN DE ENGAÑO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Voces que dudan de los motivos del apóstol.",
+      "mentira": "«Pablo solo busca fama y dinero.»",
+      "comoVencerlo": "Pablo recordó su trato sincero y tierno."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió Pablo su trato con ellos?",
+       "respuestaCorrecta": "Blando como la que cría a sus hijos",
+       "distractores": [
+        "Duro como un juez",
+        "Frío como un extraño en aquel momento",
+        "Altivo como un rey"
+       ],
+       "referencia": "1 Tesalonicenses 2:7",
+       "explicacion": "Con ternura."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 2:4):\n«…hombres, sino á Dios, el cual prueba nuestros ____.»",
+       "respuestaCorrecta": "corazones",
+       "distractores": [
+        "pensamientos ajenos",
+        "intenciones ocultas",
+        "caminos y senderos"
+       ],
+       "referencia": "1 Tesalonicenses 2:4",
+       "explicacion": "Dios prueba nuestros ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibieron ellos al oír a Pablo?",
+       "respuestaCorrecta": "La palabra de Dios, no de hombres",
+       "distractores": [
+        "Una filosofía griega en aquel momento",
+        "Una tradición humana",
+        "Un rumor de Atenas"
+       ],
+       "referencia": "1 Tesalonicenses 2:13",
+       "explicacion": "Y obra en los creyentes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué evitó Pablo al predicar entre ellos?",
+       "respuestaCorrecta": "Pesar a nadie, trabajando con sus manos",
+       "distractores": [
+        "Cobrar por cada sermón en aquel momento",
+        "Vivir de la ciudad",
+        "Pedir ayuda al César"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Dio ejemplo de trabajo.",
+       "pergamino": "Paráfrasis del capítulo 25: Trabajó día y noche para no ser carga a nadie mientras predicaba el evangelio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el trato del apóstol:",
+       "secuenciaCorrecta": [
+        "Llegó con el evangelio",
+        "Trabajó para no ser carga",
+        "Los trató con ternura",
+        "Exhortó a vivir dignamente"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Fue un ministerio sincero.",
+       "pergamino": "Paráfrasis del capítulo 25: Llegó con el evangelio, trabajó para no ser carga, los trató con ternura y los exhortó a vivir dignamente."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los que duermen",
+     "jefe": "LA TRISTEZA SIN ESPERANZA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un duelo que mira la tumba como final.",
+      "mentira": "«Los muertos están perdidos para siempre.»",
+      "comoVencerlo": "Pablo mostró la resurrección en la venida del Señor."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué no quería Pablo que ignoraran?",
+       "respuestaCorrecta": "Lo que sucede con los que duermen",
+       "distractores": [
+        "El nombre del César",
+        "La fecha de su viaje en aquel momento",
+        "El camino a Roma"
+       ],
+       "referencia": "1 Tesalonicenses 4:13",
+       "explicacion": "Para que no se entristezcan sin esperanza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Tesalonicenses 4:14):\n«Porque si creemos que Jesús murió y ____, así también traerá Dios con él á los…»",
+       "respuestaCorrecta": "resucitó",
+       "distractores": [
+        "ascendió",
+        "volvió",
+        "reinó"
+       ],
+       "referencia": "1 Tesalonicenses 4:14",
+       "explicacion": "Si creemos que Jesús murió y ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes resucitarán primero?",
+       "respuestaCorrecta": "Los muertos en Cristo",
+       "distractores": [
+        "Los reyes de la tierra",
+        "Los vivos fieles",
+        "Los ángeles caídos"
+       ],
+       "referencia": "1 Tesalonicenses 4:16",
+       "explicacion": "Con voz de arcángel y trompeta de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrirá luego con los que estén vivos?",
+       "respuestaCorrecta": "Serán arrebatados con ellos a recibir al Señor",
+       "distractores": [
+        "Serán dejados en la tierra para sufrir solos aquí",
+        "Dormirán un tiempo largo dentro de la tumba fría",
+        "Serán juzgados antes que todos los demás vivos"
+       ],
+       "referencia": "1 Tesalonicenses 4:17",
+       "explicacion": "Y estarán siempre con el Señor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la venida del Señor:",
+       "secuenciaCorrecta": [
+        "El Señor desciende del cielo",
+        "Resucitan los muertos en Cristo",
+        "Los vivos son arrebatados",
+        "Todos estarán siempre con el Señor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Es la esperanza bendita.",
+       "pergamino": "Paráfrasis del capítulo 25: El Señor desciende, resucitan los muertos en Cristo, los vivos son arrebatados y todos estarán siempre con él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Firmes y activos",
+     "jefe": "EL ESPÍRITU DE OCIOSIDAD",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Quien espera la venida sin trabajar ni velar.",
+      "mentira": "«Si el Señor viene pronto, no hace falta trabajar.»",
+      "comoVencerlo": "Pablo pidió trabajar con reposo y amonestar con amor."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vendrá el día del Señor?",
+       "respuestaCorrecta": "Como ladrón de noche",
+       "distractores": [
+        "Con aviso de reyes",
+        "Tras un siglo de paz",
+        "En cada primavera"
+       ],
+       "referencia": "1 Tesalonicenses 5:2",
+       "explicacion": "Por eso conviene velar."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Tesalonicenses 2:15):\n«…que, hermanos, estad firmes, y retened la ____ que habéis aprendido, sea por palabra,…»",
+       "respuestaCorrecta": "doctrina",
+       "distractores": [
+        "historia",
+        "leyenda",
+        "costumbre"
+       ],
+       "referencia": "2 Tesalonicenses 2:15",
+       "explicacion": "Retened la ___ que habéis aprendido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordenó Pablo sobre el que no quiere trabajar?",
+       "respuestaCorrecta": "Que tampoco coma",
+       "distractores": [
+        "Que sea expulsado",
+        "Que reciba limosna",
+        "Que lo mantenga la iglesia"
+       ],
+       "referencia": "2 Tesalonicenses 3:10",
+       "explicacion": "Era una regla clara."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debía tratarse al hermano negligente?",
+       "respuestaCorrecta": "Amonestarlo como a hermano",
+       "distractores": [
+        "Tratarlo como enemigo en aquel momento",
+        "Ignorarlo del todo",
+        "Echarlo de la ciudad"
+       ],
+       "referencia": "2 Tesalonicenses 3:15",
+       "explicacion": "Con amor, no con odio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el consejo final de Pablo:",
+       "secuenciaCorrecta": [
+        "Estad firmes en la doctrina",
+        "Trabajad con reposo",
+        "No os canséis de hacer el bien",
+        "Amonestad con amor al negligente"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 25",
+       "explicacion": "Una fe activa y estable.",
+       "pergamino": "Paráfrasis del capítulo 25: Pablo pidió estar firmes en la doctrina, trabajar con reposo, no cansarse de hacer el bien y amonestar con amor."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "Apolos en Corinto",
+   "nombreCorto": "APOLOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El regador",
+   "fuente": "Capítulo 26 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "Apolos, elocuente y poderoso en las Escrituras, fue instruido por Aquila y Priscila; Pablo plantó, Apolos regó, mas Dios dio el crecimiento.",
+   "piezaReferencia": "1 Corintios 3:6",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Aquila y Priscila",
+     "jefe": "EL BAUTISMO SIN LUZ COMPLETA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Una verdad a medias que necesita ser completada.",
+      "mentira": "«Con lo que sabes ya es suficiente.»",
+      "comoVencerlo": "Dos hermanos le explicaron mejor el camino de Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué ciudad era Apolos?",
+       "respuestaCorrecta": "Alejandría",
+       "distractores": [
+        "Antioquía en aquel momento",
+        "Corinto",
+        "Tarso"
+       ],
+       "referencia": "Hechos 18:24",
+       "explicacion": "Era judío culto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 18:26):\n«…Aquila, le tomaron, y le declararon más ____ el camino de Dios.»",
+       "respuestaCorrecta": "particularmente",
+       "distractores": [
+        "apresuradamente",
+        "secretamente a solas",
+        "inmediatamente"
+       ],
+       "referencia": "Hechos 18:26",
+       "explicacion": "Le declararon más ___ el camino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué conocía Apolos solamente?",
+       "respuestaCorrecta": "El bautismo de Juan",
+       "distractores": [
+        "El culto del templo",
+        "La ley romana",
+        "El nombre de Pablo"
+       ],
+       "referencia": "Hechos 18:25",
+       "explicacion": "Era ferviente de espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes lo instruyeron mejor?",
+       "respuestaCorrecta": "Aquila y Priscila",
+       "distractores": [
+        "Silas y Timoteo",
+        "Lucas y Pablo",
+        "Crispo y Sóstenes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Lo hicieron con humildad.",
+       "pergamino": "Paráfrasis del capítulo 26: Aquila y Priscila lo tomaron aparte y le explicaron con mayor claridad el camino de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la formación de Apolos:",
+       "secuenciaCorrecta": [
+        "Apolos llegó a Éfeso",
+        "Habló con fervor en la sinagoga",
+        "Aquila y Priscila lo escucharon",
+        "Le explicaron más el camino"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Aceptó la enseñanza.",
+       "pergamino": "Paráfrasis del capítulo 26: Apolos llegó a Éfeso, habló en la sinagoga, Aquila y Priscila lo escucharon y le explicaron el camino."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La obra de Apolos",
+     "jefe": "EL ORGULLO DEL SABER",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La tentación de confiar en la elocuencia propia.",
+      "mentira": "«Eres tan elocuente que no necesitas consejo.»",
+      "comoVencerlo": "Apolos se dejó enseñar y puso su don al servicio de la verdad."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró Apolos a los judíos en público?",
+       "respuestaCorrecta": "Por las Escrituras, que Jesús era el Cristo",
+       "distractores": [
+        "Que el templo era eterno desde el principio",
+        "Que Roma era justa",
+        "Que Juan era el Mesías"
+       ],
+       "referencia": "Hechos 18:28",
+       "explicacion": "Con gran vehemencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 3:6):\n«Yo planté, Apolos ____: mas Dios ha dado el crecimiento.»",
+       "respuestaCorrecta": "regó",
+       "distractores": [
+        "cortó",
+        "cosechó",
+        "sembró"
+       ],
+       "referencia": "1 Corintios 3:6",
+       "explicacion": "Yo planté, Apolos ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cualidad mostró Apolos al aceptar instrucción?",
+       "respuestaCorrecta": "Humildad para aprender",
+       "distractores": [
+        "Orgullo de maestro",
+        "Desprecio por los laicos",
+        "Temor a los hombres"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "No se sintió superior.",
+       "pergamino": "Paráfrasis del capítulo 26: Aunque era culto y elocuente, aceptó con humildad ser enseñado por dos creyentes sencillos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Adónde fue Apolos después?",
+       "respuestaCorrecta": "A Corinto, con cartas de recomendación",
+       "distractores": [
+        "A Roma, como prisionero",
+        "A Atenas, como filósofo",
+        "A Jerusalén, como sacerdote en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Allí ayudó a los creyentes.",
+       "pergamino": "Paráfrasis del capítulo 26: Los hermanos de Éfeso lo animaron y lo recomendaron para ir a Acaya, donde ayudó mucho a los creyentes."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ministerio compartido en Corinto:",
+       "secuenciaCorrecta": [
+        "Pablo plantó la iglesia",
+        "Apolos regó con su enseñanza",
+        "Dios dio el crecimiento",
+        "Los creyentes se gozaron en la obra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Cada siervo tiene su parte.",
+       "pergamino": "Paráfrasis del capítulo 26: Pablo plantó, Apolos regó y Dios dio el crecimiento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Divididos",
+     "jefe": "EL ESPÍRITU DE PARTIDO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Grupos que se enfrentan por sus líderes favoritos.",
+      "mentira": "«Yo soy de Pablo; yo, de Apolos.»",
+      "comoVencerlo": "Poner a Cristo como centro único de la iglesia."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decían algunos corintios por sus líderes?",
+       "respuestaCorrecta": "Yo soy de Pablo, yo de Apolos, yo de Cefas",
+       "distractores": [
+        "Todos nosotros somos de Cristo solamente, no más",
+        "Nadie sigue a ningún maestro humano de la iglesia",
+        "Solo seguimos la ley que dio Moisés al pueblo"
+       ],
+       "referencia": "1 Corintios 1:12",
+       "explicacion": "Se dividían en bandos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 1:13):\n«¿Está ____ Cristo? ¿Fué crucificado Pablo por vosotros?…»",
+       "respuestaCorrecta": "dividido",
+       "distractores": [
+        "silenciado",
+        "desanimado",
+        "despreciado"
+       ],
+       "referencia": "1 Corintios 1:13",
+       "explicacion": "¿Está ___ Cristo?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué algunos preferían a Apolos?",
+       "respuestaCorrecta": "Por su estilo elocuente",
+       "distractores": [
+        "Por su edad",
+        "Por su dinero",
+        "Por su ciudadanía romana"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Y comparaban a los maestros.",
+       "pergamino": "Paráfrasis del capítulo 26: Algunos admiraban más su elocuencia y compararon a los siervos de Dios, causando división."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Pablo a la rivalidad?",
+       "respuestaCorrecta": "Los llamó a gloriarse solo en el Señor",
+       "distractores": [
+        "Los dejó pelear",
+        "Los llamó a elegir a un líder en aquel momento",
+        "Los acusó ante el procónsul"
+       ],
+       "referencia": "1 Corintios 3:21",
+       "explicacion": "Todo es de ellos y ellos de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo creció la división:",
+       "secuenciaCorrecta": [
+        "Predicaron varios maestros",
+        "Los creyentes los compararon",
+        "Se formaron partidos",
+        "Pablo los llamó a la unidad en Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "La unidad se perdía.",
+       "pergamino": "Paráfrasis del capítulo 26: Predicaron varios maestros, los creyentes los compararon, se formaron partidos y Pablo los llamó a la unidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Leche y vianda",
+     "jefe": "LA INMADUREZ ESPIRITUAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creyentes que no crecen y siguen siendo niños.",
+      "mentira": "«No necesitas más de lo que ya sabes.»",
+      "comoVencerlo": "Crecer en el Espíritu para recibir alimento sólido."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo llamó Pablo a los corintios inmaduros?",
+       "respuestaCorrecta": "Niños en Cristo",
+       "distractores": [
+        "Gigantes de la fe",
+        "Sacerdotes de Dios",
+        "Jueces de la ciudad"
+       ],
+       "referencia": "1 Corintios 3:1",
+       "explicacion": "Les daba leche, no vianda."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 2:14):\n«Mas el hombre ____ no percibe las cosas que son del Espíritu…»",
+       "respuestaCorrecta": "animal",
+       "distractores": [
+        "inteligente",
+        "respetable",
+        "religioso"
+       ],
+       "referencia": "1 Corintios 2:14",
+       "explicacion": "El hombre ___ no percibe las cosas del Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Pablo no empleó discursos elocuentes en Corinto?",
+       "respuestaCorrecta": "Para que la fe estuviera en el poder de Dios",
+       "distractores": [
+        "Porque no sabía hablar",
+        "Porque lo prohibió el procónsul en aquel momento",
+        "Porque temía a los filósofos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Su fuerza era el Espíritu.",
+       "pergamino": "Paráfrasis del capítulo 26: Su predicación no fue con palabras persuasivas sino con demostración del Espíritu, para que la fe descansara en Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién da el crecimiento verdadero?",
+       "respuestaCorrecta": "Dios",
+       "distractores": [
+        "El predicador más elocuente",
+        "La ciudad entera",
+        "El mejor maestro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Los siervos solo plantan y riegan.",
+       "pergamino": "Paráfrasis del capítulo 26: Pablo y Apolos eran siervos; el crecimiento viene únicamente de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino del crecimiento:",
+       "secuenciaCorrecta": [
+        "Recibir la leche de la palabra",
+        "Ser instruido por el Espíritu",
+        "Madurar en la fe",
+        "Recibir alimento más sólido"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 26",
+       "explicacion": "Dios quiere hijos maduros.",
+       "pergamino": "Paráfrasis del capítulo 26: Quien recibe la palabra, es instruido por el Espíritu, madura y puede recibir alimento más sólido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "nombre": "Éfeso",
+   "nombreCorto": "ÉFESO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La antorcha de Éfeso",
+   "fuente": "Capítulo 27 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "En Éfeso doce discípulos recibieron el Espíritu, los libros de magia fueron quemados y la palabra del Señor crecía poderosamente.",
+   "piezaReferencia": "Hechos 19:20",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Doce discípulos",
+     "jefe": "EL VACÍO DEL ESPÍRITU",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una fe sin la plenitud del Espíritu Santo.",
+      "mentira": "«Ya creéis, con eso basta.»",
+      "comoVencerlo": "Recibir el bautismo y el Espíritu con humildad."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preguntó Pablo a los discípulos de Éfeso?",
+       "respuestaCorrecta": "Si habían recibido el Espíritu Santo",
+       "distractores": [
+        "Si conocían a Aquila",
+        "Si habían visto a Juan",
+        "Si habían estado en Roma en aquel momento"
+       ],
+       "referencia": "Hechos 19:2",
+       "explicacion": "Les faltaba conocerlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:5):\n«Oído que hubieron esto, fueron bautizados en el nombre del ____ Jesús.»",
+       "respuestaCorrecta": "Señor",
+       "distractores": [
+        "Padre",
+        "Juez",
+        "Rey"
+       ],
+       "referencia": "Hechos 19:5",
+       "explicacion": "Fueron bautizados en el nombre del ___ Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió cuando Pablo les impuso las manos?",
+       "respuestaCorrecta": "Vino sobre ellos el Espíritu Santo",
+       "distractores": [
+        "Se fueron de la ciudad en aquel momento",
+        "Dudaron del mensaje",
+        "Fueron perseguidos"
+       ],
+       "referencia": "Hechos 19:6",
+       "explicacion": "Hablaron en lenguas y profetizaron."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostraron los doce al ser instruidos?",
+       "respuestaCorrecta": "Un espíritu enseñable",
+       "distractores": [
+        "Un deseo de discutir",
+        "Una actitud orgullosa",
+        "Un rechazo del mensaje"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Aceptaron más luz.",
+       "pergamino": "Paráfrasis del capítulo 27: Los doce recibieron con humildad la luz adicional y fueron bautizados de nuevo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la experiencia de los doce:",
+       "secuenciaCorrecta": [
+        "Pablo los encontró en Éfeso",
+        "Les explicó el camino",
+        "Fueron bautizados en el nombre de Jesús",
+        "Recibieron el Espíritu Santo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Dios bendice a los enseñables.",
+       "pergamino": "Paráfrasis del capítulo 27: Pablo los encontró, les explicó el camino, fueron bautizados y recibieron el Espíritu Santo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La luz progresiva",
+     "jefe": "EL RECHAZO DE LA LUZ",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La resistencia a aceptar verdad nueva.",
+      "mentira": "«Dios no tiene más luz que darnos.»",
+      "comoVencerlo": "Estudiar la Palabra con mente abierta."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace la entrada de la palabra de Dios?",
+       "respuestaCorrecta": "Alumbra y da entendimiento a los simples",
+       "distractores": [
+        "Confunde a los sabios desde el principio",
+        "Desanima a los pobres",
+        "Ciega a los débiles"
+       ],
+       "referencia": "Salmos 119:130",
+       "explicacion": "La luz crece paso a paso."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 4:13):\n«Hasta que todos lleguemos á la ____ de la fe y del conocimiento del Hijo…»",
+       "respuestaCorrecta": "unidad",
+       "distractores": [
+        "pureza",
+        "riqueza",
+        "ciudad"
+       ],
+       "referencia": "Efesios 4:13",
+       "explicacion": "Hasta que lleguemos a la ___ de la fe."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el caso de los doce?",
+       "respuestaCorrecta": "Que debemos seguir aprendiendo",
+       "distractores": [
+        "Que no hay más que aprender",
+        "Que la fe no necesita estudio en aquel momento",
+        "Que el bautismo es opcional"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "La verdad avanza.",
+       "pergamino": "Paráfrasis del capítulo 27: Cada creyente debe estar dispuesto a recibir más luz de la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto tiempo enseñó Pablo en la escuela de Tirano?",
+       "respuestaCorrecta": "Dos años, a judíos y griegos",
+       "distractores": [
+        "Una semana desde el principio",
+        "Diez años",
+        "Un mes"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Se oyó la palabra en toda Asia.",
+       "pergamino": "Paráfrasis del capítulo 27: Durante dos años enseñó diariamente y toda Asia oyó la palabra del Señor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance de la verdad:",
+       "secuenciaCorrecta": [
+        "Pablo enseñó en la sinagoga",
+        "Se separó de los opositores",
+        "Enseñó en la escuela de Tirano",
+        "Toda Asia oyó la palabra"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Fue una obra amplia.",
+       "pergamino": "Paráfrasis del capítulo 27: Pablo enseñó en la sinagoga, se separó de los opositores, enseñó en la escuela de Tirano y toda Asia oyó la palabra."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Hechiceros",
+     "jefe": "LA MAGIA DE ÉFESO",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Hechizos y libros de artes ocultas que dominaban la ciudad.",
+      "mentira": "«Los espíritus pueden darte poder.»",
+      "comoVencerlo": "El poder de Jesús vence todo engaño."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió el espíritu malo a los falsos exorcistas?",
+       "respuestaCorrecta": "A Jesús conozco, y sé quién es Pablo",
+       "distractores": [
+        "No os conozco",
+        "Yo soy más fuerte desde el principio",
+        "Salid de aquí"
+       ],
+       "referencia": "Hechos 19:15",
+       "explicacion": "No tenían autoridad real."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 19:19):\n«…habían practicado vanas artes, trajeron los ____, y los quemaron delante de todos; y…»",
+       "respuestaCorrecta": "libros",
+       "distractores": [
+        "templos",
+        "ídolos",
+        "vasos"
+       ],
+       "referencia": "Hechos 19:19",
+       "explicacion": "Trajeron los ___ y los quemaron delante de todos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los que practicaban magia?",
+       "respuestaCorrecta": "Confesaron y quemaron sus libros",
+       "distractores": [
+        "Los vendieron en el mercado en aquel momento",
+        "Huyeron de Éfeso",
+        "Los guardaron en secreto"
+       ],
+       "referencia": "Hechos 19:18",
+       "explicacion": "Su valor era enorme."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuánto valían los libros quemados?",
+       "respuestaCorrecta": "Cincuenta mil denarios",
+       "distractores": [
+        "Cien denarios",
+        "Un talento de oro en aquel momento",
+        "Diez mil dracmas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Un precio muy alto.",
+       "pergamino": "Paráfrasis del capítulo 27: Se calculó el valor en cincuenta mil denarios, y aun así los destruyeron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el abandono de la magia:",
+       "secuenciaCorrecta": [
+        "Se manifestó el nombre de Jesús",
+        "Muchos confesaron sus obras",
+        "Trajeron los libros de magia",
+        "Los quemaron delante de todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "La palabra crecía.",
+       "pergamino": "Paráfrasis del capítulo 27: Se manifestó el nombre de Jesús, muchos confesaron, trajeron sus libros y los quemaron públicamente."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Los muertos no hablan",
+     "jefe": "EL ESPIRITISMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pretende comunicarse con los muertos.",
+      "mentira": "«Los muertos te hablan y te guían.»",
+      "comoVencerlo": "La Biblia declara que los muertos nada saben."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la Biblia sobre los muertos?",
+       "respuestaCorrecta": "Que nada saben",
+       "distractores": [
+        "Que guían a los vivos",
+        "Que viven en el aire",
+        "Que visitan a sus familias"
+       ],
+       "referencia": "Eclesiastés 9:5",
+       "explicacion": "Duermen hasta la resurrección."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Reyes 1:3):\n«…Israel, que vosotros vais á consultar á ____ dios de Ecrón?»",
+       "respuestaCorrecta": "Baal-zebub",
+       "distractores": [
+        "Jehová de los ejércitos",
+        "Moloc de los amonitas",
+        "Dagón de los filisteos"
+       ],
+       "referencia": "2 Reyes 1:3",
+       "explicacion": "¿Vais a consultar a ___ dios de Ecrón?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debemos hacer con las obras de las tinieblas?",
+       "respuestaCorrecta": "No comunicar con ellas, sino reprenderlas",
+       "distractores": [
+        "Estudiarlas a fondo para entenderlas bien",
+        "Ignorarlas del todo y guardar silencio",
+        "Imitarlas con cuidado y en secreto siempre"
+       ],
+       "referencia": "Efesios 5:11",
+       "explicacion": "Es una orden bíblica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién imita a los muertos en las sesiones espiritistas?",
+       "respuestaCorrecta": "Espíritus engañadores",
+       "distractores": [
+        "Los santos fieles",
+        "Los ángeles de Dios",
+        "Los familiares difuntos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Son demonios.",
+       "pergamino": "Paráfrasis del capítulo 27: Detrás del espiritismo actúan espíritus malignos que simulan ser los muertos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la victoria sobre el ocultismo:",
+       "secuenciaCorrecta": [
+        "Se revela la verdad de la Biblia",
+        "Se reconoce el engaño",
+        "Se renuncia a las artes ocultas",
+        "Se confía solo en Cristo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 27",
+       "explicacion": "Cristo vence.",
+       "pergamino": "Paráfrasis del capítulo 27: Se revela la verdad bíblica, se reconoce el engaño, se renuncia a lo oculto y se confía solo en Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -11526,6 +11526,1154 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 31,
+   "nombre": "Se escucha el mensaje",
+   "nombreCorto": "SE ESCUCHA EL MENSAJE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El tesoro en vasos de barro",
+   "fuente": "Capítulo 31 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Pablo, consolado por la noticia de Tito, escribió a los corintios arrepentidos: el tesoro del Evangelio se lleva en vasos de barro, para que el poder sea de Dios.",
+   "piezaReferencia": "2 Corintios 4:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Troas y Macedonia",
+     "jefe": "LA ANGUSTIA SIN REPOSO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una inquietud que roba la paz al siervo de Dios.",
+      "mentira": "«Si tu obra no da fruto visible, abandónala.»",
+      "comoVencerlo": "Confiar en el Dios que consuela a los humildes."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién esperaba encontrar Pablo en Troas?",
+       "respuestaCorrecta": "A Tito, con noticias de Corinto",
+       "distractores": [
+        "A Timoteo, con dinero en aquel momento",
+        "A Silas, con cartas",
+        "A Apolos, con rollos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Su ausencia lo inquietó.",
+       "pergamino": "Paráfrasis del capítulo 31: Pablo esperaba que Tito le contara cómo habían recibido en Corinto su carta de consejo y reprensión."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 7:6):\n«Mas Dios, que consuela á los ____, nos consoló con la venida de Tito:»",
+       "respuestaCorrecta": "humildes",
+       "distractores": [
+        "soberbios",
+        "poderosos",
+        "autosuficientes"
+       ],
+       "referencia": "2 Corintios 7:6",
+       "explicacion": "Mas Dios, que consuela a los ___, nos consoló con la venida de Tito."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pablo de su obra en Troas?",
+       "respuestaCorrecta": "Que le fue abierta puerta en el Señor",
+       "distractores": [
+        "Que fue echado de la ciudad en aquel momento",
+        "Que nadie quiso oírle",
+        "Que fundó allí un templo"
+       ],
+       "referencia": "2 Corintios 2:12",
+       "explicacion": "Aun así no pudo quedarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué traía Tito de Corinto?",
+       "respuestaCorrecta": "La noticia de un cambio maravilloso",
+       "distractores": [
+        "Una queja contra Pablo en aquel momento",
+        "Un pedido de dinero",
+        "Una carta de rechazo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Muchos se habían arrepentido.",
+       "pergamino": "Paráfrasis del capítulo 31: Muchos creyentes aceptaron la carta y abandonaron sus pecados; su vida ya no era un oprobio para el cristianismo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la ansiedad de Pablo:",
+       "secuenciaCorrecta": [
+        "Salió de Éfeso hacia Troas",
+        "No halló a Tito y no tuvo reposo",
+        "Pasó a Macedonia y halló a Timoteo",
+        "Tito llegó con buenas nuevas"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Dios lo consoló.",
+       "pergamino": "Paráfrasis del capítulo 31: Pablo salió de Éfeso, no halló a Tito en Troas, pasó a Macedonia y allí Tito le trajo buenas nuevas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El dolor según Dios",
+     "jefe": "LA TRISTEZA SIN ARREPENTIMIENTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un dolor por ser descubierto, sin cambio de vida.",
+      "mentira": "«Lamentarte basta; no hace falta cambiar.»",
+      "comoVencerlo": "Dejar que el dolor según Dios produzca confesión y abandono del pecado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué se alegró Pablo de haber contristado a los corintios?",
+       "respuestaCorrecta": "Porque se arrepintieron",
+       "distractores": [
+        "Porque se enojaron",
+        "Porque lo alabaron",
+        "Porque se dividieron en aquel momento"
+       ],
+       "referencia": "2 Corintios 7:9",
+       "explicacion": "Su dolor tuvo buen fruto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 7:10):\n«Porque el dolor que es según Dios, obra ____ saludable, de que no hay que arrepentirse;…»",
+       "respuestaCorrecta": "arrepentimiento",
+       "distractores": [
+        "desesperación absoluta",
+        "indiferencia total",
+        "resentimiento profundo"
+       ],
+       "referencia": "2 Corintios 7:10",
+       "explicacion": "El dolor que es según Dios obra ___ saludable."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el arrepentimiento producido por la gracia?",
+       "respuestaCorrecta": "Induce a confesar y abandonar el pecado",
+       "distractores": [
+        "Calma la conciencia sin cambios en aquel momento",
+        "Aumenta el orgullo",
+        "Evita toda corrección"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Es un fruto real.",
+       "pergamino": "Paráfrasis del capítulo 31: Ese arrepentimiento, obra de la gracia en el corazón, lleva a la confesión y al abandono del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué frutos vio Pablo en los corintios?",
+       "respuestaCorrecta": "Solicitud, defensa, enojo, temor, deseo y celo",
+       "distractores": [
+        "Riquezas, fama y honores mundanos entre los hombres",
+        "Silencio, lejanía y desinterés ante toda corrección",
+        "Descanso, comodidad y abundancia en su vida diaria"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Fueron los primeros frutos.",
+       "pergamino": "Paráfrasis del capítulo 31: Pablo señaló solicitud, defensa, enojo santo, temor, gran deseo y celo como frutos de su arrepentimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cambio en Corinto:",
+       "secuenciaCorrecta": [
+        "Llegó la carta severa de Pablo",
+        "Los creyentes fueron contristados",
+        "Se arrepintieron de sus pecados",
+        "Su vida fue una influencia para la piedad"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "La gracia obró en ellos.",
+       "pergamino": "Paráfrasis del capítulo 31: La carta llegó, los creyentes fueron contristados, se arrepintieron y su vida ejerció una influencia de piedad práctica."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Olor de vida",
+     "jefe": "EL SABOR DE MUERTE",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Un mensaje que endurece a quien lo rechaza.",
+      "mentira": "«Si el Evangelio no agrada, cámbialo.»",
+      "comoVencerlo": "Predicar a Cristo con fidelidad y humildad, sin adulterar la Palabra."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recordó Pablo con el cortejo de un general victorioso?",
+       "respuestaCorrecta": "Que el incienso olía a muerte o a vida",
+       "distractores": [
+        "Que el vino era dulce",
+        "Que los cautivos cantaban",
+        "Que las trompetas callaban en aquel momento"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Según el destino del cautivo.",
+       "pergamino": "Paráfrasis del capítulo 31: Para los condenados el aroma anunciaba su ejecución; para los perdonados, su libertad cercana."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 2:14):\n«…Dios gracias, el cual hace que siempre ____ en Cristo Jesús, y manifiesta el olor…»",
+       "respuestaCorrecta": "triunfemos",
+       "distractores": [
+        "guerreemos",
+        "huyamos",
+        "tardemos"
+       ],
+       "referencia": "2 Corintios 2:14",
+       "explicacion": "Mas a Dios gracias, el cual hace que siempre ___ en Cristo Jesús."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es el Evangelio para los que se pierden?",
+       "respuestaCorrecta": "Olor de muerte para muerte",
+       "distractores": [
+        "Olor de vida para vida en aquel momento",
+        "Aroma sin efecto",
+        "Una flor marchita"
+       ],
+       "referencia": "2 Corintios 2:16",
+       "explicacion": "Depende de aceptar o rechazar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los corintios eran la recomendación de Pablo?",
+       "respuestaCorrecta": "Su vida transformada atestiguaba su obra",
+       "distractores": [
+        "Traían cartas de Roma desde el principio",
+        "Tenían un gran templo",
+        "Eran muy numerosos"
+       ],
+       "referencia": "2 Corintios 3:3",
+       "explicacion": "Era una carta viva."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la prueba del ministerio:",
+       "secuenciaCorrecta": [
+        "Pablo predica el Evangelio",
+        "Los pecadores se convierten",
+        "Sus vidas son renovadas",
+        "Su vida es carta de Cristo para todos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Es la evidencia más fuerte.",
+       "pergamino": "Paráfrasis del capítulo 31: Se predica el Evangelio, los pecadores se convierten, sus vidas se renuevan y son carta de Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Vasos de barro",
+     "jefe": "EL ORGULLO MINISTERIAL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un espíritu que se atribuye el mérito de la obra.",
+      "mentira": "«Eres tú quien convierte las almas.»",
+      "comoVencerlo": "Reconocer que la suficiencia viene de Dios."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De dónde viene la suficiencia del ministro?",
+       "respuestaCorrecta": "De Dios",
+       "distractores": [
+        "De su propia elocuencia",
+        "De su educación",
+        "De su posición"
+       ],
+       "referencia": "2 Corintios 3:5",
+       "explicacion": "Pablo no se alababa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 4:7):\n«Tenemos empero este tesoro en vasos de ____, para que la alteza del poder sea de…»",
+       "respuestaCorrecta": "barro",
+       "distractores": [
+        "plata",
+        "mármol",
+        "cristal"
+       ],
+       "referencia": "2 Corintios 4:7",
+       "explicacion": "Tenemos este tesoro en vasos de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios usa seres humanos en vez de ángeles?",
+       "respuestaCorrecta": "Para llevar su tesoro al mundo mediante hombres",
+       "distractores": [
+        "Porque los ángeles no pueden hablar en aquel momento",
+        "Porque no hay ángeles",
+        "Para castigar a los hombres"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Es su plan escogido.",
+       "pergamino": "Paráfrasis del capítulo 31: Dios elige a personas rodeadas de flaquezas para que su gloria brille en las tinieblas del pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Pablo de sus pruebas?",
+       "respuestaCorrecta": "Atribulado, pero no angustiado",
+       "distractores": [
+        "Derrotado y desesperado",
+        "Libre de toda dificultad en aquel momento",
+        "Sin esperanza alguna"
+       ],
+       "referencia": "2 Corintios 4:8",
+       "explicacion": "Perseguido, pero no desamparado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la humillación de Cristo:",
+       "secuenciaCorrecta": [
+        "Era igual a Dios y adorado por ángeles",
+        "Dejó su gloria",
+        "Se hizo siervo y tomó forma humana",
+        "Fue obediente hasta la muerte de cruz"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 31",
+       "explicacion": "Pablo quería quitar el egoísmo.",
+       "pergamino": "Paráfrasis del capítulo 31: Cristo era igual a Dios, dejó su gloria, se hizo siervo y fue obediente hasta la muerte de cruz."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "nombre": "Una iglesia generosa",
+   "nombreCorto": "UNA IGLESIA GENEROSA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Las primicias del Señor",
+   "fuente": "Capítulo 32 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "Dios es dueño de todo; el diezmo, las ofrendas y la generosidad alegre sostienen su obra, como lo mostraron los creyentes de Macedonia y la viuda pobre.",
+   "piezaReferencia": "Malaquías 3:10",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Vivir del evangelio",
+     "jefe": "LA RETENCIÓN DEL DIEZMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un egoísmo que priva a Dios de lo que es suyo.",
+      "mentira": "«Lo que ganas es solo tuyo.»",
+      "comoVencerlo": "Devolver fielmente el diezmo que pertenece al Señor."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio recordó Pablo con el buey que trilla?",
+       "respuestaCorrecta": "Quien trabaja merece su sustento",
+       "distractores": [
+        "Los animales no comen en aquel momento",
+        "El buey no vale nada",
+        "Solo el dueño come"
+       ],
+       "referencia": "1 Timoteo 5:18",
+       "explicacion": "Dios cuida del obrero."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 9:14):\n«Así también ____ el Señor á los que anuncian el evangelio, que vivan del evangelio.»",
+       "respuestaCorrecta": "ordenó",
+       "distractores": [
+        "sugirió",
+        "permitió",
+        "prohibió"
+       ],
+       "referencia": "1 Corintios 9:14",
+       "explicacion": "Así también ___ el Señor a los que anuncian el evangelio, que vivan del evangelio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué tribu fue escogida para el servicio del templo?",
+       "respuestaCorrecta": "La tribu de Leví",
+       "distractores": [
+        "La tribu de Judá",
+        "La tribu de Dan",
+        "La tribu de Rubén"
+       ],
+       "referencia": "Deuteronomio 18:5",
+       "explicacion": "Eran sostenidos por sus hermanos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo consideraba Dios la retención del diezmo?",
+       "respuestaCorrecta": "Como robo",
+       "distractores": [
+        "Como descuido leve",
+        "Como una opción",
+        "Como un ahorro"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "La décima parte es suya.",
+       "pergamino": "Paráfrasis del capítulo 32: Dios reclamaba la décima parte de todas las ganancias como propiedad suya y llamaba robo a retenerla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el sostén del ministerio:",
+       "secuenciaCorrecta": [
+        "Dios escoge a Leví para el templo",
+        "Los sacerdotes ministran bendiciones",
+        "El pueblo trae sus diezmos",
+        "Los ministros son sostenidos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Es el plan divino.",
+       "pergamino": "Paráfrasis del capítulo 32: Dios escoge a Leví, los sacerdotes ministran, el pueblo trae sus diezmos y los ministros son sostenidos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Diezmos y ofrendas",
+     "jefe": "EL ESPÍRITU DE CODICIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una avaricia que gasta en sí mismo y regatea a Dios.",
+      "mentira": "«Primero tus gustos; a Dios, lo que sobre.»",
+      "comoVencerlo": "Traer a Dios sus diezmos y ofrendas con gratitud."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué más que el diezmo se pedía a Israel?",
+       "respuestaCorrecta": "Dádivas y ofrendas voluntarias",
+       "distractores": [
+        "Solo oraciones en aquel momento",
+        "Solo ayunos",
+        "Nada más"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Aprendían liberalidad.",
+       "pergamino": "Paráfrasis del capítulo 32: Además del diezmo había numerosas dádivas y ofrendas, voluntarias y especiales, para el culto y los pobres."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Malaquías 3:10):\n«Traed todos los diezmos al ____, y haya alimento en mi casa; y probadme…»",
+       "respuestaCorrecta": "alfolí",
+       "distractores": [
+        "mercado",
+        "granero antiguo",
+        "campo de cultivo"
+       ],
+       "referencia": "Malaquías 3:10",
+       "explicacion": "Traed todos los diezmos al ___, y haya alimento en mi casa."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaba el sistema de primicias a Israel?",
+       "respuestaCorrecta": "Que Dios debía ser primero en todo",
+       "distractores": [
+        "Que el campo era suyo",
+        "Que el trigo no importaba en aquel momento",
+        "Que la lluvia era casual"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Él era el propietario.",
+       "pergamino": "Paráfrasis del capítulo 32: Con sus ofrendas recordaban que Dios era dueño de campos y rebaños, y ellos solo mayordomos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exigió Jesús a quien recibió mucho?",
+       "respuestaCorrecta": "Que mucho se le demandará",
+       "distractores": [
+        "Que nada devuelva en aquel momento",
+        "Que guarde todo",
+        "Que se retire"
+       ],
+       "referencia": "Lucas 12:48",
+       "explicacion": "Los cristianos tienen mayores privilegios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección del mayordomo:",
+       "secuenciaCorrecta": [
+        "Dios envía sol y lluvia",
+        "La siembra crece y madura",
+        "El pueblo presenta las primicias",
+        "Reconoce que todo es de Dios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Son sus mayordomos.",
+       "pergamino": "Paráfrasis del capítulo 32: Dios envía sol y lluvia, la siembra madura, el pueblo presenta primicias y reconoce que todo es de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El espíritu de dar",
+     "jefe": "EL EGOÍSMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El principio de conseguir y conseguir.",
+      "mentira": "«Dar es perder; guarda todo para ti.»",
+      "comoVencerlo": "Seguir el principio de la cruz: dar."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué principio ilustra la cruz del Calvario?",
+       "respuestaCorrecta": "El de dar, dar",
+       "distractores": [
+        "El de conseguir",
+        "El de guardar",
+        "El de esperar"
+       ],
+       "referencia": "1 Juan 2:6",
+       "explicacion": "Cristo dio todo y se dio a sí mismo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 6:38):\n«…y se os dará; medida buena, apretada, ____, y rebosando darán en vuestro seno:…»",
+       "respuestaCorrecta": "remecida",
+       "distractores": [
+        "olvidada",
+        "escondida",
+        "apresurada"
+       ],
+       "referencia": "Lucas 6:38",
+       "explicacion": "Dad, y se os dará; medida buena, apretada, ___, y rebosando."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué valoró Jesús la ofrenda de la viuda?",
+       "respuestaCorrecta": "Por la proporción y el motivo",
+       "distractores": [
+        "Por el monto elevado en aquel momento",
+        "Por su rapidez",
+        "Por su ruido"
+       ],
+       "referencia": "Marcos 12:43",
+       "explicacion": "Dio todo su alimento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo dieron los macedonios, siendo pobres?",
+       "respuestaCorrecta": "Primero se dieron a sí mismos al Señor",
+       "distractores": [
+        "Obligados por Pablo",
+        "Con tristeza",
+        "Solo de lo que sobraba en aquel momento"
+       ],
+       "referencia": "2 Corintios 8:5",
+       "explicacion": "Rogaron que aceptaran su ofrenda."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la generosidad macedonia:",
+       "secuenciaCorrecta": [
+        "Vivían en gran tribulación y pobreza",
+        "Se dieron primero al Señor",
+        "Dieron conforme y sobre sus fuerzas",
+        "Pidieron a Pablo aceptar su ofrenda"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Fue un ejemplo.",
+       "pergamino": "Paráfrasis del capítulo 32: Vivían en pobreza, se dieron al Señor, dieron sobre sus fuerzas y rogaron que aceptaran su ofrenda."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Alegre y generosa",
+     "jefe": "LA TRISTEZA AL DAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un dar a regañadientes, sin amor.",
+      "mentira": "«Da poco y de mala gana; así no pierdes.»",
+      "comoVencerlo": "Dar con alegría y confianza en el Dador."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debe dar cada uno, según Pablo?",
+       "respuestaCorrecta": "Como propuso en su corazón, con alegría",
+       "distractores": [
+        "Por necesidad, cuando alguien lo obligue a hacerlo",
+        "Con tristeza, sintiendo que pierde lo que entrega",
+        "Solo cuando los demás den primero y a regañadientes"
+       ],
+       "referencia": "2 Corintios 9:7",
+       "explicacion": "Dios ama al dador alegre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 20:35):\n«…dijo: Más bienaventurada cosa es dar que ____.»",
+       "respuestaCorrecta": "recibir",
+       "distractores": [
+        "guardar mucho tiempo",
+        "esconder en secreto",
+        "acumular riquezas"
+       ],
+       "referencia": "Hechos 20:35",
+       "explicacion": "Más bienaventurada cosa es dar que ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promete Dios a quien reparte generosamente?",
+       "respuestaCorrecta": "Que le será añadido más",
+       "distractores": [
+        "Que perderá todo",
+        "Que no le quedará nada en aquel momento",
+        "Que será criticado"
+       ],
+       "referencia": "Proverbios 11:24",
+       "explicacion": "La liberalidad no empobrece."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con qué se debe honrar a Jehová?",
+       "respuestaCorrecta": "Con la sustancia y las primicias",
+       "distractores": [
+        "Con las sobras",
+        "Con palabras solamente en aquel momento",
+        "Con ritos vacíos"
+       ],
+       "referencia": "Proverbios 3:9",
+       "explicacion": "Así se llenan los graneros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el llamado a Corinto:",
+       "secuenciaCorrecta": [
+        "Pablo envía a Tito a Corinto",
+        "Lo instruye a edificar en la gracia de dar",
+        "Pablo añade su propio llamamiento",
+        "Los corintios deben cumplir su propósito"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 32",
+       "explicacion": "Querían la gracia de dar.",
+       "pergamino": "Paráfrasis del capítulo 32: Pablo envió a Tito, le indicó edificar en la gracia de dar, añadió su llamamiento y pidió cumplir lo propuesto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "nombre": "Trabajos y dificultades",
+   "nombreCorto": "TRABAJOS Y DIFICULTADES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El taller del apóstol",
+   "fuente": "Capítulo 33 de Los hechos de los apóstoles. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "Pablo, tejedor de tiendas, trabajó con sus manos en Tesalónica, Corinto y Éfeso para no ser carga a nadie y para dar ejemplo de laboriosidad.",
+   "piezaReferencia": "Hechos 20:35",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El oficio de Pablo",
+     "jefe": "EL FANATISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un celo desequilibrado que desprecia el trabajo.",
+      "mentira": "«Ser santo es dejar de trabajar.»",
+      "comoVencerlo": "Seguir el ejemplo de Pablo: trabajo honrado y piedad."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué oficio aprendió Pablo de joven?",
+       "respuestaCorrecta": "Tejedor de tiendas",
+       "distractores": [
+        "Pescador",
+        "Carpintero en aquel momento",
+        "Alfarero"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Todo joven judío aprendía uno.",
+       "pergamino": "Paráfrasis del capítulo 33: A todo joven judío, rico o pobre, se le enseñaba un oficio; Pablo aprendió el de tejedor de tiendas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Tesalonicenses 3:8):\n«Ni comimos el pan de ninguno de ____; antes, obrando con trabajo y fatiga…»",
+       "respuestaCorrecta": "balde",
+       "distractores": [
+        "regalado",
+        "conveniencia",
+        "provecho"
+       ],
+       "referencia": "2 Tesalonicenses 3:8",
+       "explicacion": "Ni comimos el pan de ninguno de ___; antes, obrando con trabajo y fatiga."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde leemos que Pablo trabajó primero con sus manos?",
+       "respuestaCorrecta": "En Tesalónica",
+       "distractores": [
+        "En Roma",
+        "En Jerusalén en aquel momento",
+        "En Atenas"
+       ],
+       "referencia": "1 Tesalonicenses 2:9",
+       "explicacion": "Dio un ejemplo a los ociosos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñaban ciertos fanáticos sobre el trabajo?",
+       "respuestaCorrecta": "Que trabajar era pecado",
+       "distractores": [
+        "Que era una virtud",
+        "Que era obligatorio en aquel momento",
+        "Que era un honor"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Pablo los reprendió con su ejemplo.",
+       "pergamino": "Paráfrasis del capítulo 33: Algunos enseñaban que el cristiano no debía ocuparse de su sustento; el ejemplo de Pablo los reprende."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ejemplo en Tesalónica:",
+       "secuenciaCorrecta": [
+        "Pablo predica el Evangelio",
+        "Trabaja de noche y de día",
+        "No es carga a nadie",
+        "Reprende a los ociosos con su ejemplo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Dio un dechado.",
+       "pergamino": "Paráfrasis del capítulo 33: Pablo predicó, trabajó de noche y de día sin ser gravoso y reprendió a los ociosos con su ejemplo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Corinto y Éfeso",
+     "jefe": "LA SOSPECHA DE GANANCIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La duda de que el predicador sirve por dinero.",
+      "mentira": "«El que predica solo busca enriquecerse.»",
+      "comoVencerlo": "Quitar toda ocasión de ser mal interpretado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no pidió Pablo sostén en Corinto?",
+       "respuestaCorrecta": "Para evitar sospechas de ganancia",
+       "distractores": [
+        "Porque era rico",
+        "Porque nadie daba",
+        "Porque no tenía tiempo en aquel momento"
+       ],
+       "referencia": "2 Corintios 11:12",
+       "explicacion": "Corinto desconfiaba de extranjeros."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Corintios 11:9):\n«…Macedonia: y en todo me guardé de seros ____, y me guardaré.»",
+       "respuestaCorrecta": "gravoso",
+       "distractores": [
+        "agradable",
+        "pesimista",
+        "expectante"
+       ],
+       "referencia": "2 Corintios 11:9",
+       "explicacion": "Y en todo me guardé de seros ___, y me guardaré."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con quiénes trabajó Pablo en Corinto?",
+       "respuestaCorrecta": "Aquila y Priscila",
+       "distractores": [
+        "Silas y Lucas",
+        "Bernabé y Juan Marcos",
+        "Tito y Timoteo"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Eran de su mismo oficio.",
+       "pergamino": "Paráfrasis del capítulo 33: Aquila y Priscila, desterrados de Roma, fabricaban tiendas; Pablo posó con ellos y trabajó."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cualidad mostró Pablo en su trabajo manual?",
+       "respuestaCorrecta": "Era rápido, hábil y diligente",
+       "distractores": [
+        "Era lento y descuidado",
+        "Trabajaba sin esfuerzo",
+        "Lo hacía a regañadientes en aquel momento"
+       ],
+       "referencia": "Romanos 12:11",
+       "explicacion": "Era ardiente en espíritu."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ministerio en Corinto:",
+       "secuenciaCorrecta": [
+        "Pablo halló a Aquila y Priscila",
+        "Posó con ellos y trabajaba",
+        "Disputaba en la sinagoga cada sábado",
+        "Silas y Timoteo trajeron fondos de Macedonia"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Trabajaba y predicaba.",
+       "pergamino": "Paráfrasis del capítulo 33: Pablo halló a Aquila y Priscila, trabajó con ellos, disputó en la sinagoga y recibió fondos traídos de Macedonia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Manos encallecidas",
+     "jefe": "LA INDOLENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un espíritu que vive de los demás sin producir.",
+      "mentira": "«Trabajar rebaja al ministro.»",
+      "comoVencerlo": "Ver el trabajo como una bendición, no una maldición."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué mostró Pablo a los ancianos de Éfeso?",
+       "respuestaCorrecta": "Sus manos gastadas por el trabajo",
+       "distractores": [
+        "Su título de apóstol en aquel momento",
+        "Una carta de Roma",
+        "Su bolsa de dinero"
+       ],
+       "referencia": "Hechos 20:33",
+       "explicacion": "No codició plata ni oro."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 4:12):\n«Y trabajamos, obrando con nuestras ____: nos maldicen, y bendecimos: padecemos…»",
+       "respuestaCorrecta": "manos",
+       "distractores": [
+        "pies",
+        "palabras",
+        "cartas"
+       ],
+       "referencia": "1 Corintios 4:12",
+       "explicacion": "Y trabajamos, obrando con nuestras ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describió Pablo el efecto de la indolencia?",
+       "respuestaCorrecta": "Destruye la piedad y entristece al Espíritu",
+       "distractores": [
+        "Fortalece la fe y alegra al Espíritu de Dios siempre",
+        "Aumenta la oración y trae honra a los ministros",
+        "Es una virtud que eleva la mente sobre lo terrenal"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "El trabajo es una bendición.",
+       "pergamino": "Paráfrasis del capítulo 33: La indolencia destruye la piedad; el trabajo es bendición, como la corriente pura frente al charco estancado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién ayudaba Pablo con sus ganancias?",
+       "respuestaCorrecta": "A Lucas y a Timoteo",
+       "distractores": [
+        "A los romanos",
+        "A los gobernantes en aquel momento",
+        "A los fariseos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Hasta sufría hambre por otros.",
+       "pergamino": "Paráfrasis del capítulo 33: Pablo compartía sus ganancias con Lucas y ayudaba a Timoteo, y hasta sufría hambre por aliviar a otros."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida de Pablo en Éfeso:",
+       "secuenciaCorrecta": [
+        "Predica tres años en la región",
+        "Trabaja en su oficio con Aquila",
+        "Comparte sus ganancias con otros",
+        "Levanta sus manos ante los ancianos"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "Su vida era abnegada.",
+       "pergamino": "Paráfrasis del capítulo 33: Pablo predicó tres años, trabajó con Aquila, compartió sus ganancias y mostró sus manos a los ancianos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Obreros de sostén propio",
+     "jefe": "LA AMBICIÓN DE UNA VIDA FÁCIL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un deseo de predicar solo para recibir sostén.",
+      "mentira": "«Predica para vivir cómodo.»",
+      "comoVencerlo": "Servir por amor a las almas y avanzar por fe."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes usó Dios para enseñar mejor a Apolos?",
+       "respuestaCorrecta": "A Aquila y Priscila, humildes trabajadores",
+       "distractores": [
+        "A ángeles enviados directamente desde el cielo mismo",
+        "A fariseos y doctores de la ley de Jerusalén",
+        "A reyes y gobernadores de las grandes ciudades"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "No eran ordenados.",
+       "pergamino": "Paráfrasis del capítulo 33: No eran ordenados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Timoteo 4:15):\n«____ estas cosas; ocúpate en ellas; para…»",
+       "respuestaCorrecta": "Medita",
+       "distractores": [
+        "Olvida",
+        "Repite",
+        "Lamenta"
+       ],
+       "referencia": "1 Timoteo 4:15",
+       "explicacion": "___ estas cosas; ocúpate en ellas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro corren algunos jóvenes predicadores?",
+       "respuestaCorrecta": "Ser echados a perder por la adulación",
+       "distractores": [
+        "Ser muy humildes",
+        "Trabajar demasiado desde el principio",
+        "Orar mucho"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "No todos deben depender enseguida de la iglesia.",
+       "pergamino": "Paráfrasis del capítulo 33: Algunos, de experiencia limitada, se arruinan al esperar pleno sostén sin esfuerzo propio."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace Dios cuando avanzamos por fe?",
+       "respuestaCorrecta": "Revela su salvación y da prosperidad",
+       "distractores": [
+        "Nos abandona",
+        "Cierra el camino",
+        "Oculta su voluntad desde el principio"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "A veces nos lleva por lugares estrechos.",
+       "pergamino": "Paráfrasis del capítulo 33: Cuando los siervos avanzan por fe, como al entrar en el Jordán, Dios abre el camino y provee."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance por fe:",
+       "secuenciaCorrecta": [
+        "Dios pone a sus siervos ante lugares estrechos",
+        "Ellos oran con ardiente fe",
+        "Dios abre el camino",
+        "Son llevados a lugares amplios"
+       ],
+       "referencia": "Los hechos de los apóstoles, cap. 33",
+       "explicacion": "El Señor sostiene.",
+       "pergamino": "Paráfrasis del capítulo 33: Dios los lleva por lugares estrechos, ellos oran con fe, Él abre el camino y los lleva a lugares amplios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

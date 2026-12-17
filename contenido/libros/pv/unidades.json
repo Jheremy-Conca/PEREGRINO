@@ -2334,6 +2334,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 7,
+   "nombre": "Un poder que transforma y eleva",
+   "nombreCorto": "UN PODER QUE TRANSFORMA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La levadura en la masa",
+   "fuente": "Capítulo 7 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "La levadura obra desde adentro: la gracia de Dios transforma el corazón y, desde él, toda la vida. Nadie está tan caído que no pueda ser alcanzado.",
+   "piezaReferencia": "Mateo 13:33",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La levadura escondida",
+     "jefe": "LA REFORMA EXTERNA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Corregir hábitos sueltos sin cambiar el corazón.",
+      "mentira": "«Arregla un mal hábito y ya eres cristiano.»",
+      "comoVencerlo": "Empezar por el corazón, donde obra la gracia."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué simboliza la levadura en la parábola del reino?",
+       "respuestaCorrecta": "El poder vivificante y asimilador de la gracia",
+       "distractores": [
+        "El pecado que corrompe todo",
+        "La hipocresía de los fariseos en aquel momento",
+        "La ley de Moisés"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Aquí se usa para el reino.",
+       "pergamino": "Paráfrasis del capítulo 7: A veces simbolizaba el pecado, pero aquí ilustra el poder de la gracia de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:33):\n«…reino de los cielos es semejante á la ____ que tomó una mujer, y escondió en tres…»",
+       "respuestaCorrecta": "levadura",
+       "distractores": [
+        "semilla",
+        "sal fina",
+        "agua viva"
+       ],
+       "referencia": "Mateo 13:33",
+       "explicacion": "…El reino de los cielos es semejante á la ___ que tomó una mujer…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué la levadura debe ser puesta dentro de la harina?",
+       "respuestaCorrecta": "Porque el cambio debe venir de afuera, de Dios",
+       "distractores": [
+        "Porque la harina fermenta sola",
+        "Porque el pecador se cambia solo",
+        "Porque basta cambiar las costumbres en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "El hombre no se transforma a sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 7: El hombre no puede transformarse a sí mismo: la gracia debe ser recibida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por dónde obra la renovación del corazón?",
+       "respuestaCorrecta": "Desde adentro hacia afuera, como la levadura",
+       "distractores": [
+        "Solo desde afuera hacia adentro",
+        "Únicamente en la conducta pública en aquel momento",
+        "Solo en los pensamientos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Primero el corazón.",
+       "pergamino": "Paráfrasis del capítulo 7: Muchos corrigen un hábito y empiezan en un lugar equivocado; la primera obra es el corazón."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra de la levadura en el alma:",
+       "secuenciaCorrecta": [
+        "La gracia es recibida por el pecador",
+        "Obra en forma invisible y silenciosa",
+        "Transforma pensamientos y motivos",
+        "Cambia toda la vida"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Obra secreta y firme.",
+       "pergamino": "Paráfrasis del capítulo 7: La levadura de la verdad obra en secreto y transforma al alma entera."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Nacer de nuevo",
+     "jefe": "EL SIMPLE CONOCIMIENTO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Poseer la verdad en la mente sin convertir el corazón.",
+      "mentira": "«Saber la verdad es suficiente para ser salvo.»",
+      "comoVencerlo": "Nacer del Espíritu y no solo profesar la fe."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Cristo a Nicodemo sobre entrar en el reino?",
+       "respuestaCorrecta": "Que es necesario nacer otra vez",
+       "distractores": [
+        "Que hay que estudiar más",
+        "Que basta ser hijo de Abraham en aquel momento",
+        "Que debe pagar un precio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "La conversión es obra del Espíritu.",
+       "pergamino": "Paráfrasis del capítulo 7: La conversión del corazón por el Espíritu Santo es necesaria para ver el reino."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 3:3):\n«…cierto, de cierto te digo, que el que no ____ otra vez, no puede ver el reino de Dios.»",
+       "respuestaCorrecta": "naciere",
+       "distractores": [
+        "viviere",
+        "creyere",
+        "muriere"
+       ],
+       "referencia": "Juan 3:3",
+       "explicacion": "…el que no ___ otra vez, no puede ver el reino de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué algunos que creen no muestran reforma en su carácter?",
+       "respuestaCorrecta": "No están convertidos; no ocultaron la levadura",
+       "distractores": [
+        "Porque la Biblia no basta para cambiar a nadie hoy",
+        "Porque el carácter humano no puede cambiar en la vida",
+        "Porque Dios no los ayuda aunque se lo pidan siempre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "No han dado oportunidad a la verdad.",
+       "pergamino": "Paráfrasis del capítulo 7: No han permitido que la levadura de la verdad obre en el corazón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué agente transforma el carácter según el capítulo?",
+       "respuestaCorrecta": "Las Escrituras, con el Espíritu Santo",
+       "distractores": [
+        "La disciplina humana sola en aquel momento",
+        "La educación del mundo",
+        "Un buen ambiente social"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "La fe es por el oír.",
+       "pergamino": "Paráfrasis del capítulo 7: La Palabra, estudiada y obedecida, subyuga todo atributo no santificado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de la conversión:",
+       "secuenciaCorrecta": [
+        "Se oye la Palabra de Dios",
+        "El Espíritu convence de pecado",
+        "Nace la fe que obra por amor",
+        "El carácter se conforma a la imagen de Cristo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Obra de gracia.",
+       "pergamino": "Paráfrasis del capítulo 7: La Palabra, el Espíritu y la fe conforman el carácter a Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La gracia por fe",
+     "jefe": "LA OBEDIENCIA FORZADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Guardar la ley como una carga y no por amor.",
+      "mentira": "«Obedece porque te lo exigen, aunque no quieras.»",
+      "comoVencerlo": "Obedecer por amor a la justicia y a la ley de Dios."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la verdadera obediencia?",
+       "respuestaCorrecta": "La que nace del amor a la justicia y a la ley de Dios",
+       "distractores": [
+        "La que se cumple por obligación y por temor al castigo",
+        "La que busca ganar la salvación con esfuerzo humano",
+        "La que solo se muestra ante los demás para ser visto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Un principio implantado dentro.",
+       "pergamino": "Paráfrasis del capítulo 7: No es obediencia quien guarda por obligación y siente carga; es fruto de un principio interior."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Efesios 2:8):\n«Porque por ____ sois salvos por la fe; y esto no de vosotros, pues es don de Dios:»",
+       "respuestaCorrecta": "gracia",
+       "distractores": [
+        "obras",
+        "mérito",
+        "fe sola"
+       ],
+       "referencia": "Efesios 2:8",
+       "explicacion": "Porque por ___ sois salvos por la fe; y esto no de vosotros, pues es don de Dios:"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice Pablo sobre nuestra salvación?",
+       "respuestaCorrecta": "Es por gracia mediante la fe, don de Dios",
+       "distractores": [
+        "Es fruto de nuestras obras",
+        "Es fruto de la educación",
+        "Es un derecho de nacimiento en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Dios nos dio vida con Cristo.",
+       "pergamino": "Paráfrasis del capítulo 7: Dios, rico en misericordia, nos dio vida juntamente con Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con las facultades que tiene el hombre convertido?",
+       "respuestaCorrecta": "Las que tiene son santificadas",
+       "distractores": [
+        "Recibe facultades totalmente nuevas desde el cielo",
+        "Pierde todas sus facultades al ser convertido",
+        "Solo cambia su apariencia exterior y sus modales"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "La conciencia se despierta.",
+       "pergamino": "Paráfrasis del capítulo 7: Las inclinaciones naturales son mitigadas y las facultades son santificadas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la transformación interior:",
+       "secuenciaCorrecta": [
+        "Las inclinaciones naturales son sometidas",
+        "Nuevos pensamientos y motivos son implantados",
+        "Se traza como norma la vida de Cristo",
+        "La conciencia despierta para servir a Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Obra de la gracia.",
+       "pergamino": "Paráfrasis del capítulo 7: Con la gracia, se someten las inclinaciones y la vida de Cristo es la norma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El rostro cambiado",
+     "jefe": "EL EGO SENSIBLE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El amor propio que se ofende y busca reconocimiento.",
+      "mentira": "«Defiéndete siempre y exige reconocimiento.»",
+      "comoVencerlo": "Dejar que la gracia domine el genio y la voz."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se revela el amor que nace del cielo?",
+       "respuestaCorrecta": "No es egoísta ni depende de la alabanza humana",
+       "distractores": [
+        "Depende de ser admirado",
+        "Se ofende si lo malinterpretan en aquel momento",
+        "Busca el primer lugar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "El yo no lucha para ser reconocido.",
+       "pergamino": "Paráfrasis del capítulo 7: Ama porque los demás son posesión comprada por Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 1:15):\n«Sino como aquel que os ha llamado es ____, sed también vosotros santos en toda…»",
+       "respuestaCorrecta": "santo",
+       "distractores": [
+        "justo",
+        "puro",
+        "fiel"
+       ],
+       "referencia": "1 Pedro 1:15",
+       "explicacion": "Sino como aquel que os ha llamado es ___, sed también vosotros santos en toda conversación:"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con el semblante de quien tiene a Cristo en el corazón?",
+       "respuestaCorrecta": "Cambia: Cristo brilla en el rostro",
+       "distractores": [
+        "No cambia nunca",
+        "Se vuelve severo",
+        "Solo cambia al orar en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Una bondad habitual.",
+       "pergamino": "Paráfrasis del capítulo 7: Se revela la dulce paz del cielo y un amor más que humano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace la levadura de la verdad con las personas?",
+       "respuestaCorrecta": "Vuelve amable al áspero y generoso al egoísta",
+       "distractores": [
+        "Las deja igual, sin ningún cambio en su carácter vivo",
+        "Las hace severas y críticas con todos los que las rodean",
+        "Las aparta de los demás para que vivan completamente solas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Cambia todo el hombre.",
+       "pergamino": "Paráfrasis del capítulo 7: Convierte al rústico en refinado, al áspero en amable, al egoísta en generoso."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fruto de la gracia en el trato:",
+       "secuenciaCorrecta": [
+        "La gracia domina el genio y la voz",
+        "Se muestra cortesía entre hermanos",
+        "El hogar tiene presencia angelical",
+        "La vida sube como incienso ante Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 7",
+       "explicacion": "Amor en el trato.",
+       "pergamino": "Paráfrasis del capítulo 7: La gracia se ve en palabras bondadosas y un hogar donde mora una presencia angelical."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "nombre": "El mayor tesoro",
+   "nombreCorto": "EL MAYOR TESORO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El tesoro escondido en el campo",
+   "fuente": "Capítulo 8 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arca",
+   "piezaTexto": "El Evangelio es el tesoro escondido en el campo de las Escrituras. Quien lo halla lo da todo por él, y lo busca cavando con oración y obediencia.",
+   "piezaReferencia": "Mateo 13:44",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El campo y el tesoro",
+     "jefe": "LA VANA FILOSOFÍA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Sabiduría propia que no percibe el plan de redención.",
+      "mentira": "«Eres demasiado listo para necesitar la Biblia.»",
+      "comoVencerlo": "Volverse como niño para ver el tesoro."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el campo de la parábola?",
+       "respuestaCorrecta": "Las Sagradas Escrituras",
+       "distractores": [
+        "El mundo entero",
+        "La iglesia local en aquel momento",
+        "El cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "El Evangelio es el tesoro.",
+       "pergamino": "Paráfrasis del capítulo 8: El campo es la Escritura y el Evangelio es el tesoro escondido en ella."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:44):\n«…el reino de los cielos es semejante al ____ escondido en el campo; el cual hallado,…»",
+       "respuestaCorrecta": "tesoro",
+       "distractores": [
+        "perla",
+        "oro",
+        "semilla"
+       ],
+       "referencia": "Mateo 13:44",
+       "explicacion": "…el reino de los cielos es semejante al ___ escondido en el campo…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reacciona el hombre que halla el tesoro?",
+       "respuestaCorrecta": "Vende todo lo que tiene y compra el campo",
+       "distractores": [
+        "Lo deja allí y se va sin decir nada a nadie más",
+        "Se lo cuenta a todos sus vecinos para repartirlo",
+        "Lo guarda en secreto sin comprar el campo ni el terreno"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "No ve ningún sacrificio demasiado grande.",
+       "pergamino": "Paráfrasis del capítulo 8: El que halla el tesoro celestial no considera ningún sacrificio demasiado caro."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los judíos no vieron el tesoro?",
+       "respuestaCorrecta": "Las tradiciones humanas lo escondieron de su vista",
+       "distractores": [
+        "Dios se lo ocultó sin ninguna razón ni explicación",
+        "No tenían las Escrituras ni conocían los símbolos",
+        "Eran demasiado jóvenes para entender cosas profundas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Los símbolos señalaban a Cristo.",
+       "pergamino": "Paráfrasis del capítulo 8: Tenían la Palabra, pero las tradiciones escondieron la verdad en Jesús."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena del tesoro:",
+       "secuenciaCorrecta": [
+        "Un hombre ara un campo alquilado",
+        "Desentierra un tesoro escondido",
+        "Lo vuelve a esconder con gozo",
+        "Vende todo y compra el campo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Con gozo vendió todo.",
+       "pergamino": "Paráfrasis del capítulo 8: Halló, escondió, vendió todo y compró el campo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El valor del tesoro",
+     "jefe": "EL AFÁN DE GANANCIAS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El alma absorta en riqueza, honor y poder.",
+      "mentira": "«Gana el mundo; el alma ya se arreglará.»",
+      "comoVencerlo": "Valorar el alma por encima de todo el mundo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué preguntó Cristo para quebrar el hechizo de las ganancias?",
+       "respuestaCorrecta": "¿De qué aprovecha ganar el mundo y perder el alma?",
+       "distractores": [
+        "¿Cuánto vale tu casa y todo lo que has ganado hoy?",
+        "¿Quién será el mayor de todos en el reino de Dios?",
+        "¿Dónde está tu tesoro y dónde tienes puesto tu corazón?"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Les mostró el tesoro eterno.",
+       "pergamino": "Paráfrasis del capítulo 8: Trató de romper el hechizo infatuador que paralizaba el alma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 16:26):\n«…granjeare todo el mundo, y perdiere su ____? O ¿qué recompensa dará el hombre por…»",
+       "respuestaCorrecta": "alma",
+       "distractores": [
+        "vida",
+        "casa",
+        "fama"
+       ],
+       "referencia": "Mateo 16:26",
+       "explicacion": "…si granjeare todo el mundo, y perdiere su ___?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe Job la sabiduría?",
+       "respuestaCorrecta": "Mejor que las piedras preciosas",
+       "distractores": [
+        "Igual al oro de Ophir",
+        "Menor que las perlas",
+        "Sin valor en la tierra en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "No se compra con oro ni plata.",
+       "pergamino": "Paráfrasis del capítulo 8: La sabiduría no se da por oro ni su precio será a peso de plata."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se halla el fundamento de toda ciencia verdadera?",
+       "respuestaCorrecta": "En la Biblia, que contiene la ciencia de salvación",
+       "distractores": [
+        "En los libros de los filósofos y sabios del mundo",
+        "En la tradición de los ancianos de cada generación",
+        "En la naturaleza sola, sin la ayuda de la Palabra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "La Biblia es el gran libro de texto de Dios.",
+       "pergamino": "Paráfrasis del capítulo 8: Sobre toda otra cosa, la Biblia contiene la ciencia de todas las ciencias."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de dejar la Biblia de lado:",
+       "secuenciaCorrecta": [
+        "Se busca saber fuera de Dios",
+        "Se siembran dudas en la juventud",
+        "Se pierde el dominio propio",
+        "El estudiante se arruina para esta vida y la venidera"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Un tesoro sacrificado.",
+       "pergamino": "Paráfrasis del capítulo 8: Quien deja la Biblia por saber terrenal pierde el verdadero tesoro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cavar para hallar",
+     "jefe": "LA INDOLENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Contentarse con una obra superficial y con dichos de otros.",
+      "mentira": "«Basta con lo que otros dicen de la Biblia.»",
+      "comoVencerlo": "Cavar con fervor, oración y obediencia."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo deben buscar el tesoro de la verdad?",
+       "respuestaCorrecta": "Cavando con fervor, como el minero busca oro",
+       "distractores": [
+        "Leyendo sin atención",
+        "Con suposiciones",
+        "Confiando en lo que otros dicen en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Nunca por indolencia.",
+       "pergamino": "Paráfrasis del capítulo 8: Las percepciones claras no son recompensa de la indolencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Proverbios 2:3):\n«Si clamares á la ____, y á la prudencia dieres tu voz;»",
+       "respuestaCorrecta": "inteligencia",
+       "distractores": [
+        "sabiduría",
+        "ciencia",
+        "sabiduría eterna"
+       ],
+       "referencia": "Proverbios 2:3",
+       "explicacion": "Si clamares á la ___, y á la prudencia dieres tu voz;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué condición exige el entender las Escrituras?",
+       "respuestaCorrecta": "Buscar humildemente la verdad para obedecerla",
+       "distractores": [
+        "Tener muchos estudios",
+        "Conocer lenguas antiguas",
+        "Defender opiniones propias desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Se entiende obedeciendo.",
+       "pergamino": "Paráfrasis del capítulo 8: Las Escrituras solo las entienden quienes buscan la verdad para obedecerla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe hacer quien estudia con opiniones previas?",
+       "respuestaCorrecta": "Dejarlas a la puerta y aceptar la luz dada",
+       "distractores": [
+        "Defenderlas con el texto",
+        "Torcer el texto para cuadrarlo en aquel momento",
+        "Evitar el estudio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Estudia para aprender qué dice el Señor.",
+       "pergamino": "Paráfrasis del capítulo 8: No debe torcer la verdad para que cuadre con su creencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el estudio correcto de la Palabra:",
+       "secuenciaCorrecta": [
+        "Se abandona la opinión preconcebida",
+        "Se ora pidiendo la luz del Espíritu",
+        "Se investiga con fervor y diligencia",
+        "Se acepta la verdad y se obedece"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Con corazón hambriento.",
+       "pergamino": "Paráfrasis del capítulo 8: Con oración, diligencia y obediencia se descubre el tesoro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La recompensa",
+     "jefe": "EL SABER ANTES QUE DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pensar que ya no hay más que conocer.",
+      "mentira": "«Ya lo sabes todo; no hay nada más por descubrir.»",
+      "comoVencerlo": "Conocer a Dios y a Cristo: la vida eterna."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es la vida eterna, según Cristo?",
+       "respuestaCorrecta": "Conocer al único Dios verdadero y a Jesucristo",
+       "distractores": [
+        "Guardar muchas reglas y ceremonias de la antigua ley",
+        "Hacer grandes obras y milagros en favor de los demás",
+        "Pertenecer a la iglesia más antigua y más grande"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "La verdadera educación.",
+       "pergamino": "Paráfrasis del capítulo 8: Este conocimiento transforma al hombre a la imagen de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 17:3):\n«Esta empero es la vida eterna: que te ____ el solo Dios verdadero, y á Jesucristo,…»",
+       "respuestaCorrecta": "conozcan",
+       "distractores": [
+        "amen y sirvan",
+        "vean mejor",
+        "obedezcan"
+       ],
+       "referencia": "Juan 17:3",
+       "explicacion": "…que te ___ el solo Dios verdadero, y á Jesucristo, al cual has enviado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué da el conocimiento experimental de Dios y de Cristo?",
+       "respuestaCorrecta": "Dominio propio y comunión con la mente del Infinito",
+       "distractores": [
+        "Fama entre los hombres y respeto de todo el mundo",
+        "Riquezas abundantes en esta vida y en la venidera",
+        "Solo conocimiento teórico sin cambio en el carácter"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Hijo de Dios y heredero del cielo.",
+       "pergamino": "Paráfrasis del capítulo 8: Sujeta cada impulso a las facultades superiores y abre los tesoros del universo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué necesitamos para discernir la Palabra?",
+       "respuestaCorrecta": "La iluminación del Espíritu Santo",
+       "distractores": [
+        "Más años de estudio en aquel momento",
+        "Un guía humano",
+        "Un cambio de lugar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Como el sol sobre el paisaje.",
+       "pergamino": "Paráfrasis del capítulo 8: Los tesoros no se aprecian hasta que el Sol de Justicia los alumbra."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el avance en el conocimiento de Dios:",
+       "secuenciaCorrecta": [
+        "Se halla un tesoro en la superficie",
+        "Se ahonda cada vez más el pozo",
+        "Se descubre más de la gloria divina",
+        "Se obtiene un conocimiento que transforma"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 8",
+       "explicacion": "Cavar profundo.",
+       "pergamino": "Paráfrasis del capítulo 8: Quien cava sin cesar descubre más de la infinita sabiduría de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "nombre": "La perla de gran precio",
+   "nombreCorto": "LA PERLA DE GRAN PRECIO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La perla preciosa",
+   "fuente": "Capítulo 9 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "perla",
+   "piezaTexto": "Cristo es la perla de gran precio: se obtiene entregándole todo. Y a la vez Cristo nos buscó a nosotros como su perla, y nos compró con todo el cielo.",
+   "piezaReferencia": "Mateo 13:46",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El tratante",
+     "jefe": "LA JUSTICIA PROPIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Los que se creen ricos y sin necesidad de nada.",
+      "mentira": "«Tú ya eres rico y no necesitas nada de Cristo.»",
+      "comoVencerlo": "Comprar oro afinado en fuego: entregarse por completo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es la perla de gran precio?",
+       "respuestaCorrecta": "Cristo mismo, con toda la gloria del Padre",
+       "distractores": [
+        "La Biblia sola, estudiada con mucho cuidado y fervor",
+        "La iglesia visible, con todos sus miembros y obras",
+        "La vida eterna en el reino de la tierra renovada"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Todo tesoro está en él.",
+       "pergamino": "Paráfrasis del capítulo 9: En Cristo se reúne la gloria del Padre y todo tesoro de sabiduría y conocimiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:46):\n«Que hallando una preciosa perla, fué y ____ todo lo que tenía, y la compró.»",
+       "respuestaCorrecta": "vendió",
+       "distractores": [
+        "regaló",
+        "guardó",
+        "perdió"
+       ],
+       "referencia": "Mateo 13:46",
+       "explicacion": "…hallando una preciosa perla, fué y ___ todo lo que tenía, y la compró."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes representa el comerciante que busca perlas?",
+       "respuestaCorrecta": "Personas que desean sinceramente la verdad",
+       "distractores": [
+        "Solo los sacerdotes judíos en aquel momento",
+        "Los ricos comerciantes",
+        "Los apóstatas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "En muchas naciones.",
+       "pergamino": "Paráfrasis del capítulo 9: Hombres fervientes en diferentes naciones, y entre los judíos quienes anhelaban lo espiritual."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo describe la parábola la obtención de la perla?",
+       "respuestaCorrecta": "El tratante la compra a cambio de todo lo que tiene",
+       "distractores": [
+        "La recibe sin esfuerzo alguno ni sacrificio de su parte",
+        "La gana por sus obras y méritos ante los hombres",
+        "La encuentra por azar en el camino, sin buscarla"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Es don solo para los que se entregan.",
+       "pergamino": "Paráfrasis del capítulo 9: Cristo es don únicamente para quienes se entregan a él sin reservas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de quien busca la perla:",
+       "secuenciaCorrecta": [
+        "Anhela algo mejor que una religión formal",
+        "Halla la perla preciosa",
+        "Entrega todo lo que tiene",
+        "Obtiene a Cristo con todos los tesoros"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Se entrega por completo.",
+       "pergamino": "Paráfrasis del capítulo 9: Quien se entrega por completo recibe a Cristo con todos los tesoros del cielo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Comprar sin dinero",
+     "jefe": "EL PRECIO DE LA RIQUEZA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que la salvación se compra con méritos o riquezas.",
+      "mentira": "«Con tu educación o tus ventajas, ya la mereces.»",
+      "comoVencerlo": "Dar obediencia voluntaria y abandonar el pecado."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué precio pide Dios por la perla?",
+       "respuestaCorrecta": "La obediencia voluntaria y abandonar los pecados",
+       "distractores": [
+        "Oro y plata en abundancia para el servicio del templo",
+        "Mucha educación y conocimientos de las ciencias humanas",
+        "Obras meritorias y largos ayunos de penitencia exterior"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Dios no necesita oro.",
+       "pergamino": "Paráfrasis del capítulo 9: El oro y la plata pertenecen a Dios; él pide obediencia voluntaria."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:18):\n«Yo te amonesto que de mí compres ____ afinado en fuego, para que seas hecho…»",
+       "respuestaCorrecta": "oro",
+       "distractores": [
+        "plata",
+        "perlas",
+        "vestido"
+       ],
+       "referencia": "Apocalipsis 3:18",
+       "explicacion": "Yo te amonesto que de mí compres ___ afinado en fuego, para que seas hecho rico…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién puede comprar la salvación?",
+       "respuestaCorrecta": "El pobre tanto como el rico, entregándose a Cristo",
+       "distractores": [
+        "Solo el que tiene riqueza y posición en el mundo",
+        "Solo el erudito que ha estudiado la ley por años",
+        "Solo el que cumple fielmente todos los ritos externos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Nada la compra salvo la entrega.",
+       "pergamino": "Paráfrasis del capítulo 9: Se obtiene por obediencia voluntaria, no por riqueza mundanal."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Cristo a los fariseos que se creían ricos?",
+       "respuestaCorrecta": "Que los publicanos y rameras los preceden al reino",
+       "distractores": [
+        "Que eran los herederos del reino",
+        "Que debían construir más sinagogas en aquel momento",
+        "Que debían ofrecer más"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Estaban cuitados y ciegos.",
+       "pergamino": "Paráfrasis del capítulo 9: Creyéndose sin necesidad de nada, desdeñaron la perla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia a los fariseos:",
+       "secuenciaCorrecta": [
+        "Reciben todas las ventajas",
+        "Se creen ricos y sin necesidad",
+        "Rechazan la perla de gran precio",
+        "Los pecadores los preceden al reino"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Cuitados, ciegos y desnudos.",
+       "pergamino": "Paráfrasis del capítulo 9: Su orgullo los hizo desdeñar el don, y los que se humillaron entraron primero."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Casi, pero perdidos",
+     "jefe": "LA ENTREGA A MEDIAS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El que busca la perla pero conserva sus malos hábitos.",
+      "mentira": "«Casi salvo es suficiente.»",
+      "comoVencerlo": "Morir al yo y tomar la cruz."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué algunos que buscan la perla no la hallan?",
+       "respuestaCorrecta": "No se entregan por completo ni mueren al yo",
+       "distractores": [
+        "No tienen tiempo",
+        "No saben leer",
+        "No viven cerca de la iglesia en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "No vencen la ambición.",
+       "pergamino": "Paráfrasis del capítulo 9: No toman la cruz ni siguen la abnegación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:21):\n«Al que ____, yo le daré que se siente conmigo en…»",
+       "respuestaCorrecta": "venciere",
+       "distractores": [
+        "siguiere",
+        "amare",
+        "creyere"
+       ],
+       "referencia": "Apocalipsis 3:21",
+       "explicacion": "Al que ___, yo le daré que se siente conmigo en mi trono…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa «casi salvo» según el capítulo?",
+       "respuestaCorrecta": "Es ser, en verdad, totalmente perdido",
+       "distractores": [
+        "Es estar casi seguro",
+        "Es un estado de gracia",
+        "Es estar en camino al cielo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "El que no entra del todo no entra.",
+       "pergamino": "Paráfrasis del capítulo 9: Casi cristianos parecen cerca del reino, pero no pueden entrar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debemos buscar con interés y perseverancia?",
+       "respuestaCorrecta": "La salvación, como quien dejara todo por ella",
+       "distractores": [
+        "Un puesto de honor",
+        "Más riquezas",
+        "La aprobación de los hombres en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "No la ganamos, pero la buscamos.",
+       "pergamino": "Paráfrasis del capítulo 9: No podemos ganarla pero debemos buscarla como si abandonáramos todo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída del «casi cristiano»:",
+       "secuenciaCorrecta": [
+        "Busca la perla celestial",
+        "Conserva sus malos hábitos",
+        "No vence el amor al mundo",
+        "Casi se salva, pero no entra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Total o nada.",
+       "pergamino": "Paráfrasis del capítulo 9: La entrega a medias deja fuera del reino."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Cristo y su perla",
+     "jefe": "EL DESCONOCIMIENTO DEL ESPÍRITU",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Mentes oscurecidas que no reconocen a Cristo.",
+      "mentira": "«No hay necesidad de pedir el Espíritu.»",
+      "comoVencerlo": "Pedir y recibir el Espíritu, que revela la perla."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ve Cristo en la humanidad perdida?",
+       "respuestaCorrecta": "La perla de gran precio, que él rescata",
+       "distractores": [
+        "Algo sin valor, que merece ser dejado a su suerte",
+        "Una carga que prefiere no llevar sobre sus hombros",
+        "Un fracaso total que no puede tener ya remedio alguno"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "La compra con todo el cielo.",
+       "pergamino": "Paráfrasis del capítulo 9: Dios miró a la humanidad en Cristo, como podría llegar a ser por el amor redentor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Zacarías 9:16):\n«…engrandecidos en su tierra como piedras de ____.»",
+       "respuestaCorrecta": "corona",
+       "distractores": [
+        "reino",
+        "templo",
+        "tierra"
+       ],
+       "referencia": "Zacarías 9:16",
+       "explicacion": "…porque serán engrandecidos en su tierra como piedras de ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrió en Pentecostés con quienes antes no creían?",
+       "respuestaCorrecta": "La luz del Espíritu los llevó a ver a Cristo exaltado",
+       "distractores": [
+        "Se burlaron más de los discípulos y de sus palabras",
+        "Siguieron en tinieblas porque no había nada más por ver",
+        "Salieron de la ciudad sin querer saber nada del tema"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Tres mil se convencieron.",
+       "pergamino": "Paráfrasis del capítulo 9: El Espíritu les impartió la comprensión de su poder y majestad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se anuncia para la última lluvia?",
+       "respuestaCorrecta": "Estas escenas se repetirán con mayor poder",
+       "distractores": [
+        "Que no habrá otro derramamiento en aquel momento",
+        "Que será menor que la primera",
+        "Que será solo para unos pocos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "El Espíritu espera que lo pidamos.",
+       "pergamino": "Paráfrasis del capítulo 9: La lluvia tardía será más abundante que la temprana de Pentecostés."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de Pentecostés:",
+       "secuenciaCorrecta": [
+        "El Espíritu desciende sobre los creyentes",
+        "Los testigos proclaman a Cristo resucitado",
+        "Tres mil almas se convencen",
+        "La iglesia es de un corazón y un alma"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 9",
+       "explicacion": "Hallaron la perla.",
+       "pergamino": "Paráfrasis del capítulo 9: El Espíritu movió a la iglesia hasta ser de un corazón y un alma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

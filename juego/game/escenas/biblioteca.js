@@ -79,14 +79,16 @@ export class Inicio extends Phaser.Scene{
 
 export class Biblioteca extends Phaser.Scene{
  constructor(){super('Biblioteca')}
+ init(d){const i=CATALOGO.findIndex(e=>e.id===NAV.libro);this.pg=d&&d.pg!=null?d.pg:(i>=0?Math.floor(i/4):0)}
  create(){
   const P=this;stars(P);
   btn(P,50,24,84,26,'< INICIO',0x251d44,()=>{sfx.click();P.scene.start('Inicio')},'8px');
   T(P,180,70,'BIBLIOTECA',{fontSize:'16px',color:'#f2b632'});
   T(P,180,100,'Elige un libro',{fontSize:'8px',color:'#c9b98f'});
-  P.info=T(P,180,626,'',{fontSize:'8px',wordWrap:{width:320},lineSpacing:6,color:'#c9b98f'});
-  const ap=CATALOGO.length>4,cp=CATALOGO.length>5,paso=cp?84:ap?96:112,alto=cp?78:ap?88:100,y0=cp?152:ap?166:176,dy=cp?[-24,-7,16,30,-33,-35]:ap?[-28,-4,24,40,-36,-41]:[-28,-4,24,40,-40,-41];
-  CATALOGO.forEach((e,k)=>{
+  P.info=T(P,180,584,'',{fontSize:'8px',wordWrap:{width:320},lineSpacing:6,color:'#c9b98f'});
+  // paginación: máximo 4 libros por vista, con el tamaño de tarjeta más grande
+  const PER=4,NP=Math.max(1,Math.ceil(CATALOGO.length/PER)),paso=112,alto=100,y0=176,dy=[-28,-4,24,40,-40,-41];
+  CATALOGO.slice(P.pg*PER,P.pg*PER+PER).forEach((e,k)=>{
    const y=y0+k*paso,av=avanceLibro(e.id),on=e.on&&unidades(e.id).length>0;
    const r=P.add.rectangle(180,y,330,alto,on?0x251d44:0x15112a).setStrokeStyle(3,on?e.col:0x4a3f78).setInteractive({useHandCursor:true});
    P.add.rectangle(30,y,16,alto,e.col).setAlpha(on?1:.3);
@@ -98,7 +100,12 @@ export class Biblioteca extends Phaser.Scene{
     T(P,190,y+dy[2],av.c+'/'+e.total+' '+(ETQ[e.id]==='creencia'?'creencias':'capítulos')+' · '+av.s+' estrellas',{fontSize:'7px',color:'#3fd1b0'});
     const w=290,x0=45;P.add.rectangle(x0+w/2,y+dy[3],w,6,0x4a3f78);if(av.c>0)P.add.rectangle(x0+(w*av.c/e.total)/2,y+dy[3],w*av.c/e.total,6,e.col)
    }else T(P,190,y+dy[2]+6,'PRÓXIMAMENTE',{fontSize:'8px',color:'#6a6c80'});
-   r.on('pointerdown',()=>{sfx.click();if(!on){P.info.setText(e.t+': próximamente.');return}P.scene.start('Unidades',{libro:e.id})})})
+   r.on('pointerdown',()=>{sfx.click();if(!on){P.info.setText(e.t+': próximamente.');return}P.scene.start('Unidades',{libro:e.id})})});
+  if(NP>1){
+   btn(P,60,616,64,22,'<',P.pg>0?0x251d44:0x15112a,()=>{if(P.pg>0){sfx.click();P.scene.start('Biblioteca',{pg:P.pg-1})}},'9px');
+   T(P,180,616,'PÁGINA '+(P.pg+1)+' / '+NP,{fontSize:'7px',color:'#c9b98f'});
+   btn(P,300,616,64,22,'>',P.pg<NP-1?0x251d44:0x15112a,()=>{if(P.pg<NP-1){sfx.click();P.scene.start('Biblioteca',{pg:P.pg+1})}},'9px')
+  }
  }
 }
 

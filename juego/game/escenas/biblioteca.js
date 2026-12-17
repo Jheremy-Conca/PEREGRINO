@@ -16,7 +16,7 @@ export const CATALOGO=[
  {id:'dtg',t:'EL DESEADO DE TODAS LAS GENTES',sub:'La vida de Jesús, capítulo a capítulo',col:0x7fb7ff,total:87,on:1,tag:'VIDA DE JESÚS'},
  {id:'hch',t:'LOS HECHOS DE LOS APÓSTOLES',sub:'La iglesia primitiva, de Pentecostés al Apocalipsis',col:0xb07cff,total:58,on:1,tag:'IGLESIA PRIMITIVA'},
  {id:'gc',t:'EL CONFLICTO DE LOS SIGLOS',sub:'La gran lucha entre el bien y el mal',col:0xc8323c,total:43,on:1,tag:'HISTORIA Y PROFECÍA'},
- {id:'pv',t:'PALABRAS DE VIDA DEL GRAN MAESTRO',sub:'Las parábolas de Jesús y sus lecciones',col:0x6fcf6a,total:29,on:0,tag:'PARÁBOLAS'}];
+ {id:'pv',t:'PALABRAS DE VIDA DEL GRAN MAESTRO',sub:'Las parábolas de Jesús y sus lecciones',col:0x6fcf6a,total:29,on:1,tag:'PARÁBOLAS'}];
 // avance de un libro: unidades completas (nivel 4 con estrellas) y estrellas ganadas
 export function avanceLibro(id){
  const P=PG(id);let c=0,s=0;Object.keys(P).forEach(k=>{const a=P[k]||[];if(a[3]>0)c++;s+=a.reduce((x,y)=>x+y,0)});return {c,s}}

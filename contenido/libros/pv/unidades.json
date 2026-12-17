@@ -3501,6 +3501,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 10,
+   "nombre": "La red y la pesca",
+   "nombreCorto": "LA RED Y LA PESCA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La red en el mar",
+   "fuente": "Capítulo 10 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "La red recoge peces buenos y malos: la iglesia reúne a todos hasta la separación final. El carácter, y no la posición, decide el destino; mientras tanto, Dios ruega que se vuelvan y vivan.",
+   "piezaReferencia": "Ezequiel 33:11",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La red echada",
+     "jefe": "LA CONFUSIÓN DE LA IGLESIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que estar en la iglesia equivale a estar salvo.",
+      "mentira": "«Si estás dentro de la red, ya estás a salvo.»",
+      "comoVencerlo": "Recordar que solo el carácter decide el destino."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa echar la red al mar?",
+       "respuestaCorrecta": "La predicación del Evangelio a todos",
+       "distractores": [
+        "El juicio final de la humanidad en aquel momento",
+        "La separación de buenos y malos",
+        "El cierre del tiempo de gracia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "La red recoge de todas suertes.",
+       "pergamino": "Paráfrasis del capítulo 10: Echar la red es predicar el Evangelio, que reúne en la iglesia a buenos y a malos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:47):\n«…reino de los cielos es semejante á la ____, que echada en la mar, coge de todas…»",
+       "respuestaCorrecta": "red",
+       "distractores": [
+        "barca",
+        "vela",
+        "cuerda"
+       ],
+       "referencia": "Mateo 13:47",
+       "explicacion": "…el reino de los cielos es semejante á la ___, que echada en la mar, coge de todas suertes de peces:"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo ocurre la separación de los peces?",
+       "respuestaCorrecta": "Cuando la red está llena y llega a la orilla",
+       "distractores": [
+        "Mientras se echa la red",
+        "Antes de pescar",
+        "Al amanecer del día siguiente en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Al fin del siglo.",
+       "pergamino": "Paráfrasis del capítulo 10: La separación sucede al fin del siglo, no antes."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen con los peces buenos y los malos?",
+       "respuestaCorrecta": "Guardan los buenos en vasos y echan los malos fuera",
+       "distractores": [
+        "Todos son guardados juntos en un solo recipiente grande",
+        "Todos se devuelven al mar para que sigan creciendo",
+        "Los malos se venden al pueblo y los buenos se reparten"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "El carácter decide.",
+       "pergamino": "Paráfrasis del capítulo 10: Es el carácter, no la posición, lo que decide el destino del hombre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de la red:",
+       "secuenciaCorrecta": [
+        "Se echa la red en el mar",
+        "Recoge peces de todas suertes",
+        "Se saca la red llena a la orilla",
+        "Se separan los buenos de los malos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "La separación final.",
+       "pergamino": "Paráfrasis del capítulo 10: La red se echa, se llena, se saca y se separa lo bueno de lo malo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El tropiezo",
+     "jefe": "EL ESCÁNDALO DE LOS FALSOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Los falsos cristianos que hacen hablar mal del Evangelio.",
+      "mentira": "«Mira a los de la iglesia: el cristianismo es mentira.»",
+      "comoVencerlo": "No juzgar la verdad por la vida de los hipócritas."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué provocaría la presencia de falsos hermanos en la iglesia?",
+       "respuestaCorrecta": "Que se hablara mal del camino de la verdad",
+       "distractores": [
+        "Que el Evangelio avanzara más en aquel momento",
+        "Que los ángeles entraran",
+        "Que cesara la persecución"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Los creyentes podrían tropezar.",
+       "pergamino": "Paráfrasis del capítulo 10: El mundo injuriaría el Evangelio por las vidas inconsecuentes de los falsos cristianos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:49):\n«…fin del siglo: saldrán los ángeles, y ____ á los malos de entre los justos,»",
+       "respuestaCorrecta": "apartarán",
+       "distractores": [
+        "llamarán",
+        "sacarán",
+        "reunirán a todos"
+       ],
+       "referencia": "Mateo 13:49",
+       "explicacion": "Así será al fin del siglo: saldrán los ángeles, y ___ á los malos de entre los justos,"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué peligro corrían los hombres al ver pecadores en la iglesia?",
+       "respuestaCorrecta": "Pensar que Dios disculpaba sus pecados",
+       "distractores": [
+        "Dejar de predicar",
+        "Pedir perdón en vano desde el principio",
+        "Abandonar la Biblia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Cristo levantó el velo del futuro.",
+       "pergamino": "Paráfrasis del capítulo 10: Cristo mostró el futuro para que nadie creyera que Dios tolera el pecado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes apartarán a los malos de los justos?",
+       "respuestaCorrecta": "Los ángeles, al fin del siglo",
+       "distractores": [
+        "Los apóstoles",
+        "Los pastores de la iglesia en aquel momento",
+        "Los propios creyentes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "La obra de separación es del juicio.",
+       "pergamino": "Paráfrasis del capítulo 10: Cuando termine la misión del Evangelio, el juicio realizará la separación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la consecuencia de los falsos creyentes:",
+       "secuenciaCorrecta": [
+        "Los falsos cristianos viven inconsecuentes",
+        "El mundo injuria el Evangelio",
+        "Los creyentes sinceros tropiezan",
+        "Cristo anuncia la separación final"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "El carácter decide.",
+       "pergamino": "Paráfrasis del capítulo 10: Cristo previó el escándalo y anunció que el juicio separará a todos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sin segundo tiempo",
+     "jefe": "LA ESPERA EN EL CAMBIO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pensar que todos se convertirán antes o que habrá otra oportunidad.",
+      "mentira": "«Siempre habrá tiempo después del juicio para cambiar.»",
+      "comoVencerlo": "Responder hoy mientras dura el tiempo de gracia."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñan la cizaña y la red sobre el mundo antes del fin?",
+       "respuestaCorrecta": "Que no todos se volverán a Dios antes del fin",
+       "distractores": [
+        "Que todos se salvarán antes del fin de los tiempos",
+        "Que el mal desaparecerá solo con el paso del tiempo",
+        "Que la iglesia llegará a ser perfecta en esta tierra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Buenos y malos crecen juntos.",
+       "pergamino": "Paráfrasis del capítulo 10: El trigo y la cizaña, los buenos y malos peces, llegan juntos a la separación final."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Ezequiel 33:11):\n«…Señor Jehová, que no quiero la muerte del ____, sino que se torne el impío de su camino,…»",
+       "respuestaCorrecta": "impío",
+       "distractores": [
+        "malo",
+        "pecador",
+        "necio"
+       ],
+       "referencia": "Ezequiel 33:11",
+       "explicacion": "…que no quiero la muerte del ___, sino que se torne el impío de su camino, y que viva."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo termina la posibilidad de cambiar el destino?",
+       "respuestaCorrecta": "Al terminar la obra del Evangelio",
+       "distractores": [
+        "Al nacer cada persona, cuando se fija su porvenir",
+        "Cuando muere la iglesia visible en la tierra entera",
+        "Después de la separación, cuando todo se ha decidido"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "No habrá más tiempo de gracia.",
+       "pergamino": "Paráfrasis del capítulo 10: Concluida la obra del Evangelio, el destino de cada grupo queda fijado para siempre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué desea Dios para los impíos?",
+       "respuestaCorrecta": "Que se tornen de su camino y vivan",
+       "distractores": [
+        "Que mueran de inmediato en aquel momento",
+        "Que sean olvidados",
+        "Que sufran sin fin"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Dios no desea la destrucción de nadie.",
+       "pergamino": "Paráfrasis del capítulo 10: Dios ruega a los hombres que acepten el don de la vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el orden del tiempo de gracia:",
+       "secuenciaCorrecta": [
+        "El Evangelio se predica a todos",
+        "Dios ruega que se vuelvan y vivan",
+        "Termina la misión del Evangelio",
+        "Sigue la separación final"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Sin segundo tiempo.",
+       "pergamino": "Paráfrasis del capítulo 10: Tras la predicación y el ruego, termina la misión y se separa a todos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La destrucción del mal",
+     "jefe": "EL PECADO ADHERIDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El que se aferra al pecado y perecerá con él.",
+      "mentira": "«Puedes quedarte con tu pecado y también con Dios.»",
+      "comoVencerlo": "Soltar el pecado y aceptar el don de vida."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes serán dejados para perecer?",
+       "respuestaCorrecta": "Los que rechazan los ruegos del Espíritu",
+       "distractores": [
+        "Los que nunca oyeron",
+        "Los débiles en la fe",
+        "Los que dudaron un día desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Dios no desea la muerte del pecador.",
+       "pergamino": "Paráfrasis del capítulo 10: Sólo los que rechazan sus ruegos serán dejados."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (2 Pedro 3:9):\n«…con nosotros, no queriendo que ninguno ____, sino que todos procedan al arrepentimiento.»",
+       "respuestaCorrecta": "perezca",
+       "distractores": [
+        "sufra",
+        "caiga",
+        "muera sin Dios"
+       ],
+       "referencia": "2 Pedro 3:9",
+       "explicacion": "…no queriendo que alguno ___, sino que todos procedan al arrepentimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué debe ser destruido el pecado?",
+       "respuestaCorrecta": "Porque es un mal ruinoso para el universo",
+       "distractores": [
+        "Porque Dios está airado",
+        "Porque tarda en pasar",
+        "Porque el hombre es débil en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Los que se adhieren a él perecen con él.",
+       "pergamino": "Paráfrasis del capítulo 10: El pecado debe destruirse por ser ruinoso, y quienes se aferran a él perecen cuando se destruya."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el Espíritu durante el tiempo de gracia?",
+       "respuestaCorrecta": "Induce a los hombres a aceptar el don de vida",
+       "distractores": [
+        "Condena sin esperanza",
+        "Espera sin hacer nada",
+        "Se retira de los pecadores desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Dios no quiere perder a nadie.",
+       "pergamino": "Paráfrasis del capítulo 10: Su Espíritu está induciendo a los hombres a que acepten el don de vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la advertencia final:",
+       "secuenciaCorrecta": [
+        "Dios ofrece el don de vida",
+        "El Espíritu ruega al pecador",
+        "Algunos rechazan el llamado",
+        "Perecen con el pecado destruido"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 10",
+       "explicacion": "Elección libre.",
+       "pergamino": "Paráfrasis del capítulo 10: Quienes rechazan el ruego se quedan con el pecado y perecen con él."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "nombre": "Dónde hallar la verdad",
+   "nombreCorto": "DÓNDE HALLAR LA VERDAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El padre de familia y su tesoro",
+   "fuente": "Capítulo 11 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "El escriba que ha aprendido del reino saca de su tesoro cosas nuevas y viejas. La verdad, compartida, aumenta; y el Antiguo y el Nuevo Testamento son un solo tesoro.",
+   "piezaReferencia": "Mateo 13:52",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El tesoro compartido",
+     "jefe": "EL ACAPARADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Guardar para sí lo recibido de Dios.",
+      "mentira": "«Lo que aprendiste, guárdatelo para ti.»",
+      "comoVencerlo": "Compartir el tesoro, que crece al darlo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace el padre de familia con su tesoro?",
+       "respuestaCorrecta": "Lo saca para compartirlo con otros",
+       "distractores": [
+        "Lo guarda bajo llave",
+        "Lo vende a buen precio",
+        "Lo esconde de sus hijos en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Por el uso, el tesoro aumenta.",
+       "pergamino": "Paráfrasis del capítulo 11: El tesoro ganado no se acumula: al impartirse, aumenta."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:52):\n«…saca de su tesoro cosas nuevas y cosas ____.»",
+       "respuestaCorrecta": "viejas",
+       "distractores": [
+        "recientes",
+        "raras",
+        "santas"
+       ],
+       "referencia": "Mateo 13:52",
+       "explicacion": "…saca de su tesoro cosas nuevas y cosas ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué desean quienes reciben el Evangelio en el corazón?",
+       "respuestaCorrecta": "Proclamarlo y contar su experiencia con Cristo",
+       "distractores": [
+        "Guardarlo en silencio para no ser molestados",
+        "Discutirlo con los eruditos y los sabios del tiempo",
+        "Esperar a ser ordenados antes de decir una palabra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "No es natural mantenerlo secreto.",
+       "pergamino": "Paráfrasis del capítulo 11: Quienes están llenos del amor de Cristo anhelan que otros reciban las mismas bendiciones."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pasa con la gracia de quien la comparte?",
+       "respuestaCorrecta": "Le es impartida cada vez más gracia",
+       "distractores": [
+        "Se agota con el uso",
+        "Se reduce a la mitad",
+        "Debe reservarla para sí en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Más tesoros de verdad.",
+       "pergamino": "Paráfrasis del capítulo 11: A medida que comparten los tesoros de la gracia, reciben cada vez más."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el círculo de la verdad compartida:",
+       "secuenciaCorrecta": [
+        "Se recibe el Evangelio en el corazón",
+        "Se anhela proclamarlo",
+        "Se comparte la experiencia con otros",
+        "Se recibe más gracia y verdad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "La verdad aumenta al darla.",
+       "pergamino": "Paráfrasis del capítulo 11: Al impartir la verdad se recibe más gracia y más tesoros para el mundo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los tres libros",
+     "jefe": "LA CIENCIA SIN DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Confiar en los grandes hombres antes que en Dios.",
+      "mentira": "«La sabiduría humana basta para investigar la verdad.»",
+      "comoVencerlo": "Depender de Dios para entender su obra."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuáles son los tesoros de que se valen los obreros de Dios?",
+       "respuestaCorrecta": "La Palabra, la naturaleza y la experiencia",
+       "distractores": [
+        "Solo la Palabra escrita, sin otras ayudas de ninguna clase",
+        "Los libros de los sabios y filósofos más conocidos",
+        "Las tradiciones de los ancianos y los antepasados"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Tres libros.",
+       "pergamino": "Paráfrasis del capítulo 11: La Palabra escrita, el libro de la naturaleza y el de la experiencia humana con Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 24:27):\n«…desde Moisés, y de todos los profetas, ____ en todas las Escrituras lo que de él…»",
+       "respuestaCorrecta": "declarábales",
+       "distractores": [
+        "mostraba",
+        "enseñaba",
+        "explicaba bien"
+       ],
+       "referencia": "Lucas 24:27",
+       "explicacion": "Y comenzando desde Moisés, y de todos los profetas, ___ en todas las Escrituras lo que de él decían."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se revela con mayor claridad Dios al hombre caído?",
+       "respuestaCorrecta": "En la Palabra escrita",
+       "distractores": [
+        "En la naturaleza sola",
+        "En las ciencias humanas",
+        "En la tradición"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Depósito de las riquezas de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 11: La Palabra escrita es el depósito de las inescrutables riquezas de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre si el seguidor de Cristo cree y practica su Palabra?",
+       "respuestaCorrecta": "Entiende y aprecia lo que la ciencia natural enseña",
+       "distractores": [
+        "Debe rechazar la ciencia por ser peligrosa para la fe",
+        "Pierde todo interés en la naturaleza y sus lecciones",
+        "Se vuelve incapaz de estudiar las cosas del mundo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "La naturaleza es un tesoro.",
+       "pergamino": "Paráfrasis del capítulo 11: Para él no hay ciencia natural que no pueda entender y que no le dé medios de impartir verdad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las fuentes de verdad para el obrero:",
+       "secuenciaCorrecta": [
+        "Depende de Dios y no de los hombres",
+        "Estudia la Palabra escrita",
+        "Aprende de la naturaleza",
+        "Aprende de la experiencia con Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Todo concurre.",
+       "pergamino": "Paráfrasis del capítulo 11: Las fuentes se unen cuando el obrero depende de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Un solo tesoro",
+     "jefe": "EL TESTAMENTO MUTILADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Descartar el Antiguo Testamento o el Nuevo.",
+      "mentira": "«El Antiguo Testamento ya no sirve para nada.»",
+      "comoVencerlo": "Estudiar ambos como partes de un todo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Cristo sobre el Antiguo Testamento?",
+       "respuestaCorrecta": "Que da testimonio de él y es tan valioso como el Nuevo",
+       "distractores": [
+        "Que quedó sin valor tras la venida del Mesías esperado",
+        "Que solo sirve a los judíos y no a los gentiles",
+        "Que es una carga que debe dejarse de lado pronto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Un todo inseparable.",
+       "pergamino": "Paráfrasis del capítulo 11: El uno no es completo sin el otro; ambos testifican de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 5:46):\n«Porque si vosotros creyeseis á ____, creeríais á mí; porque de mí escribió él.»",
+       "respuestaCorrecta": "Moisés",
+       "distractores": [
+        "Elías",
+        "Isaías",
+        "Abraham"
+       ],
+       "referencia": "Juan 5:46",
+       "explicacion": "Porque si vosotros creyeseis á ___, creeríais á mí; porque de mí escribió él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se relacionan la ley y el Evangelio?",
+       "respuestaCorrecta": "La ley es el Evangelio resumido",
+       "distractores": [
+        "Son opuestos entre sí y no pueden enseñarse juntos",
+        "La ley reemplazó al Evangelio cuando Cristo vino",
+        "Son totalmente independientes uno del otro hoy"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "La ley es la raíz, el Evangelio la flor.",
+       "pergamino": "Paráfrasis del capítulo 11: Nadie puede presentar la ley sin el Evangelio, ni el Evangelio sin la ley."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién estableció el sistema de sacrificios?",
+       "respuestaCorrecta": "Cristo mismo, quien es su realidad simbolizada",
+       "distractores": [
+        "Los sacerdotes de Aarón, por mandato de Moisés",
+        "Los profetas, mucho después de la ley dada",
+        "Moisés por su cuenta, sin orden del cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "El Cordero de Dios.",
+       "pergamino": "Paráfrasis del capítulo 11: La sangre de los sacrificios señalaba el sacrificio del Cordero."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se reveló Cristo en el Antiguo Testamento:",
+       "secuenciaCorrecta": [
+        "Prometido en el Edén",
+        "Manifestado por los patriarcas",
+        "Simbolizado en los servicios expiatorios",
+        "Revelado por los profetas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Cristo en toda la Biblia.",
+       "pergamino": "Paráfrasis del capítulo 11: Cristo fue anunciado y simbolizado a lo largo del Antiguo Testamento."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La fuente inagotable",
+     "jefe": "LA RELIGIÓN RUTINARIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Sermones repetidos y un estudio sin frescura.",
+      "mentira": "«Basta con repetir lo de siempre.»",
+      "comoVencerlo": "Recibir de Cristo el pan vivo y las verdades siempre nuevas."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo es el corazón que recibe la Palabra de Dios?",
+       "respuestaCorrecta": "Como un torrente de fuentes inagotables",
+       "distractores": [
+        "Como un pozo de agua que se evapora con el tiempo",
+        "Como una cisterna rota que pierde todo su tesoro",
+        "Como un lago cerrado que nunca se renueva ni fluye"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Fresca y cristalina.",
+       "pergamino": "Paráfrasis del capítulo 11: Refresca al cansado, al sediento y al cargado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 6:54):\n«El que ____ mi carne y bebe mi sangre, tiene vida…»",
+       "respuestaCorrecta": "come",
+       "distractores": [
+        "recibe",
+        "toma",
+        "prueba"
+       ],
+       "referencia": "Juan 6:54",
+       "explicacion": "El que ___ mi carne y bebe mi sangre, tiene vida eterna…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con el ministro que se alimenta de Cristo?",
+       "respuestaCorrecta": "No repite discursos estereotipados",
+       "distractores": [
+        "Se aferra a lo viejo",
+        "Deja de estudiar",
+        "Se aparta de la gente en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Luz nueva en las viejas verdades.",
+       "pergamino": "Paráfrasis del capítulo 11: Su mente se abre a la constante iluminación del Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué libro del Nuevo Testamento necesitamos especialmente entender hoy?",
+       "respuestaCorrecta": "El Apocalipsis, con verdades para los últimos días",
+       "distractores": [
+        "Las cartas de Pablo solamente, sin el resto del canon",
+        "El evangelio de Marcos, el más breve de los cuatro",
+        "El libro de Hechos de los apóstoles, por entero"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Bienaventurado el que lee.",
+       "pergamino": "Paráfrasis del capítulo 11: Satanás ha cegado a muchos para que no estudien el Apocalipsis."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de estudiar la Palabra con corazón contrito:",
+       "secuenciaCorrecta": [
+        "Se estudia la Palabra con humildad",
+        "Se descubre luz nueva en cada página",
+        "Crece el aprecio por la Biblia",
+        "Se contempla la infinita sabiduría de Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 11",
+       "explicacion": "Estudio sin fin.",
+       "pergamino": "Paráfrasis del capítulo 11: Cada nuevo estudio revela algo más profundo; el tema es inagotable."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "nombre": "Cómo aumentar la fe y la confianza",
+   "nombreCorto": "CÓMO AUMENTAR LA FE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El amigo a medianoche",
+   "fuente": "Capítulo 12 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "antorcha",
+   "piezaTexto": "Pedir con fe y perseverancia, sabiendo que Dios es un Padre que se deleita en dar. Se pide para poder dar, y se obedece para recibir.",
+   "piezaReferencia": "Lucas 11:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El amigo a medianoche",
+     "jefe": "LA ORACIÓN FRÍA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Orar sin la fe persistente del amigo necesitado.",
+      "mentira": "«Pide una vez; si no responde, olvídalo.»",
+      "comoVencerlo": "Orar con la insistencia del amigo que pide pan."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los discípulos pidieron «enséñanos a orar»?",
+       "respuestaCorrecta": "Vieron a Jesús absorto en su oración",
+       "distractores": [
+        "Les faltaban palabras",
+        "Querían una fórmula",
+        "Los fariseos se lo pidieron en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Quedaron profundamente conmovidos.",
+       "pergamino": "Paráfrasis del capítulo 12: Al verlo orar en voz alta, sus corazones se conmovieron."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 11:1):\n«…uno de sus discípulos le dijo: Señor, ____ á orar, como también Juan enseñó á sus…»",
+       "respuestaCorrecta": "enséñanos",
+       "distractores": [
+        "dinos",
+        "muéstranos",
+        "guíanos"
+       ],
+       "referencia": "Lucas 11:1",
+       "explicacion": "…uno de sus discípulos le dijo: Señor, ___ á orar…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pedía el amigo a medianoche?",
+       "respuestaCorrecta": "Tres panes para un viajero cansado",
+       "distractores": [
+        "Dinero para un viaje en aquel momento",
+        "Una lámpara",
+        "Un lugar para dormir"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Pedía para poder dar.",
+       "pergamino": "Paráfrasis del capítulo 12: El amigo pedía pan para dar a quien llegó de camino."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección se saca del vecino egoísta?",
+       "respuestaCorrecta": "Por contraste: Dios se deleita en dar",
+       "distractores": [
+        "Dios se parece al vecino en aquel momento",
+        "Dios no nos oye de noche",
+        "Hay que ser egoístas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "No por comparación sino por contraste.",
+       "pergamino": "Paráfrasis del capítulo 12: Un hombre egoísta cede por librarse del molesto; Dios anhela dar."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del amigo importuno:",
+       "secuenciaCorrecta": [
+        "Llega un viajero cansado a medianoche",
+        "El amigo pide tres panes a un vecino",
+        "El vecino se niega al principio",
+        "Por su importunidad se levanta y le da"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Perseverancia.",
+       "pergamino": "Paráfrasis del capítulo 12: Por su insistencia, el vecino le da todo lo que necesita."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Padre nuestro",
+     "jefe": "LA DUDA SOBRE EL PADRE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dudar de que Dios quiera dar buenas dádivas.",
+      "mentira": "«Dios es distante y no se interesa por tus pedidos.»",
+      "comoVencerlo": "Llamar a Dios Padre y confiar en su amor."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nombre nos enseña Cristo para dirigirnos a Dios?",
+       "respuestaCorrecta": "Padre, un nombre de confianza y amor",
+       "distractores": [
+        "Rey inaccesible y distante, que habita en el cielo",
+        "Juez severo que examina cada pecado sin piedad",
+        "Señor lejano al que solo se llega por intermediarios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Música en sus oídos.",
+       "pergamino": "Paráfrasis del capítulo 12: Este nombre es señal de amor y confianza, y prenda de cómo nos considera."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 11:13):\n«…¿cuánto más vuestro Padre celestial dará el ____ Santo á los que lo pidieren de él?»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "pan vivo",
+        "don celestial",
+        "poder divino"
+       ],
+       "referencia": "Lucas 11:13",
+       "explicacion": "…¿cuánto más vuestro Padre celestial dará el ___ Santo á los que lo pidieren de él?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué argumento usa Cristo con los padres terrenales?",
+       "respuestaCorrecta": "Si ellos dan buenas dádivas, cuánto más el Padre",
+       "distractores": [
+        "Que los padres son crueles",
+        "Que Dios es como un padre humano en aquel momento",
+        "Que los hijos no deben pedir"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "El amor de Dios es mayor.",
+       "pergamino": "Paráfrasis del capítulo 12: El amor de Dios es más grande y amplio que el humano."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué debemos pedir bendiciones?",
+       "respuestaCorrecta": "Para poder comunicarlas a otros",
+       "distractores": [
+        "Para guardarlas",
+        "Para ser admirados",
+        "Para evitar el trabajo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "La capacidad se preserva dando.",
+       "pergamino": "Paráfrasis del capítulo 12: No podemos seguir recibiendo sin comunicar lo recibido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el principio del pedir:",
+       "secuenciaCorrecta": [
+        "Pedimos a Dios con fe",
+        "Recibimos de su bondad",
+        "Compartimos con otros lo recibido",
+        "Seguimos recibiendo más"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Pedir para dar.",
+       "pergamino": "Paráfrasis del capítulo 12: Lo recibido se comparte y así la capacidad de recibir se mantiene."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Condiciones",
+     "jefe": "LA PETICIÓN SIN OBEDIENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pedir promesas sin cumplir sus condiciones.",
+      "mentira": "«Dios tiene que cumplir aunque no obedezcas.»",
+      "comoVencerlo": "Obedecer y reconciliarse para pedir con fe."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice Cristo del cumplimiento de las promesas?",
+       "respuestaCorrecta": "Es condicional: depende de la obediencia",
+       "distractores": [
+        "Se cumple siempre sin condición en aquel momento",
+        "Solo se cumple a los santos",
+        "Se cumple una sola vez"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "La oración no ocupa el lugar del deber.",
+       "pergamino": "Paráfrasis del capítulo 12: Quien pide sin cumplir las condiciones deshonra el nombre de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 15:7):\n«Si estuviereis en mí, y mis ____ estuvieren en vosotros, pedid todo lo…»",
+       "respuestaCorrecta": "palabras",
+       "distractores": [
+        "promesas",
+        "leyes",
+        "obras"
+       ],
+       "referencia": "Juan 15:7",
+       "explicacion": "Si estuviereis en mí, y mis ___ estuvieren en vosotros, pedid todo lo que quisiereis, y os será hecho."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debemos hacer si hemos agraviado a otros?",
+       "respuestaCorrecta": "Confesar la falta y buscar reconciliación",
+       "distractores": [
+        "Esperar que lo olviden desde el principio",
+        "Orar más fuerte",
+        "Ignorar el asunto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Condición para pedir con fe.",
+       "pergamino": "Paráfrasis del capítulo 12: Es esencial para presentarnos a Dios con fe y pedir su bendición."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué porción reclama Dios de lo que poseemos?",
+       "respuestaCorrecta": "Los diezmos y las primicias",
+       "distractores": [
+        "La mitad de todo",
+        "Nada, solo gratitud",
+        "Un cuarto del tiempo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Mayordomos fieles.",
+       "pergamino": "Paráfrasis del capítulo 12: Dios reclama una porción determinada para sostener la predicación del Evangelio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino a una oración contestada:",
+       "secuenciaCorrecta": [
+        "Examinar el corazón y obedecer",
+        "Confesar faltas y reconciliarse",
+        "Devolver a Dios lo que le pertenece",
+        "Pedir con fe y perseverancia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Condiciones y fe.",
+       "pergamino": "Paráfrasis del capítulo 12: Con obediencia y fidelidad, la oración se presenta con confianza."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Pedid y recibiréis",
+     "jefe": "LA FE INCONSTANTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una fe débil que desiste y habla con desánimo.",
+      "mentira": "«Si no ves la respuesta hoy, Dios no te escucha.»",
+      "comoVencerlo": "Persistir y hablar con fe invencible."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debemos presentar nuestras peticiones?",
+       "respuestaCorrecta": "Con fe, persistencia y sin desistir",
+       "distractores": [
+        "Una sola vez",
+        "Con duda y temor",
+        "Con un tono desesperado en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Dios nos ordena que pidamos.",
+       "pergamino": "Paráfrasis del capítulo 12: Debemos mostrar una confianza firme y sin rodeos en Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 11:24):\n«Por tanto, os digo que todo lo que orando pidiereis, creed que lo ____, y os vendrá.»",
+       "respuestaCorrecta": "recibiréis",
+       "distractores": [
+        "obtendréis",
+        "veréis",
+        "tendréis"
+       ],
+       "referencia": "Marcos 11:24",
+       "explicacion": "…todo lo que orando pidiereis, creed que lo ___, y os vendrá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué provoca hablar a otros de nuestras dificultades?",
+       "respuestaCorrecta": "Nos debilita y no les da fuerza",
+       "distractores": [
+        "Nos fortalece",
+        "Los ayuda a ellos en aquel momento",
+        "Nos acerca a Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Confiadlo todo a Dios.",
+       "pergamino": "Paráfrasis del capítulo 12: Buscamos la fuerza del hombre finito cuando podríamos tener la de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué da la fe genuina a quien espera en Jehová?",
+       "respuestaCorrecta": "Nuevas fuerzas: levanta alas como águilas",
+       "distractores": [
+        "Cansancio, pues esperar siempre agota al creyente",
+        "Solo paciencia, sin cambio alguno en sus fuerzas",
+        "Riquezas y honores en esta vida pasajera y breve"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Ni el tiempo ni las pruebas la debilitan.",
+       "pergamino": "Paráfrasis del capítulo 12: Los que esperan en Jehová corren y no se cansan."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la oración persistente:",
+       "secuenciaCorrecta": [
+        "Se presenta la petición con la Biblia en la mano",
+        "Se cree la promesa",
+        "Se persiste sin cansarse",
+        "Se recibe más fe y más bendición"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 12",
+       "explicacion": "Fe creciente.",
+       "pergamino": "Paráfrasis del capítulo 12: La persistencia fortalece la fe y trae bendiciones acrecentadas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

@@ -8169,6 +8169,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 22,
+   "nombre": "Hechos, no palabras",
+   "nombreCorto": "HECHOS, NO PALABRAS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Los dos hijos",
+   "fuente": "Capítulo 22 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "rio",
+   "piezaTexto": "Un hijo dice «no quiero» y va; otro dice «voy» y no va. La parábola enseña que la sinceridad se prueba con hechos: la obediencia no compra el amor de Dios, pero muestra que lo poseemos.",
+   "piezaReferencia": "Mateo 21:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La autoridad cuestionada",
+     "jefe": "LA PREGUNTA TRAMPOSA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Pedir pruebas sin querer creer.",
+      "mentira": "«Dinos con qué autoridad lo haces, para poder acusarte.»",
+      "comoVencerlo": "Reconocer a Dios en las obras de Cristo."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Jesús a la pregunta sobre su autoridad?",
+       "respuestaCorrecta": "Preguntó por el bautismo de Juan",
+       "distractores": [
+        "Se proclamó Mesías ante todos",
+        "Citó a Moisés y a los profetas en aquel momento",
+        "Guardó silencio y se retiró"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Volvió la condenación sobre ellos.",
+       "pergamino": "Paráfrasis del capítulo 22: Si ellos no reconocían a Dios en él, no creerían su testimonio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 15:9):\n«Mas en ____ me honran, enseñando doctrinas y mandamientos de hombres.»",
+       "respuestaCorrecta": "vano",
+       "distractores": [
+        "inútil",
+        "secreto",
+        "solemne"
+       ],
+       "referencia": "Mateo 15:9",
+       "explicacion": "Mas en ___ me honran, enseñando doctrinas y mandamientos de hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no respondieron a la pregunta de Jesús?",
+       "respuestaCorrecta": "Se vieron atrapados en su posición",
+       "distractores": [
+        "Ignoraban quién era Juan el Bautista",
+        "Querían honrar a Juan abiertamente",
+        "Desconocían la ley de Moisés"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Dijeron: no sabemos.",
+       "pergamino": "Paráfrasis del capítulo 22: Fue una respuesta falsa para evadirse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué evidencia de su autoridad había dado ya Cristo?",
+       "respuestaCorrecta": "Limpió el templo y sanó a los enfermos",
+       "distractores": [
+        "Escribió un decreto con sello real en aquel momento",
+        "Obtuvo el apoyo del gobernador",
+        "Fundó una escuela de profetas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "No era evidencia lo que les faltaba.",
+       "pergamino": "Paráfrasis del capítulo 22: Querían que se proclamara Mesías para torcer sus palabras."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el encuentro en el templo:",
+       "secuenciaCorrecta": [
+        "Cristo limpia el templo y sana a los enfermos",
+        "Los sacerdotes cuestionan su autoridad",
+        "Jesús pregunta por el bautismo de Juan",
+        "Responden: no sabemos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Atrapados en su propia trampa.",
+       "pergamino": "Paráfrasis del capítulo 22: Pensaron entre sí y adoptaron una actitud falsa."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los dos hijos",
+     "jefe": "EL «YO, SEÑOR, VOY»",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Prometer obediencia y no ir a la viña.",
+      "mentira": "«Sí, voy», y se queda donde está.",
+      "comoVencerlo": "Obedecer con hechos y no solo con palabras."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál de los dos hijos hizo la voluntad del padre?",
+       "respuestaCorrecta": "El que dijo no, pero fue después",
+       "distractores": [
+        "El que dijo sí y no fue en aquel momento",
+        "Ninguno de los dos",
+        "Ambos por igual"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Los fariseos respondieron: el primero.",
+       "pergamino": "Paráfrasis del capítulo 22: Sin saberlo, pronunciaron sentencia contra sí mismos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 21:30):\n«…manera; y respondiendo él, dijo: Yo, señor, ____. Y no fué.»",
+       "respuestaCorrecta": "voy",
+       "distractores": [
+        "obedezco",
+        "trabajo",
+        "iremos"
+       ],
+       "referencia": "Mateo 21:30",
+       "explicacion": "Y llegando al otro, le dijo de la misma manera; y respondiendo él, dijo: Yo, señor, ___. Y no fué."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes representa el hijo que dijo «no quiero» y luego fue?",
+       "respuestaCorrecta": "A pecadores que se arrepintieron",
+       "distractores": [
+        "A los fariseos obedientes en aquel momento",
+        "A los ángeles del cielo",
+        "A los gentiles ignorantes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Con el mensaje de Juan se arrepintieron.",
+       "pergamino": "Paráfrasis del capítulo 22: Vivían en abierta transgresión, pero luego confesaron sus pecados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes representa el hijo que dijo «voy» y no fue?",
+       "respuestaCorrecta": "A los dirigentes judíos",
+       "distractores": [
+        "A los publicanos arrepentidos",
+        "A los discípulos fieles",
+        "A los gentiles lejanos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Su religión era una simulación.",
+       "pergamino": "Paráfrasis del capítulo 22: Prometieron obedecer en el Sinaí, pero no fueron."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de los dos hijos:",
+       "secuenciaCorrecta": [
+        "El padre manda al primer hijo a la viña",
+        "El primero dice: no quiero",
+        "Después se arrepiente y va",
+        "El segundo dice: voy, y no va"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Hechos y no palabras.",
+       "pergamino": "Paráfrasis del capítulo 22: Las palabras no valen sin los hechos correspondientes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Publicanos y rameras",
+     "jefe": "LA JUSTICIA PROPIA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Conocer la verdad y no obedecerla.",
+      "mentira": "«Yo sé más; no necesito arrepentirme.»",
+      "comoVencerlo": "Reconocerse necesitado del gran Médico."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes van delante al reino de Dios, según Jesús?",
+       "respuestaCorrecta": "Publicanos y rameras que creyeron",
+       "distractores": [
+        "Los escribas más instruidos en aquel momento",
+        "Los sacerdotes del templo",
+        "Los ancianos del pueblo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Los pecadores creyeron a Juan.",
+       "pergamino": "Paráfrasis del capítulo 22: La justicia propia fue el obstáculo de los dirigentes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 23:3):\n«…conforme á sus obras: porque dicen, y no ____.»",
+       "respuestaCorrecta": "hacen",
+       "distractores": [
+        "creen",
+        "temen",
+        "callan"
+       ],
+       "referencia": "Mateo 23:3",
+       "explicacion": "Así que, todo lo que os dijeren que guardéis, guardad lo y haced lo; mas no hagáis conforme á sus obras: porque dicen, y no ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué hay esperanza para el pecador que ve su estado?",
+       "respuestaCorrecta": "Se alarma y busca al gran Médico",
+       "distractores": [
+        "Se cree mejor que los fariseos en aquel momento",
+        "No necesita ayuda",
+        "Confía en su propia franqueza"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Al que viene, no lo echa fuera.",
+       "pergamino": "Paráfrasis del capítulo 22: Comprende su condición enfermiza y busca salud."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué valor tiene la franqueza del que rehúsa obedecer?",
+       "respuestaCorrecta": "No es virtud ni amengua su pecado",
+       "distractores": [
+        "Es una virtud que Cristo alaba en aquel momento",
+        "La hace digna de alabanza",
+        "Lo vuelve un testigo intrépido"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "No ser hipócrita no lo justifica.",
+       "pergamino": "Paráfrasis del capítulo 22: Santificada por la verdad podría ser valiente, pero en el pecador es desafío."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el contraste que Cristo señaló:",
+       "secuenciaCorrecta": [
+        "Juan predica el arrepentimiento en justicia",
+        "Los publicanos y pecadores le creen",
+        "Los dirigentes no se arrepienten después",
+        "Los pecadores los preceden en el reino"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "La puerta seguía abierta.",
+       "pergamino": "Paráfrasis del capítulo 22: El obstáculo que los detenía lo habían creado ellos mismos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El fruto de la obediencia",
+     "jefe": "LA INDOLENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pretender salvarse sin servir.",
+      "mentira": "«Basta con no oponerme a Cristo.»",
+      "comoVencerlo": "Servir con amor, como Cristo sirvió."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué muestran las buenas obras?",
+       "respuestaCorrecta": "Que poseemos el amor de Dios",
+       "distractores": [
+        "Que compramos su amor",
+        "Que Dios nos debe una recompensa",
+        "Que superamos a los demás"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "No compran el amor de Dios.",
+       "pergamino": "Paráfrasis del capítulo 22: Quien rinde su voluntad se deleita en obedecer."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 14:15):\n«Si me ____, guardad mis mandamientos;»",
+       "respuestaCorrecta": "amáis",
+       "distractores": [
+        "conocéis",
+        "teméis",
+        "servís"
+       ],
+       "referencia": "Juan 14:15",
+       "explicacion": "Si me ___, guardad mis mandamientos;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Jesús, a los doce años, cuando lo buscaron?",
+       "respuestaCorrecta": "Estar en los negocios de su Padre",
+       "distractores": [
+        "Quedarse a enseñar a los maestros",
+        "Volver a Nazaret para trabajar",
+        "Esperar su bautismo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Había oído el llamamiento.",
+       "pergamino": "Paráfrasis del capítulo 22: Cristo no consideró demasiado dura ninguna labor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas clases de personas reconocerá el juicio?",
+       "respuestaCorrecta": "Dos: las que violan y las que obedecen",
+       "distractores": [
+        "Tres: justos, tibios e impíos en aquel momento",
+        "Una sola: los salvados",
+        "Cuatro, según sus talentos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Su ley es la prueba.",
+       "pergamino": "Paráfrasis del capítulo 22: Cristo dio la prueba de la lealtad: guardad mis mandamientos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el servicio en la viña de Dios:",
+       "secuenciaCorrecta": [
+        "Dios llama: ve a trabajar en mi viña",
+        "Se responde con hechos y no con palabras",
+        "Se cultiva fielmente la propia alma",
+        "Se extiende la viña a otros"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 22",
+       "explicacion": "Un lugar para cada uno.",
+       "pergamino": "Paráfrasis del capítulo 22: Quien cultiva su alma es obrero junto con Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "nombre": "Un mensaje a la iglesia moderna",
+   "nombreCorto": "UN MENSAJE A LA IGLESIA MODERNA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La viña y los labradores",
+   "fuente": "Capítulo 23 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre2",
+   "piezaTexto": "Dios plantó una viña con todo cuidado y esperaba frutos. Los labradores los retuvieron y mataron al heredero; la parábola advierte a la iglesia de todo tiempo a cumplir su misión antes que se acabe el día de la misericordia.",
+   "piezaReferencia": "Mateo 21:33",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La viña plantada",
+     "jefe": "EL PROPÓSITO IGNORADO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Recibir privilegios sin revelar el carácter de Dios.",
+      "mentira": "«Dios nos bendijo solo para nosotros.»",
+      "comoVencerlo": "Representar el carácter de Dios entre las naciones."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba Dios de su viña?",
+       "respuestaCorrecta": "Frutos que revelaran su carácter",
+       "distractores": [
+        "Altos muros y una gran torre en aquel momento",
+        "Más territorio por conquista",
+        "Ritos cada vez más numerosos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Muy distinto al fruto de los paganos.",
+       "pergamino": "Paráfrasis del capítulo 23: Debían mostrar pureza, santidad, misericordia y compasión."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Éxodo 34:6):\n«…él, proclamó: Jehová, Jehová, fuerte, ____, y piadoso; tardo para la ira, y grande…»",
+       "respuestaCorrecta": "misericordioso",
+       "distractores": [
+        "incomprensible",
+        "poderoso",
+        "inmutable"
+       ],
+       "referencia": "Éxodo 34:6",
+       "explicacion": "Y pasando Jehová por delante de él, proclamó: Jehová, Jehová, fuerte, ___, y piadoso; tardo para la ira, y grande en benignidad y verdad;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién llamó Dios para iniciar su plan de bendecir al mundo?",
+       "respuestaCorrecta": "A Abrahán",
+       "distractores": [
+        "A Moisés en Egipto",
+        "A David en Belén",
+        "A Noé tras el diluvio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Para ser bendición.",
+       "pergamino": "Paráfrasis del capítulo 23: Dios lo sacó de su parentela idólatra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué hizo Dios obras maravillosas al sacar a Israel?",
+       "respuestaCorrecta": "Como lección objetiva para las naciones",
+       "distractores": [
+        "Solo para beneficio de Israel en aquel momento",
+        "Para castigar a Egipto",
+        "Para probar su ley"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Un testimonio para todos.",
+       "pergamino": "Paráfrasis del capítulo 23: Se reveló como un Dios sobre toda autoridad humana."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el plan de Dios con Israel:",
+       "secuenciaCorrecta": [
+        "Dios llama a Abrahán y lo bendice",
+        "Israel es llevado a Egipto",
+        "Dios lo libra y lo guía por el desierto",
+        "Lo establece en Canaán como su viña"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Un plan para el mundo.",
+       "pergamino": "Paráfrasis del capítulo 23: Israel había de ser lección objetiva para las naciones."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Los labradores infieles",
+     "jefe": "LOS LABRADORES INFIELES",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Dirigentes que usan la viña para su propia gloria.",
+      "mentira": "«Esta viña es nuestra; matemos al heredero.»",
+      "comoVencerlo": "Dar al Señor el fruto que le pertenece."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los labradores con los mensajeros del dueño?",
+       "respuestaCorrecta": "Los persiguieron y los mataron",
+       "distractores": [
+        "Los recibieron con honra",
+        "Les pagaron el fruto a tiempo",
+        "Los enviaron de vuelta con regalos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Aun el hijo fue rechazado.",
+       "pergamino": "Paráfrasis del capítulo 23: Los profetas fueron tratados como enemigos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 21:43):\n«…vosotros, y será dado á gente que haga los ____ de él.»",
+       "respuestaCorrecta": "frutos",
+       "distractores": [
+        "privilegios",
+        "tesoros",
+        "mandatos"
+       ],
+       "referencia": "Mateo 21:43",
+       "explicacion": "Por tanto os digo, que el reino de Dios será quitado de vosotros, y será dado á gente que haga los ___ de él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pronunciaron los sacerdotes sin advertirlo?",
+       "respuestaCorrecta": "Su propia sentencia",
+       "distractores": [
+        "La de los gentiles en aquel momento",
+        "La de Pilato",
+        "La de los romanos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Vieron su propio retrato.",
+       "pergamino": "Paráfrasis del capítulo 23: Exclamaron: ¡Dios nos libre!"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién envió el dueño como último recurso?",
+       "respuestaCorrecta": "A su propio hijo",
+       "distractores": [
+        "A un ángel poderoso",
+        "A un ejército",
+        "A los profetas antiguos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Pensó: tendrán respeto a mi hijo.",
+       "pergamino": "Paráfrasis del capítulo 23: Los labradores quisieron quedarse con la heredad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de la viña:",
+       "secuenciaCorrecta": [
+        "Dios envía profetas y mensajeros",
+        "Los labradores los maltratan y matan",
+        "Envía a su Hijo",
+        "Los dirigentes dicen: matémosle y tomemos su heredad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "La viña fue dada a otros.",
+       "pergamino": "Paráfrasis del capítulo 23: El reino fue quitado a quienes no dieron fruto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La iglesia de hoy",
+     "jefe": "LA RELIGIÓN DE OSTENTACIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Más ceremonias y menos carácter.",
+      "mentira": "«Si el templo es imponente, Dios está contento.»",
+      "comoVencerlo": "Ofrecer un espíritu humilde y contrito."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estima Dios a la iglesia?",
+       "respuestaCorrecta": "Por su sincera piedad",
+       "distractores": [
+        "Por sus ventajas externas",
+        "Por el número de miembros",
+        "Por la belleza de sus templos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Por su crecimiento en Cristo.",
+       "pergamino": "Paráfrasis del capítulo 23: La estima por el progreso de sus miembros en la vida espiritual."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 50:23):\n«El que sacrifica ____ me honrará: y al que ordenare su camino,…»",
+       "respuestaCorrecta": "alabanza",
+       "distractores": [
+        "holocausto",
+        "ofrenda",
+        "silencio"
+       ],
+       "referencia": "Salmos 50:23",
+       "explicacion": "El que sacrifica ___ me honrará: y al que ordenare su camino, le mostraré la salud de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lugar tiene la alabanza en la vida del pueblo de Dios?",
+       "respuestaCorrecta": "Un deber igual al de la oración",
+       "distractores": [
+        "Un adorno opcional del culto",
+        "Un recurso para atraer visitantes",
+        "Algo solo para el templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Excluye la murmuración.",
+       "pergamino": "Paráfrasis del capítulo 23: La gratitud rechaza el poder de Satanás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se sostiene el ministerio del Evangelio?",
+       "respuestaCorrecta": "Con el diezmo y las ofrendas",
+       "distractores": [
+        "Con impuestos civiles",
+        "Con colectas anuales de la sociedad",
+        "Con la venta de bienes del templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "El diezmo es una reserva sagrada.",
+       "pergamino": "Paráfrasis del capítulo 23: Dios pide además ofrendas voluntarias y de gratitud."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el declive de la religión de ostentación:",
+       "secuenciaCorrecta": [
+        "El pueblo olvida el propósito de Dios",
+        "Multiplica ceremonias y ostentación",
+        "Se pierde la sencillez de la piedad",
+        "Dios no se honra con ello"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Un servicio sin respuesta del cielo.",
+       "pergamino": "Paráfrasis del capítulo 23: Las ceremonias crecen cuando faltan los principios vitales."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El día se acaba",
+     "jefe": "LA COMODIDAD DE LA IGLESIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Congregarse para disfrutar sin salir a llevar el mensaje.",
+      "mentira": "«Nos basta con lo que ya conquistamos.»",
+      "comoVencerlo": "Cumplir la comisión de llevar el Evangelio a toda criatura."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Israel tras conquistar parte de Canaán?",
+       "respuestaCorrecta": "Se estableció a disfrutar lo conquistado",
+       "distractores": [
+        "Siguió conquistando todo el territorio en aquel momento",
+        "Entregó la tierra a los gentiles",
+        "Edificó una nueva ciudad santa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Por amor a la comodidad.",
+       "pergamino": "Paráfrasis del capítulo 23: No ocupó todo lo que Dios le había señalado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 16:15):\n«Y les dijo: Id por todo el mundo; predicad el evangelio á toda ____.»",
+       "respuestaCorrecta": "criatura",
+       "distractores": [
+        "generación",
+        "multitud",
+        "ciudad"
+       ],
+       "referencia": "Marcos 16:15",
+       "explicacion": "Y les dijo: Id por todo el mundo; predicad el evangelio á toda ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Cristo al llorar sobre Jerusalén?",
+       "respuestaCorrecta": "La destrucción de la ciudad y del mundo",
+       "distractores": [
+        "La muerte de sus discípulos en aquel momento",
+        "El templo de Salomón",
+        "La derrota de los romanos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "En su suerte vio el destino del mundo.",
+       "pergamino": "Paráfrasis del capítulo 23: Lloró por quienes no conocían el tiempo de su visitación."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sienten quienes entienden el deber de la hora?",
+       "respuestaCorrecta": "Anhelo por las almas que perecen",
+       "distractores": [
+        "Comodidad por su posición",
+        "Indiferencia ante el peligro en aquel momento",
+        "Orgullo por su fe"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Falta el amor de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 23: Hay una parálisis sobre el pueblo de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la urgencia de la misión:",
+       "secuenciaCorrecta": [
+        "Cristo manda: id por todo el mundo",
+        "La iglesia se congrega y se estanca",
+        "El mundo duerme y perece",
+        "Se acaba el tiempo de misericordia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 23",
+       "explicacion": "Hoy es el día.",
+       "pergamino": "Paráfrasis del capítulo 23: Quien no coopera con Dios aquí no lo haría allá."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "nombre": "Ante el tribunal supremo",
+   "nombreCorto": "ANTE EL TRIBUNAL SUPREMO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El vestido de bodas",
+   "fuente": "Capítulo 24 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vestidura",
+   "piezaTexto": "El rey invita a las bodas de su hijo y examina a los convidados: solo entra quien lleva el manto que él ofrece, la justicia de Cristo. El juicio se mide por las obras y no habrá excusas ni segundo tiempo de gracia.",
+   "piezaReferencia": "Apocalipsis 16:15",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La invitación del rey",
+     "jefe": "LA INVITACIÓN DESPRECIADA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Menospreciar al rey y a sus siervos.",
+      "mentira": "«No iremos a la fiesta del rey.»",
+      "comoVencerlo": "Aceptar el honor de la invitación."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el casamiento de la parábola?",
+       "respuestaCorrecta": "La unión de la humanidad con la divinidad",
+       "distractores": [
+        "La alianza entre naciones",
+        "El gozo de las fiestas judías",
+        "El pacto entre sacerdotes y pueblo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Es una invitación del rey.",
+       "pergamino": "Paráfrasis del capítulo 24: Confiere gran honor al invitado."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 22:2):\n«El reino de los cielos es semejante á un hombre rey, que hizo ____ á su hijo;»",
+       "respuestaCorrecta": "bodas",
+       "distractores": [
+        "funerales",
+        "bautismo",
+        "sacrificios"
+       ],
+       "referencia": "Mateo 22:2",
+       "explicacion": "El reino de los cielos es semejante á un hombre rey, que hizo ___ á su hijo;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trataron los invitados a los siervos del rey?",
+       "respuestaCorrecta": "Los afrentaron y los mataron",
+       "distractores": [
+        "Los recibieron con honor",
+        "Los ignoraron con indiferencia",
+        "Los despidieron con regalos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Más que indiferencia: insulto.",
+       "pergamino": "Paráfrasis del capítulo 24: Rechazaron la invitación con desprecio y violencia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió a quienes mataron a los siervos?",
+       "respuestaCorrecta": "El rey destruyó a esos homicidas",
+       "distractores": [
+        "Se les concedió un nuevo plazo",
+        "Fueron perdonados por el hijo",
+        "Fueron expulsados solo del banquete"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Más que exclusión: destrucción.",
+       "pergamino": "Paráfrasis del capítulo 24: Es la destrucción de Jerusalén y la dispersión de la nación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de las bodas:",
+       "secuenciaCorrecta": [
+        "El rey prepara las bodas de su hijo",
+        "Invita, y los convidados lo desprecian",
+        "Maltratan y matan a sus siervos",
+        "El rey destruye a los homicidas y su ciudad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Luego llamó a todos.",
+       "pergamino": "Paráfrasis del capítulo 24: Después el llamado fue a los gentiles en los caminos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El convidado sin traje",
+     "jefe": "EL VESTIDO DE BODAS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Entrar a la fiesta sin el manto que el rey dio.",
+      "mentira": "«Mi ropa es suficiente.»",
+      "comoVencerlo": "Vestir el manto de la justicia de Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le faltaba al hombre que fue echado?",
+       "respuestaCorrecta": "El vestido de boda",
+       "distractores": [
+        "La invitación del rey",
+        "El permiso de los siervos",
+        "Una ofrenda para el banquete"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Rehusó la preparación requerida.",
+       "pergamino": "Paráfrasis del capítulo 24: Desdeñó el manto provisto a gran costo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 22:12):\n«Y le dijo: ____, ¿cómo entraste aquí no teniendo vestido…»",
+       "respuestaCorrecta": "Amigo",
+       "distractores": [
+        "Hermano",
+        "Siervo",
+        "Señor"
+       ],
+       "referencia": "Mateo 22:12",
+       "explicacion": "Y le dijo: ___, ¿cómo entraste aquí no teniendo vestido de boda? Mas él cerró la boca."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién proveyó el vestido de boda?",
+       "respuestaCorrecta": "El propio rey, como regalo",
+       "distractores": [
+        "Cada invitado, por su cuenta",
+        "Los siervos del rey",
+        "El hijo del rey tras la fiesta"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Al usarlo, honraban al dador de la fiesta.",
+       "pergamino": "Paráfrasis del capítulo 24: El vestido fue un regalo provisto para cada convidado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el vestido de boda?",
+       "respuestaCorrecta": "El carácter de justicia de Cristo",
+       "distractores": [
+        "La riqueza del invitado",
+        "Los ritos y ceremonias",
+        "La membresía de la iglesia en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Por la fe se imparte a quien lo recibe.",
+       "pergamino": "Paráfrasis del capítulo 24: Es el carácter sin mancha de los verdaderos seguidores."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la inspección del rey:",
+       "secuenciaCorrecta": [
+        "El rey entra a ver a los convidados",
+        "Ve a un hombre sin vestido de boda",
+        "Le pregunta cómo entró así",
+        "El hombre calla y es echado afuera"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Se condenó a sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 24: No tuvo nada que contestar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Hojas de higuera",
+     "jefe": "EL MANTO DE PROPIA INVENCIÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Cubrir el pecado con obras propias.",
+      "mentira": "«Con mis buenas obras me presento ante Dios.»",
+      "comoVencerlo": "Recibir el manto que Cristo ofrece."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron Adán y Eva al perder su manto de luz?",
+       "respuestaCorrecta": "Cosieron hojas de higuera",
+       "distractores": [
+        "Se escondieron entre los ángeles",
+        "Pidieron un manto a Dios",
+        "Se envolvieron en el humo del altar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Eran desnudez y vergüenza.",
+       "pergamino": "Paráfrasis del capítulo 24: Intentaron suplir con su invención lo que habían perdido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 64:6):\n«…suciedad, y todas nuestras justicias como ____ de inmundicia; y caímos todos nosotros…»",
+       "respuestaCorrecta": "trapo",
+       "distractores": [
+        "adorno",
+        "manto",
+        "velo"
+       ],
+       "referencia": "Isaías 64:6",
+       "explicacion": "Si bien todos nosotros somos como suciedad, y todas nuestras justicias como ___ de inmundicia; y caímos todos nosotros como la hoja, y nuestras maldades nos llevaron como viento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace posible nuestra obediencia?",
+       "respuestaCorrecta": "La unión con Cristo por la fe",
+       "distractores": [
+        "Nuestra fuerza de voluntad",
+        "La disciplina de la iglesia",
+        "El conocimiento de la doctrina"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "No se halla en el agente humano.",
+       "pergamino": "Paráfrasis del capítulo 24: Al recibir a Cristo se recibe poder para vivir su vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo define Juan el pecado?",
+       "respuestaCorrecta": "Como la transgresión de la ley",
+       "distractores": [
+        "Como falta de oración diaria",
+        "Como falta de conocimiento",
+        "Como desobediencia a la iglesia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Cristo fue obediente a toda la ley.",
+       "pergamino": "Paráfrasis del capítulo 24: Por eso no hay pecado en él."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia del manto:",
+       "secuenciaCorrecta": [
+        "Adán y Eva visten luz de inocencia",
+        "El pecado apaga esa luz",
+        "Cosen hojas de higuera para cubrirse",
+        "Cristo ofrece el manto de su justicia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Solo el suyo basta.",
+       "pergamino": "Paráfrasis del capítulo 24: Ningún manto hecho de hojas de higuera sirve en la fiesta de bodas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El juicio",
+     "jefe": "EL JUICIO FINAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Presentarse ante Dios sin excusas.",
+      "mentira": "«Ya inventaré una excusa cuando llegue el día.»",
+      "comoVencerlo": "Vivir hoy con el manto puesto y velando."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo debe decidirse quiénes son idóneos para la fiesta?",
+       "respuestaCorrecta": "Antes de la segunda venida",
+       "distractores": [
+        "Después del milenio",
+        "Al morir cada persona",
+        "Cuando suene la trompeta en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Cristo trae su galardón consigo.",
+       "pergamino": "Paráfrasis del capítulo 24: Antes de su venida queda determinado el carácter de la obra de cada uno."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 22:12):\n«Y he aquí, yo vengo presto, y mi ____ conmigo, para recompensar á cada uno…»",
+       "respuestaCorrecta": "galardón",
+       "distractores": [
+        "mensajeros",
+        "ejército",
+        "reino"
+       ],
+       "referencia": "Apocalipsis 22:12",
+       "explicacion": "Y he aquí, yo vengo presto, y mi ___ conmigo, para recompensar á cada uno según fuere su obra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué muestra si la fe es genuina?",
+       "respuestaCorrecta": "Las obras de justicia",
+       "distractores": [
+        "La profesión de fe",
+        "El nombre en el libro de la iglesia",
+        "El conocimiento de la teoría"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Las obras revelan el carácter.",
+       "pergamino": "Paráfrasis del capítulo 24: No basta profesar fe ni creer la teoría de la verdad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Cristo sobre la ley de Dios?",
+       "respuestaCorrecta": "Ni una jota ni un tilde perecerá",
+       "distractores": [
+        "Fue abrogada en la cruz",
+        "Quedó reducida a una norma inferior",
+        "Solo obliga a los judíos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "Con su muerte la estableció.",
+       "pergamino": "Paráfrasis del capítulo 24: Su sacrificio demuestra la inmutabilidad de la ley."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del juicio:",
+       "secuenciaCorrecta": [
+        "El rey inspecciona a los convidados",
+        "Los registros del cielo son examinados",
+        "Cada vida se mide por sus obras",
+        "Queda fijado el destino de cada uno"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 24",
+       "explicacion": "No habrá excusas.",
+       "pergamino": "Paráfrasis del capítulo 24: No habrá tiempo de gracia futuro para prepararse."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

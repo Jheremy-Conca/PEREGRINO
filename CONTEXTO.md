@@ -226,7 +226,7 @@ El autor tiene libros (PDF o físicos) de las creencias adventistas. El método 
 | Orden | Qué | Resultado |
 |---|---|---|
 | 1 | ~~Subir el libro de la creencia 1 y rehacerla con esa base~~ Hechas las 28 creencias con el libro (falta revisión doctrinal y prueba con personas) | Creencia 1 de referencia |
-| 2 | Actualizar `GAME_DESIGN.md` con este archivo | Documentos alineados |
+| 2 | ~~Actualizar `GAME_DESIGN.md` con este archivo~~ `GAME_DESIGN.md` no está en el repositorio; `CONTEXTO.md` es la referencia vigente | Documentos alineados |
 | 3 | Probar en celular, ajustar dificultad y rendimiento | Prototipo estable |
 | 4 | Pasar el prototipo a Nuxt + Phaser (etapas E0 a E2 del documento) | Proyecto real con contenido en JSON |
 | 5 | Diario, repaso espaciado, ciudad de Sion, ficha de personajes | Bucle completo de una creencia |

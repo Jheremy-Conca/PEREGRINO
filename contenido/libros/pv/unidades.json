@@ -1167,6 +1167,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 4,
+   "nombre": "Por qué existe el mal",
+   "nombreCorto": "POR QUÉ EXISTE EL MAL",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El campo de trigo y cizaña",
+   "fuente": "Capítulo 4 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "vasija",
+   "piezaTexto": "Trigo y cizaña crecen juntos hasta la siega: solo Dios lee el corazón. Él sabrá separar a los suyos, y su paciencia con Satanás muestra su justicia y su amor.",
+   "piezaReferencia": "Mateo 13:30",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El enemigo siembra",
+     "jefe": "EL SEMBRADOR DE CIZAÑA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "El enemigo que siembra el error entre los hijos del reino.",
+      "mentira": "«Tu iglesia solo tiene hipócritas; no sirve.»",
+      "comoVencerlo": "Saber que la cizaña la siembra Satanás y no Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el campo en la parábola?",
+       "respuestaCorrecta": "El mundo, y en él la iglesia de Cristo",
+       "distractores": [
+        "Solo el templo de Jerusalén en aquel momento",
+        "El corazón de cada creyente",
+        "El cielo después del juicio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "La obra se hace por la iglesia.",
+       "pergamino": "Paráfrasis del capítulo 4: El campo es el mundo, y es en la iglesia donde se crece y madura para el alfolí de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:38):\n«…simiente son los hijos del reino, y la ____ son los hijos del malo;»",
+       "respuestaCorrecta": "cizaña",
+       "distractores": [
+        "espiga",
+        "maleza",
+        "paja"
+       ],
+       "referencia": "Mateo 13:38",
+       "explicacion": "…y la buena simiente son los hijos del reino, y la ___ son los hijos del malo;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién siembra la cizaña?",
+       "respuestaCorrecta": "Satanás, el enemigo de Dios y del hombre",
+       "distractores": [
+        "Los ángeles de Dios",
+        "Los siervos del dueño desde el principio",
+        "La tierra misma"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Dios jamás sembró cizaña.",
+       "pergamino": "Paráfrasis del capítulo 4: Ni Dios ni sus ángeles han sembrado jamás semilla que produjera cizaña."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué logra Satanás metiendo falsos creyentes en la iglesia?",
+       "respuestaCorrecta": "Que Dios sea deshonrado y las almas corran peligro",
+       "distractores": [
+        "Que la iglesia se purifique",
+        "Que los siervos duerman en paz",
+        "Que crezca la cosecha del reino desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Atribuye el fruto al Hijo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 4: El maligno atribuye el fruto de su siembra a Cristo y falsea la obra de la salvación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de la cizaña:",
+       "secuenciaCorrecta": [
+        "Un hombre siembra buena semilla",
+        "Su enemigo siembra cizaña mientras duermen",
+        "Crece el trigo y aparece la cizaña",
+        "El dueño manda dejarlos hasta la siega"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Hasta la cosecha.",
+       "pergamino": "Paráfrasis del capítulo 4: Primero la buena semilla, luego el enemigo, la aparición de la cizaña y el mandato de dejarlos crecer."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Juzgar el corazón",
+     "jefe": "EL JUICIO PRECIPITADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El celo que quiere arrancar la cizaña antes de tiempo.",
+      "mentira": "«Hay que limpiar la iglesia ahora mismo, sin esperar.»",
+      "comoVencerlo": "Confiar el juicio de los corazones a Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ordena Cristo a los siervos que quieren arrancar la cizaña?",
+       "respuestaCorrecta": "Dejar crecer juntos el trigo y la cizaña hasta la siega",
+       "distractores": [
+        "Arrancar toda la cizaña de inmediato desde el principio",
+        "Quemar el campo entero",
+        "Vender el campo a otro dueño"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Podrían arrancar también el trigo.",
+       "pergamino": "Paráfrasis del capítulo 4: Si arrancan la cizaña, pueden arrancar con ella el trigo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:30):\n«…crecer juntamente lo uno y lo otro hasta la ____; y al tiempo de la siega yo diré á los…»",
+       "respuestaCorrecta": "siega",
+       "distractores": [
+        "cosecha",
+        "tarde",
+        "fiesta"
+       ],
+       "referencia": "Mateo 13:30",
+       "explicacion": "Dejad crecer juntamente lo uno y lo otro hasta la ___…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no nos encomienda Cristo juzgar el carácter?",
+       "respuestaCorrecta": "Porque no sabemos juzgar bien los motivos y el corazón",
+       "distractores": [
+        "Porque no hay pecados en la iglesia",
+        "Porque la iglesia no necesita disciplina en aquel momento",
+        "Porque la cizaña no daña"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Dios juzga el corazón.",
+       "pergamino": "Paráfrasis del capítulo 4: Él conoce nuestra naturaleza y sabe que nos equivocaríamos con los que él atrae."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién debe ser separado de la iglesia, según la enseñanza de Cristo?",
+       "respuestaCorrecta": "Los que persisten en pecados manifiestos",
+       "distractores": [
+        "Los que dudan un poco",
+        "Los que sufren pruebas desde el principio",
+        "Los que son pobres"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Pero no se juzgan motivos.",
+       "pergamino": "Paráfrasis del capítulo 4: Los que persisten en pecados manifiestos deben ser separados, pero el juicio de motivos no nos corresponde."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el error de una iglesia que quiso arrancar la cizaña:",
+       "secuenciaCorrecta": [
+        "Se creyó con derecho a juzgar herejes",
+        "Recurrió al poder civil",
+        "Encarceló y mató a los disidentes",
+        "Dios fue falsamente representado"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Es el método de Satanás.",
+       "pergamino": "Paráfrasis del capítulo 4: Con la persecución se tergiversó el carácter de Dios; es el espíritu de Satanás, no el de Cristo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La paciencia de Dios",
+     "jefe": "LA DUDA SOBRE DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "La sospecha de que Dios es injusto al tolerar el mal.",
+      "mentira": "«Si Dios fuera bueno, habría destruido a Satanás al instante.»",
+      "comoVencerlo": "Esperar hasta que el mal manifieste su carácter."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué Dios no destruyó a Satanás en el acto?",
+       "respuestaCorrecta": "Para que los ángeles vieran su justicia y su amor",
+       "distractores": [
+        "Porque no tenía poder para hacerlo en aquel momento",
+        "Porque ignoraba su rebelión",
+        "Porque Satanás se arrepintió"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Una duda sería semilla de dolor.",
+       "pergamino": "Paráfrasis del capítulo 4: Si lo hubiera hecho, una duda sobre su bondad habría producido frutos amargos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Malaquías 3:18):\n«Entonces os tornaréis, y echaréis de ver la ____ entre el justo y el malo, entre el que…»",
+       "respuestaCorrecta": "diferencia",
+       "distractores": [
+        "semejanza",
+        "distancia",
+        "proporción"
+       ],
+       "referencia": "Malaquías 3:18",
+       "explicacion": "…echaréis de ver la ___ entre el justo y el malo…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Dios antes de permitir un engaño mayor?",
+       "respuestaCorrecta": "Entregó el infinito Don del Calvario",
+       "distractores": [
+        "Aniquiló a los rebeldes",
+        "Cerró el cielo a los hombres en aquel momento",
+        "Esperó sin hacer nada"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Soportó la angustia de ver el mal.",
+       "pergamino": "Paráfrasis del capítulo 4: A lo largo de las edades Dios soportó el mal y dio al Hijo antes de permitir que otros fueran engañados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ejemplos muestran falsos hermanos en la iglesia primitiva?",
+       "respuestaCorrecta": "Ananías, Safira, Simón el mago, Demas y Judas",
+       "distractores": [
+        "Pablo, Pedro, Santiago y Juan, los fieles apóstoles",
+        "Esteban, Felipe, Silas y Bernabé, los hombres leales",
+        "Timoteo, Tito, Lucas y Marcos, los colaboradores de Pablo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "No debemos desanimarnos.",
+       "pergamino": "Paráfrasis del capítulo 4: Hubo falsos hermanos desde el principio; los miembros indignos no invalidan el cristianismo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el trato de Dios con el mal:",
+       "secuenciaCorrecta": [
+        "Satanás peca en el cielo",
+        "Dios lo deja vivir hasta mostrar su carácter",
+        "Entrega a su Hijo en el Calvario",
+        "Al fin la cizaña es quemada"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Justicia y amor.",
+       "pergamino": "Paráfrasis del capítulo 4: El mal se manifiesta, Cristo muere y al final la cizaña es destruida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La siega final",
+     "jefe": "LA APARIENCIA PIADOSA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Aquellos que hacen alarde de piedad sin unirse a Cristo.",
+      "mentira": "«Con estar en la iglesia ya tienes el cielo asegurado.»",
+      "comoVencerlo": "Unirse a Cristo y no solo a la iglesia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué cambia en el tiempo de la siega?",
+       "respuestaCorrecta": "No habrá ninguna semejanza entre el trigo y la cizaña",
+       "distractores": [
+        "La cizaña se vuelve trigo gracias a la lluvia y al sol",
+        "El trigo se vuelve cizaña por el calor del verano seco",
+        "Todo se junta sin distinción en el granero del dueño"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "La cizaña no tiene valor.",
+       "pergamino": "Paráfrasis del capítulo 4: Cuando maduran las espigas del trigo la cizaña ya no se parece a él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:43):\n«Entonces los ____ resplandecerán como el sol en el reino…»",
+       "respuestaCorrecta": "justos",
+       "distractores": [
+        "santos",
+        "fieles",
+        "siervos"
+       ],
+       "referencia": "Mateo 13:43",
+       "explicacion": "Entonces los ___ resplandecerán como el sol en el reino de su Padre…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decide el destino de cada persona?",
+       "respuestaCorrecta": "El carácter, no la profesión de piedad",
+       "distractores": [
+        "La profesión de piedad",
+        "El nombre de la iglesia en aquel momento",
+        "La edad de bautismo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "La profesión no pesa en la balanza.",
+       "pergamino": "Paráfrasis del capítulo 4: El hacer profesión de piedad no pesa nada: es el carácter lo que decide."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen los ángeles en la siega?",
+       "respuestaCorrecta": "Cogen los escándalos y a los que hacen iniquidad",
+       "distractores": [
+        "Recogen las ofrendas del templo",
+        "Cuentan los años del mundo",
+        "Cierran las puertas de la ciudad en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Los echan al horno.",
+       "pergamino": "Paráfrasis del capítulo 4: Los ángeles sacarán del reino a los que hacen iniquidad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el final de la cizaña y el trigo:",
+       "secuenciaCorrecta": [
+        "Crecen juntos hasta la cosecha",
+        "Se separan al fin del mundo",
+        "La cizaña se ata y se quema",
+        "El trigo se junta en el granero de Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 4",
+       "explicacion": "Los justos resplandecerán.",
+       "pergamino": "Paráfrasis del capítulo 4: Se separan al fin del mundo: la cizaña al fuego y el trigo al granero."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nombre": "Pequeños comienzos, grandes resultados",
+   "nombreCorto": "PEQUEÑOS COMIENZOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El grano de mostaza",
+   "fuente": "Capítulo 5 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol2",
+   "piezaTexto": "El reino de Dios empieza pequeño, como un grano de mostaza, con pescadores galileos, y crece por la vida que Dios puso en él, no por la fuerza de este mundo.",
+   "piezaReferencia": "Marcos 4:31",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El grano de mostaza",
+     "jefe": "LA FUERZA DE LOS REINOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Gobiernos que se sostienen con espada y guerra.",
+      "mentira": "«Un reino sin poder militar nunca prevalecerá.»",
+      "comoVencerlo": "Confiar en el principio de vida que Dios implantó en su reino."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo era la semilla de mostaza que Jesús mencionó?",
+       "respuestaCorrecta": "La más pequeña de todas las simientes",
+       "distractores": [
+        "La más grande del campo en aquel momento",
+        "Una hierba sin valor",
+        "Un árbol enorme"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Pero crece como árbol.",
+       "pergamino": "Paráfrasis del capítulo 5: Aunque pequeña, la semilla se hace la mayor de las legumbres y las aves moran bajo su sombra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 4:31):\n«Es como el grano de ____, que, cuando se siembra en tierra, es…»",
+       "respuestaCorrecta": "mostaza",
+       "distractores": [
+        "cebada",
+        "trigo",
+        "lino blanco"
+       ],
+       "referencia": "Marcos 4:31",
+       "explicacion": "Es como el grano de ___, que, cuando se siembra en tierra, es la más pequeña…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lo hacía diferente de los reinos terrenales?",
+       "respuestaCorrecta": "La fuerza en ellos; en Cristo, un principio",
+       "distractores": [
+        "Era más grande en soldados y en armas que los demás",
+        "Tenía mejores leyes escritas que todos los gobiernos",
+        "Contaba con más riquezas y tesoros que los imperios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Es una nueva creación.",
+       "pergamino": "Paráfrasis del capítulo 5: Los reinos prevalecen por la fuerza y la guerra, pero Cristo implanta un principio de vida."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo llama el Espíritu a los reinos del mundo?",
+       "respuestaCorrecta": "Bestias fieras de rapiña",
+       "distractores": [
+        "Ovejas de un solo rebaño",
+        "Montes inmóviles",
+        "Árboles frondosos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Cristo es el Cordero.",
+       "pergamino": "Paráfrasis del capítulo 5: Los reinos son simbolizados por bestias; Cristo es el Cordero de Dios que quita el pecado del mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el crecimiento de la mostaza:",
+       "secuenciaCorrecta": [
+        "Se siembra la semilla pequeña",
+        "Brota un tierno pero vigoroso retoño",
+        "Crece más que las hierbas del campo",
+        "Las aves moran entre sus ramas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Así crece el reino.",
+       "pergamino": "Paráfrasis del capítulo 5: De un comienzo humilde, el reino crece hasta cobijar a muchos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Humildes comienzos",
+     "jefe": "EL DESPRECIO A LO POCO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Menospreciar al grupo pequeño y pobre que sigue a Jesús.",
+      "mentira": "«Si es tan pequeño y pobre, no puede venir de Dios.»",
+      "comoVencerlo": "Recordar que Dios escoge lo débil para avergonzar a los fuertes."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quiénes representaban el nuevo reino al decir esta parábola?",
+       "respuestaCorrecta": "Unos pocos campesinos galileos y pescadores",
+       "distractores": [
+        "Los sacerdotes del templo desde el principio",
+        "Reyes de la región",
+        "Los doce escribas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Su pobreza era razón de desprecio.",
+       "pergamino": "Paráfrasis del capítulo 5: Su pobreza y escaso número eran razón para que los hombres no se unieran a ellos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 1:27):\n«Antes lo ____ del mundo escogió Dios, para avergonzar…»",
+       "respuestaCorrecta": "necio",
+       "distractores": [
+        "humilde",
+        "pobre",
+        "pequeño"
+       ],
+       "referencia": "1 Corintios 1:27",
+       "explicacion": "Antes lo ___ del mundo escogió Dios, para avergonzar á los sabios…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacían los fariseos mientras escuchaban a Cristo?",
+       "respuestaCorrecta": "Menospreciaban que fueran tan pocos los creyentes",
+       "distractores": [
+        "Lo aclamaban como Mesías delante de toda la multitud",
+        "Aplaudían la parábola y pedían que continuara hablando",
+        "Pedían ser bautizados por los discípulos esa misma tarde"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "¿Cómo establecería el reino sin poder?",
+       "pergamino": "Paráfrasis del capítulo 5: Notaron desdeñosamente cuán pocos lo reconocían como Mesías."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿En quién se funda la fe, según Pablo?",
+       "respuestaCorrecta": "En el poder de Dios, no en sabiduría de hombres",
+       "distractores": [
+        "En los grandes maestros y sus escuelas reconocidas",
+        "En la tradición de los ancianos y los antepasados",
+        "En los sabios y poderosos de este mundo orgulloso"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Dios escoge lo débil.",
+       "pergamino": "Paráfrasis del capítulo 5: Dios escogió lo necio, lo flaco y lo menospreciado para que la fe se funde en su poder."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los comienzos pequeños de la verdad:",
+       "secuenciaCorrecta": [
+        "Juan el Bautista reprende solo a la nación",
+        "Pablo y Silas parten de Troas hacia Filipos",
+        "Lutero se aferra a la Palabra ante el emperador",
+        "Wesley predica justicia en medio del formalismo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Todos comenzaron con pocos.",
+       "pergamino": "Paráfrasis del capítulo 5: La verdad suele empezar con pocos y desdeñados, desde Juan hasta Wesley."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cada generación",
+     "jefe": "EL CLERICALISMO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Las autoridades religiosas que desprecian el mensaje presente.",
+      "mentira": "«Si Dios quiere convertir a los paganos, lo hará sin ti.»",
+      "comoVencerlo": "Escuchar la voz de Dios aunque no venga de los grandes."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijeron del joven que quería ir a los paganos?",
+       "respuestaCorrecta": "«Siéntese, joven; Dios lo hará sin usted»",
+       "distractores": [
+        "«Vaya, hijo, y que Dios lo acompañe en su misión»",
+        "«Será nuestro primer misionero a las naciones»",
+        "«Prepare primero sus estudios por unos diez años»"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "La respuesta del clericalismo.",
+       "pergamino": "Paráfrasis del capítulo 5: El libro cita esa respuesta como ejemplo del desprecio a los comienzos humildes."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 9:29):\n«Nosotros sabemos que á ____ habló Dios: mas éste no sabemos de dónde es.»",
+       "respuestaCorrecta": "Moisés",
+       "distractores": [
+        "Elías",
+        "Abraham",
+        "David"
+       ],
+       "referencia": "Juan 9:29",
+       "explicacion": "Nosotros sabemos que á ___ habló Dios: mas éste no sabemos de dónde es."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se hallan las verdades especiales de cada tiempo?",
+       "respuestaCorrecta": "En los humildes que creen la Palabra de Dios",
+       "distractores": [
+        "En las autoridades eclesiásticas",
+        "En los grandes dirigentes del pensamiento en aquel momento",
+        "En los sabios y poderosos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "No demasiado sabios para creer.",
+       "pergamino": "Paráfrasis del capítulo 5: Se hallan en los que no son demasiado sabios o instruidos para creer."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con los monumentos a los antiguos reformadores?",
+       "respuestaCorrecta": "Los edifican y pisan la nueva semilla",
+       "distractores": [
+        "Se olvidan por completo y nadie los visita ya",
+        "Los pobres los derriban cuando tienen oportunidad",
+        "Nunca se construyen porque nadie los recuerda"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Se repite el viejo clamor.",
+       "pergamino": "Paráfrasis del capítulo 5: Muchos honran a los reformadores antiguos pero rechazan el crecimiento de la misma semilla hoy."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actitud hacia la verdad en cada generación:",
+       "secuenciaCorrecta": [
+        "Dios da una verdad especial a su iglesia",
+        "Pocos la defienden al principio",
+        "Los grandes del mundo la desdeñan",
+        "Los humildes la reciben y se extiende"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Se repite siempre.",
+       "pergamino": "Paráfrasis del capítulo 5: En cada generación la verdad nace entre pocos, es desdeñada y la reciben los humildes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El último mensaje",
+     "jefe": "EL DESÁNIMO MISIONERO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Creer que el mensaje final no alcanzará al mundo.",
+      "mentira": "«Es demasiado pequeño para llegar a toda nación.»",
+      "comoVencerlo": "Confiar en que la semilla será un árbol."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrirá con la semilla de mostaza en la última generación?",
+       "respuestaCorrecta": "Un cumplimiento triunfante: será un árbol",
+       "distractores": [
+        "Se secará por la oposición de los grandes del mundo",
+        "Quedará limitada a un solo país por falta de apoyo",
+        "Será reemplazada por otro mensaje más popular y fácil"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Alcanzará a toda nación.",
+       "pergamino": "Paráfrasis del capítulo 5: La pequeña simiente llegará a ser un árbol con un notable cumplimiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 14:6):\n«…volar por en medio del cielo, que tenía el ____ eterno para predicarlo á los que moran…»",
+       "respuestaCorrecta": "evangelio",
+       "distractores": [
+        "mensaje",
+        "aviso",
+        "anuncio real"
+       ],
+       "referencia": "Apocalipsis 14:6",
+       "explicacion": "…que tenía el ___ eterno para predicarlo á los que moran en la tierra…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién irá el último mensaje de misericordia?",
+       "respuestaCorrecta": "A toda nación, tribu, lengua y pueblo",
+       "distractores": [
+        "Solo a Israel",
+        "A las naciones cristianas",
+        "A los sabios de este siglo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Para tomar de ellos pueblo para su nombre.",
+       "pergamino": "Paráfrasis del capítulo 5: El mensaje irá a toda nación y tribu, y la tierra será alumbrada de su gloria."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sucede con la obra de la gracia en el corazón?",
+       "respuestaCorrecta": "Es pequeña al comienzo, pero muy fecunda",
+       "distractores": [
+        "Es grande y muy rápida desde el primer momento visible",
+        "Queda sin efecto duradero en la vida del que la oye",
+        "Solo sirve para el predicador que la anuncia a todos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Una palabra, un rayo de luz.",
+       "pergamino": "Paráfrasis del capítulo 5: Se habla una palabra, brilla un rayo de luz y se inicia una nueva vida; ¿quién mide sus resultados?"
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el crecimiento del reino de Cristo:",
+       "secuenciaCorrecta": [
+        "Unos pocos galileos siguen a Jesús",
+        "El reino parece el menor de todos",
+        "Los reinos terrenales perecen",
+        "El reino de Cristo permanece como fuerza poderosa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 5",
+       "explicacion": "Crecerá hasta alumbrar la tierra.",
+       "pergamino": "Paráfrasis del capítulo 5: De unos pocos galileos a un reino que permanecerá cuando perezcan los reinos terrenales."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "nombre": "Cómo instruir y guardar a los hijos",
+   "nombreCorto": "CÓMO INSTRUIR A LOS HIJOS",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La semilla en el surco",
+   "fuente": "Capítulo 6 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "Del grano que muere nace la cosecha: lo que sembramos —bondad o egoísmo— lo segaremos. Los niños aprenden esta lección al cultivar la tierra con Dios.",
+   "piezaReferencia": "Gálatas 6:7",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La semilla y la palabra",
+     "jefe": "LA INDEPENDENCIA DEL HOMBRE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que el esfuerzo humano basta sin Dios.",
+      "mentira": "«Con tu trabajo alcanza; no necesitas a Dios.»",
+      "comoVencerlo": "Reconocer que somos coadjutores de Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibió la semilla su poder de crecer?",
+       "respuestaCorrecta": "Por la palabra creadora de Dios",
+       "distractores": [
+        "Por la ciencia del labrador",
+        "Por la fuerza del sol solamente",
+        "Por azar de la naturaleza"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Aún hoy esa palabra hace brotar.",
+       "pergamino": "Paráfrasis del capítulo 6: Dios creó la semilla y le dio, por su palabra, el poder de crecer y multiplicarse."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Génesis 1:11):\n«Y dijo Dios: Produzca la tierra ____ verde, hierba que dé simiente; árbol…»",
+       "respuestaCorrecta": "hierba",
+       "distractores": [
+        "planta",
+        "flor",
+        "yerba seca"
+       ],
+       "referencia": "Génesis 1:11",
+       "explicacion": "…Produzca la tierra ___ verde, hierba que dé simiente…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la obediencia de la naturaleza a Dios?",
+       "respuestaCorrecta": "Que solo el hombre desobedece su voluntad",
+       "distractores": [
+        "Que el hombre domina la naturaleza en aquel momento",
+        "Que Dios no cuida su creación",
+        "Que la naturaleza es independiente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "¿Serán los hombres los únicos en confusión?",
+       "pergamino": "Paráfrasis del capítulo 6: Todo en la naturaleza obedece a Dios; el hombre racional es quien más desobedece."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se unen el esfuerzo humano y el divino?",
+       "respuestaCorrecta": "El hombre siembra y Dios da sol, lluvia y crecimiento",
+       "distractores": [
+        "Todo lo hace el hombre con su propio trabajo y fuerza",
+        "Todo lo hace Dios sin necesidad de ayuda del hombre",
+        "Se oponen mutuamente y no pueden obrar en conjunto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Coadjutores somos de Dios.",
+       "pergamino": "Paráfrasis del capítulo 6: Sin la mano humana no hay siembra y sin los agentes de Dios no hay crecimiento."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la cooperación en la cosecha:",
+       "secuenciaCorrecta": [
+        "Dios crea la semilla y sus leyes",
+        "El hombre prepara el terreno y siembra",
+        "Dios da sol, lluvia y rocío",
+        "Brota la hierba, la espiga y el grano"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Parte humana y poder divino.",
+       "pergamino": "Paráfrasis del capítulo 6: El hombre cumple su parte y Dios une su poder para hacer crecer el grano."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Cristo como niño",
+     "jefe": "LA MADUREZ PRECOZ",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Forzar a los niños a ser adultos antes de tiempo.",
+      "mentira": "«Los niños deben actuar como mayores desde pequeños.»",
+      "comoVencerlo": "Dejar que cada etapa tenga su belleza propia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo creció Jesús según el registro sagrado?",
+       "respuestaCorrecta": "En sabiduría, edad y gracia para con Dios",
+       "distractores": [
+        "Solo en edad y en fuerza, sin más cambios en su vida",
+        "Solamente en el conocimiento de la ley de los rabinos",
+        "En riqueza y posición entre los hombres de su pueblo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Fue perfecto en cada etapa.",
+       "pergamino": "Paráfrasis del capítulo 6: Siguió el orden divino del crecimiento, perfecto en cada etapa."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 2:52):\n«Y Jesús crecía en ____, y en edad, y en gracia para con Dios y los hombres.»",
+       "respuestaCorrecta": "sabiduría",
+       "distractores": [
+        "estatura",
+        "poderío",
+        "sencillez"
+       ],
+       "referencia": "Lucas 2:52",
+       "explicacion": "Y Jesús crecía en ___, y en edad, y en gracia para con Dios y los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué corresponde la niñez en la parábola?",
+       "respuestaCorrecta": "A la hierba, con su belleza peculiar",
+       "distractores": [
+        "A la espiga madura desde el principio",
+        "Al grano lleno",
+        "A la cosecha"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "No se debe forzar la madurez.",
+       "pergamino": "Paráfrasis del capítulo 6: Debe conservarse la frescura y gracia de los primeros años tanto como sea posible."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué no debe hacerse con los niños?",
+       "respuestaCorrecta": "Alabar su apariencia y vestirlos de modo llamativo",
+       "distractores": [
+        "Educarlos en cosas espirituales desde el principio",
+        "Enseñarles deberes útiles",
+        "Dejarlos gozar de su edad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Esto fomenta orgullo y envidia.",
+       "pergamino": "Paráfrasis del capítulo 6: La atención especial y la ropa costosa aumentan el orgullo y despiertan envidia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desarrollo del niño Jesús:",
+       "secuenciaCorrecta": [
+        "Nació como niño en Belén",
+        "Hizo las obras de un niño obediente",
+        "Honró a sus padres con servicios útiles",
+        "Creció en sabiduría y gracia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Cada etapa fue perfecta.",
+       "pergamino": "Paráfrasis del capítulo 6: Jesús recorrió cada etapa con la gracia de una vida sin pecado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Sembrar y segar",
+     "jefe": "EL EGOÍSMO SEMBRADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El que vive para sí y siembra para la carne.",
+      "mentira": "«Haz lo que quieras; nadie cosecha lo que siembra.»",
+      "comoVencerlo": "Sembrar compasión y amor, sabiendo que se segará."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ley rige la siembra y la cosecha en la vida?",
+       "respuestaCorrecta": "Todo lo que el hombre sembrare, eso también segará",
+       "distractores": [
+        "La cosecha es siempre abundante desde el principio",
+        "La siembra no tiene efecto",
+        "Solo los ricos cosechan"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "El efecto sigue a la causa.",
+       "pergamino": "Paráfrasis del capítulo 6: Cada acto es una semilla que da fruto según su especie."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 6:7):\n«…lo que el hombre sembrare, eso también ____.»",
+       "respuestaCorrecta": "segará",
+       "distractores": [
+        "recibirá",
+        "sufrirá",
+        "guardará"
+       ],
+       "referencia": "Gálatas 6:7",
+       "explicacion": "…todo lo que el hombre sembrare, eso también ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué siembra el que vive para sí mismo?",
+       "respuestaCorrecta": "Siembra para la carne y cosecha corrupción",
+       "distractores": [
+        "Siembra bendición y cosecha bendición para siempre",
+        "Siembra paz y cosecha una paz sin fin ni dolor",
+        "Siembra gratitud y cosecha el aprecio de los demás"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Egoísmo produce egoísmo.",
+       "pergamino": "Paráfrasis del capítulo 6: Toda complacencia propia produce una cosecha semejante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué sembró el faraón al rechazar la amonestación?",
+       "respuestaCorrecta": "Obstinación, y cosechó obstinación",
+       "distractores": [
+        "Humildad",
+        "Obediencia",
+        "Arrepentimiento desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Dios no lo forzó a la incredulidad.",
+       "pergamino": "Paráfrasis del capítulo 6: Su resistencia lo llevó a ver devastada su tierra, hasta la muerte de su primogénito."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la multiplicación de la siembra:",
+       "secuenciaCorrecta": [
+        "Un acto de bondad o de envidia es una semilla",
+        "Se reproduce en otros",
+        "Éstos lo reproducen en nuevos",
+        "La cosecha se multiplica para bien o para mal"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Cada palabra es semilla.",
+       "pergamino": "Paráfrasis del capítulo 6: Cada acto se reproduce en otros y la cosecha se multiplica."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El grano que muere",
+     "jefe": "LA VIDA PRESERVADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El que quiere guardar su vida y se pierde.",
+      "mentira": "«Dar es perder; cuídate a ti primero.»",
+      "comoVencerlo": "Dar la vida en servicio a Dios y a los hombres."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué comparó Cristo su sacrificio redentor?",
+       "respuestaCorrecta": "Al grano de trigo que cae en la tierra y muere",
+       "distractores": [
+        "A un cordero sin mancha solamente en aquel momento",
+        "A una lámpara que se apaga",
+        "A una semilla seca"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Si muere, lleva mucho fruto.",
+       "pergamino": "Paráfrasis del capítulo 6: Su muerte producirá frutos para el reino de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Juan 12:24):\n«…de cierto os digo, que si el grano de ____ no cae en la tierra y muere, él solo…»",
+       "respuestaCorrecta": "trigo",
+       "distractores": [
+        "maíz",
+        "mostaza",
+        "cebada"
+       ],
+       "referencia": "Juan 12:24",
+       "explicacion": "…si el grano de ___ no cae en la tierra y muere, él solo queda…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la ley del sacrificio propio?",
+       "respuestaCorrecta": "Es la ley de la preservación propia: dar es vivir",
+       "distractores": [
+        "Perder todo sin ningún sentido ni propósito en la vida",
+        "Acumular antes de dar, para asegurar el propio futuro",
+        "Evitar todo riesgo y cuidar solo de uno mismo siempre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "La vida que se da se conserva.",
+       "pergamino": "Paráfrasis del capítulo 6: La vida que se preservará es la que se da en servicio a Dios y a los hombres."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección de la siembra señala la resurrección?",
+       "respuestaCorrecta": "La semilla muere para brotar en nueva vida",
+       "distractores": [
+        "La semilla queda para siempre bajo tierra en aquel momento",
+        "La semilla se pierde en la lluvia",
+        "Las plantas nunca vuelven"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "Se siembra en corrupción, se levanta en incorrupción.",
+       "pergamino": "Paráfrasis del capítulo 6: Los que aman a Dios vivirán otra vez en el Edén celestial."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo enseñar la lección a los niños:",
+       "secuenciaCorrecta": [
+        "Preparan el terreno y siembran la semilla",
+        "Aprenden la muerte de Cristo al enterrarla",
+        "Ven la espiga y aprenden la resurrección",
+        "Relacionan la siembra natural con la espiritual"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 6",
+       "explicacion": "En forma práctica.",
+       "pergamino": "Paráfrasis del capítulo 6: Con el jardín enseñan el corazón, la muerte de Cristo y la resurrección."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

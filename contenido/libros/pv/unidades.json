@@ -5835,6 +5835,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 16,
+   "nombre": "La rehabilitación del hombre",
+   "nombreCorto": "LA REHABILITACIÓN DEL HOMBRE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El hijo pródigo",
+   "fuente": "Capítulo 16 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "puerta",
+   "piezaTexto": "El hijo que se marchó, se hundió y volvió en sí encuentra a un Padre que corre a su encuentro y lo viste de nuevo. El hermano mayor muestra el otro peligro: servir sin amor y mirar con desprecio al caído.",
+   "piezaReferencia": "Lucas 15:20",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El reclamo de la herencia",
+     "jefe": "EL YO INDEPENDIENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que la libertad está lejos de la casa del Padre.",
+      "mentira": "«Sin reglas ni cuidado seré verdaderamente libre.»",
+      "comoVencerlo": "Reconocer que el amor del Padre no es una cadena."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pensaba el hijo menor de la autoridad de su padre?",
+       "respuestaCorrecta": "Que restringía su libertad",
+       "distractores": [
+        "Que era demasiado generosa con él",
+        "Que lo preparaba para gobernar la casa",
+        "Que no le exigía ninguna obediencia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Interpretó mal el amor de su padre.",
+       "pergamino": "Paráfrasis del capítulo 16: Tomó por yugo el cuidado paterno y decidió seguir su propia inclinación."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:13):\n«…lejos á una provincia apartada; y allí ____ su hacienda viviendo perdidamente.»",
+       "respuestaCorrecta": "desperdició",
+       "distractores": [
+        "administraba",
+        "conservó",
+        "escondió"
+       ],
+       "referencia": "Lucas 15:13",
+       "explicacion": "Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí ___ su hacienda viviendo perdidamente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reclamó el joven a su padre, sin gratitud alguna?",
+       "respuestaCorrecta": "La herencia, antes de tiempo",
+       "distractores": [
+        "Un puesto de siervo en la casa",
+        "Un consejo para viajar a tierras lejanas",
+        "El perdón por una falta anterior"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "No reconocía obligación alguna.",
+       "pergamino": "Paráfrasis del capítulo 16: Quería gozar del presente sin pensar en el futuro ni en su padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió lejos de casa, con dinero y libertad?",
+       "respuestaCorrecta": "Las malas compañías lo hundieron más",
+       "distractores": [
+        "Los amigos lo advirtieron del peligro",
+        "Nadie se le acercó durante años",
+        "Encontró consejeros que le mostraron su error"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Nadie le decía: no hagas esto.",
+       "pergamino": "Paráfrasis del capítulo 16: Gastó su juventud y sus facultades en el altar de la concupiscencia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída del hijo menor:",
+       "secuenciaCorrecta": [
+        "Pide la herencia y se marcha",
+        "Desperdicia todo viviendo perdidamente",
+        "Le sobreviene una gran hambre",
+        "Es enviado a apacentar cerdos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "La libertad se volvió esclavitud.",
+       "pergamino": "Paráfrasis del capítulo 16: Su gozo desenfrenado terminó en miseria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El hambre y el regreso",
+     "jefe": "LA ESCLAVITUD DEL PECADO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Las cuerdas del pecado atan a quien se creyó libre.",
+      "mentira": "«Esto es lo que merezco; ya no hay camino de vuelta.»",
+      "comoVencerlo": "Descubrir que el amor del Padre atrae al hogar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocupación recibió en el país lejano?",
+       "respuestaCorrecta": "Apacentar cerdos",
+       "distractores": [
+        "Cuidar rebaños de su señor con honra",
+        "Servir como mayordomo en una gran casa",
+        "Trabajar de escriba para un hombre rico"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Para un judío era la más degradante.",
+       "pergamino": "Paráfrasis del capítulo 16: El que presumía libertad se encontró esclavo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:17):\n«…padre tienen abundancia de pan, y yo aquí ____ de hambre!»",
+       "respuestaCorrecta": "perezco",
+       "distractores": [
+        "padezco",
+        "sufro",
+        "duermo"
+       ],
+       "referencia": "Lucas 15:17",
+       "explicacion": "Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí ___ de hambre!"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lo atrajo de vuelta al hogar?",
+       "respuestaCorrecta": "La convicción del amor de su padre",
+       "distractores": [
+        "El orgullo de volver a verse rico",
+        "La noticia de que su hermano lo reclamaba",
+        "El temor al castigo que ordenaría su padre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Fue el amor, no el miedo.",
+       "pergamino": "Paráfrasis del capítulo 16: Desdichado como estaba, halló esperanza en el amor de su padre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se proponía pedir a su padre al llegar?",
+       "respuestaCorrecta": "Ser tratado como uno de los jornaleros",
+       "distractores": [
+        "Recuperar de inmediato su lugar de hijo",
+        "Recibir otra parte de la hacienda paterna",
+        "Que su hermano lo recibiera primero"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Su concepto del amor era mezquino.",
+       "pergamino": "Paráfrasis del capítulo 16: Aún no comprendía cuánto lo amaba su padre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el despertar del pródigo:",
+       "secuenciaCorrecta": [
+        "Vuelve en sí en medio del hambre",
+        "Decide: me levantaré e iré a mi padre",
+        "Emprende el camino de regreso a casa",
+        "Su padre lo ve de lejos y corre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "El amor lo esperaba.",
+       "pergamino": "Paráfrasis del capítulo 16: Su padre lo distinguió cuando aún estaba lejos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El abrazo y el manto",
+     "jefe": "UN DIOS DURO Y EXIGENTE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que Dios espera una excusa para rechazarnos.",
+      "mentira": "«Dios me vigila para condenarme; no me recibirá.»",
+      "comoVencerlo": "Ver al Padre que corre al encuentro del hijo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el padre al ver al hijo todavía lejos?",
+       "respuestaCorrecta": "Corrió y se echó sobre su cuello",
+       "distractores": [
+        "Lo esperó sentado para reprenderlo",
+        "Envió siervos a examinar su arrepentimiento",
+        "Cerró la puerta hasta que pidiera perdón"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Lo abrazó con ternura.",
+       "pergamino": "Paráfrasis del capítulo 16: Ni la degradación de los años ocultó al hijo de los ojos de su padre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:22):\n«…principal vestido, y vestidle; y poned un ____ en su mano, y zapatos en sus pies.»",
+       "respuestaCorrecta": "anillo",
+       "distractores": [
+        "báculo",
+        "cinto",
+        "sello"
+       ],
+       "referencia": "Lucas 15:22",
+       "explicacion": "Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un ___ en su mano, y zapatos en sus pies."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué indica el manto que le puso su padre?",
+       "respuestaCorrecta": "Que fue restaurado como hijo honrado",
+       "distractores": [
+        "Que debía ocultar su vergüenza de siervo",
+        "Que cumplía un tiempo de prueba previo",
+        "Que ganaba el favor por su confesión"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "No se le dio lugar de siervo.",
+       "pergamino": "Paráfrasis del capítulo 16: El padre cubrió con su propio manto la miseria y los harapos de su hijo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se le reprochó al pródigo al regresar?",
+       "respuestaCorrecta": "Nada; el pasado fue perdonado y olvidado",
+       "distractores": [
+        "Cada gasto que había hecho con su dinero",
+        "Su ausencia durante los años de fiesta",
+        "La parte de la herencia que perdió"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Así perdona Dios.",
+       "pergamino": "Paráfrasis del capítulo 16: El hijo siente que el pasado queda borrado para siempre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la bienvenida del padre:",
+       "secuenciaCorrecta": [
+        "Lo distingue cuando aún está lejos",
+        "Corre y lo abraza con ternura",
+        "Lo cubre con su propio manto",
+        "Manda matar el becerro y hacer fiesta"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Todo fue gozo.",
+       "pergamino": "Paráfrasis del capítulo 16: El hijo muerto había revivido; el perdido era hallado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El hermano mayor",
+     "jefe": "EL HERMANO MAYOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "El espíritu de siervo que trabaja por paga y critica al caído.",
+      "mentira": "«Yo sí he servido; él no merece nada.»",
+      "comoVencerlo": "Recibir los dones del Padre como gracia y acoger al hermano."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representa el hermano mayor?",
+       "respuestaCorrecta": "A los fariseos de toda época",
+       "distractores": [
+        "A los ángeles que nunca cayeron",
+        "A los gentiles convertidos tarde",
+        "A los publicanos arrepentidos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Se creían justos.",
+       "pergamino": "Paráfrasis del capítulo 16: Miran con desprecio a los que consideran pecadores."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:31):\n«El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son ____.»",
+       "respuestaCorrecta": "tuyas",
+       "distractores": [
+        "nuestras",
+        "vuestras",
+        "ajenas"
+       ],
+       "referencia": "Lucas 15:31",
+       "explicacion": "El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vivía el mayor en la casa de su padre?",
+       "respuestaCorrecta": "Con espíritu de siervo asalariado",
+       "distractores": [
+        "Con gozo perdurable junto al padre",
+        "Compartiendo la ansiedad de su padre",
+        "Reconociendo al pródigo como hermano"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Servía por la recompensa.",
+       "pergamino": "Paráfrasis del capítulo 16: Sus palabras revelaban un servicio sin amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo llamó al pródigo al hablar con su padre?",
+       "respuestaCorrecta": "«Tu hijo», sin decir «mi hermano»",
+       "distractores": [
+        "Lo defendió con tierna compasión",
+        "Pidió que lo recibieran sin reproche",
+        "Lo llamó su hermano amado con alegría"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Ni siquiera lo reconocía.",
+       "pergamino": "Paráfrasis del capítulo 16: Habló fríamente de él, como si no fuera de su familia."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la actitud del hermano mayor:",
+       "secuenciaCorrecta": [
+        "Oye la fiesta y pregunta la causa",
+        "Se enoja y no quiere entrar",
+        "Reprocha su servicio sin recompensa",
+        "El padre le recuerda que todo es suyo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 16",
+       "explicacion": "Cristo dejó el desenlace abierto.",
+       "pergamino": "Paráfrasis del capítulo 16: La parábola queda abierta para que cada oyente decida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "nombre": "Aliento en las dificultades",
+   "nombreCorto": "ALIENTO EN LAS DIFICULTADES",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La higuera estéril",
+   "fuente": "Capítulo 17 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol2",
+   "piezaTexto": "Ante las calamidades Jesús llama a todos al arrepentimiento, y con la higuera sin fruto muestra a un Dios que cuida, espera un año más y aún hoy invita a volver antes de que se acabe el plazo.",
+   "piezaReferencia": "Lucas 13:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Pilato y los galileos",
+     "jefe": "EL JUICIO SOBRE LOS DEMÁS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pensar que la desgracia ajena prueba su pecado y nuestra santidad.",
+      "mentira": "«A ellos les ocurrió porque eran peores que nosotros.»",
+      "comoVencerlo": "Aceptar el llamado de Cristo a arrepentirse."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaban oír los oyentes de Jesús sobre los galileos?",
+       "respuestaCorrecta": "Una condenación contra ellos",
+       "distractores": [
+        "Un elogio por su fidelidad al templo",
+        "Una orden para vengar su muerte",
+        "Una explicación de sus sacrificios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Les contaron el hecho con secreta satisfacción.",
+       "pergamino": "Paráfrasis del capítulo 17: Se creían favorecidos por Dios al compararse con las víctimas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 13:3):\n«No, os digo; antes si no os ____, todos pereceréis igualmente.»",
+       "respuestaCorrecta": "arrepintiereis",
+       "distractores": [
+        "obedeciereis a Dios",
+        "confiareis",
+        "temiereis"
+       ],
+       "referencia": "Lucas 13:3",
+       "explicacion": "No, os digo; antes si no os ___, todos pereceréis igualmente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús sobre los galileos muertos?",
+       "respuestaCorrecta": "No eran más pecadores que los demás",
+       "distractores": [
+        "Merecían el castigo por sus pecados graves",
+        "Dios los castigó por su rebeldía",
+        "Eran más culpables que todos los galileos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Nadie debía sentirse a salvo.",
+       "pergamino": "Paráfrasis del capítulo 17: Las calamidades buscaban llevar a todos a humillarse y arrepentirse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Jesús al hablar, con mirada profética?",
+       "respuestaCorrecta": "Jerusalén cercada por ejércitos",
+       "distractores": [
+        "El templo reedificado con gloria",
+        "Un pueblo arrepentido y fiel a Dios",
+        "La conversión de todos sus oyentes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Las calamidades eran amonestaciones.",
+       "pergamino": "Paráfrasis del capítulo 17: Muchos judíos murieron en el templo, como los galileos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la lección de Jesús ante la tragedia:",
+       "secuenciaCorrecta": [
+        "Le cuentan lo que hizo Pilato",
+        "Esperan que Jesús condene a las víctimas",
+        "Él responde: no eran más pecadores",
+        "Llama a todos a arrepentirse"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "No juzgues al caído.",
+       "pergamino": "Paráfrasis del capítulo 17: El día de gracia se prolongaba por un corto tiempo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La higuera plantada",
+     "jefe": "LA INFRUCTUOSIDAD",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Un pueblo privilegiado que no da fruto para Dios.",
+      "mentira": "«Basta con pertenecer a la viña; el fruto no importa.»",
+      "comoVencerlo": "Producir los frutos del Espíritu en Cristo."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representaba la higuera en la viña?",
+       "respuestaCorrecta": "A la generación judía de su tiempo",
+       "distractores": [
+        "A los gentiles lejanos del pueblo",
+        "A los discípulos recién llamados",
+        "A los sacerdotes del templo solamente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Estaba bajo cuidado y bendición especiales.",
+       "pergamino": "Paráfrasis del capítulo 17: Era la planta deleitosa del Señor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 5:7):\n«…Israel, y los hombres de Judá planta suya ____. Esperaba juicio, y he aquí vileza;…»",
+       "respuestaCorrecta": "deleitosa",
+       "distractores": [
+        "escogida",
+        "fructífera",
+        "perfecta"
+       ],
+       "referencia": "Isaías 5:7",
+       "explicacion": "Ciertamente la viña de Jehová de los ejércitos es la casa de Israel, y los hombres de Judá planta suya ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué fruto esperaba Dios de Israel?",
+       "respuestaCorrecta": "Justicia y los frutos del Espíritu",
+       "distractores": [
+        "Ofrendas abundantes en el templo",
+        "Más ritos y ceremonias",
+        "Mayor conocimiento de tradiciones en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Dio uvas silvestres.",
+       "pergamino": "Paráfrasis del capítulo 17: Había más ostentación de piedad pero menos gracias del Espíritu."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué era un estorbo la higuera infructuosa?",
+       "respuestaCorrecta": "Ocupaba el lugar de un árbol fructífero",
+       "distractores": [
+        "Daba demasiada sombra al viñero",
+        "Tenía raíces que dañaban el muro",
+        "Estaba enferma y contagiaba a otros en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Despojaba al mundo de bendiciones.",
+       "pergamino": "Paráfrasis del capítulo 17: Israel representó mal a Dios entre las naciones."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de la higuera:",
+       "secuenciaCorrecta": [
+        "Un dueño planta una higuera en su viña",
+        "Viene tres años a buscar fruto y no halla",
+        "Ordena cortarla por ocupar la tierra",
+        "El viñero pide un año más para cuidarla"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Primero la paciencia.",
+       "pergamino": "Paráfrasis del capítulo 17: El dueño y el viñero comparten el mismo interés."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La paciencia del viñero",
+     "jefe": "LA DEMORA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dejar para otro año la respuesta a Dios.",
+      "mentira": "«Mañana cambiaré; todavía hay tiempo de sobra.»",
+      "comoVencerlo": "Aceptar hoy el cuidado que Cristo prodiga."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió el viñero para la higuera?",
+       "respuestaCorrecta": "Un año más, para cavar y abonar",
+       "distractores": [
+        "Cortarla de inmediato para sembrar otra",
+        "Dejarla sin cuidado hasta la cosecha",
+        "Trasplantarla a otra viña mejor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "No rehusó trabajar por ella.",
+       "pergamino": "Paráfrasis del capítulo 17: Hará más favorable su ambiente y le prodigará máxima atención."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 27:3):\n«Yo Jehová la guardo, cada momento la ____; guardaréla de noche y de día, porque…»",
+       "respuestaCorrecta": "regaré",
+       "distractores": [
+        "sembraré",
+        "cuidaré",
+        "cavaré"
+       ],
+       "referencia": "Isaías 27:3",
+       "explicacion": "Yo Jehová la guardo, cada momento la ___; guardaréla de noche y de día, porque nadie la visite."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué muestra que el dueño y el viñero son uno?",
+       "respuestaCorrecta": "El Padre y el Hijo aman a su pueblo",
+       "distractores": [
+        "El viñero se opone al deseo del dueño",
+        "El dueño abandona la causa del viñero",
+        "El viñero desea cortar la higuera pronto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Un mismo interés.",
+       "pergamino": "Paráfrasis del capítulo 17: Todo medio que el amor de Dios idee será puesto en práctica."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo termina la parábola?",
+       "respuestaCorrecta": "Sin desenlace: lo decidían los oyentes",
+       "distractores": [
+        "Con la higuera cortada por el dueño",
+        "Con la higuera dando abundante fruto en aquel momento",
+        "Con el viñero abandonando la viña"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "El resultado dependía de aquella generación.",
+       "pergamino": "Paráfrasis del capítulo 17: Se les dio la solemne amonestación: si no, la cortarás después."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cuidado de Cristo con Israel tras la cruz:",
+       "secuenciaCorrecta": [
+        "Ora en la cruz: Padre, perdónalos",
+        "El Evangelio se predica primero en Jerusalén",
+        "Es derramado el Espíritu Santo allí",
+        "Esteban da su testimonio y su vida"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Todo lo que el cielo podía conceder.",
+       "pergamino": "Paráfrasis del capítulo 17: Cristo ministró incansablemente durante el período adicional de gracia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Cortada o regada",
+     "jefe": "EL CORAZÓN ENDURECIDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Resistir tanto al Espíritu que ya no responde.",
+      "mentira": "«Ya no siento nada, así que no hay remedio.»",
+      "comoVencerlo": "Volver a Jehová, que promete sanar y hacer florecer."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le pasa al corazón que no responde a Dios?",
+       "respuestaCorrecta": "Se endurece hasta no sentir al Espíritu",
+       "distractores": [
+        "Se vuelve más sensible a su llamado",
+        "Recibe pronto una segunda oportunidad en aquel momento",
+        "Se transforma sin ningún esfuerzo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Entonces se pronuncia la palabra: córtala.",
+       "pergamino": "Paráfrasis del capítulo 17: Llega a no ser susceptible a la influencia del Espíritu."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Oseas 14:1):\n«Conviértete, oh Israel, á Jehová tu Dios: porque por tu pecado has ____.»",
+       "respuestaCorrecta": "caído",
+       "distractores": [
+        "escondido",
+        "vencido",
+        "perdido"
+       ],
+       "referencia": "Oseas 14:1",
+       "explicacion": "Conviértete, oh Israel, á Jehová tu Dios: porque por tu pecado has ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué promete Jehová a quien se convierte?",
+       "respuestaCorrecta": "Sanar su rebelión y hacerlo florecer",
+       "distractores": [
+        "Dejarlo como estaba hasta el juicio",
+        "Condenarlo por su pasado reciente",
+        "Pedirle primero una larga penitencia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Será como rocío.",
+       "pergamino": "Paráfrasis del capítulo 17: Quien vuelve será vivificado como trigo y florecerá como la vid."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre con quien lleva el nombre de Cristo sin dar fruto?",
+       "respuestaCorrecta": "Es un estorbo que priva a otros",
+       "distractores": [
+        "Es un ejemplo para quienes lo rodean",
+        "Recibe más bendiciones que los demás",
+        "Ayuda a crecer a las plantas vecinas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "Sus ramas oscurecen el terreno.",
+       "pergamino": "Paráfrasis del capítulo 17: Los dones de Dios se reciben sin dar bendición al mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre de la parábola:",
+       "secuenciaCorrecta": [
+        "El viñero obtiene un año más de gracia",
+        "Cava y abona la higuera con cuidado",
+        "Si hace fruto, el árbol permanece",
+        "Si no hace fruto, será cortado después"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 17",
+       "explicacion": "La gracia tiene su plazo.",
+       "pergamino": "Paráfrasis del capítulo 17: El Salvador invita hoy: conviértete a Jehová tu Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "nombre": "Una generosa invitación",
+   "nombreCorto": "UNA GENEROSA INVITACIÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La gran cena",
+   "fuente": "Capítulo 18 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "mesa",
+   "piezaTexto": "Dios prepara un banquete en Cristo e invita a todos; los primeros invitados se excusan, y el llamado sale a los caminos y vallados. Cada excusa esconde un «no quiero», y la invitación final sigue sonando.",
+   "piezaReferencia": "Lucas 14:23",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La fiesta del fariseo",
+     "jefe": "EL EGOÍSMO DEL ANFITRIÓN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Invitar solo a quienes pueden devolver el favor.",
+      "mentira": "«Convida a quien te convide; el pobre no sirve.»",
+      "comoVencerlo": "Dar a quien no puede retribuir."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes dijo Jesús que había de llamar al banquete?",
+       "respuestaCorrecta": "A los pobres, mancos, cojos y ciegos",
+       "distractores": [
+        "A los amigos y parientes ricos",
+        "A los vecinos con buena posición en aquel momento",
+        "A los principales de la ciudad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "No te pueden retribuir.",
+       "pergamino": "Paráfrasis del capítulo 18: Así hallarás recompensa en la resurrección de los justos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 14:13):\n«Mas cuando haces ____, llama á los pobres, los mancos, los cojos, los ciegos;»",
+       "respuestaCorrecta": "banquete",
+       "distractores": [
+        "sacrificio",
+        "homenaje",
+        "funeral"
+       ],
+       "referencia": "Lucas 14:13",
+       "explicacion": "Mas cuando haces ___, llama á los pobres, los mancos, los cojos, los ciegos;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recompensa promete Jesús a quien da sin esperar pago?",
+       "respuestaCorrecta": "Será recompensado en la resurrección",
+       "distractores": [
+        "Recibirá elogios de los invitados",
+        "Será compensado enseguida por ellos en aquel momento",
+        "Hallará favor con los principales"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "La recompensa viene de Dios.",
+       "pergamino": "Paráfrasis del capítulo 18: No se espera pago humano sino la resurrección de los justos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección daban las fiestas sagradas de Israel?",
+       "respuestaCorrecta": "Compartir con el necesitado",
+       "distractores": [
+        "Reservar el banquete para los fieles",
+        "Mostrar riqueza ante las naciones",
+        "Cumplir una formalidad ritual sin más"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Extranjeros, huérfanos y viudas.",
+       "pergamino": "Paráfrasis del capítulo 18: Eran lecciones objetivas del gozo de la hospitalidad verdadera."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena en casa del fariseo:",
+       "secuenciaCorrecta": [
+        "Jesús es huésped en casa de un fariseo",
+        "Exhorta a invitar a los pobres",
+        "Un invitado dice: bienaventurado el que coma pan",
+        "Jesús responde con la parábola de la gran cena"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Un reproche al egoísmo.",
+       "pergamino": "Paráfrasis del capítulo 18: Cristo desvió la atención de la futura fiesta al deber de hoy."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las excusas",
+     "jefe": "LA PREOCUPACIÓN MUNDANA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Poner los intereses terrenales antes de la invitación de Dios.",
+      "mentira": "«Ahora no puedo; más adelante te llamaré.»",
+      "comoVencerlo": "Colocar el servicio del Señor sobre todo interés terrenal."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decía en realidad el «no puedo ir» de los invitados?",
+       "respuestaCorrecta": "«No quiero ir»",
+       "distractores": [
+        "«No sé la hora de la fiesta»",
+        "«No conozco al anfitrión»",
+        "«No tengo ropa adecuada»"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Ninguna excusa era una necesidad real.",
+       "pergamino": "Paráfrasis del capítulo 18: Era un velo que cubría el «no quiero ir»."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 14:17):\n«…los convidados: Venid, que ya está todo ____.»",
+       "respuestaCorrecta": "aparejado",
+       "distractores": [
+        "terminado",
+        "cancelado",
+        "despedido"
+       ],
+       "referencia": "Lucas 14:17",
+       "explicacion": "Y á la hora de la cena envió á su siervo á decir á los convidados: Venid, que ya está todo ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa el pan de la gran cena?",
+       "respuestaCorrecta": "A Cristo mismo, el pan del cielo",
+       "distractores": [
+        "El cumplimiento de las ceremonias",
+        "Los privilegios del pueblo judío",
+        "La prosperidad de esta vida"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "La provisión es Cristo.",
+       "pergamino": "Paráfrasis del capítulo 18: El amor de Dios proveyó el costoso banquete con recursos inagotables."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué exige Dios para aceptar su invitación?",
+       "respuestaCorrecta": "Servirle sin corazón dividido",
+       "distractores": [
+        "Cumplir antes las obligaciones familiares",
+        "Resolver primero los negocios pendientes",
+        "Esperar una oportunidad más conveniente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Dio todo por el hombre.",
+       "pergamino": "Paráfrasis del capítulo 18: No acepta un corazón absorto en afectos terrenales."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de la gran cena:",
+       "secuenciaCorrecta": [
+        "El amo envía a sus siervos a los invitados",
+        "Todos a una comienzan a excusarse",
+        "El anfitrión se enoja y manda traer a los pobres",
+        "Sale a los caminos y vallados a llamar a más"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Primero los despreciados.",
+       "pergamino": "Paráfrasis del capítulo 18: El mensaje pasa a los que los invitados habían despreciado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los caminos y vallados",
+     "jefe": "LA PRESIÓN DEL HOGAR",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Rechazar a Dios por temor a dividir la familia.",
+      "mentira": "«Si obedezco, rompo la paz de mi casa.»",
+      "comoVencerlo": "Amar a Cristo más que a los parientes."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué engaño ocultan quienes rechazan a Dios por su familia?",
+       "respuestaCorrecta": "Creer que así aseguran la paz del hogar",
+       "distractores": [
+        "Que así ganarán el cielo para todos en aquel momento",
+        "Que obedecer a Dios divide al hogar",
+        "Que Dios exige separarse de ellos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Sembrar egoísmo es segar egoísmo.",
+       "pergamino": "Paráfrasis del capítulo 18: Al rechazar a Cristo rechazan lo único que da pureza al amor humano."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 10:37):\n«El que ama ____ ó madre más que á mí, no es digno de…»",
+       "respuestaCorrecta": "padre",
+       "distractores": [
+        "hermano",
+        "esposo",
+        "familia"
+       ],
+       "referencia": "Mateo 10:37",
+       "explicacion": "El que ama ___ ó madre más que á mí, no es digno de mí; y el que ama hijo ó hija más que á mí, no es digno de mí."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes invitó el anfitrión al ver el desprecio?",
+       "respuestaCorrecta": "A los pobres que apreciarían su bondad",
+       "distractores": [
+        "A los ricos de otra ciudad cercana en aquel momento",
+        "A los fariseos más influyentes",
+        "A sus amigos aún no invitados"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Los despreciados por el mundo.",
+       "pergamino": "Paráfrasis del capítulo 18: Quienes no tenían casas ni terrenos valorarían la provisión."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa «fuérzalos a entrar»?",
+       "respuestaCorrecta": "La urgencia de la invitación",
+       "distractores": [
+        "Obligar a los hombres a aceptar el Evangelio",
+        "Castigar a quienes se niegan a entrar",
+        "Usar autoridad civil para llevarlos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "El Evangelio no usa la fuerza.",
+       "pergamino": "Paráfrasis del capítulo 18: Denota la urgencia y eficacia de los alicientes que presenta."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el recorrido de la invitación:",
+       "secuenciaCorrecta": [
+        "Se invita primero a la nación judía",
+        "Rechazan el llamamiento",
+        "Va a los pobres y a los publicanos",
+        "Luego se proclama a los gentiles"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "La verdad debía ser impartida.",
+       "pergamino": "Paráfrasis del capítulo 18: El plan se repite en la proclamación del Evangelio a los gentiles."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La última invitación",
+     "jefe": "EL ENDURECIMIENTO FINAL",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Rechazar tantas veces el llamado que ya no se escucha.",
+      "mentira": "«Siempre habrá otra invitación; no hay prisa.»",
+      "comoVencerlo": "Abrir hoy la puerta a Cristo que llama."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurre cada vez que rehusamos el mensaje de misericordia?",
+       "respuestaCorrecta": "Nos fortalecemos en la incredulidad",
+       "distractores": [
+        "Aumenta nuestra disposición a oír su voz",
+        "Se prolonga indefinidamente el plazo",
+        "El amor de Dios se hace más urgente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Cada negativa pesa.",
+       "pergamino": "Paráfrasis del capítulo 18: Disminuimos la oportunidad de responder al último llamamiento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Apocalipsis 3:20):\n«…voz y abriere la puerta, entraré á él, y ____ con él, y él conmigo.»",
+       "respuestaCorrecta": "cenaré",
+       "distractores": [
+        "moraré",
+        "hablaré",
+        "viviré"
+       ],
+       "referencia": "Apocalipsis 3:20",
+       "explicacion": "He aquí, yo estoy á la puerta y llamo: si alguno oyere mi voz y abriere la puerta, entraré á él, y ___ con él, y él conmigo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué anuncio acompaña hoy al mensaje del Evangelio?",
+       "respuestaCorrecta": "La cercanía de la segunda venida",
+       "distractores": [
+        "La restauración del reino de Israel",
+        "El comienzo del milenio terrenal",
+        "El fin del plan de salvación"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "La proclamación del juicio es parte del Evangelio eterno.",
+       "pergamino": "Paráfrasis del capítulo 18: Predicar la cercanía de su venida es parte esencial del mensaje."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debe presentarse el mensaje a las almas?",
+       "respuestaCorrecta": "Con sencillez y amor sincero",
+       "distractores": [
+        "Con discursos elocuentes y argumentos profundos",
+        "Solo mediante la predicación desde el púlpito",
+        "Únicamente a los grandes y talentosos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Palabras sencillas abren corazones.",
+       "pergamino": "Paráfrasis del capítulo 18: El éxito depende de la sencillez del mensaje y de su adaptación a quienes tienen hambre."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta a la última invitación:",
+       "secuenciaCorrecta": [
+        "Cristo llama a la puerta del corazón",
+        "El alma abre y lo recibe",
+        "Cristo entra y cena con ella",
+        "El cielo canta por el perdido hallado"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 18",
+       "explicacion": "Los ángeles esperan.",
+       "pergamino": "Paráfrasis del capítulo 18: Las huestes del cielo aguardan para entonar un canto de regocijo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

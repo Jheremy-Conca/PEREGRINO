@@ -332,5 +332,5 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 
 ## Palabras de vida del gran Maestro (pv) — en curso (17 dic 2026)
 - Libro registrado en la Biblioteca como «próximamente» (`on:0`, `total:29`); el autor aportó el PDF (no se sube al repo). Son 29 capítulos, uno por unidad, 4 niveles × 5 retos (op, oc, op, op, ordenar).
-- **Hechas: capítulos 1 a 15** (`contenido/libros/pv/unidades.json` → `juego/game/libros/pv/unidad-NN.js`). Preguntas y pergaminos son paráfrasis propia con `referencia: "Palabras de vida del gran Maestro, cap. N"`; la Biblia va en RV1909 y no se repite ningún versículo en el libro.
+- **Hechas: capítulos 1 a 18** (`contenido/libros/pv/unidades.json` → `juego/game/libros/pv/unidad-NN.js`). Preguntas y pergaminos son paráfrasis propia con `referencia: "Palabras de vida del gran Maestro, cap. N"`; la Biblia va en RV1909 y no se repite ningún versículo en el libro.
 - Al terminar: poner `on:1`, añadir los héroes `pv01…`, incluir `pv` en `herramientas/jefes_unicos.py` (ORDEN y FORZAR) y actualizar el README.

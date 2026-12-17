@@ -4668,6 +4668,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 13,
+   "nombre": "Un signo de grandeza",
+   "nombreCorto": "UN SIGNO DE GRANDEZA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El publicano en el templo",
+   "fuente": "Capítulo 13 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "altar",
+   "piezaTexto": "Dios acepta al que reconoce su necesidad y no al que presume de justo. El que se humilla es ensalzado; el que se ensalza, humillado. El yo debe morir a cada paso.",
+   "piezaReferencia": "Lucas 18:14",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Dos hombres en el templo",
+     "jefe": "LA JUSTICIA PROPIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El fariseo que se compara con otros y se cree justo.",
+      "mentira": "«Eres mejor que los demás; Dios te lo debe.»",
+      "comoVencerlo": "Compararse con el carácter de Dios y no con los hombres."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué subió el fariseo al templo?",
+       "respuestaCorrecta": "Se creía justo y esperaba alabanza",
+       "distractores": [
+        "Sentía su pecado y pedía perdón en aquel momento",
+        "Quería enseñar a los demás",
+        "Llevaba una ofrenda por culpa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Su culto era interés propio.",
+       "pergamino": "Paráfrasis del capítulo 13: No sentía ser pecador: su culto buscaba el favor de Dios y del hombre."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 18:13):\n«…alzar los ojos al cielo, sino que hería su ____, diciendo: Dios, sé propicio á mí pecador.»",
+       "respuestaCorrecta": "pecho",
+       "distractores": [
+        "rostro",
+        "manto",
+        "corazón"
+       ],
+       "referencia": "Lucas 18:13",
+       "explicacion": "…no quería ni aun alzar los ojos al cielo, sino que hería su ___, diciendo: Dios, sé propicio á mí pecador."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Con quién se comparaba el fariseo?",
+       "respuestaCorrecta": "Con otros hombres, no con el carácter de Dios",
+       "distractores": [
+        "Con el carácter santo de Dios en aquel momento",
+        "Con los profetas antiguos",
+        "Con los ángeles del cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Ahí está su satisfacción.",
+       "pergamino": "Paráfrasis del capítulo 13: Juzgaba su carácter comparándolo con el de otros, no con el de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué espíritu manifestaba el fariseo al acusar a otros?",
+       "respuestaCorrecta": "El de Satanás, el acusador de los hermanos",
+       "distractores": [
+        "El de Cristo, el Pastor desde el principio",
+        "El del Espíritu Santo",
+        "El de un buen maestro"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Imposible comunión con Dios.",
+       "pergamino": "Paráfrasis del capítulo 13: Con ese espíritu volvió a casa desprovisto de la bendición divina."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena del templo:",
+       "secuenciaCorrecta": [
+        "El fariseo ora consigo mismo",
+        "El publicano ora lejos hiriendo su pecho",
+        "Pide misericordia como pecador",
+        "Desciende justificado a su casa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "El humilde es ensalzado.",
+       "pergamino": "Paráfrasis del capítulo 13: El fariseo se alaba; el publicano pide misericordia y es justificado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Caín y Abel",
+     "jefe": "LA OFRENDA SIN SANGRE",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Presentar a Dios gratitud sin reconocer el pecado.",
+      "mentira": "«No necesitas misericordia; basta tu ofrenda.»",
+      "comoVencerlo": "Venir como pecador con la sangre del Cordero."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representan el fariseo y el publicano?",
+       "respuestaCorrecta": "Las dos grandes clases de adoradores",
+       "distractores": [
+        "Dos naciones antiguas",
+        "Dos épocas de Israel",
+        "Dos tipos de sacrificio en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Caín y Abel son sus primeros ejemplos.",
+       "pergamino": "Paráfrasis del capítulo 13: Sus primeros representantes son los dos primeros niños nacidos en el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 5:3):\n«Bienaventurados los ____ en espíritu: porque de ellos es el reino de los cielos.»",
+       "respuestaCorrecta": "pobres",
+       "distractores": [
+        "humildes",
+        "mansos",
+        "pequeños"
+       ],
+       "referencia": "Mateo 5:3",
+       "explicacion": "Bienaventurados los ___ en espíritu: porque de ellos es el reino de los cielos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ofreció Caín a Dios?",
+       "respuestaCorrecta": "Una ofrenda de gratitud sin confesar pecado",
+       "distractores": [
+        "La sangre de un cordero",
+        "Un sacrificio por el pecado en aquel momento",
+        "Su mejor animal"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "No reconoció necesidad de misericordia.",
+       "pergamino": "Paráfrasis del capítulo 13: No hizo ninguna confesión de pecado ni reconoció su necesidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la primera condición para que Dios nos acepte?",
+       "respuestaCorrecta": "Sentir la necesidad y reconocer nuestra pobreza",
+       "distractores": [
+        "Hacer muchas buenas obras en favor de los demás",
+        "Tener buena reputación ante todos los hombres",
+        "Cumplir con exactitud todas las ceremonias antiguas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Abel vino como pecador.",
+       "pergamino": "Paráfrasis del capítulo 13: La sensación de necesidad y el reconocimiento del pecado son la primera condición."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la diferencia entre los dos hermanos:",
+       "secuenciaCorrecta": [
+        "Caín presenta frutos sin sangre",
+        "Abel trae el cordero que simboliza a Cristo",
+        "Abel confiesa su necesidad de misericordia",
+        "Dios acepta la ofrenda de Abel"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Fe y humildad.",
+       "pergamino": "Paráfrasis del capítulo 13: Abel vino como pecador con el sacrificio simbólico de Cristo y fue aceptado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Pedro caído y restaurado",
+     "jefe": "LA CONFIANZA PROPIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La seguridad de creerse fuerte, que precede a la caída.",
+      "mentira": "«Tú nunca caerías como los otros.»",
+      "comoVencerlo": "Desconfiar de sí y velar en oración."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dijo Pedro cuando Cristo anunció que todos caerían?",
+       "respuestaCorrecta": "«Aunque todos sean escandalizados, mas no yo»",
+       "distractores": [
+        "«Señor, no me dejes solo en esta hora de prueba»",
+        "«Caeré con los demás, pero me levantaré luego»",
+        "«Dime cómo evitarlo, y lo haré sin demora»"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Confió en sí mismo.",
+       "pergamino": "Paráfrasis del capítulo 13: Se creyó capaz de resistir; pocas horas después negó a su Señor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 22:32):\n«Mas yo he rogado por ti que tu fe no ____: y tú, una vez vuelto, confirma á tus…»",
+       "respuestaCorrecta": "falte",
+       "distractores": [
+        "cese",
+        "flaquee",
+        "muera"
+       ],
+       "referencia": "Lucas 22:32",
+       "explicacion": "Mas yo he rogado por ti que tu fe no ___: y tú, una vez vuelto, confirma á tus hermanos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quebrantó el corazón de Pedro tras su negación?",
+       "respuestaCorrecta": "La mirada de Cristo, de compasión y amor",
+       "distractores": [
+        "Las palabras de los soldados en aquel momento",
+        "Un sueño de la noche",
+        "La voz de un discípulo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Salió y lloró amargamente.",
+       "pergamino": "Paráfrasis del capítulo 13: Aquella mirada le dio la seguridad del perdón."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo probó Cristo a Pedro después de resucitar?",
+       "respuestaCorrecta": "Le preguntó tres veces si lo amaba y lo comisionó",
+       "distractores": [
+        "Lo envió de vuelta a pescar sin decirle una palabra",
+        "Lo ignoró por completo delante de los discípulos",
+        "Lo reprendió públicamente por su negación pasada"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Apacienta mis ovejas.",
+       "pergamino": "Paráfrasis del capítulo 13: Cristo dio a Pedro la mayor prueba de confianza en su rehabilitación."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída y restauración de Pedro:",
+       "secuenciaCorrecta": [
+        "Pedro confía en su propia fuerza",
+        "Niega a su Señor tres veces",
+        "La mirada de Cristo lo quebranta",
+        "Es restaurado y recibe una comisión"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Gracia que restaura.",
+       "pergamino": "Paráfrasis del capítulo 13: Su arrepentimiento fue aceptado y se le confió el rebaño."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El yo crucificado",
+     "jefe": "EL ORGULLO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El pecado más desesperado e incurable.",
+      "mentira": "«Muéstrate seguro, nadie debe verte débil.»",
+      "comoVencerlo": "Contemplar a Cristo y renunciar al yo cada día."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice el capítulo sobre el orgullo y la suficiencia propia?",
+       "respuestaCorrecta": "Son lo más peligroso para el alma humana",
+       "distractores": [
+        "Son un pecado pequeño",
+        "Son señales de madurez",
+        "Solo afectan a los ricos en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "El más incurable.",
+       "pergamino": "Paráfrasis del capítulo 13: No hay nada que ofenda tanto a Dios como el orgullo y la suficiencia propia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 10:12):\n«Así que, el que piensa estar ____, mire no caiga.»",
+       "respuestaCorrecta": "firme",
+       "distractores": [
+        "seguro",
+        "fuerte",
+        "libre"
+       ],
+       "referencia": "1 Corintios 10:12",
+       "explicacion": "Así que, el que piensa estar ___, mire no caiga."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo obtenemos un verdadero conocimiento de nosotros?",
+       "respuestaCorrecta": "Contemplando a Cristo, su pureza y excelencia",
+       "distractores": [
+        "Examinándonos solos, sin mirar a nadie más",
+        "Comparándonos con otros que nos parecen peores",
+        "Escuchando las alabanzas de nuestros amigos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Nos veremos como somos.",
+       "pergamino": "Paráfrasis del capítulo 13: Al contemplar su pureza veremos nuestra debilidad y pobreza."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué es el oro afinado en fuego?",
+       "respuestaCorrecta": "La fe que obra por el amor",
+       "distractores": [
+        "Las obras de caridad",
+        "La riqueza terrenal",
+        "Los diezmos y ofrendas en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Solo esto nos pone en armonía con Dios.",
+       "pergamino": "Paráfrasis del capítulo 13: Sin amor como el de Cristo, no se nos cuenta en la familia del cielo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino de la humildad:",
+       "secuenciaCorrecta": [
+        "Contemplamos a Cristo en su pureza",
+        "Vemos nuestra debilidad y pobreza",
+        "Renunciamos al yo y confiamos en su gracia",
+        "Nos gloriamos solo en la cruz"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 13",
+       "explicacion": "Cada día.",
+       "pergamino": "Paráfrasis del capítulo 13: La renuncia al yo se renueva a cada paso y se gloría solo en la cruz."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "nombre": "La fuente del poder vencedor",
+   "nombreCorto": "LA FUENTE DEL PODER VENCEDOR",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La viuda ante el juez",
+   "fuente": "Capítulo 14 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "trono",
+   "piezaTexto": "La viuda insiste ante el juez injusto, y Dios, justo y compasivo, hará justicia a sus escogidos. Satanás acusa, Cristo defiende y viste al arrepentido; mientras tanto, se ora sin desmayar.",
+   "piezaReferencia": "Lucas 18:1",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El juez y la viuda",
+     "jefe": "LA INDIFERENCIA DEL JUEZ",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Un juez injusto que no teme a Dios ni respeta al hombre.",
+      "mentira": "«Nadie te hará justicia; no insistas.»",
+      "comoVencerlo": "Orar siempre y no desmayar, sabiendo que Dios no es como el juez."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué contó Cristo la parábola de la viuda?",
+       "respuestaCorrecta": "Para enseñar que es necesario orar siempre y no desmayar",
+       "distractores": [
+        "Para criticar a los jueces injustos de aquel tiempo, sin más",
+        "Para pedir una limosna a favor de las viudas pobres",
+        "Para anunciar una fiesta próxima a todo el pueblo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "En vista de los peligros finales.",
+       "pergamino": "Paráfrasis del capítulo 14: La contó con referencia al tiempo anterior a su segunda venida."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 18:7):\n«¿Y Dios no hará ____ á sus escogidos, que claman á él día…»",
+       "respuestaCorrecta": "justicia",
+       "distractores": [
+        "venganza",
+        "verdad",
+        "bien"
+       ],
+       "referencia": "Lucas 18:7",
+       "explicacion": "¿Y Dios no hará ___ á sus escogidos, que claman á él día y noche, aunque sea longánime acerca de ellos?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué cedió el juez a la viuda?",
+       "respuestaCorrecta": "Por egoísmo, para librarse de su insistencia",
+       "distractores": [
+        "Por compasión hacia ella y hacia su causa justa",
+        "Por temor a Dios y a su justo juicio final",
+        "Por respeto a la ley y a las costumbres de la ciudad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Contraste con Dios.",
+       "pergamino": "Paráfrasis del capítulo 14: No sentía piedad: quería salvar su reputación y su tranquilidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contraste presenta Cristo entre el juez y Dios?",
+       "respuestaCorrecta": "Dios sí se compadece de los angustiados",
+       "distractores": [
+        "Dios es igual al juez",
+        "El juez es mejor que Dios en aquel momento",
+        "Ambos son indiferentes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Dios ama a sus hijos con amor infinito.",
+       "pergamino": "Paráfrasis del capítulo 14: Las súplicas de los afligidos son consideradas con infinita compasión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena de la parábola:",
+       "secuenciaCorrecta": [
+        "La viuda pide justicia de su adversario",
+        "El juez se niega por un tiempo",
+        "Ella no desmaya y sigue pidiendo",
+        "El juez cede y le hace justicia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "La persistencia vence.",
+       "pergamino": "Paráfrasis del capítulo 14: Su perseverancia logra lo que la indiferencia negaba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Josué ante el ángel",
+     "jefe": "EL ACUSADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Satanás, el acusador de los hermanos.",
+      "mentira": "«Mira tus ropas viles: Dios no te perdonará.»",
+      "comoVencerlo": "Presentar los méritos del Redentor."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es el gran adversario de los hijos de Dios?",
+       "respuestaCorrecta": "Satanás, el acusador de los hermanos",
+       "distractores": [
+        "El juez injusto",
+        "Los gobernantes",
+        "La propia conciencia en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Los acusa día y noche.",
+       "pergamino": "Paráfrasis del capítulo 14: Satanás acusa y calumnia para destruir al pueblo de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Zacarías 3:2):\n«Y dijo Jehová á Satán: Jehová te ____, oh Satán; Jehová, que ha escogido á…»",
+       "respuestaCorrecta": "reprenda",
+       "distractores": [
+        "condene",
+        "calle",
+        "aleje de él"
+       ],
+       "referencia": "Zacarías 3:2",
+       "explicacion": "Y dijo Jehová á Satán: Jehová te ___, oh Satán…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué vio Zacarías en Josué, el sumo sacerdote?",
+       "respuestaCorrecta": "Vestido de ropas viles, con Satanás acusándolo",
+       "distractores": [
+        "Con vestiduras de gala, en un trono de gran gloria",
+        "Coronado de gloria en medio de sus hermanos",
+        "Solo y sin enemigos, en completa paz y descanso"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Representa al pueblo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 14: Satanás presentaba sus faltas esperando que Cristo no los ayudara."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Cristo ante la acusación?",
+       "respuestaCorrecta": "Quitó las ropas viles y puso su manto de justicia",
+       "distractores": [
+        "Reprendió a Josué por sus faltas delante del ángel",
+        "Se calló y dejó que Satanás siguiera acusando",
+        "Entregó a Josué a Satanás para ser juzgado luego"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Escribe «Perdonado».",
+       "pergamino": "Paráfrasis del capítulo 14: Cristo cambia sus vestiduras y los confiesa como suyos ante el universo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la visión de Josué:",
+       "secuenciaCorrecta": [
+        "Josué comparece con ropas viles",
+        "Satanás lo acusa a su diestra",
+        "Jehová reprende a Satanás",
+        "Josué es vestido con ropas de gala"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Justicia que viene de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 14: Satanás acusa, Jehová reprende y el justo es vestido de gala."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El tiempo de la angustia",
+     "jefe": "LA INJUSTICIA DEL MUNDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Opresión y codicia en los últimos días.",
+      "mentira": "«Dios se olvidó de quienes sufren injusticia.»",
+      "comoVencerlo": "Invocar a Dios en el día de la angustia."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pinta Santiago sobre los últimos días?",
+       "respuestaCorrecta": "Ricos que acumulan tesoros y oprimen al obrero",
+       "distractores": [
+        "Un mundo en paz y justicia, sin opresores ni oprimidos",
+        "Una iglesia triunfante sin pecado ni dolor alguno",
+        "Un descenso notable de la codicia entre los ricos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Los clamores llegan a Dios.",
+       "pergamino": "Paráfrasis del capítulo 14: Los hombres amontonan fortunas mientras clama la humanidad que perece."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 50:15):\n«E invócame en el día de la ____: te libraré, y tú me honrarás.»",
+       "respuestaCorrecta": "angustia",
+       "distractores": [
+        "tristeza",
+        "prueba",
+        "noche"
+       ],
+       "referencia": "Salmos 50:15",
+       "explicacion": "E invócame en el día de la ___: te libraré, y tú me honrarás."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nos enseña Cristo a hacer cuando sufrimos injusticia?",
+       "respuestaCorrecta": "No vengarnos y confiar en Dios",
+       "distractores": [
+        "Acusar a los culpables en aquel momento",
+        "Buscar la venganza",
+        "Guardar rencor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Cristo no hizo nada para vindicarse.",
+       "pergamino": "Paráfrasis del capítulo 14: La venganza daña y destruye nuestra confianza en Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué reciben los que oran con fe en la prueba?",
+       "respuestaCorrecta": "Ayuda, guía y un Amigo que simpatiza",
+       "distractores": [
+        "Un camino libre de dificultades en aquel momento",
+        "Fama entre los hombres",
+        "Riquezas y poder"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Nunca nos deja sin provisión.",
+       "pergamino": "Paráfrasis del capítulo 14: Cualquiera sea la situación, hay un Guía, un Consejero y un Amigo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la secuencia hacia el fin:",
+       "secuenciaCorrecta": [
+        "La iniquidad llega a su colmo",
+        "El pueblo de Dios es oprimido",
+        "Se acerca la última crisis",
+        "Dios se interpone y libra a los suyos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Cristo reúne a sus hijos.",
+       "pergamino": "Paráfrasis del capítulo 14: Cuando el mal llega al límite, Dios interviene."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Ángeles y justicia final",
+     "jefe": "LA TARDANZA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La impaciencia ante la demora de Dios.",
+      "mentira": "«Dios no se interesa; ya no vendrá a defenderte.»",
+      "comoVencerlo": "Esperar con paciencia y perseverar en la oración."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la sirofenisa sobre la oración?",
+       "respuestaCorrecta": "El valor de la oración perseverante",
+       "distractores": [
+        "Que Dios nunca responde",
+        "Que Dios responde a todos igual en aquel momento",
+        "Que basta pedir una vez"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Cristo parecía no escuchar.",
+       "pergamino": "Paráfrasis del capítulo 14: Cuando su fe se manifestó, fue bendecida; la lección quedó registrada."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hebreos 1:14):\n«¿No son todos ____ administradores, enviados para servicio…»",
+       "respuestaCorrecta": "espíritus",
+       "distractores": [
+        "ángeles",
+        "siervos",
+        "mensajeros"
+       ],
+       "referencia": "Hebreos 1:14",
+       "explicacion": "¿No son todos ___ administradores, enviados para servicio á favor de los que serán herederos de salud?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen los ángeles por los hijos de Dios?",
+       "respuestaCorrecta": "Cooperan y los cuidan, y llevan un registro",
+       "distractores": [
+        "Los observan sin intervenir en aquel momento",
+        "Los castigan",
+        "Nada, por orden de Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Ejércitos invisibles de luz.",
+       "pergamino": "Paráfrasis del capítulo 14: Los ángeles registran cada acto de crueldad contra los hijos de Dios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurrirá con los opresores?",
+       "respuestaCorrecta": "Tendrán que rendir cuenta de cada lágrima vertida",
+       "distractores": [
+        "Serán perdonados sin más, sin dar cuenta a nadie",
+        "Se les premiará por sus esfuerzos y su prosperidad",
+        "Nadie recordará su obra ni sus actos injustos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "Juicio sin misericordia.",
+       "pergamino": "Paráfrasis del capítulo 14: Dios hará justicia por toda angustia infligida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de los hijos de Dios:",
+       "secuenciaCorrecta": [
+        "Sufren injusticia y oprobio",
+        "Claman a Dios con perseverancia",
+        "Dios interviene y quita su afrenta",
+        "Reciben ropas blancas y su nombre en la frente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 14",
+       "explicacion": "La recompensa final.",
+       "pergamino": "Paráfrasis del capítulo 14: Quien persevera es vindicado y recompensado ampliamente."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "nombre": "La esperanza de la vida",
+   "nombreCorto": "LA ESPERANZA DE LA VIDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La oveja y la moneda",
+   "fuente": "Capítulo 15 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Dios sale a buscar al perdido: la oveja que se descarría y la moneda que se pierde en casa. El valor de un alma se mide en la cruz, y el cielo se alegra por uno que vuelve.",
+   "piezaReferencia": "Lucas 15:4",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El pastor que busca",
+     "jefe": "EL MURMULLO DE LOS FARISEOS",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Quienes desprecian a los pecadores que se acercan a Jesús.",
+      "mentira": "«Este recibe a los pecadores: no es profeta.»",
+      "comoVencerlo": "Ver que el amor de Dios busca primero al perdido."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué decían los fariseos de Jesús?",
+       "respuestaCorrecta": "«Este a los pecadores recibe, y con ellos come»",
+       "distractores": [
+        "«Este habla con autoridad y enseña con poder de lo alto»",
+        "«Este es un gran maestro y se sienta con los justos»",
+        "«Este sana en sábado y quebranta nuestras tradiciones»"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Lo dijeron con desprecio.",
+       "pergamino": "Paráfrasis del capítulo 15: Sin saberlo, expresaron la razón por la cual los pecadores acudían a él."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:2):\n«Y ____ los Fariseos y los escribas, diciendo:…»",
+       "respuestaCorrecta": "murmuraban",
+       "distractores": [
+        "hablaban",
+        "decían",
+        "callaban hoy"
+       ],
+       "referencia": "Lucas 15:2",
+       "explicacion": "Y ___ los Fariseos y los escribas, diciendo: Este á los pecadores recibe, y con ellos come."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña la oveja perdida sobre el amor de Dios?",
+       "respuestaCorrecta": "Dios sale a buscar a cada alma descarriada",
+       "distractores": [
+        "Que esperan que vuelva sola en aquel momento",
+        "Que se pierden las malas",
+        "Que solo busca a los justos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Aunque fuera una sola.",
+       "pergamino": "Paráfrasis del capítulo 15: Si hubiera una sola alma perdida, Cristo habría muerto por ella."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el pastor debe buscar a la oveja?",
+       "respuestaCorrecta": "Ella no puede encontrar el camino de regreso",
+       "distractores": [
+        "Por orden expresa del dueño del rebaño de la región",
+        "Por costumbre antigua de todos los pastores del país",
+        "Para ganar más lana y más dinero en el mercado"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Así es el alma sin Dios.",
+       "pergamino": "Paráfrasis del capítulo 15: El alma apartada es tan impotente como la oveja y necesita ser buscada."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la búsqueda del pastor:",
+       "secuenciaCorrecta": [
+        "Falta una oveja en el rebaño",
+        "Deja las noventa y nueve",
+        "Busca hasta hallarla en las alturas",
+        "La lleva sobre sus hombros con gozo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "No la reprende.",
+       "pergamino": "Paráfrasis del capítulo 15: La halla, la carga y celebra su regreso."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Gozo en el cielo",
+     "jefe": "EL ARREPENTIMIENTO COMO MÉRITO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pensar que hay que arrepentirse para que Dios nos ame.",
+      "mentira": "«Primero repara tus faltas y luego Dios te amará.»",
+      "comoVencerlo": "Saber que Dios nos busca primero y revela su amor."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña Cristo sobre el arrepentimiento?",
+       "respuestaCorrecta": "Dios revela su amor para que nos arrepintamos",
+       "distractores": [
+        "Nos arrepentimos para ganar su amor en aquel momento",
+        "El arrepentimiento merece el favor",
+        "Dios espera nuestro mérito"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "No es obra para ganar favor.",
+       "pergamino": "Paráfrasis del capítulo 15: No nos arrepentimos para que Dios nos ame, sino que él nos muestra su amor."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:10):\n«Así os digo que hay ____ delante de los ángeles de Dios por un…»",
+       "respuestaCorrecta": "gozo",
+       "distractores": [
+        "alegría",
+        "fiesta",
+        "paz"
+       ],
+       "referencia": "Lucas 15:10",
+       "explicacion": "Así os digo que hay ___ delante de los ángeles de Dios por un pecador que se arrepiente."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reacciona el cielo al volver un pecador?",
+       "respuestaCorrecta": "Se alegra con himnos de gozo",
+       "distractores": [
+        "Se mantiene indiferente",
+        "Duda de su sinceridad",
+        "Lo somete a prueba larga en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Todo el cielo se regocija.",
+       "pergamino": "Paráfrasis del capítulo 15: Cristo mismo comparte su gozo con los ángeles."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen quienes critican al pecador que regresa?",
+       "respuestaCorrecta": "La obra de Satanás, el acusador",
+       "distractores": [
+        "La obra de Dios",
+        "La obra del Espíritu en aquel momento",
+        "La de los ángeles"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "No ayudan a la restauración.",
+       "pergamino": "Paráfrasis del capítulo 15: Sus sospechas buscan desanimar y alejar al arrepentido."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la respuesta ante un pecador arrepentido:",
+       "secuenciaCorrecta": [
+        "Vuelve a Dios con dolor",
+        "Encuentra crítica y desconfianza",
+        "Descansa en el amor de Dios",
+        "Recibe el gozo del cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "No se descorazona.",
+       "pergamino": "Paráfrasis del capítulo 15: El arrepentido se apoya en el amor de Dios y no en la opinión de los fariseos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El mundo perdido",
+     "jefe": "EL DESCUIDO DE LOS ERRANTES",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Apartarse de los que no parecen promisorios.",
+      "mentira": "«Esos no tienen remedio; déjalos.»",
+      "comoVencerlo": "Buscar al perdido con el espíritu de Cristo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la oveja perdida en sentido amplio?",
+       "respuestaCorrecta": "Al mundo caído, la única oveja perdida",
+       "distractores": [
+        "Solo a los publicanos en aquel momento",
+        "A los fariseos",
+        "A los ángeles"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Más precioso que los noventa y nueve.",
+       "pergamino": "Paráfrasis del capítulo 15: Cristo dejó los mundos sin pecado para salvar a este."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 1:24):\n«…cumplo en mi carne lo que falta de las ____ de Cristo por su cuerpo, que es la iglesia;»",
+       "respuestaCorrecta": "aflicciones",
+       "distractores": [
+        "pruebas",
+        "obras",
+        "dolores y penas"
+       ],
+       "referencia": "Colosenses 1:24",
+       "explicacion": "…cumplo en mi carne lo que falta de las ___ de Cristo por su cuerpo, que es la iglesia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué obra fue descuidada por Israel y hoy por muchos?",
+       "respuestaCorrecta": "Buscar a los errantes y llevarlos de vuelta al redil",
+       "distractores": [
+        "Guardar el sábado y las fiestas que Dios había dado",
+        "Pagar el diezmo de todo lo que poseían en el campo",
+        "Edificar templos y sinagogas en cada pueblo del país"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "¿A cuántos has buscado?",
+       "pergamino": "Paráfrasis del capítulo 15: Cada alma rescatada está llamada a trabajar por los perdidos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quizá necesita más el que parece duro e indiferente?",
+       "respuestaCorrecta": "Compasión en el momento en que lo despreciamos",
+       "distractores": [
+        "Un castigo ejemplar que le enseñe a obedecer pronto",
+        "Que lo dejen solo hasta que reflexione por sí mismo",
+        "Más estudio de la ley y de las costumbres de su pueblo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Los ángeles se compadecen.",
+       "pergamino": "Paráfrasis del capítulo 15: Quizá en ese momento necesite más de nuestra compasión."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la misión de cada rescatado:",
+       "secuenciaCorrecta": [
+        "Cristo busca y rescata a un perdido",
+        "El rescatado recibe su misión",
+        "Busca a otros que se han perdido",
+        "Los ángeles cooperan en la obra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Cada alma rescatada.",
+       "pergamino": "Paráfrasis del capítulo 15: Cada alma rescatada es enviada a buscar a otros."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La dracma perdida",
+     "jefe": "LA INCONSCIENCIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Los que están perdidos y no lo saben.",
+      "mentira": "«No hay nada que buscar: todos están bien.»",
+      "comoVencerlo": "Encender el candil y buscar con diligencia en el hogar."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué diferencia hay entre la oveja y la moneda?",
+       "respuestaCorrecta": "La oveja sabe que está perdida; la moneda no",
+       "distractores": [
+        "La oveja está en casa; la moneda se perdió lejos de ella",
+        "La moneda se aleja sola; la oveja es llevada por otros",
+        "Son exactamente lo mismo y no tienen diferencia alguna"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Dos clases de perdidos.",
+       "pergamino": "Paráfrasis del capítulo 15: La moneda representa a quienes están apartados de Dios sin saberlo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 15:8):\n«…si perdiere una dracma, no enciende el ____, y barre la casa, y busca con diligencia…»",
+       "respuestaCorrecta": "candil",
+       "distractores": [
+        "lámpara",
+        "vela",
+        "antorcha"
+       ],
+       "referencia": "Lucas 15:8",
+       "explicacion": "…si perdiere una dracma, no enciende el ___, y barre la casa, y busca con diligencia hasta hallarla?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué lección da la dracma a las familias?",
+       "respuestaCorrecta": "Buscar con todo cuidado al hijo que se ha perdido",
+       "distractores": [
+        "Esperar a que vuelva solo cuando esté listo para ello",
+        "Dejar el caso al pastor o al maestro de la escuela",
+        "Callar su caso para no avergonzar al resto del hogar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Con examen propio.",
+       "pergamino": "Paráfrasis del capítulo 15: Los padres deben examinar su hogar y hábitos y no descansar hasta rescatarlo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo estimamos el valor de un alma?",
+       "respuestaCorrecta": "Al pie de la cruz, recordando lo que Cristo dio",
+       "distractores": [
+        "Por sus riquezas y por la posición que tiene en el mundo",
+        "Por su talento y por lo útil que sea a la sociedad",
+        "Por su fama y por el aprecio que le tengan los demás"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Cristo lo arriesgó todo.",
+       "pergamino": "Paráfrasis del capítulo 15: Cristo habría entregado su vida por un solo pecador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la búsqueda en la parábola de la dracma:",
+       "secuenciaCorrecta": [
+        "La mujer pierde una de diez monedas",
+        "Enciende el candil",
+        "Barre la casa y busca con diligencia",
+        "Halla la dracma y comparte su gozo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 15",
+       "explicacion": "Gozo compartido.",
+       "pergamino": "Paráfrasis del capítulo 15: Tras la búsqueda diligente, la mujer comparte su alegría con las vecinas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

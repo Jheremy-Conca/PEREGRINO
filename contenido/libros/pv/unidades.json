@@ -9336,6 +9336,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 25,
+   "nombre": "Cómo enriquecer la personalidad",
+   "nombreCorto": "CÓMO ENRIQUECER LA PERSONALIDAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "Los talentos",
+   "fuente": "Capítulo 25 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "taller",
+   "piezaTexto": "Un hombre se va lejos y confía sus bienes a sus siervos según la capacidad de cada uno. A su regreso pide cuentas: el que usó sus talentos entra en el gozo de su señor y el que escondió el suyo pierde hasta lo que tenía.",
+   "piezaReferencia": "Mateo 25:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Los siervos y los bienes",
+     "jefe": "LA ESPERA OCIOSA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Esperar a Cristo sin hacer nada.",
+      "mentira": "«Velar es quedarse esperando.»",
+      "comoVencerlo": "Servir con diligencia mientras él vuelve."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se debe esperar la venida de Cristo según la parábola?",
+       "respuestaCorrecta": "Con diligente actividad",
+       "distractores": [
+        "Con ayuno y retiro en el desierto",
+        "Calculando las fechas y las señales",
+        "Con oración y silencio, sin trabajar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Velar no es esperar sin hacer nada.",
+       "pergamino": "Paráfrasis del capítulo 25: No se pasa el tiempo en ociosa espera, sino en servicio."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 25:15):\n«…al otro uno: á cada uno conforme á su ____; y luego se partió lejos.»",
+       "respuestaCorrecta": "facultad",
+       "distractores": [
+        "herencia",
+        "necesidad",
+        "petición"
+       ],
+       "referencia": "Mateo 25:15",
+       "explicacion": "Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su ___; y luego se partió lejos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quiénes representan los siervos de la parábola?",
+       "respuestaCorrecta": "A los seguidores de Cristo",
+       "distractores": [
+        "A los sacerdotes del templo únicamente",
+        "A los ángeles de servicio del cielo",
+        "A los gobernantes de las naciones paganas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Los que profesan haber aceptado su servicio.",
+       "pergamino": "Paráfrasis del capítulo 25: Hemos sido comprados por precio y somos suyos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reparte el señor los talentos?",
+       "respuestaCorrecta": "Según la capacidad de cada uno",
+       "distractores": [
+        "Al azar, sin criterio ninguno",
+        "Según la posición social de cada siervo",
+        "Según la edad y los años de servicio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "No se distribuyen caprichosamente.",
+       "pergamino": "Paráfrasis del capítulo 25: Nadie necesita lamentarse: Dios honra por igual el uso de cada depósito."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola de los talentos:",
+       "secuenciaCorrecta": [
+        "El señor parte lejos y entrega sus bienes",
+        "Los siervos reciben cinco, dos y un talento",
+        "Los dos primeros negocian y duplican",
+        "El señor regresa y pide cuentas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Ahora llega la rendición de cuentas.",
+       "pergamino": "Paráfrasis del capítulo 25: Cada obra revela el carácter del obrero."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Dones, carácter y mente",
+     "jefe": "LA EXCUSA DEL DEFECTO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Decir que los defectos no tienen remedio.",
+      "mentira": "«No puedo remediar mi carácter.»",
+      "comoVencerlo": "Querer, y formar el carácter con gracia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representan especialmente los talentos confiados a la iglesia?",
+       "respuestaCorrecta": "Los dones del Espíritu Santo",
+       "distractores": [
+        "Las riquezas heredadas de los padres",
+        "Los cargos y títulos de la comunidad",
+        "Los templos y bienes de la iglesia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "A cada siervo se promete algún don.",
+       "pergamino": "Paráfrasis del capítulo 25: Sin el Espíritu ningún corazón es conmovido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Corintios 12:11):\n«…todas estas cosas obra uno y el mismo ____, repartiendo particularmente á cada…»",
+       "respuestaCorrecta": "Espíritu",
+       "distractores": [
+        "Salvador",
+        "Consolador",
+        "Hermano"
+       ],
+       "referencia": "1 Corintios 12:11",
+       "explicacion": "Mas todas estas cosas obra uno y el mismo ___, repartiendo particularmente á cada uno como quiere."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se forma con esfuerzo y gracia, y no se hereda?",
+       "respuestaCorrecta": "El carácter",
+       "distractores": [
+        "La capacidad intelectual de nacimiento",
+        "La vocación para el servicio público",
+        "El temperamento y el humor naturales"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Dios da los talentos; nosotros formamos el carácter.",
+       "pergamino": "Paráfrasis del capítulo 25: Se obtiene en rudas batallas contra el yo, por los méritos de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo sirve más eficazmente el intelecto a Dios?",
+       "respuestaCorrecta": "Cultivado bajo su Espíritu",
+       "distractores": [
+        "Reservado para los asuntos de la iglesia",
+        "Dedicado al estudio sin otros intereses",
+        "Acompañado de una fuerte ambición propia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Debe amarse a Dios con toda la mente.",
+       "pergamino": "Paráfrasis del capítulo 25: Cuanto más se cultiva, más puede usarse en su servicio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se forma un carácter noble:",
+       "secuenciaCorrecta": [
+        "Cristo ofrece sus méritos y su gracia",
+        "Decidimos esforzarnos personalmente",
+        "Se libran batallas contra lo heredado",
+        "Se forma un carácter noble y cabal"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Nadie diga que no puede.",
+       "pergamino": "Paráfrasis del capítulo 25: La imposibilidad reside en la voluntad propia."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El habla y la influencia",
+     "jefe": "LA LENGUA IMPRUDENTE",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Palabras duras que hieren y alejan.",
+      "mentira": "«Digo lo que pienso sin cuidado.»",
+      "comoVencerlo": "Hablar con gracia y amor."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la mejor escuela para aprender a hablar bien?",
+       "respuestaCorrecta": "El hogar",
+       "distractores": [
+        "La escuela de oratoria",
+        "El púlpito de la iglesia",
+        "La compañía de los eruditos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Allí se enseña a hablar con respeto.",
+       "pergamino": "Paráfrasis del capítulo 25: Los padres enseñan con precepto y ejemplo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Nehemías 8:8):\n«Y leían en el libro de la ley de Dios ____, y ponían el sentido, de modo que entendiesen…»",
+       "respuestaCorrecta": "claramente",
+       "distractores": [
+        "rápidamente",
+        "solemnemente",
+        "suavemente"
+       ],
+       "referencia": "Nehemías 8:8",
+       "explicacion": "Y leían en el libro de la ley de Dios ___, y ponían el sentido, de modo que entendiesen la lectura."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debe hacerse toda reprensión?",
+       "respuestaCorrecta": "Con amor, sin exasperar",
+       "distractores": [
+        "Con severidad para que no se repita",
+        "En público, para que sirva de ejemplo",
+        "Con firmeza y sin ninguna suavidad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Las palabras duras incitan a rebelión.",
+       "pergamino": "Paráfrasis del capítulo 25: El aceite del amor sana en lugar de herir."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué imagen ilustra el alcance de la influencia?",
+       "respuestaCorrecta": "La piedra arrojada al lago",
+       "distractores": [
+        "La semilla que muere bajo la tierra",
+        "La luz de la vela sobre el monte",
+        "El río que riega un campo sediento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Una onda y otra y otra, hasta la orilla.",
+       "pergamino": "Paráfrasis del capítulo 25: Obra en otros, para bendición o maldición."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se extiende nuestra influencia:",
+       "secuenciaCorrecta": [
+        "Mi ejemplo ayuda a alguien a obrar bien",
+        "Esa persona influye en otra",
+        "Esa otra influye en muchas más",
+        "Miles son bendecidos sin saberlo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Es una cadena sin fin.",
+       "pergamino": "Paráfrasis del capítulo 25: Cada impulso es una semilla que dará su cosecha."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Tiempo, salud y dinero",
+     "jefe": "EL TALENTO ENTERRADO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Esconder lo que Dios confió.",
+      "mentira": "«Tuve miedo y lo escondí.»",
+      "comoVencerlo": "Usar todo lo que Dios dio, aunque sea poco."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el siervo que recibió un solo talento?",
+       "respuestaCorrecta": "Lo escondió en la tierra",
+       "distractores": [
+        "Lo gastó en placeres propios",
+        "Lo entregó a los banqueros",
+        "Lo perdió en un mal negocio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Despreció los dones del cielo.",
+       "pergamino": "Paráfrasis del capítulo 25: El que no usa su talento lo pierde."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Eclesiastés 9:10):\n«…á la mano para hacer, hazlo según tus ____; porque en el sepulcro, adonde tú vas,…»",
+       "respuestaCorrecta": "fuerzas",
+       "distractores": [
+        "riquezas",
+        "talentos",
+        "ocasión"
+       ],
+       "referencia": "Eclesiastés 9:10",
+       "explicacion": "Todo lo que te viniere á la mano para hacer, hazlo según tus ___; porque en el sepulcro, adonde tú vas, no hay obra, ni industria, ni ciencia, ni sabiduría."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién pertenece todo el dinero que poseemos?",
+       "respuestaCorrecta": "A Dios, que nos lo confía",
+       "distractores": [
+        "A nosotros, salvo el diezmo",
+        "A quien lo gana con su esfuerzo",
+        "A la iglesia que lo administra"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Somos mayordomos, no dueños.",
+       "pergamino": "Paráfrasis del capítulo 25: En cada centavo se verá si amamos a Dios y al prójimo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "Según el capítulo, ¿qué es violar la ley física?",
+       "respuestaCorrecta": "Transgredir la ley moral",
+       "distractores": [
+        "Un descuido sin importancia espiritual",
+        "Una falta que solo afecta al cuerpo",
+        "Una práctica propia de cada cultura"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "Dios es autor de ambas leyes.",
+       "pergamino": "Paráfrasis del capítulo 25: Quien se incapacita así roba a Dios y al prójimo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el ajuste de cuentas:",
+       "secuenciaCorrecta": [
+        "El Señor vuelve y hace cuentas",
+        "Los fieles devuelven sus talentos con ganancia",
+        "«Bien, buen siervo y fiel»",
+        "Entran en el gozo de su Señor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 25",
+       "explicacion": "El siervo infiel es echado a las tinieblas.",
+       "pergamino": "Paráfrasis del capítulo 25: La fidelidad gana la aprobación divina."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "nombre": "Talentos que dan éxito",
+   "nombreCorto": "TALENTOS QUE DAN ÉXITO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El mayordomo infiel",
+   "fuente": "Capítulo 26 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "plaza",
+   "piezaTexto": "Un mayordomo despedido usa los bienes de su señor para ganar amigos. Cristo no aprueba su fraude: enseña a usar con previsión los bienes recibidos en beneficio de otros, para que nos reciban en las moradas eternas.",
+   "piezaReferencia": "Lucas 16:9",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El mayordomo acusado",
+     "jefe": "EL MAYORDOMO DISIPADOR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Usar para sí los bienes confiados.",
+      "mentira": "«Estos bienes son míos.»",
+      "comoVencerlo": "Rendir cuentas con fidelidad."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué fue acusado el mayordomo?",
+       "respuestaCorrecta": "De disipar los bienes de su señor",
+       "distractores": [
+        "De cobrar de más a los deudores",
+        "De abandonar su puesto sin aviso",
+        "De ocultar las deudas del señor ante todos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "El amo se convenció del robo sistemático.",
+       "pergamino": "Paráfrasis del capítulo 26: Resolvió quitarle la mayordomía."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 16:2):\n«…es esto que oigo de ti? Da cuenta de tu ____, porque ya no podrás más ser mayordomo.»",
+       "respuestaCorrecta": "mayordomía",
+       "distractores": [
+        "administración",
+        "servidumbre",
+        "responsabilidad"
+       ],
+       "referencia": "Lucas 16:2",
+       "explicacion": "Y le llamó, y le dijo: ¿Qué es esto que oigo de ti? Da cuenta de tu ___, porque ya no podrás más ser mayordomo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué tres caminos vio al ser despedido?",
+       "respuestaCorrecta": "Trabajar, mendigar o morir de hambre",
+       "distractores": [
+        "Huir, esconderse o pedir perdón al amo",
+        "Pagar, devolver o trabajar sin sueldo",
+        "Vender, prestar o hacerse jornalero"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Cavar no podía; mendigar le daba vergüenza.",
+       "pergamino": "Paráfrasis del capítulo 26: Eligió un nuevo plan para asegurarse amigos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo con las deudas de los deudores?",
+       "respuestaCorrecta": "Las rebajó para ganar amigos",
+       "distractores": [
+        "Las cobró todas para pagarse su salario",
+        "Las duplicó para aumentar las ganancias",
+        "Las canceló sin consultar a nadie"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Hizo participar a otros de su falta.",
+       "pergamino": "Paráfrasis del capítulo 26: Defraudó al amo para quedar bien con ellos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del mayordomo:",
+       "secuenciaCorrecta": [
+        "El rico acusa al mayordomo de disipador",
+        "Le pide cuentas de su administración",
+        "El mayordomo rebaja las deudas de los deudores",
+        "El señor alaba su astucia, no su deshonestidad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Cristo no aprobó el fraude.",
+       "pergamino": "Paráfrasis del capítulo 26: Usó el caso para ilustrar una lección."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Publicanos y fariseos",
+     "jefe": "EL ELOGIO DEL MUNDO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Aplaudir la astucia sin mirar el fraude.",
+      "mentira": "«Quien sabe aprovecharse, tiene razón.»",
+      "comoVencerlo": "Buscar la aprobación de Dios."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué elogió el rico de la parábola?",
+       "respuestaCorrecta": "La astucia del mayordomo",
+       "distractores": [
+        "La honradez de sus cuentas",
+        "La humildad del siervo despedido",
+        "El rendimiento de los bienes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "El elogio del rico no es el de Dios.",
+       "pergamino": "Paráfrasis del capítulo 26: El hombre del mundo alabó a quien lo defraudó."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 16:8):\n«…de este siglo son en su generación más ____ que los hijos de luz.»",
+       "respuestaCorrecta": "sagaces",
+       "distractores": [
+        "honrados",
+        "sencillos",
+        "fervientes"
+       ],
+       "referencia": "Lucas 16:8",
+       "explicacion": "Y alabó el señor al mayordomo malo por haber hecho discretamente; porque los hijos de este siglo son en su generación más ___ que los hijos de luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué contó Jesús esta historia?",
+       "respuestaCorrecta": "Para enseñar a emplear bien los bienes",
+       "distractores": [
+        "Para aprobar el engaño en los negocios",
+        "Para justificar el trato con publicanos",
+        "Para elogiar la astucia de los deshonestos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Los publicanos reconocieron sus propias prácticas.",
+       "pergamino": "Paráfrasis del capítulo 26: Muchos aprendieron una lección de verdad espiritual."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué compara Jesús entre los hijos del siglo y los de la luz?",
+       "respuestaCorrecta": "Su sagacidad al servir sus intereses",
+       "distractores": [
+        "Su generosidad al ayudar a los necesitados",
+        "Su fidelidad en guardar el sábado",
+        "Su paciencia al esperar el reino"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Son más fervientes para sí que los otros para Dios.",
+       "pergamino": "Paráfrasis del capítulo 26: Así sucedía en su tiempo y así sucede hoy."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la historia de Israel como mayordomo:",
+       "secuenciaCorrecta": [
+        "Dios libra a Israel y le confía su verdad",
+        "Sus mayordomos usan los dones para exaltarse",
+        "Se les anuncia que perderán la mayordomía",
+        "Deben impartir los dones para prever lo eterno"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Querían tesoro para sí.",
+       "pergamino": "Paráfrasis del capítulo 26: Solo impartiendo los dones podían proveer para la eternidad."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Obras de misericordia",
+     "jefe": "EL LUJO EGOÍSTA",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Acumular mientras otros pasan hambre.",
+      "mentira": "«Lo que tengo es solo para mí.»",
+      "comoVencerlo": "Usar los recursos para hacer bien."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacer con los recursos que superan las necesidades?",
+       "respuestaCorrecta": "Usarlos para hacer bien a otros",
+       "distractores": [
+        "Guardarlos para los años de escasez",
+        "Invertirlos para aumentar el capital",
+        "Reservarlos para los hijos y herederos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Son confiados para beneficiar a la humanidad.",
+       "pergamino": "Paráfrasis del capítulo 26: Dios no quiso nunca la miseria que hay en el mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 58:7):\n«¿No es que partas tu pan con el ____, y á los pobres errantes metas en casa;…»",
+       "respuestaCorrecta": "hambriento",
+       "distractores": [
+        "necesitado",
+        "desamparado",
+        "menesteroso"
+       ],
+       "referencia": "Isaías 58:7",
+       "explicacion": "¿No es que partas tu pan con el ___, y á los pobres errantes metas en casa; que cuando vieres al desnudo, lo cubras, y no te escondas de tu carne?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hace quien gasta egoístamente sus recursos?",
+       "respuestaCorrecta": "Roba a Dios",
+       "distractores": [
+        "Solo se perjudica a sí mismo",
+        "Ejerce su derecho de propietario",
+        "Ahorra para la obra futura"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Priva al Señor de la gloria que se le debe.",
+       "pergamino": "Paráfrasis del capítulo 26: Comete desfalco con los bienes confiados."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la voluntad de Dios sobre la miseria del mundo?",
+       "respuestaCorrecta": "Que no hubiera tanta miseria",
+       "distractores": [
+        "Que sirva para probar la fe del pobre",
+        "Que la resuelvan solo los gobiernos",
+        "Que sea parte natural del orden social"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Los hijos de otros lloran por pan.",
+       "pergamino": "Paráfrasis del capítulo 26: Quien tiene abundancia debe ayudar al necesitado."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino del egoísta:",
+       "secuenciaCorrecta": [
+        "El Señor confía recursos al hombre",
+        "Algunos los gastan en lujos y placeres",
+        "Otros quedan en la miseria y el crimen",
+        "El juicio pide cuentas a quien los retuvo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "No tenían nada suyo.",
+       "pergamino": "Paráfrasis del capítulo 26: Las riquezas acumuladas no valdrán en el día final."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El tesoro eterno",
+     "jefe": "LA INVERSIÓN TERRENAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Poner el corazón en lo que se corrompe.",
+      "mentira": "«El mundo es mi mejor inversión.»",
+      "comoVencerlo": "Atesorar en el cielo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué nos asegura que nos reciban en las moradas eternas?",
+       "respuestaCorrecta": "Usar los bienes para bendecir a otros",
+       "distractores": [
+        "Acumular un gran patrimonio para la vejez",
+        "Heredar un título importante de la iglesia",
+        "Guardar silencio ante las pruebas diarias"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Se ganarán almas para Cristo.",
+       "pergamino": "Paráfrasis del capítulo 26: Veremos en las cortes celestiales a quienes ayudamos."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 13:12):\n«Haré más ____ que el oro fino al varón, y más que el oro de Ophir al hombre.»",
+       "respuestaCorrecta": "precioso",
+       "distractores": [
+        "abundante",
+        "poderoso",
+        "resplandeciente"
+       ],
+       "referencia": "Isaías 13:12",
+       "explicacion": "Haré más ___ que el oro fino al varón, y más que el oro de Ophir al hombre."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quiere Jesús que pase con nuestra propiedad?",
+       "respuestaCorrecta": "Que vaya antes que nosotros al cielo",
+       "distractores": [
+        "Que la conservemos hasta el final",
+        "Que la repartamos al llegar el juicio",
+        "Que la dejemos escrita en testamento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Haceos tesoros junto al trono de Dios.",
+       "pergamino": "Paráfrasis del capítulo 26: Así aseguramos un título a las riquezas de Cristo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué se pone en un platillo frente a Jesús?",
+       "respuestaCorrecta": "Todo lo que el mundo ofrece",
+       "distractores": [
+        "Los méritos de nuestras obras",
+        "Las riquezas guardadas para la vejez",
+        "El reconocimiento de la iglesia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Se pesa para el tiempo y la eternidad.",
+       "pergamino": "Paráfrasis del capítulo 26: Cristo pregunta qué aprovecha ganar el mundo y perder el alma."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la balanza de Cristo:",
+       "secuenciaCorrecta": [
+        "Cristo invita a hacer cálculos honrados",
+        "Jesús se pone en un platillo de la balanza",
+        "Las atracciones del mundo, en el otro",
+        "Se pesa para el tiempo y la eternidad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 26",
+       "explicacion": "Elige el tesoro que no perece.",
+       "pergamino": "Paráfrasis del capítulo 26: Escoger lo celestial es la mejor inversión."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "nombre": "La verdadera riqueza",
+   "nombreCorto": "LA VERDADERA RIQUEZA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El buen samaritano",
+   "fuente": "Capítulo 27 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "fuente",
+   "piezaTexto": "Un doctor de la ley pregunta quién es su prójimo y Jesús responde con la historia de un viajero herido: un sacerdote y un levita pasan de largo y un samaritano lo socorre. Prójimo es todo el que necesita nuestra ayuda.",
+   "piezaReferencia": "Lucas 10:37",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La pregunta del doctor",
+     "jefe": "LA PREGUNTA QUE JUSTIFICA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Preguntar para defenderse y no para obedecer.",
+      "mentira": "«Dime quién es mi prójimo y haré lo mínimo.»",
+      "comoVencerlo": "Hacer lo mismo que el samaritano."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo respondió Cristo al doctor que preguntó por la vida eterna?",
+       "respuestaCorrecta": "Le devolvió la pregunta sobre la ley",
+       "distractores": [
+        "Le dio una lista de ceremonias rituales",
+        "Le pidió que dejara todo y lo siguiera",
+        "Lo envió a consultar con los rabinos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "No entró en controversias.",
+       "pergamino": "Paráfrasis del capítulo 27: Dirigió la pregunta hacia los mandamientos de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 10:25):\n«Y he aquí, un ____ de la ley se levantó, tentándole y diciendo:…»",
+       "respuestaCorrecta": "doctor",
+       "distractores": [
+        "escriba",
+        "sacerdote",
+        "mayordomo"
+       ],
+       "referencia": "Lucas 10:25",
+       "explicacion": "Y he aquí, un ___ de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué resumió el doctor como esencia de la ley?",
+       "respuestaCorrecta": "Amar a Dios y al prójimo",
+       "distractores": [
+        "Ofrecer sacrificios y diezmar todo",
+        "Guardar el sábado y las fiestas",
+        "Cumplir el ritual de purificación"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Pasó por alto los preceptos ceremoniales.",
+       "pergamino": "Paráfrasis del capítulo 27: Presentó los dos grandes principios de la ley y los profetas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué hizo el doctor la segunda pregunta?",
+       "respuestaCorrecta": "Para justificarse a sí mismo",
+       "distractores": [
+        "Porque no entendió la primera respuesta",
+        "Porque quería aprender más de Cristo",
+        "Porque los fariseos se la ordenaron"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "No quiso confesar su pecado.",
+       "pergamino": "Paráfrasis del capítulo 27: Trató de excusarse y defenderse ante el pueblo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el diálogo con el doctor:",
+       "secuenciaCorrecta": [
+        "Un doctor de la ley tienta a Jesús",
+        "Jesús le devuelve la pregunta",
+        "El doctor cita el amor a Dios y al prójimo",
+        "Pregunta «¿Quién es mi prójimo?» para justificarse"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Entonces llega la parábola.",
+       "pergamino": "Paráfrasis del capítulo 27: Cristo responde con un caso conocido."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El camino a Jericó",
+     "jefe": "EL SACERDOTE Y EL LEVITA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Pasar de largo ante el que sufre.",
+      "mentira": "«Ese caso no me concierne.»",
+      "comoVencerlo": "Detenerse y ayudar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo el sacerdote al ver al herido?",
+       "respuestaCorrecta": "Se pasó de lado sin ayudarlo",
+       "distractores": [
+        "Lo cargó hasta la posada más cercana",
+        "Llamó a otros para socorrerlo",
+        "Se detuvo a orar por su recuperación"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Lo dejó sin prestarle ayuda.",
+       "pergamino": "Paráfrasis del capítulo 27: Creía que su honor en el templo lo excusaba."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 10:34):\n«…llegándose, vendó sus heridas, echándo les ____ y vino; y poniéndole sobre su cabalgadura,…»",
+       "respuestaCorrecta": "aceite",
+       "distractores": [
+        "bálsamo",
+        "ungüento",
+        "perfume"
+       ],
+       "referencia": "Lucas 10:34",
+       "explicacion": "Y llegándose, vendó sus heridas, echándo les ___ y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo reaccionó el levita?",
+       "respuestaCorrecta": "Miró, se persuadió y siguió",
+       "distractores": [
+        "Llevó al herido hasta la posada",
+        "Envió a un siervo para ayudarlo",
+        "Pidió ayuda a otros viajeros más"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Sabía lo que debía hacer.",
+       "pergamino": "Paráfrasis del capítulo 27: Deseó no haber visto al hombre herido."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué demostró el samaritano con su proceder?",
+       "respuestaCorrecta": "Estaba verdaderamente convertido",
+       "distractores": [
+        "Que era mejor judío que el sacerdote",
+        "Que tenía mucho dinero para gastar",
+        "Que conocía bien los rituales del templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Mostró misericordia con obras.",
+       "pergamino": "Paráfrasis del capítulo 27: Por el espíritu y las obras estaba en armonía con Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del samaritano:",
+       "secuenciaCorrecta": [
+        "Un viajero cae en manos de ladrones",
+        "El sacerdote y el levita pasan de largo",
+        "El samaritano venda sus heridas",
+        "Lo lleva al mesón y paga su cuidado"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Prometió pagar lo demás al volver.",
+       "pergamino": "Paráfrasis del capítulo 27: Cumplió el mandamiento de amar al prójimo."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "¿Quién es mi prójimo?",
+     "jefe": "EL ORGULLO NACIONAL",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Dividir al mundo en amigos y enemigos.",
+      "mentira": "«Mi prójimo es solo mi gente.»",
+      "comoVencerlo": "Amar sin distinción de raza ni credo."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es nuestro prójimo según Cristo?",
+       "respuestaCorrecta": "Toda persona que necesita ayuda",
+       "distractores": [
+        "Solo quien comparte nuestra fe y nación",
+        "Los miembros de nuestra propia iglesia",
+        "Quien nos ha hecho algún bien antes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "No depende de raza, color ni clase.",
+       "pergamino": "Paráfrasis del capítulo 27: Es toda alma herida por el adversario."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 10:36):\n«…pues, de estos tres te parece que fué el ____ de aquél que cayó en manos de los ladrones?»",
+       "respuestaCorrecta": "prójimo",
+       "distractores": [
+        "hermano",
+        "compañero",
+        "ayudador"
+       ],
+       "referencia": "Lucas 10:36",
+       "explicacion": "¿Quién, pues, de estos tres te parece que fué el ___ de aquél que cayó en manos de los ladrones?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no nombró el doctor al samaritano?",
+       "respuestaCorrecta": "Su antipatía nacional se lo impidió",
+       "distractores": [
+        "Olvidó su nombre al responder",
+        "No sabía quién había ayudado",
+        "Temía enojar a los fariseos presentes"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Contestó: «El que usó con él de misericordia».",
+       "pergamino": "Paráfrasis del capítulo 27: No pudo vencer su prejuicio lo bastante."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representa el buen samaritano?",
+       "respuestaCorrecta": "A Cristo",
+       "distractores": [
+        "Al pueblo gentil convertido",
+        "Al apóstol Pablo en su ministerio",
+        "A todos los cristianos únicamente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Murió para salvar a sus enemigos.",
+       "pergamino": "Paráfrasis del capítulo 27: Cuando estábamos heridos, no pasó de largo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la tensión entre judíos y samaritanos:",
+       "secuenciaCorrecta": [
+        "Los judíos maldecían a los samaritanos",
+        "La samaritana se extrañó de que Jesús le pidiera agua",
+        "Los judíos lo llamaron samaritano con desprecio",
+        "Jesús presentó a un samaritano como ejemplo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Eso mostró el valor de la misericordia.",
+       "pergamino": "Paráfrasis del capítulo 27: Dios no reconoce distinción de raza ni casta."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Amor en acción",
+     "jefe": "LA FE SIN OBRAS",
+     "tipoJefe": "figura",
+     "jefeFicha": {
+      "aspecto": "Profesar mucho y ayudar poco.",
+      "mentira": "«Lo importante es lo que creo.»",
+      "comoVencerlo": "Dejar que el amor de Cristo brote del corazón."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se prueba el amor puro a Dios?",
+       "respuestaCorrecta": "En el amor abnegado al hermano",
+       "distractores": [
+        "En la asistencia constante al templo",
+        "En la exactitud de los ritos y ofrendas",
+        "En el conocimiento perfecto de la doctrina"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "No hay amor a Dios sin amor al hermano.",
+       "pergamino": "Paráfrasis del capítulo 27: No podemos tocar a la Divinidad sin tocar a la humanidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Juan 4:19):\n«Nosotros le amamos á él, porque él nos amó ____.»",
+       "respuestaCorrecta": "primero",
+       "distractores": [
+        "perfecto",
+        "siempre",
+        "también"
+       ],
+       "referencia": "1 Juan 4:19",
+       "explicacion": "Nosotros le amamos á él, porque él nos amó ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debe ayudarnos a auxiliar a otros?",
+       "respuestaCorrecta": "Conocer nuestra propia debilidad",
+       "distractores": [
+        "Poseer una gran formación bíblica",
+        "Tener recursos económicos abundantes",
+        "Contar con el respaldo de la iglesia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Nosotros también necesitamos el amor de un hermano.",
+       "pergamino": "Paráfrasis del capítulo 27: Consolamos con el consuelo con que Dios nos consuela."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo alcanzar a quienes han perdido la confianza?",
+       "respuestaCorrecta": "Con actos de bondad desinteresada",
+       "distractores": [
+        "Con argumentos doctrinales sólidos",
+        "Con severas advertencias del juicio",
+        "Con debates sobre sus creencias"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Primero se atienden sus necesidades físicas.",
+       "pergamino": "Paráfrasis del capítulo 27: Al ver tu amor abnegado les será más fácil creer en el de Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el fruto del amor de Cristo:",
+       "secuenciaCorrecta": [
+        "Cristo habita en el corazón",
+        "El amor brota sin ser forzado",
+        "Ayudamos al necesitado con naturalidad",
+        "Cooperamos con los ángeles y con Cristo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 27",
+       "explicacion": "Es tan natural como andar haciendo bienes.",
+       "pergamino": "Paráfrasis del capítulo 27: El impulso nace de adentro."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

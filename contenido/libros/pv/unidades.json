@@ -1,0 +1,1172 @@
+{
+ "_nota": "Los dibujos de jefes los hace herramientas/jefes_unicos.py. Preguntas y pergaminos son paráfrasis propia de Palabras de vida del gran Maestro; no se copia texto del libro.",
+ "unidades": [
+  {
+   "numero": 1,
+   "nombre": "La enseñanza más eficaz",
+   "nombreCorto": "LA ENSEÑANZA MÁS EFICAZ",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La parábola del lirio",
+   "fuente": "Capítulo 1 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol2",
+   "piezaTexto": "Cristo enseñó con cosas conocidas —el lirio, la semilla, el lago— para llevar a la gente a lo que no veía: el Padre. La naturaleza, bien leída, habla de su Creador.",
+   "piezaReferencia": "Mateo 13:35",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El Maestro del campo",
+     "jefe": "EL VELO DE LA NATURALEZA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Un mundo que dejó de ver a Dios en sus obras.",
+      "mentira": "«La naturaleza es solo materia; no dice nada de Dios.»",
+      "comoVencerlo": "Leer en cada flor y en cada campo el mensaje del Creador."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo mostró Cristo lo desconocido de Dios a la gente?",
+       "respuestaCorrecta": "Mediante cosas conocidas de la vida diaria",
+       "distractores": [
+        "Con teorías de los sabios griegos",
+        "Con visiones que solo veían los escribas en aquel momento",
+        "Con ritos que nadie comprendía"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Lo invisible se explicaba con lo visible.",
+       "pergamino": "Paráfrasis del capítulo 1: Cristo tomó nuestra naturaleza y enseñó con lo conocido para revelar las verdades divinas."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 6:28):\n«…vestido ¿por qué os congojáis? Reparad los ____ del campo, cómo crecen; no trabajan…»",
+       "respuestaCorrecta": "lirios",
+       "distractores": [
+        "lilas",
+        "rosas",
+        "palmas"
+       ],
+       "referencia": "Mateo 6:28",
+       "explicacion": "…Reparad los ___ del campo, cómo crecen; no trabajan ni hilan."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hizo Jesús con un lirio ante los niños y jóvenes?",
+       "respuestaCorrecta": "Lo puso en sus manos para dar una lección",
+       "distractores": [
+        "Lo cortó para adornar el altar en aquel momento",
+        "Lo regaló a un fariseo",
+        "Lo plantó junto al templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "El lirio fue lección de confianza.",
+       "pergamino": "Paráfrasis del capítulo 1: Jesús usó el lirio para enseñar que Dios cuida de los suyos y que no hay que afanarse."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debían ver los oyentes en la hierba del campo?",
+       "respuestaCorrecta": "Que Dios, que la viste, cuidará mucho más de ellos",
+       "distractores": [
+        "Que la vida es corta y vana",
+        "Que el invierno castiga al pobre desde el principio",
+        "Que el campo pertenece al rico"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Seguridad para los angustiados.",
+       "pergamino": "Paráfrasis del capítulo 1: Sus palabras tienden a afianzar la confianza en Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se perdió la lección de la naturaleza:",
+       "secuenciaCorrecta": [
+        "La naturaleza hablaba de Dios a Adán y Eva",
+        "Entró el pecado y se apartó el fulgor divino",
+        "Los hombres sirvieron a las criaturas",
+        "Cristo vino a descorrer el velo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "La creación fue de nuevo transparente en Cristo.",
+       "pergamino": "Paráfrasis del capítulo 1: Del Edén a la ceguera de los hombres y al ministerio de Cristo que revela la gloria."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "Las tres razones",
+     "jefe": "LOS ESPÍAS DEL SANEDRÍN",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Rabinos y príncipes que buscaban una acusación.",
+      "mentira": "«Cualquier palabra clara de ese maestro nos sirve para condenarlo.»",
+      "comoVencerlo": "Hablar verdades cortantes en forma que ellos no pudieran usar."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué buscaban los espías que seguían a Jesús?",
+       "respuestaCorrecta": "Una palabra suya con que condenarlo ante el Sanedrín",
+       "distractores": [
+        "Un milagro que los convenciera",
+        "Una receta para sanar a sus enfermos en aquel momento",
+        "Una invitación a su mesa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Cristo no les dio ocasión.",
+       "pergamino": "Paráfrasis del capítulo 1: Presentó la verdad de modo que no hallaran causa, aunque el error quedaba al descubierto."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:13):\n«Por eso les hablo por ____; porque viendo no ven, y oyendo no oyen, ni entienden.»",
+       "respuestaCorrecta": "parábolas",
+       "distractores": [
+        "proverbios",
+        "enigmas",
+        "símbolos"
+       ],
+       "referencia": "Mateo 13:13",
+       "explicacion": "…Por eso les hablo por ___; porque viendo no ven, y oyendo no oyen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué quería despertar Jesús al hablar en parábolas?",
+       "respuestaCorrecta": "El espíritu de investigación en los descuidados",
+       "distractores": [
+        "La curiosidad por la ciencia",
+        "El deseo de discutir con los escribas en aquel momento",
+        "La fama de un gran orador"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Los sinceros pedían explicación.",
+       "pergamino": "Paráfrasis del capítulo 1: Despertaba al descuidado y quedaba la verdad grabada en la mente de los que buscaban."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ocurría cuando los oyentes veían después los objetos de la parábola?",
+       "respuestaCorrecta": "Recordaban sus palabras y su sentido se desplegaba",
+       "distractores": [
+        "Olvidaban la lección por completo en aquel momento",
+        "Se burlaban de la historia",
+        "Sólo recordaban la fecha"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "El sentido se desarrollaba con el Espíritu.",
+       "pergamino": "Paráfrasis del capítulo 1: Las mentes abiertas al Espíritu Santo veían los misterios aclararse más y más."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo obraba la parábola en un oyente sincero:",
+       "secuenciaCorrecta": [
+        "Escucha una escena de la vida diaria",
+        "Queda cautivada su atención",
+        "Más tarde ve el objeto y recuerda la lección",
+        "Entiende cada vez más la verdad"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "El Espíritu abre el sentido.",
+       "pergamino": "Paráfrasis del capítulo 1: La parábola captaba la atención, se recordaba y su sentido crecía con el Espíritu."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "La educación superior",
+     "jefe": "EL SABER SIN DIOS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Teorías humanas que no llevan a conocer al Creador.",
+      "mentira": "«La mejor educación es la teoría más sofisticada.»",
+      "comoVencerlo": "Poner la mente en contacto con la Mente infinita."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A qué puso en contacto Cristo la mente de los hombres?",
+       "respuestaCorrecta": "A la Mente infinita, mediante sus obras y su Palabra",
+       "distractores": [
+        "Al estudio de las teorías humanas sobre Dios y su obra",
+        "A los secretos de la astrología y las ciencias ocultas",
+        "A los ritos y tradiciones de los rabinos de su tiempo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Esta es la verdadera educación superior.",
+       "pergamino": "Paráfrasis del capítulo 1: No los llevó a estudiar teorías de hombres, sino a contemplar a Dios en sus obras, su Palabra y su providencia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Isaías 54:13):\n«Y todos tus hijos serán ____ de Jehová; y multiplicará la paz de tus hijos.»",
+       "respuestaCorrecta": "enseñados",
+       "distractores": [
+        "instruidos",
+        "guiados",
+        "formados"
+       ],
+       "referencia": "Isaías 54:13",
+       "explicacion": "Y todos tus hijos serán ___ de Jehová; y multiplicará la paz de tus hijos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseñó Cristo en lugar de teorías abstractas?",
+       "respuestaCorrecta": "Lo esencial para formar el carácter y conocer a Dios",
+       "distractores": [
+        "Misterios que requerían siglos de estudio en aquel momento",
+        "Secretos de las ciencias naturales",
+        "Las grandezas del mundo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Verdades de conducta y eternidad.",
+       "pergamino": "Paráfrasis del capítulo 1: Habló de lo que tiene que ver con la conducta de la vida y abarca la eternidad."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde enseñaba Jesús a sus discípulos?",
+       "respuestaCorrecta": "Junto al lago, en la montaña y en los campos",
+       "distractores": [
+        "Sólo en las sinagogas",
+        "En un aula cerrada del templo en aquel momento",
+        "En la escuela de los rabinos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "La naturaleza era su aula.",
+       "pergamino": "Paráfrasis del capítulo 1: Los discípulos veían los objetos de las lecciones y cooperaban con él mientras aprendían."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el orden de la educación divina en Israel:",
+       "secuenciaCorrecta": [
+        "Dios dio hogares entre colinas y valles",
+        "Los hijos vivían en contacto con la naturaleza",
+        "Se repetía la Palabra en casa y en el camino",
+        "Jesús mostró cómo cumplirlo con parábolas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Naturaleza y Palabra juntas.",
+       "pergamino": "Paráfrasis del capítulo 1: Israel vivía en la naturaleza y la Palabra; Cristo mostró cómo enseñarlas juntas."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El hilo de oro",
+     "jefe": "LA RUTINA SIN DIOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El trabajo diario que absorbe y hace olvidar al Creador.",
+      "mentira": "«Tu trabajo no tiene que ver con Dios.»",
+      "comoVencerlo": "Ver en el arado y la siembra una lección de gracia."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo se relaciona el estudio de la naturaleza con el sábado?",
+       "respuestaCorrecta": "Ambos invitan a contemplar la gloria del Creador",
+       "distractores": [
+        "El sábado prohíbe mirar la naturaleza en aquel momento",
+        "La naturaleza reemplaza al sábado",
+        "No tienen relación alguna"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "El sábado recuerda la creación.",
+       "pergamino": "Paráfrasis del capítulo 1: Dios dio el sábado como recordativo de su poder creador, y Cristo ligó sus lecciones a esa belleza."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Romanos 1:20):\n«…y divinidad, se echan de ver desde la ____ del mundo, siendo entendidas por las…»",
+       "respuestaCorrecta": "creación",
+       "distractores": [
+        "historia",
+        "ley",
+        "profecía"
+       ],
+       "referencia": "Romanos 1:20",
+       "explicacion": "…se echan de ver desde la ___ del mundo, siendo entendidas por las cosas que son hechas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde se sugiere estudiar las parábolas del Salvador?",
+       "respuestaCorrecta": "Donde las pronunció: en prados y arboledas",
+       "distractores": [
+        "En una biblioteca silenciosa y apartada del campo",
+        "Sólo dentro del templo de Jerusalén, en la fiesta",
+        "En los salones de debate de los eruditos del país"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Acercarse al corazón de la naturaleza.",
+       "pergamino": "Paráfrasis del capítulo 1: Allí Cristo hace real su presencia y habla de su paz y amor."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo ha de ser el pensamiento de Dios en el trabajo diario?",
+       "respuestaCorrecta": "Cual un hilo de oro a través de todas las labores",
+       "distractores": [
+        "Un descanso fuera del trabajo",
+        "Algo reservado al ministro",
+        "Una carga que hace lento el esfuerzo en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Trabajo y verdad celestial se unen.",
+       "pergamino": "Paráfrasis del capítulo 1: El arado, la siembra y la cosecha nos recuerdan continuamente al Creador y Redentor."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el resultado de ver a Dios en lo cotidiano:",
+       "secuenciaCorrecta": [
+        "El trabajo diario deja de absorber la atención",
+        "Nos recuerda a nuestro Creador y Redentor",
+        "Aprendemos de continuo verdades celestiales",
+        "Crecemos a imagen de su pureza"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 1",
+       "explicacion": "Enseñados de Jehová.",
+       "pergamino": "Paráfrasis del capítulo 1: Así el trabajo ya no hace olvidar a Dios sino que nos enseña y nos transforma."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "La siembra de la verdad",
+   "nombreCorto": "LA SIEMBRA DE LA VERDAD",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La semilla de la Palabra",
+   "fuente": "Capítulo 2 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "arbol",
+   "piezaTexto": "El sembrador salió a sembrar: Cristo dejó su hogar y su trono para esparcir la Palabra, que es semilla con vida propia. El terreno —el corazón— decide qué fruto da.",
+   "piezaReferencia": "Mateo 13:23",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El Sembrador sale",
+     "jefe": "LA SEÑAL EXIGIDA",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Quienes pedían un milagro en vez de un Salvador.",
+      "mentira": "«Si no hay señal espectacular, ese no es el Mesías.»",
+      "comoVencerlo": "Reconocer que el reino viene por una semilla en el corazón, no por conquistas."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba la gente del Mesías, según el libro?",
+       "respuestaCorrecta": "Conquistas y un imperio sobre las naciones",
+       "distractores": [
+        "Un maestro que sembrara paz en los campos del país",
+        "Un rey que viviera pobre entre los pobres, sin trono",
+        "Un sacerdote que renovara todo el culto del templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Esperaban un reino terrenal.",
+       "pergamino": "Paráfrasis del capítulo 2: Esperaban que probara sus aseveraciones con conquistas y derrocara los imperios de la tierra."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 3:2):\n«Y diciendo: ____, que el reino de los cielos se ha acercado.»",
+       "respuestaCorrecta": "Arrepentíos",
+       "distractores": [
+        "Convertíos y volved",
+        "Levantaos ya mismo",
+        "Preparaos con tiempo"
+       ],
+       "referencia": "Mateo 3:2",
+       "explicacion": "…___, que el reino de los cielos se ha acercado."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vino Cristo, según la parábola del sembrador?",
+       "respuestaCorrecta": "Como sembrador y no como rey conquistador",
+       "distractores": [
+        "Como juez de las naciones",
+        "Como general de un ejército en aquel momento",
+        "Como escriba de la ley"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "No vino a derrocar imperios.",
+       "pergamino": "Paráfrasis del capítulo 2: Vino a esparcir semillas, no a derrocar imperios; la cosecha vendría tras pacientes trabajos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué los fariseos se mostraron perplejos ante la parábola?",
+       "respuestaCorrecta": "La entendieron, pero era ingrata; fingieron no entenderla",
+       "distractores": [
+        "Les pareció demasiado extensa y complicada para ellos mismos",
+        "Les resultó muy difícil de entender por su gran sencillez",
+        "La entendieron y la aceptaron con alegría ante la gente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Su lección era ingrata.",
+       "pergamino": "Paráfrasis del capítulo 2: La lección les era desagradable y aparentaron no entenderla."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la escena de la parábola junto al lago:",
+       "secuenciaCorrecta": [
+        "La multitud llena la orilla de Genesaret",
+        "Jesús sube a una barca y se aleja un poco",
+        "Habla de un sembrador que salió a sembrar",
+        "Los discípulos piden explicación en privado"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Cristo explicó la parábola.",
+       "pergamino": "Paráfrasis del capítulo 2: La multitud se agolpó, Jesús habló desde la barca y los discípulos pidieron la explicación."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La semilla viva",
+     "jefe": "LAS TEORÍAS DE LOS HOMBRES",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Opiniones humanas puestas en lugar de la Palabra.",
+      "mentira": "«La Biblia es oscura y cada uno la juzga a su gusto.»",
+      "comoVencerlo": "Presentar la Biblia como la Palabra del Dios infinito, fin de toda controversia."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la semilla en la parábola?",
+       "respuestaCorrecta": "La Palabra de Dios",
+       "distractores": [
+        "La fe de los discípulos",
+        "El ritual de los sacrificios",
+        "Los milagros de Cristo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "La palabra tiene vida.",
+       "pergamino": "Paráfrasis del capítulo 2: La Palabra de Dios es la simiente, con poder germinador y vida propia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (1 Pedro 1:23):\n«…renacidos, no de simiente corruptible, sino de ____, por la palabra de Dios, que vive y…»",
+       "respuestaCorrecta": "incorruptible",
+       "distractores": [
+        "perecedera humana",
+        "pasajera y breve",
+        "mortal del hombre"
+       ],
+       "referencia": "1 Pedro 1:23",
+       "explicacion": "Siendo renacidos, no de simiente corruptible, sino de ___, por la palabra de Dios…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué recibe quien acoge por la fe la Palabra?",
+       "respuestaCorrecta": "La vida y el carácter de Dios",
+       "distractores": [
+        "Un estudio más amplio de las ciencias",
+        "Un cargo en la iglesia",
+        "Un conocimiento secreto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Cada semilla da según su especie.",
+       "pergamino": "Paráfrasis del capítulo 2: En cada mandamiento y promesa está el poder de Dios; recibirla es recibir su vida y carácter."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué contestaba Cristo a los inquiridores?",
+       "respuestaCorrecta": "«Escrito está»: remitía siempre a las Escrituras",
+       "distractores": [
+        "Su opinión personal sobre el tema en aquel momento",
+        "Lo que decían los rabinos",
+        "Una parábola nueva siempre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "La Palabra era su tema.",
+       "pergamino": "Paráfrasis del capítulo 2: Cristo hacía frente a los inquiridores con un sencillo «Escrito está»."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el efecto de la Palabra en el alma:",
+       "secuenciaCorrecta": [
+        "Se siembra la Palabra por la fe",
+        "Se recibe en el corazón dispuesto",
+        "Desarrolla su propia vida en el alma",
+        "Produce un carácter semejante al de Dios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Toda semilla da según su especie.",
+       "pergamino": "Paráfrasis del capítulo 2: La Palabra sembrada y recibida produce un carácter como el de Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Los terrenos",
+     "jefe": "EL CORAZÓN ENDURECIDO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "El alma que oye la palabra pero no la entiende.",
+      "mentira": "«Eso no es para mí; solo critico el sermón.»",
+      "comoVencerlo": "Escuchar con atención y aplicar la Palabra a la propia vida."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa la semilla caída junto al camino?",
+       "respuestaCorrecta": "La Palabra caída en el corazón de un oyente desatento",
+       "distractores": [
+        "La Palabra que se ahoga en las riquezas en aquel momento",
+        "La Palabra recibida con alegría",
+        "La Palabra oída por los niños"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "El camino pisado.",
+       "pergamino": "Paráfrasis del capítulo 2: El camino trillado representa el corazón endurecido, convertido en paso del mundo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 13:19):\n«…reino, y no entendiéndola, viene el malo, y ____ lo que fué sembrado en su corazón: éste…»",
+       "respuestaCorrecta": "arrebata",
+       "distractores": [
+        "quita luego",
+        "lleva ya",
+        "roba todo"
+       ],
+       "referencia": "Mateo 13:19",
+       "explicacion": "…viene el malo, y ___ lo que fué sembrado en su corazón…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacen los oyentes que juzgan el sermón en casa?",
+       "respuestaCorrecta": "Apagan en otros el respeto por el mensaje",
+       "distractores": [
+        "Aclaran las dudas que tienen sus hijos en casa",
+        "Preparan el corazón de todos para la verdad",
+        "Ayudan a mejorar el trabajo difícil del pastor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Los padres endurecen a sus hijos.",
+       "pergamino": "Paráfrasis del capítulo 2: Muchos critican el sermón y, ante los hijos, deshacen la reverencia debida a la Palabra."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice la parábola de la semilla en pedregales?",
+       "respuestaCorrecta": "Brota con prisa pero no tiene raíz y se seca bajo el sol",
+       "distractores": [
+        "Crece lento pero da mucho fruto",
+        "Es arrebatada por las aves al instante desde el principio",
+        "Es ahogada por las espinas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "El sol seca lo que no tiene raíz.",
+       "pergamino": "Paráfrasis del capítulo 2: Recibe la palabra con gozo, pero sin raíz profunda; la aflicción la seca."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena los tres terrenos fallidos:",
+       "secuenciaCorrecta": [
+        "La semilla junto al camino la quitan las aves",
+        "La semilla en pedregales no tiene raíz",
+        "La semilla entre espinas es ahogada",
+        "La buena tierra da fruto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Los tres fallan por el terreno.",
+       "pergamino": "Paráfrasis del capítulo 2: En el camino, el pedregal y las espinas la semilla falla; en la buena tierra da fruto."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La buena tierra",
+     "jefe": "LAS ESPINAS DEL SIGLO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Cuidados, riquezas y placeres que ahogan la palabra.",
+      "mentira": "«Primero el negocio y la diversión; la Biblia después.»",
+      "comoVencerlo": "Desarraigar las espinas y hacer barbecho en el corazón."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ahoga la palabra en el terreno de espinas?",
+       "respuestaCorrecta": "Los afanes, las riquezas y los placeres de la vida",
+       "distractores": [
+        "La persecución por causa de la verdad del Evangelio",
+        "La falta de agua y de sol sobre todo el campo",
+        "Las aves del cielo que andan cerca del camino"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Cuidados, riquezas, placeres.",
+       "pergamino": "Paráfrasis del capítulo 2: Los cuidados de esta vida, las riquezas y los pasatiempos ahogan la planta del alma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Jeremías 4:3):\n«…todo varón de Judá y de Jerusalem: Haced ____ para vosotros, y no sembréis sobre espinas.»",
+       "respuestaCorrecta": "barbecho",
+       "distractores": [
+        "surcos hondos",
+        "semilla nueva",
+        "límites fijos"
+       ],
+       "referencia": "Jeremías 4:3",
+       "explicacion": "…Haced ___ para vosotros, y no sembréis sobre espinas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué el resultado de la parábola depende del terreno?",
+       "respuestaCorrecta": "Porque la semilla y el sembrador son los mismos",
+       "distractores": [
+        "Porque Dios cambia siempre la semilla del campo",
+        "Porque el sembrador es muy descuidado en todo",
+        "Porque el clima del campo es siempre incierto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "El corazón puede cultivarse.",
+       "pergamino": "Paráfrasis del capítulo 2: El terreno es el que difiere; por eso el corazón debe cultivarse y abrirse al arrepentimiento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué significa «corazón bueno y recto»?",
+       "respuestaCorrecta": "El que se rinde al Espíritu y desea obedecer",
+       "distractores": [
+        "El que no tiene pecado alguno en su vida entera",
+        "El que posee mucho conocimiento bíblico y teológico",
+        "El que ora siempre en voz alta y en público"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "No es un corazón sin pecado.",
+       "pergamino": "Paráfrasis del capítulo 2: No es un corazón sin pecado: es el que cree, confiesa y quiere obedecer la verdad."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el camino del fruto en buena tierra:",
+       "secuenciaCorrecta": [
+        "Se oye la palabra",
+        "Se entiende y se medita en oración",
+        "Se guarda en el corazón",
+        "Se da fruto en paciencia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 2",
+       "explicacion": "Fruto con paciencia.",
+       "pergamino": "Paráfrasis del capítulo 2: Quien oye, entiende, guarda y obedece, da fruto aun en la prueba."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "El desarrollo de la vida",
+   "nombreCorto": "EL DESARROLLO DE LA VIDA",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "La espiga en crecimiento",
+   "fuente": "Capítulo 3 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "manantial",
+   "piezaTexto": "La simiente brota y crece sin que el sembrador sepa cómo: la obra la hace Dios. Nuestra parte es sembrar con fe, crecer cooperando con él y llevar fruto para otros.",
+   "piezaReferencia": "Marcos 4:28",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "La siembra paciente",
+     "jefe": "LA IMPACIENCIA DEL SEMBRADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Querer ver los frutos antes de tiempo.",
+      "mentira": "«Si no ves resultados hoy, tu trabajo no sirvió.»",
+      "comoVencerlo": "Sembrar con fe y dejar a Dios los resultados."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué dio Cristo la parábola de la semilla que crece?",
+       "respuestaCorrecta": "Llevar sus pensamientos a la obra de gracia",
+       "distractores": [
+        "Repetir la lección del sembrador a todos ellos",
+        "Criticar a los fariseos delante del pueblo todo",
+        "Anunciar en secreto su pronto regreso al mundo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Aclaraba el reino de gracia.",
+       "pergamino": "Paráfrasis del capítulo 3: Ante la perplejidad por el sembrador, Cristo llevó la mente a la obra de gracia en el alma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Marcos 4:28):\n«…fructifica la tierra, primero hierba, luego ____, después grano lleno en la espiga;»",
+       "respuestaCorrecta": "espiga",
+       "distractores": [
+        "rama",
+        "mazorca",
+        "hoja"
+       ],
+       "referencia": "Marcos 4:28",
+       "explicacion": "…primero hierba, luego ___, después grano lleno en la espiga;"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Quién es el agricultor que mete la hoz en la cosecha?",
+       "respuestaCorrecta": "Cristo, en el gran día final",
+       "distractores": [
+        "El sembrador humano que siembra la semilla",
+        "Un ángel que cuida el campo todo el año",
+        "El pueblo de Israel entero, reunido en la fiesta"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Cristo no se duerme.",
+       "pergamino": "Paráfrasis del capítulo 3: El agricultor que mete la hoz es Cristo; él vela día y noche y conoce cómo crece la semilla."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué parte tiene el hombre en el crecimiento de la semilla?",
+       "respuestaCorrecta": "Preparar el terreno, abonar y arrojar la simiente",
+       "distractores": [
+        "Hacer brotar la planta por su ciencia en aquel momento",
+        "Esperar sin hacer nada",
+        "Obligar al sol a calentarla"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Hay un punto donde nada más puede hacer.",
+       "pergamino": "Paráfrasis del capítulo 3: El hombre prepara el terreno y siembra, pero la vida brota solo por el poder de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena las etapas de la planta en la parábola:",
+       "secuenciaCorrecta": [
+        "Se siembra la simiente en la tierra",
+        "Brota la hierba",
+        "Aparece la espiga",
+        "Se forma el grano lleno"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Así crece la vida cristiana.",
+       "pergamino": "Paráfrasis del capítulo 3: Primero hierba, luego espiga, después grano lleno en la espiga."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El poder de Dios",
+     "jefe": "LA CONFIANZA EN UNO MISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Creer que el éxito en la obra depende de lo que uno posee.",
+      "mentira": "«Con tu talento y tu método, el resultado está asegurado.»",
+      "comoVencerlo": "Depender del Espíritu divino que da eficiencia a la palabra."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿De qué depende que la Palabra renueve el alma?",
+       "respuestaCorrecta": "Del Espíritu que da vida a la palabra",
+       "distractores": [
+        "De la elocuencia del predicador y su estudio",
+        "Del número de oyentes que asistan al sermón",
+        "Del lugar donde se predica a todos ellos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Hay un límite al esfuerzo humano.",
+       "pergamino": "Paráfrasis del capítulo 3: Sólo mediante el Espíritu la palabra es viva y poderosa para renovar el alma."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Zacarías 4:6):\n«…con ejército, ni con fuerza, sino con mi ____, ha dicho Jehová de los ejércitos.»",
+       "respuestaCorrecta": "espíritu",
+       "distractores": [
+        "poderío fuerte",
+        "nombre santo",
+        "amor puro y fiel"
+       ],
+       "referencia": "Zacarías 4:6",
+       "explicacion": "…No con ejército, ni con fuerza, sino con mi ___, ha dicho Jehová de los ejércitos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué actitud debe tener el sembrador espiritual?",
+       "respuestaCorrecta": "Hacer su trabajo y dejar a Dios los resultados",
+       "distractores": [
+        "Preocuparse por lo que prosperará",
+        "Dudar si la semilla fructificará",
+        "Sembrar solo donde hay resultados rápidos en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "No sabemos qué prosperará.",
+       "pergamino": "Paráfrasis del capítulo 3: No nos toca decidir qué prosperará: hemos de sembrar y confiar."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo puede estar una buena semilla en un corazón frío?",
+       "respuestaCorrecta": "Oculta, hasta que el Espíritu la hace brotar",
+       "distractores": [
+        "Muerta para siempre, sin remedio alguno posible",
+        "Arrancada de inmediato por el enemigo del alma",
+        "Convertida en espina por el descuido del oyente"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "El Espíritu da aliento al alma.",
+       "pergamino": "Paráfrasis del capítulo 3: Quizá permanezca inadvertida, pero cuando el Espíritu da su aliento brota y da fruto."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la obra del sembrador de fe:",
+       "secuenciaCorrecta": [
+        "Echa la semilla con fe",
+        "Confía en los medios que Dios usa",
+        "No entiende el misterio del crecimiento",
+        "Espera recoger una abundante cosecha"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "La obra del sembrador es de fe.",
+       "pergamino": "Paráfrasis del capítulo 3: Siembra, confía en Dios aunque no entiende y espera la cosecha."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El crecimiento cristiano",
+     "jefe": "LA VIDA ESTANCADA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una vida cristiana que no avanza.",
+      "mentira": "«Ya llegaste; no necesitas crecer más.»",
+      "comoVencerlo": "Arraigarse en Cristo y abrir el corazón al Espíritu."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué dice la parábola del crecimiento en la vida cristiana?",
+       "respuestaCorrecta": "La planta crece o muere: no hay vida sin crecer",
+       "distractores": [
+        "El cristiano ya no necesita progresar nunca más",
+        "El crecimiento depende solamente del azar y suerte",
+        "Sólo los ministros del Evangelio pueden crecer así"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "La santificación es obra de toda la vida.",
+       "pergamino": "Paráfrasis del capítulo 3: Así como el crecimiento es silencioso y continuo, el avance cristiano lo es también."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Colosenses 2:7):\n«____ y sobreedificados en él, y confirmados…»",
+       "respuestaCorrecta": "Arraigados",
+       "distractores": [
+        "Confirmados",
+        "Instruidos",
+        "Unidos"
+       ],
+       "referencia": "Colosenses 2:7",
+       "explicacion": "___ y sobreedificados en él, y confirmados en la fe…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo recibe la planta lo que sostiene su vida?",
+       "respuestaCorrecta": "Hunde raíces y absorbe luz, rocío y lluvia",
+       "distractores": [
+        "Gracias al esfuerzo constante y duro del labrador",
+        "Por su fuerza propia, sin ayuda de nada ni nadie",
+        "Con la ayuda de las aves y del viento del campo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Así crece el cristiano.",
+       "pergamino": "Paráfrasis del capítulo 3: Así el cristiano se arraiga en Cristo y abre su corazón al Espíritu Santo."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vendrá Cristo a los que fijan en él su mente?",
+       "respuestaCorrecta": "Como la lluvia tardía y temprana a la tierra",
+       "distractores": [
+        "Como un rayo repentino",
+        "Como un maestro severo",
+        "Como un juez de la tierra desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "El Sol de justicia se levantará sobre ellos.",
+       "pergamino": "Paráfrasis del capítulo 3: Él vendrá como la lluvia y se levantará como Sol de justicia con salud en sus alas."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la imagen del crecimiento espiritual:",
+       "secuenciaCorrecta": [
+        "El cristiano se arraiga en Cristo",
+        "Recibe el Espíritu como lluvia y rocío",
+        "Crece en todo hacia la cabeza, que es Cristo",
+        "Madura su fe y su amor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "La madurez va con los privilegios.",
+       "pergamino": "Paráfrasis del capítulo 3: Arraigo, Espíritu y crecimiento llevan a una madurez proporcional a los privilegios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "La cosecha",
+     "jefe": "EL EGOÍSMO",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "La vida centrada en el yo que no da fruto.",
+      "mentira": "«Crece solo para ti; los demás que se arreglen.»",
+      "comoVencerlo": "Olvidar el yo y ayudar a otros con el Espíritu de Cristo."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Para qué da fruto la planta?",
+       "respuestaCorrecta": "Da simiente al que siembra y pan al que come",
+       "distractores": [
+        "Para sí misma",
+        "Para adornar el campo",
+        "Para asombrar al labrador desde el principio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Nadie vive para sí.",
+       "pergamino": "Paráfrasis del capítulo 3: Ninguna planta crece para sí; así el cristiano vive como representante de Cristo."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Gálatas 5:22):\n«Mas el fruto del Espíritu es: caridad, ____, paz, tolerancia, benignidad, bondad, fe,»",
+       "respuestaCorrecta": "gozo",
+       "distractores": [
+        "amor",
+        "paz",
+        "celo"
+       ],
+       "referencia": "Gálatas 5:22",
+       "explicacion": "Mas el fruto del Espíritu es: caridad, ___, paz, tolerancia, benignidad, bondad, fe…"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el objeto de la vida cristiana según el capítulo?",
+       "respuestaCorrecta": "Reproducir el carácter de Cristo en otros",
+       "distractores": [
+        "Asegurar una buena posición social y económica",
+        "Acumular mucho conocimiento bíblico y teórico",
+        "Evitar todo sufrimiento en esta vida terrenal"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "Cristo se reproduce en su pueblo.",
+       "pergamino": "Paráfrasis del capítulo 3: Cristo trata de reproducirse en el corazón de los hombres por medio de los que creen en él."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué puede hacer todo cristiano respecto a la venida de Cristo?",
+       "respuestaCorrecta": "Apresurarla llevando fruto",
+       "distractores": [
+        "Solo esperar con paciencia pasiva y quieta",
+        "Calcular la fecha con exactitud y mucho cuidado",
+        "Dejar la tarea a los ministros del Evangelio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "La cosecha madura más pronto.",
+       "pergamino": "Paráfrasis del capítulo 3: Si todos los que profesan el nombre de Cristo llevaran fruto, el Evangelio llegaría pronto a todo el mundo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el cierre de la parábola:",
+       "secuenciaCorrecta": [
+        "La semilla del Evangelio se siembra en el mundo",
+        "El carácter de Cristo madura en su pueblo",
+        "Se reproduce perfectamente en ellos",
+        "Cristo viene a recoger su cosecha"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 3",
+       "explicacion": "La siega es llegada.",
+       "pergamino": "Paráfrasis del capítulo 3: Cuando el carácter de Cristo se reproduce en su pueblo, él viene a reclamarlos."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  }
+ ]
+}

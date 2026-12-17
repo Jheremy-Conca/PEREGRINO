@@ -329,3 +329,8 @@ El juego vive ahora en `juego/` (Nuxt 3 SPA estática, Phaser 3.80.1 empaquetado
 - Libro activo en la Biblioteca (`on:1`, `total:58`): el autor aportó el PDF (no se sube al repo). **Hechos los 58 capítulos** (`contenido/libros/hch/unidades.json` → `juego/game/libros/hch/unidad-01..58.js`), uno por unidad, 4 niveles × 5 retos. Preguntas y pergaminos son paráfrasis propia con `referencia: "Los hechos de los apóstoles, cap. N"`; la Biblia va en RV1909. Ninguna referencia bíblica se repite en todo el libro (lo impone el revisor).
 - Personajes nuevos: 58 (`hch01`…`hch58`, desbloqueo `u:{libro:'hch',b,lv:3}`), en total 313 con Jesús. Jefes con diseño único (`herramientas/jefes_unicos.py` incluye `hch` en ORDEN y FORZAR; tras correrlo, `git checkout contenido/libros/creencias/unidades.json`).
 - Barrio de Sion y música propia en `base.js`. Etiqueta «capítulo».
+
+## Palabras de vida del gran Maestro (pv) — en curso (17 dic 2026)
+- Libro registrado en la Biblioteca como «próximamente» (`on:0`, `total:29`); el autor aportó el PDF (no se sube al repo). Son 29 capítulos, uno por unidad, 4 niveles × 5 retos (op, oc, op, op, ordenar).
+- **Hechas: capítulos 1 a 3** (`contenido/libros/pv/unidades.json` → `juego/game/libros/pv/unidad-NN.js`). Preguntas y pergaminos son paráfrasis propia con `referencia: "Palabras de vida del gran Maestro, cap. N"`; la Biblia va en RV1909 y no se repite ningún versículo en el libro.
+- Al terminar: poner `on:1`, añadir los héroes `pv01…`, incluir `pv` en `herramientas/jefes_unicos.py` (ORDEN y FORZAR) y actualizar el README.

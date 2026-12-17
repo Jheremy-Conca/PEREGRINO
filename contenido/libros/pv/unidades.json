@@ -7002,6 +7002,1173 @@
      ]
     }
    ]
+  },
+  {
+   "numero": 19,
+   "nombre": "Cómo se alcanza el perdón",
+   "nombreCorto": "CÓMO SE ALCANZA EL PERDÓN",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El siervo que no perdonó",
+   "fuente": "Capítulo 19 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "llave",
+   "piezaTexto": "Dios nos perdonó una deuda impagable; por eso debemos perdonar a los demás, hasta setenta veces siete. No somos perdonados porque perdonamos, sino como perdonamos.",
+   "piezaReferencia": "Mateo 18:22",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "Setenta veces siete",
+     "jefe": "EL LÍMITE DEL PERDÓN",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Fijar un número de ofensas perdonables.",
+      "mentira": "«Ya perdoné lo suficiente; esto se acabó.»",
+      "comoVencerlo": "Perdonar sin cansarse, como Dios perdona."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuántas ofensas consideraban perdonables los rabinos?",
+       "respuestaCorrecta": "Tres",
+       "distractores": [
+        "Siete veces en cada día",
+        "Setenta veces en cada año",
+        "Todas las que se confesaran"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Pedro quiso ir más allá.",
+       "pergamino": "Paráfrasis del capítulo 19: Los rabinos limitaban a tres las ofensas perdonables."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 18:21):\n«…mi hermano que pecare contra mí? ¿hasta ____?»",
+       "respuestaCorrecta": "siete",
+       "distractores": [
+        "setenta",
+        "diez",
+        "tres veces"
+       ],
+       "referencia": "Mateo 18:21",
+       "explicacion": "Entonces Pedro, llegándose á él, dijo: Señor, ¿cuántas veces perdonaré á mi hermano que pecare contra mí? ¿hasta ___?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué propuso Pedro perdonar hasta siete?",
+       "respuestaCorrecta": "Creyendo ir más allá de los rabinos",
+       "distractores": [
+        "Porque Jesús lo había ordenado así",
+        "Para que el perdón tuviera límite exacto",
+        "Porque los rabinos enseñaban siete"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Siete era el número de la perfección.",
+       "pergamino": "Paráfrasis del capítulo 19: Pensó cumplir la enseñanza de Cristo extendiéndola a siete."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué respondió Jesús a Pedro?",
+       "respuestaCorrecta": "Hasta setenta veces siete",
+       "distractores": [
+        "Hasta siete, el número perfecto",
+        "Hasta tres, como los rabinos",
+        "Hasta que el ofensor lo merezca"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Nunca debemos cansarnos de perdonar.",
+       "pergamino": "Paráfrasis del capítulo 19: El perdón no tiene límite entre los discípulos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la enseñanza sobre el perdón:",
+       "secuenciaCorrecta": [
+        "Pedro pregunta si basta perdonar hasta siete",
+        "Jesús responde: hasta setenta veces siete",
+        "Narra la parábola del rey y sus siervos",
+        "Muestra el peligro del espíritu no perdonador"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Una parábola para entenderlo.",
+       "pergamino": "Paráfrasis del capítulo 19: Cristo mostró el verdadero fundamento del perdón."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La deuda impagable",
+     "jefe": "LA DEUDA DE DIEZ MIL TALENTOS",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Una deuda que nadie puede pagar con sus propias fuerzas.",
+      "mentira": "«Dame tiempo y yo te lo pagaré todo.»",
+      "comoVencerlo": "Aceptar la gracia como un don gratuito."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién representa el rey que perdonó la deuda?",
+       "respuestaCorrecta": "A Cristo, que perdona todo pecado",
+       "distractores": [
+        "A los rabinos que limitaban el perdón",
+        "A los funcionarios del gobierno",
+        "A los ángeles que registran las deudas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Perdón comprado con su sangre.",
+       "pergamino": "Paráfrasis del capítulo 19: Cristo dio su vida, el justo por el injusto, y ofrece gratuitamente el perdón."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 18:27):\n«El señor, movido á ____ de aquel siervo, le soltó y le perdonó la deuda.»",
+       "respuestaCorrecta": "misericordia",
+       "distractores": [
+        "compasión",
+        "condescendencia",
+        "paciencia"
+       ],
+       "referencia": "Mateo 18:27",
+       "explicacion": "El señor, movido á ___ de aquel siervo, le soltó y le perdonó la deuda."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué esperaba el deudor al pedir paciencia?",
+       "respuestaCorrecta": "Pagar todo él mismo",
+       "distractores": [
+        "Que el rey compartiera la deuda",
+        "Que su amigo la pagara por él",
+        "Que la deuda quedara olvidada sin pedirlo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "No comprendía su impotencia.",
+       "pergamino": "Paráfrasis del capítulo 19: Muchos esperan merecer el favor de Dios por sus propias obras."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo debemos recibir el perdón de Dios?",
+       "respuestaCorrecta": "Como un don gratuito",
+       "distractores": [
+        "Como un pago por nuestras obras",
+        "Como premio a nuestra humildad",
+        "Como una deuda a cancelar con trabajo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "De gracia recibisteis, dad de gracia.",
+       "pergamino": "Paráfrasis del capítulo 19: La gracia no se gana; se acepta y se comparte."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del siervo deudor:",
+       "secuenciaCorrecta": [
+        "Un siervo debe diez mil talentos",
+        "No tiene con qué pagar y pide paciencia",
+        "El señor se compadece y le perdona",
+        "Sale y ahoga a un consiervo por cien denarios"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "El perdonado no perdonó.",
+       "pergamino": "Paráfrasis del capítulo 19: El contraste revela un corazón no quebrantado."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Cien denarios",
+     "jefe": "EL ESPÍRITU NO PERDONADOR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Exigir sin piedad al que nos debe poco.",
+      "mentira": "«A mí me deben; que paguen hasta el último centavo.»",
+      "comoVencerlo": "Perdonar como hemos sido perdonados."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo trató el siervo perdonado a su consiervo?",
+       "respuestaCorrecta": "Lo hizo encarcelar hasta que pagase",
+       "distractores": [
+        "Le perdonó la deuda con alegría en aquel momento",
+        "Le dio un plazo de varios años",
+        "Le pagó él mismo a su señor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Ignoró la misma súplica que él había hecho.",
+       "pergamino": "Paráfrasis del capítulo 19: No ejerció la misericordia que había recibido."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Mateo 6:15):\n«…los hombres sus ofensas, tampoco vuestro ____ os perdonará vuestras ofensas.»",
+       "respuestaCorrecta": "Padre",
+       "distractores": [
+        "Maestro",
+        "Señor",
+        "Juez"
+       ],
+       "referencia": "Mateo 6:15",
+       "explicacion": "Mas si no perdonareis á los hombres sus ofensas, tampoco vuestro ___ os perdonará vuestras ofensas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué muestra la diferencia entre diez mil talentos y cien denarios?",
+       "respuestaCorrecta": "Lo poco que nos deben frente a lo que Dios perdonó",
+       "distractores": [
+        "Que toda deuda debe cobrarse igual",
+        "Que el rico debe perdonar al pobre",
+        "Que las deudas pequeñas no se perdonan en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Casi un millón por uno.",
+       "pergamino": "Paráfrasis del capítulo 19: Nuestros pecados contra Dios superan en mucho los de otros contra nosotros."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es la gran lección de la parábola?",
+       "respuestaCorrecta": "Perdonamos como fuimos perdonados",
+       "distractores": [
+        "Somos perdonados porque perdonamos",
+        "Quien perdona gana su salvación",
+        "El perdón anula toda deuda justa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "La misericordia de Dios es la medida de la nuestra.",
+       "pergamino": "Paráfrasis del capítulo 19: No somos perdonados porque perdonamos, sino como perdonamos."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el desenlace de la parábola:",
+       "secuenciaCorrecta": [
+        "El consiervo ruega paciencia al siervo",
+        "Éste no quiere y lo echa en la cárcel",
+        "Los demás siervos informan al señor",
+        "El señor lo entrega a los verdugos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Quien no perdona desecha su perdón.",
+       "pergamino": "Paráfrasis del capítulo 19: Nada justifica un espíritu no perdonador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Reprender y perdonar",
+     "jefe": "LA DUREZA FARISAICA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pasar por alto el pecado o juzgar con dureza al arrepentido.",
+      "mentira": "«O lo dejo pasar, o ya no confío en él.»",
+      "comoVencerlo": "Reprender con amor y perdonar al que se arrepiente."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuál es el primer paso si un hermano peca contra ti?",
+       "respuestaCorrecta": "Ir y hablar a solas con él",
+       "distractores": [
+        "Contarlo a toda la iglesia",
+        "Llevarlo ante un tribunal civil",
+        "Callar y esperar que cambie"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Si te oye, has ganado a tu hermano.",
+       "pergamino": "Paráfrasis del capítulo 19: Las dificultades se arreglan dentro de la iglesia."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 17:3):\n«…contra ti tu hermano, repréndele; y si se ____, perdónale.»",
+       "respuestaCorrecta": "arrepintiere",
+       "distractores": [
+        "compadeciere",
+        "humillare",
+        "excusare"
+       ],
+       "referencia": "Lucas 17:3",
+       "explicacion": "Mirad por vosotros: si pecare contra ti tu hermano, repréndele; y si se ___, perdónale."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hacer si el hermano confiesa y vuelve a fallar?",
+       "respuestaCorrecta": "Perdonarlo, como Dios nos perdona",
+       "distractores": [
+        "Apartarlo como indigno de confianza",
+        "Esperar a que demuestre humildad",
+        "Cobrar primero lo que debe"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "No juzgues su corazón.",
+       "pergamino": "Paráfrasis del capítulo 19: No tenemos derecho a juzgar si su confesión es sincera."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué da fuerza al que yerra y a quien lo ayuda?",
+       "respuestaCorrecta": "Orar juntos",
+       "distractores": [
+        "Un reproche público ejemplar",
+        "El silencio sobre la falta",
+        "La indiferencia y la sospecha"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "La oración une.",
+       "pergamino": "Paráfrasis del capítulo 19: La oración trae a Jesús al lado y aparta los ataques de Satanás."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el proceso de Mateo 18:",
+       "secuenciaCorrecta": [
+        "Ve y habla con él a solas",
+        "Si no oye, toma uno o dos testigos",
+        "Si tampoco oye, díselo a la iglesia",
+        "Si se arrepiente, perdónalo siempre"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 19",
+       "explicacion": "Primero a solas.",
+       "pergamino": "Paráfrasis del capítulo 19: El objetivo es ganar al hermano, no vengarse."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "nombre": "El mayor peligro del hombre",
+   "nombreCorto": "EL MAYOR PELIGRO DEL HOMBRE",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El rico insensato",
+   "fuente": "Capítulo 20 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "torre",
+   "piezaTexto": "Un hombre pide a Jesús que arbitre su herencia y Cristo advierte contra toda avaricia con la parábola del rico necio: vivir para sí es perecer, y solo es rico quien lo es en Dios.",
+   "piezaReferencia": "Lucas 12:21",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El pedido de la herencia",
+     "jefe": "LA CODICIA DEL HERMANO",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Querer usar el poder de Cristo para ganancia mundanal.",
+      "mentira": "«Si Jesús interviene, obtendré lo que me corresponde.»",
+      "comoVencerlo": "Buscar la herencia incorruptible."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió a Jesús uno de la compañía?",
+       "respuestaCorrecta": "Que su hermano partiera la herencia",
+       "distractores": [
+        "Que lo hiciera su discípulo",
+        "Que sanara a su hermano enfermo",
+        "Que le diera sabiduría ante tribunales"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Quería usar el poder de Cristo.",
+       "pergamino": "Paráfrasis del capítulo 20: Solo lo movía su interés temporal."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 12:14):\n«Mas él le dijo: Hombre, ¿quién me puso por ____ ó partidor sobre vosotros?»",
+       "respuestaCorrecta": "juez",
+       "distractores": [
+        "mediador",
+        "sacerdote",
+        "mayordomo"
+       ],
+       "referencia": "Lucas 12:14",
+       "explicacion": "Mas él le dijo: Hombre, ¿quién me puso por ___ ó partidor sobre vosotros?"
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Por qué no resolvió Jesús la disputa?",
+       "respuestaCorrecta": "Su misión era predicar el Evangelio",
+       "distractores": [
+        "No conocía quién tenía la razón",
+        "Esperaba que lo resolvieran los jueces",
+        "Los dos hermanos eran justos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Ambos eran codiciosos.",
+       "pergamino": "Paráfrasis del capítulo 20: Venía a despertar el sentido de las realidades eternas."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué raíz tienen la injusticia del rico y el odio del pobre?",
+       "respuestaCorrecta": "El egoísmo, que solo Cristo extirpa",
+       "distractores": [
+        "La falta de leyes justas",
+        "La pobreza de la sociedad",
+        "La ignorancia de las masas en aquel momento"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Solo el Evangelio cura los males de la sociedad.",
+       "pergamino": "Paráfrasis del capítulo 20: El egoísmo se extirpa por la sumisión a Cristo."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el episodio de la herencia:",
+       "secuenciaCorrecta": [
+        "Uno pide que su hermano reparta la herencia",
+        "Jesús responde: ¿quién me puso por juez?",
+        "Advierte: guardaos de toda avaricia",
+        "Cuenta la parábola del rico necio"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Atacó la raíz.",
+       "pergamino": "Paráfrasis del capítulo 20: La vida del hombre no consiste en sus bienes."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "El rico necio",
+     "jefe": "LA AVARICIA",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Atesorar para sí y olvidar a Dios y al prójimo.",
+      "mentira": "«Alma, muchos bienes tienes: repósate, come y bebe.»",
+      "comoVencerlo": "Ser rico en Dios y administrar para otros."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué problema tenía el hombre rico?",
+       "respuestaCorrecta": "No tenía dónde guardar sus frutos",
+       "distractores": [
+        "No tenía quien trabajara sus campos",
+        "Sus campos no daban fruto alguno",
+        "Debía mucho a sus acreedores"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Todo lo había recibido de Dios.",
+       "pergamino": "Paráfrasis del capítulo 20: Sus graneros rebosaban y solo pensó en su comodidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 12:15):\n«Y díjoles: Mirad, y guardaos de toda ____; porque la vida del hombre no consiste…»",
+       "respuestaCorrecta": "avaricia",
+       "distractores": [
+        "hipocresía",
+        "soberbia",
+        "ociosidad"
+       ],
+       "referencia": "Lucas 12:15",
+       "explicacion": "Y díjoles: Mirad, y guardaos de toda ___; porque la vida del hombre no consiste en la abundancia de los bienes que posee."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué olvidó el hombre rico de su prosperidad?",
+       "respuestaCorrecta": "Que Dios lo hizo administrador",
+       "distractores": [
+        "Que la cosecha era suya",
+        "Que sus siervos habían sembrado",
+        "Que no debía nada a nadie"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Pudo ayudar a muchos.",
+       "pergamino": "Paráfrasis del capítulo 20: Había hecho provisión para el pobre y él la cerró."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le dijo Dios al rico?",
+       "respuestaCorrecta": "Necio, esta noche pedirán tu alma",
+       "distractores": [
+        "Siervo fiel, entra en el gozo en aquel momento",
+        "Edifica graneros aún mayores",
+        "Tu riqueza te dará larga vida"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Lo atesorado quedó sin dueño.",
+       "pergamino": "Paráfrasis del capítulo 20: Lo que había prevenido ya no estaba bajo su dominio."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la parábola del rico necio:",
+       "secuenciaCorrecta": [
+        "La heredad produce mucho",
+        "Piensa derribar sus alfolíes y hacerlos mayores",
+        "Se dice: repósate, come, bebe",
+        "Dios le dice: esta noche pedirán tu alma"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Vivió para sí.",
+       "pergamino": "Paráfrasis del capítulo 20: Así es el que hace para sí tesoro y no es rico en Dios."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "El necio y su corazón",
+     "jefe": "LA VIDA PARA UNO MISMO",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Vivir como si no hubiera Dios ni vida futura.",
+      "mentira": "«Todo lo que tengo es mío y no debo nada a nadie.»",
+      "comoVencerlo": "Vivir para dar y no solo para recibir."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo vivía el rico respecto a Dios y a los demás?",
+       "respuestaCorrecta": "Como si no debiera nada a nadie",
+       "distractores": [
+        "Atento a las necesidades de los pobres",
+        "Agradecido en cada cosecha",
+        "Dedicando parte a los huérfanos"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Actuaba como si no hubiese Dios.",
+       "pergamino": "Paráfrasis del capítulo 20: Sus ideales no eran más elevados que los de las bestias."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Salmos 49:20):\n«El hombre en honra que no entiende, semejante es á las ____ que perecen.»",
+       "respuestaCorrecta": "bestias",
+       "distractores": [
+        "profetas",
+        "ángeles",
+        "siervos"
+       ],
+       "referencia": "Salmos 49:20",
+       "explicacion": "El hombre en honra que no entiende, semejante es á las ___ que perecen."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué no pudo hacer su riqueza ante la sentencia?",
+       "respuestaCorrecta": "Comprar la suspensión de la sentencia",
+       "distractores": [
+        "Alargar su vida unos años más en aquel momento",
+        "Pagar a los verdugos",
+        "Cubrir su nombre en el cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "La demanda no se suplió con dinero.",
+       "pergamino": "Paráfrasis del capítulo 20: Aquello por lo cual se había afanado perdió valor en un momento."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué espíritu contrasta Satanás con Cristo?",
+       "respuestaCorrecta": "Satanás atrae para sí; Cristo da",
+       "distractores": [
+        "Satanás da; Cristo atrae hacia sí",
+        "Ambos buscan lo mismo",
+        "Cristo acumula; Satanás reparte"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "El de Cristo es dar y sacrificarse.",
+       "pergamino": "Paráfrasis del capítulo 20: La codicia separa al alma de la vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la vida del rico necio:",
+       "secuenciaCorrecta": [
+        "Vive y planea solo para sí",
+        "Acumula bienes y se gloría de su sabiduría",
+        "Dios demanda su alma esa misma noche",
+        "Lo atesorado queda en manos ajenas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "No fue rico en Dios.",
+       "pergamino": "Paráfrasis del capítulo 20: Allega riquezas y no sabe quién las recogerá."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "Belsasar",
+     "jefe": "EL BANQUETE DE BELSASAR",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Confiar en palacios y riquezas ante el juicio inminente.",
+      "mentira": "«Hay muros bastante altos para detener a la muerte.»",
+      "comoVencerlo": "Tener al Hijo, que es la vida."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué le ocurrió a Belsasar?",
+       "respuestaCorrecta": "Fue muerto esa misma noche",
+       "distractores": [
+        "Fue exiliado a tierra lejana",
+        "Se arrepintió ante el profeta",
+        "Recibió una nueva dinastía"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "En pleno banquete.",
+       "pergamino": "Paráfrasis del capítulo 20: Un monarca extranjero se sentó en su trono."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Daniel 5:30):\n«La misma noche fué muerto Belsasar, rey de los ____.»",
+       "respuestaCorrecta": "Caldeos",
+       "distractores": [
+        "Babilonios",
+        "Persas",
+        "Asirios"
+       ],
+       "referencia": "Daniel 5:30",
+       "explicacion": "La misma noche fué muerto Belsasar, rey de los ___."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué enseña el edificar muros altos contra la muerte?",
+       "respuestaCorrecta": "Ningún muro detiene a la muerte",
+       "distractores": [
+        "La seguridad de los grandes constructores",
+        "Que la riqueza prolonga la vida",
+        "Que el trabajo duro es mejor"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "Ni puerta bastante fuerte.",
+       "pergamino": "Paráfrasis del capítulo 20: Los mensajeros de la muerte no se detienen ante palacios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Dónde está la vida eterna, según Dios?",
+       "respuestaCorrecta": "En su Hijo",
+       "distractores": [
+        "En acumular tesoros terrenales",
+        "En la sabiduría de este mundo",
+        "En las buenas obras sin Cristo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "El que tiene al Hijo tiene la vida.",
+       "pergamino": "Paráfrasis del capítulo 20: Dios nos ha dado vida eterna y esa vida está en Jesús."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena la caída de Belsasar:",
+       "secuenciaCorrecta": [
+        "Da un gran banquete en su palacio",
+        "Alaba a dioses de oro y de plata",
+        "La mano escribe su condena en la pared",
+        "Esa misma noche es muerto"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 20",
+       "explicacion": "La mano del Invisible.",
+       "pergamino": "Paráfrasis del capítulo 20: Un monarca extranjero ocupó su trono."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "nombre": "Cómo se decide nuestro destino",
+   "nombreCorto": "CÓMO SE DECIDE NUESTRO DESTINO",
+   "aliadoQueDesbloquea": "",
+   "piezaDeSion": "El rico y Lázaro",
+   "fuente": "Capítulo 21 de Palabras de vida del gran Maestro. Preguntas y paráfrasis propias; el pergamino es texto bíblico real (RV1909) o paráfrasis marcada. No se copia texto del libro.",
+   "piezaIcono": "tumba",
+   "piezaTexto": "La parábola del rico y Lázaro muestra que el destino se decide en esta vida: no hay segundo tiempo de gracia, y la Palabra de Dios es luz suficiente. Quien la rechaza no se convencería ni por un milagro.",
+   "piezaReferencia": "Lucas 16:22",
+   "niveles": [
+    {
+     "nombre": "NIVEL 1 · BÁSICO",
+     "subtitulo": "El rico y Lázaro",
+     "jefe": "EL RICO INDIFERENTE",
+     "tipoJefe": "persona",
+     "jefeFicha": {
+      "aspecto": "Vivir de banquetes mientras el pobre espera a la puerta.",
+      "mentira": "«Con tal de no echarlo, ya cumplí.»",
+      "comoVencerlo": "Ver al necesitado como un encargo de Dios."
+     },
+     "costoPistaLuz": 10,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué actitud tenía el rico ante Lázaro?",
+       "respuestaCorrecta": "Indiferencia egoísta, sin violencia",
+       "distractores": [
+        "Lo trataba con violencia en aquel momento",
+        "Lo cuidaba en su casa",
+        "Lo hacía su siervo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "No lo echaba, pero tampoco lo socorría.",
+       "pergamino": "Paráfrasis del capítulo 21: Podía suplir sus necesidades y lo dejaba día tras día."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 16:19):\n«Había un hombre rico, que se vestía de ____ y de lino fino, y hacía cada día banquete…»",
+       "respuestaCorrecta": "púrpura",
+       "distractores": [
+        "escarlata",
+        "seda",
+        "lana"
+       ],
+       "referencia": "Lucas 16:19",
+       "explicacion": "Había un hombre rico, que se vestía de ___ y de lino fino, y hacía cada día banquete con esplendidez."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué debía haber hecho el rico con sus medios?",
+       "respuestaCorrecta": "Socorrer a los necesitados",
+       "distractores": [
+        "Guardarlos para su propia vejez",
+        "Gastarlos en su propio placer",
+        "Prestarlos solo con interés"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Era mayordomo de Dios.",
+       "pergamino": "Paráfrasis del capítulo 21: Su obligación era proporcional a su abundancia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué representa Lázaro?",
+       "respuestaCorrecta": "A los pobres dolientes que creen en Cristo",
+       "distractores": [
+        "A los gentiles sin esperanza en aquel momento",
+        "A los ricos arrepentidos",
+        "A los sacerdotes del templo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Su fe no fue mera teoría.",
+       "pergamino": "Paráfrasis del capítulo 21: Recibirán su recompensa cuando suene la trompeta."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el comienzo de la parábola:",
+       "secuenciaCorrecta": [
+        "El rico banquetea cada día",
+        "Lázaro yace a su puerta lleno de llagas",
+        "Ambos mueren",
+        "Lázaro es llevado al seno de Abrahán"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Cambió la condición de los dos.",
+       "pergamino": "Paráfrasis del capítulo 21: La posición de las dos clases es invertida."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 2 · INTERMEDIO",
+     "subtitulo": "La sima",
+     "jefe": "LA GRAN SIMA",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pensar que habrá otra oportunidad después de la muerte.",
+      "mentira": "«Después de morir todavía podré arreglar cuentas.»",
+      "comoVencerlo": "Decidir hoy, en el tiempo de prueba."
+     },
+     "costoPistaLuz": 15,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cuándo decide el hombre su destino eterno?",
+       "respuestaCorrecta": "En esta vida, en el tiempo de prueba",
+       "distractores": [
+        "Después de la muerte, en una segunda oportunidad",
+        "En la resurrección, por su elección",
+        "Cuando oiga el último mensaje"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Esta vida es el único tiempo concedido.",
+       "pergamino": "Paráfrasis del capítulo 21: Aquí se prepara para la eternidad."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 16:26):\n«Y además de todo esto, una grande ____ está constituída entre nosotros y vosotros,…»",
+       "respuestaCorrecta": "sima",
+       "distractores": [
+        "frontera",
+        "distancia",
+        "montaña"
+       ],
+       "referencia": "Lucas 16:26",
+       "explicacion": "Y además de todo esto, una grande ___ está constituída entre nosotros y vosotros, que los que quisieren pasar de aquí á vosotros, no pueden, ni de allá pasar acá."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué ilustra la sima de la parábola?",
+       "respuestaCorrecta": "Que no hay segundo tiempo de gracia",
+       "distractores": [
+        "Que Abrahán gobierna el más allá",
+        "Que los muertos oran por los vivos",
+        "Que el rico fue condenado por sus riquezas"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Es irremediable buscarlo después.",
+       "pergamino": "Paráfrasis del capítulo 21: Cristo presentó lo desesperado de buscar un segundo tiempo de gracia."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿A quién clamó el rico en su aflicción?",
+       "respuestaCorrecta": "A Abrahán, no a Dios",
+       "distractores": [
+        "A Cristo, con fe sincera",
+        "Al Espíritu Santo",
+        "A los ángeles del cielo"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Confiaba en su relación con Abrahán.",
+       "pergamino": "Paráfrasis del capítulo 21: Colocó a Abrahán por encima de Dios."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el diálogo de la parábola:",
+       "secuenciaCorrecta": [
+        "El rico alza los ojos en el tormento",
+        "Clama: Padre Abrahán, ten misericordia",
+        "Abrahán le recuerda lo que recibió en vida",
+        "Declara la sima que no se puede cruzar"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Sin segundo plazo.",
+       "pergamino": "Paráfrasis del capítulo 21: Solo Cristo es el Príncipe y Salvador."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 3 · PROFUNDO",
+     "subtitulo": "Moisés y los profetas",
+     "jefe": "LA DEMANDA DE MÁS PRUEBAS",
+     "tipoJefe": "idea",
+     "jefeFicha": {
+      "aspecto": "Pedir un milagro mayor antes de creer.",
+      "mentira": "«Si alguien resucitara, entonces creería.»",
+      "comoVencerlo": "Oír hoy la voz de Dios en su Palabra."
+     },
+     "costoPistaLuz": 20,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué pidió el rico para sus hermanos?",
+       "respuestaCorrecta": "Que Lázaro les testificara",
+       "distractores": [
+        "Que Abrahán los visitara",
+        "Que se les concediera más tiempo",
+        "Que Moisés los reprendiera"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Pensó en sus cinco hermanos.",
+       "pergamino": "Paráfrasis del capítulo 21: Quiso evitarles el mismo lugar de tormento."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Lucas 16:31):\n«…á Moisés y á los profetas, tampoco se ____, si alguno se levantare de los muertos.»",
+       "respuestaCorrecta": "persuadirán",
+       "distractores": [
+        "avergonzarán",
+        "levantarán",
+        "callarán"
+       ],
+       "referencia": "Lucas 16:31",
+       "explicacion": "Mas Abraham le dijo: Si no oyen á Moisés y á los profetas, tampoco se ___, si alguno se levantare de los muertos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué implicaba su pedido de más evidencia?",
+       "respuestaCorrecta": "Un reproche a Dios",
+       "distractores": [
+        "Un deseo sincero de salvar a sus hermanos",
+        "Una oración de arrepentimiento",
+        "Una petición de justicia"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Como si no lo hubieran amonestado.",
+       "pergamino": "Paráfrasis del capítulo 21: Sus hermanos ya habían tenido suficiente luz."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué hicieron los judíos con la resurrección de Lázaro de Betania?",
+       "respuestaCorrecta": "Endurecieron su corazón",
+       "distractores": [
+        "Se convirtieron todos",
+        "Lo proclamaron rey",
+        "Aceptaron a Cristo en masa"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Hasta quisieron matarlo.",
+       "pergamino": "Paráfrasis del capítulo 21: Rechazaron la evidencia de la divinidad del Salvador."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena el pedido del rico y la respuesta:",
+       "secuenciaCorrecta": [
+        "El rico pide enviar a Lázaro a sus hermanos",
+        "Abrahán: tienen a Moisés y a los profetas",
+        "El rico insiste: si fuere de los muertos",
+        "Abrahán: tampoco se persuadirán"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "La Palabra basta.",
+       "pergamino": "Paráfrasis del capítulo 21: Quien rechaza la ley y los profetas rechazaría toda luz."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    },
+    {
+     "nombre": "NIVEL 4 · MAESTRO",
+     "subtitulo": "El carácter formado",
+     "jefe": "EL CARÁCTER SIN CONVERTIR",
+     "tipoJefe": "espiritu",
+     "jefeFicha": {
+      "aspecto": "Pretender ser hijo de Abrahán sin las obras de la fe.",
+      "mentira": "«Soy hijo de Abrahán; eso me basta.»",
+      "comoVencerlo": "Aprender de Cristo y recibir su gracia, que es su carácter."
+     },
+     "costoPistaLuz": 30,
+     "nodos": [
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué relación valora Cristo sobre el linaje?",
+       "respuestaCorrecta": "La relación espiritual",
+       "distractores": [
+        "La descendencia de Abrahán",
+        "La riqueza heredada",
+        "La pertenencia a una tribu"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "Si fuerais hijos de Abrahán, haríais sus obras.",
+       "pergamino": "Paráfrasis del capítulo 21: Los verdaderos hijos obedecen la voz de Dios."
+      },
+      {
+       "tipo": "completar",
+       "enunciado": "Completa el versículo (Hechos 4:12):\n«Y en ningún otro hay ____; porque no hay otro nombre debajo del…»",
+       "respuestaCorrecta": "salud",
+       "distractores": [
+        "esperanza",
+        "justicia",
+        "perdón"
+       ],
+       "referencia": "Hechos 4:12",
+       "explicacion": "Y en ningún otro hay ___; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Cómo mide Dios nuestras responsabilidades?",
+       "respuestaCorrecta": "Según nuestras oportunidades",
+       "distractores": [
+        "Según nuestra riqueza únicamente",
+        "Por igual para todos",
+        "Según nuestro linaje"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "A todos se da luz suficiente.",
+       "pergamino": "Paráfrasis del capítulo 21: Las responsabilidades son proporcionales a los privilegios."
+      },
+      {
+       "tipo": "opcion",
+       "enunciado": "¿Qué carácter lleva el que muere sin regeneración?",
+       "respuestaCorrecta": "El mismo que formó en vida",
+       "distractores": [
+        "Uno nuevo creado al morir",
+        "Uno purificado por el sueño",
+        "Uno mejorado en el sepulcro"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "No cambia en el sepulcro.",
+       "pergamino": "Paráfrasis del capítulo 21: Saldrá con los mismos apetitos y gustos que tuvo en vida."
+      },
+      {
+       "tipo": "ordenar",
+       "enunciado": "Ordena cómo se forma el abismo:",
+       "secuenciaCorrecta": [
+        "Rechaza las oportunidades que Dios le da",
+        "Forma un carácter ajeno a Dios",
+        "Muere con ese carácter",
+        "Resucita con los mismos gustos y pasiones"
+       ],
+       "referencia": "Palabras de vida del gran Maestro, cap. 21",
+       "explicacion": "No podría vivir en su presencia.",
+       "pergamino": "Paráfrasis del capítulo 21: Por su negligencia forma un abismo que nada puede salvar."
+      }
+     ],
+     "dibujo": [
+      "..................",
+      "..................",
+      ".G...G..GG..G...G.",
+      ".GG..GG.GG.GG..GG.",
+      ".GGG.GGGGGGGG.GGG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGgGgGggGgGgGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".GgGGGRGGGGRGGGgG.",
+      ".GGGGGGGGGGGGGGGG.",
+      ".gggggggggggggggg.",
+      "..................",
+      "..................",
+      ".................."
+     ]
+    }
+   ]
   }
  ]
 }

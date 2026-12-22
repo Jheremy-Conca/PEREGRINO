@@ -22,7 +22,7 @@ Juego de aventura en pixel art, hecho con Phaser 3, para estudiar a fondo la doc
 
 Biblioteca → Libro → Unidad → Nivel → 5 retos y un jefe.
 
-1. Eliges un libro en la **Biblioteca** y una unidad (creencia o capítulo).
+1. Eliges un libro en la **Biblioteca** (se muestra de a 4 libros por página, con botones `<` y `>`) y una unidad (creencia o capítulo).
 2. Eliges un **personaje**. Cada uno tiene una habilidad que usa una vez por nivel (pista, golpe fuerte, escudo, +2 vidas, +15 de Luz…).
 3. En el **mapa** de la unidad tocas un nivel y caminas hasta él. Entre niveles hay un **camino** con un evento (un caminante, una bifurcación con riesgo o una carrera).
 4. En la **batalla** contestas 5 retos. Cada acierto hiere al jefe y cada error cuesta una vida. Tras responder se muestra la referencia bíblica y una explicación.
@@ -70,7 +70,7 @@ El **Libro del Peregrino** guarda lo que descubres: héroes, jefes transformados
 
 Jesús acompaña como guía: sus palabras (RV1909) aparecen al empezar cada capítulo de *El Deseado* y al ganar una unidad o un Juicio.
 
-Hoy hay 342 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y más de 1 000 retos.
+Hoy hay 342 personajes (4 iniciales, entre ellos Jesús, el resto se desbloquea jugando; algunos son jefes que se transforman al ser vencidos) y unos 6 600 retos en 331 unidades de 7 libros.
 
 **Derechos de autor.** El texto bíblico es Reina-Valera 1909 (dominio público). Los libros de Elena G. de White **no se copian**: las preguntas y los pergaminos son paráfrasis propias con la referencia del capítulo. Los PDF de los libros no están en el repositorio y no deben subirse (`*.pdf` está en `.gitignore`).
 
@@ -132,6 +132,7 @@ Para buscar el texto de un versículo: `python3 herramientas/texto_biblico.py "J
 ## Estado y pendientes
 
 - Probar en un móvil real: saltos, esquivar, tamaños de letra.
+- Próximos libros: *Profetas y reyes* (Atalía, Senaquerib) u otro; antagonistas sin historia propia: Nimrod, los hermanos de José, Abimelec y Tobías.
 - Más diseños de jefes: cada jefe tiene un diseño propio (silueta distinta, no solo otro color). `herramientas/jefes_unicos.py` rehace cualquier jefe repetido con una silueta a mano (`siluetas.py`, 33 diseños) o un monstruo armado con piezas (`monstruos.py` (relleno) y `herramientas/dibujos/*.txt` (un dibujo a mano por jefe, según su nombre y capítulo; `cercanos.py` lista siluetas parecidas)); se puede dibujar a mano cualquiera que se quiera mejorar.
 - Cuentas y progreso en la nube (Supabase). App nativa: proyecto Android listo (`docs/app-android.md`), falta probarla en un celular real.
 
